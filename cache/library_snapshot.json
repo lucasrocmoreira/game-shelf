@@ -17243,6 +17243,24 @@
    "ps_plus": true,
    "source_id": "PPSA02794_00",
    "title": "Tales of Arise"
+  },
+  {
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2209/d05781192813b4924d3dcd1281c9cebc5b96752ea5f4a70f.png",
+   "last_played": null,
+   "platform": "PS5",
+   "playtime_hours": 0.0,
+   "ps_plus": false,
+   "source_id": "PPSA18201_00",
+   "title": "Stilt"
+  },
+  {
+   "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2818/6222f35e03490b9ab85092005f6c4843af9f18fba47bdab9.png",
+   "last_played": null,
+   "platform": "PS5",
+   "playtime_hours": 0.0,
+   "ps_plus": false,
+   "source_id": "PPSA17525_00",
+   "title": "Gears of War: Reloaded"
   }
  ],
  "psplus": [
@@ -20697,17 +20715,17 @@
    "title": "Metro Exodus"
   },
   {
-   "also_platform": null,
+   "also_platform": "PS4",
    "concept": "10009198",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202410/2821/51d6eb5a4a96c0a546c0f7e475a6477a6c4a29196c95820b.png",
    "last_played": null,
    "match_platforms": null,
    "origin": null,
-   "platform": "PS4",
+   "platform": "PS5",
    "playtime_hours": 0.0,
    "source_id": "psplus:10009198",
    "store_url": "https://store.playstation.com/en-us/concept/10009198",
-   "streaming": false,
+   "streaming": true,
    "tier": "Game Catalog",
    "title": "Mighty Morphin Power Rangers: Rita's Rewind"
   },
@@ -26961,6 +26979,22 @@
    "title": "Portal 2"
   },
   {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "2620",
+   "steam_appid": 2620,
+   "title": "Call of Duty (2003)"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "2630",
+   "steam_appid": 2630,
+   "title": "Call of Duty 2"
+  },
+  {
    "last_played": "2020-03-20",
    "platform": "Steam",
    "playtime_hours": 0.5,
@@ -27084,6 +27118,22 @@
    "last_played": null,
    "platform": "Steam",
    "playtime_hours": 0.0,
+   "source_id": "9350",
+   "steam_appid": 9350,
+   "title": "Supreme Commander"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "9420",
+   "steam_appid": 9420,
+   "title": "Supreme Commander: Forged Alliance"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
    "source_id": "9450",
    "steam_appid": 9450,
    "title": "Warhammer 40,000: Dawn of War - Soulstorm"
@@ -27167,6 +27217,14 @@
    "source_id": "22370",
    "steam_appid": 22370,
    "title": "Fallout 3 - Game of the Year Edition"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "22380",
+   "steam_appid": 22380,
+   "title": "Fallout: New Vegas"
   },
   {
    "last_played": "2026-10-02",
@@ -27441,12 +27499,28 @@
    "title": "Deus Ex: The Fall"
   },
   {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "262060",
+   "steam_appid": 262060,
+   "title": "Darkest Dungeon®"
+  },
+  {
    "last_played": "2024-01-30",
    "platform": "Steam",
    "playtime_hours": 18.9,
    "source_id": "266840",
    "steam_appid": 266840,
    "title": "Age of Mythology: Extended Edition"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "268500",
+   "steam_appid": 268500,
+   "title": "XCOM 2"
   },
   {
    "last_played": null,
@@ -27529,6 +27603,14 @@
    "title": "Battle Brothers"
   },
   {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "372210",
+   "steam_appid": 372210,
+   "title": "Spooky Cats"
+  },
+  {
    "last_played": "2026-10-03",
    "platform": "Steam",
    "playtime_hours": 0.2,
@@ -27596,9 +27678,25 @@
    "last_played": null,
    "platform": "Steam",
    "playtime_hours": 0.0,
+   "source_id": "587620",
+   "steam_appid": 587620,
+   "title": "Okami HD"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
    "source_id": "594570",
    "steam_appid": 594570,
    "title": "Total War: WARHAMMER II"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "611670",
+   "steam_appid": 611670,
+   "title": "The Elder Scrolls V: Skyrim VR"
   },
   {
    "last_played": "2022-02-09",
@@ -27625,12 +27723,36 @@
    "title": "Jurassic World Evolution"
   },
   {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "673880",
+   "steam_appid": 673880,
+   "title": "Warhammer 40,000: Mechanicus"
+  },
+  {
    "last_played": "2026-10-03",
    "platform": "Steam",
    "playtime_hours": 0.2,
    "source_id": "703080",
    "steam_appid": 703080,
    "title": "Planet Zoo"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "743890",
+   "steam_appid": 743890,
+   "title": "Mega Man X Legacy Collection"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "743900",
+   "steam_appid": 743900,
+   "title": "Mega Man X Legacy Collection 2"
   },
   {
    "last_played": null,
@@ -27652,9 +27774,41 @@
    "last_played": null,
    "platform": "Steam",
    "playtime_hours": 0.0,
+   "source_id": "874260",
+   "steam_appid": 874260,
+   "title": "The Forgotten City"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
    "source_id": "885970",
    "steam_appid": 885970,
    "title": "Total War: ROME REMASTERED"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "894020",
+   "steam_appid": 894020,
+   "title": "Death's Door"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "953490",
+   "steam_appid": 953490,
+   "title": "CARRION"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "973760",
+   "steam_appid": 973760,
+   "title": "Thronebreaker: The Witcher Tales"
   },
   {
    "last_played": "2026-10-03",
@@ -27705,12 +27859,28 @@
    "title": "Age of Empires IV: Anniversary Edition"
   },
   {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "1552550",
+   "steam_appid": 1552550,
+   "title": "Castlevania Advance Collection"
+  },
+  {
    "last_played": "2022-03-05",
    "platform": "Steam",
    "playtime_hours": 0.5,
    "source_id": "1782210",
    "steam_appid": 1782210,
    "title": "Crab Game"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "1796220",
+   "steam_appid": 1796220,
+   "title": "Laika: Aged Through Blood"
   },
   {
    "last_played": null,
@@ -27732,9 +27902,33 @@
    "last_played": null,
    "platform": "Steam",
    "playtime_hours": 0.0,
+   "source_id": "2820130",
+   "steam_appid": 2820130,
+   "title": "Anno 1602 - History Edition"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "2820140",
+   "steam_appid": 2820140,
+   "title": "Anno 1701 - History Edition"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
    "source_id": "3527290",
    "steam_appid": 3527290,
    "title": "PEAK"
+  },
+  {
+   "last_played": null,
+   "platform": "Steam",
+   "playtime_hours": 0.0,
+   "source_id": "3837340",
+   "steam_appid": 3837340,
+   "title": "FINAL FANTASY VII"
   },
   {
    "last_played": "2026-11-25",
