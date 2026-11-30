@@ -3463,24 +3463,10 @@
      "earlier": null
     },
     {
-     "key": "igdb:81085",
-     "best": "igdb:119133",
-     "why": [
-      "Comes before Elden Ring (score 96) in the Dark Souls series: play this one first",
-      "Scores 88 itself",
-      "2010s pick (2011)",
-      "About 44h to beat",
-      "A change of style: rpg",
-      "Dark Souls: 2 of 7 main games played"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
      "key": "igdb:305775",
      "best": "igdb:306134",
      "why": [
-      "Comes before Tekken 3 (score 91): play this one first",
+      "Comes before Tekken 3 (score 90): play this one first",
       "Scores 83 itself",
       "Retro pick (1995)",
       "About 6.5h to beat",
@@ -3489,16 +3475,29 @@
      ],
      "sent": false,
      "earlier": null
+    },
+    {
+     "key": "igdb:4843",
+     "best": "igdb:298526",
+     "why": [
+      "Comes before Kingdom Come: Deliverance II (score 92): play this one first",
+      "Scores 79 itself",
+      "2010s pick (2018)",
+      "About 81.5h to beat",
+      "A change of style: shooter"
+     ],
+     "sent": false,
+     "earlier": null
     }
    ],
    "skip": [
     "igdb:279624",
-    "igdb:81085",
-    "igdb:305775"
+    "igdb:305775",
+    "igdb:4843"
    ],
    "avoid": [],
    "algo": 3,
-   "date": "2026-11-30T05:37:29.035Z"
+   "date": "2026-11-30T05:37:31.427Z"
   },
   "ps3": {
    "slots": [
