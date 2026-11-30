@@ -679,7 +679,9 @@ function detail(g){
     ${g.summary?`<p class="summary">${esc(g.summary)}</p>`:""}
     <div class="breakdown">${breakdown}</div>
     ${g.ttb?`<div class="facts"><div><b>Time to beat</b> <span class="na">(${esc(g.ttb.src)})</span></div>
-      <div class="breakdown"><div><span>Main story</span><b>${hrs(g.ttb.main)}</b></div><div><span>Main + extras</span><b>${hrs(g.ttb.extra)}</b></div><div><span>Completionist</span><b>${hrs(g.ttb.complete)}</b></div></div></div>`:""}
+      <div class="breakdown"><div><span>Main story</span><b>${hrs(g.ttb.main)}</b></div><div><span>Main + extras</span><b>${hrs(g.ttb.extra)}</b></div><div><span>Completionist</span><b>${hrs(g.ttb.complete)}</b></div></div>
+      ${g.ttb.src!=="HowLongToBeat"?`<div class="na">Not found on HowLongToBeat; these times are from ${esc(g.ttb.src)}.</div>`:""}</div>`
+      :`<div class="facts"><div><b>Time to beat</b></div><div class="na">Not found on HowLongToBeat, and no other source has times for this game.</div></div>`}
     <div class="facts">
       ${people?`<div>${people}</div>`:""}
       ${tagList("Franchise","franchises",g.franchises)}
