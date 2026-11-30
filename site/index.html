@@ -178,6 +178,10 @@ ol.list{list-style:none;margin:0;padding:0}
 .detail > *{min-width:0}
 .actions{display:flex;flex-wrap:wrap;gap:8px}
 .actions button{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer}
+.hours-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:14px}
+.hours-row label{display:flex;align-items:center;gap:8px;margin:0}
+.hours-row input.hours-in{width:5.5em;min-width:0;flex:0 0 auto;margin:0;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:inherit;font:inherit}
+.hours-row button{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer}
 .actions button.on{background:var(--hi);border-color:var(--hi);color:#fff}
 .breakdown{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(130px,100%),1fr));gap:6px 14px;font-size:13px}
 .breakdown div{display:flex;justify-content:space-between;border-bottom:1px dotted var(--line);padding:2px 0}
@@ -341,7 +345,7 @@ const shownPlats = g => emuOnlySteam(g) ? g.platforms.filter(p=>p!=="Steam") : g
 const beat = g => g.ttb ? (g.ttb.extra ?? g.ttb.main ?? g.ttb.complete ?? null) : null;  // hours for main story + extras (you take your time)
 const hrs = h => h==null ? "–" : (h<1 ? "<1h" : (Number.isInteger(h) ? h : h.toFixed(1)) + "h");
 const PLATFORM_CHOICES = ["Switch","Switch 2","PS5","PS4","Steam","Quest","3DS","DS","GBA","Game Boy","Wii U","Wii","GameCube","PS Vita","PSP","PS3","Xbox","Other"];
-const EMPTY_EDITS = () => ({hidden:{}, unhidden:{}, played:{}, playing:{}, added:[], match:{}, sent:{}, suggest:{}, noint:{}, played_old:{}, prefer:{}, start_here:{}});
+const EMPTY_EDITS = () => ({hidden:{}, unhidden:{}, played:{}, playing:{}, added:[], match:{}, sent:{}, suggest:{}, noint:{}, played_old:{}, prefer:{}, start_here:{}, hours:{}});
 
 const store = {
   get(k, d){ try{ const v = localStorage.getItem(k); return v==null ? d : JSON.parse(v); }catch{ return d; } },
@@ -437,7 +441,8 @@ function keysOf(g){ return [g.key, ...(g.src||[]).map(s=>"t:"+s), ...(g.pending_
 function applyAll(){ const keep = DATA; for(const v of ["library","psplus"]) if(VIEWS[v].data){ DATA = VIEWS[v].data; applyEdits(); } DATA = keep; }
 function applyEdits(){
   for(const g of DATA.games){
-    if(!liveEdits){ g._hidden = g.hidden; g._played = g.played; g._playing = g.playing; g._noint = g.noint; g._playedOld = g.played_old; g._prefer = g.prefer; continue; }
+    if(g._ptSrc===undefined) g._ptSrc = g.playtime_src ?? g.playtime ?? null;  // hours from Steam/PlayStation, before your own count
+    if(!liveEdits){ g._hidden = g.hidden; g._played = g.played; g._playing = g.playing; g._noint = g.noint; g._playedOld = g.played_old; g._prefer = g.prefer; g._hours = g.manual_hours||null; continue; }
     const ks = keysOf(g);
     if(ks.some(k=>k in EDITS.unhidden)) g._hidden = null;
     else if(ks.some(k=>k in EDITS.hidden)) g._hidden = "you";
@@ -450,6 +455,9 @@ function applyEdits(){
     g._noint = ni ? EDITS.noint[ni] : null;
     g._playedOld = ks.some(k=>k in (EDITS.played_old||{}));
     g._prefer = ks.some(k=>k in (EDITS.prefer||{}));
+    const hk = ks.find(k=>k in (EDITS.hours||{}));
+    g._hours = hk ? EDITS.hours[hk] : null;
+    g.playtime = g._hours ? Math.max(g._ptSrc||0, g._hours.h) || null : g._ptSrc;  // your count, unless the console's own is higher
   }
   FRG.gen++;
 }
@@ -465,6 +473,17 @@ function preferVersion(g){  // "Prefer this version": used for suggestions and S
   const others = versionsOf(g).filter(x=>x!==g);
   act(d=>{ d.prefer = d.prefer||{}; for(const x of [g, ...others]) for(const k of keysOf(x)) delete d.prefer[k]; d.prefer[g.key] = today(); },
       `Prefer version: ${g.title}`, `${g.title} (${shownPlats(g).join(", ")}) is now the version suggested`);
+}
+document.addEventListener("keydown", e=>{  // Enter in the hours box saves
+  if(e.key==="Enter" && e.target.classList?.contains("hours-in")){ e.preventDefault(); e.target.closest(".hours-row")?.querySelector('[data-act="hours"]')?.click(); }
+});
+function setHours(g, el){  // hours you read off the console (DS, 3DS, GBA… don't report playtime)
+  const inp = el && el.closest(".detail")?.querySelector(".hours-in");
+  const v = inp ? inp.value.trim().replace(",", ".") : "";
+  const h = v==="" ? null : Math.round(parseFloat(v)*10)/10;
+  if(v!=="" && !(h>=0 && h<10000)){ toast("Enter the hours as a number, like 12 or 12.5"); return; }
+  act(d=>{ d.hours = d.hours||{}; for(const k of keysOf(g)) delete d.hours[k]; if(h) d.hours[g.key] = {h, at: today()}; },
+      `Hours played: ${g.title} = ${h??"cleared"}`, h ? `${g.title}: ${h} h played` : `Cleared your hours for ${g.title}`);
 }
 function togglePlaying(g){
   const on = !g._playing;
@@ -641,7 +660,7 @@ function detail(g){
     if(n) extra += ` <span class="na">· ${n>=1000?(n/1000).toFixed(n>=10000?0:1)+"k":n} ${k==="backloggd"||k==="igdb_user"?"ratings":"reviews"}</span>`;
     if(k==="metacritic" && val!=null && g.mc_verified===false) extra += ` <span class="na">· re-checking</span>`;
     return `<div><span>${v.label}</span><b class="${toneSrc(k,val)}">${val??"–"}${extra}</b></div>`;
-  }).join("") + (g.playtime?`<div><span>Played</span><b>${g.playtime} h</b></div>`:"")
+  }).join("") + (g.playtime?`<div><span>Played</span><b>${g.playtime} h${g._hours && g._hours.h>=(g._ptSrc||0) ? ` <span class="na">(your count)</span>` : ""}</b></div>`:"")
     + (g.part_of ? `<div><span>Part of</span><b>${g.part_of.map(esc).join(", ")}</b></div>` : "");
   const links = Object.entries(g.links||{}).map(([k,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${LINK_LABELS[k]||k}</a>`).join("");
   const people = [g.developers?.length ? `Developed by ${g.developers.map(esc).join(", ")}` : "",
@@ -672,6 +691,8 @@ function detail(g){
       ${others.length ? `<button type="button" data-act="prefer" class="${g._prefer?"on":""}" title="Suggest this version instead of the others you have">${g._prefer?"Preferred version ✓":"Prefer this version"}</button>` : ""}
       ${frPlaces(g).map(({f,e},_,all)=>`<button type="button" data-act="fr:${f.id}:${e.id}">${all.length>1?`In ${esc(f.name)}`:"See in Franchises"}</button>`).join("")}
     </div>
+    ${g._playing || g._hours ? `<div class="hours-row"><label>Hours played <input type="number" class="hours-in" min="0" step="0.5" inputmode="decimal" enterkeyhint="done" value="${g._hours ? g._hours.h : (g.playtime ?? "")}" placeholder="0"></label>
+      <button type="button" data-act="hours">Update</button>${g._hours ? `<span class="na">updated ${esc(g._hours.at)}</span>` : `<span class="na">from the console's play log</span>`}</div>` : ""}
     ${note}
     ${why}
     ${others.length ? `<p class="note">Other versions you have: ${others.map(x=>`<button type="button" class="linkbtn" data-act="open:${esc(x.key)}">${esc(x.title)}</button> (${esc(shownPlats(x).join(", "))}${avg(x)!=null?`, ${avg(x)}`:""})`).join("; ")}.
@@ -763,7 +784,8 @@ async function goFranchise(fid, eid){
   const li = document.getElementById("fr-"+eid);
   if(li){ li.scrollIntoView({behavior:"smooth", block:"center"}); li.classList.remove("flash"); void li.offsetWidth; li.classList.add("flash"); }
 }
-function runAct(a, g){
+function runAct(a, g, el){
+  if(a==="hours"){ setHours(g, el); return; }
   if(a.startsWith("open:")){ const x = allGames().find(y=>y.key===a.slice(5)); if(x) openGame(x); return; }
   if(a.startsWith("fr:")){ const [,fid,eid] = a.split(":"); goFranchise(+fid, +eid); return; }
   if(a==="played") togglePlayed(g); if(a==="played-old") togglePlayed(g, true); if(a==="prefer") preferVersion(g); if(a==="playing") togglePlaying(g); if(a==="hide") toggleHidden(g); if(a==="noint") toggleNoint(g); if(a==="fix") openFix(g);
@@ -790,7 +812,7 @@ function openGame(g){
   sheet(`<h2>${esc(g.title)}</h2><div class="game sheet-game" data-key="${esc(g.key)}">${detail(g)}</div>
     <div class="btns"><button value="cancel" class="iconbtn">Close</button></div>`);
   $("sheet").onclick = e=>{ const b=e.target.closest("[data-act]"); if(!b) return;
-    const a=b.dataset.act; if(a!=="fix") closeSheet(); runAct(a, g); };
+    const a=b.dataset.act; if(a==="hours"){ runAct(a, g, b); closeSheet(); return; } if(a!=="fix") closeSheet(); runAct(a, g); };
 }
 function render(){
   if(state.view==="franchises"){ savePrefs(); renderFranchises(); return; }
@@ -1814,7 +1836,7 @@ function setup(){
     const li=e.target.closest(".game"); if(!li) return;
     const g = DATA.games.find(x=>x.key===li.dataset.key); if(!g) return;
     const actBtn=e.target.closest("[data-act]");
-    if(actBtn){ runAct(actBtn.dataset.act, g); return; }
+    if(actBtn){ runAct(actBtn.dataset.act, g, actBtn); return; }
     if(e.target.closest(".title-btn")){ state.open.has(g.key)?state.open.delete(g.key):state.open.add(g.key); render(); }
   };
 

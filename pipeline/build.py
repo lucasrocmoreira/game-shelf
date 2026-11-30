@@ -331,6 +331,8 @@ def merge(entries, match_info, igdb_games, overrides, ed):
         row["played_old"] = any(k in ed["played_old"] for k in keys)  # marked "played before": not a recent finish
         row["prefer"] = any(k in ed["prefer"] for k in keys)  # the version you chose to play
         row["noint"] = noint[0] if noint else None
+        hours = [ed["hours"][k] for k in keys if isinstance(ed["hours"].get(k), dict)]
+        row["manual_hours"] = hours[0] if hours else None  # hours you entered (DS, 3DS… report none)
         playing = [ed["playing"][k] for k in keys if k in ed["playing"]]
         row["playing"] = playing[0] if playing else None
         played = [ed["played"][k] for k in keys if k in ed["played"]]
@@ -688,7 +690,9 @@ def to_site_row(row, sc, hl=None):
         "orig_year": g.get("_orig_year") or _year(g),  # first release of the original, for ports and remasters
         "vr": sorted({VR_NAMES[p] for p in g.get("platforms") or [] if p in VR_NAMES}
                      | ({"Quest"} if "Quest" in row["platforms"] else set())),  # headsets it runs on
-        "playtime": row["playtime_hours"],
+        "playtime": max(row["playtime_hours"] or 0, (row.get("manual_hours") or {}).get("h") or 0) or row["playtime_hours"],
+        "playtime_src": row["playtime_hours"],
+        "manual_hours": row.get("manual_hours"),
         "last_played": row["last_played"],
         "cover": cover,
         "matched": bool(g),
