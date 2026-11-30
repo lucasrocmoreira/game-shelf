@@ -8,7 +8,9 @@ import re
 import time
 
 from . import titles
-from .util import days_since, log, now_iso
+import json
+
+from .util import CONFIG_DIR, days_since, load_json, log, now_iso, polite_get
 
 REFRESH_DAYS = 90       # times settle soon after release
 MISS_RETRY_DAYS = 30    # look again for games HowLongToBeat didn't have
@@ -76,6 +78,60 @@ def lookup(client, title, year=None):
     }
 
 
+def _page(game_id):
+    """Times straight from a game's page, for pinned games (config/hltb_pins.json): the page carries the
+    same data as the search, as JSON."""
+    r = polite_get(f"https://howlongtobeat.com/game/{game_id}", host_delay=2.0)
+    if r is None or r.status_code != 200:
+        log(f"  HowLongToBeat page {game_id}: HTTP {getattr(r, 'status_code', None)}")
+        return None
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.S)
+    try:
+        g = json.loads(m.group(1))["props"]["pageProps"]["game"]["data"]["game"][0]
+    except Exception as e:
+        log(f"  HowLongToBeat page {game_id}: couldn't read the game data ({type(e).__name__})")
+        return None
+    hrs = lambda v: _hours((v or 0) / 3600)
+    return {"main": hrs(g.get("comp_main")), "extra": hrs(g.get("comp_plus")), "complete": hrs(g.get("comp_100")),
+            "hltb_id": int(game_id), "hltb_name": g.get("game_name"), "pinned": True}
+
+
+def _pins(rows, cache):
+    """config/hltb_pins.json: HowLongToBeat game ids whose search doesn't find them. Each is matched to
+    the library game with the closest title ({"ids": [4674]}), or to a given key ({"pins": {key: id}})."""
+    cfg = load_json(CONFIG_DIR / "hltb_pins.json", {})
+    pins = {k: int(v) for k, v in (cfg.get("pins") or {}).items()}
+    pages = cache.setdefault("_pages", {})
+    for gid in [*(cfg.get("ids") or []), *pins.values()]:
+        p = pages.get(str(gid))
+        if not p or days_since(p.get("checked")) >= REFRESH_DAYS:
+            res = _page(gid)
+            if res:
+                pages[str(gid)] = {**res, "checked": now_iso()}
+    assigned = set(pins.values())
+    for gid in cfg.get("ids") or []:
+        p = pages.get(str(gid))
+        if not p or int(gid) in assigned:
+            continue
+        best, best_s = None, 0.0
+        for key, title, year in rows:
+            s = titles.similarity(titles.clean(title), p.get("hltb_name") or "")
+            if (cache.get(key) or {}).get("hltb_id") and not (cache.get(key) or {}).get("pinned"):
+                s -= 0.05  # prefer a game the search didn't find
+            if s > best_s:
+                best, best_s = key, s
+        if best and best_s >= 0.6:
+            pins[best] = int(gid)
+            log(f"  HowLongToBeat pin: {p.get('hltb_name')!r} ({gid}) -> {next(t for k, t, _ in rows if k == best)!r}")
+        else:
+            log(f"  HowLongToBeat pin: {p.get('hltb_name')!r} ({gid}) matches no game in the library")
+    for key, gid in pins.items():
+        p = pages.get(str(gid))
+        if p:
+            cache[key] = {k: v for k, v in p.items()}
+    return set(pins)
+
+
 def refresh(rows, cache, budget=200, delay=1.0):
     """rows: [(key, title, year)] for visible games. Updates cache in place; returns a status string."""
     try:
@@ -90,7 +146,12 @@ def refresh(rows, cache, budget=200, delay=1.0):
             return True
         return days_since(c.get("checked")) >= (REFRESH_DAYS if c.get("hltb_id") else MISS_RETRY_DAYS)
 
-    todo = [r for r in rows if due(r[0])]
+    try:
+        pinned = _pins(rows, cache)
+    except Exception as e:
+        log(f"  HowLongToBeat pins failed: {type(e).__name__}: {e}")
+        pinned = set()
+    todo = [r for r in rows if due(r[0]) and r[0] not in pinned]
     todo.sort(key=lambda r: r[0] in cache)  # never-checked games first
     log(f"HowLongToBeat: {len(todo)} games due, doing up to {budget} this run")
     done = errors = found = 0
