@@ -29,8 +29,12 @@ def _queries(title):
     q = titles.clean(title)
     full = titles.clean(title, strip_edition=False)  # "Grand Theft Auto III: The Definitive Edition"
     nover = re.sub(r"\s+", " ", re.sub(r"\bversion\b", "", plain(q), flags=re.I)).strip()  # "Pokemon White 2"
+    # Re-release words HowLongToBeat often leaves out of the name ("Resident Evil 6 Remastered" is listed
+    # as "Resident Evil 6"); its search needs every word to match.
+    bare = re.sub(r"\s+", " ", re.sub(r"\b(remastered|remaster|hd|classic|campaign|legacy edition|disney s|disneys)\b",
+                                      "", plain(q), flags=re.I)).strip()
     # Last: all caps. The search seems to miss stylized names ("GRIS", "SUPERHOT") for other casings.
-    return list(dict.fromkeys(x for x in (q, plain(q), full, nover, plain(q).upper()) if x))
+    return list(dict.fromkeys(x for x in (q, plain(q), full, nover, bare, plain(q).upper()) if x))
 
 
 def _score(query, r, year):
