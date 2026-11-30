@@ -3713,21 +3713,17 @@
      "earlier": null
     },
     {
-     "key": "igdb:145528",
-     "best": "igdb:145528",
+     "key": "igdb:9553",
+     "best": "igdb:9553",
      "why": [
-      "Top-rated game you haven't played here (score 90)",
-      "Retro pick (2004)",
-      "About 76.5h to beat",
+      "Top-rated game you haven't played here (score 86)",
+      "Retro pick (2010)",
+      "About 82.5h to beat",
       "A change of style: rpg",
-      "Dragon Quest: 0 of 28 main games played"
+      "Xeno: 0 of 8 main games played"
      ],
      "sent": false,
-     "earlier": {
-      "key": "igdb:16585",
-      "guide": "Dragon Quest",
-      "as": "Dragon Quest V"
-     }
+     "earlier": null
     },
     {
      "key": "igdb:3665",
@@ -3739,21 +3735,17 @@
       "A change of style: action-adventure"
      ],
      "sent": false,
-     "earlier": {
-      "key": "igdb:3663",
-      "guide": null,
-      "as": null
-     }
+     "earlier": null
     }
    ],
    "skip": [
     "igdb:5772",
-    "igdb:145528",
+    "igdb:9553",
     "igdb:3665"
    ],
    "avoid": [],
-   "algo": 2,
-   "date": "2026-11-18T16:26:22.848Z"
+   "algo": 3,
+   "date": "2026-11-30T05:38:46.946Z"
   },
   "wii": {
    "slots": [
