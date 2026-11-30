@@ -47,15 +47,18 @@ def _score(query, r, year):
 
 def lookup(client, title, year=None):
     """Best HowLongToBeat entry for a title, or None."""
-    best, best_s = None, 0.0
+    best, best_s, seen = None, 0.0, []
     for query in _queries(title):
-        for r in client.search(query) or []:
+        res = client.search(query) or []
+        seen.append(f"{query!r}: {len(res)} results" + (f" ({', '.join((r.game_name or '?') for r in res[:3])})" if res else ""))
+        for r in res:
             s = _score(query, r, year)
             if s > best_s:
                 best, best_s = r, s
         if best_s >= MIN_SIMILARITY:
             break
     if not best or best_s < MIN_SIMILARITY:
+        log(f"  HowLongToBeat miss: {title!r}; " + "; ".join(seen))
         return None
     return {
         "main": _hours(best.main_story),
