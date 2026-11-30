@@ -29,7 +29,8 @@ def _queries(title):
     q = titles.clean(title)
     full = titles.clean(title, strip_edition=False)  # "Grand Theft Auto III: The Definitive Edition"
     nover = re.sub(r"\s+", " ", re.sub(r"\bversion\b", "", plain(q), flags=re.I)).strip()  # "Pokemon White 2"
-    return list(dict.fromkeys(x for x in (q, plain(q), full, nover) if x))
+    # Last: all caps. The search seems to miss stylized names ("GRIS", "SUPERHOT") for other casings.
+    return list(dict.fromkeys(x for x in (q, plain(q), full, nover, plain(q).upper()) if x))
 
 
 def _score(query, r, year):
