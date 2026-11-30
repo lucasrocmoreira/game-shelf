@@ -691,7 +691,7 @@ function detail(g){
       ${others.length ? `<button type="button" data-act="prefer" class="${g._prefer?"on":""}" title="Suggest this version instead of the others you have">${g._prefer?"Preferred version ✓":"Prefer this version"}</button>` : ""}
       ${frPlaces(g).map(({f,e},_,all)=>`<button type="button" data-act="fr:${f.id}:${e.id}">${all.length>1?`In ${esc(f.name)}`:"See in Franchises"}</button>`).join("")}
     </div>
-    ${g._playing || g._hours ? `<div class="hours-row"><label>Hours played <input type="number" class="hours-in" min="0" step="0.5" inputmode="decimal" enterkeyhint="done" value="${g._hours ? g._hours.h : (g.playtime ?? "")}" placeholder="0"></label>
+    ${g._playing || g._hours ? `<div class="hours-row"><label>Hours played <input type="number" class="hours-in" min="0" step="any" inputmode="decimal" enterkeyhint="done" value="${g._hours ? g._hours.h : (g.playtime ?? "")}" placeholder="0"></label>
       <button type="button" data-act="hours">Update</button>${g._hours ? `<span class="na">updated ${esc(g._hours.at)}</span>` : `<span class="na">from the console's play log</span>`}</div>` : ""}
     ${note}
     ${why}
