@@ -21,25 +21,32 @@ def _hours(v):
 
 def _queries(title):
     """Search forms, best first: HowLongToBeat's search often finds nothing for punctuation it doesn't
-    expect ("Yakuza 0: Director's Cut"), so the plain-word form and a shorter form are tried too."""
+    expect ("Yakuza 0: Director's Cut"), so the plain-word form and shorter forms are tried too."""
+    def plain(x):
+        return re.sub(r"\s+", " ", re.sub(r"[^\w\s&+]", " ", re.sub(r"['’]", "", x))).strip()
     q = titles.clean(title)
-    plain = re.sub(r"\s+", " ", re.sub(r"[^\w\s&+]", " ", re.sub(r"['’]", "", q))).strip()
-    short = re.sub(r"\s+version$", "", plain, flags=re.I)  # "Pokemon SoulSilver Version"
-    return list(dict.fromkeys(x for x in (q, plain, short) if x))
+    full = titles.clean(title, strip_edition=False)  # "Grand Theft Auto III: The Definitive Edition"
+    nover = re.sub(r"\s+", " ", re.sub(r"\bversion\b", "", plain(q), flags=re.I)).strip()  # "Pokemon White 2"
+    return list(dict.fromkeys(x for x in (q, plain(q), full, nover) if x))
 
 
 def _score(query, r, year):
     names = [r.game_name or ""] + [a.strip() for a in (r.game_alias or "").split(",") if a.strip()]
+    names += [titles.clean(n) for n in names]  # "Might & Magic: Clash of Heroes - Definitive Edition"
     s = max(titles.similarity(query, n) for n in names)
-    # Paired releases HowLongToBeat lists as one game ("Pokémon HeartGold and SoulSilver"): every word of
-    # the title is in the entry's name.
     words = set(titles.key(re.sub(r"\bversion\b", "", query, flags=re.I)).split())
-    if len(words) >= 2 and any(words <= set(titles.key(n).split()) for n in names) and \
-            any(re.search(r"\band\b|/|&", n) for n in names):
-        s = max(s, 0.85)
+    paired = False
+    for n in names:
+        nw = set(titles.key(n).split())
+        if words and words == nw:
+            s = max(s, 0.9)  # same words in another order ("Super Mario Advance 2: Super Mario World")
+        # Paired releases HowLongToBeat lists as one game ("Pokémon HeartGold and SoulSilver"): every word
+        # of the title is in the entry's name. Their years differ by region, so no year penalty.
+        elif len(words) >= 2 and words <= nw and re.search(r"\band\b|/|&", n):
+            s, paired = max(s, 0.85), True
     ry = r.release_world if isinstance(r.release_world, int) else None
     if year and ry:
-        s += 0.05 if abs(ry - year) <= 1 else -0.15
+        s += 0.05 if abs(ry - year) <= 1 else (0 if paired else -0.15)
     if not (r.main_story or r.main_extra or r.completionist):
         s -= 0.1  # no times submitted yet
     return s
