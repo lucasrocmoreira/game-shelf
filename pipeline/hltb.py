@@ -4,6 +4,7 @@ HowLongToBeat has no official API. The howlongtobeatpy library reads the same se
 website uses and is kept up to date when the site changes. Every lookup is best-effort:
 if HowLongToBeat is unreachable or changes, the run carries on and IGDB fills the gaps.
 """
+import re
 import time
 
 from . import titles
@@ -18,21 +19,42 @@ def _hours(v):
     return round(float(v) * 2) / 2 if isinstance(v, (int, float)) and v > 0 else None
 
 
+def _queries(title):
+    """Search forms, best first: HowLongToBeat's search often finds nothing for punctuation it doesn't
+    expect ("Yakuza 0: Director's Cut"), so the plain-word form and a shorter form are tried too."""
+    q = titles.clean(title)
+    plain = re.sub(r"\s+", " ", re.sub(r"[^\w\s&+]", " ", re.sub(r"['’]", "", q))).strip()
+    short = re.sub(r"\s+version$", "", plain, flags=re.I)  # "Pokemon SoulSilver Version"
+    return list(dict.fromkeys(x for x in (q, plain, short) if x))
+
+
+def _score(query, r, year):
+    names = [r.game_name or ""] + [a.strip() for a in (r.game_alias or "").split(",") if a.strip()]
+    s = max(titles.similarity(query, n) for n in names)
+    # Paired releases HowLongToBeat lists as one game ("Pokémon HeartGold and SoulSilver"): every word of
+    # the title is in the entry's name.
+    words = set(titles.key(re.sub(r"\bversion\b", "", query, flags=re.I)).split())
+    if len(words) >= 2 and any(words <= set(titles.key(n).split()) for n in names) and \
+            any(re.search(r"\band\b|/|&", n) for n in names):
+        s = max(s, 0.85)
+    ry = r.release_world if isinstance(r.release_world, int) else None
+    if year and ry:
+        s += 0.05 if abs(ry - year) <= 1 else -0.15
+    if not (r.main_story or r.main_extra or r.completionist):
+        s -= 0.1  # no times submitted yet
+    return s
+
+
 def lookup(client, title, year=None):
     """Best HowLongToBeat entry for a title, or None."""
-    query = titles.clean(title)
-    results = client.search(query) or []
     best, best_s = None, 0.0
-    for r in results:
-        names = [r.game_name or ""] + [a.strip() for a in (r.game_alias or "").split(",") if a.strip()]
-        s = max(titles.similarity(query, n) for n in names)
-        ry = r.release_world if isinstance(r.release_world, int) else None
-        if year and ry:
-            s += 0.05 if abs(ry - year) <= 1 else -0.15
-        if not (r.main_story or r.main_extra or r.completionist):
-            s -= 0.1  # no times submitted yet
-        if s > best_s:
-            best, best_s = r, s
+    for query in _queries(title):
+        for r in client.search(query) or []:
+            s = _score(query, r, year)
+            if s > best_s:
+                best, best_s = r, s
+        if best_s >= MIN_SIMILARITY:
+            break
     if not best or best_s < MIN_SIMILARITY:
         return None
     return {
