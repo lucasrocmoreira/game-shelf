@@ -3421,7 +3421,7 @@
       "Top-rated game you haven't played here (score 95)",
       "2010s pick (2011)",
       "A breather: about 8.5h for the story, a change from Pokémon SoulSilver Version",
-      "A change of style: puzzle/narrative"
+      "A change from Super Mario Bros. 3 and The Legend of Zelda"
      ],
      "sent": false,
      "earlier": null
@@ -3433,7 +3433,20 @@
       "Top-rated game you haven't played here (score 88)",
       "Modern pick (2023)",
       "About 106h to beat",
-      "A change of style: strategy/sim"
+      "A change from Super Mario Bros. 3 and The Legend of Zelda"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:231",
+     "best": "igdb:231",
+     "why": [
+      "Top-rated game you haven't played here (score 93)",
+      "Wildcard: any era or length (1998)",
+      "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
+      "A change from Super Mario Bros. 3 and The Legend of Zelda",
+      "Half-Life: 3 of 5 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3442,11 +3455,12 @@
    "skip": [
     "igdb:158983",
     "igdb:72",
-    "igdb:147519"
+    "igdb:147519",
+    "igdb:231"
    ],
    "avoid": [],
-   "algo": 3,
-   "date": "2026-11-30T20:35:30.312Z"
+   "algo": 4,
+   "date": "2026-12-01T16:37:13.152Z"
   },
   "ps5": {
    "slots": [
