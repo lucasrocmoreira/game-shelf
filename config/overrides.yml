@@ -32,6 +32,8 @@ igdb_by_platform:
     "Planet Zoo": planet-zoo
   PS4:
     "Resident Evil 5": resident-evil-5-remastered
+  PS3:
+    "Ratchet & Clank": ratchet-clank  # the 2002 game (also in the Collection), not IGDB's separate 2012 PS3 listing
 
 # Force a specific Metacritic page. The slug is the last part of metacritic.com/game/<slug>/
 metacritic:
