@@ -850,10 +850,39 @@ function render(){
    never showing the same game twice, and moves away from the replaced game's franchise. */
 const SUGGEST = {skip:new Set(), slots:[null,null,null], avoid:[]};  // avoid: series of picks you replaced, newest last
 /* ---------- Play next v2 helpers ---------- */
-const PLAYNEXT_ALGO = 3;  // saved picks from an older version are dropped
+const PLAYNEXT_ALGO = 4;  // saved picks from an older version are dropped
 const BREATHER_MAX = 12, LONG_CTX = 30, VERY_LONG = 40;  // hours (HowLongToBeat)
 const mainHours = g => { const t = g.ttb; if(!t) return null; const h = t.main ?? t.extra ?? null; return h!=null && h <= 300 ? h : null; };
 const hoursOf = g => { const h = beat(g); return h!=null && h <= 300 ? h : null; };  // HLTB slips (e.g. 33,355h) count as unknown
+/* How alike two games are, from their IGDB genre, theme and camera labels. Each label is weighted by how
+   rare it is (Action and Adventure are on most games and count for little; Fighting or Visual Novel count
+   a lot), and games are compared by cosine distance. A pick is "too close" when it's nearer to a reference
+   game than 95% of all pairs of games in your library (TOO_CLOSE_PCT). */
+const TOO_CLOSE_PCT = 5, MIN_PICK_SCORE = 75;
+let GSPACE = null;
+function gspace(){
+  const games = allGames().filter(g=>g.matched);
+  if(GSPACE && GSPACE.n === games.length) return GSPACE;
+  const labs = g=>[...new Set(["genres","themes","perspectives"].flatMap(f=>(g[f]||[]).map(x=>f[0]+":"+x)))];
+  const df = new Map();
+  for(const g of games) for(const l of labs(g)) df.set(l, (df.get(l)||0)+1);
+  const N = games.length, vec = new Map();
+  for(const g of games){
+    const v = new Map(); let nn = 0;
+    for(const l of labs(g)){ const w = Math.log(N/df.get(l)); v.set(l, w); nn += w*w; }
+    if(nn > 0){ nn = Math.sqrt(nn); for(const [l,w] of v) v.set(l, w/nn); vec.set(g.key, v); }
+  }
+  const dist = (a,b)=>{ const x = vec.get(a.key), y = vec.get(b.key); if(!x || !y) return null;
+    let dot = 0; for(const [l,w] of x){ const u = y.get(l); if(u) dot += w*u; } return 1 - dot; };
+  // The threshold from the whole distribution: distances of 20,000 random pairs (seeded, so it's stable).
+  const ks = [...vec.keys()].map(k=>({key:k})), ds = [];
+  let seed = 12345; const rnd = ()=>(seed = (seed*1103515245 + 12345) % 2147483648) / 2147483648;
+  for(let i=0; i<20000 && ks.length>1; i++){ const a = ks[Math.floor(rnd()*ks.length)], b = ks[Math.floor(rnd()*ks.length)]; if(a!==b) ds.push(dist(a,b)); }
+  ds.sort((a,b)=>a-b);
+  GSPACE = {n: N, dist, close: ds.length ? ds[Math.floor(ds.length*TOO_CLOSE_PCT/100)] : 0};
+  return GSPACE;
+}
+const tooClose = (g, refs)=>{ const S = gspace(); return refs.find(r=>r!==g && (d=>d!=null && d < S.close)(S.dist(g, r))) || null; };
 /* Style family: one per game, from IGDB genres, perspectives and keywords (first rule that matches).
    IGDB genres alone can't tell styles apart: "Adventure" is on most good games. */
 function styleOf(g){
@@ -1113,14 +1142,14 @@ function suggestions(keep=[null,null,null]){
   // Series you're playing or just finished, on any console, are off the table (not back to back).
   const ctxSeries = new Set(ctx.all.flatMap(g=>[seriesKey(g), ...(g.series||[])]).filter(Boolean));
   // Style: the game playing on this console and your latest finish set the style to move away from.
-  const ctxStyles = new Set([...ctx.playing.filter(g=>inTab.has(g.key)), ...ctx.recent.slice(0,1)].map(styleOf).filter(Boolean));
+  // Reference games to move away from: the game playing on this console and your latest finish.
+  const refs = [...ctx.playing.filter(g=>inTab.has(g.key)), ...ctx.recent.slice(0,1)];
   // Length: in a long game anywhere (30h+), one pick is a breather; never two very long picks.
   const longCtx = ctx.all.filter(g=>(hoursOf(g)||0) >= LONG_CTX && (g._playing || g===ctx.recent[0]));
   const shortOnly = ctx.playing.length && ctx.playing.every(g=>{ const h = hoursOf(g); return h!=null && h <= BREATHER_MAX; });
-  const longStyles = new Set(longCtx.map(styleOf).filter(Boolean));
   const isBreather = g=>{ const m = mainHours(g), t = g.ttb||{}; if(m==null || m > BREATHER_MAX || (avg(g)??0) < 80) return false;
     if(t.complete && t.main && t.complete/t.main >= 8) return false;  // open-ended (sims, roguelikes): not a quick one
-    return !longStyles.has(styleOf(g)); };
+    return !tooClose(g, longCtx); };
   const ERAS = [{k:"retro", label:"Retro", ok:y=>y<=2010}, {k:"old", label:"2010s", ok:y=>y>=2011 && y<=2020}, {k:"modern", label:"Modern", ok:y=>y>=2021}];
   const yearOf = g=>g.orig_year||g.year;  // a 2015 port of a 1997 game counts as 1997
   const eraOf = g=>{ const y = yearOf(g); return y ? (ERAS.find(e=>e.ok(y))||{}).k : null; };
@@ -1146,10 +1175,11 @@ function suggestions(keep=[null,null,null]){
   const everywhere = allGames().filter(x=>!x._hidden && !x._played && !x._playing && !x._noint && x.matched
     && !(state.view==="steam" && emuOnlySteam(x)) && !famDone(x));
   const ban = x=>Array.isArray(x) ? (Date.now() - Date.parse(x[1])) < 60*864e5 : true;
-  const slots = keep.slice(), avoid = new Set(SUGGEST.avoid.filter(ban).map(x=>Array.isArray(x) ? x[0] : x)), usedSeries = new Set(), usedStyles = new Set();
+  const slots = keep.slice(), avoid = new Set(SUGGEST.avoid.filter(ban).map(x=>Array.isArray(x) ? x[0] : x)), usedSeries = new Set();
   const taken = g=>slots.some(p=>p && (famIndex().root(p.game.key)===famIndex().root(g.key) || (p.best && p.best.key===g.key)));
   const register = p=>{ for(const x of [...seriesOf(p.game), ...seriesOf(p.best||p.game), seriesKey(p.game), seriesKey(p.best||p.game)]) if(x) usedSeries.add(x);
-                        if(styleOf(p.game)) usedStyles.add(styleOf(p.game)); };
+                      };
+  const others = ()=>slots.filter(Boolean).map(p=>p.game);
   slots.forEach(p=>{ if(p) register(p); });
   // An earlier game in the series that you haven't played: on this console it becomes the pick.
   const resolve = c=>{
@@ -1164,11 +1194,10 @@ function suggestions(keep=[null,null,null]){
   const veryLongTaken = ()=>slots.some(p=>p && (hoursOf(p.game)||0) >= VERY_LONG);
   const needBreather = ()=>longCtx.length && !slots.some(p=>p && isBreather(p.game));
   const shortTaken = ()=>slots.filter(p=>p && (mainHours(p.game)??99) <= BREATHER_MAX).length;
-  const find = ({era, strict, style, breather, floor})=>{
+  const find = ({era, strict, style, breather})=>{
     for(const c of pool){
       const best = c.g;
       if(SUGGEST.skip.has(best.key) || taken(best) || blocked(best)) continue;
-      if(floor!=null && (scoreOf(best)??0) < floor) continue;
       if(strict && [...seriesOf(best), seriesKey(best)].some(n=>n && (usedSeries.has(n) || avoid.has(n)))) continue;
       const r = resolve(c), g = r.game;
       if(!r.here && r.prev) continue;  // the series needs a game first that's on another console: that one is the suggestion there
@@ -1179,8 +1208,9 @@ function suggestions(keep=[null,null,null]){
       if(h!=null && h >= VERY_LONG && veryLongTaken()) continue;
       if(breather && !isBreather(g)) continue;
       if(!breather && shortOnly && shortTaken() >= 1 && (mainHours(g)??99) <= BREATHER_MAX) continue;  // after short games, not only short ones
-      if(style && styleOf(g) && ctxStyles.has(styleOf(g))) continue;
-      if(style==="both" && styleOf(g) && usedStyles.has(styleOf(g))) continue;
+      if(((g===best ? scoreOf(g) : scoreOf(best)) ?? 0) < MIN_PICK_SCORE) continue;  // an earlier game counts by the game it leads to
+      if(style && tooClose(g, refs)) continue;  // too much like what you're playing or just finished
+      if(style==="both" && tooClose(g, others())) continue;  // too much like another pick
       return r;
     }
     return null;
@@ -1190,16 +1220,14 @@ function suggestions(keep=[null,null,null]){
     if(slots[n]) continue;
     const breather = !!needBreather();
     let c = null;
-    // Best candidate overall sets the floor: an era pick may trail it by at most 6 points.
     const sc = r=>scoreOf(r.game)??0;
     const top = find({strict:true, style:"ctx", breather}) || find({strict:false, style:false, breather});
-    const floor = top ? sc(top) - 6 : null;
-    // A different style from the other picks, unless that costs 5+ points.
+    // Unlike the other picks too, unless that costs 5+ points.
     const pickOf = opts=>{ opts = opts.filter(Boolean).sort((a,b)=>sc(b)-sc(a)); return opts[0] || null; };
     for(const [strict, style] of [[true, "ctx"], [true, false], [false, false]]){
       const open = ERAS.filter(e=>!eraTaken.has(e.k));
-      const A = pickOf(open.map(e=>find({era:e.k, strict, style: style ? "both" : false, breather, floor})));
-      const B = style ? pickOf(open.map(e=>find({era:e.k, strict, style, breather, floor}))) : null;
+      const A = pickOf(open.map(e=>find({era:e.k, strict, style: style ? "both" : false, breather})));
+      const B = style ? pickOf(open.map(e=>find({era:e.k, strict, style, breather}))) : null;
       c = A && B ? (sc(B) - sc(A) >= 5 ? B : A) : (A || B);
       if(c) break;
     }
@@ -1217,8 +1245,7 @@ function suggestions(keep=[null,null,null]){
     const h = hoursOf(game), m = mainHours(game);
     if(longCtx.length && isBreather(game)) why.push(`A breather: about ${hrs(m)} for the story, a change from ${longCtx[0].title}`);
     else if(h) why.push(`About ${hrs(h)} to beat`);
-    const st = styleOf(game);
-    if(st && ctxStyles.size && !ctxStyles.has(st)) why.push(`A change of style: ${st}`);
+    if(refs.length && !tooClose(game, refs)) why.push(`A change from ${refs.map(r=>r.title).join(" and ")}`);
     if(game._catalog && inTab.has(game.key)) why.push("Included with PS Plus");
     // Where you are in the series (big series only)
     const prog = f ? frProgress(f, game) : null;
