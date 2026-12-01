@@ -3808,6 +3808,55 @@
    "avoid": [],
    "algo": 5,
    "date": "2026-12-01T20:21:00.080Z"
+  },
+  "ps3": {
+   "slots": [
+    {
+     "key": "igdb:551",
+     "best": "igdb:551",
+     "why": [
+      "Top-rated game you haven't played here (score 92)",
+      "Modern pick (2007)",
+      "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
+      "God of War: 3 of 6 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:1058",
+     "best": "igdb:1058",
+     "why": [
+      "Top-rated game you haven't played here (score 90)",
+      "2008: the other eras had nothing close in score",
+      "A breather: about 9h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
+      "LittleBigPlanet: 0 of 5 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:891",
+     "best": "igdb:891",
+     "why": [
+      "Top-rated game you haven't played here (score 89)",
+      "Wildcard: any era or length (2007)",
+      "A change from The Legend of Zelda"
+     ],
+     "sent": false,
+     "earlier": null
+    }
+   ],
+   "skip": [
+    "igdb:551",
+    "igdb:1058",
+    "igdb:891"
+   ],
+   "avoid": [],
+   "algo": 5,
+   "date": "2026-12-01T20:30:15.974Z"
   }
  },
  "noint": {
