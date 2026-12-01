@@ -1413,9 +1413,11 @@ function frGamesBuild(f){
      Dragon Quest (1986) isn't in your library but its HD-2D remake is, so that's the step before Dragon
      Quest V, not something after it. Among the copies you have, the best version is the one to play. */
   const have = e=>(e.status==="owned"||e.status==="sub") && !e.noint;
+  const worseRemake = (x, e)=>x.score!=null && e.score!=null && x.score < e.score - 5;
   const stepOf = e=>{
     if(e.original || e.coveredBy || e.status==="played" || e.status==="playing") return null;
-    const fam = [e, ...e.remakes].filter(x=>have(x) && !x.skip);
+    // A remake stands in for the original only if it scores better or close (within 5 points).
+    const fam = [e, ...e.remakes].filter(x=>have(x) && !x.skip && (x===e || !worseRemake(x, e)));
     if(fam.some(x=>x.status==="played"||x.status==="playing") || e.remakes.some(x=>x.status==="played"||x.status==="playing")) return null;
     if(!fam.length) return null;
     const g = bestVersion(fam.map(x=>x.row).filter(Boolean));
@@ -1569,14 +1571,15 @@ function renderGuide(f){
   const at = next ? (next._for || next) : null, ix = at ? scope.indexOf(at) : -1;
   const earlier = ix>0 ? scope.slice(0, ix) : [];
   const owns = e=>[e, ...(e.remakes||[])].some(x=>x.status!=="missing");
-  const before = earlier.filter(e=>!e.original && e.status==="missing" && !e.coveredBy && !owns(e));
+  const lower = e=>(e.remakes||[]).filter(x=>x.status!=="missing" && x.score!=null && e.score!=null && x.score < e.score - 5);
+  const before = earlier.filter(e=>!e.original && e.status==="missing" && !e.coveredBy && (!owns(e) || lower(e).length));
   const covered = earlier.filter(e=>e.coveredBy);
   let why = "";
   if(next){
     const bits = [];
     if(next._for) bits.push(`The original ${esc(next._for.title)} (${next._for.year}) isn't in your library; this is the version of it you have.`);
     if(covered.length) bits.push(`You covered ${covered.map(e=>esc(e.title)).join(", ")} through ${covered.length>1?"their remakes":"its remake"}.`);
-    if(before.length) bits.push(`${before.map(e=>esc(e.title)).join(" and ")} ${before.length>1?"come":"comes"} before it but ${before.length>1?"aren't":"isn't"} in your library.`);
+    if(before.length) bits.push(`${before.map(e=>esc(e.title)+(lower(e).length?` (you have only ${lower(e).map(x=>`the ${x.year} remake, scored ${x.score}`).join(" and ")})`:"")).join(" and ")} ${before.length>1?"come":"comes"} before it but ${before.length>1?"aren't":"isn't"} in your library.`);
     const skipped = earlier.filter(e=>e.skip && !e.original && e.status!=="played" && e.status!=="missing");
     if(skipped.length) bits.push(`Skipping ${skipped.map(e=>`${esc(e.title)} (scored ${e.score})`).join(" and ")}: not worth it.`);
     why = bits.join(" ");
