@@ -3769,27 +3769,26 @@
   "3ds": {
    "slots": [
     {
-     "key": "igdb:5772",
-     "best": "igdb:15167",
+     "key": "igdb:7444",
+     "best": "igdb:7444",
      "why": [
-      "Comes before SteamWorld Heist (score 84): play this one first",
-      "Scores 80 itself",
-      "2010s pick (2013)",
-      "A breather: about 5h for the story, a change from Pokémon SoulSilver Version",
-      "A change of style: puzzle/narrative"
+      "Top-rated game you haven't played here (score 88)",
+      "2010s pick (2014)",
+      "A breather: about 6.5h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda"
      ],
      "sent": false,
      "earlier": null
     },
     {
-     "key": "igdb:9553",
-     "best": "igdb:9553",
+     "key": "igdb:19131",
+     "best": "igdb:19131",
      "why": [
-      "Top-rated game you haven't played here (score 86)",
-      "Retro pick (2010)",
-      "About 82.5h to beat",
-      "A change of style: rpg",
-      "Xeno: 0 of 8 main games played"
+      "Top-rated game you haven't played here (score 85)",
+      "Retro pick (2009)",
+      "About 57h to beat",
+      "A change from The Legend of Zelda",
+      "Shin Megami Tensei: 0 of 13 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3801,20 +3800,34 @@
       "Top-rated game you haven't played here (score 86)",
       "2012: the other eras had nothing close in score",
       "About 27h to beat",
-      "A change of style: action-adventure"
+      "A change from The Legend of Zelda"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:2687",
+     "best": "igdb:2687",
+     "why": [
+      "Top-rated game you haven't played here (score 89)",
+      "Wildcard: any era or length (2012)",
+      "About 190h to beat",
+      "A change from The Legend of Zelda",
+      "Animal Crossing: 0 of 5 main games played"
      ],
      "sent": false,
      "earlier": null
     }
    ],
    "skip": [
-    "igdb:5772",
-    "igdb:9553",
-    "igdb:3665"
+    "igdb:7444",
+    "igdb:19131",
+    "igdb:3665",
+    "igdb:2687"
    ],
    "avoid": [],
-   "algo": 3,
-   "date": "2026-11-30T20:35:20.728Z"
+   "algo": 4,
+   "date": "2026-12-01T16:36:55.514Z"
   },
   "wii": {
    "slots": [
