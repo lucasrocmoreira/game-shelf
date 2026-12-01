@@ -3583,26 +3583,12 @@
   "vita": {
    "slots": [
     {
-     "key": "igdb:1289",
-     "best": "igdb:1773",
+     "key": "igdb:1384",
+     "best": "igdb:1384",
      "why": [
-      "Comes before Ratchet & Clank: Up Your Arsenal (score 89) in the Ratchet & Clank series: play this one first",
-      "Scores 86 itself",
-      "Retro pick (2002)",
-      "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
-      "A change from The Legend of Zelda",
-      "Ratchet & Clank: 0 of 9 main games played"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
-     "key": "igdb:15709",
-     "best": "igdb:15709",
-     "why": [
-      "Top-rated game you haven't played here (score 88)",
-      "2010s pick (2016)",
-      "About 36h to beat",
+      "Top-rated game you haven't played here (score 86)",
+      "Modern pick (2012)",
+      "A breather: about 5h for the story, a change from Pokémon SoulSilver Version",
       "A change from The Legend of Zelda"
      ],
      "sent": false,
@@ -3623,28 +3609,26 @@
      "earlier": null
     },
     {
-     "key": "igdb:21911",
-     "best": "igdb:21911",
+     "key": "igdb:15709",
+     "best": "igdb:15709",
      "why": [
       "Top-rated game you haven't played here (score 88)",
-      "Wildcard: any era or length (2009)",
-      "A breather: about 9h for the story, a change from Pokémon SoulSilver Version",
-      "A change from The Legend of Zelda",
-      "LittleBigPlanet: 0 of 5 main games played"
+      "Wildcard: any era or length (2016)",
+      "About 36h to beat",
+      "A change from The Legend of Zelda"
      ],
      "sent": false,
      "earlier": null
     }
    ],
    "skip": [
-    "igdb:1289",
-    "igdb:15709",
+    "igdb:1384",
     "igdb:21842",
-    "igdb:21911"
+    "igdb:15709"
    ],
    "avoid": [],
-   "algo": 4,
-   "date": "2026-12-01T16:56:59.276Z"
+   "algo": 5,
+   "date": "2026-12-01T20:10:49.612Z"
   },
   "switch2": {
    "slots": [
