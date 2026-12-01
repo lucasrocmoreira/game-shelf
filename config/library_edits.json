@@ -3468,7 +3468,7 @@
      "best": "igdb:26226",
      "why": [
       "Top-rated game you haven't played here (score 92)",
-      "2010s pick (2018)",
+      "2006–2019 pick (2018)",
       "A breather: about 8.5h for the story, a change from Pokémon SoulSilver Version",
       "A change from Yakuza 0: Director's Cut and The Legend of Zelda"
      ],
@@ -3494,23 +3494,10 @@
      "why": [
       "Comes before Red Dead Redemption 2 (score 96) in the Red Dead series: play this one first",
       "Scores 84 itself",
-      "Retro pick (2010)",
+      "Wildcard: any era or length (2010)",
       "About 26h to beat",
       "A change from Yakuza 0: Director's Cut and The Legend of Zelda",
       "Red Dead: 0 of 3 main games played"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
-     "key": "igdb:74",
-     "best": "igdb:74",
-     "why": [
-      "Top-rated game you haven't played here (score 95)",
-      "Wildcard: any era or length (2010)",
-      "About 35.5h to beat",
-      "A change from Yakuza 0: Director's Cut and The Legend of Zelda",
-      "Mass Effect: 1 of 4 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3519,12 +3506,11 @@
    "skip": [
     "igdb:26226",
     "igdb:132181",
-    "igdb:260735",
-    "igdb:74"
+    "igdb:260735"
    ],
    "avoid": [],
-   "algo": 4,
-   "date": "2026-12-01T16:56:46.925Z"
+   "algo": 5,
+   "date": "2026-12-01T19:50:49.074Z"
   },
   "ps3": {
    "slots": [
