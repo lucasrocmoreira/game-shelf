@@ -264,6 +264,7 @@ dialog::backdrop{background:rgba(10,12,20,.45)}
     <button type="button" role="tab" data-view="3ds" aria-selected="false">3DS</button>
     <button type="button" role="tab" data-view="steam" aria-selected="false">Steam Machine</button>
     <button type="button" role="tab" data-view="vr" aria-selected="false">VR</button>
+    <button type="button" role="tab" data-view="retro" aria-selected="false">Retro</button>
   </nav>
   <section class="now" id="now" aria-label="Playing now"></section>
   <header class="hero" id="hero" aria-live="polite"></header>
@@ -853,9 +854,12 @@ function render(){
       for each pick (a preference, dropped when an era has nothing else).
    The picks come from different franchises. "Replace" swaps one pick (or all three) for the next best,
    never showing the same game twice, and moves away from the replaced game's franchise. */
+const RETRO_LAST = 2010;  // first released in or before this year: the Retro tab's, not a console tab's
+const isRetro = g=>{ const y = g.orig_year || g.year; return !!y && y <= RETRO_LAST; };
+const nSlots = (v=state.view)=>v==="retro" ? 4 : 3;  // era picks + the wildcard
 const SUGGEST = {skip:new Set(), slots:[null,null,null,null], avoid:[]};  // avoid: series of picks you replaced, newest last
 /* ---------- Play next v2 helpers ---------- */
-const PLAYNEXT_ALGO = 4;  // saved picks from an older version are dropped
+const PLAYNEXT_ALGO = 5;  // saved picks from an older version are dropped
 const BREATHER_MAX = 12, LONG_CTX = 30, VERY_LONG = 40;  // hours (HowLongToBeat)
 const mainHours = g => { const t = g.ttb; if(!t) return null; const h = t.main ?? t.extra ?? null; return h!=null && h <= 300 ? h : null; };
 const hoursOf = g => { const h = beat(g); return h!=null && h <= 300 ? h : null; };  // HLTB slips (e.g. 33,355h) count as unknown
@@ -1211,8 +1215,11 @@ function whereIs(g){
   if(emuOnlySteam(g)) return `EmuDeck (${orig})`;
   return g._catalog ? `in the PS Plus catalog (${shownPlats(g).join(", ")})` : `you have it on ${p.join(", ")}`;
 }
-function suggestions(keep=[null,null,null,null]){
-  const games = DATA.games.filter(g=>!g._hidden), inTab = new Set(DATA.games.map(g=>g.key));
+function suggestions(keep=Array(nSlots()).fill(null)){
+  const retroTab = state.view==="retro", N = nSlots();
+  // Retro games are suggested in the Retro tab only; a console tab treats them as elsewhere.
+  const games = DATA.games.filter(g=>!g._hidden && (retroTab || !isRetro(g))), inTab = new Set(games.map(g=>g.key));
+  const tabOk = g=>retroTab || [state.view, null].includes(homeTab(g));
   const ctx = playContext();
   // Series you're playing or just finished, on any console, are off the table (not back to back).
   const ctxSeries = new Set(ctx.all.flatMap(g=>[seriesKey(g), ...(g.series||[])]).filter(Boolean));
@@ -1225,7 +1232,9 @@ function suggestions(keep=[null,null,null,null]){
   const isBreather = g=>{ const m = mainHours(g), t = g.ttb||{}; if(m==null || m > BREATHER_MAX || (avg(g)??0) < 80) return false;
     if(t.complete && t.main && t.complete/t.main >= 8) return false;  // open-ended (sims, roguelikes): not a quick one
     return !tooClose(g, longCtx); };
-  const ERAS = [{k:"retro", label:"Retro", ok:y=>y<=2010}, {k:"old", label:"2010s", ok:y=>y>=2011 && y<=2020}, {k:"modern", label:"Modern", ok:y=>y>=2021}];
+  const ERAS = retroTab
+    ? [{k:"8-16", label:"Up to 1995", ok:y=>y<=1995}, {k:"32-64", label:"1996–2001", ok:y=>y>=1996 && y<=2001}, {k:"2000s", label:"2002–2010", ok:y=>y>=2002 && y<=RETRO_LAST}]
+    : [{k:"old", label:"2010s", ok:y=>y>=2011 && y<=2020}, {k:"modern", label:"Modern", ok:y=>y>=2021}];
   const yearOf = g=>g.orig_year||g.year;  // a 2015 port of a 1997 game counts as 1997
   const eraOf = g=>{ const y = yearOf(g); return y ? (ERAS.find(e=>e.ok(y))||{}).k : null; };
   // One candidate per game: the copy on this console (the best one if there are several).
@@ -1244,7 +1253,7 @@ function suggestions(keep=[null,null,null,null]){
     if(!here.includes(best)) continue;  // a better version is on another console (or PS Plus): it's suggested there
     const pick = here.includes(best) ? best : (bestVersion(here) || g);
     const home = homeTab(pick);
-    if(home && home !== state.view && !pick._prefer) continue;  // one copy on several consoles: suggested on the best one
+    if(!retroTab && home && home !== state.view && !pick._prefer) continue;  // one copy on several consoles: suggested on the best one
     pool.push({g: pick, better: best!==pick && !inTab.has(best.key) ? best : null});
   }
   const everywhere = allGames().filter(x=>!x._hidden && !x._played && !x._playing && !x._noint && x.matched
@@ -1262,7 +1271,7 @@ function suggestions(keep=[null,null,null,null]){
     const gp = guidePrev(best, everywhere.filter(x=>!SUGGEST.skip.has(x.key) && !taken(x)));
     const prev = gp && gp.game ? gp : (gp ? null : earliestUnplayed(best, everywhere));
     const info = gp ? {missing: gp.missing||[], f: gp.f, me: gp.me} : {missing: []};
-    if(prev && inTab.has(prev.game.key) && [state.view, null].includes(homeTab(prev.game))) return {game: prev.game, best, prev, here:true, better:null, ...info};
+    if(prev && inTab.has(prev.game.key) && tabOk(prev.game)) return {game: prev.game, best, prev, here:true, better:null, ...info};
     return {game: best, best, prev, here:false, better: c.better, ...info};
   };
   const blocked = g=>[seriesKey(g), ...(g.series||[])].some(x=>x && ctxSeries.has(x));
@@ -1292,10 +1301,11 @@ function suggestions(keep=[null,null,null,null]){
     }
     return null;
   };
-  const eraTaken = new Set(slots.slice(0,3).filter(Boolean).map(p=>eraOf(p.game)));
-  for(let n=0; n<4; n++){
+  while(slots.length < N) slots.push(null);
+  const eraTaken = new Set(slots.slice(0, N-1).filter(Boolean).map(p=>eraOf(p.game)));
+  for(let n=0; n<N; n++){
     if(slots[n]) continue;
-    const wild = n===3;  // the fourth pick: any era, any length, just not like the rest
+    const wild = n===N-1;  // the last pick: any era, any length, just not like the rest
     const breather = !wild && !!needBreather();
     let c = null;
     const sc = r=>scoreOf(r.game)??0;
@@ -1317,10 +1327,11 @@ function suggestions(keep=[null,null,null,null]){
     if(!c && breather) continue;
     if(!c) continue;
     const {game, best, prev, here, better, missing, f, me} = c, why = [];
+    if(retroTab){ const w = whereIs(game); why.push(`Play it on ${w.replace(/^you have it on /, "")}`); }
     if(here){
       why.push(`Comes before ${best.title} (score ${avg(best)})${prev.guide?` in the ${prev.guide.replace(/^The /,"")} series`:""}: play this one first`);
       if(avg(game)!=null) why.push(`Scores ${avg(game)} itself`);
-    } else why.push(`Top-rated game you haven't played here (score ${avg(game)})`);
+    } else why.push(`Top-rated game you haven't played ${retroTab ? "from your classics" : "here"} (score ${avg(game)})`);
     const era = wild ? null : ERAS.find(e=>e.k===eraOf(game));
     if(wild) why.push(`Wildcard: any era or length (${yearOf(game)||"?"})`);
     if(era) why.push(eraTaken.has(era.k) ? `${yearOf(game)}: the other eras had nothing close in score` : `${era.label} pick (${yearOf(game)})`);
@@ -1353,7 +1364,7 @@ function checkPicks(slots){
   }
   const fams = picks.map(p=>famIndex().root(p.game.key));
   if(new Set(fams).size !== fams.length) out.push(`${v}: two versions of one game`);
-  if(slots.slice(0,3).filter(p=>p && (hoursOf(p.game)||0) >= VERY_LONG).length > 1) out.push(`${v}: two very long picks`);  // the wildcard has no length rule
+  if(slots.slice(0, -1).filter(p=>p && (hoursOf(p.game)||0) >= VERY_LONG).length > 1) out.push(`${v}: two very long picks`);  // the wildcard has no length rule
   return out;
 }
 
@@ -1377,7 +1388,7 @@ function openSuggest(mode){
     const valid = g=>g && !g._noint && !g._played && !g._playing && !g._hidden && !famDone(g) && !(state.view==="steam" && emuOnlySteam(g));
     SUGGEST.skip = new Set(saved ? saved.skip||[] : []);
     SUGGEST.avoid = saved ? (saved.avoid||[]).slice() : [];
-    SUGGEST.slots = [0,1,2,3].map(i=>{ const x = saved && (saved.slots||[])[i]; const g = x && byKey.get(x.key);
+    SUGGEST.slots = Array.from({length:nSlots()}, (_,i)=>i).map(i=>{ const x = saved && (saved.slots||[])[i]; const g = x && byKey.get(x.key);
       if(!valid(g)) return null;
       const inTab = DATA.games.some(y=>y.key===g.key) || x.sent;
       if(!inTab) return null;  // an older save that suggested an earlier game from another console: pick again
@@ -1397,7 +1408,7 @@ function openSuggest(mode){
     const names = gone.flatMap(p=>[...seriesOf(p.game), ...seriesOf(p.best||p.game)]);
     const d = today();  // a replaced series stays away for 60 days, not forever
     SUGGEST.avoid = [...SUGGEST.avoid.filter(x=>!names.includes(Array.isArray(x) ? x[0] : x)), ...[...new Set(names)].map(n=>[n, d])].slice(-60);
-    SUGGEST.slots = mode==="all" ? [null,null,null,null] : SUGGEST.slots.map((p,i)=>i===mode ? null : p);
+    SUGGEST.slots = mode==="all" ? Array(nSlots()).fill(null) : SUGGEST.slots.map((p,i)=>i===mode ? null : p);
   }
   const {slots, picks, ctx, longCtx} = suggestions(SUGGEST.slots);
   const gold = goldPick(picks, ctx.playing, longCtx);
@@ -1407,8 +1418,8 @@ function openSuggest(mode){
   const names = list=>list.map(g=>esc(g.title)).slice(0,3).join(", ");
   const basis = (ctx.playing.length ? `You're playing ${names(ctx.playing)}` : "Nothing is pinned to Playing now")
     + (ctx.recent.length ? `${ctx.playing.length ? " and" : ", and you"} just finished ${names(ctx.recent)}` : "")
-    + `, so those series sit this one out${longCtx.length ? `, and one pick is a breather from ${esc(longCtx[0].title)}` : ""}. One retro, one 2010s and one modern game where the scores allow, plus a wildcard from any era, of any length.`;
-  sheet(`<h2>Play next on ${esc(CONSOLES[state.view].label)}</h2>
+    + `, so those series sit this one out${longCtx.length ? `, and one pick is a breather from ${esc(longCtx[0].title)}` : ""}. ${state.view==="retro" ? "One game up to 1995, one from 1996–2001 and one from 2002–2010 where the scores allow, plus a wildcard of any length, on whichever console you have them." : "One 2010s and one modern game where the scores allow, plus a wildcard of any length. Games from 2010 and earlier are in the Retro tab."}`;
+  sheet(`<h2>${state.view==="retro" ? "Play next: retro" : `Play next on ${esc(CONSOLES[state.view].label)}`}</h2>
     <p>${basis}</p>
     ${picks.length ? `<div class="picks">${slots.map((p,i)=>{ if(!p) return ""; const {game:g,why}=p, a=avg(g); return `<div class="pick${p===gold?" gold":""}" role="button" tabindex="0" data-key="${esc(g.key)}">
       ${g.cover?`<img src="${esc(g.cover)}" alt="" onerror="this.removeAttribute('src')">`:`<img alt="">`}
@@ -2087,6 +2098,7 @@ const CONSOLES = {
   ds:      {label:"DS", plats:["DS"], note:"Your Nintendo DS games."},
   "3ds":   {label:"3DS", plats:["3DS"], note:"Your Nintendo 3DS games."},
   steam:   {label:"Steam Machine", plats:["Steam"], note:"Your Steam games, plus the classics you emulate with EmuDeck."},
+  retro:   {label:"Retro", retro:true, note:"Games first released in 2010 or earlier, on whichever console you have them. They're suggested here, not in the console tabs."},
   vr:      {label:"VR", vr:true, note:"Games you can play in VR: PS VR and PS VR2 on your PlayStation (PS Plus included), PC VR through Steam, and Quest."},
 };
 async function loadView(v){
@@ -2102,6 +2114,14 @@ async function loadView(v){
         seen.add(g.key);
         const p = Object.create(g); p.platforms = hs; if(catalog) p._catalog = true;
         games.push(p);
+      }
+      VIEWS[v] = {data:{generated:lib.generated, status:{}, games}};
+    }
+    if(!VIEWS[v] && CONSOLES[v].retro){  // every console's classics in one place (PS Plus catalog included)
+      const lib = await loadView("library"), cat = await loadView("psplus"), seen = new Set(), games = [];
+      for(const [list, catalog] of [[lib.games,false],[cat.games,true]]) for(const g of list){
+        if(seen.has(g.key) || !isRetro(g)) continue;
+        seen.add(g.key); if(catalog) g._catalog = true; games.push(g);
       }
       VIEWS[v] = {data:{generated:lib.generated, status:{}, games}};
     }
