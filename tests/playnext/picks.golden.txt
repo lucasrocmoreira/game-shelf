@@ -1,4 +1,4 @@
-=== ps5  (first round 242 ms)
+=== ps5  (first round 245 ms)
 context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Director's Cut | recent The Legend of Zelda, Fire Emblem: Fuuin no Tsurugi
 -- first round
   Celeste [92] 2018 14.5h 2D action {Celeste}
@@ -77,7 +77,7 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
   Citizen Sleeper [85] 2022 10.5h rpg {Citizen Sleeper}
   Dark Cloud [81] 2000 39.5h rpg {Dark Cloud}
 
-=== ps3  (first round 253 ms)
+=== ps3  (first round 225 ms)
 context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Director's Cut | recent The Legend of Zelda, Fire Emblem: Fuuin no Tsurugi
 -- first round
   God of War II [92] 2007 13h action-adventure {God of War}
@@ -86,12 +86,11 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
       · A breather: about 12h for the story, a change from Pokémon SoulSilver Version
       · A change from The Legend of Zelda
       · God of War: 3 of 6 main games played
-  Dishonored: Definitive Edition [90] 2012 18.5h shooter {Dishonored}
-      · Top-rated game you haven't played here (score 90)
-      · 2010s pick (2012)
-      · A breather: about 12h for the story, a change from Pokémon SoulSilver Version
+  Puppeteer [82] 2013 11.5h 2D action
+      · Top-rated game you haven't played here (score 82)
+      · 2010s pick (2013)
+      · A breather: about 10h for the story, a change from Pokémon SoulSilver Version
       · A change from The Legend of Zelda
-      · Included with PS Plus
   Metal Gear Solid 2: Sons of Liberty [95] 2001 15.5h action-adventure {Metal Gear, Metal Gear Solid}
       · Top-rated game you haven't played here (score 95)
       · 2001: the other eras had nothing close in score
@@ -106,37 +105,33 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
       · A change from The Legend of Zelda
       · LittleBigPlanet: 0 of 5 main games played
 -- replace all #1
-  The Last of Us: Left Behind [87] 2014 2.5h action-adventure {The Last of Us}
   Sly Cooper and the Thievius Raccoonus [85] 2002 7.5h 3D platformer {Sly Cooper}
+  Asura's Wrath [77] 2012 9h action-adventure
   Braid [88] 2008 6h puzzle/narrative
   Silent Hill 3 [88] 2003 8h action-adventure {Silent Hill}
 -- replace all #2
   Ratchet & Clank Future: Tools of Destruction [86] 2007 15h action-adventure {Ratchet & Clank Future, Ratchet & Clank}
-  Puppeteer [82] 2013 11.5h 2D action
+  Tokyo Jungle [76] 2012 21h rpg
   Guitar Hero III: Legends of Rock [87] 2007 22h arcade/music {Guitar Hero}
   The Elder Scrolls IV: Oblivion 5th Anniversary Edition [86] 2006 ?h rpg
 -- replace all #3
-  Crysis [86] 2007 11h shooter {Crysis}
-  Asura's Wrath [77] 2012 9h action-adventure
-  Infamous [82] 2009 34h action-adventure {Infamous}
-  Heavy Rain [84] 2010 12h shooter
--- replace all #4
   Hitman: Blood Money [85] 2006 16h shooter {Hitman}
-  Tokyo Jungle [76] 2012 21h rpg
+  Alice: Madness Returns [75] 2011 16h shooter {American McGee's Alice}
+  Infamous [82] 2009 34h action-adventure {Infamous}
   Resistance: Fall of Man [80] 2006 13h shooter {Resistance}
+-- replace all #4
+  Ratchet & Clank [82] 2002 7h action-adventure {Ratchet & Clank}
+  Infamous 2 [84] 2011 26h action-adventure {Infamous}
+      > Infamous comes first in the Infamous series. You don't have it.
   NieR [77] 2010 35h action-adventure {NieR, Drakengard}
+  Folklore [77] 2007 24.5h rpg
 -- replace all #5
   God of War II [86] 2007 11h action-adventure {God of War}
-  Alice: Madness Returns [75] 2011 16h shooter {American McGee's Alice}
-  Folklore [77] 2007 24.5h rpg
+  Dante's Inferno [76] 2010 9.5h action-adventure
+  Heavenly Sword [76] 2007 7.5h action-adventure
   Sly 2: Band of Thieves [88] 2004 16h 3D platformer {Sly Cooper}
       > Sly Cooper and the Thievius Raccoonus comes first in the Sly Cooper series. You don't have it.
 -- replace all #6
-  God of War III [91] 2010 11h action-adventure {God of War}
-      > God of War II comes first in the God of War series. You don't have it.
-  Infamous 2 [84] 2011 26h action-adventure {Infamous}
-      > Infamous comes first in the Infamous series. You don't have it.
-  Dante's Inferno [76] 2010 9.5h action-adventure
   Ratchet & Clank Future: Quest for Booty [74] 2008 4h action-adventure {Ratchet & Clank Future, Ratchet & Clank}
       > Ratchet & Clank Future: Tools of Destruction comes first in the Ratchet & Clank series. You don't have it.
 -- replace all #7
@@ -144,17 +139,15 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
       > Ratchet & Clank Future: Tools of Destruction and Ratchet & Clank Future: Quest for Booty come first in the Ratchet & Clank series. You don't have them.
   Ratchet & Clank: Into the Nexus [77] 2013 7h action-adventure {Ratchet & Clank Future, Ratchet & Clank}
       > Ratchet & Clank Future: Tools of Destruction and Ratchet & Clank Future: Quest for Booty (and 1 more) come first in the Ratchet & Clank series. You don't have them.
-  Heavenly Sword [76] 2007 7.5h action-adventure
   Sly 3: Honor Among Thieves [84] 2005 15h 3D platformer {Sly Cooper}
       > Sly Cooper and the Thievius Raccoonus and Sly 2: Band of Thieves come first in the Sly Cooper series. You don't have them.
--- replace all #8
-  Ratchet & Clank [82] 2002 7h action-adventure {Ratchet & Clank}
   Hitman 2: Silent Assassin [83] 2002 15.5h action-adventure {Hitman}
+-- replace all #8
   Hitman: Contracts [79] 2004 12h shooter {Hitman}
 -- replace all #9
 -- replace all #10
 
-=== vita  (first round 624 ms)
+=== vita  (first round 557 ms)
 context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Director's Cut | recent The Legend of Zelda, Fire Emblem: Fuuin no Tsurugi
 -- first round
   Ratchet & Clank [86] 2002 15.5h action-adventure {Ratchet & Clank}
@@ -186,55 +179,55 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
 -- replace all #1
   Jak and Daxter: The Precursor Legacy [87] 2001 11h 3D platformer {Jak and Daxter}
   Hotline Miami [86] 2012 7.5h 2D action {Hotline Miami}
-  Lumines [87] 2004 ?h arcade/music {Lumines}
   Danganronpa: Trigger Happy Havoc [83] 2010 31h shooter {Danganronpa}
+  Spelunky [86] 2012 44.5h 2D action {Spelunky}
 -- replace all #2
   Tearaway [86] 2013 7.5h 3D platformer {Tearaway}
   LocoRoco [82] 2006 9h puzzle/narrative {LocoRoco}
-  Spelunky [86] 2012 44.5h 2D action {Spelunky}
   The Legend of Heroes: Trails in the Sky [86] 2004 51.5h rpg {The Legend of Heroes: Trails, The Legend of Heroes}
--- replace all #3
   Plants vs. Zombies [86] 2009 18h strategy/sim {Plants vs. Zombies}
-  Papers, Please [85] 2013 8h strategy/sim
+-- replace all #3
   God of War: Chains of Olympus [85] 2008 6h action-adventure {God of War}
+  Papers, Please [85] 2013 8h strategy/sim
   Guacamelee! Super Turbo Championship Edition [85] 2013 10h 2D action {Guacamelee!}
--- replace all #4
-  The Last Blade 2 [84] 1998 3.5h arcade/music {The Last Blade}
-  Code: Realize - Guardian of Rebirth [84] 2014 29.5h puzzle/narrative {Code: Realize}
-  Patapon [84] 2007 19h arcade/music {Patapon}
-  Monster Hunter Freedom Unite [84] 2006 196h rpg {Monster Hunter Freedom, Monster Hunter}
--- replace all #5
-  Gravity Rush [83] 2012 13.5h rpg {Gravity Rush}
-  Jeanne d'Arc [84] 2006 39.5h strategy/sim
   Mortal Kombat [85] 2011 19h arcade/music {Mortal Kombat}
+-- replace all #4
+  Gravity Rush [83] 2012 13.5h rpg {Gravity Rush}
+  Patapon [84] 2007 19h arcade/music {Patapon}
+  Jeanne d'Arc [84] 2006 39.5h strategy/sim
+  Code: Realize - Guardian of Rebirth [84] 2014 29.5h puzzle/narrative {Code: Realize}
+-- replace all #5
   Metal Slug 3 [83] 2000 3h 2D action {Metal Slug}
--- replace all #6
+  Severed [82] 2016 7h shooter
+  Monster Hunter Freedom Unite [84] 2006 196h rpg {Monster Hunter Freedom, Monster Hunter}
   Grim Fandango Remastered [83] 1998 11.5h puzzle/narrative
+-- replace all #6
+  Day of the Tentacle Remastered [83] 1993 6h puzzle/narrative {Maniac Mansion}
   Bit.Trip Presents... Runner2: Future Legend of Rhythm Alien [77] 2013 8h 2D action {Bit.Trip}
   Grand Theft Auto: Vice City Stories [83] 2006 23.5h action-adventure {Grand Theft Auto}
   Muramasa Rebirth [83] 2009 22.5h {Muramasa}
 -- replace all #7
-  Day of the Tentacle Remastered [83] 1993 6h puzzle/narrative {Maniac Mansion}
-  Severed [82] 2016 7h shooter
-  Harvest Moon: Boy & Girl [82] 1999 84.5h rpg {Harvest Moon (old), Harvest Moon}
   Axiom Verge [81] 2015 13.5h 2D action {Axiom Verge}
+  Harvest Moon: Boy & Girl [82] 1999 84.5h rpg {Harvest Moon (old), Harvest Moon}
+  OlliOlli [75] 2014 8h racing/sport {OlliOlli}
+  Dissidia Final Fantasy [79] 2008 67h action-adventure {Dissidia Final Fantasy, Final Fantasy}
 -- replace all #8
   Mega Man Powered Up [80] 2006 7h 2D action {Mega Man}
-  OlliOlli [75] 2014 8h racing/sport {OlliOlli}
   Oddworld: New 'n' Tasty [80] 2014 9.5h puzzle/narrative {Oddworld}
-  Dissidia Final Fantasy [79] 2008 67h action-adventure {Dissidia Final Fantasy, Final Fantasy}
+  Need for Speed: Most Wanted [79] 2012 16h shooter {Need for Speed}
+  Metal Gear Solid 3: Snake Eater [94] 2004 19.5h shooter {Metal Gear, Metal Gear Solid}
 -- replace all #9
   Grand Theft Auto: Chinatown Wars [85] 2009 13.5h 2D action {Grand Theft Auto}
-  Need for Speed: Most Wanted [79] 2012 16h shooter {Need for Speed}
+  Uncharted: Golden Abyss [77] 2011 11.5h action-adventure {Uncharted}
   Crush [79] 2007 10h puzzle/narrative
-  Metal Gear Solid 3: Snake Eater [94] 2004 19.5h shooter {Metal Gear, Metal Gear Solid}
+  Rock Band Unplugged [79] 2009 18h arcade/music {Rock Band}
 -- replace all #10
   Metal Slug [83] 1996 2h 2D action {Metal Slug}
-  Uncharted: Golden Abyss [77] 2011 11.5h action-adventure {Uncharted}
-  Rock Band Unplugged [79] 2009 18h arcade/music {Rock Band}
+  Don't Starve: Giant Edition [76] 2013 71.5h action-adventure {Don't Starve}
   LEGO Batman: The Videogame [78] 2008 16h action-adventure {Lego Batman, Batman}
+  Star Wars: The Force Unleashed [78] 2008 11h action-adventure {Star Wars: The Force Unleashed, Star Wars}
 
-=== wii  (first round 160 ms)
+=== wii  (first round 263 ms)
 context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Director's Cut | recent The Legend of Zelda, Fire Emblem: Fuuin no Tsurugi
 -- first round
   Punch-Out!! [87] 2009 11.5h action-adventure {Punch-Out!!}
@@ -286,7 +279,7 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
 -- replace all #9
 -- replace all #10
 
-=== switch2  (first round 362 ms)
+=== switch2  (first round 354 ms)
 context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Director's Cut | recent The Legend of Zelda, Fire Emblem: Fuuin no Tsurugi
 -- first round
   GoldenEye 007 [91] 1997 13.5h shooter {James Bond}
@@ -361,7 +354,7 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
   Pokémon Stadium 2 [79] 2000 25.5h strategy/sim {Pokémon Stadium, Pokémon}
   Killer Instinct [79] 1994 2.5h arcade/music {Killer Instinct}
 
-=== ds  (first round 546 ms)
+=== ds  (first round 532 ms)
 context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Director's Cut | recent The Legend of Zelda, Fire Emblem: Fuuin no Tsurugi
 -- first round
   Elite Beat Agents [86] 2006 7h arcade/music {Osu! Tatakae! Ouendan}
@@ -439,7 +432,7 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
   Final Fantasy Tactics A2: Grimoire of the Rift [83] 2007 80h strategy/sim {Final Fantasy Tactics, Ivalice Alliance}
   WarioWare D.I.Y. [82] 2009 11h arcade/music {WarioWare, Mario Bros.}
 
-=== 3ds  (first round 405 ms)
+=== 3ds  (first round 412 ms)
 context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Director's Cut | recent The Legend of Zelda, Fire Emblem: Fuuin no Tsurugi
 -- first round
   Shovel Knight [88] 2014 9.5h 2D action {Shovel Knight}
@@ -501,7 +494,7 @@ context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Dir
 -- replace all #10
   Resident Evil: Revelations [76] 2012 12.5h shooter {Resident Evil: Revelations, Resident Evil}
 
-=== steam  (first round 139 ms)
+=== steam  (first round 186 ms)
 context: playing Pokémon SoulSilver Version, Super Mario Bros. 3, Yakuza 0: Director's Cut | recent The Legend of Zelda, Fire Emblem: Fuuin no Tsurugi
 -- first round
   Half-Life [93] 1998 14h shooter {Half-Life}

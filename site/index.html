@@ -2080,8 +2080,8 @@ const VIEWS = {library:{file:"data.json"}, psplus:{file:"psplus.json"}};
 /* Console tabs: everything you can play on that console, built from your library (and, for PS5, the PS Plus catalog). */
 const CONSOLES = {
   ps5:     {label:"PS5", plats:["PS5","PS4","PlayStation"], psplus:true, note:"Your PS4 and PS5 games plus the PS Plus Extra and Premium catalog."},
-  ps3:     {label:"PS3", plats:["PS3"], psplus:true, note:"Your PS3 games, plus PS3 classics in PS Plus Premium (played on PS5)."},
-  vita:    {label:"PS Vita", plats:["PS Vita","PSP"], psplus:true, note:"Your PS Vita and PSP games, plus PSP classics in PS Plus Premium (played on PS5)."},
+  ps3:     {label:"PS3", plats:["PS3"], note:"The PS3 games you own. PS3 classics in PS Plus Premium are played on PS5, so they're in the PS5 tab."},
+  vita:    {label:"PS Vita", plats:["PS Vita","PSP"], note:"The PS Vita and PSP games you own. PSP classics in PS Plus Premium are played on PS5, so they're in the PS5 tab."},
   wii:     {label:"Wii", plats:["Wii"], note:"Your Wii games."},
   switch2: {label:"Switch 2", plats:["Switch","Switch 2"], note:"Your Switch and Switch 2 games plus the Switch Online classics."},
   ds:      {label:"DS", plats:["DS"], note:"Your Nintendo DS games."},
@@ -2109,9 +2109,8 @@ async function loadView(v){
       const c = CONSOLES[v], lib = await loadView("library"), cat = c.psplus ? await loadView("psplus") : {games:[]};
       const seen = new Set(), games = [];
       for(const g of lib.games) if(g.platforms.some(p=>c.plats.includes(p))){ seen.add(g.key); games.push(g); }
-      // PS5 takes the whole catalog; PS3 and PS Vita take the classics that came from those consoles.
-      const fits = g=>v==="ps5" || g.platforms.some(p=>c.plats.includes(p));
-      for(const g of cat.games) if(!seen.has(g.key) && fits(g)){ seen.add(g.key); g._catalog = true; games.push(g); }
+      // The PS Plus catalog, PS3 and PSP classics included, is played on the PS5: only that tab takes it.
+      for(const g of cat.games) if(!seen.has(g.key)){ seen.add(g.key); g._catalog = true; games.push(g); }
       VIEWS[v] = {data:{generated:lib.generated, status:{}, games}};
     }
     return VIEWS[v].data;
