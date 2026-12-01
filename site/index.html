@@ -923,10 +923,11 @@ function goldPick(picks, current, longCtx){
   }
   return best;
 }
-function suggestPlot(picks, current, gold){
+function suggestPlot(picks, current, gold, recent=[]){
   const pos = gmap(), S = gspace();
   const P = g=>pos.get(g.key);
   const pts = [...pos.values()], cur = current.filter(P), pk = picks.filter(p=>P(p.game));
+  const fin = recent.filter(g=>P(g) && !cur.includes(g)), refsAll = [...cur, ...fin];
   if(!pk.length || !pts.length) return "";
   const xs = pts.map(p=>p[0]), ys = pts.map(p=>p[1]);
   const [x0,x1,y0,y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
@@ -946,16 +947,18 @@ function suggestPlot(picks, current, gold){
   };
   let svg = pts.filter((_,i)=>i%2===0).map(p=>`<circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="2" fill="var(--muted)" opacity=".25"/>`).join("");
   for(const p of pk){  // a dashed line to the game it's most like
-    let near = null, nd = 9; for(const c of cur){ const d = S.dist(p.game, c); if(d!=null && d < nd){ nd = d; near = c; } }
+    let near = null, nd = 9; for(const c of refsAll){ const d = S.dist(p.game, c); if(d!=null && d < nd){ nd = d; near = c; } }
     if(near){ const a = P(p.game), b = P(near); svg += `<line x1="${X(a[0]).toFixed(1)}" y1="${Y(a[1]).toFixed(1)}" x2="${X(b[0]).toFixed(1)}" y2="${Y(b[1]).toFixed(1)}" stroke="var(--muted)" stroke-dasharray="3 3"/>`; }
   }
-  for(const g of [...cur, ...pk.map(p=>p.game)]){ const [a,b] = P(g); boxes.push({l:X(a)-7, r:X(a)+7, t:Y(b)-7, b:Y(b)+7}); }  // labels avoid the marks too
+  for(const g of [...refsAll, ...pk.map(p=>p.game)]){ const [a,b] = P(g); boxes.push({l:X(a)-7, r:X(a)+7, t:Y(b)-7, b:Y(b)+7}); }  // labels avoid the marks too
+  for(const c of fin){ const [a,b] = P(c), x = X(a), y = Y(b);  // just finished: a purple diamond
+    svg += `<path d="M${x.toFixed(1)} ${(y-6.5).toFixed(1)}L${(x+6.5).toFixed(1)} ${y.toFixed(1)}L${x.toFixed(1)} ${(y+6.5).toFixed(1)}L${(x-6.5).toFixed(1)} ${y.toFixed(1)}Z" fill="#7F77DD"/>` + lab(x, y, c.title, true); }
   for(const c of cur){ const [a,b] = P(c); svg += `<rect x="${(X(a)-5).toFixed(1)}" y="${(Y(b)-5).toFixed(1)}" width="10" height="10" rx="2" fill="#D85A30"/>` + lab(X(a), Y(b), c.title, true); }
   for(const p of pk){ const [a,b] = P(p.game);
     if(p===gold) svg += `<circle cx="${X(a).toFixed(1)}" cy="${Y(b).toFixed(1)}" r="10" fill="none" stroke="#D9A21B" stroke-width="2.5"/>`;
     svg += `<circle cx="${X(a).toFixed(1)}" cy="${Y(b).toFixed(1)}" r="5.5" fill="#1D9E75"/>` + lab(X(a), Y(b), p.game.title, false); }
   return `<div class="splot"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Where the suggestions sit among your games by genre">${svg}</svg>
-    <p class="na"><span class="key" style="background:#D85A30;border-radius:2px"></span>Playing now <span class="key" style="background:#1D9E75"></span>Suggestion <span class="key ring"></span>My pick · Gray dots are your library, placed by genre, theme and camera; nearer is more alike. A flat map of many labels, so distances are rough.</p></div>`;
+    <p class="na"><span class="key" style="background:#D85A30;border-radius:2px"></span>Playing now${fin.length?` <span class="key" style="background:#7F77DD;border-radius:1px;transform:rotate(45deg);width:9px;height:9px"></span>Just finished`:""} <span class="key" style="background:#1D9E75"></span>Suggestion <span class="key ring"></span>My pick · Gray dots are your library, placed by genre, theme and camera; nearer is more alike. A flat map of many labels, so distances are rough.</p></div>`;
 }
 const tooClose = (g, refs)=>{ const S = gspace(); return refs.find(r=>r!==g && (d=>d!=null && d < S.close)(S.dist(g, r))) || null; };
 /* Style family: one per game, from IGDB genres, perspectives and keywords (first rule that matches).
@@ -1426,7 +1429,7 @@ function openSuggest(mode){
         <button type="button" class="iconbtn swap" data-swap="${i}" aria-label="Replace ${esc(g.title)} with another suggestion">↻ Replace</button>
         ${!p.sent && consoleFor(g) && !new Set(DATA.games.map(x=>x.key)).has(g.key) ? `<button type="button" class="iconbtn swap" data-send="${i}">Send to ${esc(CONSOLES[consoleFor(g)].label)}</button>` : ""}</span></div>`; }).join("")}</div>`
       : `<p>No more unplayed games with scores on this console.</p>`}
-    ${picks.length ? suggestPlot(picks, ctx.playing, gold) : ""}
+    ${picks.length ? suggestPlot(picks, ctx.playing, gold, ctx.recent) : ""}
     <div class="btns">
       <button value="cancel" class="iconbtn">Close</button>
       <button type="button" class="iconbtn" id="restart" title="Forget replaced games and pick from scratch">Start over</button>
