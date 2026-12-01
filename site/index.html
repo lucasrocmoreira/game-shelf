@@ -849,12 +849,12 @@ function render(){
       console that one becomes the pick; on another it's a "But play X first" note with a send button;
    3. after a long game on this console no long pick, after a short one no short pick (nothing playing
       here: length doesn't matter);
-   4. one retro (to 2010), one 2010s (2011-2020) and one modern (2021 on) pick, when the console has them;
+   4. one 2006–2019 and one modern (2020 on) pick, plus a wildcard; games from 2004 and earlier go to the Retro tab;
    5. a change of genre: none in common with what you play on this console, and a different main genre
       for each pick (a preference, dropped when an era has nothing else).
    The picks come from different franchises. "Replace" swaps one pick (or all three) for the next best,
    never showing the same game twice, and moves away from the replaced game's franchise. */
-const RETRO_LAST = 2010;  // first released in or before this year: the Retro tab's, not a console tab's
+const RETRO_LAST = 2004;  // first released in or before this year: the Retro tab's, not a console tab's
 const isRetro = g=>{ const y = g.orig_year || g.year; return !!y && y <= RETRO_LAST; };
 const nSlots = (v=state.view)=>v==="retro" ? 4 : 3;  // era picks + the wildcard
 const SUGGEST = {skip:new Set(), slots:[null,null,null,null], avoid:[]};  // avoid: series of picks you replaced, newest last
@@ -1233,8 +1233,8 @@ function suggestions(keep=Array(nSlots()).fill(null)){
     if(t.complete && t.main && t.complete/t.main >= 8) return false;  // open-ended (sims, roguelikes): not a quick one
     return !tooClose(g, longCtx); };
   const ERAS = retroTab
-    ? [{k:"8-16", label:"Up to 1995", ok:y=>y<=1995}, {k:"32-64", label:"1996–2001", ok:y=>y>=1996 && y<=2001}, {k:"2000s", label:"2002–2010", ok:y=>y>=2002 && y<=RETRO_LAST}]
-    : [{k:"old", label:"2010s", ok:y=>y>=2011 && y<=2020}, {k:"modern", label:"Modern", ok:y=>y>=2021}];
+    ? [{k:"8-16", label:"Up to 1995", ok:y=>y<=1995}, {k:"32-64", label:"1996–2001", ok:y=>y>=1996 && y<=2001}, {k:"2000s", label:"2002–2004", ok:y=>y>=2002 && y<=RETRO_LAST}]
+    : [{k:"old", label:"2006–2019", ok:y=>y>=2006 && y<=2019}, {k:"modern", label:"Modern", ok:y=>y>=2020}];  // 2005: only the wildcard
   const yearOf = g=>g.orig_year||g.year;  // a 2015 port of a 1997 game counts as 1997
   const eraOf = g=>{ const y = yearOf(g); return y ? (ERAS.find(e=>e.ok(y))||{}).k : null; };
   // One candidate per game: the copy on this console (the best one if there are several).
@@ -1418,7 +1418,7 @@ function openSuggest(mode){
   const names = list=>list.map(g=>esc(g.title)).slice(0,3).join(", ");
   const basis = (ctx.playing.length ? `You're playing ${names(ctx.playing)}` : "Nothing is pinned to Playing now")
     + (ctx.recent.length ? `${ctx.playing.length ? " and" : ", and you"} just finished ${names(ctx.recent)}` : "")
-    + `, so those series sit this one out${longCtx.length ? `, and one pick is a breather from ${esc(longCtx[0].title)}` : ""}. ${state.view==="retro" ? "One game up to 1995, one from 1996–2001 and one from 2002–2010 where the scores allow, plus a wildcard of any length, on whichever console you have them." : "One 2010s and one modern game where the scores allow, plus a wildcard of any length. Games from 2010 and earlier are in the Retro tab."}`;
+    + `, so those series sit this one out${longCtx.length ? `, and one pick is a breather from ${esc(longCtx[0].title)}` : ""}. ${state.view==="retro" ? "One game up to 1995, one from 1996–2001 and one from 2002–2004 where the scores allow, plus a wildcard of any length, on whichever console you have them." : "One game from 2006–2019 and one from 2020 on where the scores allow, plus a wildcard of any length. Games from 2004 and earlier are in the Retro tab."}`;
   sheet(`<h2>${state.view==="retro" ? "Play next: retro" : `Play next on ${esc(CONSOLES[state.view].label)}`}</h2>
     <p>${basis}</p>
     ${picks.length ? `<div class="picks">${slots.map((p,i)=>{ if(!p) return ""; const {game:g,why}=p, a=avg(g); return `<div class="pick${p===gold?" gold":""}" role="button" tabindex="0" data-key="${esc(g.key)}">
@@ -2098,7 +2098,7 @@ const CONSOLES = {
   ds:      {label:"DS", plats:["DS"], note:"Your Nintendo DS games."},
   "3ds":   {label:"3DS", plats:["3DS"], note:"Your Nintendo 3DS games."},
   steam:   {label:"Steam Machine", plats:["Steam"], note:"Your Steam games, plus the classics you emulate with EmuDeck."},
-  retro:   {label:"Retro", retro:true, note:"Games first released in 2010 or earlier, on whichever console you have them. They're suggested here, not in the console tabs."},
+  retro:   {label:"Retro", retro:true, note:"Games first released in 2004 or earlier, on whichever console you have them. They're suggested here, not in the console tabs."},
   vr:      {label:"VR", vr:true, note:"Games you can play in VR: PS VR and PS VR2 on your PlayStation (PS Plus included), PC VR through Steam, and Quest."},
 };
 async function loadView(v){
