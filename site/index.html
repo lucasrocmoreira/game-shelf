@@ -848,7 +848,7 @@ function render(){
       for each pick (a preference, dropped when an era has nothing else).
    The picks come from different franchises. "Replace" swaps one pick (or all three) for the next best,
    never showing the same game twice, and moves away from the replaced game's franchise. */
-const SUGGEST = {skip:new Set(), slots:[null,null,null], avoid:[]};  // avoid: series of picks you replaced, newest last
+const SUGGEST = {skip:new Set(), slots:[null,null,null,null], avoid:[]};  // avoid: series of picks you replaced, newest last
 /* ---------- Play next v2 helpers ---------- */
 const PLAYNEXT_ALGO = 4;  // saved picks from an older version are dropped
 const BREATHER_MAX = 12, LONG_CTX = 30, VERY_LONG = 40;  // hours (HowLongToBeat)
@@ -1136,7 +1136,7 @@ function whereIs(g){
   if(emuOnlySteam(g)) return `EmuDeck (${orig})`;
   return g._catalog ? `in the PS Plus catalog (${shownPlats(g).join(", ")})` : `you have it on ${p.join(", ")}`;
 }
-function suggestions(keep=[null,null,null]){
+function suggestions(keep=[null,null,null,null]){
   const games = DATA.games.filter(g=>!g._hidden), inTab = new Set(DATA.games.map(g=>g.key));
   const ctx = playContext();
   // Series you're playing or just finished, on any console, are off the table (not back to back).
@@ -1194,7 +1194,7 @@ function suggestions(keep=[null,null,null]){
   const veryLongTaken = ()=>slots.some(p=>p && (hoursOf(p.game)||0) >= VERY_LONG);
   const needBreather = ()=>longCtx.length && !slots.some(p=>p && isBreather(p.game));
   const shortTaken = ()=>slots.filter(p=>p && (mainHours(p.game)??99) <= BREATHER_MAX).length;
-  const find = ({era, strict, style, breather})=>{
+  const find = ({era, strict, style, breather, free})=>{  // free: the wildcard, no era or length rules
     for(const c of pool){
       const best = c.g;
       if(SUGGEST.skip.has(best.key) || taken(best) || blocked(best)) continue;
@@ -1204,23 +1204,28 @@ function suggestions(keep=[null,null,null]){
       if(g!==best && (SUGGEST.skip.has(g.key) || taken(g) || blocked(g))) continue;
       if(strict && [...seriesOf(g), seriesKey(g)].some(n=>n && (usedSeries.has(n) || avoid.has(n)))) continue;
       if(era && eraOf(g)!==era) continue;
-      const h = hoursOf(g);
-      if(h!=null && h >= VERY_LONG && veryLongTaken()) continue;
-      if(breather && !isBreather(g)) continue;
-      if(!breather && shortOnly && shortTaken() >= 1 && (mainHours(g)??99) <= BREATHER_MAX) continue;  // after short games, not only short ones
       if(((g===best ? scoreOf(g) : scoreOf(best)) ?? 0) < MIN_PICK_SCORE) continue;  // an earlier game counts by the game it leads to
+      if(!free){
+        const h = hoursOf(g);
+        if(h!=null && h >= VERY_LONG && veryLongTaken()) continue;
+        if(breather && !isBreather(g)) continue;
+        if(!breather && shortOnly && shortTaken() >= 1 && (mainHours(g)??99) <= BREATHER_MAX) continue;  // after short games, not only short ones
+      }
       if(style && tooClose(g, refs)) continue;  // too much like what you're playing or just finished
       if(style==="both" && tooClose(g, others())) continue;  // too much like another pick
       return r;
     }
     return null;
   };
-  const eraTaken = new Set(slots.filter(Boolean).map(p=>eraOf(p.game)));
-  for(let n=0; n<3; n++){
+  const eraTaken = new Set(slots.slice(0,3).filter(Boolean).map(p=>eraOf(p.game)));
+  for(let n=0; n<4; n++){
     if(slots[n]) continue;
-    const breather = !!needBreather();
+    const wild = n===3;  // the fourth pick: any era, any length, just not like the rest
+    const breather = !wild && !!needBreather();
     let c = null;
     const sc = r=>scoreOf(r.game)??0;
+    if(wild) c = find({strict:true, style:"both", free:true}) || find({strict:false, style:"both", free:true});
+    else {
     const top = find({strict:true, style:"ctx", breather}) || find({strict:false, style:false, breather});
     // Unlike the other picks too, unless that costs 5+ points.
     const pickOf = opts=>{ opts = opts.filter(Boolean).sort((a,b)=>sc(b)-sc(a)); return opts[0] || null; };
@@ -1233,6 +1238,7 @@ function suggestions(keep=[null,null,null]){
     }
     if(!c){ const A = find({strict:true, style:"both", breather}), B = find({strict:true, style:"ctx", breather});  // no era fits: best of the rest
             c = A && B ? (sc(B) - sc(A) >= 5 ? B : A) : (A || B || top); }
+    }
     if(!c && breather) continue;
     if(!c) continue;
     const {game, best, prev, here, better, missing, f, me} = c, why = [];
@@ -1240,7 +1246,8 @@ function suggestions(keep=[null,null,null]){
       why.push(`Comes before ${best.title} (score ${avg(best)})${prev.guide?` in the ${prev.guide.replace(/^The /,"")} series`:""}: play this one first`);
       if(avg(game)!=null) why.push(`Scores ${avg(game)} itself`);
     } else why.push(`Top-rated game you haven't played here (score ${avg(game)})`);
-    const era = ERAS.find(e=>e.k===eraOf(game));
+    const era = wild ? null : ERAS.find(e=>e.k===eraOf(game));
+    if(wild) why.push(`Wildcard: any era or length (${yearOf(game)||"?"})`);
     if(era) why.push(eraTaken.has(era.k) ? `${yearOf(game)}: the other eras had nothing close in score` : `${era.label} pick (${yearOf(game)})`);
     const h = hoursOf(game), m = mainHours(game);
     if(longCtx.length && isBreather(game)) why.push(`A breather: about ${hrs(m)} for the story, a change from ${longCtx[0].title}`);
@@ -1254,7 +1261,7 @@ function suggestions(keep=[null,null,null]){
     const lacking = (missing||[]).length ? `${missing.slice(0,2).join(" and ")}${missing.length>2?` (and ${missing.length-2} more)`:""} ${missing.length>1?"come":"comes"} first in the ${f.name.replace(/^The /,"")} series. You don't have ${missing.length>1?"them":"it"}.` : null;
     slots[n] = {game, why, best, earlier, better, notOwned: notOwnedNote(game), lacking,
                 startHere: f && me && (here || earlier || lacking) ? {fid: f.id, eid: me.id, title: best.title} : null};
-    if(era) eraTaken.add(era.k);
+    if(era && !wild) eraTaken.add(era.k);
     register(slots[n]);
   }
   return {slots, picks:slots.filter(Boolean), current: ctx.playing, ctx, longCtx, want: longCtx.length ? "short" : ""};
@@ -1271,7 +1278,7 @@ function checkPicks(slots){
   }
   const fams = picks.map(p=>famIndex().root(p.game.key));
   if(new Set(fams).size !== fams.length) out.push(`${v}: two versions of one game`);
-  if(picks.filter(p=>(hoursOf(p.game)||0) >= VERY_LONG).length > 1) out.push(`${v}: two very long picks`);
+  if(slots.slice(0,3).filter(p=>p && (hoursOf(p.game)||0) >= VERY_LONG).length > 1) out.push(`${v}: two very long picks`);  // the wildcard has no length rule
   return out;
 }
 
@@ -1295,7 +1302,7 @@ function openSuggest(mode){
     const valid = g=>g && !g._noint && !g._played && !g._playing && !g._hidden && !famDone(g) && !(state.view==="steam" && emuOnlySteam(g));
     SUGGEST.skip = new Set(saved ? saved.skip||[] : []);
     SUGGEST.avoid = saved ? (saved.avoid||[]).slice() : [];
-    SUGGEST.slots = [0,1,2].map(i=>{ const x = saved && (saved.slots||[])[i]; const g = x && byKey.get(x.key);
+    SUGGEST.slots = [0,1,2,3].map(i=>{ const x = saved && (saved.slots||[])[i]; const g = x && byKey.get(x.key);
       if(!valid(g)) return null;
       const inTab = DATA.games.some(y=>y.key===g.key) || x.sent;
       if(!inTab) return null;  // an older save that suggested an earlier game from another console: pick again
@@ -1315,7 +1322,7 @@ function openSuggest(mode){
     const names = gone.flatMap(p=>[...seriesOf(p.game), ...seriesOf(p.best||p.game)]);
     const d = today();  // a replaced series stays away for 60 days, not forever
     SUGGEST.avoid = [...SUGGEST.avoid.filter(x=>!names.includes(Array.isArray(x) ? x[0] : x)), ...[...new Set(names)].map(n=>[n, d])].slice(-60);
-    SUGGEST.slots = mode==="all" ? [null,null,null] : SUGGEST.slots.map((p,i)=>i===mode ? null : p);
+    SUGGEST.slots = mode==="all" ? [null,null,null,null] : SUGGEST.slots.map((p,i)=>i===mode ? null : p);
   }
   const {slots, picks, ctx, longCtx} = suggestions(SUGGEST.slots);
   SUGGEST.slots = slots;
@@ -1324,7 +1331,7 @@ function openSuggest(mode){
   const names = list=>list.map(g=>esc(g.title)).slice(0,3).join(", ");
   const basis = (ctx.playing.length ? `You're playing ${names(ctx.playing)}` : "Nothing is pinned to Playing now")
     + (ctx.recent.length ? `${ctx.playing.length ? " and" : ", and you"} just finished ${names(ctx.recent)}` : "")
-    + `, so those series sit this one out${longCtx.length ? `, and one pick is a breather from ${esc(longCtx[0].title)}` : ""}. One retro, one 2010s and one modern game where the scores allow.`;
+    + `, so those series sit this one out${longCtx.length ? `, and one pick is a breather from ${esc(longCtx[0].title)}` : ""}. One retro, one 2010s and one modern game where the scores allow, plus a wildcard from any era, of any length.`;
   sheet(`<h2>Play next on ${esc(CONSOLES[state.view].label)}</h2>
     <p>${basis}</p>
     ${picks.length ? `<div class="picks">${slots.map((p,i)=>{ if(!p) return ""; const {game:g,why}=p, a=avg(g); return `<div class="pick" role="button" tabindex="0" data-key="${esc(g.key)}">
@@ -1346,7 +1353,7 @@ function openSuggest(mode){
     <div class="btns">
       <button value="cancel" class="iconbtn">Close</button>
       <button type="button" class="iconbtn" id="restart" title="Forget replaced games and pick from scratch">Start over</button>
-      ${picks.length?`<button type="button" class="iconbtn primary" id="reroll">Replace all three</button>`:""}
+      ${picks.length?`<button type="button" class="iconbtn primary" id="reroll">Replace all</button>`:""}
     </div>`);
   $("sheet").onclick = e=>{
     if(e.target.closest("#reroll")){ openSuggest("all"); return; }
