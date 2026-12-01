@@ -812,7 +812,9 @@
    {
     "id": 375616,
     "remake_of": 205229,
-    "also_remake_of": [205592]
+    "also_remake_of": [
+     205592
+    ]
    },
    {
     "id": 375617,
@@ -2407,6 +2409,11 @@
     "title": "Revelations: Persona"
    },
    {
+    "id": 21842,
+    "title": "Shin Megami Tensei: Persona (PSP remake)",
+    "remake_of": 240506
+   },
+   {
     "id": 11453
    },
    {
@@ -2424,12 +2431,17 @@
    {
     "id": 252647,
     "remake_of": 9577
+   },
+   {
+    "id": 230226,
+    "title": "Persona 2: Eternal Punishment (PSP remake)",
+    "remake_of": 11454
    }
   ],
   "drop": [
    263596
   ],
-  "notes": "Persona 2 entries (11453, 11454) are only under IGDB's Megami Tensei franchise. Persona 5 Strikers is a spin-off per Wikipedia. FES, Portable, Golden and Royal are enhanced versions. Persona 4 Revival (Feb 2027) is unreleased. Dropped 263596 (Digital Collection, a compilation).",
+  "notes": "Persona 2 entries (11453, 11454) are only under IGDB's Megami Tensei franchise. Persona 5 Strikers is a spin-off per Wikipedia. FES, Portable, Golden and Royal are enhanced versions. Persona 4 Revival (Feb 2027) is unreleased. Dropped 263596 (Digital Collection, a compilation). The PSP remakes of Persona (2009) and Persona 2: Eternal Punishment (2012) are listed as remakes. Persona games are dropped from the Shin Megami Tensei guide so Persona stands on its own.",
   "curated_at": "2026-10-30"
  },
  "Pokémon": {
@@ -4237,17 +4249,37 @@
    }
   ],
   "drop": [
+   5650,
+   6887,
+   9577,
+   9600,
+   9927,
+   11056,
+   11445,
+   11453,
+   11454,
+   21842,
    51448,
-   136605,
-   213365,
+   54217,
+   54220,
    113120,
+   117731,
    129489,
-   333387,
+   136605,
    140764,
+   213365,
+   230226,
+   240506,
+   242315,
+   252647,
+   252729,
+   263596,
    284081,
-   284082
+   284082,
+   333387,
+   427095
   ],
-  "notes": "Follows Wikipedia's main-series section of List of Megami Tensei video games, which starts with the two Digital Devil Story games (PC and Famicom versions are separate games) and includes Nine and Imagine (online MMO); most players count only the numbered games plus if..., Strange Journey and IV Apocalypse. Persona, Devil Summoner, Last Bible, Majin Tensei, Devil Children, Digital Devil Saga, Devil Survivor are spin-off series (all attached by IGDB). Dropped crossovers/hardware (BlazBlue Cross Tag Battle, PlayStation Classic, Smash DLC, costume DLC, Pillar of Amala) and the two 1995 SFC remake entries already covered by Kyuuyaku Megami Tensei.",
+  "notes": "Follows Wikipedia's main-series section of List of Megami Tensei video games, which starts with the two Digital Devil Story games (PC and Famicom versions are separate games) and includes Nine and Imagine (online MMO); most players count only the numbered games plus if..., Strange Journey and IV Apocalypse. Persona, Devil Summoner, Last Bible, Majin Tensei, Devil Children, Digital Devil Saga, Devil Survivor are spin-off series (all attached by IGDB). Dropped crossovers/hardware (BlazBlue Cross Tag Battle, PlayStation Classic, Smash DLC, costume DLC, Pillar of Amala) and the two 1995 SFC remake entries already covered by Kyuuyaku Megami Tensei. Persona has its own guide, so its games are dropped here.",
   "curated_at": "2026-10-30"
  },
  "Sly Cooper": {
