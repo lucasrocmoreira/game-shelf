@@ -3809,6 +3809,75 @@
    "avoid": [],
    "algo": 5,
    "date": "2026-12-01T20:12:36.382Z"
+  },
+  "retro": {
+   "slots": [
+    {
+     "key": "igdb:231",
+     "best": "igdb:231",
+     "why": [
+      "Play it on Steam",
+      "Top-rated game you haven't played from your classics (score 93)",
+      "1996–2001 pick (1998)",
+      "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
+      "A change from Super Mario Bros. 3 and The Legend of Zelda",
+      "Half-Life: 0 of 5 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:116",
+     "best": "igdb:116",
+     "why": [
+      "Play it on Steam",
+      "Top-rated game you haven't played from your classics (score 91)",
+      "2002–2003 pick (2003)",
+      "About 36.5h to beat",
+      "A change from Super Mario Bros. 3 and The Legend of Zelda"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:1124",
+     "best": "igdb:1134",
+     "why": [
+      "Play it on EmuDeck (SNES)",
+      "Comes before Castlevania: Aria of Sorrow (score 91) in the Castlevania series: play this one first",
+      "Scores 86 itself",
+      "Up to 1995 pick (1991)",
+      "A breather: about 4h for the story, a change from Pokémon SoulSilver Version",
+      "A change from Super Mario Bros. 3 and The Legend of Zelda",
+      "Castlevania: 0 of 22 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:376",
+     "best": "igdb:376",
+     "why": [
+      "Play it on PS Vita, PS3",
+      "Top-rated game you haven't played from your classics (score 95)",
+      "Wildcard: any era or length (2001)",
+      "About 15.5h to beat",
+      "A change from Super Mario Bros. 3 and The Legend of Zelda",
+      "Metal Gear: 1 of 9 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    }
+   ],
+   "skip": [
+    "igdb:231",
+    "igdb:116",
+    "igdb:1124",
+    "igdb:376"
+   ],
+   "avoid": [],
+   "algo": 5,
+   "date": "2026-12-01T20:17:13.941Z"
   }
  },
  "noint": {
