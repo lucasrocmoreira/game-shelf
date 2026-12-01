@@ -1154,21 +1154,18 @@ function seriesNeeds(best, pool){
   const at = e=>e.original && !e.original.spin ? e.original : e;  // a remake sits where its original did
   const line = l=>l.filter(e=>!e.remake_of || !byId.has(e.remake_of));  // originals only
   let req = [];
-  if(story === "saga" || story === "loose"){
+  // Release order in every series, story or not: the earlier main games you have come first (you'd start
+  // Kirby with the first Kirby, not a random one). "opt" in config/story.json marks an earlier game you can
+  // skip. Umbrella series (Mario) keep the order within each sub-series.
+  {
     const sec = at(me).section, main = line(G.main).filter(e=>(e.section||null)===(sec||null));
     const i = main.indexOf(at(me));
-    const earlier = i > 0 ? main.slice(0, i) : (me.spin ? [] : main.filter(e=>(e.year||0) < (at(me).year||0)));
-    req = story === "saga" ? earlier.filter(e=>!e.opt)
-        : earlier.filter(e=>{  // a remake counts: you own it, and its score counts for the original
-            const vers = [e, ...(e.remakes||[]).filter(r=>!VERSION_DISTINCT.has(r.id))];
-            const best = Math.max(...vers.map(x=>x.score??0)), have = vers.some(x=>x.rows.length);
-            return !e.opt && (e.ess || best >= MUST_PLAY || (e===main[0] && best >= 75 && have));  // the first game counts only if you have it
-          });
-  } else if(story === "arcs"){
-    const arcs = Object.values(f.arcs||{});  // a remake listed in an arc keeps that place (Anniversary in the Legend trilogy)
-    const arc = arcs.find(ids=>ids.includes(me.id)) || arcs.find(ids=>ids.includes(at(me).id));
-    if(arc){ const pos = arc.includes(me.id) ? arc.indexOf(me.id) : arc.indexOf(at(me).id);
-      req = arc.slice(0, pos).map(id=>byId.get(id)).filter(e=>e && !e.opt); }
+    // A spin-off waits only until you've played one main game (Kirby Mass Attack after a real Kirby).
+    const played = e=>e.status==="played" || e.coveredBy || (e.remakes||[]).some(r=>r.status==="played");
+    const earlier = i > 0 ? main.slice(0, i)
+      : me.spin ? (main.some(played) ? [] : main.filter(e=>(e.year||0) <= (at(me).year||0)))
+      : main.filter(e=>(e.year||0) < (at(me).year||0));
+    req = earlier.filter(e=>!e.opt);
   }
   for(const id of me.after||[]){ const e = byId.get(id); if(e && !req.includes(e)) req.push(e); }
   // Played (or a played remake), not interested, or skippable (under 70, not essential): not needed.
