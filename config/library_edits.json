@@ -3578,14 +3578,15 @@
   "vita": {
    "slots": [
     {
-     "key": "igdb:21911",
-     "best": "igdb:21911",
+     "key": "igdb:1289",
+     "best": "igdb:1773",
      "why": [
-      "Top-rated game you haven't played here (score 88)",
-      "Retro pick (2009)",
-      "A breather: about 9h for the story, a change from Pokémon SoulSilver Version",
-      "A change of style: puzzle/narrative",
-      "LittleBigPlanet: 0 of 5 main games played"
+      "Comes before Ratchet & Clank: Up Your Arsenal (score 89) in the Ratchet & Clank series: play this one first",
+      "Scores 86 itself",
+      "Retro pick (2002)",
+      "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
+      "Ratchet & Clank: 0 of 9 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3597,34 +3598,48 @@
       "Top-rated game you haven't played here (score 88)",
       "2010s pick (2016)",
       "About 36h to beat",
-      "A change of style: rpg"
+      "A change from The Legend of Zelda"
      ],
      "sent": false,
      "earlier": null
     },
     {
-     "key": "igdb:1289",
-     "best": "igdb:1773",
+     "key": "igdb:21842",
+     "best": "igdb:2985",
      "why": [
-      "Comes before Ratchet & Clank: Up Your Arsenal (score 89) in the Ratchet & Clank series: play this one first",
-      "Scores 86 itself",
-      "2002: the other eras had nothing close in score",
-      "About 15.5h to beat",
-      "A change of style: action-adventure",
-      "Ratchet & Clank: 0 of 9 main games played"
+      "Comes before Persona 4 Golden (score 94) in the Persona series: play this one first",
+      "Scores 76 itself",
+      "2009: the other eras had nothing close in score",
+      "About 49h to beat",
+      "A change from The Legend of Zelda",
+      "Persona: 0 of 6 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:21911",
+     "best": "igdb:21911",
+     "why": [
+      "Top-rated game you haven't played here (score 88)",
+      "Wildcard: any era or length (2009)",
+      "A breather: about 9h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
+      "LittleBigPlanet: 0 of 5 main games played"
      ],
      "sent": false,
      "earlier": null
     }
    ],
    "skip": [
-    "igdb:21911",
+    "igdb:1289",
     "igdb:15709",
-    "igdb:1289"
+    "igdb:21842",
+    "igdb:21911"
    ],
    "avoid": [],
-   "algo": 3,
-   "date": "2026-11-30T20:35:04.056Z"
+   "algo": 4,
+   "date": "2026-12-01T16:24:35.947Z"
   },
   "switch2": {
    "slots": [
