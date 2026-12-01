@@ -686,6 +686,8 @@ def _apply_curation(cur, entries, known, by_id, editions, now):
                 e["title"] = it["title"]
             if "remake_of" in it:  # a number, or null for "not a remake" when IGDB says otherwise
                 e["remake_of"] = int(it["remake_of"]) if it["remake_of"] else None
+            if it.get("also_remake_of"):  # one remake of two games (Dragon Quest I & II HD-2D)
+                e["also_of"] = [int(x) for x in it["also_remake_of"]]
             if not e.get("year") and it.get("year"):
                 e["year"] = it["year"]  # IGDB has no release date for some early games
             chosen[g["id"]] = e
