@@ -3451,53 +3451,67 @@
   "ps5": {
    "slots": [
     {
-     "key": "igdb:279624",
-     "best": "igdb:279624",
+     "key": "igdb:26226",
+     "best": "igdb:26226",
      "why": [
-      "Top-rated game you haven't played here (score 90)",
-      "Modern pick (2026)",
-      "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
-      "A change of style: 3D platformer"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
-     "key": "igdb:305775",
-     "best": "igdb:306134",
-     "why": [
-      "Comes before Tekken 3 (score 90): play this one first",
-      "Scores 83 itself",
-      "Retro pick (1995)",
-      "About 6.5h to beat",
-      "A change of style: arcade/music",
-      "Included with PS Plus"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
-     "key": "igdb:4843",
-     "best": "igdb:298526",
-     "why": [
-      "Comes before Kingdom Come: Deliverance II (score 92): play this one first",
-      "Scores 79 itself",
+      "Top-rated game you haven't played here (score 92)",
       "2010s pick (2018)",
-      "About 81.5h to beat",
-      "A change of style: shooter"
+      "A breather: about 8.5h for the story, a change from Pokémon SoulSilver Version",
+      "A change from Yakuza 0: Director's Cut and The Legend of Zelda"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:132181",
+     "best": "igdb:132181",
+     "why": [
+      "Top-rated game you haven't played here (score 94)",
+      "Modern pick (2023)",
+      "About 22h to beat",
+      "A change from Yakuza 0: Director's Cut and The Legend of Zelda",
+      "Resident Evil: 3 of 11 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:260735",
+     "best": "igdb:25076",
+     "why": [
+      "Comes before Red Dead Redemption 2 (score 96) in the Red Dead series: play this one first",
+      "Scores 84 itself",
+      "Retro pick (2010)",
+      "About 26h to beat",
+      "A change from Yakuza 0: Director's Cut and The Legend of Zelda",
+      "Red Dead: 0 of 3 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:74",
+     "best": "igdb:74",
+     "why": [
+      "Top-rated game you haven't played here (score 95)",
+      "Wildcard: any era or length (2010)",
+      "About 35.5h to beat",
+      "A change from Yakuza 0: Director's Cut and The Legend of Zelda",
+      "Mass Effect: 1 of 4 main games played"
      ],
      "sent": false,
      "earlier": null
     }
    ],
    "skip": [
-    "igdb:279624",
-    "igdb:305775",
-    "igdb:4843"
+    "igdb:26226",
+    "igdb:132181",
+    "igdb:260735",
+    "igdb:74"
    ],
    "avoid": [],
-   "algo": 3,
-   "date": "2026-12-01T15:32:46.224Z"
+   "algo": 4,
+   "date": "2026-12-01T15:55:49.056Z"
   },
   "ps3": {
    "slots": [
