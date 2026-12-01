@@ -3687,22 +3687,9 @@
      "best": "igdb:9109",
      "why": [
       "Top-rated game you haven't played here (score 86)",
-      "Retro pick (2006)",
+      "Modern pick (2006)",
       "A breather: about 4h for the story, a change from Pokémon SoulSilver Version",
       "A change from Pokémon SoulSilver Version and The Legend of Zelda"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
-     "key": "igdb:3724",
-     "best": "igdb:3724",
-     "why": [
-      "Top-rated game you haven't played here (score 79)",
-      "2010s pick (2011)",
-      "About 12.5h to beat",
-      "A change from Pokémon SoulSilver Version and The Legend of Zelda",
-      "Kirby: 0 of 13 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3735,13 +3722,12 @@
    ],
    "skip": [
     "igdb:9109",
-    "igdb:3724",
     "igdb:9249",
     "igdb:1343"
    ],
    "avoid": [],
-   "algo": 4,
-   "date": "2026-12-01T16:59:46.787Z"
+   "algo": 5,
+   "date": "2026-12-01T20:13:27.091Z"
   },
   "3ds": {
    "slots": [
