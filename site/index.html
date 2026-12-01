@@ -130,6 +130,12 @@ details.gd-v summary::-webkit-details-marker{display:none}
 .gd-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.gd-two,.gd-pc{grid-template-columns:1fr}.gd-vb{margin-left:0}}
 .gd ul.plain{margin:0;padding-left:18px}.gd ul.plain li{margin:4px 0}
 .gd .unc{font-size:13px;color:var(--muted)}
+.gd-next{border-top:1px solid var(--line);padding-top:10px;font-size:14px}
+.gd-next p{margin:4px 0}
+.gd-next b{font:600 14px/1.4 var(--body);display:inline;font-stretch:100%}
+.gd-next .gd-pc{grid-template-columns:1fr}.gd-next a{color:var(--accent)}
+.gd-next ul{margin:2px 0 0;padding-left:16px}
+.gd-next summary{cursor:pointer;color:var(--accent);font-weight:600;margin-top:6px}
 .fr-tags{display:flex;flex-wrap:wrap;gap:3px 0;margin-top:2px}
 .tl .sc{font:800 20px/1 var(--display);font-stretch:80%;text-align:right;padding-top:2px}
 
@@ -1708,6 +1714,7 @@ function renderGuide(f){
   FR._next = next;
   if(FR_GUIDES===null){ FR_GUIDES = {}; fetch("guides.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{ FR_GUIDES = d||{}; if(FR.open===f.id && FR_GUIDES[f.id]) render(); }); }
   const guide = FR_GUIDES[f.id] || null;
+  const gNext = guide && next ? frGuideNext(guide, next) : "";
   const nextTtb = next && next.row ? beat(next.row) : null;
   $("out").innerHTML = `<button type="button" class="more" data-frback="1">‹ All franchises</button>
     <div class="fr-head" style="margin-top:6px"><h1>${esc(f.name)}</h1>
@@ -1718,6 +1725,7 @@ function renderGuide(f){
       <div class="row1">${next.cover?`<img src="${esc(next.cover)}" alt="">`:""}
         <div style="min-width:0;flex:1"><b>${esc(next.title)}</b><span class="fr-muted">${[next.year, esc(frWhere(next)), nextTtb?`about ${hrs(nextTtb)} to beat`:""].filter(Boolean).join(" · ")}</span>${why?`<p>${why}</p>`:""}</div>
         <span class="score ${tone(next.score)}" style="font-size:28px">${next.score??"–"}</span></div>
+      ${gNext}
       <div class="actions"><button type="button" data-frpin="${next.id}">Pin to Playing now</button><button type="button" data-fropen="${next.id}">Open game</button></div></div>` : ""}
     ${guide ? `<div class="tabs" role="tablist" style="margin:8px 0 12px"><button type="button" role="tab" data-frgtab="games" aria-selected="${FR.gtab!=="guide"}">Games</button><button type="button" role="tab" data-frgtab="guide" aria-selected="${FR.gtab==="guide"}">Guide</button></div>` : ""}
     ${guide && FR.gtab==="guide" ? frGuideHtml(guide, list) : `
@@ -1734,6 +1742,24 @@ function gdText(t){  // escape, then turn source URLs into short links
   return esc(t).replace(/https?:\/\/[^\s<]+/g, u=>{ const m = u.match(/[).,;]+$/), tail = m ? m[0] : "", url = tail ? u.slice(0, -tail.length) : u;
     let host = url; try{ host = new URL(url.replace(/&amp;/g,"&")).hostname.replace(/^www\./,""); }catch(e){}
     return `<a href="${url}" target="_blank" rel="noopener">${esc(host)}</a>${tail}`; });
+}
+function frGuideNext(g, next){  // what the guide says about the app's next game, shown inside the "Your next one" card
+  const ids = [next.id, next._for && next._for.id].filter(Boolean);
+  const v = g.versions.find(x=>ids.includes(x.game_id));
+  const sk = (g.skip||[]).find(x=>ids.includes(x.game_id)), av = (g.avoid||[]).filter(x=>ids.includes(x.game_id));
+  if(!v && !sk && !av.length) return "";
+  const ul = arr=>`<ul>${arr.map(t=>`<li>${gdText(t)}</li>`).join("")}</ul>`;
+  const more = v && (v.pros.length || v.cons.length || v.other_copies.length || v.not_owned_alternative);
+  return `<div class="gd-next"><span class="lbl">From the guide</span>
+    ${v ? `<p><b>Best version:</b> ${gdText(v.play)}</p><p>${gdText(v.why)}</p>` : ""}
+    ${v && v.disagrees_with_app ? `<p class="gd-warn">${gdText(v.disagrees_with_app)}</p>` : ""}
+    ${sk ? `<p class="gd-warn">Fine to skip: ${gdText(sk.why)}</p>` : ""}
+    ${av.map(x=>`<p class="gd-warn">Avoid${x.version?` ${esc(x.version)}`:""}: ${gdText(x.why)}</p>`).join("")}
+    ${more ? `<details><summary>Pros, cons and your other copies</summary>
+      ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">Pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
+      ${v.other_copies.length ? `<p style="margin:6px 0 2px"><b>Your other copies</b></p><ul>${v.other_copies.map(c=>`<li>${esc(c.copy)}: ${gdText(c.verdict)}</li>`).join("")}</ul>` : ""}
+      ${v.not_owned_alternative ? `<p class="fr-muted">Not owned: ${gdText(v.not_owned_alternative)}</p>` : ""}</details>` : ""}
+  </div>`;
 }
 function frGuideHtml(g, list){
   const byId = new Map(list.map(e=>[e.id, e]));

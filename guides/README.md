@@ -29,9 +29,12 @@ Claude wrote the guide with web research. Your job is to make it better, not to 
 2. Add what's missing that would change what I play or how: better version choices, requirements
    (accessories, language, controls), important tips. Cite a source URL in the text for anything new.
 3. Remove or rewrite anything generic (a sentence that would fit any game).
-4. Keep the exact format: same keys, same `game_id`s from the data file, valid JSON, no em dashes.
+4. Write the guide so it never goes stale: don't mention what I've played or am playing.
+   `where_to_start` is the best first game for someone who has played nothing in the series.
+   (The app shows my own next game live, with this guide's version advice attached.)
+5. Keep the exact format: same keys, same `game_id`s from the data file, valid JSON, no em dashes.
    Don't drop owned games from `versions`. Order kinds may include extra ones like `rpg`.
-5. Set `written_by` to "Claude + ChatGPT" and add a key `revision_notes`: a list of short lines
+6. Set `written_by` to "Claude + ChatGPT" and add a key `revision_notes`: a list of short lines
    describing each change you made.
 
 Give me the complete revised guide as a downloadable file named `mario.json`

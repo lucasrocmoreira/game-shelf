@@ -29,12 +29,12 @@
    {
     "period": "2014 on",
     "title": "Switch era",
-    "text": "Odyssey returns to open sandboxes, Wonder reinvents 2D, and the old RPGs get remakes. You haven't played these; Mario Kart World is your one recent finish."
+    "text": "Odyssey returns to open sandboxes, Wonder reinvents 2D, and the old RPGs get remakes. Mario Kart World opens the Switch 2 era with one connected world."
    }
   ],
   "where_to_start": {
-   "game_id": 1068,
-   "why": "Finish Super Mario Bros. 3, which you're playing. Then the release order runs through The Lost Levels (brutal, optional), Super Mario Land, and Super Mario World, the next must-play. Start the RPGs separately, with Paper Mario and Superstar Saga, whenever you want one."
+   "game_id": 358,
+   "why": "Start with the original Super Mario Bros. on Switch Online: about two hours, and every later game builds on it. Then Super Mario Bros. 3 and Super Mario World are the essentials; The Lost Levels is a brutal optional detour. The RPGs are separate lines: start them with Paper Mario and Superstar Saga whenever you want one."
   },
   "versions": [
    {
@@ -129,13 +129,21 @@
    },
    {
     "game_id": 358,
-    "play": "Already played (Super Mario Bros. on Switch 2, Switch Online)",
-    "why": "Done. The All-Stars version on your Wii is a prettier replay if you ever want one.",
+    "play": "Super Mario Bros. on Switch 2 (Switch Online, NES)",
+    "why": "The 1985 game everything else builds on, and only about two hours long. Play the NES original: its physics and secrets are the ones every later game references.",
     "pros": [
-     "You've finished it, so it sets up everything that follows."
+     "The original look, sound and momentum, including the warp zones and the Minus World glitch.",
+     "Switch Online's suspend points and rewind soften the lack of saving."
     ],
-    "cons": [],
-    "other_copies": [],
+    "cons": [
+     "No saving and only three lives in the original design; World 8 is a real test."
+    ],
+    "other_copies": [
+     {
+      "copy": "Super Mario All-Stars: Limited Edition (Wii)",
+      "verdict": "A 16-bit remake that saves after every level, but it fixes the Minus World and slightly changes the feel. Better as a replay."
+     }
+    ],
     "not_owned_alternative": null,
     "disagrees_with_app": null
    },
@@ -162,20 +170,27 @@
      }
     ],
     "not_owned_alternative": null,
-    "disagrees_with_app": "The app picks the Wii All-Stars disc. I'd play the same All-Stars version through Switch Online's SNES app on your Switch 2, where you're already playing, because rewind matters a lot in this game."
+    "disagrees_with_app": "The app picks the Wii All-Stars disc. I'd play the same All-Stars version through Switch Online's SNES app on your Switch 2, because rewind matters a lot in this game."
    },
    {
     "game_id": 1067,
-    "play": "Already played (Super Mario Bros. 2 on Switch 2, Switch Online)",
-    "why": "Done. Super Mario Advance has extra content if you ever replay it.",
+    "play": "Super Mario Advance on Switch 2 (Switch Online, GBA)",
+    "why": "The Western Super Mario Bros. 2, adapted from Doki Doki Panic: you pluck vegetables, throw enemies and pick from four characters with different jumps. The GBA remake is the fullest version.",
     "pros": [
-     "Finished."
+     "Adds Yoshi egg hunts, Ace Coins to collect, giant enemies, and voice clips, and it saves.",
+     "Four characters play differently: Luigi floats, Peach hovers, Toad digs fastest."
     ],
-    "cons": [],
+    "cons": [
+     "The GBA screen is smaller and its colours were brightened for an unlit handheld."
+    ],
     "other_copies": [
      {
-      "copy": "Super Mario Advance (Switch Online, GBA)",
-      "verdict": "Adds a big Shy Guy, Yoshi egg hunts and voice clips; a good replay, not needed now."
+      "copy": "Super Mario Bros. 2 (Switch Online, NES)",
+      "verdict": "The original. Pick it for the full screen and the NES music."
+     },
+     {
+      "copy": "Super Mario All-Stars: Limited Edition (Wii)",
+      "verdict": "The 16-bit remake with saves; a fine choice if you want to play on the Wii."
      }
     ],
     "not_owned_alternative": null,
@@ -184,7 +199,7 @@
    {
     "game_id": 1068,
     "play": "Super Mario Bros. 3 on Switch 2 (Switch Online, NES)",
-    "why": "You're mid-run on the NES version; finish it there. It's the original and it plays perfectly.",
+    "why": "Often called the best 2D Mario: suits, a world map, airships and secrets everywhere. Play the NES original first; it shows the whole screen and plays perfectly.",
     "pros": [
      "The full screen: no cropping, original sound.",
      "Switch Online suspend points save you from replaying whole worlds after a Game Over."
@@ -199,11 +214,11 @@
      },
      {
       "copy": "Super Mario All-Stars: Limited Edition (Wii)",
-      "verdict": "Prettier and saves, but switching now means starting over."
+      "verdict": "Prettier and saves after each world; the right pick if you'd rather play on the Wii."
      }
     ],
     "not_owned_alternative": null,
-    "disagrees_with_app": "The app picks Super Mario Advance 4. Its extras are real, but you're already playing the NES original; finish it and treat the e-Reader levels as a bonus later."
+    "disagrees_with_app": "The app picks Super Mario Advance 4. Its extras are real, but the NES original shows the whole screen; play it first and treat the e-Reader levels as a bonus later."
    },
    {
     "game_id": 1069,
@@ -1542,12 +1557,14 @@
    },
    {
     "game_id": 338067,
-    "play": "Already played (Mario Kart World on Switch 2)",
-    "why": "Done.",
+    "play": "Mario Kart World on Switch 2",
+    "why": "The Switch 2 launch Mario Kart: one connected world with 24-racer Grand Prix and a free-roam mode; your only copy.",
     "pros": [
-     "Finished."
+     "Knockout Tour's elimination rallies across the map are the best new mode in years."
     ],
-    "cons": [],
+    "cons": [
+     "Free Roam is thin on things to do between races."
+    ],
     "other_copies": [],
     "not_owned_alternative": null,
     "disagrees_with_app": null
@@ -1561,7 +1578,7 @@
     "games": [
      {
       "game_id": 358,
-      "note": "Played."
+      "note": null
      },
      {
       "game_id": 1066,
@@ -1569,11 +1586,11 @@
      },
      {
       "game_id": 1067,
-      "note": "Played."
+      "note": null
      },
      {
       "game_id": 1068,
-      "note": "Playing."
+      "note": null
      },
      {
       "game_id": 1069,
