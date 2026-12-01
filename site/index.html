@@ -1133,7 +1133,7 @@ function consoleFor(g){  // the console tab a game from elsewhere can be sent to
 function sentHere(){  // suggestions sent to this console from another tab, newest first, still unplayed
   const sent = (EDITS.sent||{})[state.view] || {};
   return Object.entries(sent).map(([key,info])=>({g:allGames().find(x=>x.key===key), info}))
-    .filter(({g})=>g && !g._played && !g._playing && !g._hidden && !g._noint)
+    .filter(({g})=>g && !g._played && !g._playing && !g._hidden && !g._noint && (state.view==="retro" || !isRetro(g)))  // retro games: Retro tab only
     .sort((a,b)=>String(b.info.date).localeCompare(String(a.info.date))).slice(0,3)
     .map(({g,info})=>({game:g, best:g, sent:true, why:[info.guide ? `Up next in your ${info.guide} guide` : `Sent here from your ${info.from} suggestions`, ...(info.why?[info.why]:[])]}));
 }
