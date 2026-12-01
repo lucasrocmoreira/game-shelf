@@ -3525,23 +3525,11 @@
      "earlier": null
     },
     {
-     "key": "igdb:7391",
-     "best": "igdb:7391",
-     "why": [
-      "Top-rated game you haven't played here (score 82)",
-      "2010s pick (2013)",
-      "A breather: about 10h for the story, a change from Pokémon SoulSilver Version",
-      "A change from The Legend of Zelda"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
      "key": "igdb:551",
      "best": "igdb:551",
      "why": [
       "Top-rated game you haven't played here (score 92)",
-      "2007: the other eras had nothing close in score",
+      "2006–2019 pick (2007)",
       "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
       "A change from The Legend of Zelda",
       "God of War: 3 of 6 main games played"
@@ -3550,14 +3538,14 @@
      "earlier": null
     },
     {
-     "key": "igdb:481",
-     "best": "igdb:481",
+     "key": "igdb:1058",
+     "best": "igdb:1058",
      "why": [
       "Top-rated game you haven't played here (score 90)",
-      "Wildcard: any era or length (2001)",
-      "A breather: about 8h for the story, a change from Pokémon SoulSilver Version",
+      "Wildcard: any era or length (2008)",
+      "A breather: about 9h for the story, a change from Pokémon SoulSilver Version",
       "A change from The Legend of Zelda",
-      "Silent Hill: 1 of 7 main games played"
+      "LittleBigPlanet: 0 of 5 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3565,13 +3553,12 @@
    ],
    "skip": [
     "igdb:376",
-    "igdb:7391",
     "igdb:551",
-    "igdb:481"
+    "igdb:1058"
    ],
    "avoid": [],
-   "algo": 4,
-   "date": "2026-12-01T16:56:38.037Z"
+   "algo": 5,
+   "date": "2026-12-01T19:51:38.316Z"
   },
   "vita": {
    "slots": [
