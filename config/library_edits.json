@@ -3526,15 +3526,14 @@
      "earlier": null
     },
     {
-     "key": "igdb:41590",
-     "best": "igdb:41590",
+     "key": "igdb:11790",
+     "best": "igdb:11790",
      "why": [
-      "Top-rated game you haven't played here (score 90)",
-      "2010s pick (2012)",
-      "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
-      "A change of style: shooter",
-      "Included with PS Plus",
-      "Dishonored: 0 of 3 main games played"
+      "Top-rated game you haven't played here (score 87)",
+      "2010s pick (2014)",
+      "A breather: about 2h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
+      "Included with PS Plus"
      ],
      "sent": false,
      "earlier": null
@@ -3545,9 +3544,22 @@
      "why": [
       "Top-rated game you haven't played here (score 92)",
       "2007: the other eras had nothing close in score",
-      "About 13h to beat",
-      "A change of style: action-adventure",
+      "A breather: about 12h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
       "God of War: 3 of 6 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:1058",
+     "best": "igdb:1058",
+     "why": [
+      "Top-rated game you haven't played here (score 90)",
+      "Wildcard: any era or length (2008)",
+      "A breather: about 9h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
+      "LittleBigPlanet: 0 of 5 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3555,12 +3567,13 @@
    ],
    "skip": [
     "igdb:376",
-    "igdb:41590",
-    "igdb:551"
+    "igdb:11790",
+    "igdb:551",
+    "igdb:1058"
    ],
    "avoid": [],
-   "algo": 3,
-   "date": "2026-12-01T14:58:35.055Z"
+   "algo": 4,
+   "date": "2026-12-01T15:57:55.531Z"
   },
   "vita": {
    "slots": [
