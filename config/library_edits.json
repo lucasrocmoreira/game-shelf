@@ -3806,26 +3806,14 @@
   "wii": {
    "slots": [
     {
-     "key": "igdb:1706",
-     "best": "igdb:1706",
+     "key": "igdb:2194",
+     "best": "igdb:2194",
      "why": [
-      "Top-rated game you haven't played here (score 85)",
-      "Retro pick (2006)",
-      "A breather: about 2.5h for the story, a change from Pokémon SoulSilver Version",
-      "A change of style: arcade/music",
-      "WarioWare: 0 of 11 main games played"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
-     "key": "igdb:1271",
-     "best": "igdb:1271",
-     "why": [
-      "Top-rated game you haven't played here (score 92)",
-      "2006: the other eras had nothing close in score",
-      "About 40.5h to beat",
-      "A change of style: rpg"
+      "Top-rated game you haven't played here (score 87)",
+      "Retro pick (2009)",
+      "A breather: about 5h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
+      "Punch-Out!!: 0 of 4 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3837,20 +3825,47 @@
       "Top-rated game you haven't played here (score 83)",
       "2010s pick (2011)",
       "A breather: about 6.5h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
       "Kirby: 0 of 13 main games played"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:1271",
+     "best": "igdb:1271",
+     "why": [
+      "Top-rated game you haven't played here (score 92)",
+      "2006: the other eras had nothing close in score",
+      "About 40.5h to beat",
+      "A change from The Legend of Zelda"
+     ],
+     "sent": false,
+     "earlier": null
+    },
+    {
+     "key": "igdb:1706",
+     "best": "igdb:1706",
+     "why": [
+      "Top-rated game you haven't played here (score 85)",
+      "Wildcard: any era or length (2006)",
+      "A breather: about 2.5h for the story, a change from Pokémon SoulSilver Version",
+      "A change from The Legend of Zelda",
+      "WarioWare: 0 of 11 main games played"
      ],
      "sent": false,
      "earlier": null
     }
    ],
    "skip": [
-    "igdb:1706",
+    "igdb:2194",
+    "igdb:3725",
     "igdb:1271",
-    "igdb:3725"
+    "igdb:1706"
    ],
    "avoid": [],
-   "algo": 3,
-   "date": "2026-11-30T20:35:09.807Z"
+   "algo": 4,
+   "date": "2026-12-01T16:33:55.473Z"
   }
  },
  "noint": {
