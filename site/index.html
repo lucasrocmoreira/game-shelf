@@ -99,6 +99,37 @@ body.view-franchises .controls, body.view-franchises #hero, body.view-franchises
 .fr-sec summary{cursor:pointer;font:750 20px/1.2 var(--display);font-stretch:85%;margin-bottom:8px}
 .fr-sec summary small{font:400 13px var(--body);color:var(--muted);margin-left:6px}
 .fr-sec .fr-bar{margin-bottom:6px}
+/* Franchise guide (written outside the app, from guides.json) */
+.gd h2{font:750 19px/1.2 var(--display);font-stretch:85%;margin:24px 0 8px}
+.gd .by{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.gd .lead{font-size:16px;margin:10px 0}
+.gd a{color:var(--accent)}
+.gd-start{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;background:var(--panel);border:2px solid var(--accent)}
+.gd-start .k{font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.gd-start b{display:block;font:700 19px/1.2 var(--display);margin:2px 0 4px}
+.gd img.cv{width:52px;height:70px;object-fit:cover;border-radius:6px;background:var(--line);flex:0 0 auto}
+.gd img.sm{width:34px;height:46px;object-fit:cover;border-radius:4px;background:var(--line);flex:0 0 auto}
+.gd .gsc{font:800 20px var(--display);margin-left:auto;flex:0 0 auto}.gd .gsc.s{font-size:16px}
+.gd-evo{list-style:none;margin:0 0 0 6px;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.gd-evo li{position:relative;padding:0 0 14px}.gd-evo li:before{content:"";position:absolute;left:-26px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--panel);border:2px solid var(--accent)}
+.gd-evo small{color:var(--muted)}.gd-evo b{display:block}
+.gd-list{list-style:none;margin:0;padding:0}
+.gd-list li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.gd-list .n{width:22px;text-align:right;color:var(--muted);font:600 14px var(--display)}
+.gd .t{flex:1;min-width:0}.gd .t small{display:block;color:var(--muted);font-size:12.5px}
+.gd .t button{all:unset;cursor:pointer;font-weight:600}
+.gd-tag{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:1px 7px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.gd-tag.done{border-color:var(--hi);color:var(--hi)}
+details.gd-v{border-bottom:1px solid var(--line);padding:8px 0}
+details.gd-v summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:center}
+details.gd-v summary::-webkit-details-marker{display:none}
+.gd-vb{margin:8px 0 2px 44px;font-size:14px}
+.gd-pc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+.gd-pc div{background:var(--bg);border-radius:8px;padding:6px 9px;font-size:13.5px}.gd-pc ul{margin:2px 0 0;padding-left:16px}
+.gd-warn{border-left:3px solid var(--mid);padding-left:8px;font-size:13.5px}
+.gd-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.gd-two,.gd-pc{grid-template-columns:1fr}.gd-vb{margin-left:0}}
+.gd ul.plain{margin:0;padding-left:18px}.gd ul.plain li{margin:4px 0}
+.gd .unc{font-size:13px;color:var(--muted)}
 .fr-tags{display:flex;flex-wrap:wrap;gap:3px 0;margin-top:2px}
 .tl .sc{font:800 20px/1 var(--display);font-stretch:80%;text-align:right;padding-top:2px}
 
@@ -1454,7 +1485,8 @@ function openSuggest(mode){
 /* ---------------- Franchises ----------------
    Built daily from IGDB (pipeline/franchises.py): the main games of each big series you own.
    Played / playing / owned status comes from your library here, so it is always current. */
-const FR = {data:null, open:null, filter:"all", spin:false, sort:"owned", q:""};
+const FR = {data:null, open:null, filter:"all", spin:false, sort:"owned", q:"", gtab:"games", gord:0, gallV:false, gallO:false};
+let FR_GUIDES = null;  // guides.json: {franchise id: guide}, loaded on the first franchise page
 const frKey = n=>n.replace(/^the\s+/i,"");  // "The Legend of Zelda" files under L
 const frLetter = n=>{ const c = frKey(n).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
 const FR_LABEL = {played:"Played", playing:"Playing now", owned:"Own it", sub:"PS Plus or Switch Online", missing:"Not in your library"};
@@ -1552,7 +1584,7 @@ function frWhere(e){
 function frOpenFromList(card){
   FR.back = {id: +card.dataset.fr, top: card.getBoundingClientRect().top, y: window.scrollY};
   try{ sessionStorage.setItem("frBack", JSON.stringify(FR.back)); }catch(e){}
-  FR.open = +card.dataset.fr; FR.spin = false;
+  FR.open = +card.dataset.fr; FR.spin = false; FR.gtab = "games"; FR.gord = 0; FR.gallV = FR.gallO = false;
   try{ history.pushState({fr: FR.open}, ""); }catch(e){}  // the phone's back gesture returns to the list
   render(); window.scrollTo({top:0});
 }
@@ -1674,6 +1706,8 @@ function renderGuide(f){
   }
   const shown = (FR.spin ? list : main);
   FR._next = next;
+  if(FR_GUIDES===null){ FR_GUIDES = {}; fetch("guides.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{ FR_GUIDES = d||{}; if(FR.open===f.id && FR_GUIDES[f.id]) render(); }); }
+  const guide = FR_GUIDES[f.id] || null;
   const nextTtb = next && next.row ? beat(next.row) : null;
   $("out").innerHTML = `<button type="button" class="more" data-frback="1">‹ All franchises</button>
     <div class="fr-head" style="margin-top:6px"><h1>${esc(f.name)}</h1>
@@ -1685,13 +1719,67 @@ function renderGuide(f){
         <div style="min-width:0;flex:1"><b>${esc(next.title)}</b><span class="fr-muted">${[next.year, esc(frWhere(next)), nextTtb?`about ${hrs(nextTtb)} to beat`:""].filter(Boolean).join(" · ")}</span>${why?`<p>${why}</p>`:""}</div>
         <span class="score ${tone(next.score)}" style="font-size:28px">${next.score??"–"}</span></div>
       <div class="actions"><button type="button" data-frpin="${next.id}">Pin to Playing now</button><button type="button" data-fropen="${next.id}">Open game</button></div></div>` : ""}
+    ${guide ? `<div class="tabs" role="tablist" style="margin:8px 0 12px"><button type="button" role="tab" data-frgtab="games" aria-selected="${FR.gtab!=="guide"}">Games</button><button type="button" role="tab" data-frgtab="guide" aria-selected="${FR.gtab==="guide"}">Guide</button></div>` : ""}
+    ${guide && FR.gtab==="guide" ? frGuideHtml(guide, list) : `
     <label class="inline" style="margin:4px 0 6px"><input type="checkbox" id="frSpin" ${FR.spin?"checked":""}> Show spin-offs (${spins.length})</label>
     ${sections && !FR.spin ? sections.map((sec,i)=>`<details class="fr-sec" ${i===0||sec.games.includes(next)?"open":""}>
         <summary><b>${esc(sec.name)}</b> <small>${sec.counts.played} of ${sec.games.length} played${sec.next?` · next: ${esc(sec.next.title)}`:""}</small></summary>
         ${frBar(sec.counts)}<ol class="tl">${sec.games.map(frRow).join("")}</ol></details>`).join("")
       : `<ol class="tl">${shown.map(frRow).join("")}</ol>`}
-    ${!FR.spin && spins.some(e=>e.rows.length) ? `<p class="fr-muted">Spin-offs in your library: ${spins.filter(e=>e.rows.length).map(e=>`${esc(e.title)}${e.score!=null?` (${e.score})`:""}`).join(" · ")}</p>` : ""}`;
-  $("frSpin").onchange = ev=>{ FR.spin = ev.target.checked; render(); };
+    ${!FR.spin && spins.some(e=>e.rows.length) ? `<p class="fr-muted">Spin-offs in your library: ${spins.filter(e=>e.rows.length).map(e=>`${esc(e.title)}${e.score!=null?` (${e.score})`:""}`).join(" · ")}</p>` : ""}`}`;
+  if($("frSpin")) $("frSpin").onchange = ev=>{ FR.spin = ev.target.checked; render(); };
+}
+/* A franchise guide, written outside the app (guides/*.json), shown as the page's Guide tab. */
+function gdText(t){  // escape, then turn source URLs into short links
+  return esc(t).replace(/https?:\/\/[^\s<]+/g, u=>{ const m = u.match(/[).,;]+$/), tail = m ? m[0] : "", url = tail ? u.slice(0, -tail.length) : u;
+    let host = url; try{ host = new URL(url.replace(/&amp;/g,"&")).hostname.replace(/^www\./,""); }catch(e){}
+    return `<a href="${url}" target="_blank" rel="noopener">${esc(host)}</a>${tail}`; });
+}
+function frGuideHtml(g, list){
+  const byId = new Map(list.map(e=>[e.id, e]));
+  const G = id=>byId.get(id) || {id, title:"Game "+id, missing:true};
+  const st = e=>e.status==="played"||e.coveredBy ? `<span class="gd-tag done">Played</span>` : e.status==="playing" ? `<span class="gd-tag done">Playing</span>` : e.status==="missing" ? `<span class="gd-tag">Not owned</span>` : "";
+  const cv = (e,c)=>`<img class="${c}" ${e.cover?`src="${esc(e.cover)}"`:""} alt="" loading="lazy" onerror="this.removeAttribute('src')">`;
+  const name = e=>e.missing ? esc(e.title) : `<button type="button" data-fropen="${e.id}">${esc(e.title)}</button>`;
+  const isMain = e=>!e.spin;
+  const orders = (g.orders||[]).filter(o=>o.games && o.games.length);
+  if(FR.gord >= orders.length) FR.gord = 0;
+  const o = orders[FR.gord];
+  const oGames = o ? (FR.gallO ? o.games : o.games.filter(x=>isMain(G(x.game_id)))) : [];
+  const vMain = g.versions.filter(v=>isMain(G(v.game_id)));
+  const vers = FR.gallV ? g.versions : vMain;
+  const s = g.where_to_start && G(g.where_to_start.game_id);
+  const ul = (arr, cls)=>`<ul${cls?` class="${cls}"`:""}>${arr.map(t=>`<li>${gdText(t)}</li>`).join("")}</ul>`;
+  return `<div class="gd">
+    <span class="by">Guide by ${esc(g.written_by)} · ${esc(g.written_on)}</span>
+    <p class="lead">${gdText(g.summary)}</p>
+    ${s ? `<div class="gd-start">${cv(s,"cv")}<div style="flex:1;min-width:0"><span class="k">Start here</span><b>${esc(s.title)}</b><span>${gdText(g.where_to_start.why)}</span></div><span class="gsc ${tone(s.score)}">${s.score??"–"}</span></div>` : ""}
+    <h2>How the series evolved</h2>
+    <ul class="gd-evo">${(g.evolution||[]).map(e=>`<li><small>${esc(e.period)}</small><b>${esc(e.title)}</b>${gdText(e.text)}</li>`).join("")}</ul>
+    ${o ? `<h2>Ways to play it</h2>
+    <div class="tabs" style="margin:0 0 8px">${orders.map((x,i)=>`<button type="button" data-gdo="${i}" aria-selected="${i===FR.gord}">${esc(x.label)}</button>`).join("")}</div>
+    <p class="fr-muted" style="margin:4px 0 6px">${gdText(o.why)}</p>
+    <ol class="gd-list">${oGames.map((x,i)=>{ const e = G(x.game_id); return `<li><span class="n">${i+1}</span>${cv(e,"sm")}<span class="t">${name(e)}${st(e)}<small>${e.year||""}${x.note?" · "+gdText(x.note):""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></li>`; }).join("")}</ol>
+    ${oGames.length!==o.games.length || FR.gallO ? `<button type="button" class="more" data-gdtog="o">${FR.gallO?"Main games only":`Show spin-offs too (${o.games.length})`}</button>` : ""}` : ""}
+    <h2>Which copy to play</h2>
+    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}<small>${gdText(v.play)}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
+      <div class="gd-vb"><p style="margin:0 0 6px">${gdText(v.why)}</p>
+      ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">Pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
+      ${v.other_copies.length ? `<p style="margin:6px 0 2px"><b>Your other copies</b></p><ul class="plain">${v.other_copies.map(c=>`<li>${esc(c.copy)}: ${gdText(c.verdict)}</li>`).join("")}</ul>` : ""}
+      ${v.not_owned_alternative ? `<p class="fr-muted">Not owned: ${gdText(v.not_owned_alternative)}</p>` : ""}
+      ${v.disagrees_with_app ? `<p class="gd-warn">Differs from the app's pick: ${gdText(v.disagrees_with_app)}</p>` : ""}
+      ${e.missing ? "" : `<button type="button" class="more" data-fropen="${e.id}">Open game</button>`}</div></details>`; }).join("")}
+    ${vMain.length!==g.versions.length ? `<button type="button" class="more" data-gdtog="v">${FR.gallV?"Main games only":`Show all ${g.versions.length} games`}</button>` : ""}
+    <div class="gd-two">
+      <div><h2>Fine to skip</h2>${g.skip.length?`<ul class="plain">${g.skip.map(x=>`<li><b>${esc(G(x.game_id).title)}</b>: ${gdText(x.why)}</li>`).join("")}</ul>`:`<p class="fr-muted">Nothing.</p>`}</div>
+      <div><h2>Avoid</h2>${g.avoid.length?`<ul class="plain">${g.avoid.map(x=>`<li><b>${esc(G(x.game_id).title)}</b>${x.version?` (${esc(x.version)})`:""}: ${gdText(x.why)}</li>`).join("")}</ul>`:`<p class="fr-muted">Nothing.</p>`}</div>
+    </div>
+    <div class="gd-two">
+      <div><h2>Tips</h2>${ul(g.tips||[],"plain")}</div>
+      <div><h2>Fun facts</h2>${ul(g.fun_facts||[],"plain")}</div>
+    </div>
+    ${(g.uncertain||[]).length ? `<h2>${esc((g.written_by||"The writer").split(" ")[0])} wasn't sure about</h2>${ul(g.uncertain,"plain unc")}` : ""}
+  </div>`;
 }
 function frRow(e){
   const next = FR._next;
@@ -1906,6 +1994,9 @@ function setup(){
       const t = e.target;
       const card = t.closest("[data-fr]"); if(card){ frOpenFromList(card); return; }
       if(t.closest("[data-frback]")){ if(history.state && history.state.fr) history.back(); else frBackToList(); return; }
+      const gt = t.closest("[data-frgtab]"); if(gt){ FR.gtab = gt.dataset.frgtab; render(); return; }
+      const go = t.closest("[data-gdo]"); if(go){ FR.gord = +go.dataset.gdo; FR.gallO = false; render(); return; }
+      const gg = t.closest("[data-gdtog]"); if(gg){ if(gg.dataset.gdtog==="v") FR.gallV = !FR.gallV; else FR.gallO = !FR.gallO; render(); return; }
       const fl = t.closest("[data-frf]"); if(fl){ FR.filter = fl.dataset.frf; render(); return; }
       const so = t.closest("[data-frsort]"); if(so){ FR.sort = so.dataset.frsort; render(); return; }
       const az = t.closest("[data-az]");

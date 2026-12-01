@@ -38,3 +38,8 @@ Give me the complete revised guide as a downloadable file named `mario.json`
 (a JSON array with the one guide object), then summarise your biggest changes in a few lines.
 
 ---
+
+## Showing a guide in the app
+
+The app reads `site/guides.json` (`{"<franchise id>": guide}`) and shows a Guide tab on that
+franchise's page. Only franchises listed there get the tab.
