@@ -3736,22 +3736,9 @@
      "best": "igdb:7444",
      "why": [
       "Top-rated game you haven't played here (score 88)",
-      "2010s pick (2014)",
+      "Modern pick (2014)",
       "A breather: about 6.5h for the story, a change from Pokémon SoulSilver Version",
       "A change from The Legend of Zelda"
-     ],
-     "sent": false,
-     "earlier": null
-    },
-    {
-     "key": "igdb:19131",
-     "best": "igdb:19131",
-     "why": [
-      "Top-rated game you haven't played here (score 85)",
-      "Retro pick (2009)",
-      "About 57h to beat",
-      "A change from The Legend of Zelda",
-      "Shin Megami Tensei: 0 of 13 main games played"
      ],
      "sent": false,
      "earlier": null
@@ -3769,14 +3756,13 @@
      "earlier": null
     },
     {
-     "key": "igdb:2687",
-     "best": "igdb:2687",
+     "key": "igdb:22921",
+     "best": "igdb:22921",
      "why": [
-      "Top-rated game you haven't played here (score 89)",
-      "Wildcard: any era or length (2012)",
-      "About 190h to beat",
-      "A change from The Legend of Zelda",
-      "Animal Crossing: 0 of 5 main games played"
+      "Top-rated game you haven't played here (score 85)",
+      "Wildcard: any era or length (2011)",
+      "About 20h to beat",
+      "A change from The Legend of Zelda"
      ],
      "sent": false,
      "earlier": null
@@ -3784,13 +3770,12 @@
    ],
    "skip": [
     "igdb:7444",
-    "igdb:19131",
     "igdb:3665",
-    "igdb:2687"
+    "igdb:22921"
    ],
    "avoid": [],
-   "algo": 4,
-   "date": "2026-12-01T16:36:55.514Z"
+   "algo": 5,
+   "date": "2026-12-01T20:13:59.841Z"
   },
   "wii": {
    "slots": [
