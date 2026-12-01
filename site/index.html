@@ -119,6 +119,11 @@ body.view-franchises .controls, body.view-franchises #hero, body.view-franchises
 .picks{display:grid;gap:10px}
 .pick{cursor:pointer;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:start;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
 .pick:focus-visible{outline:2px solid var(--accent)}
+.pick.gold{border:2px solid #D9A21B;background:color-mix(in srgb,#D9A21B 9%,var(--bg))}
+.gold-lbl{display:block;font-size:12px;font-weight:600;color:var(--mid);margin-bottom:2px}
+.splot{margin-top:14px} .splot p{font-size:12px;margin:4px 0 0}
+.splot .key{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 8px;vertical-align:-1px}
+.splot .key.ring{border:2px solid #D9A21B;box-sizing:border-box;width:12px;height:12px}
 .pick img{width:64px;aspect-ratio:264/374;object-fit:cover;border-radius:6px;background:var(--line)}
 .pick b{font:650 16px/1.2 var(--display);display:block}
 .pick ul{margin:4px 0 0;padding-left:16px;font-size:13px;color:var(--muted)}
@@ -879,8 +884,78 @@ function gspace(){
   let seed = 12345; const rnd = ()=>(seed = (seed*1103515245 + 12345) % 2147483648) / 2147483648;
   for(let i=0; i<20000 && ks.length>1; i++){ const a = ks[Math.floor(rnd()*ks.length)], b = ks[Math.floor(rnd()*ks.length)]; if(a!==b) ds.push(dist(a,b)); }
   ds.sort((a,b)=>a-b);
-  GSPACE = {n: N, dist, close: ds.length ? ds[Math.floor(ds.length*TOO_CLOSE_PCT/100)] : 0};
+  GSPACE = {n: N, dist, vec, close: ds.length ? ds[Math.floor(ds.length*TOO_CLOSE_PCT/100)] : 0};
   return GSPACE;
+}
+/* A flat map of the same space for the Play next plot: the two main axes (PCA) of the weighted label
+   vectors. Two axes hold only part of the spread, so distances on it are approximate. */
+function gmap(){
+  const S = gspace();
+  if(S.map) return S.map;
+  const labels = [...new Set([...S.vec.values()].flatMap(v=>[...v.keys()]))], li = new Map(labels.map((l,i)=>[l,i])), L = labels.length;
+  const rows = [...S.vec.entries()].map(([k,v])=>{ const a = new Float64Array(L); for(const [l,w] of v) a[li.get(l)] = w; return [k,a]; });
+  const mean = new Float64Array(L); for(const [,a] of rows) for(let i=0;i<L;i++) mean[i] += a[i]/rows.length;
+  const cov = Array.from({length:L}, ()=>new Float64Array(L));
+  for(const [,a] of rows){ const c = a.map((x,i)=>x-mean[i]); for(let i=0;i<L;i++){ const ci = c[i]; if(ci) for(let j=0;j<L;j++) cov[i][j] += ci*c[j]; } }
+  const axes = [];
+  for(let n=0;n<2;n++){  // power iteration, deflating the first axis
+    let v = new Float64Array(L).map((_,i)=>Math.sin(i+1+n));
+    for(let it=0; it<200; it++){
+      const w = new Float64Array(L); for(let i=0;i<L;i++){ let t=0; for(let j=0;j<L;j++) t += cov[i][j]*v[j]; w[i]=t; }
+      for(const a of axes){ const d = w.reduce((t,x,i)=>t+x*a[i],0); for(let i=0;i<L;i++) w[i] -= d*a[i]; }
+      const nn = Math.hypot(...w) || 1; v = w.map(x=>x/nn);
+    }
+    axes.push(v);
+  }
+  const pos = new Map(rows.map(([k,a])=>[k, axes.map(ax=>{ let t=0; for(let i=0;i<L;i++) t += (a[i]-mean[i])*ax[i]; return t; })]));
+  S.map = pos; return pos;
+}
+/* My pick: the score plus up to 10 points for how unlike the games you're playing it is (its distance to the
+   nearest one), minus 5 for a 40h+ game while you're in a long one. */
+function goldPick(picks, current, longCtx){
+  const S = gspace();
+  let best = null, bv = -1;
+  for(const p of picks){
+    const ds = current.map(c=>S.dist(p.game, c)).filter(d=>d!=null);
+    const far = ds.length ? Math.min(1, Math.min(...ds)) : 0.5;
+    const v = (scoreOf(p.game)??0) + 10*far - (longCtx.length && (hoursOf(p.game)||0) >= VERY_LONG ? 5 : 0);
+    if(v > bv){ bv = v; best = p; }
+  }
+  return best;
+}
+function suggestPlot(picks, current, gold){
+  const pos = gmap(), S = gspace();
+  const P = g=>pos.get(g.key);
+  const pts = [...pos.values()], cur = current.filter(P), pk = picks.filter(p=>P(p.game));
+  if(!pk.length || !pts.length) return "";
+  const xs = pts.map(p=>p[0]), ys = pts.map(p=>p[1]);
+  const [x0,x1,y0,y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const W = 360, H = 300, X = x=>18+(x-x0)/(x1-x0||1)*(W-36), Y = y=>H-22-(y-y0)/(y1-y0||1)*(H-44);
+  const short = t=>t.length>20 ? t.slice(0,19)+"…" : t;
+  // Labels: kept inside the plot and moved below the mark when they'd overlap one already placed.
+  const boxes = [];
+  const lab = (x,y,t,below)=>{
+    const s = short(t), w = s.length*6.2, h = 13;
+    let ty = below ? y+17 : y-11;
+    const box = ty=>{ const l = Math.max(2, Math.min(W-2-w, x-w/2)); return {l, r:l+w, t:ty-h+3, b:ty+3}; };
+    const hit = b=>boxes.some(o=>b.l<o.r && b.r>o.l && b.t<o.b && b.b>o.t);
+    let b = box(ty);
+    for(const alt of [below ? y-11 : y+17, ty-14, ty+14, ty-28, ty+28]){ if(!hit(b)) break; ty = alt; b = box(ty); }
+    boxes.push(b);
+    return `<text x="${(b.l+w/2).toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="middle" font-size="11" fill="var(--ink)" stroke="var(--panel)" stroke-width="3" paint-order="stroke">${esc(s)}</text>`;
+  };
+  let svg = pts.filter((_,i)=>i%2===0).map(p=>`<circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="2" fill="var(--muted)" opacity=".25"/>`).join("");
+  for(const p of pk){  // a dashed line to the game it's most like
+    let near = null, nd = 9; for(const c of cur){ const d = S.dist(p.game, c); if(d!=null && d < nd){ nd = d; near = c; } }
+    if(near){ const a = P(p.game), b = P(near); svg += `<line x1="${X(a[0]).toFixed(1)}" y1="${Y(a[1]).toFixed(1)}" x2="${X(b[0]).toFixed(1)}" y2="${Y(b[1]).toFixed(1)}" stroke="var(--muted)" stroke-dasharray="3 3"/>`; }
+  }
+  for(const g of [...cur, ...pk.map(p=>p.game)]){ const [a,b] = P(g); boxes.push({l:X(a)-7, r:X(a)+7, t:Y(b)-7, b:Y(b)+7}); }  // labels avoid the marks too
+  for(const c of cur){ const [a,b] = P(c); svg += `<rect x="${(X(a)-5).toFixed(1)}" y="${(Y(b)-5).toFixed(1)}" width="10" height="10" rx="2" fill="#D85A30"/>` + lab(X(a), Y(b), c.title, true); }
+  for(const p of pk){ const [a,b] = P(p.game);
+    if(p===gold) svg += `<circle cx="${X(a).toFixed(1)}" cy="${Y(b).toFixed(1)}" r="10" fill="none" stroke="#D9A21B" stroke-width="2.5"/>`;
+    svg += `<circle cx="${X(a).toFixed(1)}" cy="${Y(b).toFixed(1)}" r="5.5" fill="#1D9E75"/>` + lab(X(a), Y(b), p.game.title, false); }
+  return `<div class="splot"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Where the suggestions sit among your games by genre">${svg}</svg>
+    <p class="na"><span class="key" style="background:#D85A30;border-radius:2px"></span>Playing now <span class="key" style="background:#1D9E75"></span>Suggestion <span class="key ring"></span>My pick · Gray dots are your library, placed by genre, theme and camera; nearer is more alike. A flat map of many labels, so distances are rough.</p></div>`;
 }
 const tooClose = (g, refs)=>{ const S = gspace(); return refs.find(r=>r!==g && (d=>d!=null && d < S.close)(S.dist(g, r))) || null; };
 /* Style family: one per game, from IGDB genres, perspectives and keywords (first rule that matches).
@@ -1325,6 +1400,7 @@ function openSuggest(mode){
     SUGGEST.slots = mode==="all" ? [null,null,null,null] : SUGGEST.slots.map((p,i)=>i===mode ? null : p);
   }
   const {slots, picks, ctx, longCtx} = suggestions(SUGGEST.slots);
+  const gold = goldPick(picks, ctx.playing, longCtx);
   SUGGEST.slots = slots;
   for(const p of picks) SUGGEST.skip.add(p.game.key);
   saveSuggest();
@@ -1334,9 +1410,9 @@ function openSuggest(mode){
     + `, so those series sit this one out${longCtx.length ? `, and one pick is a breather from ${esc(longCtx[0].title)}` : ""}. One retro, one 2010s and one modern game where the scores allow, plus a wildcard from any era, of any length.`;
   sheet(`<h2>Play next on ${esc(CONSOLES[state.view].label)}</h2>
     <p>${basis}</p>
-    ${picks.length ? `<div class="picks">${slots.map((p,i)=>{ if(!p) return ""; const {game:g,why}=p, a=avg(g); return `<div class="pick" role="button" tabindex="0" data-key="${esc(g.key)}">
+    ${picks.length ? `<div class="picks">${slots.map((p,i)=>{ if(!p) return ""; const {game:g,why}=p, a=avg(g); return `<div class="pick${p===gold?" gold":""}" role="button" tabindex="0" data-key="${esc(g.key)}">
       ${g.cover?`<img src="${esc(g.cover)}" alt="" onerror="this.removeAttribute('src')">`:`<img alt="">`}
-      <span><b>${esc(g.title)}</b><span class="na">${[esc((g.genres||[]).slice(0,2).join(", ")), g.year||""].filter(Boolean).join(" · ")}</span><ul>${why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
+      <span>${p===gold?`<span class="gold-lbl">My pick: the best score for how different it is from what you're playing</span>`:""}<b>${esc(g.title)}</b><span class="na">${[esc((g.genres||[]).slice(0,2).join(", ")), g.year||""].filter(Boolean).join(" · ")}</span><ul>${why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
         ${p.earlier ? (()=>{ const e = p.earlier.game, here = DATA.games.some(y=>y.key===e.key) && [state.view, null].includes(homeTab(e)), to = here ? null : (homeTab(e) || consoleFor(e));
           const where = here ? "this console" : to ? CONSOLES[to].label + (to==="switch2" && (e.nso || e.emu) && !e.platforms.some(x=>x==="Switch"&&!e.nso&&!e.emu) ? " (Switch Online)" : to==="steam" && e.emu ? " (EmuDeck)" : e._catalog ? " (PS Plus)" : "") : e.platforms.join(" / ");
           return `<span class="earlier">But play <b>${esc(p.earlier.as||e.title)}</b>${p.earlier.as?` (in ${esc(e.title)})`:""}${avg(e)!=null?` <span class="${tone(avg(e))}">(${avg(e)})</span>`:""} on ${esc(where)} first. It comes earlier${p.earlier.guide?` in the ${esc(p.earlier.guide.replace(/^The /,""))} series`:" in the series"} and you haven't played it.
@@ -1350,6 +1426,7 @@ function openSuggest(mode){
         <button type="button" class="iconbtn swap" data-swap="${i}" aria-label="Replace ${esc(g.title)} with another suggestion">↻ Replace</button>
         ${!p.sent && consoleFor(g) && !new Set(DATA.games.map(x=>x.key)).has(g.key) ? `<button type="button" class="iconbtn swap" data-send="${i}">Send to ${esc(CONSOLES[consoleFor(g)].label)}</button>` : ""}</span></div>`; }).join("")}</div>`
       : `<p>No more unplayed games with scores on this console.</p>`}
+    ${picks.length ? suggestPlot(picks, ctx.playing, gold) : ""}
     <div class="btns">
       <button value="cancel" class="iconbtn">Close</button>
       <button type="button" class="iconbtn" id="restart" title="Forget replaced games and pick from scratch">Start over</button>
