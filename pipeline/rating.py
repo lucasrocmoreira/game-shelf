@@ -118,7 +118,7 @@ def compute(scores, on=None, model=None, counts=None):
         return None
     c_est = p_est = False
     if C is None and c_on:
-        C, c_est = mu + M["rho"] * (P - mu), True
+        c_est = True  # no critic scores: the players' side alone, marked low-confidence
     if P is None and p_on:
         P, p_est = mu + M["rho"] * (C - mu), True
     parts = [x for x in (C, P) if x is not None]

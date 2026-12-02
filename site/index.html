@@ -604,7 +604,7 @@ function rateGame(scores, on, counts){
   const cOn = CRITICS.some(k=>on.has(k)), pOn = PLAYERS.some(k=>on.has(k));
   if(C==null && P==null) return null;
   let cEst = false, pEst = false;
-  if(C==null && cOn){ C = mu + M.rho*(P-mu); cEst = true; }
+  if(C==null && cOn) cEst = true;  // no critic scores: the players' side alone, marked low-confidence (not pulled toward the average)
   if(P==null && pOn){ P = mu + M.rho*(C-mu); pEst = true; }
   const parts = [C,P].filter(x=>x!=null), score = parts.reduce((a,b)=>a+b,0)/parts.length;
   const conf = (cEst||pEst) ? "low" : (cWeak||pWeak||C==null||P==null) ? "medium" : "high";
@@ -713,7 +713,7 @@ function detail(g){
   else if(g.match==="medium") note = `<p class="note">This match was a close call. If it's the wrong game, use “Wrong match?”.</p>`;
   const rt = rating(g);
   const why = rt ? `<div class="why-score"><p><b class="${tone(avg(g))}">${scoreText(g)}</b> ${rt.C!=null&&rt.P!=null ? "is midway between" : "comes from"} ${pillarLine(g)}${rt.split?` <span class="pill warn">critics ≠ players</span>`:""}</p>
-      ${rt.conf==="low"?`<p class="na">Only ${rt.cEst?"players":"critics"} have rated it, so the ${rt.cEst?"critics":"players"} side is estimated.</p>`:""}
+      ${rt.conf==="low"?`<p class="na">${rt.cEst?"No critic scores, so this is the players' score alone.":"Only critics have rated it, so the players side is estimated."}</p>`:""}
       ${rt.notes.length?`<p class="na">${rt.notes.map(esc).join(". ")}.</p>`:""}</div>` : "";
   if(g._fr) return `<div class="detail">
     <div class="actions"><button type="button" data-act="played-old" class="${g._played?"on":""}">${g._played?"Played ✓":"Mark as played"}</button></div>
