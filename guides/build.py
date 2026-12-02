@@ -68,6 +68,9 @@ def check(g, name):
             for v in vs:
                 if not (v.get("pros") or v.get("cons")) or not v.get("verdict"):
                     errs.append(f"game {gid}: version {v.get('name')!r} needs pros/cons against the others and a verdict")
+        for k in ("tips", "fun_facts"):
+            if k in e and not (isinstance(e[k], list) and all(isinstance(t, str) for t in e[k])):
+                errs.append(f"game {gid}: {k} must be a list of strings")
         for v in vs:
             for k in ("name", "platforms", "best", "pros", "cons", "verdict"):
                 if k not in v:

@@ -145,6 +145,7 @@ details.gd-v summary::-webkit-details-marker{display:none}
 .gd-ver ul{list-style:none;margin:6px 0 0;padding:0}.gd-ver li{padding-left:16px;position:relative;margin:3px 0}
 .gd-ver li.p:before{content:"+";position:absolute;left:2px;color:var(--hi);font-weight:800}
 .gd-ver li.c:before{content:"−";position:absolute;left:2px;color:var(--lo);font-weight:800}
+.gd-x{margin:0;padding-left:18px;font-size:13.5px}.gd-x li{margin:3px 0}
 .gd-ver .vd{margin:6px 0 0;color:var(--muted);font-size:13px}
 .fr-tags{display:flex;flex-wrap:wrap;gap:3px 0;margin-top:2px}
 .tl .sc{font:800 20px/1 var(--display);font-stretch:80%;text-align:right;padding-top:2px}
@@ -1766,6 +1767,11 @@ function gdCompare(v){
     ${(x.pros||[]).length||(x.cons||[]).length ? `<ul>${li(x.pros||[],"p")}${li(x.cons||[],"c")}</ul>` : ""}
     ${x.verdict ? `<p class="vd">${gdText(x.verdict)}</p>` : ""}</div>`).join("")}</div>`;
 }
+function gdExtras(v){  // per-game tips and fun facts
+  const t = v.tips||[], f = v.fun_facts||[];
+  return (t.length ? `<p style="margin:8px 0 2px"><b>Tips</b></p><ul class="gd-x">${t.map(x=>`<li>${gdText(x)}</li>`).join("")}</ul>` : "")
+       + (f.length ? `<p style="margin:8px 0 2px"><b>Fun facts</b></p><ul class="gd-x">${f.map(x=>`<li>${gdText(x)}</li>`).join("")}</ul>` : "");
+}
 function frGuideNext(g, next){  // what the guide says about the app's next game, shown inside the "Your next one" card
   const ids = [next.id, next._for && next._for.id].filter(Boolean);
   const v = (g.games||[]).find(x=>ids.includes(x.game_id));
@@ -1778,8 +1784,9 @@ function frGuideNext(g, next){  // what the guide says about the app's next game
     ${v && v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
     ${sk ? `<p class="gd-warn">Fine to skip: ${gdText(sk.why)}</p>` : ""}
     ${av.map(x=>`<p class="gd-warn">Avoid${x.version?` ${esc(x.version)}`:""}: ${gdText(x.why)}</p>`).join("")}
-    ${v ? `<details><summary>${nv>1?`Compare the ${nv} versions`:"About the game"}</summary>
+    ${v ? `<details><summary>${nv>1?`Compare the ${nv} versions`:"About the game"}${(v.tips||[]).length||(v.fun_facts||[]).length?", tips and facts":""}</summary>
       ${gdCompare(v)}
+      ${gdExtras(v)}
       ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}</details>` : ""}
   </div>`;
 }
@@ -1815,16 +1822,17 @@ function frGuideHtml(g, list){
       ${v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
       ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
       ${gdVersions(v).length>1 ? `<p style="margin:8px 0 4px"><b>Versions compared</b></p>${gdCompare(v)}` : ""}
+      ${gdExtras(v)}
       ${e.missing ? "" : `<button type="button" class="more" data-fropen="${e.id}">Open game</button>`}</div></details>`; }).join("")}
     ${vMain.length!==(g.games||[]).length ? `<button type="button" class="more" data-gdtog="v">${FR.gallV?"Main games only":`Show all ${(g.games||[]).length} games`}</button>` : ""}
     <div class="gd-two">
       <div><h2>Fine to skip</h2>${g.skip.length?`<ul class="plain">${g.skip.map(x=>`<li><b>${esc(G(x.game_id).title)}</b>: ${gdText(x.why)}</li>`).join("")}</ul>`:`<p class="fr-muted">Nothing.</p>`}</div>
       <div><h2>Avoid</h2>${g.avoid.length?`<ul class="plain">${g.avoid.map(x=>`<li><b>${esc(G(x.game_id).title)}</b>${x.version?` (${esc(x.version)})`:""}: ${gdText(x.why)}</li>`).join("")}</ul>`:`<p class="fr-muted">Nothing.</p>`}</div>
     </div>
-    <div class="gd-two">
-      <div><h2>Tips</h2>${ul(g.tips||[],"plain")}</div>
-      <div><h2>Fun facts</h2>${ul(g.fun_facts||[],"plain")}</div>
-    </div>
+    ${(g.tips||[]).length||(g.fun_facts||[]).length ? `<div class="gd-two">
+      ${(g.tips||[]).length ? `<div><h2>Series tips</h2>${ul(g.tips,"plain")}</div>` : ""}
+      ${(g.fun_facts||[]).length ? `<div><h2>Series fun facts</h2>${ul(g.fun_facts,"plain")}</div>` : ""}
+    </div>` : ""}
     ${(g.uncertain||[]).length ? `<h2>${esc((g.written_by||"The writer").split(" ")[0])} wasn't sure about</h2>${ul(g.uncertain,"plain unc")}` : ""}
   </div>`;
 }

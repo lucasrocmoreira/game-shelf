@@ -42,8 +42,9 @@ Use web search as much as it helps, scaled to the franchise:
 - One entry in `games` for **every main game** of the franchise (`type` = "main"). `build.py`
   fails if one is missing.
 - Plus notable spin-offs (good scores, cult classics, important to the series). Skip trivial ones.
-- A remake that has its own `game_id` gets a short entry pointing to the main entry's verdict.
-- Minor games get short entries (one pro, one con); important games get full ones.
+- A remake that has its own `game_id` gets an entry that points to the main entry's comparison.
+- Write as much as each game deserves. There are no word limits: a landmark game with five
+  versions can take several paragraphs, a minor one less. Depth is the point; padding is not.
 
 ## Version comparisons (the heart of the guide)
 
@@ -60,7 +61,7 @@ Then a one-line verdict: who should pick it. Exactly one version is `best`. If a
 single release, list just that one, marked best, with empty pros/cons.
 
 A remake with its own `game_id` still appears as a version in the original's entry, and its own
-entry repeats the same comparison (or a short summary of it).
+entry repeats the same comparison or summarises it.
 
 ## Format
 
@@ -68,24 +69,26 @@ entry repeats the same comparison (or a short summary of it).
 
 ```
 { "id": <franchise id>, "franchise": "<name>", "written_by": "Claude", "written_on": "YYYY-MM-DD",
-  "summary": "2-3 sentences on what the franchise is and how its parts relate.",
-  "evolution": [ {"period": "1987–1994", "title": "...", "text": "2-3 sentences"} ],   // 3-6 eras
+  "summary": "what the franchise is and how its parts relate",
+  "evolution": [ {"period": "1987–1994", "title": "...", "text": "..."} ],   // as many eras as the history needs
   "where_to_start": {"game_id": N, "why": "the best first game for someone who has played nothing"},
   "format": 2,
   "games": [ { "game_id": N,
       "best": {"name": "Title (Platform)", "platforms": ["SNES"]},      // same name as the best version
-      "why": "what the game is, and in one or two sentences why the best version wins",
+      "why": "what the game is and why the best version wins",
       "pros": ["about the game itself"], "cons": ["about the game itself"],
       "versions": [                                                      // best first, then the rest
         {"name": "Title (Platform)", "platforms": ["SNES"], "best": true,
          "pros": ["what it does better than the others"], "cons": ["what it does worse"],
-         "verdict": "one line: who should pick this version"} ],
+         "verdict": "who should pick this version, and why"} ],
+      "tips": ["optional: practical tips for this game, ideally tied to the best version"],
+      "fun_facts": ["optional: trivia about this game, sourced if obscure"],
       "requires": null or "accessory / language / control requirement" } ],
   "orders": [ {"kind": "release|story|newcomer|mechanics|<other>", "label": "...", "why": "...",
-               "games": [ {"game_id": N, "note": null or "short"} ] } ],    // 2-4 orders
+               "games": [ {"game_id": N, "note": null or "..."} ] } ],    // release always, story when there is one, others if useful
   "skip": [ {"game_id": N, "why": "..."} ],
   "avoid": [ {"game_id": N, "version": "the specific bad version", "why": "..."} ],
-  "tips": ["practical, specific"], "fun_facts": ["true, sourced if obscure"],
+  "tips": ["optional: only series-wide tips"], "fun_facts": ["optional: only series-wide trivia"],
   "uncertain": ["what you couldn't confirm"] }
 ```
 
@@ -95,6 +98,12 @@ Platform names: NES, SNES, Game Boy (includes Game Boy Color), GBA, N64, GameCub
 Xbox One, Xbox Series, TurboGrafx-16, Neo Geo, MSX, DOS, Amiga, Other.
 
 Include a `story` order when the franchise has a story to follow, and a `release` order always.
+
+## Tips and fun facts
+
+Attach them to the game they're about, in that game's `tips` and `fun_facts`. Only games that
+have something worth saying get them; most won't. The franchise-level `tips` and `fun_facts` are
+for the few things that apply to the whole series, and may be empty.
 
 ## Style
 
