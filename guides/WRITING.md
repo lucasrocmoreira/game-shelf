@@ -107,6 +107,13 @@ early games have aged badly, and so on. Don't default to the same choice everywh
 
 ## Tips and fun facts
 
+For tips, check IGN's game guides and wikis first (ign.com/wikis/<game-name>, or search
+"<game> IGN tips and tricks" / "<game> IGN guide"): they cover a huge number of games with
+beginner tips, missables, secrets and best early choices. GameFAQs guides and the game's fan wiki
+are good second sources. Pick the few tips that matter most for a first playthrough (missable
+content, things the game doesn't explain, choices with lasting effects), write them in your own
+words, and cite the page. Never copy passages.
+
 Attach them to the game they're about, in that game's `tips` and `fun_facts`. Only games that
 have something worth saying get them; most won't. The franchise-level `tips` and `fun_facts` are
 for the few things that apply to the whole series, and may be empty.
