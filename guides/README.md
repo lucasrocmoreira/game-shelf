@@ -1,7 +1,9 @@
-# Franchise guides (draft, not used by the app yet)
+# Franchise guides
 
 One JSON file per franchise. Claude writes the first version with web research;
-ChatGPT then revises it. Nothing in `site/` reads these files yet.
+ChatGPT can then revise it. `build.py` validates them and publishes `site/guides.json`, which the app
+reads; pushing that file publishes the site without running the full pipeline.
+See `WRITING.md` for how guides are written.
 
 - `franchise_data.json`: the app's export of every franchise (games, ids, scores, your copies).
 - `mario.json`, ...: the guides. Each file is a JSON array with one guide object.
