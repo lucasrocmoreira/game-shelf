@@ -1,7 +1,9 @@
 # How to write a franchise guide
 
 Instructions for whoever writes the next guides (a Claude session, usually a scheduled one).
-`mario.json` is the reference example: match its depth, tone and format.
+Match the depth and tone of the existing guides, but use the format below (format 2): guides
+without `"format": 2` are older drafts that `build.py --todo` lists again so they get rewritten.
+When rewriting one, keep its good research and links, and add what format 2 asks for.
 
 ## What a guide is
 
@@ -28,8 +30,10 @@ Use web search as much as it helps, scaled to the franchise:
 - Prefer reviews and comparisons from Nintendo Life, Digital Foundry, Eurogamer, GameSpot, IGN,
   Nintendo World Report, Hardcore Gaming 101, PCGamingWiki (PC ports), official store pages and
   wikis such as Mario Wiki, Bulbapedia, The Cutting Room Floor.
-- Put a source URL in the text (in parentheses) for any non-obvious claim. Aim for 5+ links in a
-  big guide. Don't state anything you couldn't confirm; put real doubts in `uncertain`.
+- Put a source URL in the text (in parentheses) for any non-obvious claim, especially every
+  version difference. `build.py` requires at least 3 distinct links for a franchise with under 20
+  games in the data, 8 for under 60, and 12 above that. Don't state anything you couldn't confirm;
+  put real doubts in `uncertain`.
 - Current state of the world matters: which versions are still sold, recent remasters and
   Switch 2 Editions, delisted collections, dead online services. Today's date counts.
 
@@ -41,6 +45,23 @@ Use web search as much as it helps, scaled to the franchise:
 - A remake that has its own `game_id` gets a short entry pointing to the main entry's verdict.
 - Minor games get short entries (one pro, one con); important games get full ones.
 
+## Version comparisons (the heart of the guide)
+
+For **every game released in more than one version**, compare the versions explicitly and pick one.
+"Versions" means every release a reader could choose today or in the past: the original, ports to
+other systems, remakes and remasters, collections and compilations (say which version they're based
+on), enhanced editions, re-releases in subscription services or on modern stores when they differ
+(emulation quality, input lag, filters, missing music, censorship, added rewind), and regional
+versions when they differ meaningfully (content, difficulty, translation, 50Hz PAL).
+
+For each version, list concrete differences against the others: content added or cut, controls,
+frame rate and resolution, loading, audio, translation, difficulty, extras, availability today.
+Then a one-line verdict: who should pick it. Exactly one version is `best`. If a game truly had a
+single release, list just that one, marked best, with empty pros/cons.
+
+A remake with its own `game_id` still appears as a version in the original's entry, and its own
+entry repeats the same comparison (or a short summary of it).
+
 ## Format
 
 `guides/<franchise-slug>.json`: a JSON array with one object:
@@ -50,11 +71,15 @@ Use web search as much as it helps, scaled to the franchise:
   "summary": "2-3 sentences on what the franchise is and how its parts relate.",
   "evolution": [ {"period": "1987–1994", "title": "...", "text": "2-3 sentences"} ],   // 3-6 eras
   "where_to_start": {"game_id": N, "why": "the best first game for someone who has played nothing"},
+  "format": 2,
   "games": [ { "game_id": N,
-      "best": {"name": "Title (Platform)", "platforms": ["SNES"]},
-      "why": "what the game is and why this version",
-      "pros": ["specific to this game/version"], "cons": ["specific"],
-      "other_versions": [ {"name": "...", "platforms": ["GBA"], "verdict": "when it's the better pick"} ],
+      "best": {"name": "Title (Platform)", "platforms": ["SNES"]},      // same name as the best version
+      "why": "what the game is, and in one or two sentences why the best version wins",
+      "pros": ["about the game itself"], "cons": ["about the game itself"],
+      "versions": [                                                      // best first, then the rest
+        {"name": "Title (Platform)", "platforms": ["SNES"], "best": true,
+         "pros": ["what it does better than the others"], "cons": ["what it does worse"],
+         "verdict": "one line: who should pick this version"} ],
       "requires": null or "accessory / language / control requirement" } ],
   "orders": [ {"kind": "release|story|newcomer|mechanics|<other>", "label": "...", "why": "...",
                "games": [ {"game_id": N, "note": null or "short"} ] } ],    // 2-4 orders

@@ -14,7 +14,8 @@ PLATFORMS = {"NES", "SNES", "Game Boy", "GBA", "N64", "GameCube", "Wii", "Wii U"
              "PS Vita", "Steam", "PC", "Genesis", "Master System", "Game Gear", "Saturn", "Dreamcast",
              "Sega CD", "32X", "Xbox", "Xbox 360", "Xbox One", "Xbox Series", "TurboGrafx-16", "Neo Geo",
              "MSX", "DOS", "Amiga", "Commodore 64", "Atari", "Game & Watch", "Mac", "Linux", "Other"}
-TOP = ["id", "franchise", "written_by", "written_on", "summary", "evolution", "where_to_start",
+FORMAT = 2  # guides in an older format are listed by --todo again (to be rewritten)
+TOP = ["format", "id", "franchise", "written_by", "written_on", "summary", "evolution", "where_to_start",
        "games", "orders", "skip", "avoid", "tips", "fun_facts", "uncertain"]
 PERSONAL = re.compile(r"\byou own\b|\byour (copy|copies|library|collection|wii|switch|3ds|ps\d|steam deck|emudeck)\b"
                       r"|\byou'?re (playing|already)\b|\byou'?ve (played|finished)\b|\balready played\b", re.I)
@@ -43,13 +44,37 @@ def check(g, name):
     miss = mains - set(covered)
     if miss:
         errs.append(f"main games without an entry: {sorted(miss)}")
+    if g.get("format") != FORMAT:
+        errs.append(f"format must be {FORMAT}")
+    info = {x["id"]: x for x in f["games"]}
     for e in g.get("games", []):
-        for k in ("best", "why", "pros", "cons", "other_versions", "requires"):
+        gid = e.get("game_id")
+        for k in ("best", "why", "pros", "cons", "versions", "requires"):
             if k not in e:
-                errs.append(f"game {e.get('game_id')}: missing {k}")
-        for p in (e.get("best") or {}).get("platforms", []) + [p for o in e.get("other_versions", []) for p in o.get("platforms", [])]:
-            if p not in PLATFORMS:
-                errs.append(f"game {e.get('game_id')}: unknown platform {p!r}")
+                errs.append(f"game {gid}: missing {k}")
+        vs = e.get("versions") or []
+        if not vs:
+            errs.append(f"game {gid}: versions is empty (list the one release, marked best)")
+            continue
+        bests = [v for v in vs if v.get("best")]
+        if len(bests) != 1:
+            errs.append(f"game {gid}: exactly one version must have best: true")
+        elif bests[0].get("name") != (e.get("best") or {}).get("name"):
+            errs.append(f"game {gid}: best.name must match the version marked best")
+        x = info.get(gid) or {}
+        if (x.get("remakes") or x.get("remake_of")) and len(vs) < 2:
+            errs.append(f"game {gid}: has a remake/original in the data, so compare at least 2 versions")
+        if len(vs) > 1:
+            for v in vs:
+                if not (v.get("pros") or v.get("cons")) or not v.get("verdict"):
+                    errs.append(f"game {gid}: version {v.get('name')!r} needs pros/cons against the others and a verdict")
+        for v in vs:
+            for k in ("name", "platforms", "best", "pros", "cons", "verdict"):
+                if k not in v:
+                    errs.append(f"game {gid}: version {v.get('name')!r} missing {k}")
+            for p in v.get("platforms", []):
+                if p not in PLATFORMS:
+                    errs.append(f"game {gid}: unknown platform {p!r}")
     ws = g.get("where_to_start") or {}
     if ws.get("game_id") not in ids:
         errs.append("where_to_start.game_id not in franchise")
@@ -62,6 +87,10 @@ def check(g, name):
             if x.get("game_id") not in ids:
                 errs.append(f"order {o.get('label')}: unknown game_id {x.get('game_id')}")
     text = json.dumps(g, ensure_ascii=False)
+    links = len(set(re.findall(r"https?://[^\s)\"]+", text)))
+    need = 3 if len(f["games"]) < 20 else 8 if len(f["games"]) < 60 else 12
+    if len(f["games"]) >= 5 and links < need:
+        errs.append(f"only {links} distinct source links; a franchise this size needs at least {need}")
     if "—" in text:
         errs.append("contains an em dash")
     for m in PERSONAL.finditer(text):
@@ -70,7 +99,7 @@ def check(g, name):
 
 
 def main():
-    done = {}
+    done, legacy = {}, {}
     errs = []
     for p in guide_files():
         try:
@@ -79,6 +108,9 @@ def main():
             errs.append(f"{p.name}: invalid JSON ({ex})")
             continue
         for g in (arr if isinstance(arr, list) else [arr]):
+            if g.get("format") != FORMAT:  # old format: still published, but listed by --todo for a rewrite
+                legacy[g.get("id")] = g
+                continue
             errs += check(g, p.name)
             done[g.get("id")] = g
     if "--todo" in sys.argv:
@@ -92,8 +124,9 @@ def main():
         print("\n".join(errs))
         sys.exit(1)
     out = ROOT.parent / "site" / "guides.json"
-    out.write_text(json.dumps({str(k): v for k, v in done.items()}, ensure_ascii=False))
-    print(f"ok: {len(done)} guides -> {out}")
+    pub = {**legacy, **done}
+    out.write_text(json.dumps({str(k): v for k, v in pub.items()}, ensure_ascii=False))
+    print(f"ok: {len(done)} guides, plus {len(legacy)} in the old format still to rewrite -> {out}")
 
 
 if __name__ == "__main__":

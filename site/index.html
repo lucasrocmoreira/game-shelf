@@ -136,6 +136,16 @@ details.gd-v summary::-webkit-details-marker{display:none}
 .gd-next .gd-pc{grid-template-columns:1fr}.gd-next a{color:var(--accent)}
 .gd-next ul{margin:2px 0 0;padding-left:16px}
 .gd-next summary{cursor:pointer;color:var(--accent);font-weight:600;margin-top:6px}
+.gd-cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:6px 0}
+.gd-ver{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--panel);font-size:13.5px}
+.gd-ver.best{border:2px solid var(--hi)}
+.gd-ver .vh{display:flex;gap:6px;align-items:flex-start;justify-content:space-between}
+.gd-ver .vh b{font:600 14px/1.3 var(--body)}
+.gd-best{font:700 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--hi);border-radius:999px;padding:2px 8px;flex:0 0 auto}
+.gd-ver ul{list-style:none;margin:6px 0 0;padding:0}.gd-ver li{padding-left:16px;position:relative;margin:3px 0}
+.gd-ver li.p:before{content:"+";position:absolute;left:2px;color:var(--hi);font-weight:800}
+.gd-ver li.c:before{content:"−";position:absolute;left:2px;color:var(--lo);font-weight:800}
+.gd-ver .vd{margin:6px 0 0;color:var(--muted);font-size:13px}
 .fr-tags{display:flex;flex-wrap:wrap;gap:3px 0;margin-top:2px}
 .tl .sc{font:800 20px/1 var(--display);font-stretch:80%;text-align:right;padding-top:2px}
 
@@ -1743,21 +1753,34 @@ function gdText(t){  // escape, then turn source URLs into short links
     let host = url; try{ host = new URL(url.replace(/&amp;/g,"&")).hostname.replace(/^www\./,""); }catch(e){}
     return `<a href="${url}" target="_blank" rel="noopener">${esc(host)}</a>${tail}`; });
 }
+function gdVersions(v){  // format 2 has versions[]; older guides have best + other_versions
+  if(v.versions && v.versions.length) return v.versions;
+  return [{name:v.best.name, best:true, pros:[], cons:[], verdict:""}, ...(v.other_versions||[]).map(o=>({name:o.name, best:false, pros:[], cons:[], verdict:o.verdict}))];
+}
+function gdCompare(v){
+  const vs = gdVersions(v);
+  if(vs.length < 2) return `<p class="fr-muted" style="margin:6px 0">Only one version was released.</p>`;
+  const li = (arr, cls)=>arr.map(t=>`<li class="${cls}">${gdText(t)}</li>`).join("");
+  return `<div class="gd-cmp">${vs.map(x=>`<div class="gd-ver${x.best?" best":""}">
+    <div class="vh"><b>${esc(x.name)}</b>${x.best?`<span class="gd-best">Best</span>`:""}</div>
+    ${(x.pros||[]).length||(x.cons||[]).length ? `<ul>${li(x.pros||[],"p")}${li(x.cons||[],"c")}</ul>` : ""}
+    ${x.verdict ? `<p class="vd">${gdText(x.verdict)}</p>` : ""}</div>`).join("")}</div>`;
+}
 function frGuideNext(g, next){  // what the guide says about the app's next game, shown inside the "Your next one" card
   const ids = [next.id, next._for && next._for.id].filter(Boolean);
   const v = (g.games||[]).find(x=>ids.includes(x.game_id));
   const sk = (g.skip||[]).find(x=>ids.includes(x.game_id)), av = (g.avoid||[]).filter(x=>ids.includes(x.game_id));
   if(!v && !sk && !av.length) return "";
   const ul = arr=>`<ul>${arr.map(t=>`<li>${gdText(t)}</li>`).join("")}</ul>`;
-  const more = v && (v.pros.length || v.cons.length || v.other_versions.length);
+  const nv = v ? gdVersions(v).length : 0;
   return `<div class="gd-next"><span class="lbl">From the guide</span>
     ${v ? `<p><b>Best version:</b> ${gdText(v.best.name)}</p><p>${gdText(v.why)}</p>` : ""}
     ${v && v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
     ${sk ? `<p class="gd-warn">Fine to skip: ${gdText(sk.why)}</p>` : ""}
     ${av.map(x=>`<p class="gd-warn">Avoid${x.version?` ${esc(x.version)}`:""}: ${gdText(x.why)}</p>`).join("")}
-    ${more ? `<details><summary>Pros, cons and other versions</summary>
-      ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">Pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
-      ${v.other_versions.length ? `<p style="margin:6px 0 2px"><b>Other versions</b></p><ul>${v.other_versions.map(c=>`<li>${esc(c.name)}: ${gdText(c.verdict)}</li>`).join("")}</ul>` : ""}</details>` : ""}
+    ${v ? `<details><summary>${nv>1?`Compare the ${nv} versions`:"About the game"}</summary>
+      ${gdCompare(v)}
+      ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}</details>` : ""}
   </div>`;
 }
 function frGuideHtml(g, list){
@@ -1787,11 +1810,11 @@ function frGuideHtml(g, list){
     <ol class="gd-list">${oGames.map((x,i)=>{ const e = G(x.game_id); return `<li><span class="n">${i+1}</span>${cv(e,"sm")}<span class="t">${name(e)}${st(e)}<small>${e.year||""}${x.note?" · "+gdText(x.note):""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></li>`; }).join("")}</ol>
     ${oGames.length!==o.games.length || FR.gallO ? `<button type="button" class="more" data-gdtog="o">${FR.gallO?"Main games only":`Show spin-offs too (${o.games.length})`}</button>` : ""}` : ""}
     <h2>Best version of each game</h2>
-    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}<small>${gdText(v.best.name)}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
+    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}<small>Best: ${gdText(v.best.name)}${gdVersions(v).length>1?` · ${gdVersions(v).length} versions`:""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
       <div class="gd-vb"><p style="margin:0 0 6px">${gdText(v.why)}</p>
       ${v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
-      ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">Pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
-      ${v.other_versions.length ? `<p style="margin:6px 0 2px"><b>Other versions</b></p><ul class="plain">${v.other_versions.map(c=>`<li>${esc(c.name)}: ${gdText(c.verdict)}</li>`).join("")}</ul>` : ""}
+      ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
+      ${gdVersions(v).length>1 ? `<p style="margin:8px 0 4px"><b>Versions compared</b></p>${gdCompare(v)}` : ""}
       ${e.missing ? "" : `<button type="button" class="more" data-fropen="${e.id}">Open game</button>`}</div></details>`; }).join("")}
     ${vMain.length!==(g.games||[]).length ? `<button type="button" class="more" data-gdtog="v">${FR.gallV?"Main games only":`Show all ${(g.games||[]).length} games`}</button>` : ""}
     <div class="gd-two">
