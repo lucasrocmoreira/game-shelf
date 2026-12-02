@@ -1852,7 +1852,7 @@ function frGuideHtml(g, list){
       ${(g.tips||[]).length ? `<div><h2>Series tips</h2>${ul(g.tips,"plain")}</div>` : ""}
       ${(g.fun_facts||[]).length ? `<div><h2>Series fun facts</h2>${ul(g.fun_facts,"plain")}</div>` : ""}
     </div>` : ""}
-    ${(g.uncertain||[]).length ? `<h2>${esc((g.written_by||"The writer").split(" ")[0])} wasn't sure about</h2>${ul(g.uncertain,"plain unc")}` : ""}
+    ${(g.uncertain||[]).length ? `<h2>Still unconfirmed</h2>${ul(g.uncertain,"plain unc")}` : ""}
   </div>`;
 }
 function frRow(e){

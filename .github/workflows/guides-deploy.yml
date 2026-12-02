@@ -1,15 +1,16 @@
 name: Publish franchise guides
 
-# A new guide only changes site/guides.json, so publish the site as committed
-# instead of running the whole update pipeline.
+# Any change to a guide (from Claude, ChatGPT or by hand) is validated with guides/build.py,
+# which rebuilds site/guides.json; the site is then published as committed, without running
+# the whole update pipeline. If a guide is invalid, this run fails and nothing is published.
 on:
   push:
     branches: [main]
-    paths: ["site/guides.json"]
+    paths: ["guides/*.json", "site/guides.json"]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -22,6 +23,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Validate guides and rebuild site/guides.json
+        run: python3 guides/build.py
+      - name: Commit the rebuilt site/guides.json if it changed
+        run: |
+          if ! git diff --quiet site/guides.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git add site/guides.json
+            git commit -m "Rebuild site/guides.json [skip ci]"
+            for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 8; done
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
