@@ -1745,20 +1745,19 @@ function gdText(t){  // escape, then turn source URLs into short links
 }
 function frGuideNext(g, next){  // what the guide says about the app's next game, shown inside the "Your next one" card
   const ids = [next.id, next._for && next._for.id].filter(Boolean);
-  const v = g.versions.find(x=>ids.includes(x.game_id));
+  const v = (g.games||[]).find(x=>ids.includes(x.game_id));
   const sk = (g.skip||[]).find(x=>ids.includes(x.game_id)), av = (g.avoid||[]).filter(x=>ids.includes(x.game_id));
   if(!v && !sk && !av.length) return "";
   const ul = arr=>`<ul>${arr.map(t=>`<li>${gdText(t)}</li>`).join("")}</ul>`;
-  const more = v && (v.pros.length || v.cons.length || v.other_copies.length || v.not_owned_alternative);
+  const more = v && (v.pros.length || v.cons.length || v.other_versions.length);
   return `<div class="gd-next"><span class="lbl">From the guide</span>
-    ${v ? `<p><b>Best version:</b> ${gdText(v.play)}</p><p>${gdText(v.why)}</p>` : ""}
-    ${v && v.disagrees_with_app ? `<p class="gd-warn">${gdText(v.disagrees_with_app)}</p>` : ""}
+    ${v ? `<p><b>Best version:</b> ${gdText(v.best.name)}</p><p>${gdText(v.why)}</p>` : ""}
+    ${v && v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
     ${sk ? `<p class="gd-warn">Fine to skip: ${gdText(sk.why)}</p>` : ""}
     ${av.map(x=>`<p class="gd-warn">Avoid${x.version?` ${esc(x.version)}`:""}: ${gdText(x.why)}</p>`).join("")}
-    ${more ? `<details><summary>Pros, cons and your other copies</summary>
+    ${more ? `<details><summary>Pros, cons and other versions</summary>
       ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">Pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
-      ${v.other_copies.length ? `<p style="margin:6px 0 2px"><b>Your other copies</b></p><ul>${v.other_copies.map(c=>`<li>${esc(c.copy)}: ${gdText(c.verdict)}</li>`).join("")}</ul>` : ""}
-      ${v.not_owned_alternative ? `<p class="fr-muted">Not owned: ${gdText(v.not_owned_alternative)}</p>` : ""}</details>` : ""}
+      ${v.other_versions.length ? `<p style="margin:6px 0 2px"><b>Other versions</b></p><ul>${v.other_versions.map(c=>`<li>${esc(c.name)}: ${gdText(c.verdict)}</li>`).join("")}</ul>` : ""}</details>` : ""}
   </div>`;
 }
 function frGuideHtml(g, list){
@@ -1772,8 +1771,8 @@ function frGuideHtml(g, list){
   if(FR.gord >= orders.length) FR.gord = 0;
   const o = orders[FR.gord];
   const oGames = o ? (FR.gallO ? o.games : o.games.filter(x=>isMain(G(x.game_id)))) : [];
-  const vMain = g.versions.filter(v=>isMain(G(v.game_id)));
-  const vers = FR.gallV ? g.versions : vMain;
+  const vMain = (g.games||[]).filter(v=>isMain(G(v.game_id)));
+  const vers = FR.gallV ? (g.games||[]) : vMain;
   const s = g.where_to_start && G(g.where_to_start.game_id);
   const ul = (arr, cls)=>`<ul${cls?` class="${cls}"`:""}>${arr.map(t=>`<li>${gdText(t)}</li>`).join("")}</ul>`;
   return `<div class="gd">
@@ -1787,15 +1786,14 @@ function frGuideHtml(g, list){
     <p class="fr-muted" style="margin:4px 0 6px">${gdText(o.why)}</p>
     <ol class="gd-list">${oGames.map((x,i)=>{ const e = G(x.game_id); return `<li><span class="n">${i+1}</span>${cv(e,"sm")}<span class="t">${name(e)}${st(e)}<small>${e.year||""}${x.note?" · "+gdText(x.note):""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></li>`; }).join("")}</ol>
     ${oGames.length!==o.games.length || FR.gallO ? `<button type="button" class="more" data-gdtog="o">${FR.gallO?"Main games only":`Show spin-offs too (${o.games.length})`}</button>` : ""}` : ""}
-    <h2>Which copy to play</h2>
-    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}<small>${gdText(v.play)}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
+    <h2>Best version of each game</h2>
+    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}<small>${gdText(v.best.name)}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
       <div class="gd-vb"><p style="margin:0 0 6px">${gdText(v.why)}</p>
+      ${v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
       ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">Pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
-      ${v.other_copies.length ? `<p style="margin:6px 0 2px"><b>Your other copies</b></p><ul class="plain">${v.other_copies.map(c=>`<li>${esc(c.copy)}: ${gdText(c.verdict)}</li>`).join("")}</ul>` : ""}
-      ${v.not_owned_alternative ? `<p class="fr-muted">Not owned: ${gdText(v.not_owned_alternative)}</p>` : ""}
-      ${v.disagrees_with_app ? `<p class="gd-warn">Differs from the app's pick: ${gdText(v.disagrees_with_app)}</p>` : ""}
+      ${v.other_versions.length ? `<p style="margin:6px 0 2px"><b>Other versions</b></p><ul class="plain">${v.other_versions.map(c=>`<li>${esc(c.name)}: ${gdText(c.verdict)}</li>`).join("")}</ul>` : ""}
       ${e.missing ? "" : `<button type="button" class="more" data-fropen="${e.id}">Open game</button>`}</div></details>`; }).join("")}
-    ${vMain.length!==g.versions.length ? `<button type="button" class="more" data-gdtog="v">${FR.gallV?"Main games only":`Show all ${g.versions.length} games`}</button>` : ""}
+    ${vMain.length!==(g.games||[]).length ? `<button type="button" class="more" data-gdtog="v">${FR.gallV?"Main games only":`Show all ${(g.games||[]).length} games`}</button>` : ""}
     <div class="gd-two">
       <div><h2>Fine to skip</h2>${g.skip.length?`<ul class="plain">${g.skip.map(x=>`<li><b>${esc(G(x.game_id).title)}</b>: ${gdText(x.why)}</li>`).join("")}</ul>`:`<p class="fr-muted">Nothing.</p>`}</div>
       <div><h2>Avoid</h2>${g.avoid.length?`<ul class="plain">${g.avoid.map(x=>`<li><b>${esc(G(x.game_id).title)}</b>${x.version?` (${esc(x.version)})`:""}: ${gdText(x.why)}</li>`).join("")}</ul>`:`<p class="fr-muted">Nothing.</p>`}</div>
