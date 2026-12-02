@@ -86,6 +86,8 @@ entry repeats the same comparison or summarises it.
       "requires": null or "accessory / language / control requirement" } ],
   "orders": [ {"kind": "release|story|newcomer|mechanics|<other>", "label": "...", "why": "...",
                "games": [ {"game_id": N, "note": null or "..."} ] } ],    // release always, story when there is one, others if useful
+                                                // exactly one order also has "preferred": true and
+                                                // "preferred_why": "why this is the order to follow"
   "skip": [ {"game_id": N, "why": "..."} ],
   "avoid": [ {"game_id": N, "version": "the specific bad version", "why": "..."} ],
   "tips": ["optional: only series-wide tips"], "fun_facts": ["optional: only series-wide trivia"],
@@ -98,6 +100,10 @@ Platform names: NES, SNES, Game Boy (includes Game Boy Color), GBA, N64, GameCub
 Xbox One, Xbox Series, TurboGrafx-16, Neo Geo, MSX, DOS, Amiga, Other.
 
 Include a `story` order when the franchise has a story to follow, and a `release` order always.
+Mark the one order you'd recommend for this particular series as `preferred` and explain why in
+`preferred_why`. It should depend on the franchise: story order for a tight saga, release order
+when mechanics build on each other, a curated "best first" order for sprawling series where the
+early games have aged badly, and so on. Don't default to the same choice everywhere.
 
 ## Tips and fun facts
 

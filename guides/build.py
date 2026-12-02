@@ -85,6 +85,11 @@ def check(g, name):
         for x in g.get(sec, []):
             if x.get("game_id") not in ids:
                 errs.append(f"{sec}: unknown game_id {x.get('game_id')}")
+    prefs = [o for o in g.get("orders", []) if o.get("preferred")]
+    if len(prefs) != 1:
+        errs.append("exactly one order must have preferred: true")
+    elif not prefs[0].get("preferred_why"):
+        errs.append("the preferred order needs a preferred_why")
     for o in g.get("orders", []):
         for x in o.get("games", []):
             if x.get("game_id") not in ids:
