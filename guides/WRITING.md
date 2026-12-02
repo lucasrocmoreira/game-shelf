@@ -80,7 +80,9 @@ entry repeats the same comparison or summarises it.
       "versions": [                                                      // best first, then the rest
         {"name": "Title (Platform)", "platforms": ["SNES"], "best": true,
          "pros": ["what it does better than the others"], "cons": ["what it does worse"],
-         "verdict": "who should pick this version, and why"} ],
+         "verdict": "who should pick this version, and why",
+         "avoid": null or "why to stay away from this version (broken port, censored, cut content...)"} ],
+      "skip": null or "why the whole game is fine to skip",
       "tips": ["optional: practical tips for this game, ideally tied to the best version"],
       "fun_facts": ["optional: trivia about this game, sourced if obscure"],
       "requires": null or "accessory / language / control requirement" } ],
@@ -88,8 +90,6 @@ entry repeats the same comparison or summarises it.
                "games": [ {"game_id": N, "note": null or "..."} ] } ],    // release always, story when there is one, others if useful
                                                 // exactly one order also has "preferred": true and
                                                 // "preferred_why": "why this is the order to follow"
-  "skip": [ {"game_id": N, "why": "..."} ],
-  "avoid": [ {"game_id": N, "version": "the specific bad version", "why": "..."} ],
   "tips": ["optional: only series-wide tips"], "fun_facts": ["optional: only series-wide trivia"],
   "uncertain": ["what you couldn't confirm"] }
 ```
@@ -104,6 +104,12 @@ Mark the one order you'd recommend for this particular series as `preferred` and
 `preferred_why`. It should depend on the franchise: story order for a tight saga, release order
 when mechanics build on each other, a curated "best first" order for sprawling series where the
 early games have aged badly, and so on. Don't default to the same choice everywhere.
+
+## Skip and avoid
+
+Both live inside each game. `skip` (on the game) says the whole game is fine to skip and why:
+weak, superseded, or optional for the series. `avoid` (on a version) flags a version to stay away
+from even though the game is good. Most games have neither.
 
 ## Tips and fun facts
 

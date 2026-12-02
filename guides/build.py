@@ -16,7 +16,7 @@ PLATFORMS = {"NES", "SNES", "Game Boy", "GBA", "N64", "GameCube", "Wii", "Wii U"
              "MSX", "DOS", "Amiga", "Commodore 64", "Atari", "Game & Watch", "Mac", "Linux", "Other"}
 FORMAT = 2  # guides in an older format are listed by --todo again (to be rewritten)
 TOP = ["format", "id", "franchise", "written_by", "written_on", "summary", "evolution", "where_to_start",
-       "games", "orders", "skip", "avoid", "tips", "fun_facts", "uncertain"]
+       "games", "orders", "tips", "fun_facts", "uncertain"]
 PERSONAL = re.compile(r"\byou own\b|\byour (copy|copies|library|collection|wii|switch|3ds|ps\d|steam deck|emudeck)\b"
                       r"|\byou'?re (playing|already)\b|\byou'?ve (played|finished)\b|\balready played\b", re.I)
 
@@ -81,6 +81,14 @@ def check(g, name):
     ws = g.get("where_to_start") or {}
     if ws.get("game_id") not in ids:
         errs.append("where_to_start.game_id not in franchise")
+    if "skip" in g or "avoid" in g:
+        errs.append("skip/avoid belong in each game (game 'skip', version 'avoid'), not at the top level")
+    for e in g.get("games", []):
+        if e.get("skip") is not None and not (isinstance(e["skip"], str) and e["skip"].strip()):
+            errs.append(f"game {e.get('game_id')}: skip must be null or a reason")
+        for v in e.get("versions") or []:
+            if v.get("avoid") and v.get("best"):
+                errs.append(f"game {e.get('game_id')}: the best version can't be marked avoid")
     for sec in ("skip", "avoid"):
         for x in g.get(sec, []):
             if x.get("game_id") not in ids:

@@ -149,6 +149,11 @@ details.gd-v summary::-webkit-details-marker{display:none}
 .gd .tabs button.gd-pref[aria-selected="true"]{border-bottom-color:#D9A21B;color:#B5850F}
 .gd-prefbox{border:2px solid #D9A21B;background:color-mix(in srgb,#D9A21B 9%,var(--bg));border-radius:10px;padding:8px 10px;margin:0 0 8px;font-size:14px}
 .gd-pref-list{border-left:3px solid #D9A21B;padding-left:8px}
+.gd-chip{display:inline-block;font:700 11px var(--body);letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.gd-warn .gd-chip{margin:0 4px 0 0}
+.gd-chip.skip{background:color-mix(in srgb,var(--mid) 18%,transparent);color:var(--mid)}
+.gd-chip.avoid{background:color-mix(in srgb,var(--lo) 16%,transparent);color:var(--lo)}
+.gd-ver.bad{border-color:color-mix(in srgb,var(--lo) 50%,var(--line))}
 .gd-x{margin:0;padding-left:18px;font-size:13.5px}.gd-x li{margin:3px 0}
 .gd-ver .vd{margin:6px 0 0;color:var(--muted);font-size:13px}
 .fr-tags{display:flex;flex-wrap:wrap;gap:3px 0;margin-top:2px}
@@ -1758,6 +1763,17 @@ function gdText(t){  // escape, then turn source URLs into short links
     let host = url; try{ host = new URL(url.replace(/&amp;/g,"&")).hostname.replace(/^www\./,""); }catch(e){}
     return `<a href="${url}" target="_blank" rel="noopener">${esc(host)}</a>${tail}`; });
 }
+function gdNorm(g){  // older guides keep skip/avoid as franchise lists: attach them to their games
+  if(g._norm) return g; g._norm = true;
+  const by = new Map((g.games||[]).map(e=>[e.game_id, e]));
+  (g.skip||[]).forEach(x=>{ const e = by.get(x.game_id); if(e && !e.skip) e.skip = x.why; });
+  (g.avoid||[]).forEach(x=>{ const e = by.get(x.game_id); if(e) (e._avoid = e._avoid||[]).push(x); });
+  return g;
+}
+function gdFlags(v){  // "fine to skip" and avoid notes for one game
+  return (v.skip ? `<p class="gd-warn"><span class="gd-chip skip">Fine to skip</span> ${gdText(v.skip)}</p>` : "")
+    + (v._avoid||[]).map(x=>`<p class="gd-warn"><span class="gd-chip avoid">Avoid</span> ${x.version?`<b>${esc(x.version)}</b>: `:""}${gdText(x.why)}</p>`).join("");
+}
 function gdVersions(v){  // format 2 has versions[]; older guides have best + other_versions
   if(v.versions && v.versions.length) return v.versions;
   return [{name:v.best.name, best:true, pros:[], cons:[], verdict:""}, ...(v.other_versions||[]).map(o=>({name:o.name, best:false, pros:[], cons:[], verdict:o.verdict}))];
@@ -1766,8 +1782,9 @@ function gdCompare(v){
   const vs = gdVersions(v);
   if(vs.length < 2) return `<p class="fr-muted" style="margin:6px 0">Only one version was released.</p>`;
   const li = (arr, cls)=>arr.map(t=>`<li class="${cls}">${gdText(t)}</li>`).join("");
-  return `<div class="gd-cmp">${vs.map(x=>`<div class="gd-ver${x.best?" best":""}">
-    <div class="vh"><b>${esc(x.name)}</b>${x.best?`<span class="gd-best">Best</span>`:""}</div>
+  return `<div class="gd-cmp">${vs.map(x=>`<div class="gd-ver${x.best?" best":x.avoid?" bad":""}">
+    <div class="vh"><b>${esc(x.name)}</b>${x.best?`<span class="gd-best">Best</span>`:x.avoid?`<span class="gd-chip avoid">Avoid</span>`:""}</div>
+    ${x.avoid ? `<p class="vd" style="color:var(--lo);margin-top:4px">${gdText(x.avoid)}</p>` : ""}
     ${(x.pros||[]).length||(x.cons||[]).length ? `<ul>${li(x.pros||[],"p")}${li(x.cons||[],"c")}</ul>` : ""}
     ${x.verdict ? `<p class="vd">${gdText(x.verdict)}</p>` : ""}</div>`).join("")}</div>`;
 }
@@ -1779,22 +1796,22 @@ function gdExtras(v){  // per-game tips and fun facts
 function frGuideNext(g, next){  // what the guide says about the app's next game, shown inside the "Your next one" card
   const ids = [next.id, next._for && next._for.id].filter(Boolean);
   const v = (g.games||[]).find(x=>ids.includes(x.game_id));
-  const sk = (g.skip||[]).find(x=>ids.includes(x.game_id)), av = (g.avoid||[]).filter(x=>ids.includes(x.game_id));
-  if(!v && !sk && !av.length) return "";
+  gdNorm(g);
+  if(!v) return "";
   const ul = arr=>`<ul>${arr.map(t=>`<li>${gdText(t)}</li>`).join("")}</ul>`;
   const nv = v ? gdVersions(v).length : 0;
   return `<div class="gd-next"><span class="lbl">From the guide</span>
-    ${v ? `<p><b>Best version:</b> ${gdText(v.best.name)}</p><p>${gdText(v.why)}</p>` : ""}
-    ${v && v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
-    ${sk ? `<p class="gd-warn">Fine to skip: ${gdText(sk.why)}</p>` : ""}
-    ${av.map(x=>`<p class="gd-warn">Avoid${x.version?` ${esc(x.version)}`:""}: ${gdText(x.why)}</p>`).join("")}
-    ${v ? `<details><summary>${nv>1?`Compare the ${nv} versions`:"About the game"}${(v.tips||[]).length||(v.fun_facts||[]).length?", tips and facts":""}</summary>
+    ${`<p><b>Best version:</b> ${gdText(v.best.name)}</p><p>${gdText(v.why)}</p>`}
+    ${v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
+    ${gdFlags(v)}
+    ${`<details><summary>${nv>1?`Compare the ${nv} versions`:"About the game"}${(v.tips||[]).length||(v.fun_facts||[]).length?", tips and facts":""}</summary>
       ${gdCompare(v)}
       ${gdExtras(v)}
-      ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}</details>` : ""}
+      ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}</details>`}
   </div>`;
 }
 function frGuideHtml(g, list){
+  gdNorm(g);
   const byId = new Map(list.map(e=>[e.id, e]));
   const G = id=>byId.get(id) || {id, title:"Game "+id, missing:true};
   const st = e=>e.status==="played"||e.coveredBy ? `<span class="gd-tag done">Played</span>` : e.status==="playing" ? `<span class="gd-tag done">Playing</span>` : e.status==="missing" ? `<span class="gd-tag">Not owned</span>` : "";
@@ -1823,18 +1840,14 @@ function frGuideHtml(g, list){
     <ol class="gd-list${o.preferred?" gd-pref-list":""}">${oGames.map((x,i)=>{ const e = G(x.game_id); return `<li><span class="n">${i+1}</span>${cv(e,"sm")}<span class="t">${name(e)}${st(e)}<small>${e.year||""}${x.note?" · "+gdText(x.note):""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></li>`; }).join("")}</ol>
     ${oGames.length!==o.games.length || FR.gallO ? `<button type="button" class="more" data-gdtog="o">${FR.gallO?"Main games only":`Show spin-offs too (${o.games.length})`}</button>` : ""}` : ""}
     <h2>Best version of each game</h2>
-    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}<small>Best: ${gdText(v.best.name)}${gdVersions(v).length>1?` · ${gdVersions(v).length} versions`:""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
-      <div class="gd-vb"><p style="margin:0 0 6px">${gdText(v.why)}</p>
+    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}${v.skip?`<span class="gd-chip skip">Fine to skip</span>`:""}${(v._avoid||[]).length||gdVersions(v).some(x=>x.avoid)?`<span class="gd-chip avoid">Avoid a version</span>`:""}<small>Best: ${gdText(v.best.name)}${gdVersions(v).length>1?` · ${gdVersions(v).length} versions`:""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
+      <div class="gd-vb">${gdFlags(v)}<p style="margin:0 0 6px">${gdText(v.why)}</p>
       ${v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
       ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
       ${gdVersions(v).length>1 ? `<p style="margin:8px 0 4px"><b>Versions compared</b></p>${gdCompare(v)}` : ""}
       ${gdExtras(v)}
       ${e.missing ? "" : `<button type="button" class="more" data-fropen="${e.id}">Open game</button>`}</div></details>`; }).join("")}
     ${vMain.length!==(g.games||[]).length ? `<button type="button" class="more" data-gdtog="v">${FR.gallV?"Main games only":`Show all ${(g.games||[]).length} games`}</button>` : ""}
-    <div class="gd-two">
-      <div><h2>Fine to skip</h2>${g.skip.length?`<ul class="plain">${g.skip.map(x=>`<li><b>${esc(G(x.game_id).title)}</b>: ${gdText(x.why)}</li>`).join("")}</ul>`:`<p class="fr-muted">Nothing.</p>`}</div>
-      <div><h2>Avoid</h2>${g.avoid.length?`<ul class="plain">${g.avoid.map(x=>`<li><b>${esc(G(x.game_id).title)}</b>${x.version?` (${esc(x.version)})`:""}: ${gdText(x.why)}</li>`).join("")}</ul>`:`<p class="fr-muted">Nothing.</p>`}</div>
-    </div>
     ${(g.tips||[]).length||(g.fun_facts||[]).length ? `<div class="gd-two">
       ${(g.tips||[]).length ? `<div><h2>Series tips</h2>${ul(g.tips,"plain")}</div>` : ""}
       ${(g.fun_facts||[]).length ? `<div><h2>Series fun facts</h2>${ul(g.fun_facts,"plain")}</div>` : ""}
