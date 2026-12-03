@@ -1,0 +1,1946 @@
+[
+ {
+  "format": 2,
+  "id": 789,
+  "franchise": "Kirby",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "HAL Laboratory's pink puffball, created by Masahiro Sakurai in 1992 as a platformer for beginners. Kirby inhales enemies and, since Kirby's Adventure (1993), copies their abilities. The main games are mostly self-contained 2D platformers, each adding one idea (ability mixing, helpers, animal friends, Super Abilities, Robobot armour), until Kirby and the Forgotten Land took the series to 3D in 2022. Around them sit many spin-offs: golf, pinball, puzzles, racing and touch-screen experiments. The story is loose: each game stands alone, and play order matters less than which version to play.",
+  "evolution": [
+   {
+    "period": "1992-1996",
+    "title": "Game Boy and SNES origins",
+    "text": "Kirby's Dream Land (Game Boy) is a one-hour game for beginners. Kirby's Adventure (NES) adds copy abilities and Meta Knight, and Kirby Super Star (SNES) gives each ability a move set and a co-op helper. Spin-offs (Pinball Land, Dream Course, Block Ball) follow. Most of the Game Boy, NES and SNES games are now in Switch Online's libraries (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+   },
+   {
+    "period": "1995-2000",
+    "title": "Dream Land 2, 3 and 64",
+    "text": "A slower, collect-everything line: Dream Land 2 and 3 add animal friends and hidden items for the true ending, and Kirby 64 mixes two abilities. Kirby's Dream Collection (Wii, 2012) gathers this era: Dream Land, Dream Land 2, Adventure, Dream Land 3, Super Star and Kirby 64 (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition). It leaves out Dream Course, the GBA and DS games and every spin-off."
+   },
+   {
+    "period": "2000-2011",
+    "title": "Handheld years and experiments",
+    "text": "With no home console Kirby platformer between Kirby 64 and Return to Dream Land, the series lives on handhelds: Nightmare in Dream Land remakes Adventure (https://www.wikirby.com/wiki/NiDL), Amazing Mirror tries a maze, Squeak Squad and Super Star Ultra land on DS, and touch-screen experiments (Canvas Curse, Mass Attack) and Tilt 'n' Tumble's motion sensor appear. Kirby Air Ride (2003) and Epic Yarn (2010) are the console spin-offs."
+   },
+   {
+    "period": "2011-2018",
+    "title": "The modern 2D formula",
+    "text": "Return to Dream Land (Wii) sets the modern style, with four-player co-op. Triple Deluxe and Planet Robobot on 3DS are the high point of 2D Kirby, but since the 3DS eShop stopped sales on 27 March 2023 they are only sold as cartridges (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172). Star Allies (Switch) received three free updates (https://wikirby.com/wiki/Kirby_Star_Allies/Update_History)."
+   },
+   {
+    "period": "2022 on",
+    "title": "Kirby in 3D",
+    "text": "Kirby and the Forgotten Land moves to 3D platforming. Return to Dream Land Deluxe (2023) remakes the Wii game (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/), Forgotten Land gets a 60fps Switch 2 Edition with the Star-Crossed World expansion (2025) (https://www.videogameschronicle.com/review/kirby-and-the-forgotten-land-switch-2-star-crossed-world/), and Kirby Air Riders (2025) revives Air Ride on Switch 2 (https://www.nintendolife.com/reviews/nintendo-switch-2/kirby-air-riders)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 172427,
+   "why": "Kirby and the Forgotten Land is the most complete and modern game in the series, approachable on its normal difficulty and challenging in its post-game. On Switch 2, its Switch 2 Edition runs at 60fps and adds Star-Crossed World. For a 2D start, Return to Dream Land Deluxe."
+  },
+  "games": [
+   {
+    "game_id": 1063,
+    "best": {
+     "name": "Kirby's Dream Land (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "Kirby's debut, made by HAL Laboratory and Masahiro Sakurai for beginners in 1992. Kirby inhales enemies and spits them back, and floats over almost anything, but he cannot yet copy abilities. It is four stages and a boss rush, which Nintendo Life says can be finished in under an hour (https://www.nintendolife.com/reviews/2011/07/kirbys_dream_land_3dsvc). All versions are the same game; Switch Online is the simplest way to reach it.",
+    "pros": [
+     "The Extra Game, unlocked after the credits or with a title-screen code, remixes the stages with tougher enemies and is the real challenge.",
+     "The music, especially Green Greens, became the series' signature themes."
+    ],
+    "cons": [
+     "No copy abilities, so it plays like a sketch of the later games.",
+     "Very short and very easy on the normal difficulty."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Dream Land (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Switch Online's Game Boy library since February 2023 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), with rewind and suspend points.",
+       "The cheapest and easiest way to play it today."
+      ],
+      "cons": [
+       "Monochrome, as on the original Game Boy."
+      ],
+      "verdict": "The way to play this short first game.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Dream Land (Kirby's Dream Collection, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Scaled up well on a TV, alongside five other games (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "cons": [
+       "Out of print, North America and Japan only."
+      ],
+      "verdict": "Fine for anyone with the disc.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Dream Land (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Released June 2011 for a few dollars (https://www.nintendolife.com/reviews/2011/07/kirbys_dream_land_3dsvc)."
+      ],
+      "cons": [
+       "The 3DS eShop stopped selling games in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for 3DS owners who already have it.",
+      "avoid": null
+     }
+    ],
+    "skip": "Historically important but superseded: every later main game does what it does with more depth. Play it for curiosity, it only takes an hour.",
+    "tips": [
+     "Press Up, Select and A together at the title screen to open the harder Extra Game straight away (https://www.nintendolife.com/reviews/2011/07/kirbys_dream_land_3dsvc)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3717,
+    "best": {
+     "name": "Kirby: Nightmare in Dream Land (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Kirby's Adventure (NES, 1993) introduced copy abilities: inhale an enemy and take its power, from Fire to Sword to Hi-Jump. It also introduced Meta Knight and the hub worlds with doors that return in almost every later game. It pushed the NES with large sprites and colour. Its 2002 GBA remake, Nightmare in Dream Land, keeps the stages and adds modes and multiplayer, so it is the better game; but it is no longer sold anywhere, while the NES original is on Switch Online.",
+    "pros": [
+     "Copy abilities are introduced with clear, distinct uses, and about two dozen of them appear.",
+     "Seven worlds with hidden switches and doors that reward a second visit for 100%.",
+     "The ending's twist about King Dedede and the Star Rod set the pattern for later games."
+    ],
+    "cons": [
+     "Abilities have only a single attack each, compared with the move sets of Super Star onward.",
+     "Slowdown when the screen is busy."
+    ],
+    "versions": [
+     {
+      "name": "Kirby: Nightmare in Dream Land (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "Rebuilt with new 16-bit graphics, rearranged music and Kirby voice clips, with the same stages and abilities (https://www.wikirby.com/wiki/NiDL).",
+       "Adds four-player co-op in the main game and sub-games (the NES game is single-player), the Meta Knightmare mode starring Meta Knight, and a Boss Endurance rush (https://www.wikirby.com/wiki/NiDL).",
+       "Kirby can hover by tapping A, Wheel Kirby drives on water and abilities show as hats, small changes that make it play more smoothly (https://www.wikirby.com/wiki/NiDL)."
+      ],
+      "cons": [
+       "Not on Switch Online: Game Informer's November 2026 list of every Switch Online game has no Nightmare in Dream Land (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube). The last digital release was Wii U Virtual Console (https://www.nintendolife.com/reviews/wiiu-eshop/kirby_nightmare_in_dream_land_gba), and that shop stopped selling games on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172).",
+       "Butter Building's rotating towers are replaced by a fog effect, and some music was swapped for remixes from other games (https://www.wikirby.com/wiki/NiDL).",
+       "Four-player play needed four GBAs, four cartridges and link cables on original hardware."
+      ],
+      "verdict": "The best way to play this adventure, for its extra modes and cleaner controls; play it from a GBA cartridge or an existing Wii U download.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Adventure (NES, Switch Online)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "In Switch Online's NES library since February 2019, with a Kirby's Adventure SP version added a month later (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "Rewind and suspend points smooth out the few hard spots, and it is the easiest version to reach today.",
+       "Keeps the original NES music and the rotating Butter Building towers."
+      ],
+      "cons": [
+       "Single-player only, with no Meta Knightmare or Boss Endurance.",
+       "The NES slows down when the screen gets busy, a limit of the hardware rather than the service."
+      ],
+      "verdict": "The pick for most readers today: the original game, cheap and always available on Switch.",
+      "avoid": null
+     },
+     {
+      "name": "3D Classics Kirby's Adventure (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "A stereoscopic 3D remaster of the NES game, released November 2011 (https://www.nintendolife.com/games/3ds-eshop/3d_classics_kirbys_adventure/review)."
+      ],
+      "cons": [
+       "Nintendo Life found the 3D effect underwhelming because most backgrounds are a single layer, and the bottom screen goes unused (https://www.nintendolife.com/games/3ds-eshop/3d_classics_kirbys_adventure/review).",
+       "Sold only on the 3DS eShop, which ended purchases on 27 March 2023; earlier buyers can still redownload it (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only of interest to 3DS owners who already bought it; Nintendo Life saw little reason to pick it over the plain Virtual Console release.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Adventure (Kirby's Dream Collection, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Emulated well alongside five other Kirby games on one disc (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "cons": [
+       "Same single-player NES game, on a 2012 disc that is now out of print and was never released in Europe.",
+       "Returning to the menu needs Home and then Reset, which Nintendo Life found awkward (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "verdict": "Good value for a Wii or Wii U player who also wants the other five games on the disc.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Adventure (Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The NES game emulated with save states."
+      ],
+      "cons": [
+       "Both shops are closed for purchases (Wii Shop in 2019, Wii U eShop in March 2023) (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Nightmare in Dream Land removed access to the HAL Room, a hidden room in the original, without modding (https://www.wikirby.com/wiki/NiDL)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3726,
+    "best": {
+     "name": "Kirby: Nightmare in Dream Land (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "The 2002 GBA remake of Kirby's Adventure with the same stages and abilities, new 16-bit art, four-player co-op, and two extra modes: Meta Knightmare (play as Meta Knight) and Boss Endurance (https://www.wikirby.com/wiki/NiDL). It is the better version of the game; the catch is availability, since it is not on Switch Online and the Wii U eShop that last sold it is closed. The full comparison of all five versions is the same as in the Kirby's Adventure entry.",
+    "pros": [
+     "Meta Knightmare is the first time Meta Knight is playable, with a faster sword-based style.",
+     "Four-player co-op in a game designed for one."
+    ],
+    "cons": [
+     "Some of the NES game's visual tricks, like Butter Building's rotating towers, were simplified.",
+     "Easier than later games; the extra modes provide the challenge."
+    ],
+    "versions": [
+     {
+      "name": "Kirby: Nightmare in Dream Land (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "Rebuilt with new 16-bit graphics, rearranged music and Kirby voice clips, with the same stages and abilities (https://www.wikirby.com/wiki/NiDL).",
+       "Adds four-player co-op in the main game and sub-games (the NES game is single-player), the Meta Knightmare mode starring Meta Knight, and a Boss Endurance rush (https://www.wikirby.com/wiki/NiDL).",
+       "Kirby can hover by tapping A, Wheel Kirby drives on water and abilities show as hats, small changes that make it play more smoothly (https://www.wikirby.com/wiki/NiDL)."
+      ],
+      "cons": [
+       "Not on Switch Online: Game Informer's November 2026 list of every Switch Online game has no Nightmare in Dream Land (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube). The last digital release was Wii U Virtual Console (https://www.nintendolife.com/reviews/wiiu-eshop/kirby_nightmare_in_dream_land_gba), and that shop stopped selling games on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172).",
+       "Butter Building's rotating towers are replaced by a fog effect, and some music was swapped for remixes from other games (https://www.wikirby.com/wiki/NiDL).",
+       "Four-player play needed four GBAs, four cartridges and link cables on original hardware."
+      ],
+      "verdict": "The best way to play this adventure, for its extra modes and cleaner controls; play it from a GBA cartridge or an existing Wii U download.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Adventure (NES, Switch Online)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "In Switch Online's NES library since February 2019, with a Kirby's Adventure SP version added a month later (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "Rewind and suspend points smooth out the few hard spots, and it is the easiest version to reach today.",
+       "Keeps the original NES music and the rotating Butter Building towers."
+      ],
+      "cons": [
+       "Single-player only, with no Meta Knightmare or Boss Endurance.",
+       "The NES slows down when the screen gets busy, a limit of the hardware rather than the service."
+      ],
+      "verdict": "The pick for most readers today: the original game, cheap and always available on Switch.",
+      "avoid": null
+     },
+     {
+      "name": "3D Classics Kirby's Adventure (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "A stereoscopic 3D remaster of the NES game, released November 2011 (https://www.nintendolife.com/games/3ds-eshop/3d_classics_kirbys_adventure/review)."
+      ],
+      "cons": [
+       "Nintendo Life found the 3D effect underwhelming because most backgrounds are a single layer, and the bottom screen goes unused (https://www.nintendolife.com/games/3ds-eshop/3d_classics_kirbys_adventure/review).",
+       "Sold only on the 3DS eShop, which ended purchases on 27 March 2023; earlier buyers can still redownload it (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only of interest to 3DS owners who already bought it; Nintendo Life saw little reason to pick it over the plain Virtual Console release.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Adventure (Kirby's Dream Collection, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Emulated well alongside five other Kirby games on one disc (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "cons": [
+       "Same single-player NES game, on a 2012 disc that is now out of print and was never released in Europe.",
+       "Returning to the menu needs Home and then Reset, which Nintendo Life found awkward (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "verdict": "Good value for a Wii or Wii U player who also wants the other five games on the disc.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Adventure (Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The NES game emulated with save states."
+      ],
+      "cons": [
+       "Both shops are closed for purchases (Wii Shop in 2019, Wii U eShop in March 2023) (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3715,
+    "best": {
+     "name": "Kirby's Pinball Land (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A 1993 Game Boy pinball game where Kirby is the ball, across three tables themed on Dream Land 1 bosses, each three screens tall, plus a final table against King Dedede. It was re-released on the 3DS Virtual Console but is not on Switch Online (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), so the cartridge is the only way to buy it today.",
+    "pros": [
+     "Bonus stages and bosses on each table give it goals beyond score.",
+     "Each table is a short climb through screens to a boss, which keeps runs short."
+    ],
+    "cons": [
+     "Only three tables, so it runs out of variety quickly."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Pinball Land (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only way to play it.",
+      "avoid": null
+     }
+    ],
+    "skip": "A pleasant pinball game for fans; not needed to understand the series.",
+    "requires": null
+   },
+   {
+    "game_id": 3656,
+    "best": {
+     "name": "Kirby's Dream Course (SNES, Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch"
+     ]
+    },
+    "why": "A 1994 golf-meets-pinball game: Kirby is the ball, and a hole only opens once every enemy on the course has been knocked out, copying abilities on the way to steer, stop or hover. It began as a separate golf game that HAL rebranded with Kirby. Switch Online's SNES library is the best way to play it.",
+    "pros": [
+     "Copy abilities applied to golf shots, such as stopping dead on a ledge or flying over a gap.",
+     "The two-player mode, racing to collect stars on the same course, is the highlight."
+    ],
+    "cons": [
+     "Steep difficulty in the later courses, where a mistimed bounce sends Kirby off the edge."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Dream Course (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Switch Online's SNES library since September 2019, and since June 2022 there is a Kirby's Dream Course SP version with every course and the 100% save unlocked (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube, https://www.engadget.com/nintendo-switch-online-gets-three-more-kirby-games-102055461.html).",
+       "Two-player matches work locally or online."
+      ],
+      "cons": [
+       "The isometric slopes are hard to read at first, as on the original."
+      ],
+      "verdict": "The version to play, especially for the two-player mode.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Dream Course (SNES, SNES Classic, Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "SNES",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same game; it was one of the 21 games on the Super NES Classic Edition."
+      ],
+      "cons": [
+       "Not included in Kirby's Dream Collection (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition); Wii and Wii U shops closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3718,
+    "best": {
+     "name": "Kirby's Dream Land 2 (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "The 1995 Game Boy sequel adds Rick the hamster, Kine the fish and Coo the owl, who combine with Kirby's seven abilities into new moves, and the hidden Rainbow Drops that unlock the true ending and final boss, Dark Matter. It is the first game of the Dream Land 2 and 3 style: slower, puzzle-minded and focused on collecting.",
+    "pros": [
+     "Animal friends change every ability: Fire with Coo is a fireball dive, with Kine a flame jet underwater.",
+     "Rainbow Drop hunts give each stage a puzzle to solve."
+    ],
+    "cons": [
+     "Only seven copy abilities.",
+     "Missing a Rainbow Drop means replaying stages to see the real ending."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Dream Land 2 (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to Switch Online's Game Boy library in March 2023 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube, https://www.videogamer.com/news/nintendo-switch-online-march-2023-update), with rewind to retry Rainbow Drop puzzles."
+      ],
+      "cons": [
+       "Monochrome, with only the palette options of the Game Boy app."
+      ],
+      "verdict": "The best way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Dream Land 2 (Kirby's Dream Collection, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "On a TV alongside five other Kirby games (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "cons": [
+       "Out of print; North America and Japan only."
+      ],
+      "verdict": "Fine for anyone with the disc.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Dream Land 2 (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Released on the 3DS eShop in 2012 (https://www.digitallydownloaded.net/2012/05/review-kirbys-dream-land-2-3ds-virtual.html)."
+      ],
+      "cons": [
+       "The 3DS eShop no longer sells games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for those who already downloaded it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The true ending and the last boss require all seven Rainbow Drops, one hidden in each world; look for odd blocks that need a specific friend and ability combination."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3728,
+    "best": {
+     "name": "Kirby's Block Ball (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A 1995 Game Boy Breakout variant: Kirby is the ball, paddles line all four sides, and copy abilities like Spark and Needle change how he hits blocks. It had a 3DS Virtual Console release but is not on Switch Online (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), so only the cartridge remains.",
+    "pros": [
+     "Kirby abilities and timing-based power hits give Breakout real variety.",
+     "Bosses at the end of each round."
+    ],
+    "cons": [
+     "Monochrome and simple; it is a small puzzle game."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Block Ball (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only way to play it.",
+      "avoid": null
+     }
+    ],
+    "skip": "A good Breakout game, but optional for the series.",
+    "requires": null
+   },
+   {
+    "game_id": 3719,
+    "best": {
+     "name": "Kirby Super Star Ultra (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 1996 SNES collection of eight games in one: short adventures (Spring Breeze, a remake of Dream Land; Dyna Blade; The Great Cave Offensive treasure hunt; Revenge of Meta Knight; Milky Way Wishes), a race, a boss rush and two sub-games. It gave every copy ability a full move set and added a helper a second player can control. The DS remake, Super Star Ultra, keeps every mode and adds four more, so it is the best version; Switch Online's SNES version is the best one for two players on one screen.",
+    "pros": [
+     "Copy abilities with fighting-game move lists, the base for every later Kirby.",
+     "Each game has its own structure: a treasure hunt, a timed story, ability collecting.",
+     "A second player can turn any enemy into a helper and play along at any time."
+    ],
+    "cons": [
+     "Spring Breeze is a short, shrunk Dream Land and the weakest part.",
+     "The Arena boss rush is hard, with few healing items."
+    ],
+    "versions": [
+     {
+      "name": "Kirby Super Star Ultra (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Every mode of the SNES game plus four new ones: Revenge of the King, Helper to Hero, Meta Knightmare Ultra and The True Arena (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra).",
+       "New sub-games (Kirby Card Swipe, Kirby on the Draw, Snack Tracks), FMV cutscenes with a theatre to rewatch them, and the health bars moved to the bottom screen (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra).",
+       "Group sub-games for up to four players through Download Play from one cartridge (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra)."
+      ],
+      "cons": [
+       "The soundtrack is rearranged for the DS chip and sounds compressed, without the SNES reverb (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra).",
+       "The DS screen is smaller and lower in resolution than a TV, and two-player co-op needs two DS systems and two cartridges, where the SNES needed only a second pad.",
+       "Only on DS; there is no current way to buy it new."
+      ],
+      "verdict": "The definitive version: all of Super Star plus a third more content, especially for anyone who wants the hardest boss fights in the series.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby Super Star (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "In Switch Online's SNES library since December 2019, and since June 2022 there is also a Kirby Super Star SP version with Milky Way Wishes, Revenge of Meta Knight and The Arena already unlocked (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube, https://www.engadget.com/nintendo-switch-online-gets-three-more-kirby-games-102055461.html).",
+       "Two-player co-op with a helper on one console, the way it was designed; online play works through Switch Online.",
+       "The original SNES music and art, which many prefer to the DS rearrangement."
+      ],
+      "cons": [
+       "None of Ultra's four extra modes or new sub-games (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra)."
+      ],
+      "verdict": "The best choice for co-op on one TV, and a fine first play; move to Ultra for the extra modes.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby Super Star (Kirby's Dream Collection, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Part of a six-game disc with good emulation (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "cons": [
+       "The plain SNES game with no extras of its own; out of print and never sold in Europe."
+      ],
+      "verdict": "Fine if the disc is already at hand; Switch Online is easier to reach.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby Super Star (SNES Classic, Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "SNES",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same SNES game, built into the 2017 Super NES Classic Edition mini console."
+      ],
+      "cons": [
+       "The Wii and Wii U shops no longer sell games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172), and the SNES Classic is discontinued."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Switch Online's Kirby Super Star SP starts with Milky Way Wishes, Revenge of Meta Knight and The Arena open, if the goal is the later modes rather than unlocking them (https://www.engadget.com/nintendo-switch-online-gets-three-more-kirby-games-102055461.html)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 2647,
+    "best": {
+     "name": "Kirby Super Star Ultra (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2008 DS remake of Kirby Super Star. It keeps all eight SNES games and adds Revenge of the King (a harder Spring Breeze), Helper to Hero (play as a helper), Meta Knightmare Ultra and The True Arena, plus three sub-games and FMV cutscenes (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra). It is the best version of Super Star; see the Super Star entry for the full comparison, which is the same.",
+    "pros": [
+     "The True Arena is one of the hardest boss rushes in the series.",
+     "Meta Knightmare Ultra lets Meta Knight play through the main games with his own special moves."
+    ],
+    "cons": [
+     "The DS's compressed take on the SNES soundtrack.",
+     "Co-op needs two DS systems and two cartridges."
+    ],
+    "versions": [
+     {
+      "name": "Kirby Super Star Ultra (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Every mode of the SNES game plus four new ones: Revenge of the King, Helper to Hero, Meta Knightmare Ultra and The True Arena (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra).",
+       "New sub-games (Kirby Card Swipe, Kirby on the Draw, Snack Tracks), FMV cutscenes with a theatre to rewatch them, and the health bars moved to the bottom screen (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra).",
+       "Group sub-games for up to four players through Download Play from one cartridge (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra)."
+      ],
+      "cons": [
+       "The soundtrack is rearranged for the DS chip and sounds compressed, without the SNES reverb (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra).",
+       "The DS screen is smaller and lower in resolution than a TV, and two-player co-op needs two DS systems and two cartridges, where the SNES needed only a second pad.",
+       "Only on DS; there is no current way to buy it new."
+      ],
+      "verdict": "The definitive version: all of Super Star plus a third more content, especially for anyone who wants the hardest boss fights in the series.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby Super Star (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "In Switch Online's SNES library since December 2019, and since June 2022 there is also a Kirby Super Star SP version with Milky Way Wishes, Revenge of Meta Knight and The Arena already unlocked (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube, https://www.engadget.com/nintendo-switch-online-gets-three-more-kirby-games-102055461.html).",
+       "Two-player co-op with a helper on one console, the way it was designed; online play works through Switch Online.",
+       "The original SNES music and art, which many prefer to the DS rearrangement."
+      ],
+      "cons": [
+       "None of Ultra's four extra modes or new sub-games (https://www.wikirby.com/wiki/Kirby_Superstar_Ultra)."
+      ],
+      "verdict": "The best choice for co-op on one TV, and a fine first play; move to Ultra for the extra modes.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby Super Star (Kirby's Dream Collection, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Part of a six-game disc with good emulation (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "cons": [
+       "The plain SNES game with no extras of its own; out of print and never sold in Europe."
+      ],
+      "verdict": "Fine if the disc is already at hand; Switch Online is easier to reach.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby Super Star (SNES Classic, Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "SNES",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same SNES game, built into the 2017 Super NES Classic Edition mini console."
+      ],
+      "cons": [
+       "The Wii and Wii U shops no longer sell games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172), and the SNES Classic is discontinued."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3655,
+    "best": {
+     "name": "Kirby's Star Stacker (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "A 1997 falling-block puzzle game: stack blocks holding Rick, Kine and Coo with star blocks between matching friends to clear them. A 1998 Super Famicom version adds a Story Mode, new blocks and Time Attack, but only in Japanese (https://wikirby.com/wiki/KSSS). Both are now on Switch Online.",
+    "pros": [
+     "A distinctive rule: clear lines by bracketing star blocks between matching animal blocks.",
+     "Short and good for quick sessions."
+    ],
+    "cons": [
+     "Hard to read at first; the rules take some time to click."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Star Stacker (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Switch Online's Game Boy library since May 2025 (https://www.videogameschronicle.com/news/four-more-game-boy-games-including-a-kirby-puzzler-have-been-added-to-nintendo-switch-online, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), fully in English.",
+       "The original Round Clear, Challenge and VS modes."
+      ],
+      "cons": [
+       "No Story Mode with opponents, which only the Super Famicom version has (https://wikirby.com/wiki/KSSS)."
+      ],
+      "verdict": "The version to start with, since it is in English and its modes need no explaining.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Star Stacker (Super Famicom, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Adds a Story Mode against eight opponents including Meta Knight and King Dedede, new Bomb and Hard blocks, and Time Attack (https://wikirby.com/wiki/KSSS).",
+       "Released in the West for the first time on Switch Online's SNES library in September 2023 (https://videogameschronicle.com/news/four-more-retro-games-are-on-switch-online-including-two-available-in-the-west-for-the-first-time, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "cons": [
+       "Japanese text only; there is no English translation (https://wikirby.com/wiki/KSSS).",
+       "Originally a Japan-only 1998 Nintendo Power download, then a 1999 cartridge (https://wikirby.com/wiki/KSSS)."
+      ],
+      "verdict": "The bigger game, best for fans who already know the rules and do not mind Japanese menus.",
+      "avoid": null
+     }
+    ],
+    "skip": "A solid puzzle game but optional; fans of puzzle games should try it.",
+    "requires": null
+   },
+   {
+    "game_id": 113211,
+    "best": {
+     "name": "Kirby's Star Stacker (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "The 1998 Super Famicom version of Kirby's Star Stacker, Japan-only until Switch Online's SNES library added it in the West in September 2023, still in Japanese (https://videogameschronicle.com/news/four-more-retro-games-are-on-switch-online-including-two-available-in-the-west-for-the-first-time). It adds Story Mode, Bomb and Hard blocks, and Time Attack to the Game Boy original (https://wikirby.com/wiki/KSSS). Same comparison as the Game Boy entry.",
+    "pros": [
+     "Story Mode gives the puzzle game structure the Game Boy version lacks."
+    ],
+    "cons": [
+     "Japanese menus and dialogue."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Star Stacker (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Switch Online's Game Boy library since May 2025 (https://www.videogameschronicle.com/news/four-more-game-boy-games-including-a-kirby-puzzler-have-been-added-to-nintendo-switch-online, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), fully in English.",
+       "The original Round Clear, Challenge and VS modes."
+      ],
+      "cons": [
+       "No Story Mode with opponents, which only the Super Famicom version has (https://wikirby.com/wiki/KSSS)."
+      ],
+      "verdict": "The version to start with, since it is in English and its modes need no explaining.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Star Stacker (Super Famicom, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Adds a Story Mode against eight opponents including Meta Knight and King Dedede, new Bomb and Hard blocks, and Time Attack (https://wikirby.com/wiki/KSSS).",
+       "Released in the West for the first time on Switch Online's SNES library in September 2023 (https://videogameschronicle.com/news/four-more-retro-games-are-on-switch-online-including-two-available-in-the-west-for-the-first-time, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "cons": [
+       "Japanese text only; there is no English translation (https://wikirby.com/wiki/KSSS).",
+       "Originally a Japan-only 1998 Nintendo Power download, then a 1999 cartridge (https://wikirby.com/wiki/KSSS)."
+      ],
+      "verdict": "The bigger game, best for fans who already know the rules and do not mind Japanese menus.",
+      "avoid": null
+     }
+    ],
+    "skip": "Only for puzzle fans who enjoyed the Game Boy version.",
+    "requires": null
+   },
+   {
+    "game_id": 3720,
+    "best": {
+     "name": "Kirby's Dream Land 3 (SNES, Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch"
+     ]
+    },
+    "why": "The 1997 SNES finale of the Dream Land line, with a pastel, crayon-drawn look. Rick, Kine and Coo return with Nago, Pitch and ChuChu, and every stage hides a Heart Star task (help a character, solve a puzzle) needed for the true ending (https://www.nintendolife.com/reviews/wiiu-eshop/kirbys_dream_land_3_snes). Gooey, controlled by the CPU or a second player, follows Kirby. Switch Online is the best way to reach it.",
+    "pros": [
+     "Each stage's Heart Star mission is a small, often clever puzzle.",
+     "The hand-drawn art is still one of the most distinctive looks in the series.",
+     "The true final boss is one of the darkest moments in Kirby."
+    ],
+    "cons": [
+     "Heart Star tasks are vague, and missing one means replaying a stage.",
+     "Slower and simpler in combat than Super Star, released a year earlier."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Dream Land 3 (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Switch Online's SNES library since September 2019, plus a Kirby's Dream Land 3 SP version with the Extra Course and the Dance Select options opened (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube, https://www.engadget.com/nintendo-switch-online-gets-three-more-kirby-games-102055461.html).",
+       "A second player can control Gooey, locally or online.",
+       "Available in Europe, where the game never came out on SNES cartridge."
+      ],
+      "cons": [
+       "Some slowdown, as on the SNES."
+      ],
+      "verdict": "The way to play it, with rewind helping on the trickier Heart Star challenges.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Dream Land 3 (Kirby's Dream Collection, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Alongside five other games, with good emulation (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "cons": [
+       "Out of print, never released in Europe."
+      ],
+      "verdict": "Fine for anyone with the disc.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Dream Land 3 (SNES cartridge, Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "SNES",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The original came out in North America in November 1997 and Japan in March 1998 (https://www.nintendolife.com/reviews/wiiu-eshop/kirbys_dream_land_3_snes)."
+      ],
+      "cons": [
+       "Nintendo Life lists no European SNES release; Europe first got it on the Wii Virtual Console in July 2009 (https://www.nintendolife.com/reviews/wiiu-eshop/kirbys_dream_land_3_snes).",
+       "Both Virtual Console shops have closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for collectors; Switch Online is the same game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 2713,
+    "best": {
+     "name": "Kirby 64: The Crystal Shards (N64, Switch Online)",
+     "platforms": [
+      "N64",
+      "Switch"
+     ]
+    },
+    "why": "The 2000 N64 game is a 2D platformer in 3D graphics where Kirby combines two copy abilities into one: Fire plus Sword makes a flaming sword, Bomb plus Spark a lightbulb. Collecting all 74 crystal shards unlocks the real final boss. Its minigames for four players are a bonus. Switch Online is the best way to reach it.",
+    "pros": [
+     "Seven basic abilities combine in pairs into dozens of forms, many surprising.",
+     "Allies (Adeleine, Waddle Dee, King Dedede) ride with Kirby through stages."
+    ],
+    "cons": [
+     "Kirby can only float for a short time, and stages are linear.",
+     "Shards in later stages need a specific combination, which means replaying stages to find it."
+    ],
+    "versions": [
+     {
+      "name": "Kirby 64: The Crystal Shards (N64, Switch Online)",
+      "platforms": [
+       "N64",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In the Switch Online + Expansion Pack N64 library since May 2022 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube); an early bug that left Kirby stuck in a stun animation underwater was patched within days, in app version 2.3.1 (https://videogameschronicle.com/news/nintendo-has-fixed-kirby-64s-game-breaking-bug-on-switch-online).",
+       "Four-player minigames playable locally or online.",
+       "Rewind and suspend points."
+      ],
+      "cons": [
+       "Needs the more expensive Expansion Pack tier."
+      ],
+      "verdict": "The easiest way to play it, and the best for the minigames with friends.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby 64: The Crystal Shards (Kirby's Dream Collection, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Included on the six-game Wii disc (https://www.nintendolife.com/reviews/wii/kirbys_dream_collection_special_edition)."
+      ],
+      "cons": [
+       "Out of print; North America and Japan only."
+      ],
+      "verdict": "A good choice for anyone with the disc.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby 64: The Crystal Shards (N64, Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "N64",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, with no emulation."
+      ],
+      "cons": [
+       "The Wii and Wii U shops no longer sell games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for N64 collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Every shard needs a full collection of all 74 to see the true ending and final boss; watch for walls and blocks that only one ability combination can break."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3729,
+    "best": {
+     "name": "Kirby Tilt 'n' Tumble (Game Boy Color, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "A 2000 Game Boy Color game controlled by tilting: Kirby rolls like a marble through mazes, and a quick upward flick makes him jump (https://wikirby.com/wiki/Ktnt). The cartridge contains its own motion sensor, so it needs no accessory beyond the cartridge, and Switch Online reproduces it with controller gyros.",
+    "pros": [
+     "One of the first motion-controlled games, and still an inventive one.",
+     "Short, varied stages with stars to collect and bosses."
+    ],
+    "cons": [
+     "Motion control can be imprecise in narrow mazes."
+    ],
+    "versions": [
+     {
+      "name": "Kirby Tilt 'n' Tumble (Game Boy Color, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Switch Online's Game Boy library since June 2023, with the motion controls kept: tilt a Joy-Con or Pro Controller when docked, or the whole system in handheld mode (https://wikirby.com/wiki/Ktnt, https://www.nintendolife.com/news/2023/06/nintendo-shows-off-kirby-tilt-n-tumbles-motion-controls-on-switch).",
+       "Its first release in Europe and Australia; it originally came out only in Japan (2000) and North America (2001) (https://wikirby.com/wiki/Ktnt)."
+      ],
+      "cons": [
+       "Tilting a Switch in handheld mode while watching its screen is awkward; a single Joy-Con or Pro Controller on a TV works better."
+      ],
+      "verdict": "The version to play: same motion controls, no special cartridge needed.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby Tilt 'n' Tumble (Game Boy Color cartridge)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The tilt sensor is in the cartridge itself, so tilting the Game Boy Color is natural with the screen in hand (https://wikirby.com/wiki/Ktnt)."
+      ],
+      "cons": [
+       "Works only on the cartridge; the game cannot be emulated without motion input.",
+       "Never sold in Europe."
+      ],
+      "verdict": "For collectors; Switch Online plays the same way.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Motion controls: on original hardware the cartridge's built-in tilt sensor; on Switch Online a gyro-equipped Joy-Con, Pro Controller or the console itself."
+   },
+   {
+    "game_id": 2777,
+    "best": {
+     "name": "Kirby Air Ride (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "A 2003 GameCube racing game by Masahiro Sakurai, played almost with one button: machines accelerate on their own, and holding A brakes and charges a boost. Its three modes are Air Ride (laps), Top Ride (top-down) and City Trial, where players spend five minutes collecting stat power-ups around a city and then compete in a final event. It was never re-released: it is not in Switch Online's GameCube library according to Game Informer's November 2026 list (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube). Kirby Air Riders (2025) keeps the same modes with more content and has largely replaced it (https://www.nintendolife.com/reviews/nintendo-switch-2/kirby-air-riders).",
+    "pros": [
+     "City Trial is a unique party mode, and the reason the game has a cult following.",
+     "One-button controls make it easy to pick up for any player."
+    ],
+    "cons": [
+     "Thin single-player content and a messy style, as Nintendo Life recalls (https://www.nintendolife.com/reviews/nintendo-switch-2/kirby-air-riders).",
+     "Few characters: Kirby is the only fully playable racer at the start."
+    ],
+    "versions": [
+     {
+      "name": "Kirby Air Ride (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; it is not in the Switch 2 GameCube library.",
+      "avoid": null
+     }
+    ],
+    "skip": "Kirby Air Riders on Switch 2 keeps every mode and adds much more; play the original only for curiosity.",
+    "requires": null
+   },
+   {
+    "game_id": 3721,
+    "best": {
+     "name": "Kirby & the Amazing Mirror (GBA, Switch Online)",
+     "platforms": [
+      "GBA",
+      "Switch"
+     ]
+    },
+    "why": "A 2004 GBA game by HAL, Flagship and Dimps where Kirby is split into four colours that explore a single huge interconnected maze, the Mirror World, rather than stage-by-stage levels. Other Kirbys can be called with a phone, under CPU or player control. Switch Online's GBA library is the best place to play it.",
+    "pros": [
+     "A non-linear Metroid-style map, unique among main Kirby games.",
+     "Calling the other Kirbys to help with a phone is a playful idea."
+    ],
+    "cons": [
+     "Easy to get lost: the map is confusing without a guide, and the CPU Kirbys are erratic.",
+     "Some areas need a specific ability to progress and nothing says which."
+    ],
+    "versions": [
+     {
+      "name": "Kirby & the Amazing Mirror (GBA, Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In the Switch Online + Expansion Pack GBA library since September 2023 (https://www.gematsu.com/2023/09/game-boy-advance-nintendo-switch-online-adds-kirby-the-amazing-mirror-on-september-29, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), with rewind and suspend points.",
+       "Four-player co-op without four GBAs and link cables."
+      ],
+      "cons": [
+       "Requires the Expansion Pack tier."
+      ],
+      "verdict": "The way to play it now.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby & the Amazing Mirror (GBA, Wii U Virtual Console)",
+      "platforms": [
+       "GBA",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge plays on GBA, DS Lite and original DS."
+      ],
+      "cons": [
+       "The Wii U eShop no longer sells games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172); multiplayer on GBA needs a cartridge per player."
+      ],
+      "verdict": "Only for those who have it already.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3722,
+    "best": {
+     "name": "Kirby: Canvas Curse (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2005 DS game where Kirby is a ball that cannot be controlled directly: the player draws rainbow lines with the stylus to roll him along and taps him to dash. Called Kirby: Power Paintbrush in Europe. Rainbow Curse on Wii U is its sequel.",
+    "pros": [
+     "One of the most original uses of the DS touch screen.",
+     "Short, challenging stages and challenge modes with medals to earn."
+    ],
+    "cons": [
+     "Ink meter limits and Kirby's momentum can feel fidgety.",
+     "Not a traditional Kirby, which divides opinion."
+    ],
+    "versions": [
+     {
+      "name": "Kirby: Canvas Curse (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Two screens as designed, with the stylus on the lower screen and the ink meter above.",
+       "Plays on DS, DS Lite and 3DS."
+      ],
+      "cons": [
+       "Only available second-hand."
+      ],
+      "verdict": "The version to play: the touch controls work best on a small screen held in the hand.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby: Canvas Curse (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Sold on the Wii U eShop from December 2015 in Europe (as Kirby: Power Paintbrush) and October 2016 in North America (https://www.nintendolife.com/reviews/wiiu-eshop/kirby_power_paintbrush_ds)."
+      ],
+      "cons": [
+       "Nintendo Life found the touch controls fidgety in busy moments and scored it 5/10 (https://www.nintendolife.com/reviews/wiiu-eshop/kirby_power_paintbrush_ds).",
+       "The Wii U eShop no longer sells games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "A way to play on GamePad, but not better than the DS.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Touch screen and stylus; the whole game is controlled by drawing."
+   },
+   {
+    "game_id": 3723,
+    "best": {
+     "name": "Kirby: Squeak Squad (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2006 DS platformer where Daroach's Squeak Squad steals Kirby's cake. It uses the touch screen as an inventory of five stored items and abilities, which can be combined, and hides treasure chests in every stage. Called Kirby: Mouse Attack in Europe (https://nintendo.co.uk/en-gb/Games/Nintendo-DS/Kirby-Mouse-Attack-271276.html).",
+    "pros": [
+     "Stored abilities let players carry a favourite into the next stage.",
+     "Treasure chests hold ability scrolls that upgrade copy abilities."
+    ],
+    "cons": [
+     "Easy and short, and its stages are less memorable than those of the games around it.",
+     "The Squeaks can make off with a chest, forcing a chase or a replay."
+    ],
+    "versions": [
+     {
+      "name": "Kirby: Squeak Squad (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "The bottom screen shows Kirby's stomach, where abilities can be stored, mixed and swapped by touch."
+      ],
+      "cons": [
+       "Only available second-hand now."
+      ],
+      "verdict": "The version to play, on any DS or 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby: Squeak Squad (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Sold on the Wii U eShop (https://www.nintendolife.com/reviews/wiiu-eshop/kirby_squeak_squad_ds), played on the GamePad's touch screen."
+      ],
+      "cons": [
+       "The Wii U eShop no longer sells games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for those who downloaded it already.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest main game; Triple Deluxe and Planet Robobot do the same thing better.",
+    "requires": null
+   },
+   {
+    "game_id": 2184,
+    "best": {
+     "name": "Kirby's Extra Epic Yarn (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2010 Wii platformer by Good-Feel in which Kirby, turned to yarn, cannot inhale or die: he whips and transforms, and losing beads is the only penalty. The textile look is still striking. The 2019 3DS version, Kirby's Extra Epic Yarn, adds Ravel Abilities and a hard mode but drops co-op (https://www.nintendolife.com/news/2019/02/these_are_the_differences_between_kirbys_extra_epic_yarn_and_the_original_wii_game).",
+    "pros": [
+     "The yarn and fabric world, where Kirby can pull zippers and unravel the scenery.",
+     "Relaxed, a good first platformer for young players."
+    ],
+    "cons": [
+     "No death and little challenge in the original.",
+     "Few copy-ability ideas: Kirby has only transformations until Extra adds Ravel Abilities."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Extra Epic Yarn (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds Ravel Abilities (copy abilities in yarn form), the harder Devilish Mode, new minigames, amiibo support and more furniture for Kirby's room (259 items against 168) (https://www.nintendolife.com/news/2019/02/these_are_the_differences_between_kirbys_extra_epic_yarn_and_the_original_wii_game).",
+       "Portable."
+      ],
+      "cons": [
+       "Drops two-player co-op (https://www.nintendolife.com/news/2019/02/these_are_the_differences_between_kirbys_extra_epic_yarn_and_the_original_wii_game)."
+      ],
+      "verdict": "The best version for solo play, with Devilish Mode giving the challenge the original lacked.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Epic Yarn (Wii)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Two-player co-op, which the 3DS version cut.",
+       "Also sold as a download on the Wii U eShop from July 2016 (https://gameinformer.com/b/news/archive/2016/07/27/kirby-epic-yarn-and-mass-attack-heading-to-wii-u-tomorrow.aspx)."
+      ],
+      "cons": [
+       "No Ravel Abilities or Devilish Mode (https://www.nintendolife.com/news/2019/02/these_are_the_differences_between_kirbys_extra_epic_yarn_and_the_original_wii_game).",
+       "The Wii U eShop no longer sells games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Pick it for co-op on a TV.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3724,
+    "best": {
+     "name": "Kirby Mass Attack (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2011 DS game in which Kirby is split into up to ten small Kirbys, steered entirely by the stylus: tap to move, flick to throw them at enemies. It feels part strategy and part platformer, with many minigames to unlock. One of HAL's most inventive late DS games.",
+    "pros": [
+     "Controlling a swarm with the stylus is genuinely new.",
+     "Medals and a large set of unlockable minigames."
+    ],
+    "cons": [
+     "Stylus-only control, which can be tiring.",
+     "Some stages need a minimum number of Kirbys and force replays."
+    ],
+    "versions": [
+     {
+      "name": "Kirby Mass Attack (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Plays on any DS or 3DS with the stylus."
+      ],
+      "cons": [
+       "Only sold second-hand now."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby Mass Attack (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Sold on the Wii U eShop from July 2016 (https://gameinformer.com/b/news/archive/2016/07/27/kirby-epic-yarn-and-mass-attack-heading-to-wii-u-tomorrow.aspx)."
+      ],
+      "cons": [
+       "The Wii U eShop no longer sells games (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for those who downloaded it already.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Touch screen and stylus."
+   },
+   {
+    "game_id": 3725,
+    "best": {
+     "name": "Kirby's Return to Dream Land Deluxe (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2011 Wii game brought Kirby back to a traditional home console platformer after more than a decade, with four-player co-op (Meta Knight, King Dedede and Waddle Dee), Super Abilities that destroy the scenery, and the alien Magolor. The 2023 Switch remake adds content and is the better version.",
+    "pros": [
+     "Four-player co-op with a shared life pool, easy enough for mixed groups.",
+     "Super Abilities, like the giant Ultra Sword, are spectacular set pieces."
+    ],
+    "cons": [
+     "Easy for experienced players outside the late post-game.",
+     "Co-op can get crowded on screen."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Return to Dream Land Deluxe (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Adds Magolor Epilogue, a few-hours post-game mode starring Magolor with four-player support, and Merry Magoland, a park of ten minigames (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/).",
+       "New Mecha and Sand abilities, Festival from Star Allies, tweaks to existing abilities, and collectible masks (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/).",
+       "Helper Magolor is an assist option for newcomers and young players that protects the shared extra-life pool (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/).",
+       "Sold on the current eShop and at retail."
+      ],
+      "cons": [
+       "Standard Switch pricing for a remaster of a 2011 game."
+      ],
+      "verdict": "The version to buy: the whole Wii game with a new epilogue and minigames, on a console still sold.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Return to Dream Land (Wii)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2011 game, called Kirby's Adventure Wii in Europe; it was also sold digitally on the Wii U eShop from 2015 (https://www.nintendolife.com/news/2015/02/video_check_out_kirbys_adventure_wii_on_the_wii_u_eshop).",
+       "Plays the Wii Remote sideways like an NES pad, which suits the design."
+      ],
+      "cons": [
+       "No Magolor Epilogue, Merry Magoland, Helper Magolor or new abilities (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/).",
+       "The Wii U download needs Wii Remotes (no GamePad play), and the Wii U eShop closed for purchases in March 2023 (https://www.nintendolife.com/news/2015/02/video_check_out_kirbys_adventure_wii_on_the_wii_u_eshop, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Still a fine game, but Deluxe contains it all and more.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 217565,
+    "best": {
+     "name": "Kirby's Return to Dream Land Deluxe (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2023 Switch remake of Kirby's Return to Dream Land. It keeps the whole game and adds Magolor Epilogue, Merry Magoland's ten minigames, Helper Magolor and new abilities (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/). The best version; see the Return to Dream Land entry for the comparison.",
+    "pros": [
+     "Magolor Epilogue is a good post-game mode with its own upgrade system.",
+     "Merry Magoland is better as a party game than most Kirby sub-game collections."
+    ],
+    "cons": [
+     "Merry Magoland's minigames are short and some are simple."
+    ],
+    "versions": [
+     {
+      "name": "Kirby's Return to Dream Land Deluxe (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Adds Magolor Epilogue, a few-hours post-game mode starring Magolor with four-player support, and Merry Magoland, a park of ten minigames (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/).",
+       "New Mecha and Sand abilities, Festival from Star Allies, tweaks to existing abilities, and collectible masks (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/).",
+       "Helper Magolor is an assist option for newcomers and young players that protects the shared extra-life pool (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/).",
+       "Sold on the current eShop and at retail."
+      ],
+      "cons": [
+       "Standard Switch pricing for a remaster of a 2011 game."
+      ],
+      "verdict": "The version to buy: the whole Wii game with a new epilogue and minigames, on a console still sold.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby's Return to Dream Land (Wii)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2011 game, called Kirby's Adventure Wii in Europe; it was also sold digitally on the Wii U eShop from 2015 (https://www.nintendolife.com/news/2015/02/video_check_out_kirbys_adventure_wii_on_the_wii_u_eshop).",
+       "Plays the Wii Remote sideways like an NES pad, which suits the design."
+      ],
+      "cons": [
+       "No Magolor Epilogue, Merry Magoland, Helper Magolor or new abilities (https://www.destructoid.com/reviews/review-kirbys-return-to-dream-land-deluxe-switch/).",
+       "The Wii U download needs Wii Remotes (no GamePad play), and the Wii U eShop closed for purchases in March 2023 (https://www.nintendolife.com/news/2015/02/video_check_out_kirbys_adventure_wii_on_the_wii_u_eshop, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Still a fine game, but Deluxe contains it all and more.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5440,
+    "best": {
+     "name": "Kirby: Triple Deluxe (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2014 3DS platformer: a giant beanstalk lifts Dream Land into the sky, and the Hypernova ability lets Kirby inhale giant objects. Stages use the 3D effect to move Kirby between layers. It also contains Kirby Fighters and Dedede's Drum Dash, later sold separately. Since the 3DS eShop closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172), the cartridge is the only way to buy it.",
+    "pros": [
+     "Hypernova sequences are inventive spectacle.",
+     "Two good bonus games included."
+    ],
+    "cons": [
+     "Easy; the challenge comes in the post-game.",
+     "Sun Stones hidden in every stage are needed to open each world's boss, which forces some backtracking."
+    ],
+    "versions": [
+     {
+      "name": "Kirby: Triple Deluxe (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Uses the 3D effect for stages that move between foreground and background."
+      ],
+      "cons": [
+       "Only on 3DS. The 3DS eShop stopped selling it on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172); earlier buyers can still redownload, and new players need a cartridge.",
+       "Not ported to Switch."
+      ],
+      "verdict": "The only version: a 3DS and a physical copy are needed now.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 7338,
+    "best": {
+     "name": "Kirby and the Rainbow Curse (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "A 2015 Wii U sequel to Canvas Curse with a claymation look: the player draws rainbow ropes on the GamePad to guide a ball-shaped Kirby. Up to three more players control Waddle Dees on the TV. Nintendo World Report scored it 8 but noted the GamePad player sees little of the clay art, which shows only on the TV (https://www.nintendoworldreport.com/review/39695/kirby-and-the-rainbow-curse-wii-u-review). It was never ported to Switch.",
+    "pros": [
+     "The clay art style is beautiful.",
+     "Multiplayer with Waddle Dees is fun, if very easy."
+    ],
+    "cons": [
+     "The player using the GamePad must look at it, not the TV (https://www.nintendoworldreport.com/review/39695/kirby-and-the-rainbow-curse-wii-u-review).",
+     "Long stages and recycled bosses (https://www.nintendoworldreport.com/review/39695/kirby-and-the-rainbow-curse-wii-u-review)."
+    ],
+    "versions": [
+     {
+      "name": "Kirby and the Rainbow Curse (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Wii U GamePad (touch screen); the whole game is controlled by drawing."
+   },
+   {
+    "game_id": 18221,
+    "best": {
+     "name": "Kirby: Planet Robobot (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2016 3DS platformer in which an invading company mechanises Pop Star and Kirby takes over a Robobot Armor suit that copies abilities too. It is often considered the best 2D Kirby: the Triple Deluxe engine, with better level design and a stronger final act. It includes Team Kirby Clash and Kirby 3D Rumble. Since the 3DS eShop closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172), the cartridge is the only way to buy it.",
+    "pros": [
+     "Robobot Armor modes (Jet, Wheel, Cutter) change the level design.",
+     "One of the best final bosses and post-games in the series, including Meta Knightmare Returns."
+    ],
+    "cons": [
+     "Only on 3DS, a display that is small by today's standards."
+    ],
+    "versions": [
+     {
+      "name": "Kirby: Planet Robobot (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Uses the 3D layer system and amiibo support for copy abilities."
+      ],
+      "cons": [
+       "Only on 3DS. The 3DS eShop stopped selling it on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172); a physical copy is needed now.",
+       "Not ported to Switch."
+      ],
+      "verdict": "The only version, and worth getting a 3DS cartridge for.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 37137,
+    "best": {
+     "name": "Kirby Star Allies (Switch, version 4.0)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The 2018 Switch game where Kirby throws hearts to turn enemies into up to three allies, combining their abilities (a fire sword, an ice yo-yo). The free updates through version 4.0 added more allies and Heroes in Another Dimension, a harder mode (https://wikirby.com/wiki/Kirby_Star_Allies/Update_History).",
+    "pros": [
+     "Ability combinations shown on screen, easy for families.",
+     "Heroes in Another Dimension and Soul Melter EX make it much harder after the main game."
+    ],
+    "cons": [
+     "The main story is short and the CPU allies do a lot of the work.",
+     "Stages are simpler than in Planet Robobot."
+    ],
+    "versions": [
+     {
+      "name": "Kirby Star Allies (Switch, version 4.0)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Three free updates in 2018 added ten Dream Friends from older games (Marx, Gooey, Rick & Kine & Coo, Dark Meta Knight, Daroach, Magolor, Susie and more), the Heroes in Another Dimension mode and Soul Melter EX difficulty in The Ultimate Choice (https://wikirby.com/wiki/Kirby_Star_Allies/Update_History, https://nintendowire.com/news/2018/11/30/kirby-star-allies-final-free-update-now-live-brings-new-dream-friends-and-another-dimension-to-try/).",
+       "Version 4.0.0a (June 2025) adjusts the game for Switch 2 (https://wikirby.com/wiki/Kirby_Star_Allies/Update_History)."
+      ],
+      "cons": [
+       "The free updates need an online connection to download; an un-updated cartridge has only the 2018 launch content."
+      ],
+      "verdict": "Always play it updated; there is only one edition and the updates are free.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 139059,
+    "best": {
+     "name": "Kirby Fighters 2 (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "A 2020 Switch fighting game that grew out of Triple Deluxe's Kirby Fighters: up to four Kirbys with copy abilities brawl on small stages, with a Story Mode that can be played with a partner. A simple party fighter.",
+    "pros": [
+     "Easy to learn; every ability plays differently.",
+     "Story Mode in co-op adds upgrades."
+    ],
+    "cons": [
+     "Shallow compared with Smash Bros.",
+     "Only so many stages and modes."
+    ],
+    "versions": [
+     {
+      "name": "Kirby Fighters 2 (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A fun party game, but optional for the series.",
+    "requires": null
+   },
+   {
+    "game_id": 172427,
+    "best": {
+     "name": "Kirby and the Forgotten Land, Nintendo Switch 2 Edition + Star-Crossed World (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The 2022 Switch game is Kirby's first full 3D platformer: Kirby explores a post-apocalyptic world, rescues Waddle Dees to rebuild their town, and swallows objects whole in Mouthful Mode (a car, a traffic cone, a vending machine). Its Switch 2 Edition (2025) runs at 60fps and adds Star-Crossed World (https://www.videogameschronicle.com/review/kirby-and-the-forgotten-land-switch-2-star-crossed-world/).",
+    "pros": [
+     "Mouthful Mode gives stages playful set pieces.",
+     "Evolving copy abilities and Treasure Road challenges for upgrades.",
+     "The post-game (the Isolated Isles and the Colosseum) is long and difficult."
+    ],
+    "cons": [
+     "Easy main story with a fixed camera.",
+     "Short stages compared with Mario's 3D games."
+    ],
+    "versions": [
+     {
+      "name": "Kirby and the Forgotten Land, Nintendo Switch 2 Edition + Star-Crossed World (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at 60 frames per second instead of 30, at a higher resolution in both docked and handheld play (https://www.videogameschronicle.com/review/kirby-and-the-forgotten-land-switch-2-star-crossed-world/).",
+       "Star-Crossed World adds twelve Starry Stages across six worlds, new Mouthful Mode forms and hidden secrets, a few hours of play (https://www.videogameschronicle.com/review/kirby-and-the-forgotten-land-switch-2-star-crossed-world/).",
+       "A $20 upgrade for owners of the Switch game (https://www.videogameschronicle.com/review/kirby-and-the-forgotten-land-switch-2-star-crossed-world/)."
+      ],
+      "cons": [
+       "VGC found the new stages mostly more of the same (https://www.videogameschronicle.com/review/kirby-and-the-forgotten-land-switch-2-star-crossed-world/).",
+       "Requires a Switch 2."
+      ],
+      "verdict": "The best version: smoother, sharper, with extra stages.",
+      "avoid": null
+     },
+     {
+      "name": "Kirby and the Forgotten Land (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The full main game, which also plays on Switch 2.",
+       "Cheaper and runs on the original Switch."
+      ],
+      "cons": [
+       "30 frames per second, and no Star-Crossed World (https://www.videogameschronicle.com/review/kirby-and-the-forgotten-land-switch-2-star-crossed-world/)."
+      ],
+      "verdict": "Fine on a Switch; on a Switch 2, the upgrade is worth its price.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Each stage has hidden missions; the clue for one is shown after clearing it, and completing them rescues more Waddle Dees (https://www.gamespot.com/articles/kirby-and-the-forgotten-land-tips-and-tricks-11-things-you-should-know/1100-6501906/).",
+     "Kirby keeps his health between stages: rest in his house in Waddle Dee Town, or buy Maxim Tomatoes at the café, before a boss (https://www.gamespot.com/articles/kirby-and-the-forgotten-land-tips-and-tricks-11-things-you-should-know/1100-6501906/).",
+     "Clear each world's Treasure Road challenges for the Rare Stones that evolve abilities; the target times only pay coins (https://www.gamespot.com/articles/kirby-and-the-forgotten-land-tips-and-tricks-11-things-you-should-know/1100-6501906/).",
+     "Guard (any shoulder button) to halve damage in boss fights, and use charged attacks of evolved fire and ice abilities (https://www.gamespot.com/articles/kirby-and-the-forgotten-land-tips-and-tricks-11-things-you-should-know/1100-6501906/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 338105,
+    "best": {
+     "name": "Kirby Air Riders (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The 2025 Switch 2 sequel to Kirby Air Ride, directed by Masahiro Sakurai. It keeps Air Ride, Top Ride and City Trial, and adds an 11-chapter Road Trip story mode, more characters and machines and online play (https://www.nintendolife.com/reviews/nintendo-switch-2/kirby-air-riders). Nintendo Life scored it 8/10 (https://www.nintendolife.com/reviews/nintendo-switch-2/kirby-air-riders). A second button now triggers special moves (https://gizmodo.com/kirby-air-riders-on-switch-2-makes-a-better-case-for-the-gamecube-than-nintendo-ever-did-2000645578).",
+    "pros": [
+     "City Trial, the cult favourite, returns with online play.",
+     "Many characters and machines with different stats and abilities."
+    ],
+    "cons": [
+     "Steep learning curve, and races can feel chaotic (https://www.nintendolife.com/reviews/nintendo-switch-2/kirby-air-riders).",
+     "In local multiplayer each player cannot see their rider and machine stats (https://www.nintendolife.com/reviews/nintendo-switch-2/kirby-air-riders)."
+    ],
+    "versions": [
+     {
+      "name": "Kirby Air Riders (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games and notable spin-offs in release order, remakes beside their year.",
+    "games": [
+     {
+      "game_id": 1063,
+      "note": null
+     },
+     {
+      "game_id": 3717,
+      "note": null
+     },
+     {
+      "game_id": 3715,
+      "note": null
+     },
+     {
+      "game_id": 3656,
+      "note": null
+     },
+     {
+      "game_id": 3718,
+      "note": null
+     },
+     {
+      "game_id": 3728,
+      "note": null
+     },
+     {
+      "game_id": 3719,
+      "note": null
+     },
+     {
+      "game_id": 3655,
+      "note": null
+     },
+     {
+      "game_id": 3720,
+      "note": null
+     },
+     {
+      "game_id": 113211,
+      "note": null
+     },
+     {
+      "game_id": 2713,
+      "note": null
+     },
+     {
+      "game_id": 3729,
+      "note": null
+     },
+     {
+      "game_id": 3726,
+      "note": null
+     },
+     {
+      "game_id": 2777,
+      "note": null
+     },
+     {
+      "game_id": 3721,
+      "note": null
+     },
+     {
+      "game_id": 3722,
+      "note": null
+     },
+     {
+      "game_id": 3723,
+      "note": null
+     },
+     {
+      "game_id": 2647,
+      "note": null
+     },
+     {
+      "game_id": 2184,
+      "note": null
+     },
+     {
+      "game_id": 3724,
+      "note": null
+     },
+     {
+      "game_id": 3725,
+      "note": null
+     },
+     {
+      "game_id": 5440,
+      "note": null
+     },
+     {
+      "game_id": 7338,
+      "note": null
+     },
+     {
+      "game_id": 18221,
+      "note": null
+     },
+     {
+      "game_id": 37137,
+      "note": null
+     },
+     {
+      "game_id": 139059,
+      "note": null
+     },
+     {
+      "game_id": 172427,
+      "note": null
+     },
+     {
+      "game_id": 217565,
+      "note": null
+     },
+     {
+      "game_id": 338105,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "The strongest games, in their best versions, first; older games and spin-offs later.",
+    "preferred": true,
+    "preferred_why": "Each Kirby game tells its own small story, so there is no plot to follow in order, and the early games are short and basic next to the later ones. Starting with the best modern games and working back avoids being put off by the 1992 original, and the version picks tell which remake to take.",
+    "games": [
+     {
+      "game_id": 172427,
+      "note": "The best first Kirby: 3D, generous and with a long post-game; on Switch 2, take the Switch 2 Edition."
+     },
+     {
+      "game_id": 217565,
+      "note": "The best traditional 2D Kirby with friends, and a gentle start."
+     },
+     {
+      "game_id": 18221,
+      "note": "The strongest 2D game, if a 3DS is at hand."
+     },
+     {
+      "game_id": 2647,
+      "note": "Super Star in its fullest form; for one TV with two players, the SNES version on Switch Online."
+     },
+     {
+      "game_id": 37137,
+      "note": "A light co-op game; play it updated."
+     },
+     {
+      "game_id": 5440,
+      "note": "Planet Robobot's predecessor on 3DS."
+     },
+     {
+      "game_id": 3720,
+      "note": "The best of the Dream Land games, on Switch Online."
+     },
+     {
+      "game_id": 3726,
+      "note": "Kirby's Adventure in its best form; the NES original on Switch Online if this is not at hand."
+     },
+     {
+      "game_id": 2713,
+      "note": "Ability mixing on Switch Online's N64 library."
+     },
+     {
+      "game_id": 3721,
+      "note": "A different, maze-like Kirby."
+     },
+     {
+      "game_id": 338105,
+      "note": "The racing spin-off."
+     },
+     {
+      "game_id": 3722,
+      "note": "The best spin-off for touch screens."
+     },
+     {
+      "game_id": 2184,
+      "note": "A relaxed platformer, ideal with young children."
+     },
+     {
+      "game_id": 3724,
+      "note": "Stylus strategy, a unique idea."
+     },
+     {
+      "game_id": 3656,
+      "note": "Golf for two players."
+     },
+     {
+      "game_id": 3718,
+      "note": null
+     },
+     {
+      "game_id": 3723,
+      "note": null
+     },
+     {
+      "game_id": 1063,
+      "note": "Just for history: one short hour."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Switch Online's SP versions of Kirby Super Star, Dream Land 3 and Dream Course (and Kirby's Adventure SP) start with the later content unlocked; play the standard version first for the unlocks (https://www.engadget.com/nintendo-switch-online-gets-three-more-kirby-games-102055461.html, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+   "Triple Deluxe, Planet Robobot and other 3DS digital purchases can still be redownloaded after the 3DS eShop closed, but no longer bought (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "The exact Virtual Console release dates of Pinball Land and Block Ball on 3DS were not checked.",
+   "Whether Switch Online reproduces Kirby's Dream Land 2's Super Game Boy colours was not confirmed.",
+   "Super Star Ultra's Wii U Virtual Console availability was not confirmed, so it is not listed as a version.",
+   "Switch Online's date for Amazing Mirror differs between sources (Gematsu says 29 September 2023, Game Informer 22 September); the guide says September 2023.",
+   "Whether Kirby Air Ride will join the Switch 2 GameCube library: it is not there as of Game Informer's November 2026 list."
+  ]
+ }
+]
