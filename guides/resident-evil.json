@@ -1,0 +1,2476 @@
+[
+ {
+  "format": 2,
+  "id": 29,
+  "franchise": "Resident Evil",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Capcom's survival horror series, started in 1996 by Shinji Mikami: a mansion, zombies, scarce ammunition, puzzles and an ink-ribbon save system, seen through fixed camera angles. Resident Evil 4 (2005) turned it into an over-the-shoulder action game, which 5 and 6 pushed further into co-op and spectacle, until Resident Evil 7 (2017) went back to horror in first person. Since 2019 Capcom has remade the early games in the RE Engine (2, 3 and 4, with Code: Veronica due in 2027), so most of the classic stories now exist in two very different versions, and choosing between original and remake is the main question for many entries. Around the numbered games sit the Revelations side games, the online Outbreak games and the light-gun Chronicles.",
+  "evolution": [
+   {
+    "period": "1996-2000",
+    "title": "Fixed cameras on PlayStation",
+    "text": "Resident Evil (1996), Resident Evil 2 (1998) and Resident Evil 3: Nemesis (1999) were PS1-first games with many ports, set in and around Raccoon City (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard). Code: Veronica (2000) moved to Dreamcast with real-time 3D backgrounds. GOG revived the original PC versions of the trilogy in 2024 and brought them to Steam on 2 April 2026 (https://www.videogameschronicle.com/news/gogs-optimised-ports-of-the-original-pc-resident-evil-trilogy-are-now-on-steam-too)."
+   },
+   {
+    "period": "2002-2004",
+    "title": "The GameCube era and Outbreak",
+    "text": "Capcom remade the first game for GameCube in 2002 and released the prequel Resident Evil Zero there the same year; both were remastered in HD in 2015 and 2016 (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard). On PS2, the two Outbreak games tried online co-op; their official servers are long gone and only a fan-run server keeps them online (https://kotaku.com/ten-years-later-fans-bring-resident-evil-outbreak-back-1494567563)."
+   },
+   {
+    "period": "2005-2015",
+    "title": "Action: Resident Evil 4 to 6",
+    "text": "Resident Evil 4 (2005) replaced fixed cameras with an over-the-shoulder view and became one of the most influential action games of its decade. Resident Evil 5 (2009) added full co-op and Resident Evil 6 (2012) split into four action campaigns. The Revelations games (2012, 2015) went back to tighter horror between them, and the Wii's Umbrella and Darkside Chronicles retold older stories as light-gun games (https://gamesradar.com/resident-evil-chronicles-hd-collection-review)."
+   },
+   {
+    "period": "2017-2021",
+    "title": "First person and the first remakes",
+    "text": "Resident Evil 7 (2017) restarted the horror in first person, with a full PlayStation VR mode, and Village (2021) continued Ethan Winters' story; its Winters' Expansion added a third-person mode (https://blog.playstation.com/2022/10/20/new-resident-evil-4-trailer-resident-evil-village-gold-edition-demo-and-more-revealed-in-todays-resident-evil-showcase/). In between, the RE Engine remakes of 2 (2019) and 3 (2020) rebuilt the classics with over-the-shoulder cameras; they got free ray-tracing updates for PS5 and Xbox Series in 2022 (https://gamespot.com/articles/resident-evil-ps5-xbox-series-x-s-upgrades-release/1100-6504559/)."
+   },
+   {
+    "period": "2023-2027",
+    "title": "Resident Evil 4 remake, Requiem and Switch 2",
+    "text": "The Resident Evil 4 remake (2023) was followed by Resident Evil Requiem (27 February 2026), which alternates between Grace in first person and Leon in third (https://www.pushsquare.com/reviews/ps5/resident-evil-requiem). Requiem, 7 and Village launched natively on Switch 2 the same day, replacing the Switch cloud versions (https://www.videogameschronicle.com/news/capcom-is-officially-bringing-resident-evil-7-village-and-requiem-to-switch-2-on-the-same-day-next-year), and the 2, 3 and 4 remakes followed on 16 October 2026 (https://gameinformer.com/nintendo-direct/2026/09/09/resident-evil-remakes-coming-to-switch-2). Capcom announced Resident Evil Veronica, a remake of Code: Veronica, for 2027 (https://www.capcom.co.jp/ir/english/news/html/e260608.html)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 19686,
+   "why": "The 2019 Resident Evil 2 remake has everything the series is known for (a police station to learn room by room, limited ammunition, a pursuer you cannot kill) with modern controls and pacing, on every current system including Switch 2. Players who prefer action can start with the Resident Evil 4 remake instead."
+  },
+  "games": [
+   {
+    "game_id": 424,
+    "best": {
+     "name": "Resident Evil HD Remaster (2015)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam",
+      "Switch",
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "The 1996 original set the template for the series: a mansion full of locked doors, fixed camera angles over pre-rendered rooms, tank controls, scarce ammo, an item box and ink ribbons for saving, with Chris Redfield and Jill Valentine as two routes through the same building. Capcom rebuilt it from scratch on GameCube in 2002, with new areas, a Lisa Trevor side story and Crimson Head zombies that return faster unless burned (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard). That remake is the better game, and its 2015 HD Remaster is the version still sold on current systems. The original is still worth playing for its own sake, and the best way to do that now is the GOG release of the PC version, also on Steam since April 2026.",
+    "pros": [
+     "The Spencer mansion's layout of keys, crests and shortcuts is a tight puzzle box that later games kept copying.",
+     "Two characters with different inventories and partners (Jill has more slots and Barry; Chris has Rebecca) give a reason for a second run.",
+     "Ink ribbons and the item box turn every trip into a resource decision."
+    ],
+    "cons": [
+     "The original's voice acting and translation are famously stiff.",
+     "Tank controls and fixed cameras make combat awkward for newcomers in every version except the HD Remaster's alternative control option."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil HD Remaster (2015)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam",
+       "Switch",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The 2002 remake's content (new areas, Lisa Trevor, Crimson Heads) in HD and widescreen, released on PC, PS3, PS4, Xbox 360 and Xbox One (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard).",
+       "Upscaled to 1080p with refreshed textures and character models, an optional widescreen mode and 5.1 surround sound; GamesRadar called it the best-sounding, most versatile way to play (https://gamesradar.com/resident-evil-2015-review).",
+       "Adds an alternative control scheme that moves the character in the direction the stick is pushed, while keeping the original tank controls (https://gamesradar.com/resident-evil-2015-review)."
+      ],
+      "cons": [
+       "Some backgrounds did not upscale well: GamesRadar singled out the pixellated Aqua Ring and a few ugly textures (https://gamesradar.com/resident-evil-2015-review).",
+       "Widescreen is made by cropping and panning the 4:3 backgrounds; a Wccftech comparison also found the PS4 image compressed vertically compared with PC (https://wccftech.com/resident-evil-hd-remaster-pc-ps4-comparison/).",
+       "On Switch the physical Origins Collection cartridge holds only Zero; this game is a download code of about 14.4 GB (https://www.nintendolife.com/reviews/nintendo-switch/resident_evil_origins_collection)."
+      ],
+      "verdict": "The version to play: the stronger 2002 game with modern display options, still on sale on PlayStation, Xbox, Steam and Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil (2002 remake, GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The same remake in its original 4:3 form, with the pre-rendered backgrounds at the resolution they were made for."
+      ],
+      "cons": [
+       "No widescreen, no alternative controls and no HD; only on a GameCube disc today."
+      ],
+      "verdict": "For collectors and purists who want the remake exactly as released.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil (Resident Evil Archives, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Supports GameCube pad and Classic Controller as well as the Wii Remote (https://www.cubed3.com/games/reviews/wii/resident-evil-archives-resident-evil)."
+      ],
+      "cons": [
+       "Cubed3 found it essentially the GameCube game with almost no additions, and the Wii Remote's waggle to raise the weapon caused needless deaths (https://www.cubed3.com/games/reviews/wii/resident-evil-archives-resident-evil)."
+      ],
+      "verdict": "Only if a Wii is the only machine available; the HD Remaster replaces it.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil (PC, GOG and Steam re-release)",
+      "platforms": [
+       "PC",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "GOG relaunched the PC original DRM-free in June 2024 with quality of life fixes and compatibility for modern systems, keeping all the original content (https://www.gog.com/news/capcom_and_gog_join_forces_to_release_the_original_resident_evil_trilogy) (https://gematsu.com/2024/06/original-resident-evil-now-available-via-gog-resident-evil-2-and-resident-evil-3-nemesis-coming-soon).",
+       "The same build reached Steam on 2 April 2026 at $9.99, with Windows 10 and 11 support, new rendering options and support for Xbox, PlayStation and Switch controllers (https://www.videogameschronicle.com/news/gogs-optimised-ports-of-the-original-pc-resident-evil-trilogy-are-now-on-steam-too).",
+       "The PC version was uncensored, and finishing it unlocks extra weapons (an Ingram for Jill, a Minimi for Chris) and a new costume for Jill (https://strategywiki.org/wiki/Resident_Evil/Versions) (https://kotaku.com/how-the-first-resident-evils-been-censored-and-changed-1680436651)."
+      ],
+      "cons": [
+       "Lacks the Director's Cut's Arrange mode and the DualShock Ver.'s analog control and rumble.",
+       "The live-action intro is in colour rather than the black and white of the PS1 version (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard)."
+      ],
+      "verdict": "The best way to play the 1996 original today: cheap, legal, uncut and running on modern PCs.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: Director's Cut (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the original game, a Beginner mode (double ammo and ink ribbons, weaker enemies) and an Arranged mode with new camera angles, rearranged items, new costumes and faster Hyper Zombies (https://strategywiki.org/wiki/Resident_Evil/Versions)."
+      ],
+      "cons": [
+       "It was meant to restore the uncensored intro outside Japan but shipped censored after a localisation error; Capcom later removed the word \"uncensored\" from the US box (https://kotaku.com/how-the-first-resident-evils-been-censored-and-changed-1680436651).",
+       "No analog stick or rumble support."
+      ],
+      "verdict": "The most content-rich PS1 release; worth it on original hardware for Arranged mode.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: Director's Cut DualShock Ver. (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Director's Cut content plus analog control and rumble (https://strategywiki.org/wiki/Resident_Evil/Versions)."
+      ],
+      "cons": [
+       "Replaces the original music with a new remixed soundtrack credited to Mamoru Samuragouchi (https://strategywiki.org/wiki/Resident_Evil/Versions) (https://kotaku.com/how-the-first-resident-evils-been-censored-and-changed-1680436651).",
+       "Never released in Europe (https://strategywiki.org/wiki/Resident_Evil/Versions)."
+      ],
+      "verdict": "Pick it for analog control on PS1, but expect a different soundtrack from the original.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil (PS1, 1996 original)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The black-and-white live-action intro and original music, as first released."
+      ],
+      "cons": [
+       "The US and European releases cut gore from the intro (newspaper clippings replace bodies) and removed Chris smoking (https://kotaku.com/how-the-first-resident-evils-been-censored-and-changed-1680436651).",
+       "Only the Japanese release has a difficulty setting (https://strategywiki.org/wiki/Resident_Evil/Versions)."
+      ],
+      "verdict": "Superseded by the Director's Cut, which includes this game as one of its modes.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil (Saturn)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Battle Game, a combat mode that was the origin of the later Mercenaries mode (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard).",
+       "Exclusive enemies: Tick hunters, a second Tyrant in the lab, plus a golden Tyrant and a zombie Wesker in Battle Mode, and new costumes (https://strategywiki.org/wiki/Resident_Evil/Versions)."
+      ],
+      "cons": [
+       "StrategyWiki rates its graphics the weakest of all versions (https://strategywiki.org/wiki/Resident_Evil/Versions)."
+      ],
+      "verdict": "A curiosity for Saturn collectors who want the extra mode and enemies.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: Deadly Silence (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Classic mode is a straight port of the PS1 game; Rebirth mode adds touch-screen puzzles, first-person knife fights, more enemies and ammo (https://www.nintendoworldreport.com/review/11136).",
+       "Adds a 180-degree quick turn, quick reload and knife button, skippable dialogue, and a map on the second screen (https://strategywiki.org/wiki/Resident_Evil/Versions).",
+       "Up to four players in local wireless co-op or versus, each with a copy (https://www.nintendoworldreport.com/review/11136)."
+      ],
+      "cons": [
+       "The intro is still the censored one (https://strategywiki.org/wiki/Resident_Evil/Versions) and heavily compressed (https://www.nintendoworldreport.com/review/11136).",
+       "Keeps the original voice acting, which Nintendo World Report found hurt the atmosphere (https://www.nintendoworldreport.com/review/11136)."
+      ],
+      "verdict": "The best portable version of the 1996 game, and Rebirth mode is a real reason to replay it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "A Game Boy Color port by Hotgen was nearly finished before being cancelled; beta builds leaked in 2012 (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard).",
+     "The Japanese Director's Cut came with a playable Resident Evil 2 demo and a bonus disc with footage of the cancelled Resident Evil 1.5 (https://strategywiki.org/wiki/Resident_Evil/Versions)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 880,
+    "best": {
+     "name": "Resident Evil 2 (2019 remake)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "Switch 2",
+      "PS4",
+      "Xbox One",
+      "Mobile",
+      "Mac"
+     ]
+    },
+    "why": "Resident Evil 2 (1998) moves the series to Raccoon City's police station with rookie cop Leon Kennedy and Claire Redfield, each with an A and B scenario that change what the other character meets. It was ported to almost everything, including a notable N64 cartridge. Capcom's 2019 remake rebuilds it with an over-the-shoulder camera and a stalking Mr. X, and it is the better game for most players. For the 1998 original, the GOG and Steam release of the PC version is the best choice today.",
+    "pros": [
+     "Two characters and A/B scenarios give four runs through the same city with different bosses and routes.",
+     "The police station is a dense, memorable hub.",
+     "Unlockable modes (4th Survivor, Tofu) add replay value."
+    ],
+    "cons": [
+     "In the original, the B scenarios reuse most of the A scenario's path.",
+     "Tank controls and pre-rendered backgrounds in the 1998 versions."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 2 (2019 remake)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "PS4",
+       "Xbox One",
+       "Mobile",
+       "Mac"
+      ],
+      "best": true,
+      "pros": [
+       "A full rebuild released January 2019, with PS5 and Xbox Series versions added in June 2022 (https://www.gematsu.com/2026/09/resident-evil-2-resident-evil-3-and-resident-evil-4-remakes-coming-to-switch-2-on-october-16).",
+       "The Switch 2 Deluxe Edition (October 2026) targets 60fps and adds costumes, bonus handguns and the option to use the PS1 soundtrack (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-2-deluxe-edition)."
+      ],
+      "cons": [
+       "A different game in feel: over-the-shoulder aiming replaces fixed cameras, and the B scenarios are less distinct (see the remake's own entry)."
+      ],
+      "verdict": "The version for nearly everyone; see the 2019 remake's entry for the platform comparison.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 (PC, GOG and Steam re-release)",
+      "platforms": [
+       "PC",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Re-released on GOG in August 2024 with Windows 10/11 support, six languages, an improved renderer, windowed mode, integer scaling, bug fixes, modern controller support, and 4th Survivor and Tofu unlocked from the start (https://gamingonlinux.com/2024/08/resident-evil-2-makes-a-return-to-gog-with-lots-of-improvements).",
+       "Based on the PC port, which has Extreme Battle mode, a Gallery mode and higher resolutions (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions).",
+       "On Steam since 2 April 2026 at $9.99 (https://www.videogameschronicle.com/news/gogs-optimised-ports-of-the-original-pc-resident-evil-trilogy-are-now-on-steam-too)."
+      ],
+      "cons": [
+       "Lacks the N64 version's exclusive extras."
+      ],
+      "verdict": "The best way to play the 1998 original now.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Exclusive EX Files documents, an item randomiser, a violence setting, first-person controls and new outfits; supports Rumble Pak and Expansion Pak (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions).",
+       "Two CDs of data, including voice acting and FMV, compressed onto one cartridge (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions), a port Digital Foundry called one of the most remarkable ever (https://www.nintendolife.com/news/2018/12/video_digging_deep_into_resident_evil_2_on_n64_one_of_the_most_remarkable_ports_of_all_time)."
+      ],
+      "cons": [
+       "The only version without Extreme Battle mode (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions).",
+       "Compressed video and audio compared with the disc versions."
+      ],
+      "verdict": "A fascinating port with real extras, for N64 collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "All the DualShock Ver.'s features plus Extreme Battle, PC-level model detail, and health shown on the VMU (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions)."
+      ],
+      "cons": [
+       "Out of print and only on original hardware."
+      ],
+      "verdict": "The strongest console version of the original.",
+      "avoid": null
+     },
+     {
+      "name": "Biohazard 2 / Resident Evil 2 DualShock Ver. (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Adds analog control, rumble, Rookie mode and Extreme Battle mode to the PS1 original (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions)."
+      ],
+      "cons": [
+       "Same graphics as the first PS1 release, and not released in PAL regions (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions)."
+      ],
+      "verdict": "The PS1 version to get.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 (PS1, 1998)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with an easy mode that gives extra ammo (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions)."
+      ],
+      "cons": [
+       "No Extreme Battle, analog or rumble; blocky models without anti-aliasing (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions)."
+      ],
+      "verdict": "Superseded by the DualShock Ver.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Port of the DualShock Ver. with skippable cutscenes and 60fps FMV, and the smoothest models (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions)."
+      ],
+      "cons": [
+       "Heavy compression artifacts in the videos and none of the N64 or Dreamcast extras (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions)."
+      ],
+      "verdict": "A solid way to play on GameCube or Wii hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The N64 version's EX Files link the story to other games in the series, including Resident Evil Zero (https://strategywiki.org:443/wiki/Resident_Evil_2/Versions)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 966,
+    "best": {
+     "name": "Resident Evil 3: Nemesis (PC, GOG and Steam re-release)",
+     "platforms": [
+      "PC",
+      "Steam"
+     ]
+    },
+    "why": "Resident Evil 3: Nemesis (1999) follows Jill Valentine escaping Raccoon City while the Nemesis Tyrant hunts her across the city, with a dodge move and ammo crafting. The 2020 remake looks far better and moves faster, but it cuts much of the original: the clock tower interior, the park and its Grave Digger boss, and the Dead Factory (https://www.gamerevolution.com/?p=642180). For the full game, the original is the better pick, and the GOG and Steam release of the PC version is the easiest way to play it today.",
+    "pros": [
+     "Nemesis can appear in many places, so no route feels safe.",
+     "Gunpowder mixing lets the player choose which ammo to make.",
+     "The Mercenaries minigame is unlocked after finishing."
+    ],
+    "cons": [
+     "Dodging is timing-based and hard to perform reliably.",
+     "Shorter than Resident Evil 2, with one main character."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 3: Nemesis (PC, GOG and Steam re-release)",
+      "platforms": [
+       "PC",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Re-released on GOG on 25 September 2024 with Windows 10/11 support, six languages, the Mercenaries mode, an improved renderer, more display options and modern controller support (https://www.timeextension.com/news/2024/09/resident-evil-3-joins-gog-on-september-25th-but-some-fans-wish-it-were-later).",
+       "On Steam since 2 April 2026 at $9.99 (https://www.videogameschronicle.com/news/gogs-optimised-ports-of-the-original-pc-resident-evil-trilogy-are-now-on-steam-too)."
+      ],
+      "cons": [
+       "Based on the 2000 PC port, not the PS1 build."
+      ],
+      "verdict": "The best way to play the full original today.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 3 (2020 remake)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "PS4",
+       "Xbox One",
+       "Mobile",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "Modern graphics and controls, with the same remake engine as Resident Evil 2 (see the remake's own entry)."
+      ],
+      "cons": [
+       "Cuts the clock tower interior, the park's puzzles, the Grave Digger and the Dead Factory (https://www.gamerevolution.com/?p=642180), and Push Square found Nemesis reduced to set pieces and chases (https://www.pushsquare.com/reviews/ps4/resident_evil_3).",
+       "A first run takes about six hours (https://www.pushsquare.com/reviews/ps4/resident_evil_3)."
+      ],
+      "verdict": "A good-looking, short action horror game, but not a full replacement for the original.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 3: Nemesis (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original 1999 release (https://www.timeextension.com/news/2024/09/resident-evil-3-joins-gog-on-september-25th-but-some-fans-wish-it-were-later)."
+      ],
+      "cons": [
+       "Only on PS1 discs today."
+      ],
+      "verdict": "For PS1 hardware owners.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 3: Nemesis (Dreamcast, GameCube)",
+      "platforms": [
+       "Dreamcast",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Later console ports of the same game."
+      ],
+      "cons": [
+       "Out of print."
+      ],
+      "verdict": "Fine on original hardware; the PC re-release is easier to get.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 968,
+    "best": {
+     "name": "Resident Evil Code: Veronica X HD (Xbox 360, Xbox One)",
+     "platforms": [
+      "Xbox 360",
+      "Xbox One"
+     ]
+    },
+    "why": "Code: Veronica (Dreamcast, 2000) follows Claire Redfield from a prison island run by Umbrella to an Antarctic base, the last classic fixed-camera, tank-control Resident Evil with a full new story before the series moved to RE4's over-the-shoulder style. It moved the backgrounds from pre-rendered images to real-time 3D, which let the camera pan and track. The PS2 version, Code: Veronica X, added Wesker scenes and became the base for every later release. The 2011 HD release of X has sharper textures and new lighting, and on Xbox it is still playable today through backward compatibility, which makes it the best version to pick until Capcom's remake, Resident Evil Veronica, arrives in 2027.",
+    "pros": [
+     "Claire and Chris share the story: the second half switches to Chris, which ties the game into the main plot more than RE3 or Survivor.",
+     "Real-time 3D rooms let the camera follow the player instead of cutting between fixed shots.",
+     "Wesker's return and the Ashford twins make it a key story chapter that later games lean on."
+    ],
+    "cons": [
+     "Very long backtracking routes between the island and Antarctica, which GamesRadar singled out along with slow door and stair animations (https://www.gamesradar.com/au/resident-evil-code-veronica-x-hd-review/).",
+     "Ink ribbons are still needed to save, and a point of no return can leave a poorly stocked player stuck at the Tyrant fight on the plane.",
+     "The script and voice acting were weak even in 2000 (https://www.gamesradar.com/au/resident-evil-code-veronica-x-hd-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil Code: Veronica X HD (Xbox 360, Xbox One)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Based on the PS2 Code: Veronica X, so it has the extra Wesker footage (https://www.gamesradar.com/au/resident-evil-code-veronica-x-hd-review/).",
+       "Textures sharpened for HD screens, plus dynamic shadows, better water and updated lighting (https://www.gamesradar.com/au/resident-evil-code-veronica-x-hd-review/).",
+       "Added to Xbox One backward compatibility in February 2019, so it can still be played on current Xbox hardware (https://gematsu.com/2019/02/lost-planet-1-2-3-colonies-and-resident-evil-code-veronica-x-added-to-xbox-one-backward-compatibility)."
+      ],
+      "cons": [
+       "Pre-rendered cutscenes were not redone and look heavily pixelated next to the sharpened game (https://www.gamesradar.com/au/resident-evil-code-veronica-x-hd-review/).",
+       "Controls and auto-aim are unchanged from 2001 (https://www.gamesradar.com/au/resident-evil-code-veronica-x-hd-review/)."
+      ],
+      "verdict": "The best way to play the original game today, especially on an Xbox One or later console through backward compatibility.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Code: Veronica X HD (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Same 2011 HD update as the Xbox 360 release, with trophies and updated menus (https://www.gamesradar.com/au/resident-evil-code-veronica-x-hd-review/)."
+      ],
+      "cons": [
+       "Tied to PS3 hardware; PS4 and PS5 got the plain PS2 version instead, not this HD one."
+      ],
+      "verdict": "Equal to the Xbox HD release for anyone still using a PS3.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Code: Veronica X (PS2, PS4 via PS2 Classics)",
+      "platforms": [
+       "PS2",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Adds about 10 minutes of new footage showing Wesker's role with Umbrella, which fills out the story (https://www.gamespot.com/reviews/resident-evil-code-veronica-x-review/1900-2806289/).",
+       "GameSpot found its colours more distinct than the Dreamcast's and said it did everything the original did as well or better (https://www.gamespot.com/reviews/resident-evil-code-veronica-x-review/1900-2806289/).",
+       "Re-released on PS4 as a PS2 Classic (https://www.siliconera.com/resident-evil-code-veronica-x-releases-ps2-classics-title-ps4-tomorrow/)."
+      ],
+      "cons": [
+       "Character models and backgrounds are slightly less sharp than on Dreamcast (https://www.gamespot.com/reviews/resident-evil-code-veronica-x-review/1900-2806289/).",
+       "The PS4 release is emulated PS2 at the original resolution, without the HD textures and lighting of the 2011 version."
+      ],
+      "verdict": "The pick on PlayStation 4 and 5, where the HD version was never released.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Code: Veronica (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with slightly sharper models and backgrounds than the PS2 port (https://www.gamespot.com/reviews/resident-evil-code-veronica-x-review/1900-2806289/)."
+      ],
+      "cons": [
+       "Missing the Wesker footage that Code: Veronica X added (https://www.gamespot.com/reviews/resident-evil-code-veronica-x-review/1900-2806289/)."
+      ],
+      "verdict": "For Dreamcast collectors; everyone else should play an X version.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Veronica (remake, PS5, Xbox Series, Switch 2, Steam; due 2027)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Announced by Capcom on 8 June 2026 as a RE Engine remake with a reimagined story and new graphics (https://www.capcom.co.jp/ir/english/news/html/e260608.html).",
+       "Produced by Yoshiaki Hirabayashi, producer of the RE2 and RE4 remakes, and played in third person like those remakes (https://www.denofgeek.com/games/summer-game-fest-2026-resident-evil-veronica/)."
+      ],
+      "cons": [
+       "Not out yet: Capcom has only given 2027 as the release window (https://www.capcom.co.jp/ir/english/news/html/e260608.html)."
+      ],
+      "verdict": "Worth waiting for if the RE2 and RE4 remakes appealed; it will likely become the default way to play this story.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 24869,
+    "best": {
+     "name": "Resident Evil HD Remaster (2015)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam",
+      "Switch",
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "Capcom's 2002 GameCube remake of the first game (often called REmake) is a full rebuild rather than a port: new pre-rendered rooms, new areas, shuffled items, the Lisa Trevor story and Crimson Heads, zombies that come back faster unless their bodies are burned or destroyed (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard). It is widely seen as the peak of the fixed-camera style. The 2015 HD Remaster is the version to choose, for its widescreen and control options and because it is still sold. The full comparison with the 1996 releases is under the original Resident Evil.",
+    "pros": [
+     "Crimson Heads force a choice about every kill: burn the body, decapitate it, or route around it.",
+     "Defence items (daggers, stun guns) let a grabbed character fight back, with limited stock.",
+     "The Lisa Trevor subplot adds a story the original never had."
+    ],
+    "cons": [
+     "Tank controls and a limited inventory remain, by design.",
+     "Item-hunting can stall on small switches and objects hidden in detailed backgrounds."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil HD Remaster (2015)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam",
+       "Switch",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "1080p upscale, optional widescreen, refreshed models and 5.1 surround sound (https://gamesradar.com/resident-evil-2015-review).",
+       "An optional direction-relative control scheme alongside tank controls (https://gamesradar.com/resident-evil-2015-review); Nintendo Life found the analogue option easier for dodging on Switch (https://www.nintendolife.com/reviews/nintendo-switch/resident_evil_origins_collection).",
+       "The Switch version (May 2019) plays well in handheld, where the softer image suits the backgrounds (https://www.nintendolife.com/reviews/nintendo-switch/resident_evil_origins_collection) (https://nintendoworldreport.com/review/50540/resident-evil-switch-review)."
+      ],
+      "cons": [
+       "Some areas, such as the Aqua Ring, look pixellated after the upscale (https://gamesradar.com/resident-evil-2015-review).",
+       "The Switch Origins Collection box has only Zero on the cartridge; this game is a download code (https://www.nintendolife.com/reviews/nintendo-switch/resident_evil_origins_collection)."
+      ],
+      "verdict": "The best way to play the remake, on any current platform.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with backgrounds shown at their native 4:3 framing and no cropping."
+      ],
+      "cons": [
+       "Two discs, no widescreen, tank controls only, and only available second-hand."
+      ],
+      "verdict": "For purists with GameCube hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Archives: Resident Evil (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Budget re-release that accepts GameCube pad and Classic Controller (https://www.cubed3.com/games/reviews/wii/resident-evil-archives-resident-evil)."
+      ],
+      "cons": [
+       "Almost no additions over GameCube; the Wii Remote waggle to aim is unreliable (https://www.cubed3.com/games/reviews/wii/resident-evil-archives-resident-evil)."
+      ],
+      "verdict": "Superseded by the HD Remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil (1996 original, PC via GOG and Steam)",
+      "platforms": [
+       "PC",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original layout and pacing, uncut, patched for modern Windows and sold on GOG and, since April 2026, Steam (https://www.videogameschronicle.com/news/gogs-optimised-ports-of-the-original-pc-resident-evil-trilogy-are-now-on-steam-too)."
+      ],
+      "cons": [
+       "None of the remake's new areas, Lisa Trevor or Crimson Heads (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard)."
+      ],
+      "verdict": "Play it after the remake to see where it came from; see the original's entry for its other versions.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Burn or destroy downed zombies in rooms you will pass through often; otherwise they get up later as faster Crimson Heads (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 970,
+    "best": {
+     "name": "Resident Evil 0 HD Remaster (2016)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam",
+      "Switch",
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "A prequel set the night before the first game, starring Rebecca Chambers and the convict Billy Coen. It drops the item box: items are left on the floor anywhere, and both characters are controlled at once, swapping between them for puzzles. The HD Remaster (January 2016) is the version to play, with modern controls and an unlockable Wesker Mode.",
+    "pros": [
+     "Partner zapping between Rebecca and Billy makes puzzles that need both characters in different rooms.",
+     "The train opening is one of the series' strongest first areas.",
+     "Leech-based enemies and the Marcus story tie into the first game's mansion."
+    ],
+    "cons": [
+     "Without an item box, ferrying items back to wherever they were dropped takes a lot of walking.",
+     "Two small inventories fill up quickly."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 0 HD Remaster (2016)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam",
+       "Switch",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Tank or analogue controls, an optional 4:3 mode, and Leech Hunter and Wesker Mode unlocked after finishing (https://www.nintendolife.com/reviews/nintendo-switch/resident_evil_origins_collection).",
+       "Nintendo Life found it sharper than the REmake HD port on Switch, with better fire effects (https://www.nintendolife.com/reviews/nintendo-switch/resident_evil_origins_collection).",
+       "Released January 2016 on PS3, PS4, Xbox 360, Xbox One and PC (https://gameinformer.com/games/resident_evil_0/b/playstation4/archive/2016/01/18/a-harrowing-prequel-adventure-worth-revisiting), and on Switch in 2019 (https://www.worthplaying.com/article/2019/10/24/reviews/116657-switch-review-resident-evil-0/)."
+      ],
+      "cons": [
+       "The item management that frustrated players in 2002 is unchanged."
+      ],
+      "verdict": "The version to play; on Switch it is the one game that is actually on the Origins Collection cartridge.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Zero (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with backgrounds at their native framing."
+      ],
+      "cons": [
+       "No Wesker Mode, tank controls only, two discs."
+      ],
+      "verdict": "For GameCube collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Archives: Resident Evil Zero (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Fits on one disc instead of two (https://www.gamesradar.com/resident-evil-zero-review)."
+      ],
+      "cons": [
+       "No widescreen, no use of the pointer or motion, awkward controls and an ugly default Wii font; GamesRadar called it a lazy port (https://www.gamesradar.com/resident-evil-zero-review)."
+      ],
+      "verdict": "No reason to pick it over the HD Remaster.",
+      "avoid": "A straight, unimproved port with worse text and controls than the GameCube original."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 972,
+    "best": {
+     "name": "Resident Evil Outbreak (PS2, Japanese version)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Outbreak (2003) puts four ordinary Raccoon City citizens in short scenarios during the outbreak, designed for online co-op on PS2. Capcom's servers are long gone, but fans rebuilt them as Outbreak Server (obsrv.org) from network captures of the Japanese versions, so the Japanese release is the one that plays online today, on a Japanese PS2 or on an emulator with a Japanese BIOS (https://kotaku.com/ten-years-later-fans-bring-resident-evil-outbreak-back-1494567563, https://www.dreadxp.com/?p=21466).",
+    "pros": [
+     "Eight characters with different skills, and scenarios that change on replay.",
+     "A different view of the Raccoon City disaster than the main games."
+    ],
+    "cons": [
+     "Offline, AI partners are weak, and the game was built around online play.",
+     "PS2 only: never re-released."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil Outbreak (PS2, Japanese version)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The version the fan servers were first built for (https://pushsquare.com/news/2014/01/mix_some_fresh_green_herbs_resident_evil_outbreak_is_back_online)."
+      ],
+      "cons": [
+       "Japanese language and a Japanese console or emulator setup needed (https://www.dreadxp.com/?p=21466)."
+      ],
+      "verdict": "The pick for online play.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Outbreak (PS2, Western versions)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "English text and voices."
+      ],
+      "cons": [
+       "Fan server support for Western versions was still in progress in early reports (https://pushsquare.com/news/2014/01/mix_some_fresh_green_herbs_resident_evil_outbreak_is_back_online)."
+      ],
+      "verdict": "For offline play in English.",
+      "avoid": null
+     }
+    ],
+    "skip": "A curiosity for series fans; without online co-op, the offline game is clumsy.",
+    "requires": "Online play needs fan servers (obsrv.org), a PS2 network setup or the PCSX2 emulator."
+   },
+   {
+    "game_id": 973,
+    "best": {
+     "name": "Resident Evil Outbreak: File #2 (PS2, Japanese version)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "File #2 (2004) uses the same eight characters and engine as Outbreak, with five new scenarios built partly from content that did not make the first game (https://residentevil.fandom.com/wiki/Resident_Evil_Outbreak_File_2). It is the better of the two, and the fan servers support it alongside the first game (https://kotaku.com/ten-years-later-fans-bring-resident-evil-outbreak-back-1494567563).",
+    "pros": [
+     "More scenarios and refinements over the first game."
+    ],
+    "cons": [
+     "The same weak offline AI and PS2-only availability."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil Outbreak: File #2 (PS2, Japanese version)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "Works with the fan servers rebuilt from the Japanese versions (https://kotaku.com/ten-years-later-fans-bring-resident-evil-outbreak-back-1494567563)."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "The pick for online play.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Outbreak: File #2 (PS2, US version)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "English."
+      ],
+      "cons": [
+       "The US release removed the ad-lib voice lines of the first game, so context calls make no sound (https://residentevil.fandom.com/wiki/Resident_Evil_Outbreak_File_2)."
+      ],
+      "verdict": "For English-language offline play.",
+      "avoid": null
+     }
+    ],
+    "skip": "As with the first Outbreak, mainly for fans willing to set up online play.",
+    "requires": "Online play needs fan servers, a PS2 network setup or an emulator."
+   },
+   {
+    "game_id": 974,
+    "best": {
+     "name": "Resident Evil 4 Ultimate HD Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Resident Evil 4 (2005) sends Leon Kennedy to rural Spain to rescue the president's daughter, and replaced fixed cameras with an over-the-shoulder view, laser-sight aiming and a merchant economy that action games copied for a decade. It came out on GameCube first, then on almost every system since. The 2014 Ultimate HD Edition on PC is the best-looking and best-running version of the original game, with a 60fps option and every extra, including the Ada Wong side story Separate Ways. The 2023 remake is a different game that rebuilds the story and controls; it has its own entry and is the better pick for anyone who wants modern movement, but the original keeps a faster, more playful structure and is worth playing in its own right.",
+    "pros": [
+     "Precise aiming at specific body parts changes enemy behaviour: shoot a leg to make a villager kneel, then kick.",
+     "A steady stream of new set pieces over a 15-hour campaign, from the village siege to the castle and island.",
+     "Separate Ways and The Mercenaries add hours of play after the campaign in every version from the PS2 onward (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions)."
+    ],
+    "cons": [
+     "Leon cannot move while aiming, which feels stiff next to the remake.",
+     "Long escort sections with Ashley, and quick-time events in cutscenes that can kill without warning."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 4 Ultimate HD Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Choice of locked 30fps or 60fps, and Cubed3 called it the best-looking and best-running version of the game at its 2014 release (https://www.cubed3.com/games/reviews/pc/resident-evil-4-ultimate-hd-edition).",
+       "Includes all content from the 2011 HD release, Separate Ways included (https://www.cubed3.com/games/reviews/pc/resident-evil-4-ultimate-hd-edition).",
+       "Far sharper than the blurry 2007 PC port, which reused PS2 assets (https://www.cubed3.com/games/reviews/pc/resident-evil-4-ultimate-hd-edition)."
+      ],
+      "cons": [
+       "Weak generic controller support: menu buttons cannot be remapped in game, and QTE prompts can show Xbox 360 buttons (https://www.cubed3.com/games/reviews/pc/resident-evil-4-ultimate-hd-edition).",
+       "No Wii pointer controls (https://www.cubed3.com/games/reviews/pc/resident-evil-4-ultimate-hd-edition)."
+      ],
+      "verdict": "The version to play for the original game, ideally with an Xbox controller.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 (PS4, Xbox One, Switch)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The 2016 PS4 and Xbox One release looks like the Ultimate HD PC version and includes Separate Ways (https://gaming-age.com/2016/09/resident-evil-4-review-ps4-xbox-one/amp/?nonamp=1).",
+       "On Switch it runs at 1080p and mostly 60fps, and can be played handheld (https://www.nintendoworldreport.com/review/50543).",
+       "The original control layout can be chosen in the options (https://gaming-age.com/2016/09/resident-evil-4-review-ps4-xbox-one/amp/?nonamp=1)."
+      ],
+      "cons": [
+       "Some particle effects and reload animations still run at 30fps on Switch, and frame rate dips in larger areas (https://www.nintendoworldreport.com/review/50543).",
+       "No motion aiming on Switch, unlike the Wii Edition (https://www.nintendoworldreport.com/review/50543)."
+      ],
+      "verdict": "The console pick: close to the PC version, and the Switch release is the best portable way to play the original.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 (2023 remake)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "PS4",
+       "Xbox One",
+       "Switch 2",
+       "Mobile",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "A full RE Engine rebuild with movement while aiming, knife parries and a reworked story; see its own entry for the version comparison.",
+       "Gold Edition bundles Separate Ways, rebuilt for the remake (https://store.playstation.com/product/UP0102-PPSA07411_00-RE4GOLDEDITION00)."
+      ],
+      "cons": [
+       "Darker and slower in tone than the 2005 game, so it does not replace the original for anyone who liked its pace and humour."
+      ],
+      "verdict": "The better choice for a first-time player who wants modern controls; play the original too if it clicks.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4: Wii Edition (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Pointer aiming with the Wii Remote and Nunchuk, plus Classic Controller and GameCube controller support (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions).",
+       "Includes all the PS2 extras, Separate Ways included (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions)."
+      ],
+      "cons": [
+       "Standard-definition only, and the HD versions dropped the pointer controls."
+      ],
+      "verdict": "For anyone who wants to aim with a pointer; many players still prefer it for that alone.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 HD (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "720p with all bonus content and added leaderboards (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions)."
+      ],
+      "cons": [
+       "Superseded by the Ultimate HD and 2016 releases, which have higher resolution and better textures (https://www.cubed3.com/games/reviews/pc/resident-evil-4-ultimate-hd-edition)."
+      ],
+      "verdict": "Fine on old hardware; otherwise pick a newer release.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with full real-time cutscenes and the lighting and fog the PC port lost (https://www.neogaf.com/threads/digital-foundry-resident-evil-4-2007-retro-pc-time-capsule-vs-gamecube-a-horrific-pc-port-revisited.1654642/).",
+       "The North American release is uncensored; the Japanese version cut the chainsaw decapitation and the German one was cut most heavily (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions)."
+      ],
+      "cons": [
+       "No Separate Ways or the other PS2 extras (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions).",
+       "Letterboxed widescreen on two discs (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions)."
+      ],
+      "verdict": "For collectors who want the game as first released.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "First release with Separate Ways, extra costumes, a new weapon and a movie browser, on one disc with proper widescreen (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions)."
+      ],
+      "cons": [
+       "Weaker graphics than the GameCube, and many cutscenes are pre-rendered video instead of real-time (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions)."
+      ],
+      "verdict": "Superseded by every later release that has the same extras.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 (PC, 2007)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "Has the PS2 extras and several widescreen resolutions (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions)."
+      ],
+      "cons": [
+       "No mouse aiming (https://strategywiki.org:443/wiki/Resident_Evil_4/Versions).",
+       "Missing distance fog, wrong lighting, low-resolution textures and compressed cutscenes compared with the GameCube (https://www.neogaf.com/threads/digital-foundry-resident-evil-4-2007-retro-pc-time-capsule-vs-gamecube-a-horrific-pc-port-revisited.1654642/)."
+      ],
+      "verdict": "Replaced by the Ultimate HD Edition in 2014.",
+      "avoid": "A poor port built from PS2 assets, with broken lighting and no mouse support; the Ultimate HD Edition fixes all of it."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 975,
+    "best": {
+     "name": "Resident Evil Chronicles HD Collection (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The Umbrella Chronicles (2007) is an on-rails light-gun shooter retelling RE0, RE1 and RE3 (with some RE2), plus a new Umbrella's End scenario, over 22 levels and 8 characters (https://www.nintendolife.com/reviews/wii/resident_evil_the_umbrella_chronicles). The 2012 PS3 HD Collection gives more precise aiming with PlayStation Move, so it edges out the Wii original.",
+    "pros": [
+     "A large amount of series story and lore in one place (https://www.nintendolife.com/reviews/wii/resident_evil_the_umbrella_chronicles)."
+    ],
+    "cons": [
+     "Long levels of 10 to 20 minutes, some of which drag, make score replays tiring (https://www.nintendolife.com/reviews/wii/resident_evil_the_umbrella_chronicles)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil Chronicles HD Collection (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Move aiming is more precise than the Wii Remote, plus higher resolution and online leaderboards (https://gamesradar.com/resident-evil-chronicles-hd-collection-review)."
+      ],
+      "cons": [
+       "Cutscenes look muddy, and GamesRadar found it the weaker of the two games in the collection (https://gamesradar.com/resident-evil-chronicles-hd-collection-review)."
+      ],
+      "verdict": "The better version, with a Move controller.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: The Umbrella Chronicles (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Nintendo Life scored it 8/10 (https://www.nintendolife.com/reviews/wii/resident_evil_the_umbrella_chronicles)."
+      ],
+      "cons": [
+       "The Wii Zapper feels awkward; Nintendo Life preferred the bare Wii Remote (https://www.nintendolife.com/reviews/wii/resident_evil_the_umbrella_chronicles)."
+      ],
+      "verdict": "Fine on Wii, without the PS3 version's precision.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a light-gun retelling of stories better played in the original games.",
+    "requires": "Wii Remote (Wii) or PlayStation Move (PS3) for proper aiming; a DualShock works but is a last resort."
+   },
+   {
+    "game_id": 497,
+    "best": {
+     "name": "Resident Evil Chronicles HD Collection (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The Darkside Chronicles (2009) is the sequel to Umbrella Chronicles: an on-rails co-op shooter retelling Resident Evil 2 and Code Veronica, plus a new South American story with Leon and Krauser (https://www.nintendolife.com/games/wii/resident_evil_the_darkside_chronicles/review). It is the stronger of the two Chronicles games, and the PS3 HD Collection plays it best with Move.",
+    "pros": [
+     "Nintendo Life scored it 8/10, calling it a worthy sequel that fills story gaps (https://www.nintendolife.com/games/wii/resident_evil_the_darkside_chronicles/review)."
+    ],
+    "cons": [
+     "A deliberately shaky camera makes aiming harder, and the RE2 chapters run long (https://www.nintendolife.com/games/wii/resident_evil_the_darkside_chronicles/review)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil Chronicles HD Collection (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Move aiming is more precise, with support for the Sharpshooter attachment (https://gamesradar.com/resident-evil-chronicles-hd-collection-review)."
+      ],
+      "cons": [
+       "Cutscenes look muddy in HD (https://gamesradar.com/resident-evil-chronicles-hd-collection-review)."
+      ],
+      "verdict": "The better version, with a Move controller.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: The Darkside Chronicles (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Came with a Wii Zapper in its pack-in edition (https://www.nintendolife.com/games/wii/resident_evil_the_darkside_chronicles/review)."
+      ],
+      "cons": [
+       "The game itself recommends playing without the Nunchuk, which clashes with the Zapper (https://www.nintendolife.com/games/wii/resident_evil_the_darkside_chronicles/review)."
+      ],
+      "verdict": "Fine on Wii, best with a second player.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional, but the better Chronicles game and good with a friend.",
+    "requires": "Wii Remote (Wii) or PlayStation Move (PS3)."
+   },
+   {
+    "game_id": 847,
+    "best": {
+     "name": "Resident Evil 5 Gold Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Resident Evil 5 (2009) takes Chris Redfield and new partner Sheva Alomar to Africa, building on RE4's over-the-shoulder combat but designed around two-player co-op, with Sheva always present. It closes the Wesker storyline that began in the first game. Every modern version includes the two story DLC chapters, Lost in Nightmares and Desperate Escape. The Steam version, moved to Steamworks with the Gold Edition in 2015, finally dropped Games for Windows Live in 2023 and got its split-screen back, so it is the most complete release; the PS4 and Xbox One versions are a good console alternative.",
+    "pros": [
+     "Built for co-op: two players can share the campaign locally or online, and the game is at its best this way (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_5).",
+     "Lost in Nightmares is a short throwback to the original mansion with Jill and Chris, and Desperate Escape is an action-heavy follow-up (https://www.pushsquare.com/reviews/ps4/resident_evil_5).",
+     "The Mercenaries mode is one of the series' best score-attack modes."
+    ],
+    "cons": [
+     "Played solo, the AI Sheva wastes healing items and takes needless hits (https://www.pushsquare.com/reviews/ps4/resident_evil_5).",
+     "Still uses stand-still aiming, which Push Square found clunky by 2016 (https://www.pushsquare.com/reviews/ps4/resident_evil_5)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 5 Gold Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Gold Edition includes all DLC: both story chapters, Mercenaries Reunion, versus mode and costumes (https://www.pcgamer.com/resident-evil-5-gold-edition-released-on-steam).",
+       "A 2023 patch removed Games for Windows Live and restored split-screen co-op, which GFWL had blocked on PC (https://gamespot.com/articles/14-years-in-resident-evil-5-removes-games-for-windows-live-fixes-split-screen/1100-6511907/)."
+      ],
+      "cons": [
+       "It took Capcom 14 years to fix the PC version's GFWL problems, so older guides and mods may not match the current build (https://gamespot.com/articles/14-years-in-resident-evil-5-removes-games-for-windows-live-fixes-split-screen/1100-6511907/)."
+      ],
+      "verdict": "The most complete version, with local and online co-op and all DLC.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 5 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Released June 2016 at 1080p, with both DLC chapters, Mercenaries and Versus included (https://www.pushsquare.com/reviews/ps4/resident_evil_5).",
+       "Two-player local and four-player online support (https://www.pushsquare.com/reviews/ps4/resident_evil_5)."
+      ],
+      "cons": [
+       "Frequent frame rate dips and stutters below 60fps (https://www.pushsquare.com/reviews/ps4/resident_evil_5).",
+       "Some textures look dated, and Versus mode has network problems (https://www.pushsquare.com/reviews/ps4/resident_evil_5)."
+      ],
+      "verdict": "The console pick, especially for couch co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 5 (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Includes both DLC chapters and Mercenaries, with local split-screen and online co-op (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_5).",
+       "Gyro aiming from a day-one patch, in handheld and docked play (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_5)."
+      ],
+      "cons": [
+       "Runs a little above 30fps and drops well below it in busy fights; motion blur removed and some textures downgraded (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_5)."
+      ],
+      "verdict": "For handheld play; no Switch 2 Edition had been announced as of December 2026.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 5 (PS3, Xbox 360, PC Games for Windows Live)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2009 releases, with the same campaign and co-op."
+      ],
+      "cons": [
+       "The original PC release relied on Games for Windows Live, which disabled split-screen; boxed GFWL owners could claim a free Steamworks copy in 2015 (https://www.pcgamer.com/resident-evil-5-gold-edition-released-on-steam)."
+      ],
+      "verdict": "Superseded by the 2016 console and Steam Gold releases.",
+      "avoid": "The GFWL PC version: use the Steamworks version instead."
+     }
+    ],
+    "skip": null,
+    "requires": "A second player makes a large difference; the game is weaker alone."
+   },
+   {
+    "game_id": 976,
+    "best": {
+     "name": "Resident Evil: The Mercenaries 3D (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The Mercenaries 3D (2011), developed by TOSE, takes the time-attack Mercenaries mode from RE4 and RE5 and makes it a standalone 3DS game, with eight characters including Chris, Jill, Wesker, Claire, Krauser, Barry, Rebecca and HUNK, and online co-op (https://en.wikipedia.org/wiki/Resident_Evil:_The_Mercenaries_3D). It is best known for a save file that cannot be erased, so a used cartridge keeps the previous owner's unlocks forever. IGN called it an extra rather than a full retail release (https://en.wikipedia.org/wiki/Resident_Evil:_The_Mercenaries_3D).",
+    "pros": [
+     "Over-the-shoulder RE5-style shooting on a handheld, with skills to equip and online co-op (https://en.wikipedia.org/wiki/Resident_Evil:_The_Mercenaries_3D).",
+     "Includes a playable demo of Resident Evil: Revelations (https://en.wikipedia.org/wiki/Resident_Evil:_The_Mercenaries_3D)."
+    ],
+    "cons": [
+     "Save data cannot be deleted; Capcom said this was not to hurt used sales, but admitted it would avoid the feature in future (https://en.wikipedia.org/wiki/Resident_Evil:_The_Mercenaries_3D).",
+     "Thin content for a full-price game: reviews averaged 65 on Metacritic (https://en.wikipedia.org/wiki/Resident_Evil:_The_Mercenaries_3D)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil: The Mercenaries 3D (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release, on cartridge and later on the 3DS eShop (https://en.wikipedia.org/wiki/Resident_Evil:_The_Mercenaries_3D), which stopped selling games on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172). A second-hand cartridge comes with someone else's permanent save.",
+      "avoid": null
+     }
+    ],
+    "skip": "The Mercenaries modes in RE4, RE5, RE6 and the RE4 remake offer the same idea with more content on current hardware.",
+    "requires": null
+   },
+   {
+    "game_id": 978,
+    "best": {
+     "name": "Resident Evil: Revelations (PS4, Xbox One, PC, Switch)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam",
+      "Switch"
+     ]
+    },
+    "why": "Revelations is a 3DS game from 2012 set mostly aboard the derelict cruise ship Queen Zenobia, with Jill Valentine and Chris Redfield, and a return to slow, room-by-room horror between RE4 and RE6. Its episodic structure jumps between characters. The 2013 HD version added the Infernal difficulty, and later ports to PS4, Xbox One and Switch keep that content; the Switch version adds optional motion aiming.",
+    "pros": [
+     "The ship is a tight, Metroid-style space that reopens with new keys and tools.",
+     "Raid mode, a co-op score-attack mode, adds many hours (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_revelations)."
+    ],
+    "cons": [
+     "Basic textures and simple geometry from its 3DS origins show on a big screen (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_revelations).",
+     "The side episodes with Chris and Jessica are weaker than the ship sections."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil: Revelations (PS4, Xbox One, PC, Switch)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Based on the HD version, with Infernal mode, which remixes enemy and item placement (https://pcgamer.com/resident-evil-revelations-pc-will-feature-ultra-difficult-infernal-mode-aims-to-test-your-sanity).",
+       "The Switch version adds optional motion aiming with the right Joy-Con and includes the extra costumes and full Raid mode; Nintendo Life gave it 8/10 (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_revelations)."
+      ],
+      "cons": [
+       "Nintendo Life found the motion aiming less responsive than RE4 on Wii (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_revelations)."
+      ],
+      "verdict": "Any of these current versions is fine; Switch for portable play.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: Revelations Unveiled Edition (PS3, Xbox 360, Wii U, PC)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Wii U",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The first HD release, May 2013, with Infernal mode (https://pcgamer.com/resident-evil-revelations-pc-will-feature-ultra-difficult-infernal-mode-aims-to-test-your-sanity)."
+      ],
+      "cons": [
+       "The Wii U download is gone with the Wii U eShop's closure to purchases in 2023."
+      ],
+      "verdict": "The same content as the later ports on older hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: Revelations (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Stereoscopic 3D, and Nintendo Life counted it among the best third-party 3DS games (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_revelations)."
+      ],
+      "cons": [
+       "No Infernal mode, which arrived with the HD port (https://pcgamer.com/resident-evil-revelations-pc-will-feature-ultra-difficult-infernal-mode-aims-to-test-your-sanity)."
+      ],
+      "verdict": "The original; worth it only for 3D on a handheld.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1082,
+    "best": {
+     "name": "Resident Evil 6 (PS4, Xbox One)",
+     "platforms": [
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Resident Evil 6 (2012) splits into four linked campaigns for Leon, Chris, Jake and Ada, each with a co-op partner, and pushes furthest into action of any main game. It is the most divisive entry: big in scale and with deep melee and movement options, but crowded with quick-time events and a confusing plot. The 2016 PS4 and Xbox One release runs at 1080p and 60fps, which suits its fast combat, so it is the version to pick.",
+    "pros": [
+     "Four campaigns that cross over, with co-op throughout and an AI partner that handles itself better than RE5's Sheva (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_6).",
+     "The Mercenaries and Onslaught modes are the most praised parts of the package (https://pushsquare.com/reviews/ps4/resident_evil_6)."
+    ],
+    "cons": [
+     "Frequent quick-time events, a complex herb system and confusing per-character menus (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_6).",
+     "A wayward camera, very dark areas in Leon's campaign and co-op sequences that leave player two idle (https://pushsquare.com/reviews/ps4/resident_evil_6)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 6 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "A fairly steady 60fps at 1080p (https://pushsquare.com/reviews/ps4/resident_evil_6).",
+       "Launched cheaply in March 2016 at $19.99 (https://pushsquare.com/reviews/ps4/resident_evil_6)."
+      ],
+      "cons": [
+       "No changes to the design, so all of the original's camera and QTE problems remain (https://pushsquare.com/reviews/ps4/resident_evil_6)."
+      ],
+      "verdict": "The best console version for its frame rate.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 6 (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Gyro aiming added by patch, usable with the stick in handheld and docked play (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_6).",
+       "Includes Mercenaries, Predator and Onslaught (https://www.nintendolife.com/reviews/switch-eshop/resident_evil_6)."
+      ],
+      "cons": [
+       "Targets 30fps and dips with large crowds and in detailed areas (https://kotaku.com/resident-evil-5-and-6-run-just-fine-on-switch-1839424119)."
+      ],
+      "verdict": "For handheld play only; no Switch 2 Edition had been announced as of December 2026.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 6 (PS3, Xbox 360, PC)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2012 release, with the same four campaigns and modes."
+      ],
+      "cons": [
+       "The console originals run below the 2016 versions' 1080p and 60fps (https://pushsquare.com/reviews/ps4/resident_evil_6)."
+      ],
+      "verdict": "Superseded on consoles by the 2016 release.",
+      "avoid": null
+     }
+    ],
+    "skip": "Can be skipped by readers who want survival horror: it is the series at its most action-heavy, and the story matters little to later games apart from introducing Jake and Sherry's new role.",
+    "requires": null
+   },
+   {
+    "game_id": 7725,
+    "best": {
+     "name": "Resident Evil: Revelations 2 (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Revelations 2 (2015) was released in four weekly episodes. Claire Redfield and Moira Burton wake on a prison island, and Barry Burton follows six months later with a girl called Natalia; each pair has one fighter and one support character. It supports co-op throughout and has a large Raid mode. The PS4, Xbox One and PC versions run it best; the Switch version is the portable pick, and the Vita one is weak.",
+    "pros": [
+     "The two time periods affect each other: what Claire's team does changes what Barry finds.",
+     "Raid mode is bigger and deeper than in the first Revelations."
+    ],
+    "cons": [
+     "The second character in each pair is mostly limited to clumsy melee, which hurts co-op (https://nintendolife.com/reviews/switch-eshop/resident_evil_revelations_2).",
+     "Two different endings depend on a choice that is easy to get wrong without knowing the game."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil: Revelations 2 (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The lead versions of the game."
+      ],
+      "cons": [
+       "PC launched without split-screen co-op; Capcom added it in a Steam beta from 3 March 2015, without support for non-XInput controllers (https://www.pcgamer.com/resident-evil-revelations-2-is-getting-split-screen-co-op-after-all)."
+      ],
+      "verdict": "The best way to play, on any of the three.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: Revelations 2 (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Full local split-screen co-op, plus online Raid mode and motion aiming; Nintendo Life gave it 8/10 (https://nintendolife.com/reviews/switch-eshop/resident_evil_revelations_2).",
+       "Holds up particularly well in handheld mode (https://www.nintendolife.com/news/2017/12/video_digital_foundry_gives_its_full_tech_analysis_of_resident_evil_revelations_1_and_2_on_switch)."
+      ],
+      "cons": [
+       "Digital Foundry called the Switch ports a mixed bag (https://www.nintendolife.com/news/2017/12/video_digital_foundry_gives_its_full_tech_analysis_of_resident_evil_revelations_1_and_2_on_switch).",
+       "The dark image makes split-screen hard to read on the Switch screen (https://nintendolife.com/reviews/switch-eshop/resident_evil_revelations_2)."
+      ],
+      "verdict": "The portable pick.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: Revelations 2 (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The same content, and PSU recommended it over the Vita version (https://www.psu.com/reviews/resident-evil-revelations-2-ps-vita-review-horror-in-your-hands/)."
+      ],
+      "cons": [
+       "Older hardware with lower visual quality than the PS4 and Xbox One versions."
+      ],
+      "verdict": "Only for last-generation-only players.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil: Revelations 2 (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Both campaigns and Raid mode on a handheld (https://www.psu.com/reviews/resident-evil-revelations-2-ps-vita-review-horror-in-your-hands/)."
+      ],
+      "cons": [
+       "A poor frame rate that stutters in fights with several enemies, muddier textures, and no campaign co-op (https://www.psu.com/reviews/resident-evil-revelations-2-ps-vita-review-horror-in-your-hands/)."
+      ],
+      "verdict": "PSU recommended it only if it is the sole way to play.",
+      "avoid": "Stutters badly and drops campaign co-op; the Switch version is the better handheld option."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 19562,
+    "best": {
+     "name": "Resident Evil 7: Biohazard Gold Edition (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Resident Evil 7 rebooted the series as a first-person horror game: Ethan Winters searches a Louisiana farmhouse for his missing wife and is hunted by the Baker family. It is smaller and slower than the action-heavy entries before it, built around one house, scarce ammo and item boxes. The 2022 current-generation update adds ray tracing and a high frame rate mode, so the PS5, Xbox Series and PC versions are the best way to play flat; the PS4 version remains the only official way to play it in PSVR.",
+    "pros": [
+     "The Baker house is a dense, interlocking space that opens up with keys and shortcuts, in the manner of the first game's mansion.",
+     "Jack Baker's stalking sections and the early hours are among the most frightening in the series.",
+     "The Gold Edition adds Banned Footage Vol. 1 and 2 and the Not a Hero chapter starring Chris Redfield (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-7-biohazard-gold-edition)."
+    ],
+    "cons": [
+     "The last third, on the wrecked ship and in the salt mines, swaps the house's tension for corridors of Molded enemies.",
+     "Only a few enemy types: most fights are against the same Molded variants."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 7: Biohazard Gold Edition (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The June 2022 update added a ray tracing mode that holds 60fps on Series X and a 120Hz high frame rate mode (https://www.purexbox.com/features/hands-on-resident-evil-7-is-impressive-all-around-on-xbox-series-x).",
+       "The PC version got the same ray tracing update on the same day (https://pcgamer.com/resident-evil-2-3-and-7-just-got-their-ray-tracing-updates).",
+       "On PS5, DualSense haptics and adaptive triggers, and a free upgrade for PS4 owners (https://www.uploadvr.com/resident-evil-7-ps5-psvr-2/, https://www.playstation.com/en-us/games/resident-evil-7-biohazard/)."
+      ],
+      "cons": [
+       "No VR on the PS5 version: Sony's store page says the VR features need the game played on a PS4 (https://www.playstation.com/en-us/games/resident-evil-7-biohazard/)."
+      ],
+      "verdict": "The best flat-screen version: sharpest image, highest frame rate, and all DLC in the Gold Edition.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 7: Biohazard (PS4, with PSVR)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The whole campaign is playable in PlayStation VR with the DualShock 4 (https://www.uploadvr.com/resident-evil-7-ps5-psvr-2/), which makes it the most intense way to experience the house.",
+       "Also the only console version where VR works at all (https://www.playstation.com/en-us/games/resident-evil-7-biohazard/)."
+      ],
+      "cons": [
+       "No ray tracing or high frame rate mode, which went only to the newer consoles and PC.",
+       "Needs the original PSVR headset, which Sony no longer makes for PS4."
+      ],
+      "verdict": "The pick for anyone who wants to play it in VR; otherwise the PS5 version is the same game, better presented.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 7: Biohazard Gold Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "A native port released 27 February 2026, unlike the older Switch cloud version (https://www.videogameschronicle.com/news/capcom-is-officially-bringing-resident-evil-7-village-and-requiem-to-switch-2-on-the-same-day-next-year).",
+       "Digital Foundry measured about 720p docked and 432p handheld, upscaled likely with DLSS, with a 60fps target and no major dips, and image quality above PS4 (https://nintendoeverything.com/resident-evil-7-and-village-frame-rate-and-resolution/).",
+       "Nintendo Life scored it 9/10, with all DLC included, brisk loading and gyro aiming (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-7-biohazard-gold-edition)."
+      ],
+      "cons": [
+       "No ray tracing, lifted blacks from a gamma quirk and weaker screen-space reflections (https://nintendoeverything.com/resident-evil-7-and-village-frame-rate-and-resolution/).",
+       "No discount or upgrade for buyers of the Switch cloud version (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-7-biohazard-gold-edition)."
+      ],
+      "verdict": "The best portable version, and very close to the PS4 game at 60fps.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 7: Biohazard (Xbox One)",
+      "platforms": [
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The full game, playable on Xbox Series through backward compatibility, though the free current-generation update is the better route there."
+      ],
+      "cons": [
+       "No ray tracing or 120Hz mode, and no VR on Xbox."
+      ],
+      "verdict": "Superseded by the current-generation update on the same consoles' successors.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 7: Biohazard Cloud Version (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Let original Switch players reach the game at all."
+      ],
+      "cons": [
+       "Streamed, so it needs a permanent internet connection; the Switch 2 version runs natively and offline (https://www.videogameschronicle.com/news/capcom-is-officially-bringing-resident-evil-7-village-and-requiem-to-switch-2-on-the-same-day-next-year)."
+      ],
+      "verdict": "Only for players on an original Switch with a strong connection.",
+      "avoid": "A streaming version that depends on Capcom keeping the service running; the native Switch 2 version replaced it."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Blocking (raise both arms) cuts the damage from hits, and it matters when herbs run short (https://www.pushsquare.com/news/2017/01/guide_four_resident_evil_7_tips_which_may_save_your_ass).",
+     "Slam doors behind you to slow pursuers, though the Bakers handle doors better than the Molded do (https://www.pushsquare.com/news/2017/01/guide_four_resident_evil_7_tips_which_may_save_your_ass).",
+     "Use the quick turn (back plus the action button) often, and loot boss arenas after the fight, as they often hold supplies (https://www.pushsquare.com/news/2017/01/guide_four_resident_evil_7_tips_which_may_save_your_ass)."
+    ],
+    "requires": "PS4 and the original PSVR headset for VR play."
+   },
+   {
+    "game_id": 19686,
+    "best": {
+     "name": "Resident Evil 2 (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2019 remake rebuilds the 1998 game with an over-the-shoulder camera, a redesigned police station and Mr. X, a Tyrant who follows the player through the building. Zombies take many shots to drop, so it is a game about avoiding fights. The PS5, Xbox Series and PC versions with the 2022 update are the best looking; the Switch 2 Deluxe Edition is a close second and the best portable option. The comparison with the 1998 original is under that game's entry.",
+    "pros": [
+     "Mr. X turns the police station into a place to route through carefully rather than clear.",
+     "Zombies that soak up shots and can be crippled make ammo choices matter.",
+     "The 4th Survivor, Tofu and Ghost Survivors modes add replay value."
+    ],
+    "cons": [
+     "Claire's and Leon's second runs share much of the first run's content.",
+     "Several original areas and bosses are shortened or changed."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 2 (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The June 2022 update added 4K, higher frame rates, ray tracing and 3D audio, plus DualSense haptics on PS5, free for PS4 and Xbox One owners (https://gamespot.com/articles/resident-evil-ps5-xbox-series-x-s-upgrades-release/1100-6504559/).",
+       "The PC version got the same ray-tracing update (https://pcgamer.com/resident-evil-2-3-and-7-just-got-their-ray-tracing-updates)."
+      ],
+      "cons": [
+       "Higher-end hardware needed for ray tracing at high resolutions."
+      ],
+      "verdict": "The best-looking version on a TV.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 Deluxe Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Released 16 October 2026; targets 60fps with only brief drops, and looks about as good as the PS4 version or better in both docked and handheld (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-2-deluxe-edition).",
+       "Includes costumes, three Samurai Edge handguns and the PS1 soundtrack option (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-2-deluxe-edition).",
+       "Physical edition due 29 January 2027 (https://www.gematsu.com/2026/09/resident-evil-2-resident-evil-3-and-resident-evil-4-remakes-coming-to-switch-2-on-october-16)."
+      ],
+      "cons": [
+       "No ray tracing, no gyro aiming, slightly fuzzy hair in handheld (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-2-deluxe-edition), and distant enemies animate at a reduced rate (https://nintendowire.com/reviews/resident-evil-3-on-switch-2/).",
+       "Costs $10 more than the Switch 2 Resident Evil 3 (https://nintendowire.com/reviews/resident-evil-3-on-switch-2/)."
+      ],
+      "verdict": "The best portable version, and a near match for PS4 Pro-era consoles.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2019 release; upgrades for free to PS5 or Xbox Series (https://gamespot.com/articles/resident-evil-ps5-xbox-series-x-s-upgrades-release/1100-6504559/)."
+      ],
+      "cons": [
+       "Wccftech found inconsistent frame rates on the base consoles (https://wccftech.com/resident-evil-2-console-comparison/)."
+      ],
+      "verdict": "Fine on PS4 Pro or Xbox One X; the base consoles struggle.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 (iPhone, iPad, Mac)",
+      "platforms": [
+       "Mobile",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "Native version released 10 December 2024 (https://www.macrumors.com/2024/12/10/resident-evil-2-debuts-iphone-ipad-mac/)."
+      ],
+      "cons": [
+       "Needs a recent iPhone or iPad (iPhone 15 Pro or newer at launch) (https://www.macrumors.com/2024/11/14/resident-evil-2-iphone-ipad-mac-dec-10/); touch controls are a poor fit without a controller."
+      ],
+      "verdict": "For Mac players without other options.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 2 Cloud (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Released by cloud streaming on 11 November 2022 (https://www.gematsu.com/2026/09/resident-evil-2-resident-evil-3-and-resident-evil-4-remakes-coming-to-switch-2-on-october-16)."
+      ],
+      "cons": [
+       "Streamed, so it depends on the connection and cannot be played offline; the native Switch 2 version replaces it (https://twistedvoxel.com/resident-evil-2-deluxe-edition-review/)."
+      ],
+      "verdict": "Superseded by the Switch 2 Deluxe Edition.",
+      "avoid": "Streaming adds input lag and compression; any native version is better."
+     },
+     {
+      "name": "Resident Evil 2 (1998 original, PC via GOG and Steam)",
+      "platforms": [
+       "PC",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Fixed cameras, distinct A/B scenarios and the Extreme Battle mode, patched for modern PCs (https://gamingonlinux.com/2024/08/resident-evil-2-makes-a-return-to-gog-with-lots-of-improvements)."
+      ],
+      "cons": [
+       "Tank controls and dated 3D models."
+      ],
+      "verdict": "Play after the remake for the original design; see the 1998 entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Do not try to kill every zombie: ammo runs short, so stagger them with headshots or cripple their legs and walk past (https://pushsquare.com/guides/resident-evil-2-remake-tips-and-tricks-for-beginners).",
+     "The map shows rooms in red while items remain and blue once they are cleared, and marks items left behind (https://pushsquare.com/guides/resident-evil-2-remake-tips-and-tricks-for-beginners).",
+     "Examine items in the inventory: some change, such as the S.T.A.R.S. badge hiding a USB dongle (https://pushsquare.com/guides/resident-evil-2-remake-tips-and-tricks-for-beginners).",
+     "Keep a knife or grenade as a sub-weapon to escape grabs (https://pushsquare.com/guides/resident-evil-2-remake-tips-and-tricks-for-beginners)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 115115,
+    "best": {
+     "name": "Resident Evil 3 (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2020 remake of Resident Evil 3 uses the Resident Evil 2 remake's engine, with a dodge, a scripted Nemesis and a faster, more linear route through Raccoon City. Push Square found it competent but short, about six hours, and cut back from the original: the park, the Dead Factory and the Grave Digger are gone and the clock tower is never entered (https://www.pushsquare.com/reviews/ps4/resident_evil_3). It shipped with Resident Evil Resistance, a 4v1 online mode. The PS5, Xbox Series and PC versions with the 2022 update look best; the Switch 2 version is a good portable alternative. The comparison with the original is under the 1999 entry.",
+    "pros": [
+     "The opening in Jill's apartment and the downtown streets look and play well.",
+     "The perfect dodge rewards learning enemy timing.",
+     "Unlockable shop items and difficulty modes add replay value."
+    ],
+    "cons": [
+     "About six hours with no alternate routes (https://www.pushsquare.com/reviews/ps4/resident_evil_3).",
+     "Nemesis appears mainly in scripted chases and boss fights (https://www.pushsquare.com/reviews/ps4/resident_evil_3)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 3 (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "June 2022 update with 4K, higher frame rates, ray tracing, 3D audio and DualSense haptics, free for last-gen owners (https://gamespot.com/articles/resident-evil-ps5-xbox-series-x-s-upgrades-release/1100-6504559/) (https://pcgamer.com/resident-evil-2-3-and-7-just-got-their-ray-tracing-updates)."
+      ],
+      "cons": [],
+      "verdict": "The best-looking version.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 3 (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Released 16 October 2026; mostly smooth with fast loading in docked and handheld modes (https://nintendowire.com/reviews/resident-evil-3-on-switch-2/).",
+       "$10 cheaper than the Switch 2 Resident Evil 2 (https://nintendowire.com/reviews/resident-evil-3-on-switch-2/); physical edition due 29 January 2027 (https://www.gematsu.com/2026/09/resident-evil-2-resident-evil-3-and-resident-evil-4-remakes-coming-to-switch-2-on-october-16)."
+      ],
+      "cons": [
+       "Distant enemies lose animation frames (https://nintendowire.com/reviews/resident-evil-3-on-switch-2/).",
+       "No bonus DLC bundled, unlike the Resident Evil 2 Deluxe Edition (https://nintendowire.com/reviews/resident-evil-3-on-switch-2/)."
+      ],
+      "verdict": "The best portable way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 3 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The April 2020 release, with Resistance included (https://www.pushsquare.com/reviews/ps4/resident_evil_3); free upgrade to PS5 and Xbox Series (https://gamespot.com/articles/resident-evil-ps5-xbox-series-x-s-upgrades-release/1100-6504559/)."
+      ],
+      "cons": [
+       "No ray tracing or 4K."
+      ],
+      "verdict": "Fine on last-gen hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 3 (iPhone, iPad, Mac)",
+      "platforms": [
+       "Mobile",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "Native release on 18 March 2025 (https://www.gematsu.com/2026/09/resident-evil-2-resident-evil-3-and-resident-evil-4-remakes-coming-to-switch-2-on-october-16)."
+      ],
+      "cons": [
+       "Needs recent Apple hardware and ideally a controller."
+      ],
+      "verdict": "For Mac players.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 3 Cloud (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Streaming release from 18 November 2022 (https://www.gematsu.com/2026/09/resident-evil-2-resident-evil-3-and-resident-evil-4-remakes-coming-to-switch-2-on-october-16)."
+      ],
+      "cons": [
+       "Needs a constant connection; superseded by the native Switch 2 version."
+      ],
+      "verdict": "Superseded by the Switch 2 version.",
+      "avoid": "Streaming adds input lag and compression; any native version is better."
+     },
+     {
+      "name": "Resident Evil 3: Nemesis (1999 original, PC via GOG and Steam)",
+      "platforms": [
+       "PC",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Has the clock tower, park, Grave Digger and Dead Factory that the remake cut (https://www.gamerevolution.com/?p=642180), plus Mercenaries (https://www.timeextension.com/news/2024/09/resident-evil-3-joins-gog-on-september-25th-but-some-fans-wish-it-were-later)."
+      ],
+      "cons": [
+       "Tank controls and dated visuals."
+      ],
+      "verdict": "The fuller game; see the 1999 entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 55163,
+    "best": {
+     "name": "Resident Evil Village Gold Edition (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Village follows Ethan Winters into a snowbound Eastern European village ruled by Mother Miranda and four lords, each with a distinct area: Castle Dimitrescu, House Beneviento, a reservoir and a factory. It leans more on action than RE7 and borrows RE4's merchant and upgrades. The Gold Edition adds Shadows of Rose, a third-person epilogue, and a third-person mode for the whole campaign. Buy the Gold Edition on PS5, Xbox Series or PC; on PS5 it also has a PSVR2 mode.",
+    "pros": [
+     "Each lord's area plays differently, from Dimitrescu's castle hunt to the combat-free horror of House Beneviento.",
+     "The Duke's shop and weapon upgrades add a satisfying RE4-style loop.",
+     "Gold Edition adds Shadows of Rose, set 16 years later, a third-person mode and extra Mercenaries stages (https://blog.playstation.com/2022/10/20/new-resident-evil-4-trailer-resident-evil-village-gold-edition-demo-and-more-revealed-in-todays-resident-evil-showcase/)."
+    ],
+    "cons": [
+     "Less frightening than RE7 for most of its length, with long stretches of shooting werewolf-like Lycans.",
+     "Nintendo Life found the story and characters thinner than RE7's (https://nintendolife.com/reviews/nintendo-switch-2/resident-evil-village-gold-edition)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil Village Gold Edition (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the Winters' Expansion: Shadows of Rose, Third Person Mode and The Mercenaries Additional Orders, released 28 October 2022 (https://blog.playstation.com/2022/10/20/new-resident-evil-4-trailer-resident-evil-village-gold-edition-demo-and-more-revealed-in-todays-resident-evil-showcase/).",
+       "On PS5, a VR Mode lets the main campaign be played in PlayStation VR2 (https://blog.playstation.com/2022/10/20/new-resident-evil-4-trailer-resident-evil-village-gold-edition-demo-and-more-revealed-in-todays-resident-evil-showcase/)."
+      ],
+      "cons": [
+       "The VR mode is PS5 only and needs a PSVR2 headset."
+      ],
+      "verdict": "The best version, with PS5 the pick for anyone who owns PSVR2.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Village Gold Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "A native port with all DLC, released 27 February 2026 (https://www.videogameschronicle.com/news/capcom-is-officially-bringing-resident-evil-7-village-and-requiem-to-switch-2-on-the-same-day-next-year).",
+       "Better image quality than Xbox Series S (https://nintendoeverything.com/resident-evil-7-and-village-frame-rate-and-resolution/)."
+      ],
+      "cons": [
+       "Digital Foundry found dips into the 40s in exterior areas such as the reservoir, and called RE7 the better port (https://nintendoeverything.com/resident-evil-7-and-village-frame-rate-and-resolution/).",
+       "Nintendo Life scored it 7/10 and noted stutter in handheld mode around the hub and reservoir (https://nintendolife.com/reviews/nintendo-switch-2/resident-evil-village-gold-edition)."
+      ],
+      "verdict": "Fine for portable play, but less polished than the RE7 port; play docked where possible.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Village (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "On PlayStation the PS4 and PS5 versions are sold together (https://store.playstation.com/en-us/product/UP0102-PPSA01556_00-VILLAGEGDEDITION)."
+      ],
+      "cons": [
+       "No VR mode, which is a PS5 and PSVR2 feature."
+      ],
+      "verdict": "Only for players still on last-generation hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Village Cloud Version (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Streamed, needing a constant connection; the native Switch 2 version can be played offline (https://www.videogameschronicle.com/news/capcom-is-officially-bringing-resident-evil-7-village-and-requiem-to-switch-2-on-the-same-day-next-year)."
+      ],
+      "verdict": "Replaced by the Switch 2 version.",
+      "avoid": "A streaming version that is only as good as the connection and the service's lifespan."
+     }
+    ],
+    "skip": null,
+    "requires": "PSVR2 for the PS5 VR mode."
+   },
+   {
+    "game_id": 172560,
+    "best": {
+     "name": "Resident Evil 4 VR (Quest 2)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "Resident Evil 4 VR (October 2021) is the 2005 campaign rebuilt for Meta Quest 2 by Armature and Oculus Studios, with hand-held guns, manual reloading and a first-person view in place of the over-the-shoulder camera (https://mp1st.com/news/resident-evil-4-vr-modifies-dialogue-animation-and-cuts-separate-ways-assignment-ada-and-the-mercenaries-content). It is the most physical way to play the original game, but it launched without Separate Ways, Assignment Ada and The Mercenaries, and with some dialogue and animations changed. The Mercenaries came back in a free April 2022 update. For the full original game, play the Ultimate HD Edition instead (see the 2005 entry); for VR on PlayStation, the 2023 remake has its own free PS VR2 mode.",
+    "pros": [
+     "Reloading, grabbing ammo from the body and aiming down real sights make the village fights tense in a new way.",
+     "The Mercenaries update added 20 challenges, online leaderboards and unlockable Big Head and black-and-white Classic Horror modes usable in the campaign too (https://techradar.com/news/the-mercenaries-mode-finally-launches-on-resident-evil-4-vr-for-the-quest-2)."
+    ],
+    "cons": [
+     "Separate Ways and Assignment Ada are missing (https://mp1st.com/news/resident-evil-4-vr-modifies-dialogue-animation-and-cuts-separate-ways-assignment-ada-and-the-mercenaries-content).",
+     "Suggestive lines from Luis about Ashley and the animation where Leon looks up Ashley's skirt were removed (https://mp1st.com/news/resident-evil-4-vr-modifies-dialogue-animation-and-cuts-separate-ways-assignment-ada-and-the-mercenaries-content)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 4 VR (Quest 2)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [
+       "Full VR controls for the whole campaign, with The Mercenaries restored since 20 April 2022 (https://techradar.com/news/the-mercenaries-mode-finally-launches-on-resident-evil-4-vr-for-the-quest-2)."
+      ],
+      "cons": [
+       "Less complete than any flat release since the PS2: no Separate Ways or Assignment Ada, and censored dialogue (https://mp1st.com/news/resident-evil-4-vr-modifies-dialogue-animation-and-cuts-separate-ways-assignment-ada-and-the-mercenaries-content)."
+      ],
+      "verdict": "For Quest owners who know the game and want to live inside it; first-timers should start flat.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 Ultimate HD Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The complete original with Separate Ways and a 60fps option (https://www.cubed3.com/games/reviews/pc/resident-evil-4-ultimate-hd-edition).",
+       "Keeps the original dialogue and scenes that the VR version cut."
+      ],
+      "cons": [
+       "Flat-screen only, with the original's stand-still aiming."
+      ],
+      "verdict": "The version of the 2005 game to play first; see the Resident Evil 4 (2005) entry.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 (2023 remake) VR Mode (PS5 with PS VR2)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Free VR mode for the remake, out 8 December 2023 (https://www.gamedeveloper.com/press-release/dive-headset-first-into-_resident-evil-4_-vr-mode-on-dec-8-2023)."
+      ],
+      "cons": [
+       "It is the remake's story and design, not the 2005 game, and needs PS5 plus PS VR2."
+      ],
+      "verdict": "The VR choice on PlayStation, or for anyone who prefers the remake.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: it is the 2005 campaign with content cut; worth it only as a VR experience.",
+    "requires": "Meta Quest 2 or a later Quest headset."
+   },
+   {
+    "game_id": 132181,
+    "best": {
+     "name": "Resident Evil 4 Gold Edition (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Capcom's 2023 remake rebuilds Resident Evil 4 in the RE Engine. Leon can now move while aiming and parry with a knife that wears down, the merchant adds side requests, and the story gives Ashley and Luis more to do while keeping the village, castle and island structure. It runs best on PS5, Xbox Series X and PC; the Gold Edition adds Separate Ways, Ada's campaign rebuilt for the remake. The October 2026 Switch 2 release is a solid portable option with all the extras, and the PS4 and Xbox One versions hold up better than most cross-generation games.",
+    "pros": [
+     "Knife parries, stealth kills and crouching give fights options the 2005 game lacked (https://gameinformer.com/guide/2023/03/23/resident-evil-4-remake-13-tips-and-tricks-to-know-before-jumping-in).",
+     "Blue-paper merchant requests and the shooting range reward exploring each area (https://gameinformer.com/guide/2023/03/23/resident-evil-4-remake-13-tips-and-tricks-to-know-before-jumping-in).",
+     "A first playthrough runs 15 to 20 hours, with Separate Ways adding a couple more (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-4-gold-edition)."
+    ],
+    "cons": [
+     "The tone is grimmer than the 2005 game, and some of its campier scenes are gone.",
+     "Separate Ways and the remake's bonus content are paid extras outside the Gold Edition (https://store.playstation.com/product/UP0102-PPSA07411_00-RE4GOLDEDITION00)."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil 4 Gold Edition (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "PS5 and Series X both run dynamic 4K at 60fps in Performance mode; Series X holds a higher average resolution and better reflections, PS5 slightly steadier performance (https://wccftech.com/re4-remake-ps5-xsx-comparison-higher-res-xbox-better-performance-ps5/).",
+       "PC has the highest resolution and was the only platform holding a steady 60fps in that comparison (https://wccftech.com/re4-remake-ps5-xsx-comparison-higher-res-xbox-better-performance-ps5/).",
+       "Listed as PS5 Pro Enhanced on the PlayStation Store (https://www.psu.com/news/resident-evil-4-remake-confirmed-as-ps5-pro-enhanced-on-ps-store).",
+       "On PS5 a free VR mode for PlayStation VR2 was added on 8 December 2023 (https://www.gamedeveloper.com/press-release/dive-headset-first-into-_resident-evil-4_-vr-mode-on-dec-8-2023)."
+      ],
+      "cons": [
+       "Series S drops to 1080p for 60fps, or 1440p at 40fps, with less geometry and animation detail (https://wccftech.com/re4-remake-ps5-xsx-comparison-higher-res-xbox-better-performance-ps5/)."
+      ],
+      "verdict": "The version to buy: the Gold Edition on PS5, Series X or a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 Gold Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Released 16 October 2026 with Separate Ways and The Mercenaries included, at a reasonably consistent 60fps per Nintendo Life (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-4-gold-edition).",
+       "Gyro aiming is supported (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-4-gold-edition)."
+      ],
+      "cons": [
+       "Digital Foundry found fewer shadows and reflections, blurrier volumetric lighting and thinner foliage than PS5, closer to the PS4 version, with dips to the 50s and some combat in the 40s (https://www.nintendolife.com/news/2026/10/video-digital-foundry-delivers-its-tech-review-for-resident-evil-4-on-switch-2).",
+       "Physical release only listed for Europe, on 29 January 2027 (https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-4-gold-edition)."
+      ],
+      "verdict": "The portable pick, with every extra; accept PS4-level visuals and some frame drops.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Comparisons at launch found it still looked impressive on last-generation hardware (https://wccftech.com/re4-remake-ps5-xsx-comparison-higher-res-xbox-better-performance-ps5/).",
+       "A PS4 purchase of the Gold Edition also covers the PS5 version (https://store.playstation.com/product/UP0102-PPSA07411_00-RE4GOLDEDITION00)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than current consoles; no VR mode."
+      ],
+      "verdict": "Fine on a PS4 or Xbox One, but play on current hardware if possible.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil 4 (iPhone, iPad, Mac)",
+      "platforms": [
+       "Mobile",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "Released 20 December 2023 for recent iPhones, iPads and Macs (https://www.macrumors.com/2023/11/08/resident-evil-4-apple-december-20/)."
+      ],
+      "cons": [
+       "Only runs on high-end Apple devices, and touch controls are a poor fit for a shooter; a controller is advisable."
+      ],
+      "verdict": "An option for Mac players without a console or Windows PC.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Practise knife parries on the first villagers while the game still shows prompts; a parry opens the enemy to a kick or takedown (https://gameinformer.com/guide/2023/03/23/resident-evil-4-remake-13-tips-and-tricks-to-know-before-jumping-in).",
+     "Hold gems until a matching treasure turns up: filling slots, especially with matching colours, raises the sale price a lot (https://gameinformer.com/guide/2023/03/23/resident-evil-4-remake-13-tips-and-tricks-to-know-before-jumping-in).",
+     "Stab enemies writhing on the ground to stop a Las Plagas transformation; a light leaving the body means they are really dead (https://gameinformer.com/guide/2023/03/23/resident-evil-4-remake-13-tips-and-tricks-to-know-before-jumping-in).",
+     "Spend Spinels from blue requests on location maps and upgrade tickets, and upgrade freely: selling a weapon refunds its upgrades (https://gameinformer.com/guide/2023/03/23/resident-evil-4-remake-13-tips-and-tricks-to-know-before-jumping-in)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 347668,
+    "best": {
+     "name": "Resident Evil Requiem (PS5 Pro)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "Requiem, released 27 February 2026, splits its campaign between Grace, a timid FBI analyst trapped in the Rhodes Hill care centre, and an infected Leon S. Kennedy in the ruins of Raccoon City (https://www.pushsquare.com/reviews/ps5/resident-evil-requiem). Grace's half is first-person survival horror, Leon's is third-person action, and either half can be switched to the other view. Digital Foundry found the PS5 Pro version ahead of every other console, with ray tracing at 60fps; a high-end PC with path tracing looks better still, but costs far more.",
+    "pros": [
+     "Two styles in one game: Grace's sections are first-person horror, Leon's third-person action, and each can be switched to the other camera (https://www.pushsquare.com/reviews/ps5/resident-evil-requiem).",
+     "Push Square scored it 8/10 for its survival horror, action and returning Raccoon City locations (https://www.pushsquare.com/reviews/ps5/resident-evil-requiem).",
+     "Runs well on every platform, including a Switch 2 port Digital Foundry praised (https://www.nintendolife.com/news/2026/02/digital-foundry-delivers-its-tech-analysis-of-resident-evil-requiem-on-switch-2-capcom-deserves-kudos-for-this-port)."
+    ],
+    "cons": [
+     "The split leans toward Leon: Push Square found it closer to two-thirds Leon than the even split Capcom described, so there is less horror than expected (https://www.pushsquare.com/reviews/ps5/resident-evil-requiem).",
+     "A surprisingly tame story, according to the same review."
+    ],
+    "versions": [
+     {
+      "name": "Resident Evil Requiem (PS5 Pro)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Digital Foundry called it head and shoulders above the other consoles: ray tracing with an upscaler close to native 4K at an almost flawless 60fps (https://www.pushsquare.com/news/2026/02/resident-evil-requiem-head-and-shoulders-ahead-of-all-consoles-on-ps5-pro)."
+      ],
+      "cons": [
+       "Its 120fps mode drops ray tracing and the upscaling, matching base PS5 image quality (https://www.pushsquare.com/news/2026/02/resident-evil-requiem-head-and-shoulders-ahead-of-all-consoles-on-ps5-pro)."
+      ],
+      "verdict": "The best console version.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Requiem (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Path tracing, DLSS 4 and multi-frame generation on Nvidia cards (https://www.nvidia.com/en-us/geforce/news/resident-evil-requiem-path-tracing-dlss-4-multi-frame-gen-out-now/).",
+       "PC Gamer found it runs well across a wide range of hardware, with an RTX 3060 Ti handling 1440p with DLSS Quality (https://www.pcgamer.com/hardware/resident-evil-requiem-pc-performance-analysis-great-visuals-and-decent-frame-rates-all-round-though-path-tracings-an-obvious-frame-rate-killer)."
+      ],
+      "cons": [
+       "Path tracing roughly halves frame rates even on an RTX 5090, and frame-time spikes appear the first time new effects trigger, which settings could not fix (https://www.pcgamer.com/hardware/resident-evil-requiem-pc-performance-analysis-great-visuals-and-decent-frame-rates-all-round-though-path-tracings-an-obvious-frame-rate-killer).",
+       "6GB graphics cards are limited in quality options (same source)."
+      ],
+      "verdict": "The best-looking version on a high-end Nvidia PC; otherwise on a par with consoles.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Requiem (PS5, Xbox Series X)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Digital Foundry found the base PS5 delivers excellent visuals at 60fps (https://www.pushsquare.com/news/2026/02/resident-evil-requiem-head-and-shoulders-ahead-of-all-consoles-on-ps5-pro)."
+      ],
+      "cons": [
+       "No Pro-level ray tracing or upscaling (same source)."
+      ],
+      "verdict": "A good version on any standard console.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Requiem (Xbox Series S)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "A mostly stable 60fps (https://www.purexbox.com/news/2026/02/digital-foundry-compares-resident-evil-requiem-on-switch-2-and-xbox-series-s-with-mixed-results)."
+      ],
+      "cons": [
+       "Native 720p, and Digital Foundry found the Switch 2 version's image better overall (same source)."
+      ],
+      "verdict": "Steadier than Switch 2, but softer.",
+      "avoid": null
+     },
+     {
+      "name": "Resident Evil Requiem (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Released the same day as the other versions (https://www.videogameschronicle.com/news/capcom-is-officially-bringing-resident-evil-7-village-and-requiem-to-switch-2-on-the-same-day-next-year).",
+       "DLSS from a 540p base docked looks surprisingly competitive, and Digital Foundry said Capcom deserved kudos for the port (https://www.nintendolife.com/news/2026/02/digital-foundry-delivers-its-tech-analysis-of-resident-evil-requiem-on-switch-2-capcom-deserves-kudos-for-this-port)."
+      ],
+      "cons": [
+       "Unlocked frame rate mostly in the 40s and 50s docked, dipping to 30, with 360p rendering in handheld (https://www.nintendolife.com/news/2026/02/digital-foundry-delivers-its-tech-analysis-of-resident-evil-requiem-on-switch-2-capcom-deserves-kudos-for-this-port).",
+       "Pared-back geometry and lower-quality textures (same source)."
+      ],
+      "verdict": "A solid portable version for players who accept an uneven frame rate.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games, remakes and the spin-offs with entries, in the order they came out.",
+    "games": [
+     {
+      "game_id": 424,
+      "note": null
+     },
+     {
+      "game_id": 880,
+      "note": null
+     },
+     {
+      "game_id": 966,
+      "note": null
+     },
+     {
+      "game_id": 968,
+      "note": null
+     },
+     {
+      "game_id": 24869,
+      "note": null
+     },
+     {
+      "game_id": 970,
+      "note": null
+     },
+     {
+      "game_id": 972,
+      "note": null
+     },
+     {
+      "game_id": 973,
+      "note": null
+     },
+     {
+      "game_id": 974,
+      "note": null
+     },
+     {
+      "game_id": 975,
+      "note": null
+     },
+     {
+      "game_id": 497,
+      "note": null
+     },
+     {
+      "game_id": 847,
+      "note": null
+     },
+     {
+      "game_id": 976,
+      "note": null
+     },
+     {
+      "game_id": 978,
+      "note": null
+     },
+     {
+      "game_id": 1082,
+      "note": null
+     },
+     {
+      "game_id": 7725,
+      "note": null
+     },
+     {
+      "game_id": 19562,
+      "note": null
+     },
+     {
+      "game_id": 19686,
+      "note": null
+     },
+     {
+      "game_id": 115115,
+      "note": null
+     },
+     {
+      "game_id": 55163,
+      "note": null
+     },
+     {
+      "game_id": 172560,
+      "note": null
+     },
+     {
+      "game_id": 132181,
+      "note": null
+     },
+     {
+      "game_id": 347668,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "The order of events in the story, using the best version of each game. Remakes replace the originals they retell.",
+    "games": [
+     {
+      "game_id": 970,
+      "note": "Set the night before the first game"
+     },
+     {
+      "game_id": 24869,
+      "note": "Or the 1996 original"
+     },
+     {
+      "game_id": 19686,
+      "note": "Or the 1998 original"
+     },
+     {
+      "game_id": 115115,
+      "note": "Its opening is set before 2; Nemesis is the fuller version"
+     },
+     {
+      "game_id": 972,
+      "note": "Set during the Raccoon City outbreak"
+     },
+     {
+      "game_id": 973,
+      "note": null
+     },
+     {
+      "game_id": 968,
+      "note": null
+     },
+     {
+      "game_id": 132181,
+      "note": "Or the 2005 original"
+     },
+     {
+      "game_id": 978,
+      "note": "Set between 4 and 5"
+     },
+     {
+      "game_id": 847,
+      "note": null
+     },
+     {
+      "game_id": 1082,
+      "note": null
+     },
+     {
+      "game_id": 7725,
+      "note": "Set between 6 and 7"
+     },
+     {
+      "game_id": 19562,
+      "note": null
+     },
+     {
+      "game_id": 55163,
+      "note": null
+     },
+     {
+      "game_id": 347668,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "A curated route through the strongest version of each part of the story, leaving the optional and dated games for later.",
+    "preferred": true,
+    "preferred_why": "Release order starts with games whose controls and saves put many newcomers off, and strict story order starts with the weakest classic (Zero). This route starts with the remakes, which cover the Raccoon City story in modern form, then follows the main line in order and leaves Zero, the Revelations games and the originals as optional extras once the series has hooked you.",
+    "games": [
+     {
+      "game_id": 19686,
+      "note": null
+     },
+     {
+      "game_id": 24869,
+      "note": "The HD Remaster of the GameCube remake"
+     },
+     {
+      "game_id": 115115,
+      "note": "Or Nemesis for the uncut story"
+     },
+     {
+      "game_id": 132181,
+      "note": null
+     },
+     {
+      "game_id": 968,
+      "note": "Or wait for the 2027 remake"
+     },
+     {
+      "game_id": 847,
+      "note": null
+     },
+     {
+      "game_id": 1082,
+      "note": "Optional"
+     },
+     {
+      "game_id": 19562,
+      "note": null
+     },
+     {
+      "game_id": 55163,
+      "note": null
+     },
+     {
+      "game_id": 347668,
+      "note": null
+     },
+     {
+      "game_id": 970,
+      "note": "Optional prequel"
+     },
+     {
+      "game_id": 978,
+      "note": "Optional side story"
+     },
+     {
+      "game_id": 7725,
+      "note": "Optional side story"
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether Resident Evil Resistance's servers are still online in December 2026: no shutdown notice found (only Re:Verse's 2025 shutdown came up).",
+   "Which build the GOG Resident Evil (1996) is based on (US uncut PC, Japanese, or other), and whether it restores the black-and-white intro.",
+   "No Switch 2 version of Resident Evil HD Remaster or Resident Evil 0 HD was found; Capcom's October 2026 Switch 2 wave covered only the RE2, RE3 and RE4 remakes.",
+   "Resident Evil 0 on GOG: not found; only the HD Remaster on Steam was assumed.",
+   "Exact Dreamcast and GameCube differences for Resident Evil 3: Nemesis could not be confirmed (StrategyWiki page blocked: https://strategywiki.org/wiki/Resident_Evil_3:_Nemesis/Versions).",
+   "Whether the PS3 and Xbox 360 HD Remasters of RE and RE0 are still sold digitally.",
+   "Whether Resident Evil Resistance is included in the Switch 2 and Apple versions of Resident Evil 3.",
+   "Code: Veronica X on Dreamcast and GameCube: no source checked on how they differ from the PS2 X release.",
+   "Year of the PS4 PS2 Classics release of Code: Veronica X (the source gives 9 May North America without the year in its URL; believed to be 2017).",
+   "Whether the PS3 and Xbox 360 HD releases of Code: Veronica X and RE4 are still sold digitally.",
+   "Resident Evil 4 (2005) mobile versions were not researched.",
+   "Exact PS5 Pro improvements for the RE4 remake were not detailed in the source found.",
+   "No Switch 2 or current-gen versions of RE5, RE6 or the 2005 RE4 were found as of December 2026; the September 2026 Nintendo Direct named only RE2, RE3 and RE4 (remake) for Switch 2 (https://gameinformer.com/nintendo-direct/2026/09/09/resident-evil-remakes-coming-to-switch-2).",
+   "Resident Evil 0 remake: only an October 2025 report of development, no official announcement found (https://www.purexbox.com/news/2025/10/report-resident-evil-0-remake-in-development-for-release-after-requiem).",
+   "Whether RE4 VR is also sold for Quest 3 and Quest Pro was not checked separately.",
+   "RE5 Steam performance and the console Gold Edition discs were not checked against a source.",
+   "Whether the PS4 version of RE7 in PSVR works on a PS5 through backward compatibility (Sony's page only says VR needs the game played on PS4).",
+   "RE7's PC version has no official VR mode; not checked.",
+   "Village Mac/iOS release details and Requiem's exact platform list beyond PS5, Xbox Series, PC and Switch 2 were not checked.",
+   "Revelations 2 on Switch: Digital Foundry's coverage dates from December 2017, so the Switch release was probably late 2017 rather than 2018; the guide gives no year.",
+   "Whether European PAL versions of Outbreak ever had online play, and current fan server support for US/PAL copies, was not confirmed (2014 and 2021 reports cover Japanese copies only).",
+   "Spin-offs without entries (Survivor, Survivor 2, Gaiden, Dead Aim, Degeneration, Operation Raccoon City, Umbrella Corps, Resistance, Re:Verse, Kitchen, Maiden and the 2026 film tie-in) were not researched; only Re:Verse's 2025 shutdown came up."
+  ]
+ }
+]
