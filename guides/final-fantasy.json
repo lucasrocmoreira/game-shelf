@@ -1684,6 +1684,45 @@
     "requires": null
    },
    {
+    "game_id": 392,
+    "best": {
+     "name": "Final Fantasy XII: Revenant Wings (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A direct sequel to Final Fantasy XII starring Vaan and Penelo as sky pirates, turned into a light real-time strategy game where you lead the party and summoned espers with the stylus (https://www.pocketgamer.com/final-fantasy-xii-revenant-wings). The DS original is the version to play: it is the only one released in English.",
+    "pros": [
+     "Continues Vaan's story after XII.",
+     "Accessible real-time strategy built around summons."
+    ],
+    "cons": [
+     "Simple strategy that rarely asks for much planning.",
+     "Big fights become hard to read on the small screen."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XII: Revenant Wings (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "The only version released in English."
+      ],
+      "cons": [
+       "Stylus-only real-time battles get cluttered when many units are on screen."
+      ],
+      "verdict": "Everyone; it is the version to play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
     "game_id": 389,
     "best": {
      "name": "Final Fantasy XIII (Xbox 360 disc on Xbox One X or Series X)",
@@ -1765,7 +1804,12 @@
      }
     ],
     "skip": null,
-    "tips": [],
+    "tips": [
+     "Shift Paradigms often: changing paradigm once one ATB segment is filled refills the whole gauge, so frequent shifts speed up battles (https://gamerant.com/final-fantasy-13-beginner-tips/).",
+     "Build stagger with Ravagers but switch to Commandos once the enemy is staggered; an all-Ravager line cannot hold the stagger bar up (https://gamerant.com/final-fantasy-13-beginner-tips/).",
+     "Upgrade weapons with organic materials until the multiplier reaches 3x, then switch to the stronger inorganic ones (https://gamerant.com/final-fantasy-13-beginner-tips/).",
+     "Do not grind early: the Crystarium is capped by story progress, and the game opens up after about chapter ten (https://gamerant.com/final-fantasy-13-beginner-tips/)."
+    ],
     "fun_facts": [],
     "requires": null
    },
@@ -2066,6 +2110,67 @@
     "requires": null
    },
    {
+    "game_id": 55035,
+    "best": {
+     "name": "Final Fantasy XV Pocket Edition HD (PS4, Xbox One, Switch)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Switch"
+     ]
+    },
+    "why": "A chibi-style retelling of Final Fantasy XV's main story, first on phones in 2018 and then as Pocket Edition HD on PS4, Xbox One and Switch (https://www.neowin.net/amp/final-fantasy-xv-pocket-edition-hd-released-for-xbox-one-and-ps4-switch-version-coming-soon/, https://www.playstation.com/en-us/games/final-fantasy-xv-pocket-edition-hd/). It keeps the plot and the four friends' banter but swaps the open world for small linear maps and drops fishing, photography, hunts and most side content (https://gamespot.com/reviews/final-fantasy-xv-pocket-edition-hd-review-nintendo/1900-6417001/, https://www.nintendolife.com/reviews/switch-eshop/final_fantasy_xv_pocket_edition_hd). The HD version is the one to get today: a single purchase covering all 10 chapters, still on sale on PlayStation and Switch (https://www.playstation.com/en-us/games/final-fantasy-xv-pocket-edition-hd/, https://ec.nintendo.com/apps/010068F00AA78000/US).",
+    "pros": [
+     "Keeps the main story intact in a few evenings' play (https://gamespot.com/reviews/final-fantasy-xv-pocket-edition-hd-review-nintendo/1900-6417001/).",
+     "Approachable for newcomers and hard to get lost in (https://gamespot.com/reviews/final-fantasy-xv-pocket-edition-hd-review-nintendo/1900-6417001/)."
+    ],
+    "cons": [
+     "Combat mostly means holding attack, with one spell at a time (https://gamespot.com/reviews/final-fantasy-xv-pocket-edition-hd-review-nintendo/1900-6417001/).",
+     "Little challenge thanks to plentiful potions and shallow progression (https://www.nintendolife.com/reviews/switch-eshop/final_fantasy_xv_pocket_edition_hd)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XV Pocket Edition HD (PS4, Xbox One, Switch)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Whole story in 10 chapters with a full buy, no chapter-by-chapter purchases (https://www.playstation.com/en-us/games/final-fantasy-xv-pocket-edition-hd/).",
+       "Still sold on the PlayStation Store as of December 2026 (often discounted), and still listed on the Switch eShop (https://www.playstation.com/en-us/games/final-fantasy-xv-pocket-edition-hd/, https://ec.nintendo.com/apps/010068F00AA78000/US).",
+       "On Switch, handheld mode holds a much steadier 60fps than docked (https://www.nintendolife.com/reviews/switch-eshop/final_fantasy_xv_pocket_edition_hd)."
+      ],
+      "cons": [
+       "Pop-in and slowdown, especially docked on Switch (https://www.nintendolife.com/reviews/switch-eshop/final_fantasy_xv_pocket_edition_hd).",
+       "Feels undercooked on consoles given its mobile origins (https://gamespot.com/reviews/final-fantasy-xv-pocket-edition-hd-review-nintendo/1900-6417001/)."
+      ],
+      "verdict": "Anyone who wants the condensed FFXV story; PS4 (playable on PS5) is the safest current purchase.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XV: Pocket Edition (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2018 release, built for touch controls."
+      ],
+      "cons": [
+       "Whether it is still on the App Store and Google Play could not be confirmed."
+      ],
+      "verdict": "Phone players, if it is still available in your store.",
+      "avoid": null
+     }
+    ],
+    "skip": "Skip it if you have played or plan to play the full Final Fantasy XV; it adds nothing to that story.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
     "game_id": 31551,
     "best": {
      "name": "Final Fantasy XVI Complete Edition (PC)",
@@ -2265,6 +2370,45 @@
     "requires": null
    },
    {
+    "game_id": 2408,
+    "best": {
+     "name": "Final Fantasy Tactics A2: Grimoire of the Rift (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Sequel to Final Fantasy Tactics Advance, set in Ivalice, with 56 jobs and around 400 quests (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/). Judges and laws return but are gentler: following the day's law grants a clan privilege such as a stat boost, while breaking it loses bonus rewards and stops fallen allies from being revived (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/). Clan auctions win map regions for discounts and items (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/). It never left the DS, so the cartridge is the only option.",
+    "pros": [
+     "Benched units still earn ability points, which cuts grinding (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/).",
+     "No random battles, a hard mode, and cameos from three Final Fantasy XII characters (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/)."
+    ],
+    "cons": [
+     "Laws can be broken by accident (a knockback can count as a ranged attack) and cost you a quest (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/).",
+     "Slow first 10 to 20 hours, and job access depends on random gear drops (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/).",
+     "Flat 2D maps with no zoom or rotation, and quests outnumber story (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Tactics A2: Grimoire of the Rift (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; DS cartridges are the way to play it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Use the d-pad and menus instead of the stylus: crowded maps make tapping the wrong tile easy (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/).",
+     "Read the day's law before each battle and check whether your skills break it; a full 400-quest run takes over 75 hours, so quicksave during long fights (https://gamespot.com/reviews/final-fantasy-tactics-a2-grimoire-of-the-rift-revi/1900-6192821/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
     "game_id": 2407,
     "best": {
      "name": "Crisis Core: Final Fantasy VII Reunion (PS5, PS4, Switch, Xbox, PC)",
@@ -2327,6 +2471,81 @@
     "requires": null
    },
    {
+    "game_id": 18068,
+    "best": {
+     "name": "Dirge of Cerberus: Final Fantasy VII (PS2, North America/Europe)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A third-person shooter starring Vincent Valentine, set three years after Final Fantasy VII. The Western release is the best version: Square Enix sped up Vincent, added a double jump and air attacks, and converted the cut online missions into an offline Mission mode (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII, https://www.siliconera.com/dirge-of-cerberus-gets-sped-up-for-the-us/). Japan later got these changes in the International edition, which also lets you view the online-only cutscenes (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII). It has never been remastered and is a PS2 disc only game.",
+    "pros": [
+     "Fills in Vincent's past and Deepground's place in the FFVII timeline.",
+     "Western Mission mode adds replay value (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+    ],
+    "cons": [
+     "Shooting is serviceable at best (https://rpgamer.com/review/dirge-of-cerberus-final-fantasy-vii-review/).",
+     "Very little of the RPG side of Final Fantasy remains."
+    ],
+    "versions": [
+     {
+      "name": "Dirge of Cerberus: Final Fantasy VII (PS2, North America/Europe)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "Faster running, mid-air attacks, a double jump and a dash replace the Japanese version's slow movement and roll (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII, https://www.siliconera.com/dirge-of-cerberus-gets-sped-up-for-the-us/).",
+       "Adds a 40-mission Mission mode, largely rebuilt from the cut online missions, plus an Extra Hard difficulty (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII).",
+       "Extras menu with cutscene, model and music viewers (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+      ],
+      "cons": [
+       "Online mode and its exclusive storyline are gone, and Easy difficulty was removed (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+      ],
+      "verdict": "Most players: the best-playing version, in English.",
+      "avoid": null
+     },
+     {
+      "name": "Dirge of Cerberus: Final Fantasy VII International (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Has all the Western gameplay changes and lets you watch the online-mode cutscenes in Extra Features (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+      ],
+      "cons": [
+       "Japan only; main game uses English voices while the online cutscenes are in Japanese (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+      ],
+      "verdict": "Collectors who want every cutscene, including the online story.",
+      "avoid": null
+     },
+     {
+      "name": "Dirge of Cerberus: Final Fantasy VII (PS2, Japan 2006)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The only version with the online mode, which ran through PlayOnline and has long since shut down (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+      ],
+      "cons": [
+       "Slower Vincent with no double jump or air attacks, and no Mission mode (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII, https://www.siliconera.com/dirge-of-cerberus-gets-sped-up-for-the-us/)."
+      ],
+      "verdict": "No one today.",
+      "avoid": "The online mode it was built around is offline, and it lacks the Western gameplay fixes (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+     }
+    ],
+    "skip": "Fine to skip unless you are invested in Vincent or the wider FFVII compilation.",
+    "tips": [
+     "Limit Breaks in the Western versions use single-use Limit items rather than MP, so save them for bosses (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+    ],
+    "fun_facts": [
+     "The online mode was cut from Western releases partly because PlayOnline had a tiny US user base, none in Europe, and slim PS2 models dropped hard drive support (https://new.tcrf.net/Dirge_of_Cerberus:_Final_Fantasy_VII)."
+    ],
+    "requires": null
+   },
+   {
     "game_id": 412,
     "best": {
      "name": "Final Fantasy Crystal Chronicles Remastered Edition (Switch, PS4, mobile)",
@@ -2383,6 +2602,44 @@
     "requires": "GameCube version: a Game Boy Advance and link cable per player for multiplayer."
    },
    {
+    "game_id": 17463,
+    "best": {
+     "name": "Final Fantasy: The 4 Heroes of Light (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A storybook-looking DS RPG with a stripped-back battle system: you cannot pick individual targets, every action costs Action Points, and Boost builds AP for bigger moves (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review). Jobs come from Crowns, upgraded with gems that enemies drop (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review). Nintendo Life rated it 9/10 for its art, soundtrack and story, while Game Informer found it too old-fashioned (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review, https://gameinformer.com/games/final_fantasy_the_4_heroes_of_light/b/nintendo_ds/archive/2010/10/05/the-4-heroes-of-light-review-too-old-fashioned-for-its-own-good.aspx). It was never re-released, so the DS cartridge is the only way to play.",
+    "pros": [
+     "Cel-shaded, picture-book visuals and one of the DS's best soundtracks (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review).",
+     "Crown system rewards experimenting with jobs (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review)."
+    ],
+    "cons": [
+     "No manual targeting takes getting used to (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review).",
+     "Frequent difficulty spikes force grinding for levels and money (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy: The 4 Heroes of Light (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; DS cartridges only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Collect gems from battles and spend them on Crown upgrades; that is where new abilities come from (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review).",
+     "Visit the Wireless Hubs in towns: local play earns Battle Points that buy gear stronger than regular shop stock (https://www.nintendolife.com/games/ds/final_fantasy_the_4_heroes_of_light/review)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
     "game_id": 383,
     "best": {
      "name": "Final Fantasy Type-0 HD (PS4, Xbox One, PC)",
@@ -2434,7 +2691,172 @@
      }
     ],
     "skip": null,
+    "tips": [
+     "Watch for red and yellow circles over enemies: attacking during a red one kills instantly, a yellow one deals heavy damage, and button mashing makes you miss them (https://kotaku.com/tips-for-playing-final-fantasy-type-0-hd-1691993778).",
+     "Free time only runs down when you talk to marked characters or leave and re-enter town; exploring the map is free (https://kotaku.com/tips-for-playing-final-fantasy-type-0-hd-1691993778).",
+     "Level and equip all 14 cadets, since one mission can burn through your whole roster (https://kotaku.com/tips-for-playing-final-fantasy-type-0-hd-1691993778).",
+     "The game is built for a second run: New Game carries over levels and some optional scenes only appear on a replay (https://kotaku.com/tips-for-playing-final-fantasy-type-0-hd-1691993778)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 391,
+    "best": {
+     "name": "Dissidia Final Fantasy (PSP, Western release)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A one-on-one 3D fighter where heroes and villains from Final Fantasy I to X fight for the gods Cosmos and Chaos, built on Bravery attacks that steal points and HP attacks that cash them in. The Western release is the best version of this specific game: it added Arcade Mode, a tutorial, extra voiced scenes and move rebalancing, later folded back into Japan's Universal Tuning (https://tcrf.net/Dissidia_Final_Fantasy, https://www.rpgsite.net/news/397-dissidia-gets-universal-tuning). Be honest with yourself about whether you need it, though: Dissidia 012 includes a remade version of this story with more characters and better systems (https://wikiwand.com/en/Dissidia_012_Final_Fantasy), so most players can start and stop with 012. Both are PSP only, and with PSP digital sales tied to the old PlayStation stores, a UMD copy is the safest way to own either.",
+    "pros": [
+     "Fast, readable Bravery and HP combat that rewards mind games.",
+     "Fan service across ten mainline games' casts."
+    ],
+    "cons": [
+     "Story is a thin excuse to stage crossover fights.",
+     "Remade inside 012 with more content."
+    ],
+    "versions": [
+     {
+      "name": "Dissidia Final Fantasy (PSP, Western release)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "Adds Arcade Mode, a battle tutorial, a PP Catalog that unlocks all cutscenes, and voiced cutscenes for Shantotto and Gabranth over the Japanese original (https://tcrf.net/Dissidia_Final_Fantasy).",
+       "Free Air Dash and EX Core Lock-on are available from the start instead of being unlocked by levelling, and many moves were rebalanced (https://tcrf.net/Dissidia_Final_Fantasy).",
+       "Sold as a PSN download as well as on UMD (https://Www.gamespot.com/articles/dissidia-leads-psp-assault-on-psn/1100-6239285/)."
+      ],
+      "cons": [
+       "Its story is retold, with better systems, inside Dissidia 012 (https://wikiwand.com/en/Dissidia_012_Final_Fantasy)."
+      ],
+      "verdict": "Players who want the original game on its own, or who want 012's predecessor for the full history.",
+      "avoid": null
+     },
+     {
+      "name": "Dissidia Final Fantasy Universal Tuning (PSP, Japan)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Japan's re-release with the Western additions, English voices, improved AI and Arcade Mode, plus save carry-over from the Japanese original (https://www.rpgsite.net/news/397-dissidia-gets-universal-tuning).",
+       "Lets you switch battle voices between English and Japanese (https://tcrf.net/Dissidia_Final_Fantasy)."
+      ],
+      "cons": [
+       "Cutscene voices stay English only (https://tcrf.net/Dissidia_Final_Fantasy)."
+      ],
+      "verdict": "Japanese players; otherwise the same game as the Western release.",
+      "avoid": null
+     },
+     {
+      "name": "Dissidia Final Fantasy (PSP, Japan 2008)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Lacks Arcade Mode, the tutorial and the balance changes, and locks basic movement abilities behind levelling (https://tcrf.net/Dissidia_Final_Fantasy)."
+      ],
+      "verdict": "Superseded by every later release.",
+      "avoid": "Missing the later rebalancing and Arcade Mode (https://tcrf.net/Dissidia_Final_Fantasy)."
+     },
+     {
+      "name": "Dissidia 012 Final Fantasy (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Contains a remake of the first game's story (the thirteenth war) with 012's world map and new systems, and raises the roster to 31 fighters (https://wikiwand.com/en/Dissidia_012_Final_Fantasy)."
+      ],
+      "cons": [
+       "Its own systems are more complex for newcomers (https://www.rpgfan.com/review/dissidia-012-final-fantasy/)."
+      ],
+      "verdict": "Most players: it makes the first game optional. See its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional if you play Dissidia 012, which includes a remake of this story (https://wikiwand.com/en/Dissidia_012_Final_Fantasy).",
     "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 24288,
+    "best": {
+     "name": "Dissidia 012 Final Fantasy (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A larger follow-up to Dissidia on the same engine. Its new story is the twelfth war, set before the first game, and it also includes a remade version of the first game's thirteenth war with the new world map and systems (https://wikiwand.com/en/Dissidia_012_Final_Fantasy, https://www.engadget.com/2011-04-01-dissidia-012-duodecim-final-fantasy-review.html). Reviewers saw it as a refinement rather than a reinvention: the core is close to identical, with Assists, new EX mechanics and nine new fighters on top (https://www.rpgfan.com/review/dissidia-012-final-fantasy/). Because it contains both stories, it is the one Dissidia most players need.",
+    "pros": [
+     "Biggest PSP roster and the deepest version of the Bravery system (https://www.rpgfan.com/review/dissidia-012-final-fantasy/).",
+     "Covers both the prequel and the original story."
+    ],
+    "cons": [
+     "Overworld map recycles environments and feels like an afterthought (https://www.engadget.com/2011-04-01-dissidia-012-duodecim-final-fantasy-review.html).",
+     "Systems are intimidating for newcomers and the story is weak (https://www.rpgfan.com/review/dissidia-012-final-fantasy/)."
+    ],
+    "versions": [
+     {
+      "name": "Dissidia 012 Final Fantasy (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "31 fighters, nine more than the original, including Lightning, Tifa, Yuna, Vaan, Kain and Laguna (https://wikiwand.com/en/Dissidia_012_Final_Fantasy).",
+       "Assist system lets a partner jump in for one attack or to break an enemy combo (https://wikiwand.com/en/Dissidia_012_Final_Fantasy, https://www.rpgfan.com/review/dissidia-012-final-fantasy/).",
+       "Includes the prequel twelfth war plus a remake of the original's thirteenth war, so it covers both stories (https://wikiwand.com/en/Dissidia_012_Final_Fantasy).",
+       "Imports much of your Dissidia save data for a head start (https://www.rpgfan.com/review/dissidia-012-final-fantasy/)."
+      ],
+      "cons": [
+       "The explorable world map adds little and has awkward controls (https://www.rpgfan.com/review/dissidia-012-final-fantasy/, https://www.engadget.com/2011-04-01-dissidia-012-duodecim-final-fantasy-review.html).",
+       "Camera can lose track of fast fights (https://www.engadget.com/2011-04-01-dissidia-012-duodecim-final-fantasy-review.html)."
+      ],
+      "verdict": "Everyone: this is the version of Dissidia to play.",
+      "avoid": null
+     },
+     {
+      "name": "Dissidia Final Fantasy (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The first release; its story is the one remade inside 012 (https://wikiwand.com/en/Dissidia_012_Final_Fantasy)."
+      ],
+      "cons": [
+       "Fewer fighters and no Assist system."
+      ],
+      "verdict": "Only for completists; see its own entry.",
+      "avoid": null
+     },
+     {
+      "name": "Dissidia 012 Prologus (PSP, PSN)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "A short PSN prologue starring Lightning; buying it unlocked Aerith as an assist in the full game (https://blog.eu.playstation.com/2011/03/10/dissidia-duodecim-prologus-final-fantasy-coming-soon-to-psn-with-lightning-aerith-unlock, https://wikiwand.com/en/Dissidia_012_Final_Fantasy)."
+      ],
+      "cons": [
+       "A side story, not the full game."
+      ],
+      "verdict": "Only for those who want the Aerith assist.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "If you still have a Dissidia save on the same memory card, import it to start with much of your progress (https://www.rpgfan.com/review/dissidia-012-final-fantasy/)."
+    ],
     "fun_facts": [],
     "requires": null
    },
@@ -2643,7 +3065,12 @@
      }
     ],
     "skip": null,
-    "tips": [],
+    "tips": [
+     "Use Soul Shield sparingly early on: it drains MP fast, and blocking or stepping away is often safer (https://www.gamespot.com/articles/stranger-of-paradise-final-fantasy-origin-tips-for-beginners/1100-6501670/).",
+     "Pick gear for job affinity over perks or small stat gains; 50% affinity unlocks new passives for that job (https://www.gamespot.com/articles/stranger-of-paradise-final-fantasy-origin-tips-for-beginners/1100-6501670/).",
+     "Spend Anima on jobs you are not using, since each one grants a free job level, and check job trees at save cubes (https://www.gamespot.com/articles/stranger-of-paradise-final-fantasy-origin-tips-for-beginners/1100-6501670/).",
+     "Difficulty can be lowered at any time if a boss keeps beating you (https://www.gamespot.com/articles/stranger-of-paradise-final-fantasy-origin-tips-for-beginners/1100-6501670/)."
+    ],
     "fun_facts": [],
     "requires": null
    },
@@ -2909,6 +3336,86 @@
     "requires": null
    },
    {
+    "game_id": 410,
+    "best": {
+     "name": "Collection of SaGa: Final Fantasy Legend (Switch, Mobile, PC)",
+     "platforms": [
+      "Switch",
+      "Mobile",
+      "Steam"
+     ]
+    },
+    "why": "The third Game Boy SaGa, renamed Final Fantasy Legend III in the West. It is a more conventional game than the first two: magic is bought instead of learned, a time-travelling ship called the Talon moves the party between past and future, and party members turn into beasts, robots or cyborgs by eating monster meat or installing dropped parts (https://finalfantasy.fandom.com/wiki/Final_Fantasy_Legend_III). It was the first game from Square's Osaka team, which went on to make Mystic Quest (https://finalfantasy.fandom.com/wiki/Final_Fantasy_Legend_III). The Collection of SaGa (Switch 2020, mobile and Steam 2021) is the version to buy: it adds a speed-up and keeps the original Japanese version alongside the English one (https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend, https://www.gematsu.com/2021/08/collection-of-saga-final-fantasy-legend-coming-to-ios-and-android-on-september-22-pc-on-october-21).",
+    "pros": [
+     "Time travel gives a clearer quest structure than Legend I and II.",
+     "Transformation system lets you build odd parties."
+    ],
+    "cons": [
+     "Very high random encounter rate and hidden rules behind transformations; a guide still helps (https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend)."
+    ],
+    "versions": [
+     {
+      "name": "Collection of SaGa: Final Fantasy Legend (Switch, Mobile, PC)",
+      "platforms": [
+       "Switch",
+       "Mobile",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes both the English and the original Japanese versions, with some localisation cleanup (https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend).",
+       "Speed-up mode, optional borders, touch controls and a portrait mode that mimics the Game Boy screen (https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend).",
+       "Mobile and Steam versions (September and October 2021) add button remapping, one-handed play and a choice of screen orientation (https://www.gematsu.com/2021/08/collection-of-saga-final-fantasy-legend-coming-to-ios-and-android-on-september-22-pc-on-october-21)."
+      ],
+      "cons": [
+       "On Switch the speed-up does not speed up the music, and there are no extras such as concept art (https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend).",
+       "Not sold on its own; Legend III only comes as part of the three-game bundle."
+      ],
+      "verdict": "Everyone: it is the only official way to buy the game today, and it bundles the two earlier Legend games.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Legend III (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, with Ted Woolsey's English translation (https://finalfantasy.fandom.com/wiki/Final_Fantasy_Legend_III)."
+      ],
+      "cons": [
+       "No speed-up, so the high encounter rate drags more than in the collection."
+      ],
+      "verdict": "Collectors who want the cartridge.",
+      "avoid": null
+     },
+     {
+      "name": "SaGa 3: Jikuu no Hasha: Shadow or Light (DS, Japan)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "A full remake with 3D graphics that keeps the eat-meat and install-parts transformation system (https://www.siliconera.com/final-fantasy-legend-iii-remake-coming-to-nintendo-ds/).",
+       "Gives the minor character Dion a larger role (https://www.siliconera.com/final-fantasy-legend-iii-remake-coming-to-nintendo-ds/)."
+      ],
+      "cons": [
+       "Released only in Japan, on 6 January 2011, with no English version (https://www.giantbomb.com/saga-3-jikuu-no-hasha-shadow-or-light/3030-32536/releases/)."
+      ],
+      "verdict": "Japanese readers who want a modern take on the story.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Turn on the speed-up from the start; it makes the frequent battles and grinding much quicker (https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend)."
+    ],
+    "fun_facts": [
+     "Composer Ryuji Sasai had to write the music for only three non-percussion channels because of the Game Boy's limits (https://finalfantasy.fandom.com/wiki/Final_Fantasy_Legend_III)."
+    ],
+    "requires": null
+   },
+   {
     "game_id": 415,
     "best": {
      "name": "Final Fantasy Mystic Quest (SNES)",
@@ -3013,15 +3520,19 @@
       "note": null
      },
      {
-      "game_id": 77234,
-      "note": null
-     },
-     {
       "game_id": 403,
       "note": null
      },
      {
+      "game_id": 77234,
+      "note": null
+     },
+     {
       "game_id": 407,
+      "note": null
+     },
+     {
+      "game_id": 410,
       "note": null
      },
      {
@@ -3041,11 +3552,11 @@
       "note": null
      },
      {
-      "game_id": 393025,
+      "game_id": 428,
       "note": null
      },
      {
-      "game_id": 428,
+      "game_id": 393025,
       "note": null
      },
      {
@@ -3069,7 +3580,7 @@
       "note": null
      },
      {
-      "game_id": 414,
+      "game_id": 412,
       "note": null
      },
      {
@@ -3077,11 +3588,7 @@
       "note": null
      },
      {
-      "game_id": 412,
-      "note": null
-     },
-     {
-      "game_id": 398,
+      "game_id": 414,
       "note": null
      },
      {
@@ -3089,11 +3596,15 @@
       "note": null
      },
      {
-      "game_id": 2407,
+      "game_id": 398,
       "note": null
      },
      {
-      "game_id": 18069,
+      "game_id": 18068,
+      "note": null
+     },
+     {
+      "game_id": 392,
       "note": null
      },
      {
@@ -3101,11 +3612,31 @@
       "note": null
      },
      {
+      "game_id": 2407,
+      "note": null
+     },
+     {
+      "game_id": 2408,
+      "note": null
+     },
+     {
+      "game_id": 18069,
+      "note": null
+     },
+     {
       "game_id": 388,
       "note": null
      },
      {
+      "game_id": 391,
+      "note": null
+     },
+     {
       "game_id": 389,
+      "note": null
+     },
+     {
+      "game_id": 17463,
       "note": null
      },
      {
@@ -3121,11 +3652,15 @@
       "note": null
      },
      {
-      "game_id": 2449,
+      "game_id": 24288,
       "note": null
      },
      {
       "game_id": 386,
+      "note": null
+     },
+     {
+      "game_id": 2449,
       "note": null
      },
      {
@@ -3141,6 +3676,10 @@
       "note": null
      },
      {
+      "game_id": 55035,
+      "note": null
+     },
+     {
       "game_id": 11169,
       "note": null
      },
@@ -3149,11 +3688,11 @@
       "note": null
      },
      {
-      "game_id": 217556,
+      "game_id": 31551,
       "note": null
      },
      {
-      "game_id": 31551,
+      "game_id": 217556,
       "note": null
      },
      {
@@ -3257,13 +3796,16 @@
    "Whether the PSP Complete Collection of IV and the PSP I and II are still sold on PSN.",
    "Whether the Pixel Remasters have a native Switch 2 version, and their Xbox Game Pass status in 2026.",
    "Final Fantasy XIII's PS3 resolution and the Xbox 360 disc count were not confirmed.",
-   "Final Fantasy XV Pocket Edition was not researched, so it has no entry.",
    "Whether X HD's original soundtrack toggle exists on Switch and Xbox; it is confirmed on PS4 and Steam.",
    "Final Fantasy XIV on Switch 2: no resolution or frame-rate data was found.",
-   "Dissidia (PSP), Dissidia 012, The 4 Heroes of Light, Revenant Wings and Dirge of Cerberus were not researched and have no entries.",
-   "Final Fantasy Legend III and Tactics A2 were not researched.",
-   "No first-playthrough tips were sourced for XIII, Type-0 or Stranger of Paradise.",
-   "Final Fantasy XI's free-trial terms come from a deals listing, not an official page."
+   "Final Fantasy XI's free-trial terms come from a deals listing, not an official page.",
+   "Final Fantasy XII: Revenant Wings 2015 Japan-only smartphone version: could not find a source confirming its release date, changes or current availability (English and Japanese searches turned up nothing).",
+   "Final Fantasy XV: Pocket Edition mobile: one low-quality site (pc-tablet.com) claims it was delisted over an unfixable bug, which may be a mix-up with Crystal Chronicles' iOS delisting; current App Store and Google Play status not confirmed.",
+   "Final Fantasy XV Pocket Edition HD on PC (Windows/Steam): not confirmed, so PC was left out of its platforms.",
+   "Current PSN availability of Dissidia, Dissidia 012 and Prologus as digital PSP titles (via PS3/Vita stores) not confirmed; psdeals page failed to load.",
+   "Dirge of Cerberus Lost Episode (mobile phone side game): no source found on its platforms or availability; not included as a version.",
+   "Revenant Wings DS pros and cons are general and only lightly sourced (only a Pocket Gamer game page was reachable).",
+   "Final Fantasy XII: Revenant Wings is listed as DS only; no source was found for the Japan-only smartphone version."
   ]
  }
 ]
