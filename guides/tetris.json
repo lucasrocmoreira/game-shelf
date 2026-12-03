@@ -1,0 +1,547 @@
+[
+{
+ "format": 2,
+ "id": 79,
+ "franchise": "Tetris",
+ "written_by": "Claude",
+ "written_on": "2026-12-03",
+ "summary": "Alexey Pajitnov's falling-block puzzle, written in 1984 on a Soviet Electronika 60 computer and licensed to almost every platform since. There is no story and no single developer: each era has its own makers (Spectrum HoloByte and Mirrorsoft on home computers, Nintendo on Game Boy and NES, Bullet-Proof Software in Japan, Arika's arcade Grand Master series, then Tetris Company licensees such as Monstars and Enhance, SEGA and Arika again). The games split into three families: the classic line (Game Boy, NES, Tetris DS, Tetris 99, Tetris Effect), which differs mainly in rules, speed and presentation; the variants that bend the rules (Tetrisphere, The New Tetris, Battle Gaiden, Magical Tetris Challenge, Puyo Puyo Tetris); and the hard arcade Grand Master games for experts. Tetris Forever (2024) is the museum for the early years, but Nintendo's own versions are not in it.",
+ "evolution": [
+  {"period": "1984-1988", "title": "Moscow to the home computers", "text": "Pajitnov's original ran on the Electronika 60 with text-character blocks; Tetris Forever rebuilds it from scratch because no reliable emulator exists (https://videogameschronicle.com/review/tetris-forever). Spectrum HoloByte's MS-DOS version (January 1988) added Russian backdrops and folk melodies, and versions for Apple II, Amiga, Mac, Commodore 64 and the British micros followed within months (https://www.wikiwand.com/en/articles/Tetris_(Spectrum_HoloByte))."},
+  {"period": "1989-1998", "title": "Game Boy, NES and Bullet-Proof Software", "text": "Nintendo's Game Boy pack-in and NES cartridge made Tetris a household game. Tengen's rival NES version was pulled by a court ruling in June 1989 after about 50,000 copies sold (https://www.nintendolife.com/news/2020/12/feature_how_nintendo_killed_the_best_version_of_tetris). In Japan, Bullet-Proof Software made the Famicom and Super Famicom games, Bombliss and Tetris Battle Gaiden, which Tetris Forever now collects (https://www.gematsu.com/2024/10/tetris-forever-games-list-announced)."},
+  {"period": "1996-2002", "title": "Experiments on N64 and the first Guideline games", "text": "H2O's Tetrisphere and The New Tetris (N64) reinvented the rules, Capcom's Magical Tetris Challenge added Disney characters, and Tetris 64 shipped with a heart-rate sensor (https://djcube.co.uk/tetris-64/). Tetris Worlds (2001 to 2002) brought the easy-spin, hold and ghost-piece rules that later games standardised (https://www.gamespot.com/reviews/tetris-worlds-review/1900-2875655/)."},
+  {"period": "1998-2026", "title": "The Grand Master series", "text": "Arika's arcade games (1998, 2000, 2005) built a rank system up to Grand Master at instant gravity (https://en.wikipedia.org/wiki/Tetris:_The_Grand_Master). They stayed in Japanese arcades until Hamster's Arcade Archives ports of TGM (2022) and TGM2 Plus (2023), and TGM4 arrived on Steam in 2025 and Switch in 2026 (https://www.nintendolife.com/news/2026/05/a-new-tetris-game-is-heading-to-switch-next-week)."},
+  {"period": "2006-2016", "title": "Online and handheld", "text": "Tetris DS and Tetris Party added Nintendo Wi-Fi Connection play, which ended on 20 May 2014 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/6026/). Puyo Puyo Tetris (2014 in Japan) crossed SEGA's puzzle game with Tetris, and Ubisoft's Tetris Ultimate was delisted in 2019 (https://delistedgames.com/tetris-ultimate)."},
+  {"period": "2018-2026", "title": "Tetris Effect, Tetris 99 and the museum", "text": "Tetris Effect (2018) and its Connected update, Tetris 99's 99-player battle royale on Switch Online, Puyo Puyo Tetris 2 (2020) and its Switch 2 port, and Digital Eclipse's Tetris Forever (2024). Nintendo's NES Tetris and Tetris DX joined Switch Online in December 2024, the first official re-releases of either (https://www.videogameschronicle.com/news/tetris-nes-and-tetris-dx-gbc-are-now-on-switch-online/)."}
+ ],
+ "where_to_start": {"game_id": 103221, "why": "Tetris Effect: Connected plays by modern rules (hold, ghost piece, seven-piece preview), teaches through a gentle Journey mode, and is on every current platform. Its music and visuals react to play, which makes it the most welcoming way in. For a free taste on Switch, Tetris 99 with a Switch Online membership."},
+ "games": [
+  {
+   "game_id": 130749,
+   "best": {"name": "Tetris (Electronika 60, in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"]},
+   "why": "The original 1984 game: text characters for blocks, no colour, no preview by default, and the core rules every later version kept. It cannot be bought on its own; Tetris Forever rebuilds it from scratch, since no reliable Electronika 60 emulator exists (https://videogameschronicle.com/review/tetris-forever). Play it once for history, then move on.",
+   "pros": ["Shows how complete the idea was from the first version: the seven pieces, line clears and speed-up are all here.", "Very short sessions, ideal as a history lesson."],
+   "cons": ["Bare presentation and controls that modern players will find stiff.", "No modes beyond the basic game."],
+   "versions": [
+    {"name": "Tetris (Electronika 60, in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"], "best": true,
+     "pros": ["A faithful rebuild in a collection with interviews and documentary timelines about how it was made (https://videogameschronicle.com/review/tetris-forever).", "Controls can be remapped since the December 2024 update (https://www.gematsu.com/2024/12/tetris-forever-update-now-available-adds-welltris)."],
+     "cons": ["Nintendo Life found the on-screen control guide wrong for this game: rotation is on B, not A (https://nintendolife.com/reviews/switch-eshop/tetris-forever)."],
+     "verdict": "The only practical way to play the original.", "avoid": null},
+    {"name": "Tetris (AcademySoft v. 3.12, MS-DOS, in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"], "best": false,
+     "pros": ["The final Soviet Academy of Sciences PC version, added to Tetris Forever in February 2025, with a Phantom mode that makes O-pieces invisible (https://digitaleclipse.com/media/tetris-forever-gets-new-games-major-upgrades)."],
+     "cons": ["A later port rather than the original machine's version."],
+     "verdict": "Play it right after the Electronika 60 version to see the first PC step.", "avoid": null}
+   ],
+   "skip": null,
+   "tips": ["Tetris Time Warp, inside Tetris Forever, drops into short Electronika 60 segments, a quick way to sample it inside a modern game (https://videogameschronicle.com/review/tetris-forever)."],
+   "requires": null
+  },
+  {
+   "game_id": 203099,
+   "best": {"name": "Tetris (Spectrum HoloByte, Apple II, in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"]},
+   "why": "The first Western Tetris (MS-DOS, January 1988), dressed by Spectrum HoloByte with Russian backgrounds, folk melodies and red Cyrillic packaging; Mirrorsoft sold it in Europe (https://www.wikiwand.com/en/articles/Tetris_(Spectrum_HoloByte)). It is the version that made Tetris a hit on home computers before the Game Boy. Tetris Forever includes the Apple II release (https://www.gematsu.com/2024/10/tetris-forever-games-list-announced), the only version sold today.",
+   "pros": ["The Soviet theming that defined how the West saw Tetris.", "The Mac, Apple IIGS, Amiga and Atari ST versions added a six-player tournament mode and music (https://www.wikiwand.com/en/articles/Tetris_(Spectrum_HoloByte))."],
+   "cons": ["Slow, basic play by later standards.", "Mostly of historical interest now."],
+   "versions": [
+    {"name": "Tetris (Spectrum HoloByte, Apple II, in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"], "best": true,
+     "pros": ["Officially sold, with manual scans and historical context (https://videogameschronicle.com/review/tetris-forever).", "Control remapping added in December 2024 (https://www.gematsu.com/2024/12/tetris-forever-update-now-available-adds-welltris)."],
+     "cons": ["The Apple II version, not the richer Amiga or Mac ones."],
+     "verdict": "The way to play it today.", "avoid": null},
+    {"name": "Tetris (Spectrum HoloByte / Mirrorsoft, original home computer releases)", "platforms": ["DOS", "Amiga", "Mac", "Commodore 64", "Atari", "MSX"], "best": false,
+     "pros": ["The 16-bit Amiga, ST and Mac versions have the tournament mode and music the early ports lack (https://www.wikiwand.com/en/articles/Tetris_(Spectrum_HoloByte))."],
+     "cons": ["Only on original hardware or old disks; not sold."],
+     "verdict": "For collectors of the original computer releases.", "avoid": null},
+    {"name": "Tetris Classic (1992)", "platforms": ["DOS"], "best": false,
+     "pros": ["Spectrum HoloByte's own later remake of its version."],
+     "cons": ["Out of print and not part of Tetris Forever's announced lists (https://www.gematsu.com/2024/10/tetris-forever-games-list-announced)."],
+     "verdict": "Only of interest to DOS collectors.", "avoid": null}
+   ],
+   "skip": "Historically important, but any later version plays better. The Tetris Forever copy is worth ten minutes for the history.",
+   "requires": null
+  },
+  {
+   "game_id": 86490,
+   "best": {"name": "Tetris (Game Boy, Switch Online)", "platforms": ["Game Boy", "Switch"]},
+   "why": "The 1989 Game Boy pack-in that sold the handheld: A-type marathon, B-type 25-line challenge with garbage, the Korobeiniki music and a two-player link mode. Its rules (no hold, one-piece preview, no wall kicks) feel strict now, but it is still a fine game. On Switch Online the two-player mode works online and over local wireless (https://nintendo.com/whatsnew/get-a-taste-of-old-school-portable-power-with-game-boy-nintendo-switch-online). Tetris DX (1998) is the colour update with saves and a CPU opponent.",
+   "pros": ["B-type mode with starting garbage is a good short challenge.", "The two-player link battle, where clears send garbage, is the seed of every versus Tetris since."],
+   "cons": ["No hold or ghost piece and only one piece of preview.", "Monochrome and a small playfield."],
+   "versions": [
+    {"name": "Tetris (Game Boy, Switch Online)", "platforms": ["Game Boy", "Switch"], "best": true,
+     "pros": ["Two-player versus online or over local wireless (https://nintendo.com/whatsnew/get-a-taste-of-old-school-portable-power-with-game-boy-nintendo-switch-online).", "Suspend points and rewind from the Switch Online app."],
+     "cons": ["Needs a Switch Online membership."],
+     "verdict": "The way to play the original today, especially for its two-player mode.", "avoid": null},
+    {"name": "Tetris DX (Game Boy Color, Switch Online)", "platforms": ["Game Boy", "Switch"], "best": false,
+     "pros": ["Colour, player profiles, saved high scores and a versus mode against the CPU (https://www.videogameschronicle.com/news/tetris-nes-and-tetris-dx-gbc-are-now-on-switch-online/)."],
+     "cons": ["A different game entry in this guide; the original's simple monochrome look is gone."],
+     "verdict": "Better for solo play: same rules plus saves and a CPU rival.", "avoid": null},
+    {"name": "Tetris (original Game Boy cartridge)", "platforms": ["Game Boy"], "best": false,
+     "pros": ["Cheap and everywhere, it was bundled with the console."],
+     "cons": ["Two-player needs two systems, two cartridges and a link cable."],
+     "verdict": "Fine on original hardware; no advantage otherwise.", "avoid": null}
+   ],
+   "skip": null,
+   "tips": ["The Tetris Time Warp mode in Tetris Forever has a 1989 handheld section that VGC calls a near-replica of this version (https://videogameschronicle.com/review/tetris-forever), useful for players without Switch Online."],
+   "requires": null
+  },
+  {
+   "game_id": 8197,
+   "best": {"name": "Tetris (NES, Switch Online)", "platforms": ["NES", "Switch"]},
+   "why": "Nintendo's 1989 NES Tetris is the version the Classic Tetris World Championship is played on. Its fast drop speeds from level 19 and its lack of hold or wall kicks made it a competitive game decades later; in December 2023 a 13-year-old became the first person to reach its level 157 killscreen (https://www.videogameschronicle.com/news/tetris-nes-and-tetris-dx-gbc-are-now-on-switch-online/). It is single-player only, which is why Tengen's rival version, with two-player modes, is often called the better game. Tengen's version was pulled from shelves in 1989 and has not been re-released, while Nintendo's is on Switch Online since December 2024.",
+   "pros": ["A-type and B-type modes with a steep speed curve that rewards practice.", "Huge competitive scene, with techniques like hypertapping and rolling to learn."],
+   "cons": ["Single-player only.", "Delayed auto-shift is slow and there is no hold, so it feels clumsy next to modern rules."],
+   "versions": [
+    {"name": "Tetris (NES, Switch Online)", "platforms": ["NES", "Switch"], "best": true,
+     "pros": ["The first official re-release, added on 12 December 2024 (https://www.videogameschronicle.com/news/tetris-nes-and-tetris-dx-gbc-are-now-on-switch-online/).", "Suspend points and rewind make practising high levels easy."],
+     "cons": ["Tournament players use original hardware and CRTs, so emulation latency matters at the top level."],
+     "verdict": "The way to try the competitive classic today.", "avoid": null},
+    {"name": "Tetris (NES cartridge)", "platforms": ["NES"], "best": false,
+     "pros": ["The hardware competitive play is based on."],
+     "cons": ["Needs an NES and ideally a CRT for low latency."],
+     "verdict": "For players serious about competitive NES Tetris.", "avoid": null},
+    {"name": "Tetris (Tengen, NES, 1989)", "platforms": ["NES"], "best": false,
+     "pros": ["Two-player versus and a co-operative mode where two players clear lines together, plus coloured, textured pieces (https://www.nintendolife.com/news/2020/12/feature_how_nintendo_killed_the_best_version_of_tetris)."],
+     "cons": ["Withdrawn in June 1989 after about 50,000 copies sold, so the cartridges are collector's items (https://www.nintendolife.com/news/2020/12/feature_how_nintendo_killed_the_best_version_of_tetris).", "Not in Tetris Forever or any other current release."],
+     "verdict": "The better package for two players, but only on original cartridges.", "avoid": null}
+   ],
+   "skip": null,
+   "fun_facts": ["Tengen's programmer Ed Logg built the more feature-rich NES version, which was pulled from shelves after a federal judge ruled for Nintendo in June 1989; hundreds of thousands of copies were returned (https://www.nintendolife.com/news/2020/12/feature_how_nintendo_killed_the_best_version_of_tetris)."],
+   "requires": null
+  },
+  {
+   "game_id": 20712,
+   "best": {"name": "Tetris Plus (PS1)", "platforms": ["PS1"]},
+   "why": "Jaleco's 1995 arcade game, ported to PlayStation, Saturn and Game Boy. Its draw is a puzzle mode in which an explorer must be guided to the bottom of each stage by clearing lines under him while a spiked ceiling descends. Classic marathon mode sits alongside it. A pleasant curiosity rather than an essential game.",
+   "pros": ["The puzzle mode is a real twist on Tetris: lines are cleared to make a path, not for score."],
+   "cons": ["The classic mode adds nothing over better versions.", "Out of print everywhere."],
+   "versions": [
+    {"name": "Tetris Plus (PS1)", "platforms": ["PS1"], "best": true, "pros": [], "cons": [], "verdict": "Any home version gives the puzzle mode; this guide did not compare them.", "avoid": null}
+   ],
+   "skip": "A curiosity: the puzzle mode is fun for an evening, but nothing here is missing from the better games.",
+   "requires": null
+  },
+  {
+   "game_id": 3612,
+   "best": {"name": "Tetrisphere (N64)", "platforms": ["N64"]},
+   "why": "H2O's 1997 N64 game, which began as Phear for the Atari Jaguar (https://www.destructoid.com/tetrisphere-for-n64-feels-like-a-sheet-of-atomic-bubblewrap/). It is barely Tetris: pieces are dropped onto a rotating sphere to break matching shapes and dig down to its core, with chain reactions and bombs. Modes include Rescue, Hide & Seek, Puzzle and a versus mode against the CPU that is the best of them. It was never ported or re-released, and it is cheap on the original cartridge.",
+   "pros": ["A genuinely different puzzle game with satisfying chain reactions.", "A techno soundtrack that is often praised."],
+   "cons": ["Single-player modes run out of long-term appeal faster than Tetris does (https://www.destructoid.com/tetrisphere-for-n64-feels-like-a-sheet-of-atomic-bubblewrap/).", "The rules take a while to understand."],
+   "versions": [
+    {"name": "Tetrisphere (N64)", "platforms": ["N64"], "best": true, "pros": [], "cons": [], "verdict": "The only version; not on Switch Online.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 25022,
+   "best": {"name": "Arcade Archives Tetris: The Grand Master (Switch, PS4)", "platforms": ["Switch", "PS4"]},
+   "why": "Arika's 1998 arcade game for experts. Players earn grades from 9 up to Grand Master on the way to level 999, and gravity reaches 20G, where pieces appear on the floor instantly; Grand Master also needs time requirements to be met (https://en.wikipedia.org/wiki/Tetris:_The_Grand_Master). It uses Sega arcade rotation and lock delay rather than modern rules. Hamster's Arcade Archives port, released in December 2022 for Switch and PS4, was its first official home release (https://www.nintendolife.com/news/2022/11/surprise-hamster-is-bringing-the-hardest-tetris-series-to-switch-eshop-next-week).",
+   "pros": ["The speed and grading turn Tetris into an action game where survival depends on reading the next piece.", "Short runs (one credit to level 999) suit repeated attempts."],
+   "cons": ["Brutal for newcomers: the step to 20G is steep.", "TGM2 Plus and TGM3 add modes and refine the formula, so the first game is mostly for completists."],
+   "versions": [
+    {"name": "Arcade Archives Tetris: The Grand Master (Switch, PS4)", "platforms": ["Switch", "PS4"], "best": true,
+     "pros": ["Official, cheap and on modern hardware (https://www.nintendolife.com/news/2022/11/surprise-hamster-is-bringing-the-hardest-tetris-series-to-switch-eshop-next-week)."],
+     "cons": ["Single game, no new modes."],
+     "verdict": "The way to play it.", "avoid": null},
+    {"name": "Tetris: The Grand Master (Arcade)", "platforms": ["Arcade"], "best": false,
+     "pros": ["The original board."],
+     "cons": ["Japan-only arcade release (https://en.wikipedia.org/wiki/Tetris:_The_Grand_Master)."],
+     "verdict": "Only for arcade collectors.", "avoid": null}
+   ],
+   "skip": "Start with TGM2 Plus unless the history matters; it contains the same core challenge with more modes.",
+   "requires": null
+  },
+  {
+   "game_id": 49875,
+   "best": {"name": "Tetris DX (Game Boy Color, Switch Online)", "platforms": ["Game Boy", "Switch"]},
+   "why": "The 1998 Game Boy Color update of Game Boy Tetris. Same rules and music, now in colour, with player profiles, saved high scores and a versus mode against the CPU (https://www.videogameschronicle.com/news/tetris-nes-and-tetris-dx-gbc-are-now-on-switch-online/). It is the better of the two for solo play. See the Game Boy Tetris entry for the full comparison.",
+   "pros": ["Saved high scores and profiles give solo play a goal.", "The CPU versus mode means battles without a second player."],
+   "cons": ["Still the strict 1989 rules: no hold, one-piece preview."],
+   "versions": [
+    {"name": "Tetris DX (Game Boy Color, Switch Online)", "platforms": ["Game Boy", "Switch"], "best": true,
+     "pros": ["Added to Switch Online's Game Boy library on 12 December 2024, its first official re-release (https://www.videogameschronicle.com/news/tetris-nes-and-tetris-dx-gbc-are-now-on-switch-online/)."],
+     "cons": ["Needs a Switch Online membership."],
+     "verdict": "The best way to play classic handheld Tetris alone.", "avoid": null},
+    {"name": "Tetris DX (Game Boy Color cartridge)", "platforms": ["Game Boy"], "best": false,
+     "pros": ["Saves on the cartridge battery."],
+     "cons": ["Old save batteries can fail."],
+     "verdict": "Fine on original hardware.", "avoid": null},
+    {"name": "Tetris (Game Boy, 1989)", "platforms": ["Game Boy", "Switch"], "best": false,
+     "pros": ["The two-player mode works online on Switch Online (https://nintendo.com/whatsnew/get-a-taste-of-old-school-portable-power-with-game-boy-nintendo-switch-online)."],
+     "cons": ["Monochrome, no saved scores, no CPU opponent."],
+     "verdict": "Pick the original for online two-player, DX for solo.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 3346,
+   "best": {"name": "Tetris 64 (N64, Japan)", "platforms": ["N64"]},
+   "why": "A 1998 Japan-only N64 game by Amtex, published by Seta. It is known for the Bio Sensor, an ear clip that read heart rate and changed the speed; Tetris 64 was the only game to use it (https://djcube.co.uk/tetris-64/). Beyond that it offers a regular mode and Giga Tetris with oversized pieces. N64 Magazine gave it 42%.",
+   "pros": ["The Bio Sensor mode is a one-off oddity."],
+   "cons": ["Giga Tetris leaves little room for planning (https://djcube.co.uk/tetris-64/).", "Japan-only, never re-released."],
+   "versions": [
+    {"name": "Tetris 64 (N64, Japan)", "platforms": ["N64"], "best": true, "pros": [], "cons": [], "verdict": "The only version; the Bio Sensor was sold separately.", "avoid": null}
+   ],
+   "skip": "A curiosity for collectors of the Bio Sensor; there are much better Tetris games on the N64 alone.",
+   "requires": "Japanese N64 or region adapter; Bio Sensor accessory for its signature mode."
+  },
+  {
+   "game_id": 51179,
+   "best": {"name": "The Next Tetris (PS1)", "platforms": ["PS1"]},
+   "why": "Hasbro Interactive's 1999 game, on PlayStation and PC, whose twist is cascade gravity: when a line clears, loose blocks fall into gaps and can trigger chain clears, and multicoloured pieces split apart. A Dreamcast release added online play. It is a competent variant that later games such as Tetris Worlds absorbed (its cascade mode returns there (https://www.gamespot.com/reviews/tetris-worlds-review/1900-2875655/)).",
+   "pros": ["Cascades reward setting up chains rather than just Tetrises."],
+   "cons": ["Out of print, and its online features are long gone."],
+   "versions": [
+    {"name": "The Next Tetris (PS1)", "platforms": ["PS1"], "best": true, "pros": ["The common console release; plays the same offline as the others."], "cons": ["No online play."], "verdict": "The easiest version to find.", "avoid": null},
+    {"name": "The Next Tetris: On-line Edition (Dreamcast)", "platforms": ["Dreamcast"], "best": false, "pros": ["Added online play when it was released."], "cons": ["The online service no longer runs, so it offers little over the PS1 version."], "verdict": "Only for Dreamcast collectors.", "avoid": null}
+   ],
+   "skip": "Tetris Worlds and later games include a cascade mode, so this one is optional.",
+   "requires": null
+  },
+  {
+   "game_id": 3339,
+   "best": {"name": "The New Tetris (N64)", "platforms": ["N64"]},
+   "why": "H2O's 1999 N64 game. Building a 4x4 square out of complete pieces makes a silver block (mixed pieces) or a gold block (one piece type), and clearing lines through them counts bonus lines; total lines build a series of world wonders, the last one needing half a million lines (https://n-europe.com/features/all-n64-games-238-the-new-tetris). It has a hold piece, three-piece preview and four-player split screen. Many N64 owners consider it the best four-player Tetris of its time; others find it overcomplicated.",
+   "pros": ["The square-building layer adds planning without changing the basic rules.", "Four-player multiplayer on one N64."],
+   "cons": ["The soundtrack divides opinion, and the only alternative is a slowed-down Tetris theme (https://n-europe.com/features/all-n64-games-238-the-new-tetris).", "Never re-released."],
+   "versions": [
+    {"name": "The New Tetris (N64)", "platforms": ["N64"], "best": true, "pros": [], "cons": [], "verdict": "The only version.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 4200,
+   "best": {"name": "Tetris Worlds (Xbox)", "platforms": ["Xbox"]},
+   "why": "Blue Planet Software and THQ's 2001 to 2002 game for PC, GBA, PS2, GameCube and Xbox. It offers six rule sets (classic, square, cascade, sticky, hot-line and fusion) for up to four players, and brought in easy spin, hold and the ghost piece. GameSpot's Xbox review found little new and forgettable music. The Xbox version is the one to pick because easy spin can be turned off there, while on PS2, PC and GBA it is mandatory and unbalances play (https://www.gamespot.com/reviews/tetris-worlds-review/1900-2875655/).",
+   "pros": ["Six variants in one disc, each playable against up to three others."],
+   "cons": ["Glossy presentation with little substance; most modes do not hold attention."],
+   "versions": [
+    {"name": "Tetris Worlds (Xbox)", "platforms": ["Xbox"], "best": true,
+     "pros": ["Easy spin, hold and ghost piece are all options, so classic play is possible (https://www.gamespot.com/reviews/tetris-worlds-review/1900-2875655/)."],
+     "cons": ["Same thin modes as the others."],
+     "verdict": "The best version of a weak game.", "avoid": null},
+    {"name": "Tetris Worlds (PS2, PC, GBA)", "platforms": ["PS2", "Steam", "GBA"], "best": false,
+     "pros": ["Same six variants."],
+     "cons": ["Easy spin is mandatory, which GameSpot says unbalances the game (https://www.gamespot.com/reviews/tetris-worlds-review/1900-2875655/)."],
+     "verdict": "Avoid for competitive play.", "avoid": "Forced infinite spin lets pieces be stalled indefinitely."},
+    {"name": "Tetris Worlds (GameCube)", "platforms": ["GameCube"], "best": false,
+     "pros": ["Four-player local play."],
+     "cons": ["Its spin settings were not confirmed for this guide."],
+     "verdict": "Acceptable if it is the only one at hand.", "avoid": null}
+   ],
+   "skip": "Every mode here is done better elsewhere; only of interest as the first game of modern Tetris rules.",
+   "requires": null
+  },
+  {
+   "game_id": 18599,
+   "best": {"name": "Tetris DS (DS)", "platforms": ["DS"]},
+   "why": "Nintendo's 2006 DS Tetris, themed on its NES classics: Mario runs through Super Mario Bros. stages as lines are cleared, and multiplayer uses Mario-style items such as shells and a Mario Kart lightning bolt (https://www.gamesradar.com/au/tetris-ds-review/). Beyond Standard there are five more modes (Push, Touch, Puzzle, Mission and Catch), local multiplayer from one cartridge, and four-player online battles. Online play ended with Nintendo Wi-Fi Connection on 20 May 2014 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/6026/); offline and local play still work. It has never been re-released.",
+   "pros": ["The widest mode list of any Nintendo Tetris, each with its own Nintendo theme.", "Download Play multiplayer from a single cartridge (https://www.gamesradar.com/au/tetris-ds-review/)."],
+   "cons": ["Online play is gone.", "Some modes are slight next to Standard."],
+   "versions": [
+    {"name": "Tetris DS (DS)", "platforms": ["DS"], "best": true, "pros": [], "cons": [], "verdict": "The only version; still very good offline.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 6866,
+   "best": {"name": "Puyo Puyo Tetris (Switch, PS4, Steam)", "platforms": ["Switch", "PS4", "Steam"]},
+   "why": "SEGA's 2014 crossover: one player can play Tetris while the other plays Puyo Puyo, or both switch between them in Swap and Fusion modes, with an adventure mode that teaches both. It is an excellent versus game, but Puyo Puyo Tetris 2 keeps every mode and adds Skill Battle and a new adventure, so Nintendo Life calls the original essentially redundant for new players (https://www.nintendolife.com/reviews/nintendo-switch/puyo_puyo_tetris_2).",
+   "pros": ["Tetris against Puyo Puyo is balanced surprisingly well.", "A long adventure mode that works as a tutorial for both games."],
+   "cons": ["Superseded by the sequel, which has the same modes and more."],
+   "versions": [
+    {"name": "Puyo Puyo Tetris (Switch, PS4, Steam)", "platforms": ["Switch", "PS4", "Steam"], "best": true, "pros": ["The English-language releases (2017 on consoles, later on PC)."], "cons": ["Smaller online community than the sequel."], "verdict": "Only if the sequel is not an option.", "avoid": null},
+    {"name": "Puyo Puyo Tetris (Japanese releases, 3DS, Wii U, PS3, Vita)", "platforms": ["3DS", "Wii U", "PS3", "PS Vita"], "best": false, "pros": ["Portable on 3DS and Vita."], "cons": ["Japanese only."], "verdict": "For Japanese readers with those systems only.", "avoid": null}
+   ],
+   "skip": "Play Puyo Puyo Tetris 2 instead; it has everything this game has.",
+   "requires": null
+  },
+  {
+   "game_id": 8194,
+   "best": {"name": "Tetris Ultimate (3DS)", "platforms": ["3DS"]},
+   "why": "Ubisoft's 2014 Tetris for 3DS, PS4, Xbox One, Vita and PC: Marathon, Sprint, Ultra, Battle and Endless modes with up to four players. Push Square gave the PS4 version 4/10 for framerate drops online, crackling audio and plain presentation (https://www.pushsquare.com/reviews/ps4/tetris_ultimate). All digital versions were delisted in early 2019; only physical 3DS and Vita copies remain (https://delistedgames.com/tetris-ultimate).",
+   "pros": ["Standard modern rules, quick online matchmaking at the time."],
+   "cons": ["Poor performance and presentation (https://www.pushsquare.com/reviews/ps4/tetris_ultimate).", "Delisted digitally."],
+   "versions": [
+    {"name": "Tetris Ultimate (3DS)", "platforms": ["3DS"], "best": true, "pros": ["Still findable as a physical cartridge (https://delistedgames.com/tetris-ultimate)."], "cons": ["Small screen, nothing over Tetris DS for most players."], "verdict": "The easiest version to find today.", "avoid": null},
+    {"name": "Tetris Ultimate (PS4, Xbox One, Steam)", "platforms": ["PS4", "Xbox One", "Steam"], "best": false, "pros": ["Online four-player play."], "cons": ["Delisted in 2019; Push Square found online framerate drops and audio crackle on PS4 (https://www.pushsquare.com/reviews/ps4/tetris_ultimate)."], "verdict": "No reason to seek it out.", "avoid": null},
+    {"name": "Tetris Ultimate (PS Vita)", "platforms": ["PS Vita"], "best": false, "pros": ["Physical copies remain (https://delistedgames.com/tetris-ultimate)."], "cons": ["Released last, June 2015, with the same thin modes."], "verdict": "Only for Vita collectors.", "avoid": null}
+   ],
+   "skip": "Tetris Effect: Connected and Tetris 99 do everything here far better.",
+   "requires": null
+  },
+  {
+   "game_id": 103221,
+   "best": {"name": "Tetris Effect: Connected (PS5 with PS VR2)", "platforms": ["PS5"]},
+   "why": "Enhance and Tetsuya Mizuguchi's 2018 game sets Tetris to music and visuals that react to every move. Journey mode runs through themed stages, and the Zone mechanic stops time to stack extra lines. The 2020 Connected edition added co-operative play against bosses and a competitive mode with stricter classic-style rules; owners of the PS4, Epic and Quest versions got it free in August 2021 (https://en.wikipedia.org/wiki/Tetris_Effect). It plays well flat on any platform, but VR is where it is most striking, and the PS5 version is the only current console release that offers both.",
+   "pros": ["Journey mode is the friendliest introduction to modern Tetris.", "Dozens of Effect modes (score, time, relaxed), plus Connected's co-op and versus."],
+   "cons": ["The visuals can obscure the board in a few stages.", "Less suited to strict competitive play than Tetris 99 or Puyo Puyo Tetris 2."],
+   "versions": [
+    {"name": "Tetris Effect: Connected (PS5 with PS VR2)", "platforms": ["PS5"], "best": true,
+     "pros": ["Released February 2023 with PS VR2 support (https://en.wikipedia.org/wiki/Tetris_Effect).", "Headset and Sense controller haptics, and an optional eye-tracking feature that enters the next zone with a blink (https://gamingtrend.com/tetris-effect-connected-psvr2-review-lets-drop-some-blocks/)."],
+     "cons": ["VR needs a PS VR2 headset."],
+     "verdict": "The most complete version: flat or in VR on one console.", "avoid": null},
+    {"name": "Tetris Effect: Connected (Switch)", "platforms": ["Switch"], "best": false,
+     "pros": ["Portable, and Nintendo Life gave it 10/10 (https://nintendolife.com/reviews/switch-eshop/tetris-effect-connected).", "Extra Rumble option uses HD Rumble for piece movement and drops."],
+     "cons": ["Slightly lower resolution than other consoles and occasional frame drops from 60fps (https://nintendolife.com/reviews/switch-eshop/tetris-effect-connected).", "No VR."],
+     "verdict": "The best way to play it handheld.", "avoid": null},
+    {"name": "Tetris Effect: Connected (Xbox One, Xbox Series, PC)", "platforms": ["Xbox One", "Xbox Series", "Steam"], "best": false,
+     "pros": ["The first Connected release, November 2020 on Xbox; Steam followed in August 2021 (https://en.wikipedia.org/wiki/Tetris_Effect)."],
+     "cons": ["No VR on Xbox."],
+     "verdict": "Good flat-screen versions.", "avoid": null},
+    {"name": "Tetris Effect (PS4 with PS VR, Meta Quest)", "platforms": ["PS4", "Other"], "best": false,
+     "pros": ["The 2018 original with PS VR support; the Quest version (2020) is standalone VR. Both got Connected free (https://en.wikipedia.org/wiki/Tetris_Effect)."],
+     "cons": ["PS VR's tracking and resolution are well behind PS VR2."],
+     "verdict": "Fine for PS4 or Quest players; PS5 is better if both are available.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 115282,
+   "best": {"name": "Tetris 99 (Switch)", "platforms": ["Switch"]},
+   "why": "Arika's 2019 battle royale for Switch: 99 players play at once, sending garbage to targets picked with the right stick. The game is free, but its online mode needs a Switch Online membership; the Big Block DLC (US$9.99) adds CPU Battle and Marathon modes that work offline (https://gamesradar.com/tetris-99-dlc). It uses modern rules (hold, ghost piece) and rewards fast play more than any other Tetris.",
+   "pros": ["Huge online matches with targeting tactics that a one-on-one game cannot offer.", "Regular themed events with unlockable skins."],
+   "cons": ["Almost nothing to do offline without the DLC.", "Matches against 98 strangers can feel random in the early rounds."],
+   "versions": [
+    {"name": "Tetris 99 (Switch)", "platforms": ["Switch"], "best": true, "pros": [], "cons": [], "verdict": "The only version; buy Big Block DLC only for offline play.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": "Nintendo Switch Online membership for the main online mode."
+  },
+  {
+   "game_id": 137132,
+   "best": {"name": "Puyo Puyo Tetris 2 (PS5, Xbox Series, Switch, Steam)", "platforms": ["PS5", "Xbox Series", "Switch", "Steam"]},
+   "why": "SEGA's 2020 sequel keeps every mode of Puyo Puyo Tetris and adds Skill Battle, a team mode with HP, character skills and stat cards, a new adventure with Skill Battle woven in, and ranked online leagues split by game (https://www.nintendolife.com/reviews/nintendo-switch/puyo_puyo_tetris_2). It is the best competitive Tetris package on consoles. On Switch 2 there is Puyo Puyo Tetris 2S (June 2025), with a 2v2 Doubles mode and higher resolution, but no upgrade from the Switch game and no crossplay with it; Nintendo Life scored it 6/10 (https://www.nintendolife.com/reviews/nintendo-switch-2/puyo-puyo-tetris-2s).",
+   "pros": ["Every mode of the first game plus Skill Battle.", "Ranked leagues for Tetris, Puyo Puyo, both and Skill Battle."],
+   "cons": ["Skill Battle adds complexity that raises the barrier to entry (https://www.nintendolife.com/reviews/nintendo-switch/puyo_puyo_tetris_2).", "The adventure still requires competence at both games."],
+   "versions": [
+    {"name": "Puyo Puyo Tetris 2 (PS5, Xbox Series, Switch, Steam)", "platforms": ["PS5", "Xbox Series", "Switch", "Steam"], "best": true,
+     "pros": ["The version most players play online, launched December 2020 (https://www.nintendolife.com/reviews/nintendo-switch/puyo_puyo_tetris_2)."],
+     "cons": ["Lacks 2S's Doubles mode."],
+     "verdict": "The one to buy on most systems.", "avoid": null},
+    {"name": "Puyo Puyo Tetris 2S (Switch 2)", "platforms": ["Switch 2"], "best": false,
+     "pros": ["Higher resolution, smooth performance, a 2v2 Puyo Tetris Doubles mode, GameShare and GameChat (https://www.nintendolife.com/reviews/nintendo-switch-2/puyo-puyo-tetris-2s)."],
+     "cons": ["Full price with no upgrade path, no crossplay with the original, and few online players shortly after launch (https://www.nintendolife.com/reviews/nintendo-switch-2/puyo-puyo-tetris-2s)."],
+     "verdict": "Only for Switch 2 players who do not have the original and want local Doubles.", "avoid": null},
+    {"name": "Puyo Puyo Tetris 2 (PS4, Xbox One)", "platforms": ["PS4", "Xbox One"], "best": false,
+     "pros": ["Same content as the current-generation versions."],
+     "cons": ["Older hardware; nothing gained over PS5 or Xbox Series."],
+     "verdict": "Fine on those systems.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 314934,
+   "best": {"name": "Tetris Forever (PS5, Xbox Series, Switch, Steam)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"]},
+   "why": "Digital Eclipse's 2024 interactive documentary for Tetris's 40th anniversary: timelines with interviews and archive material wrapped around playable games. At launch it had the Electronika 60 original, Spectrum HoloByte's Apple II version, Bullet-Proof Software's Famicom, Super Famicom and Game Boy games (Hatris, Tetris 2 + Bombliss, Super Tetris 2 and 3, Tetris Battle Gaiden, Super Bombliss) and the new Tetris Time Warp (https://www.gematsu.com/2024/10/tetris-forever-games-list-announced). Free updates added Welltris in December 2024 and Super Tetris plus AcademySoft's Tetris v. 3.12 in February 2025, for 21 playable games (https://digitaleclipse.com/media/tetris-forever-gets-new-games-major-upgrades). Nintendo's Game Boy and NES versions are missing because of rights (https://videogameschronicle.com/review/tetris-forever), and nothing from the 2000s onward is included.",
+   "pros": ["The best history of the series in any medium, with high-quality manual scans (https://videogameschronicle.com/review/tetris-forever).", "Brings Japan-only Bullet-Proof Software games like Battle Gaiden to the West officially for the first time."],
+   "cons": ["No Game Boy or NES Tetris, no Grand Master, nothing modern.", "Controls are not standardised across games, and some control guides are wrong (https://nintendolife.com/reviews/switch-eshop/tetris-forever)."],
+   "versions": [
+    {"name": "Tetris Forever (PS5, Xbox Series, Switch, Steam)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"], "best": true,
+     "pros": ["Same content on every platform, also on GOG, with physical editions from Limited Run Games (https://digitaleclipse.com/media/tetris-forever-gets-new-games-major-upgrades)."],
+     "cons": ["On Switch, rewind was disabled in some games that had audio glitches (https://www.gematsu.com/2024/12/tetris-forever-update-now-available-adds-welltris)."],
+     "verdict": "Any platform works; the Switch version has had the most technical caveats.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 334968,
+   "best": {"name": "Tetris: The Grand Master 4 - Absolute Eye (Steam)", "platforms": ["Steam"]},
+   "why": "Arika's first new Grand Master game in two decades, released on Steam on 4 April 2025 (https://www.gematsu.com/2025/03/tetris-the-grand-master-4-absolute-eye-launches-april-4) and on Switch on 4 June 2026. Modes include Normal, Marathon, Master, Asuka (very fast drops), Konoha (large pieces) and Shiranui (https://www.nintendolife.com/news/2026/05/a-new-tetris-game-is-heading-to-switch-next-week). Nintendo World Report found it tailored to players looking for the highest challenge, with only a handful of modes and no online play to speak of (https://www.nintendoworldreport.com/review/76020/tetris-the-grand-master-4-absolute-eye-switch-review).",
+   "pros": ["The modern home for Grand Master-style play, with replays to study runs.", "Konoha mode is a gentler entry point than the series has had before."],
+   "cons": ["Few modes, and little for players who are not chasing grades (https://www.nintendoworldreport.com/review/76020/tetris-the-grand-master-4-absolute-eye-switch-review)."],
+   "versions": [
+    {"name": "Tetris: The Grand Master 4 - Absolute Eye (Steam)", "platforms": ["Steam"], "best": true,
+     "pros": ["The original tuning of Master and Shiranui, up to six USB keyboard connections, and no replay storage cap (https://www.nintendolife.com/news/2026/05/a-new-tetris-game-is-heading-to-switch-next-week)."],
+     "cons": ["Tied to a PC, and arcade sticks or keyboards need setting up."],
+     "verdict": "The reference version for serious players.", "avoid": null},
+    {"name": "Tetris: The Grand Master 4 - Absolute Eye (Switch)", "platforms": ["Switch"], "best": false,
+     "pros": ["Portable, US$24.99 (https://www.nintendolife.com/news/2026/05/a-new-tetris-game-is-heading-to-switch-next-week)."],
+     "cons": ["Master and Shiranui difficulty adjusted (some grade titles changed), CPU Level 0 removed in Shiranui, replays capped at about 16MB, one keyboard connection type (https://www.nintendolife.com/news/2026/05/a-new-tetris-game-is-heading-to-switch-next-week)."],
+     "verdict": "Good for handheld practice; scores are not directly comparable with Steam.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 25023,
+   "best": {"name": "Arcade Archives Tetris: The Absolute The Grand Master 2 Plus (Switch, PS4)", "platforms": ["Switch", "PS4"]},
+   "why": "The 2000 arcade sequel adds Master mode (faster progression, stricter grading and a credit roll where locked pieces turn invisible), a Normal mode, item-based Versus and two-player co-op. The Plus update adds TGM+ with rising garbage and T.A. Death, which starts at 20G (https://en.wikipedia.org/wiki/Tetris:_The_Grand_Master). Hamster released the Plus version on Switch and PS4 on 1 June 2023 (https://www.nintendolife.com/news/2023/05/tetris-the-absolute-grandmaster-2-plus-slots-into-hamsters-arcade-archives-next-month). It is the best starting point for the Grand Master series.",
+   "pros": ["Normal mode eases newcomers in before Master.", "T.A. Death is one of the purest speed tests in Tetris."],
+   "cons": ["The invisible credit roll for the Grand Master grade is extremely hard.", "Arcade rotation rules feel different from modern Tetris."],
+   "versions": [
+    {"name": "Arcade Archives Tetris: The Absolute The Grand Master 2 Plus (Switch, PS4)", "platforms": ["Switch", "PS4"], "best": true,
+     "pros": ["Contains the Plus modes (TGM+, T.A. Death) on top of TGM2 (https://www.nintendolife.com/news/2023/05/tetris-the-absolute-grandmaster-2-plus-slots-into-hamsters-arcade-archives-next-month)."],
+     "cons": ["Japanese menus are minimal, but rules take study."],
+     "verdict": "The version to play.", "avoid": null},
+    {"name": "Tetris: The Absolute The Grand Master 2 (Arcade)", "platforms": ["Arcade"], "best": false,
+     "pros": ["The original release."],
+     "cons": ["Lacks the Plus modes; arcade-only (https://en.wikipedia.org/wiki/Tetris:_The_Grand_Master)."],
+     "verdict": "Superseded by the Plus version.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 25024,
+   "best": {"name": "Tetris: The Grand Master 3 - Terror-Instinct (Arcade)", "platforms": ["Arcade"]},
+   "why": "The 2005 arcade game (Taito Type X hardware) that many experts consider the peak of the series. Its modes are Easy, Sakura (a puzzle mode clearing jewel blocks), Master with a stricter grading system, and Shirase, a harsher T.A. Death with garbage and levels past 999; it also offers World rules close to modern Tetris alongside Classic rules (https://en.wikipedia.org/wiki/Tetris:_The_Grand_Master). As of this writing it has had no official home port: Hamster released TGM and TGM2 Plus, but this guide found no Arcade Archives TGM3.",
+   "pros": ["The deepest mode set of the arcade games.", "World rules make it the most approachable arcade TGM for modern players."],
+   "cons": ["Arcade-only.", "Hidden grading rules that are hard to learn without outside documentation."],
+   "versions": [
+    {"name": "Tetris: The Grand Master 3 - Terror-Instinct (Arcade)", "platforms": ["Arcade"], "best": true, "pros": [], "cons": [], "verdict": "The only official release; TGM4 on Steam or Switch is the closest home alternative.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 38371,
+   "best": {"name": "Tetris Battle Gaiden (in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"]},
+   "why": "Bullet-Proof Software's 1993 Super Famicom versus game: each character has special abilities triggered during head-to-head Tetris, a model for later character-based puzzle battlers (https://tcrf.net/Tetris_Battle_Gaiden). It stayed in Japan until Tetris Forever gave it its first official international release on 12 November 2024 (https://tcrf.net/Tetris_Battle_Gaiden).",
+   "pros": ["Character abilities make versus matches swingy and fun with a friend."],
+   "cons": ["Balance is loose; some abilities dominate.", "Thin against the CPU."],
+   "versions": [
+    {"name": "Tetris Battle Gaiden (in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"], "best": true,
+     "pros": ["Officially available outside Japan for the first time (https://tcrf.net/Tetris_Battle_Gaiden)."],
+     "cons": ["Only sold inside the full collection."],
+     "verdict": "The way to play it.", "avoid": null},
+    {"name": "Tetris Battle Gaiden (Super Famicom)", "platforms": ["SNES"], "best": false,
+     "pros": ["The original cartridge."],
+     "cons": ["Japanese only; an unofficial fan translation appeared in 2020 (https://tcrf.net/Tetris_Battle_Gaiden)."],
+     "verdict": "For Super Famicom collectors.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 3398,
+   "best": {"name": "Magical Tetris Challenge (N64)", "platforms": ["N64"]},
+   "why": "Capcom's 1998 Disney Tetris with Mickey, Minnie, Donald and Goofy. In its Magical Tetris mode, line clears send pieces to the opponent that grow into oversized shapes larger than four blocks if left alone, and are passed back and forth (https://n-europe.com/features/all-n64-games-150-magical-tetris-challenge). It also has standard and Upside Tetris and a story mode. There is no official way to buy it today.",
+   "pros": ["Magical Tetris's growing pieces make for chaotic, funny two-player matches."],
+   "cons": ["The oversized pieces are as frustrating as they are fun; N64 Magazine gave it 51% (https://n-europe.com/features/all-n64-games-150-magical-tetris-challenge)."],
+   "versions": [
+    {"name": "Magical Tetris Challenge (N64)", "platforms": ["N64"], "best": true, "pros": [], "cons": [], "verdict": "The home console version and the one to pick; a Game Boy Color version also exists.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 5217,
+   "best": {"name": "Tetris Party Deluxe (Wii)", "platforms": ["Wii"]},
+   "why": "Hudson's 2008 WiiWare game: around ten distinct modes, including Shadow, Field Climber, Stage Racer, co-op Tetris on one grid and Balance Board controls, with online battles for up to six (https://www.nintendolife.com/reviews/2008/10/tetris_party). Nintendo Life gave it 8/10 for group play. Tetris Party Deluxe (2010, Wii and DS) is the retail version and adds a faster Master mode and Bombliss (https://www.gamespot.com/reviews/tetris-party-deluxe-review/1900-6268277/). Online play for both ended with Nintendo Wi-Fi Connection in May 2014 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/6026/).",
+   "pros": ["Strong local multiplayer variety, especially co-op and Duel Spaces.", "Shadow mode (fill a silhouette) is a smart single-player puzzle."],
+   "cons": ["Thin against the CPU.", "Online play is gone."],
+   "versions": [
+    {"name": "Tetris Party Deluxe (Wii)", "platforms": ["Wii"], "best": true,
+     "pros": ["All WiiWare modes plus Master mode and Bombliss on a disc (https://www.gamespot.com/reviews/tetris-party-deluxe-review/1900-6268277/)."],
+     "cons": ["Out of print; online play ended in 2014."],
+     "verdict": "The complete version, and the only one still easy to find.", "avoid": null},
+    {"name": "Tetris Party (WiiWare)", "platforms": ["Wii"], "best": false,
+     "pros": ["The original download, praised by Nintendo Life (https://www.nintendolife.com/reviews/2008/10/tetris_party)."],
+     "cons": ["Fewer modes than Deluxe, and WiiWare is no longer sold."],
+     "verdict": "Only for those who downloaded it before the shop closed.", "avoid": null},
+    {"name": "Tetris Party Deluxe (DS)", "platforms": ["DS"], "best": false,
+     "pros": ["Portable."],
+     "cons": ["No Balance Board modes, and Tetris DS is the stronger DS Tetris."],
+     "verdict": "Pick Tetris DS on that system.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": "Wii Balance Board for its Balance Board modes (optional)."
+  },
+  {
+   "game_id": 333775,
+   "best": {"name": "Tetris Time Warp (in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"]},
+   "why": "Digital Eclipse's new game inside Tetris Forever, for up to four players. It plays like modern Tetris, with hold and infinite spin, but a glowing piece warps the player into another era (the Electronika 60, a near-replica of the 1989 Game Boy version, or Bombliss) for a short task, with a score bonus for success and no penalty for failure (https://videogameschronicle.com/review/tetris-forever). The February 2025 update extended single-player to level 30, added a Shield in multiplayer, a 40-line challenge and a 1989 mode with an 18-row matrix and modern rules optional (https://digitaleclipse.com/media/tetris-forever-gets-new-games-major-upgrades).",
+   "pros": ["A clever tour of the series in one game.", "The 1989 mode is a stand-in for Game Boy Tetris, which the collection otherwise lacks."],
+   "cons": ["Only sold as part of Tetris Forever."],
+   "versions": [
+    {"name": "Tetris Time Warp (in Tetris Forever)", "platforms": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch", "Steam"], "best": true, "pros": [], "cons": [], "verdict": "The only version.", "avoid": null}
+   ],
+   "skip": null,
+   "requires": null
+  }
+ ],
+ "orders": [
+  {
+   "kind": "release",
+   "label": "Release order",
+   "why": "Every game in this guide by first release. There is no story to follow, so this is mainly a history.",
+   "games": [
+    {"game_id": 130749, "note": "1984 original, 1985 in the data"},
+    {"game_id": 203099, "note": null},
+    {"game_id": 86490, "note": null},
+    {"game_id": 8197, "note": null},
+    {"game_id": 38371, "note": null},
+    {"game_id": 20712, "note": null},
+    {"game_id": 3612, "note": null},
+    {"game_id": 25022, "note": null},
+    {"game_id": 49875, "note": null},
+    {"game_id": 3346, "note": null},
+    {"game_id": 3398, "note": null},
+    {"game_id": 51179, "note": null},
+    {"game_id": 3339, "note": null},
+    {"game_id": 25023, "note": null},
+    {"game_id": 4200, "note": null},
+    {"game_id": 25024, "note": null},
+    {"game_id": 18599, "note": null},
+    {"game_id": 5217, "note": null},
+    {"game_id": 6866, "note": null},
+    {"game_id": 8194, "note": null},
+    {"game_id": 103221, "note": null},
+    {"game_id": 115282, "note": null},
+    {"game_id": 137132, "note": null},
+    {"game_id": 314934, "note": null},
+    {"game_id": 333775, "note": "inside Tetris Forever"},
+    {"game_id": 334968, "note": null}
+   ]
+  },
+  {
+   "kind": "newcomer",
+   "label": "Best first, then history, then mastery",
+   "why": "Starts with the modern games that teach the rules, then the classics worth knowing, then the variants, then the Grand Master games for players who want the hardest Tetris.",
+   "preferred": true,
+   "preferred_why": "Tetris has no story and the early versions play by stricter, older rules, so release order would start with the least friendly games. Learning on modern rules first makes the classics and the Grand Master games easier to appreciate.",
+   "games": [
+    {"game_id": 103221, "note": "learn modern rules in Journey mode"},
+    {"game_id": 115282, "note": "online play"},
+    {"game_id": 137132, "note": "competitive versus"},
+    {"game_id": 86490, "note": "the classic; DX for solo"},
+    {"game_id": 8197, "note": "the competitive classic"},
+    {"game_id": 314934, "note": "the history, with Battle Gaiden and Time Warp inside"},
+    {"game_id": 18599, "note": null},
+    {"game_id": 3339, "note": null},
+    {"game_id": 3612, "note": "a different puzzle game"},
+    {"game_id": 25023, "note": "start the Grand Master series here"},
+    {"game_id": 25024, "note": "arcade only"},
+    {"game_id": 334968, "note": null}
+   ]
+  }
+ ],
+ "tips": [
+  "Modern games (Tetris Effect, Tetris 99, Puyo Puyo Tetris 2, Time Warp) use hold, ghost piece and lock delay; the 1989 Game Boy and NES versions and the Grand Master games use older rules, so expect a learning curve when switching between them."
+ ],
+ "fun_facts": [
+  "Tetris 64 is the only game that used the N64 Bio Sensor, an ear clip that read the player's heart rate (https://djcube.co.uk/tetris-64/).",
+  "Tetrisphere started life as Phear, an Atari Jaguar project, before Nintendo picked it up (https://www.destructoid.com/tetrisphere-for-n64-feels-like-a-sheet-of-atomic-bubblewrap/)."
+ ],
+ "uncertain": [
+  "Whether TGM3 Terror-Instinct has had any official home release (no Arcade Archives version was found; Wikipedia mentions a separate Japan-only Xbox 360 Grand Master game).",
+  "Whether the original Game Boy Tetris was ever on 3DS Virtual Console, and when.",
+  "Whether Tengen's NES Tetris has appeared in any official modern compilation (none was found).",
+  "Differences between the arcade, PS1, Saturn and Game Boy versions of Tetris Plus were not checked.",
+  "The Next Tetris details (Hasbro, cascade rules, Dreamcast On-line Edition) come from general knowledge, not a fetched source.",
+  "Whether Tetris Forever's Switch rewind issue was later fixed, and whether a Switch 2 Edition exists.",
+  "Whether the Steam version of Tetris Effect: Connected supports VR, and whether PS4 owners get a free PS5 upgrade.",
+  "Tetris Worlds' easy-spin setting on GameCube, and whether an Xbox Live edition was released.",
+  "Whether Tetris Forever's Battle Gaiden is translated into English.",
+  "Whether Puyo Puyo Tetris (2014) is still sold digitally on Switch, PS4 and Steam.",
+  "Whether Tetris 99 still receives Maximus Cup events in late 2026.",
+  "Tetris Classic (1992) platforms and content."
+ ]
+}
+]
