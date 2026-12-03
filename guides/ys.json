@@ -1,0 +1,1789 @@
+[
+ {
+  "id": 67,
+  "franchise": "Ys",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "format": 2,
+  "summary": "Nihon Falcom's action RPG series about Adol Christin, a red-haired adventurer whose journals are said to record more than a hundred adventures. Each game is a self-contained trip to a new land with fast real-time combat, big bosses and a heavy rock and violin soundtrack. The early games (Ys I to V, 1987 to 1995) used 'bump' combat and were ported and remade many times, often by other companies, so several of them exist in very different versions. Falcom has since remade the important ones itself: Ys I and II as Eternal and Chronicles, Ys III as The Oath in Felghana, Ys IV as Memories of Celceta. The modern line runs from Ys VI (2003) through Origin, Seven, VIII, IX and X, with VIII as the series' best-selling and most recommended entry. Story links are loose: Origin is a prequel, I and II are one story, and the rest are separate journeys in a shared world.",
+  "evolution": [
+   {
+    "period": "1987-1995",
+    "title": "Bump combat and many ports",
+    "text": "Ys I and II began on Japanese home computers and became famous in the West through Hudson's TurboGrafx-CD Ys Book I & II, with CD music and voiced cutscenes (https://www.nintendolife.com/games/tg16/ys_book_i_and_ii/review). Ys III switched to side-scrolling, and Ys IV was outsourced into two different games, Mask of the Sun and The Dawn of Ys (https://www.avclub.com/every-ys-game-ranked). Ys V (1995) moved to a sword button and stayed in Japan."
+   },
+   {
+    "period": "1998-2006",
+    "title": "Falcom's PC era",
+    "text": "After an eight-year gap Falcom returned on Windows: Ys Eternal remade Ys I, Ys VI (2003) moved to 3D environments with jumping and elemental swords, and the same engine produced the Ys III remake Oath in Felghana (2005) and the prequel Origin (2006). Taito made Japan-only PS2 remakes of Ys III, IV and V in the same years (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english; https://www.timeextension.com/news/2026/01/taitos-ps2-remake-of-ys-v-is-now-fully-playable-from-start-to-finish-in-english-thanks-to-a-new-fan-translation)."
+   },
+   {
+    "period": "2009-2016",
+    "title": "Party combat",
+    "text": "Ys Seven (PSP, 2009) introduced a three-character party with weakness-based swapping, Memories of Celceta (Vita, 2012) remade Ys IV on that engine, and Ys VIII (Vita, 2016) expanded it to a full island. XSEED brought most of Falcom's back catalogue to Steam in these years (https://techraptor.net/gaming/reviews/ys-seven-pc-review-party-up; https://en.wikipedia.org/wiki/Ys_VI:_The_Ark_of_Napishtim)."
+   },
+   {
+    "period": "2019-2026",
+    "title": "Big modern releases and Memoire remasters",
+    "text": "Ys IX (2019) and Ys X: Nordics (2023) continued the modern line, and Ys X returned as the expanded Proud Nordics in February 2026 in the West (https://www.rpgsite.net/news/18993-ys-x-proud-nordics-english-release-date-ps5-switch-2-pc-steam). The Memoire remasters brought Oath in Felghana to consoles in 2025 and Memories of Celceta to Switch in April 2026 (https://www.nintendolife.com/news/2024/10/ys-memoire-the-oath-in-felghana-finally-comes-west-january-2025; https://nintendolife.com/reviews/nintendo-switch/ys-memoire-revelations-in-celceta). A Switch 2 version of Ys VIII is due on 25 February 2027 (https://gematsu.com/2026/10/ys-viii-lacrimosa-of-dana-coming-to-switch-2-on-february-25-2027)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 27304,
+   "why": "Ys VIII: Lacrimosa of Dana has the series' best story, an island built for exploration and a forgiving difficulty curve, and is sold on every current platform with the fixed 2018 translation. For a shorter, harder start, Ys: The Oath in Felghana."
+  },
+  "games": [
+   {
+    "game_id": 2411,
+    "best": {
+     "name": "Ys I & II Chronicles+ (Steam, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Adol Christin, a red-haired young swordsman, washes up in Esteria and hunts down the six Books of Ys to learn what happened to the lost land of Ys. It is a short action RPG (about 5 hours) where you attack by walking into enemies slightly off-centre, the 'bump' system the series kept until Ys V. Ys I and II are one story told in two halves and almost every release since 1989 pairs them. The version to play is Chronicles+ on PC: it is the Chronicles remake (2009 PSP) of Falcom's Eternal remakes, with three soundtrack options, and it is the only English version that is easy to buy today.",
+    "pros": [
+     "The bump system makes combat fast and readable: you win by approaching from the side, not by pressing buttons.",
+     "Yuzo Koshiro and Mieko Ishikawa's soundtrack, which every later Ys game arranges or quotes.",
+     "Short and tight: two towns, a few dungeons, then Darm Tower."
+    ],
+    "cons": [
+     "Several bosses are walls that need level grinding to get past (https://www.rpgfan.com/review/ys-i-ii-chronicles-plus/).",
+     "Story and characters are thin; the payoff comes in Ys II."
+    ],
+    "versions": [
+     {
+      "name": "Ys I & II Chronicles+ (Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Chronicles remake of both games in one package, still sold on Steam and GOG (https://store.steampowered.com/app/223810/Ys_I__II_Chronicles; https://www.gog.com/en/game/ys_i_ii_chronicles).",
+       "Over the PSP version it adds keyboard controls, adjustable resolution, a wider view and Steam achievements (https://www.rpgfan.com/review/ys-i-ii-chronicles-plus/).",
+       "Lets you switch between three soundtracks and two sets of character portraits, so the older arrangements are still there."
+      ],
+      "cons": [
+       "Barely changed from the PSP release, so it adds little for anyone who played that (https://www.rpgfan.com/review/ys-i-ii-chronicles-plus/).",
+       "Low resolution 2D sprites from the 2009 PSP game, scaled up."
+      ],
+      "verdict": "The default pick for both games: the most complete modern version, cheap and easy to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Ys I & II Chronicles (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as Chronicles+, playable portably on PSP or PS Vita hardware.",
+       "XSEED's English release from 2011 uses the same script as the PC version."
+      ],
+      "cons": [
+       "Lower resolution than the PC version and no keyboard or widescreen options.",
+       "The PSP and Vita digital stores are hard or impossible to buy from today, so this mostly means an old disc."
+      ],
+      "verdict": "Only if you want to play on original Sony handheld hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Book I & II (TurboGrafx-CD)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": false,
+      "pros": [
+       "The 1989 Hudson version that introduced the series to the West, with CD audio, voiced cutscenes and anime scenes; Nintendo Life gave its Wii Virtual Console release 9/10 (https://www.nintendolife.com/games/tg16/ys_book_i_and_ii/review).",
+       "A.V. Club calls it the standout of the older versions (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "cons": [
+       "Bump combat on a 4:3 screen with no map; tougher and grindier than the remakes.",
+       "The Wii Virtual Console release is no longer sold, so getting it means original hardware or a retro reissue."
+      ],
+      "verdict": "For history and for the CD soundtrack. Play it after Chronicles, or instead of it if you care most about the classic presentation.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Eternal / Ys I & II Complete (Japanese PC)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Falcom's late-1990s Windows remakes, the base that Chronicles builds on.",
+       "Their soundtrack is one of the options inside Chronicles."
+      ],
+      "cons": [
+       "Japanese only and long out of print.",
+       "Chronicles contains everything they offer, so there is no reason to seek them out."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     },
+     {
+      "name": "Legacy of Ys: Books I & II (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "An English DS release from Atlus in 2009, playable on a DS or 3DS (https://www.gamespot.com/articles/legacy-of-ys-preserved-on-ds/1100-6199872)."
+      ],
+      "cons": [
+       "A 3D remake on weak hardware, and not the version fans or reviewers point to.",
+       "Chronicles came out soon after and is the better remake on every count."
+      ],
+      "verdict": "Skip it unless the DS is the only system available.",
+      "avoid": "Superseded by Chronicles, which is a better remake and easier to find."
+     },
+     {
+      "name": "Ys: The Vanished Omens (Master System)",
+      "platforms": [
+       "Master System"
+      ],
+      "best": false,
+      "pros": [
+       "A 1988 Sega version of Ys I with an official English release."
+      ],
+      "cons": [
+       "Ys I only, with simpler graphics and sound than the TurboGrafx-CD version."
+      ],
+      "verdict": "Curiosity only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Some bosses need grinding to beat, but the level cap arrives quickly, so if a boss is still impossible at the cap you are probably missing an item or ring (https://www.rpgfan.com/review/ys-i-ii-chronicles-plus/).",
+     "Play Ys II straight after; it continues immediately from the end of Ys I."
+    ],
+    "fun_facts": [
+     "Ys I was released in 1987 on the PC-8801; the series name comes from the legend of the sunken city of Ys in Breton folklore."
+    ]
+   },
+   {
+    "game_id": 15449,
+    "best": {
+     "name": "Ys I & II Chronicles+ (Steam, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Ys II picks up the moment Ys I ends: Adol is carried up to the floating island of Ys and has to unseal its goddesses. It adds magic (a fire spell you aim and shoot, plus a spell to turn into a monster and talk to the creatures) and is longer and better paced than the first half. Every recommended version bundles it with Ys I, and Chronicles+ on PC is the one to pick for the same reasons.",
+    "pros": [
+     "Fire magic gives Adol a ranged option and makes the bosses more varied than Ys I's.",
+     "The transformation spell lets you talk to monsters, which adds humour and hints.",
+     "A proper ending to the two-part story."
+    ],
+    "cons": [
+     "Mana for magic runs out fast early on, so fights can still be grindy.",
+     "Some mazes in the late game repeat their rooms and are easy to get lost in."
+    ],
+    "versions": [
+     {
+      "name": "Ys I & II Chronicles+ (Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Chronicles remake of both games in one package, still sold on Steam and GOG (https://store.steampowered.com/app/223810/Ys_I__II_Chronicles; https://www.gog.com/en/game/ys_i_ii_chronicles).",
+       "Over the PSP version it adds keyboard controls, adjustable resolution, a wider view and Steam achievements (https://www.rpgfan.com/review/ys-i-ii-chronicles-plus/).",
+       "Lets you switch between three soundtracks and two sets of character portraits, so the older arrangements are still there."
+      ],
+      "cons": [
+       "Barely changed from the PSP release, so it adds little for anyone who played that (https://www.rpgfan.com/review/ys-i-ii-chronicles-plus/).",
+       "Low resolution 2D sprites from the 2009 PSP game, scaled up."
+      ],
+      "verdict": "The default pick for both games: the most complete modern version, cheap and easy to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Ys I & II Chronicles (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as Chronicles+, playable portably on PSP or PS Vita hardware.",
+       "XSEED's English release from 2011 uses the same script as the PC version."
+      ],
+      "cons": [
+       "Lower resolution than the PC version and no keyboard or widescreen options.",
+       "The PSP and Vita digital stores are hard or impossible to buy from today, so this mostly means an old disc."
+      ],
+      "verdict": "Only if you want to play on original Sony handheld hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Book I & II (TurboGrafx-CD)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": false,
+      "pros": [
+       "The 1989 Hudson version that introduced the series to the West, with CD audio, voiced cutscenes and anime scenes; Nintendo Life gave its Wii Virtual Console release 9/10 (https://www.nintendolife.com/games/tg16/ys_book_i_and_ii/review).",
+       "A.V. Club calls it the standout of the older versions (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "cons": [
+       "Bump combat on a 4:3 screen with no map; tougher and grindier than the remakes.",
+       "The Wii Virtual Console release is no longer sold, so getting it means original hardware or a retro reissue."
+      ],
+      "verdict": "For history and for the CD soundtrack. Play it after Chronicles, or instead of it if you care most about the classic presentation.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Eternal / Ys I & II Complete (Japanese PC)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Falcom's late-1990s Windows remakes, the base that Chronicles builds on.",
+       "Their soundtrack is one of the options inside Chronicles."
+      ],
+      "cons": [
+       "Japanese only and long out of print.",
+       "Chronicles contains everything they offer, so there is no reason to seek them out."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     },
+     {
+      "name": "Legacy of Ys: Books I & II (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "An English DS release from Atlus in 2009, playable on a DS or 3DS (https://www.gamespot.com/articles/legacy-of-ys-preserved-on-ds/1100-6199872)."
+      ],
+      "cons": [
+       "A 3D remake on weak hardware, and not the version fans or reviewers point to.",
+       "Chronicles came out soon after and is the better remake on every count."
+      ],
+      "verdict": "Skip it unless the DS is the only system available.",
+      "avoid": "Superseded by Chronicles, which is a better remake and easier to find."
+     },
+     {
+      "name": "Ys II Special (Korean PC)",
+      "platforms": [
+       "DOS"
+      ],
+      "best": false,
+      "pros": [
+       "A Korean 1994 PC game that mixes Ys II with new material; its own entry in some databases."
+      ],
+      "cons": [
+       "Korean only, not made by Falcom, and not part of the canon."
+      ],
+      "verdict": "Curiosity only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Use the monster transformation spell to talk to enemies; several give hints you need to progress.",
+     "Bosses in Ys II mostly need magic rather than the sword."
+    ]
+   },
+   {
+    "game_id": 15450,
+    "best": {
+     "name": "Ys: The Oath in Felghana (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Adol and his friend Dogi travel to Dogi's home town of Redmont in Felghana, where an old kingdom's ruler is trying to revive a demon. The 1989 original switched the series to side-scrolling and is the most disliked of the early games. Falcom remade it in 2005 as Ys: The Oath in Felghana, a top-down 3D action game built on the Ys VI engine, and that remake is the version to play: A.V. Club ranks it the best game in the series (https://www.avclub.com/every-ys-game-ranked). The Steam release edges out the 2025 Memoire console release for most people.",
+    "pros": [
+     "Oath's boss fights are the series' toughest and best, with clear patterns and no filler.",
+     "Short (about 10 to 12 hours) with dungeons that each introduce a new idea.",
+     "One of the series' strongest soundtracks, with several arrangements to choose from in Memoire."
+    ],
+    "cons": [
+     "Difficulty spikes on bosses can stop you dead; lower the difficulty rather than grind.",
+     "The story is simple and Adol is a silent lead outside Memoire."
+    ],
+    "versions": [
+     {
+      "name": "Ys: The Oath in Felghana (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Falcom's 2005 PC remake, released on Steam by XSEED in 2012 (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english).",
+       "RPG Site says the Steam version is cheaper and better looking than the 2025 Memoire console release, and the one to pick on PC or Steam Deck (https://www.rpgsite.net/review/16724-ys-memoire-the-oath-in-felghana-review)."
+      ],
+      "cons": [
+       "No voice for Adol, no Japanese voice track and no turbo mode, all of which Memoire adds.",
+       "Keyboard-first by default; set up a controller."
+      ],
+      "verdict": "The best version for anyone with a PC or Steam Deck.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Memoire: The Oath in Felghana (Switch, PS4, PS5)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "A 2025 Western release from XSEED of Falcom's remaster of the PSP version, with three soundtrack versions, new and classic portraits, a voiced Adol, difficulty options and a turbo mode (https://www.nintendolife.com/news/2024/10/ys-memoire-the-oath-in-felghana-finally-comes-west-january-2025).",
+       "Adds a Japanese voice option, skippable cutscenes and a no-fall mode, and targets 60fps (https://www.rpgsite.net/review/16724-ys-memoire-the-oath-in-felghana-review).",
+       "On Switch 2 the Switch version runs at 1080p in handheld mode without a patch, which RPG Site calls a fantastic portable version (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "cons": [
+       "The Switch 1 version struggles to hold its frame rate in effect-heavy areas, and the 1.5x turbo speed makes the camera scroll badly (https://www.rpgsite.net/review/16724-ys-memoire-the-oath-in-felghana-review).",
+       "More expensive than the Steam version, which still looks better."
+      ],
+      "verdict": "Pick it on console, best of all on Switch 2 in handheld mode.",
+      "avoid": null
+     },
+     {
+      "name": "Ys: The Oath in Felghana (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The 2010 US release that first brought the remake to English (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english).",
+       "Portable on PSP or Vita hardware."
+      ],
+      "cons": [
+       "Lower resolution and a lower frame rate than the PC and Memoire versions.",
+       "Memoire is a remaster of this version and replaces it."
+      ],
+      "verdict": "Only if you play on original Sony handhelds.",
+      "avoid": null
+     },
+     {
+      "name": "Ys III: Wanderers from Ys (TurboGrafx-CD, SNES, Genesis)",
+      "platforms": [
+       "TurboGrafx-16",
+       "SNES",
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "The 1989 original, a side-scrolling action game, short and with a strong soundtrack; A.V. Club rates the TurboGrafx-CD version the best of these ports (https://www.avclub.com/every-ys-game-ranked).",
+       "These are the only official English versions of the side-scrolling original (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english)."
+      ],
+      "cons": [
+       "The SNES port has rough collision detection and the TurboGrafx-CD script is sloppy in places (https://www.avclub.com/every-ys-game-ranked).",
+       "Oath in Felghana tells the same story with far better combat and level design."
+      ],
+      "verdict": "History only. Play Oath in Felghana instead.",
+      "avoid": null
+     },
+     {
+      "name": "Ys III (PS2, Taito)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Japan-only 2005 remake that keeps the side-scrolling, adds new graphics and voice acting, and follows the X68000 version closely; an English fan patch appeared in August 2026 (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english)."
+      ],
+      "cons": [
+       "Japanese only officially; uses flip-screen scrolling where other versions scroll smoothly, according to readers of that article.",
+       "Far less ambitious than Oath in Felghana."
+      ],
+      "verdict": "For completists curious about a faithful update of the original.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Bosses are about patterns, not stats: if you die repeatedly, watch for the opening rather than grinding levels.",
+     "Turn turbo mode off in Memoire; 1.5x speed makes the camera scroll badly."
+    ]
+   },
+   {
+    "game_id": 15455,
+    "best": {
+     "name": "Ys: The Oath in Felghana (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2005 remake of Ys III, and the version of that story to play. The full comparison is in the Ys III entry; in short, Steam is the best version, Memoire (2025) is the pick on console and is very good on Switch 2, and the PSP release is superseded. It is the most praised game in the series (https://www.avclub.com/every-ys-game-ranked) and a good first Ys for anyone who likes hard boss fights.",
+    "pros": [
+     "Tight, fast combat with jump, dash and three elemental bracelets.",
+     "Bosses that reward learning their patterns."
+    ],
+    "cons": [
+     "Some difficulty spikes, especially mid-game."
+    ],
+    "versions": [
+     {
+      "name": "Ys: The Oath in Felghana (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Falcom's 2005 PC remake, released on Steam by XSEED in 2012 (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english).",
+       "RPG Site says the Steam version is cheaper and better looking than the 2025 Memoire console release, and the one to pick on PC or Steam Deck (https://www.rpgsite.net/review/16724-ys-memoire-the-oath-in-felghana-review)."
+      ],
+      "cons": [
+       "No voice for Adol, no Japanese voice track and no turbo mode, all of which Memoire adds.",
+       "Keyboard-first by default; set up a controller."
+      ],
+      "verdict": "The best version for anyone with a PC or Steam Deck.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Memoire: The Oath in Felghana (Switch, PS4, PS5)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "A 2025 Western release from XSEED of Falcom's remaster of the PSP version, with three soundtrack versions, new and classic portraits, a voiced Adol, difficulty options and a turbo mode (https://www.nintendolife.com/news/2024/10/ys-memoire-the-oath-in-felghana-finally-comes-west-january-2025).",
+       "Adds a Japanese voice option, skippable cutscenes and a no-fall mode, and targets 60fps (https://www.rpgsite.net/review/16724-ys-memoire-the-oath-in-felghana-review).",
+       "On Switch 2 the Switch version runs at 1080p in handheld mode without a patch, which RPG Site calls a fantastic portable version (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "cons": [
+       "The Switch 1 version struggles to hold its frame rate in effect-heavy areas, and the 1.5x turbo speed makes the camera scroll badly (https://www.rpgsite.net/review/16724-ys-memoire-the-oath-in-felghana-review).",
+       "More expensive than the Steam version, which still looks better."
+      ],
+      "verdict": "Pick it on console, best of all on Switch 2 in handheld mode.",
+      "avoid": null
+     },
+     {
+      "name": "Ys: The Oath in Felghana (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The 2010 US release that first brought the remake to English (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english).",
+       "Portable on PSP or Vita hardware."
+      ],
+      "cons": [
+       "Lower resolution and a lower frame rate than the PC and Memoire versions.",
+       "Memoire is a remaster of this version and replaces it."
+      ],
+      "verdict": "Only if you play on original Sony handhelds.",
+      "avoid": null
+     },
+     {
+      "name": "Ys III: Wanderers from Ys (TurboGrafx-CD, SNES, Genesis)",
+      "platforms": [
+       "TurboGrafx-16",
+       "SNES",
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "The 1989 original, a side-scrolling action game, short and with a strong soundtrack; A.V. Club rates the TurboGrafx-CD version the best of these ports (https://www.avclub.com/every-ys-game-ranked).",
+       "These are the only official English versions of the side-scrolling original (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english)."
+      ],
+      "cons": [
+       "The SNES port has rough collision detection and the TurboGrafx-CD script is sloppy in places (https://www.avclub.com/every-ys-game-ranked).",
+       "Oath in Felghana tells the same story with far better combat and level design."
+      ],
+      "verdict": "History only. Play Oath in Felghana instead.",
+      "avoid": null
+     },
+     {
+      "name": "Ys III (PS2, Taito)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Japan-only 2005 remake that keeps the side-scrolling, adds new graphics and voice acting, and follows the X68000 version closely; an English fan patch appeared in August 2026 (https://www.timeextension.com/news/2026/08/over-two-decades-after-its-release-the-ps2-version-of-ys-iii-wanderers-from-ys-is-now-available-in-english)."
+      ],
+      "cons": [
+       "Japanese only officially; uses flip-screen scrolling where other versions scroll smoothly, according to readers of that article.",
+       "Far less ambitious than Oath in Felghana."
+      ],
+      "verdict": "For completists curious about a faithful update of the original.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 15451,
+    "best": {
+     "name": "Ys: Memories of Celceta (Steam, PS4)",
+     "platforms": [
+      "Steam",
+      "PS4"
+     ]
+    },
+    "why": "Ys IV sends Adol to the great forest of Celceta, between Ys II and Ys III in his story. Falcom outsourced it in 1993 to two companies, which made two different games: Mask of the Sun for the Super Famicom (Tonkin House) and The Dawn of Ys for the PC Engine (Hudson). Neither came out in English. Falcom's own remake, Ys: Memories of Celceta (2012), combines them with amnesia as the framing (Adol has lost his memory and recovers it as he maps the forest) and is the version to play. Mask of the Sun itself is the weakest way into this story.",
+    "pros": [
+     "Memories of Celceta's map-filling exploration suits the forest setting.",
+     "Celceta finally gives Adol and Duren a proper buddy dynamic."
+    ],
+    "cons": [
+     "Mask of the Sun's original is grindy and stiff by any standard (https://www.avclub.com/every-ys-game-ranked).",
+     "The story's villains are forgettable even in the remake."
+    ],
+    "versions": [
+     {
+      "name": "Ys: Memories of Celceta (Steam, PS4)",
+      "platforms": [
+       "Steam",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Falcom's own 2012 remake of Ys IV on the Ys Seven engine, mixing the two 1993 versions and recognised as the canon telling (https://www.avclub.com/every-ys-game-ranked).",
+       "Party-based real-time combat, a forest map you fill in as you explore, and a well-regarded soundtrack.",
+       "The PC and PS4 releases run at higher resolution than the Vita original."
+      ],
+      "cons": [
+       "Still looks like a handheld game from 2012.",
+       "No turbo mode or the newer quality-of-life options."
+      ],
+      "verdict": "The version to play on PC or PlayStation.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Memoire: Revelations in Celceta (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Released in the West on 28 April 2026 by XSEED with a newly recorded audio score and touched-up graphics, at 60fps (https://nintendolife.com/reviews/nintendo-switch/ys-memoire-revelations-in-celceta).",
+       "On Switch 2 it holds 60fps without issues and loads faster (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "cons": [
+       "No auto-save and no turbo mode, unlike the Felghana Memoire; Nintendo Life gave it 7/10 (https://nintendolife.com/reviews/nintendo-switch/ys-memoire-revelations-in-celceta).",
+       "Soft image: 3D elements run below 720p on Switch 1 and the frame rate is not locked (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "verdict": "The pick on Switch, best on Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Ys: Memories of Celceta (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The 2012 original, portable.",
+       "Same content as the PC and PS4 versions."
+      ],
+      "cons": [
+       "Lowest resolution of all versions.",
+       "Vita hardware and store access are increasingly hard to come by."
+      ],
+      "verdict": "Only if you play on a Vita.",
+      "avoid": null
+     },
+     {
+      "name": "Ys IV: Mask of the Sun (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1993 Tonkin House version, the one Falcom originally treated as canon (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "cons": [
+       "A.V. Club calls it the weakest numbered game: grindy, poor collision, dated visuals; English only through a fan translation (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "verdict": "History only.",
+      "avoid": "Superseded by Memories of Celceta and by Dawn of Ys, both better games."
+     },
+     {
+      "name": "Ys IV: Mask of the Sun - A New Theory (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Taito's 2005 3D remake of the Super Famicom version, with new graphics."
+      ],
+      "cons": [
+       "Japan only, and A.V. Club skipped Taito's PS2 remakes entirely (https://www.avclub.com/every-ys-game-ranked).",
+       "Memories of Celceta covers the same story far better."
+      ],
+      "verdict": "Completists only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 15457,
+    "best": {
+     "name": "Ys: Memories of Celceta (Steam, PS4)",
+     "platforms": [
+      "Steam",
+      "PS4"
+     ]
+    },
+    "why": "Falcom's 2012 remake of Ys IV, built on the Ys Seven engine and now the canon version of Adol's trip to Celceta. Full comparison in the Ys IV: Mask of the Sun entry: the PC or PS4 version for most people, Ys Memoire: Revelations in Celceta (Switch, 2026) for Switch players and especially on Switch 2.",
+    "pros": [
+     "Three-character party combat with a dodge, flash guard and character swapping.",
+     "A large forest to map, with rewards for exploring it fully."
+    ],
+    "cons": [
+     "Dated visuals from its Vita origins.",
+     "The 2026 Switch version still lacks auto-save (https://nintendolife.com/reviews/nintendo-switch/ys-memoire-revelations-in-celceta)."
+    ],
+    "versions": [
+     {
+      "name": "Ys: Memories of Celceta (Steam, PS4)",
+      "platforms": [
+       "Steam",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Falcom's own 2012 remake of Ys IV on the Ys Seven engine, mixing the two 1993 versions and recognised as the canon telling (https://www.avclub.com/every-ys-game-ranked).",
+       "Party-based real-time combat, a forest map you fill in as you explore, and a well-regarded soundtrack.",
+       "The PC and PS4 releases run at higher resolution than the Vita original."
+      ],
+      "cons": [
+       "Still looks like a handheld game from 2012.",
+       "No turbo mode or the newer quality-of-life options."
+      ],
+      "verdict": "The version to play on PC or PlayStation.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Memoire: Revelations in Celceta (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Released in the West on 28 April 2026 by XSEED with a newly recorded audio score and touched-up graphics, at 60fps (https://nintendolife.com/reviews/nintendo-switch/ys-memoire-revelations-in-celceta).",
+       "On Switch 2 it holds 60fps without issues and loads faster (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "cons": [
+       "No auto-save and no turbo mode, unlike the Felghana Memoire; Nintendo Life gave it 7/10 (https://nintendolife.com/reviews/nintendo-switch/ys-memoire-revelations-in-celceta).",
+       "Soft image: 3D elements run below 720p on Switch 1 and the frame rate is not locked (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "verdict": "The pick on Switch, best on Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Ys: Memories of Celceta (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The 2012 original, portable.",
+       "Same content as the PC and PS4 versions."
+      ],
+      "cons": [
+       "Lowest resolution of all versions.",
+       "Vita hardware and store access are increasingly hard to come by."
+      ],
+      "verdict": "Only if you play on a Vita.",
+      "avoid": null
+     },
+     {
+      "name": "Ys IV: Mask of the Sun (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1993 Tonkin House version, the one Falcom originally treated as canon (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "cons": [
+       "A.V. Club calls it the weakest numbered game: grindy, poor collision, dated visuals; English only through a fan translation (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "verdict": "History only.",
+      "avoid": "Superseded by Memories of Celceta and by Dawn of Ys, both better games."
+     },
+     {
+      "name": "Ys IV: Mask of the Sun - A New Theory (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Taito's 2005 3D remake of the Super Famicom version, with new graphics."
+      ],
+      "cons": [
+       "Japan only, and A.V. Club skipped Taito's PS2 remakes entirely (https://www.avclub.com/every-ys-game-ranked).",
+       "Memories of Celceta covers the same story far better."
+      ],
+      "verdict": "Completists only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 15452,
+    "best": {
+     "name": "Ys IV: The Dawn of Ys (PC Engine Super CD-ROM)",
+     "platforms": [
+      "TurboGrafx-16"
+     ]
+    },
+    "why": "The PC Engine take on Ys IV, made by Hudson (with Alfa System) to follow its Ys I & II and Ys III CD releases. It keeps the bump combat of the first two games, adds diagonal movement, and is often called the best of the old-style Ys games, even though Falcom never treated it as canon. Only ever released in Japan.",
+    "pros": [
+     "The most polished version of bump combat.",
+     "Direct follow-up in tone and look to the TurboGrafx-CD Ys Book I & II."
+    ],
+    "cons": [
+     "The final third becomes a slog through mazes (https://www.avclub.com/every-ys-game-ranked).",
+     "Requires a Japanese PC Engine CD setup or emulation plus a fan patch."
+    ],
+    "versions": [
+     {
+      "name": "Ys IV: The Dawn of Ys (PC Engine Super CD-ROM)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": true,
+      "pros": [
+       "Hudson's 1993 version: diagonal movement and balanced difficulty, among the best bump-combat Ys games (https://www.avclub.com/every-ys-game-ranked).",
+       "Redbook CD soundtrack and anime cutscenes."
+      ],
+      "cons": [
+       "Japan only; English needs a fan translation (https://www.avclub.com/every-ys-game-ranked).",
+       "Not canon; Memories of Celceta tells a different version of events."
+      ],
+      "verdict": "The only release. Play it with the fan translation after Ys I and II if you like the bump system.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese PC Engine Super CD-ROM (or emulation) and an English fan translation patch."
+   },
+   {
+    "game_id": 15453,
+    "best": {
+     "name": "Ys V: Lost Kefin, Kingdom of Sand (Super Famicom)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "Adol crosses a desert to find the lost alchemist city of Kefin. Ys V drops bump combat for a button to swing the sword, but the result is slow and easy, and it is the one numbered game Falcom has never remade or released in English. The Super Famicom original with a fan translation is the version to play, if you play it at all.",
+    "pros": [
+     "A desert and alchemy setting the series never revisited.",
+     "Short and easy to finish."
+    ],
+    "cons": [
+     "Melee feels weak and magic is undercooked.",
+     "Little of its story matters to later games."
+    ],
+    "versions": [
+     {
+      "name": "Ys V: Lost Kefin, Kingdom of Sand (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Falcom's own 1995 version, in English through Aeon Genesis's 2013 fan translation (https://www.timeextension.com/news/2026/01/taitos-ps2-remake-of-ys-v-is-now-fully-playable-from-start-to-finish-in-english-thanks-to-a-new-fan-translation).",
+       "Its Expert re-release exists for those who find the base game too easy (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "cons": [
+       "Weak melee and an underdeveloped magic system; A.V. Club ranks it near the bottom (https://www.avclub.com/every-ys-game-ranked).",
+       "Japan only officially."
+      ],
+      "verdict": "The canon version, and the one most players mean by Ys V.",
+      "avoid": null
+     },
+     {
+      "name": "Ys V: Lost Kefin, Kingdom of Sand (PS2, Taito)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Taito and Arc System Works' 2006 remake rearranges the story, updates the graphics and changes the combat; a complete English fan translation arrived in early 2026 (https://www.timeextension.com/news/2026/01/taitos-ps2-remake-of-ys-v-is-now-fully-playable-from-start-to-finish-in-english-thanks-to-a-new-fan-translation)."
+      ],
+      "cons": [
+       "Japan only, and the fan patch was still described as a beta heading toward 1.0.",
+       "No critic reviews in English to judge it by."
+      ],
+      "verdict": "Worth a look if the Super Famicom version's combat puts you off.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest numbered game still without an official English release; skipping it loses nothing from the story of the later games.",
+    "requires": "An English fan translation patch for either version."
+   },
+   {
+    "game_id": 168535,
+    "best": {
+     "name": "Ys V: Lost Kefin, Kingdom of Sand (Super Famicom)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "Taito's 2006 PS2 remake of Ys V, Japan only, with reworked story and combat. The Ys V entry compares the two; the Super Famicom original is the canon one, but the PS2 version became playable in English in 2026 (https://www.timeextension.com/news/2026/01/taitos-ps2-remake-of-ys-v-is-now-fully-playable-from-start-to-finish-in-english-thanks-to-a-new-fan-translation).",
+    "pros": [
+     "New graphics and a reworked combat system."
+    ],
+    "cons": [
+     "Japan only; English requires a fan patch."
+    ],
+    "versions": [
+     {
+      "name": "Ys V: Lost Kefin, Kingdom of Sand (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Falcom's own 1995 version, in English through Aeon Genesis's 2013 fan translation (https://www.timeextension.com/news/2026/01/taitos-ps2-remake-of-ys-v-is-now-fully-playable-from-start-to-finish-in-english-thanks-to-a-new-fan-translation).",
+       "Its Expert re-release exists for those who find the base game too easy (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "cons": [
+       "Weak melee and an underdeveloped magic system; A.V. Club ranks it near the bottom (https://www.avclub.com/every-ys-game-ranked).",
+       "Japan only officially."
+      ],
+      "verdict": "The canon version, and the one most players mean by Ys V.",
+      "avoid": null
+     },
+     {
+      "name": "Ys V: Lost Kefin, Kingdom of Sand (PS2, Taito)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Taito and Arc System Works' 2006 remake rearranges the story, updates the graphics and changes the combat; a complete English fan translation arrived in early 2026 (https://www.timeextension.com/news/2026/01/taitos-ps2-remake-of-ys-v-is-now-fully-playable-from-start-to-finish-in-english-thanks-to-a-new-fan-translation)."
+      ],
+      "cons": [
+       "Japan only, and the fan patch was still described as a beta heading toward 1.0.",
+       "No critic reviews in English to judge it by."
+      ],
+      "verdict": "Worth a look if the Super Famicom version's combat puts you off.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a non-canon remake of the series' least-loved numbered game.",
+    "requires": "An English fan translation patch."
+   },
+   {
+    "game_id": 65102,
+    "best": {
+     "name": "Ys: Memories of Celceta (Steam, PS4)",
+     "platforms": [
+      "Steam",
+      "PS4"
+     ]
+    },
+    "why": "Taito's 2005 PS2 remake of Ys IV: Mask of the Sun, released only in Japan. Its comparison is in the Ys IV: Mask of the Sun entry; Memories of Celceta replaced it as the way to play this story.",
+    "pros": [
+     "Updated 3D presentation of the Super Famicom game."
+    ],
+    "cons": [
+     "Japan only, and outclassed by Memories of Celceta."
+    ],
+    "versions": [
+     {
+      "name": "Ys: Memories of Celceta (Steam, PS4)",
+      "platforms": [
+       "Steam",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Falcom's own 2012 remake of Ys IV on the Ys Seven engine, mixing the two 1993 versions and recognised as the canon telling (https://www.avclub.com/every-ys-game-ranked).",
+       "Party-based real-time combat, a forest map you fill in as you explore, and a well-regarded soundtrack.",
+       "The PC and PS4 releases run at higher resolution than the Vita original."
+      ],
+      "cons": [
+       "Still looks like a handheld game from 2012.",
+       "No turbo mode or the newer quality-of-life options."
+      ],
+      "verdict": "The version to play on PC or PlayStation.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Memoire: Revelations in Celceta (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Released in the West on 28 April 2026 by XSEED with a newly recorded audio score and touched-up graphics, at 60fps (https://nintendolife.com/reviews/nintendo-switch/ys-memoire-revelations-in-celceta).",
+       "On Switch 2 it holds 60fps without issues and loads faster (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "cons": [
+       "No auto-save and no turbo mode, unlike the Felghana Memoire; Nintendo Life gave it 7/10 (https://nintendolife.com/reviews/nintendo-switch/ys-memoire-revelations-in-celceta).",
+       "Soft image: 3D elements run below 720p on Switch 1 and the frame rate is not locked (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "verdict": "The pick on Switch, best on Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Ys: Memories of Celceta (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The 2012 original, portable.",
+       "Same content as the PC and PS4 versions."
+      ],
+      "cons": [
+       "Lowest resolution of all versions.",
+       "Vita hardware and store access are increasingly hard to come by."
+      ],
+      "verdict": "Only if you play on a Vita.",
+      "avoid": null
+     },
+     {
+      "name": "Ys IV: Mask of the Sun (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1993 Tonkin House version, the one Falcom originally treated as canon (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "cons": [
+       "A.V. Club calls it the weakest numbered game: grindy, poor collision, dated visuals; English only through a fan translation (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "verdict": "History only.",
+      "avoid": "Superseded by Memories of Celceta and by Dawn of Ys, both better games."
+     },
+     {
+      "name": "Ys IV: Mask of the Sun - A New Theory (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Taito's 2005 3D remake of the Super Famicom version, with new graphics."
+      ],
+      "cons": [
+       "Japan only, and A.V. Club skipped Taito's PS2 remakes entirely (https://www.avclub.com/every-ys-game-ranked).",
+       "Memories of Celceta covers the same story far better."
+      ],
+      "verdict": "Completists only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Memories of Celceta.",
+    "requires": null
+   },
+   {
+    "game_id": 124503,
+    "best": {
+     "name": "Ys I & II Chronicles+ (Steam, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Falcom's 1998 Windows remake of Ys I (Ys II Eternal followed in 2000, and both were combined as Ys I & II Complete). It is the foundation of Chronicles, which keeps its structure and offers its soundtrack as an option. See the Ys I entry for the full comparison: play Chronicles+ on PC.",
+    "pros": [
+     "Redrawn graphics and a re-arranged soundtrack that set the template for the modern remakes."
+    ],
+    "cons": [
+     "Japanese only and out of print; Chronicles replaces it."
+    ],
+    "versions": [
+     {
+      "name": "Ys I & II Chronicles+ (Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Chronicles remake of both games in one package, still sold on Steam and GOG (https://store.steampowered.com/app/223810/Ys_I__II_Chronicles; https://www.gog.com/en/game/ys_i_ii_chronicles).",
+       "Over the PSP version it adds keyboard controls, adjustable resolution, a wider view and Steam achievements (https://www.rpgfan.com/review/ys-i-ii-chronicles-plus/).",
+       "Lets you switch between three soundtracks and two sets of character portraits, so the older arrangements are still there."
+      ],
+      "cons": [
+       "Barely changed from the PSP release, so it adds little for anyone who played that (https://www.rpgfan.com/review/ys-i-ii-chronicles-plus/).",
+       "Low resolution 2D sprites from the 2009 PSP game, scaled up."
+      ],
+      "verdict": "The default pick for both games: the most complete modern version, cheap and easy to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Ys I & II Chronicles (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as Chronicles+, playable portably on PSP or PS Vita hardware.",
+       "XSEED's English release from 2011 uses the same script as the PC version."
+      ],
+      "cons": [
+       "Lower resolution than the PC version and no keyboard or widescreen options.",
+       "The PSP and Vita digital stores are hard or impossible to buy from today, so this mostly means an old disc."
+      ],
+      "verdict": "Only if you want to play on original Sony handheld hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Book I & II (TurboGrafx-CD)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": false,
+      "pros": [
+       "The 1989 Hudson version that introduced the series to the West, with CD audio, voiced cutscenes and anime scenes; Nintendo Life gave its Wii Virtual Console release 9/10 (https://www.nintendolife.com/games/tg16/ys_book_i_and_ii/review).",
+       "A.V. Club calls it the standout of the older versions (https://www.avclub.com/every-ys-game-ranked)."
+      ],
+      "cons": [
+       "Bump combat on a 4:3 screen with no map; tougher and grindier than the remakes.",
+       "The Wii Virtual Console release is no longer sold, so getting it means original hardware or a retro reissue."
+      ],
+      "verdict": "For history and for the CD soundtrack. Play it after Chronicles, or instead of it if you care most about the classic presentation.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Eternal / Ys I & II Complete (Japanese PC)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Falcom's late-1990s Windows remakes, the base that Chronicles builds on.",
+       "Their soundtrack is one of the options inside Chronicles."
+      ],
+      "cons": [
+       "Japanese only and long out of print.",
+       "Chronicles contains everything they offer, so there is no reason to seek them out."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     },
+     {
+      "name": "Legacy of Ys: Books I & II (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "An English DS release from Atlus in 2009, playable on a DS or 3DS (https://www.gamespot.com/articles/legacy-of-ys-preserved-on-ds/1100-6199872)."
+      ],
+      "cons": [
+       "A 3D remake on weak hardware, and not the version fans or reviewers point to.",
+       "Chronicles came out soon after and is the better remake on every count."
+      ],
+      "verdict": "Skip it unless the DS is the only system available.",
+      "avoid": "Superseded by Chronicles, which is a better remake and easier to find."
+     },
+     {
+      "name": "Ys: The Vanished Omens (Master System)",
+      "platforms": [
+       "Master System"
+      ],
+      "best": false,
+      "pros": [
+       "A 1988 Sega version of Ys I with an official English release."
+      ],
+      "cons": [
+       "Ys I only, with simpler graphics and sound than the TurboGrafx-CD version."
+      ],
+      "verdict": "Curiosity only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Chronicles+ contains this remake's content in a better, English version.",
+    "requires": null
+   },
+   {
+    "game_id": 15454,
+    "best": {
+     "name": "Ys VI: The Ark of Napishtim (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Adol is shipwrecked in the Canaan Islands and gets caught up in the history of the Eldeen and the Ark of Napishtim. It was Falcom's first Ys in eight years and moved the series to 3D environments, a jump button and elemental swords, the engine later reused for Origin and Oath in Felghana. It is the weakest of the three games on that engine (https://www.avclub.com/every-ys-game-ranked), but still worth playing. The Steam version is best.",
+    "pros": [
+     "Three swords with different elements and a charge attack give combat some depth.",
+     "Strong bosses and soundtrack.",
+     "Introduces the Eldeen, whose history matters again in later games."
+    ],
+    "cons": [
+     "Level design leans on backtracking.",
+     "Oath in Felghana and Origin do the same things better on the same engine."
+    ],
+    "versions": [
+     {
+      "name": "Ys VI: The Ark of Napishtim (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "XSEED's 2015 release of the original PC game with a new English script, widescreen, achievements, a harder Catastrophe mode and warping between save points once you have the Wing of Alma (https://en.wikipedia.org/wiki/Ys_VI:_The_Ark_of_Napishtim).",
+       "The PC original scored best with critics: 76 on Metacritic against 72 for PS2 and 64 for PSP (https://en.wikipedia.org/wiki/Ys_VI:_The_Ark_of_Napishtim)."
+      ],
+      "cons": [
+       "Sprite characters on low-poly 3D backgrounds look their age."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Ys: The Ark of Napishtim (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Konami's English release added polygonal character models, spoken dialogue (English or Japanese in North America), new rendered movies and an extra challenge area, Alma's Trials (https://en.wikipedia.org/wiki/Ys_VI:_The_Ark_of_Napishtim)."
+      ],
+      "cons": [
+       "Older Konami script, and reviewers were split on its presentation and voice acting (https://en.wikipedia.org/wiki/Ys_VI:_The_Ark_of_Napishtim).",
+       "No warping, so more backtracking."
+      ],
+      "verdict": "Only for the extra content or the voice acting.",
+      "avoid": null
+     },
+     {
+      "name": "Ys: The Ark of Napishtim (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Closer to the PC game, with optional quests and challenge modes in the Western release (https://en.wikipedia.org/wiki/Ys_VI:_The_Ark_of_Napishtim)."
+      ],
+      "cons": [
+       "Load pauses of around 20 seconds in some areas, frame-rate problems and no voice acting (https://en.wikipedia.org/wiki/Ys_VI:_The_Ark_of_Napishtim)."
+      ],
+      "verdict": "Do not pick this one.",
+      "avoid": "Long loading pauses and frame-rate trouble make it the worst version of the game."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "On Steam, warping between save points unlocks with the Wing of Alma; get it before doing the optional backtracking."
+    ]
+   },
+   {
+    "game_id": 10949,
+    "best": {
+     "name": "Ys Origin (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A prequel set 700 years before Ys I, with no Adol: two (then three) characters climb Darm Tower while the island of Ys is still in the sky, searching for the goddesses. It uses the Ys VI engine but with tighter design, one long tower instead of a world map, and great bosses. Each character's run takes around 7 hours and changes the story and abilities (https://www.nintendolife.com/reviews/nintendo-switch/ys_origin). Steam is the default; Switch is the best portable version.",
+    "pros": [
+     "Every floor of the tower plays differently and the bosses are excellent.",
+     "Explains the origins of Ys I and II's world, goddesses and Darm Tower.",
+     "Three playable characters (Yunica, Hugo, and a third unlocked after both) with different moves."
+    ],
+    "cons": [
+     "Visuals are dated.",
+     "Each run reuses the same tower, so the second and third runs feel familiar."
+    ],
+    "versions": [
+     {
+      "name": "Ys Origin (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "XSEED's 2012 English release of the 2006 PC game, cheap and runs on almost any PC.",
+       "Original sharp sprites at any resolution."
+      ],
+      "cons": [
+       "Keyboard-first by default; set up a controller."
+      ],
+      "verdict": "The default pick on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Origin (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "DotEmu's October 2020 port runs at a locked 60fps; Nintendo Life gave it 8/10 (https://www.nintendolife.com/reviews/nintendo-switch/ys_origin).",
+       "Also runs fine on Switch 2; RPG Site calls it its favourite portable version (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "cons": [
+       "Sprites look a little blurry (https://www.nintendolife.com/reviews/nintendo-switch/ys_origin).",
+       "Not native 1080p in handheld on Switch 2."
+      ],
+      "verdict": "The best way to play it portably.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Origin (PS4, PS Vita, Xbox One)",
+      "platforms": [
+       "PS4",
+       "PS Vita",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "DotEmu's console ports with the same content (https://www.nintendolife.com/reviews/nintendo-switch/ys_origin)."
+      ],
+      "cons": [
+       "Nothing over Steam or Switch, and the Vita store is hard to use now."
+      ],
+      "verdict": "Fine if that is your only system.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Start with Yunica (melee): her run is the easiest introduction, Hugo's ranged run comes second.",
+     "Finish both Yunica's and Hugo's stories to unlock the third character, whose route gives the true ending."
+    ]
+   },
+   {
+    "game_id": 10948,
+    "best": {
+     "name": "Ys Seven (Steam, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Adol and Dogi arrive in the kingdom of Altago and are drawn into a prophecy about five great dragons. Seven reinvents the series' combat with a party of three you swap between to hit enemy weaknesses, plus skills and a flash guard, the system Celceta, VIII, IX and X build on. Its story and cast are the weakest of the modern games and there is a lot of backtracking (https://www.avclub.com/every-ys-game-ranked), but the combat holds up. Play it on PC.",
+    "pros": [
+     "The first party-based Ys, with slash, strike and pierce weaknesses that make swapping characters matter.",
+     "Flash guard and skills turn bosses into tests of timing.",
+     "A soundtrack with series highlights such as 'Legend of the Five Great Dragons'."
+    ],
+    "cons": [
+     "A slow first few hours and a lot of backtracking.",
+     "Bland supporting characters."
+    ],
+    "versions": [
+     {
+      "name": "Ys Seven (Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "XSEED's 2017 PC port runs at 60fps near maximum settings, with improved visuals and some updated script lines; TechRaptor calls it the best way to play (https://techraptor.net/gaming/reviews/ys-seven-pc-review-party-up).",
+       "DRM-free on GOG as well as Steam (https://www.gog.com/en/game/ys_seven)."
+      ],
+      "cons": [
+       "Character models still show the PSP origins (https://techraptor.net/gaming/reviews/ys-seven-pc-review-party-up)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Ys Seven (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The 2009 original, released in English by XSEED in 2010.",
+       "Portable on PSP or Vita hardware."
+      ],
+      "cons": [
+       "Lower resolution and a less stable frame rate than the PC version."
+      ],
+      "verdict": "Only on original Sony handhelds.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Learn the flash guard (block just before a hit): it gives a short window of guaranteed critical hits and is central to the later games too."
+    ]
+   },
+   {
+    "game_id": 27304,
+    "best": {
+     "name": "Ys VIII: Lacrimosa of Dana (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Adol is shipwrecked on the cursed island of Seiren and has to build a castaway village while uncovering the story of Dana, a priestess from an ancient civilisation whose chapters you play as well. It is the series' commercial breakthrough and many people's favourite: A.V. Club ranks it second only to Oath in Felghana (https://www.avclub.com/every-ys-game-ranked). NIS America's first English script was poor (including the infamous 'Archeozoic Big Hole'), and the company retranslated and partly re-voiced the game in 2018; every version sold today has the fixed script (https://kotaku.com/ys-viii-is-much-better-now-1822637606). PC is the best version.",
+    "pros": [
+     "An island built for exploration, with new areas opening as you rescue castaways.",
+     "Dana's chapters and the two-timeline structure give it the series' best story.",
+     "Fast party combat with flash move and flash guard, refined from Seven and Celceta."
+    ],
+    "cons": [
+     "The village defence (raid) battles are repetitive.",
+     "Long: around 40 hours, longer than most Ys games."
+    ],
+    "versions": [
+     {
+      "name": "Ys VIII: Lacrimosa of Dana (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "RPG Site calls PC the best way to play, ahead of every Switch version (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire).",
+       "Released in April 2018 with NIS America's retranslated script (https://kotaku.com/ys-viii-is-much-better-now-1822637606; https://gematsu.com/2026/10/ys-viii-lacrimosa-of-dana-coming-to-switch-2-on-february-25-2027).",
+       "Received a major update after a rough launch (https://www.dualshockers.com/ys-viii-lacrimosa-of-dana-on-pc-receives-major-update-half-off-on-steam/)."
+      ],
+      "cons": [
+       "Launch version had problems; make sure it is fully updated (Steam does this automatically)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Ys VIII: Lacrimosa of Dana (PS4, PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "The PS4 version (2017) got the retranslation as a free update in February 2018; a PS5 version followed in November 2022 (https://kotaku.com/ys-viii-is-much-better-now-1822637606; https://gematsu.com/2026/10/ys-viii-lacrimosa-of-dana-coming-to-switch-2-on-february-25-2027).",
+       "Solid performance on PS5 for TV play."
+      ],
+      "cons": [
+       "No real advantage over PC beyond console convenience."
+      ],
+      "verdict": "The pick for PlayStation owners; get the PS5 version if you can.",
+      "avoid": null
+     },
+     {
+      "name": "Ys VIII: Lacrimosa of Dana (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, and runs more stably with much faster loading on Switch 2 (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "cons": [
+       "Visually rough with inconsistent performance on Switch 1, and still heavy shimmering on Switch 2 (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire).",
+       "A separate Switch 2 version is coming from NIS America on 25 February 2027 (https://gematsu.com/2026/10/ys-viii-lacrimosa-of-dana-coming-to-switch-2-on-february-25-2027)."
+      ],
+      "verdict": "Only if Switch is your only option. If you can wait, the Switch 2 version is due in February 2027.",
+      "avoid": null
+     },
+     {
+      "name": "Ys VIII: Lacrimosa of Dana (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The 2016 original platform; also received the retranslation update (https://kotaku.com/ys-viii-is-much-better-now-1822637606)."
+      ],
+      "cons": [
+       "Lowest resolution and frame rate of all versions.",
+       "Built for Vita, which is why later ports look rough in places."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Rescue every castaway you can: each one opens new paths, shops or crafting options in the village.",
+     "Some of the most important upgrades come from Dana's chapters, so do not rush through them.",
+     "On PS4 or Vita discs, install the latest update to get the 2018 retranslation."
+    ],
+    "fun_facts": [
+     "NIS America's original localisation renamed the 'Crevice of the Archeozoic Age' to 'Archeozoic Big Hole'; the 2018 retranslation changed it to 'Archeozoic Chasm' (https://kotaku.com/ys-viii-is-much-better-now-1822637606)."
+    ]
+   },
+   {
+    "game_id": 113431,
+    "best": {
+     "name": "Ys IX: Monstrum Nox (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Adol is arrested on arrival in the prison city of Balduq and cursed to become a Monstrum, one of a group of outcasts with special powers who fight a nightly war against monsters. The powers (a grappling move, wall running, gliding) make the city itself the playground, with rooftops to climb. Combat is the strongest yet, but staying in one city limits exploration and the opening is slow (https://www.avclub.com/every-ys-game-ranked). PC is best.",
+    "pros": [
+     "Traversal powers make the vertical city fun to move through.",
+     "A darker, more mysterious story than VIII, with a cast that each gets an arc.",
+     "Refined party combat with gauge-based boost and Monstrum skills."
+    ],
+    "cons": [
+     "Slow first chapters with a lot of setup.",
+     "One city and its surroundings, rather than the open island of VIII."
+    ],
+    "versions": [
+     {
+      "name": "Ys IX: Monstrum Nox (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A strong port with resolutions up to 8K, ultrawide support, up to 144Hz, and detailed graphics options (https://rpgsite.net/feature/11444-it-would-be-really-nice-if-more-jrpgs-got-pc-ports-like-ys-ix-monstrum-nox)."
+      ],
+      "cons": [
+       "Odd shadows on faces in some cutscenes, and tearing with VSync off (https://rpgsite.net/feature/11444-it-would-be-really-nice-if-more-jrpgs-got-pc-ports-like-ys-ix-monstrum-nox)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Ys IX: Monstrum Nox (PS4, PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "The original console version (Japan 2019, West February 2021) (https://rpgsite.net/feature/11444-it-would-be-really-nice-if-more-jrpgs-got-pc-ports-like-ys-ix-monstrum-nox).",
+       "Stable on PlayStation."
+      ],
+      "cons": [
+       "Fixed resolution and frame rate against the PC version's options."
+      ],
+      "verdict": "The pick for PlayStation owners.",
+      "avoid": null
+     },
+     {
+      "name": "Ys IX: Monstrum Nox (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Holds 30fps well on Switch 2, even in combat (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+      ],
+      "cons": [
+       "Slowdown and frequent performance problems on Switch 1; RPG Site says that version is not worth playing unless there is no alternative (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire).",
+       "Low resolution and poor draw distance even on Switch 2."
+      ],
+      "verdict": "Only on Switch 2, and only if you need portable play.",
+      "avoid": "On an original Switch the performance is poor enough to hurt the game."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 229176,
+    "best": {
+     "name": "Ys X: Proud Nordics (PS5, Switch 2, PC)",
+     "platforms": [
+      "PS5",
+      "Switch 2",
+      "Steam"
+     ]
+    },
+    "why": "A younger Adol (17, between Ys II and Celceta) and Karja, a Normand warrior, are bound together by a mana shackle and fight across the islands of the Obelia Gulf. Combat is built around the pair: switch, combine attacks and block together, and there is sailing with ship battles between islands. Falcom released an expanded version, Proud Nordics, in Japan in 2025 and in the West in February 2026; it is the version to buy (https://www.rpgsite.net/news/18993-ys-x-proud-nordics-english-release-date-ps5-switch-2-pc-steam).",
+    "pros": [
+     "Duo combat with Adol and Karja is different from the earlier party system and very responsive.",
+     "Naval exploration and ship combat add a new layer to travel.",
+     "Karja is one of the series' best companions."
+    ],
+    "cons": [
+     "The sailing sections can drag.",
+     "Smaller cast than VIII and IX."
+    ],
+    "versions": [
+     {
+      "name": "Ys X: Proud Nordics (PS5, Switch 2, PC)",
+      "platforms": [
+       "PS5",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The definitive version, out in the West on 20 February 2026: a new Öland Island story with Canute and Astrid, a Mana Hold ability, the timed Muspelheim dungeon, better graphics and performance, and quality-of-life updates (https://www.rpgsite.net/news/18993-ys-x-proud-nordics-english-release-date-ps5-switch-2-pc-steam).",
+       "Includes most of the original's paid DLC and adds a 120fps mode on PS5 and Switch 2 (https://www.rpgsite.net/feature/19776-ys-x-proud-nordics-ps5-vs-switch-2-pc-port-120fps-best-version-to-buy).",
+       "PC scales best and has HDR; PS5 loads fastest; Switch 2 is the best portable version with DLSS (https://www.rpgsite.net/feature/19776-ys-x-proud-nordics-ps5-vs-switch-2-pc-port-120fps-best-version-to-buy)."
+      ],
+      "cons": [
+       "Switch 2 still has loading screens and weak anti-aliasing; the 120fps mode drops image quality (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire).",
+       "Not worth rebuying only for the new content if you just finished Nordics, though PC owners get an upgrade discount (https://www.rpgsite.net/feature/19776-ys-x-proud-nordics-ps5-vs-switch-2-pc-port-120fps-best-version-to-buy)."
+      ],
+      "verdict": "PC for visuals, PS5 for a TV, Switch 2 for handheld. All three are good.",
+      "avoid": null
+     },
+     {
+      "name": "Ys X: Nordics (PS4, PS5, Switch, PC)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The 2023 Japanese and October 2024 Western release of the base game.",
+       "Often discounted."
+      ],
+      "cons": [
+       "Switch 1 runs at a 30fps target with drops, 900p docked and 600p handheld (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire).",
+       "RPG Site says the base game is no longer worth buying unless PS4 or Switch 1 is your only option (https://www.rpgsite.net/feature/19776-ys-x-proud-nordics-ps5-vs-switch-2-pc-port-120fps-best-version-to-buy)."
+      ],
+      "verdict": "Only if Proud Nordics will not run on your hardware.",
+      "avoid": "Replaced by Proud Nordics, which has more content and runs better at a similar price."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "In Proud Nordics the Muspelheim dungeon is timed and hard; leave it until after the main story."
+    ]
+   },
+   {
+    "game_id": 42772,
+    "best": {
+     "name": "Ys vs. Sora no Kiseki: Alternative Saga (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A 2010 PSP arena fighting game crossing Ys characters with those of Falcom's Trails in the Sky. It uses Ys Seven's engine and character models in one-on-one and team battles. It is a curiosity for fans of both series, and it only came out in Japan.",
+    "pros": [
+     "A large Falcom crossover roster.",
+     "Fast arena combat on the Ys Seven engine."
+    ],
+    "cons": [
+     "Japan only, no story of note, and a fighting game rather than an RPG."
+    ],
+    "versions": [
+     {
+      "name": "Ys vs. Sora no Kiseki: Alternative Saga (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "A non-canon crossover fighting game for Falcom fans; nothing in the main series depends on it.",
+    "requires": "Japanese text (no official English release)."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games and notable spin-offs in the order they first came out, remakes at their own year.",
+    "games": [
+     {
+      "game_id": 2411,
+      "note": "1987."
+     },
+     {
+      "game_id": 15449,
+      "note": "1988."
+     },
+     {
+      "game_id": 15450,
+      "note": "1989."
+     },
+     {
+      "game_id": 15451,
+      "note": "1993, Super Famicom."
+     },
+     {
+      "game_id": 15452,
+      "note": "1993, PC Engine CD."
+     },
+     {
+      "game_id": 15453,
+      "note": "1995."
+     },
+     {
+      "game_id": 124503,
+      "note": "1998, remake of Ys I."
+     },
+     {
+      "game_id": 15454,
+      "note": "2003."
+     },
+     {
+      "game_id": 65102,
+      "note": "2005, remake of Mask of the Sun."
+     },
+     {
+      "game_id": 15455,
+      "note": "2005, remake of Ys III."
+     },
+     {
+      "game_id": 168535,
+      "note": "2006, remake of Ys V."
+     },
+     {
+      "game_id": 10949,
+      "note": "2006."
+     },
+     {
+      "game_id": 10948,
+      "note": "2009."
+     },
+     {
+      "game_id": 42772,
+      "note": "2010, Japan only."
+     },
+     {
+      "game_id": 15457,
+      "note": "2012, remake of Ys IV."
+     },
+     {
+      "game_id": 27304,
+      "note": "2016."
+     },
+     {
+      "game_id": 113431,
+      "note": "2019."
+     },
+     {
+      "game_id": 229176,
+      "note": "2023; Proud Nordics 2025/2026."
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order (Adol's life)",
+    "why": "Origin is set 700 years earlier; after that the games follow Adol's travels as recorded in his journals. Ys X sits between Ys II and Celceta.",
+    "games": [
+     {
+      "game_id": 10949,
+      "note": "Prequel, no Adol."
+     },
+     {
+      "game_id": 2411,
+      "note": "Chronicles+."
+     },
+     {
+      "game_id": 15449,
+      "note": "Chronicles+."
+     },
+     {
+      "game_id": 229176,
+      "note": "Adol at 17."
+     },
+     {
+      "game_id": 15457,
+      "note": "The canon Ys IV."
+     },
+     {
+      "game_id": 15455,
+      "note": "The canon Ys III."
+     },
+     {
+      "game_id": 15453,
+      "note": null
+     },
+     {
+      "game_id": 15454,
+      "note": null
+     },
+     {
+      "game_id": 10948,
+      "note": null
+     },
+     {
+      "game_id": 27304,
+      "note": null
+     },
+     {
+      "game_id": 113431,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "The strongest modern games in their best versions first, then the prequel and the classics, the weakest and Japan-only games last.",
+    "preferred": true,
+    "preferred_why": "Each Ys game is a self-contained adventure that recaps what matters, so story order is not needed, and both release and story order start with Ys I, whose grindy bosses are a hard first impression. Starting with VIII and Oath in Felghana shows the two sides of the series (big party adventure and short boss-focused action) and makes the older games easier to appreciate afterwards.",
+    "games": [
+     {
+      "game_id": 27304,
+      "note": "The most approachable modern Ys."
+     },
+     {
+      "game_id": 15455,
+      "note": "Short, hard, the series at its tightest."
+     },
+     {
+      "game_id": 229176,
+      "note": "Play Proud Nordics."
+     },
+     {
+      "game_id": 10949,
+      "note": null
+     },
+     {
+      "game_id": 113431,
+      "note": null
+     },
+     {
+      "game_id": 2411,
+      "note": "Chronicles+, then straight into Ys II."
+     },
+     {
+      "game_id": 15449,
+      "note": null
+     },
+     {
+      "game_id": 15457,
+      "note": null
+     },
+     {
+      "game_id": 10948,
+      "note": null
+     },
+     {
+      "game_id": 15454,
+      "note": null
+     },
+     {
+      "game_id": 15452,
+      "note": "Fan translation."
+     },
+     {
+      "game_id": 15453,
+      "note": "Optional, fan translation."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Most Ys games have a difficulty setting; the series is designed around bosses, and dropping to Easy for a wall boss is normal rather than a failure.",
+   "The Ys Memoire releases on Switch run noticeably better on Switch 2, even without patches (https://www.rpgsite.net/feature/17999-falcom-ys-games-nintendo-switch-2-performance-backward-compatibility-viii-ix-x-proud-nordics-frame-rate-celceta-felghana-memoire)."
+  ],
+  "fun_facts": [
+   "Each game is framed as one of Adol's journals, which is why the games can be released out of story order."
+  ],
+  "uncertain": [
+   "The X68000 'Ys' (1991, its own game_id) and Korean 'Ys II Special' (1994) were not checked in detail and have no entry; Ys II Special is described from general knowledge.",
+   "Whether Ys I & II Chronicles+ still offers all three soundtrack and portrait options in its current Steam build was not re-checked from a review.",
+   "No Switch or Switch 2 release of Ys I & II or Ys VI could be confirmed; none appears to exist as of December 2026.",
+   "The exact problems of the Ys VIII PC launch were not checked beyond reports of a later major update.",
+   "Whether Ys IX has a dedicated PS5 version or runs as the PS4 version on PS5 was not confirmed.",
+   "Release status in the West of Typing of Ys and Ys Strategy (DS) was not checked; both are left out as minor spin-offs.",
+   "Wikipedia's Ys series and Ys I & II pages could not be fetched, so some release dates for older ports come from secondary sources.",
+   "Falcom's unannounced 'Title I', a new mainline Ys or Trails game, had no confirmed details."
+  ]
+ }
+]
