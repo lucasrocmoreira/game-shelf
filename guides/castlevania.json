@@ -1,0 +1,2602 @@
+[
+ {
+  "format": 2,
+  "id": 895,
+  "franchise": "Castlevania",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Konami's gothic action series, begun in 1986: the Belmont clan of vampire hunters fights Dracula across centuries. It has three distinct strands. The classic games (1986 to 1995) are linear, hard platformers with a whip and sub-weapons. Symphony of the Night (1997) started the exploration-based games, often called Igavanias after producer Koji Igarashi, which continued on GBA and DS until 2008. Around them sit 3D attempts on N64 and PS2, MercurySteam's separate Lords of Shadow reboot (2010 to 2014), and in 2026 Belmont's Curse, the first new game in 12 years. Almost every classic and handheld game is now in one of three modern collections: Anniversary (2019), Advance (2021) and Dominus (2024).",
+  "evolution": [
+   {
+    "period": "1986-1995",
+    "title": "The classic platformers",
+    "text": "Castlevania, Simon's Quest and Dracula's Curse on NES, three Game Boy games, Super Castlevania IV, Rondo of Blood on PC Engine CD and Bloodlines on Genesis. Most are in the Anniversary Collection, which added Japanese versions in an update (https://worthplaying.com/article/2019/7/30/reviews/115431); Rondo is on PS4 in Castlevania Requiem (https://pushsquare.com/reviews/ps4/castlevania_requiem)."
+   },
+   {
+    "period": "1997-2008",
+    "title": "Symphony of the Night and the handheld era",
+    "text": "Symphony of the Night brings open exploration and RPG levelling. Three GBA games and three DS games follow the same model; they are now in the Advance Collection (https://www.nintendo.com/en-ca/store/products/castlevania-advance-collection-switch/) and the Dominus Collection (https://www.konami.com/games/castlevania/dominus_collection/us/en-us/)."
+   },
+   {
+    "period": "1999-2005",
+    "title": "The 3D attempts",
+    "text": "Castlevania 64 and Legacy of Darkness on N64, then Lament of Innocence and Curse of Darkness on PS2 and Xbox. None has been re-released; a September 2026 anniversary teaser only fed speculation about a 3D collection (https://www.gamesradar.com/games/action-rpg/the-most-underrated-castlevania-games-could-be-making-a-comeback-as-a-konami-teaser-gives-fans-hope-for-a-3d-collection/)."
+   },
+   {
+    "period": "2010-2014",
+    "title": "Lords of Shadow",
+    "text": "MercurySteam's reboot recasts the story around Gabriel Belmont as a 3D action trilogy, with Mirror of Fate in between. All three are backward compatible on Xbox One (https://comicbook.com/gaming/news/castlevania-lords-of-shadow-games-backward-compatible-xbox-one-x)."
+   },
+   {
+    "period": "2019 on",
+    "title": "Collections and a return",
+    "text": "Konami and M2 re-release the classics in three collections, Haunted Castle gets a full remake in 2024 (https://kotaku.com/castlevania-haunted-castle-revisited-ds-dominus-1851639420), and Belmont's Curse (2026) is the first new metroidvania since Order of Ecclesia (https://www.pcgamer.com/games/action/castlevania-belmonts-curse-is-like-playing-classic-vania-on-fast-forward-with-a-whip-to-die-for/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1134,
+   "why": "Aria of Sorrow, in the Advance Collection on every current platform, is short, tightly designed and easy to learn, and the collection's rewind and soul-drop indicator take the friction out. Symphony of the Night is the landmark, but it is most easily played on PS4 only; Belmont's Curse is the modern alternative."
+  },
+  "games": [
+   {
+    "game_id": 1114,
+    "best": {
+     "name": "Castlevania (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 1986 original: Simon Belmont whips his way through six stages of Dracula's castle. It first came out on the Famicom Disk System in Japan (https://gameranx.com/updates/id/564199/article/konami-celebrates-40-years-of-castlevania-with-a-potential-teaser-for-castlevania-3d-collection/), then on NES cartridge. Its stiff jump and knockback define classic Castlevania. The simplest way to play it today is the Anniversary Collection (https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/); the X68000 remake, sold in the West as Castlevania Chronicles, is a separate entry.",
+    "pros": [
+     "Tight stage design and a soundtrack (Vampire Killer, Wicked Child) the series still reuses.",
+     "Short: a skilled run takes well under an hour."
+    ],
+    "cons": [
+     "Stiff jumps and knockback into pits are punishing by modern standards.",
+     "Death and Dracula are brutal without the right sub-weapon."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the 2019 Anniversary Collection, with a save state, replays, display options and the Japanese versions added in an update (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "cons": [
+       "One save state per game and no rewind (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "verdict": "The way to play it on modern systems.",
+      "avoid": null
+     },
+     {
+      "name": "Akumajo Dracula (Famicom Disk System)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Three save slots, and your entered name appears in the ending credits; Nintendo Life prefers it for saving (https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system)."
+      ],
+      "cons": [
+       "Disk load times, and Japanese only (https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system)."
+      ],
+      "verdict": "For purists with the hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania (NES cartridge)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original Western release."
+      ],
+      "cons": [
+       "No saves at all."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania (Mobile, 2026)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Re-released on iOS and Android for the 40th anniversary, free for a limited time (https://gameranx.com/updates/id/564199/article/konami-celebrates-40-years-of-castlevania-with-a-potential-teaser-for-castlevania-3d-collection/)."
+      ],
+      "cons": [
+       "Touch controls suit a precise platformer poorly."
+      ],
+      "verdict": "A free curiosity on a phone.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1115,
+    "best": {
+     "name": "Vampire Killer (MSX2)",
+     "platforms": [
+      "MSX"
+     ]
+    },
+    "why": "Konami's MSX2 Castlevania from 1986, a different take on the first game for Japanese and European home computers. It has never been part of Konami's modern collections: the Anniversary Collection holds only the NES, SNES, Game Boy and Genesis games (https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Vampire Killer (MSX2)",
+      "platforms": [
+       "MSX"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; it requires MSX2 hardware or a cartridge.",
+      "avoid": null
+     }
+    ],
+    "skip": "A curiosity with no modern release; the NES game is the version that shaped the series.",
+    "requires": null
+   },
+   {
+    "game_id": 1116,
+    "best": {
+     "name": "Castlevania II: Simon's Quest (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Simon's Quest (Famicom Disk System 1987, NES 1988) makes the series an open-ended adventure: towns, a day and night cycle, items and Dracula's body parts to collect. Its cryptic clues, which Igarashi said were deliberate lies from the villagers, made it notorious (https://en.wikipedia.org/wiki/Castlevania_II:_Simon%27s_Quest). The Anniversary Collection is the easy way to play, but it only has the English NES version (https://worthplaying.com/article/2019/7/30/reviews/115431).",
+    "pros": [
+     "A bold early open world, and Bloody Tears debuts here."
+    ],
+    "cons": [
+     "Misleading clues and hidden requirements make it nearly impossible without a guide (https://en.wikipedia.org/wiki/Castlevania_II:_Simon%27s_Quest)."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania II: Simon's Quest (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The NES version with a save state, which removes the password chore (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "cons": [
+       "Only the English version; unlike the other games it got no Japanese version in the update (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "verdict": "The way to play it today, with a map or guide at hand.",
+      "avoid": null
+     },
+     {
+      "name": "Dracula II: Noroi no Fuuin (Famicom Disk System)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Disk saves instead of passwords (https://en.wikipedia.org/wiki/Castlevania_II:_Simon%27s_Quest), and a soundtrack Nintendo Life prefers, with bells in the intro (https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system)."
+      ],
+      "cons": [
+       "Japanese only, with load screens (https://tcrf.net/Castlevania_II:_Simon's_Quest)."
+      ],
+      "verdict": "For soundtrack fans who read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania II: Simon's Quest (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Removes the disk load screens and has a reworked soundtrack for the NES sound hardware (https://tcrf.net/Castlevania_II:_Simon's_Quest)."
+      ],
+      "cons": [
+       "Password saves, and the ending credits were cut (https://tcrf.net/Castlevania_II:_Simon's_Quest)."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Historically important but frustrating; play it after the linear classics, with a guide.",
+    "fun_facts": [
+     "The ROM contains unused graphics of Dracula's fangs, hinting that six body parts were planned (https://tcrf.net/Castlevania_II:_Simon's_Quest)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1117,
+    "best": {
+     "name": "Haunted Castle Revisited (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Konami's 1987 arcade Castlevania, a short and very hard coin-op. Nintendo Life calls the original's difficulty absurd and the game one of the series' worst (https://www.nintendolife.com/reviews/switch-eshop/castlevania-dominus-collection). In 2024 M2 remade it as Haunted Castle Revisited, included with the original in the Dominus Collection (https://kotaku.com/castlevania-haunted-castle-revisited-ds-dominus-1851639420).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Haunted Castle Revisited (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A new remake with smoother animation, layered backgrounds and a new soundtrack (https://kotaku.com/castlevania-haunted-castle-revisited-ds-dominus-1851639420), rebalanced to play like an NES or SNES Castlevania (https://www.nintendolife.com/reviews/switch-eshop/castlevania-dominus-collection).",
+       "Widescreen, effectively a new game (https://www.gamesradar.com/games/platformer/castlevanias-incredible-ds-games-have-returned-and-the-best-part-is-a-full-remake-of-the-forgotten-arcade-game-from-before-the-series-went-metroidvania)."
+      ],
+      "cons": [
+       "Short."
+      ],
+      "verdict": "The way to play this game.",
+      "avoid": null
+     },
+     {
+      "name": "Haunted Castle (arcade, in the Dominus Collection)",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [
+       "The original 1987 arcade game, included as history (https://kotaku.com/castlevania-haunted-castle-revisited-ds-dominus-1851639420)."
+      ],
+      "cons": [
+       "Built to eat coins, with an absurd difficulty (https://www.nintendolife.com/reviews/switch-eshop/castlevania-dominus-collection, https://gamingtrend.com/reviews/castlevania-dominus-collection-review-dawn-of-ecclesias-ruin-in-the-haunted-castle)."
+      ],
+      "verdict": "Only as a curiosity.",
+      "avoid": null
+     }
+    ],
+    "skip": "The original is fine to skip; play Haunted Castle Revisited instead.",
+    "requires": null
+   },
+   {
+    "game_id": 314976,
+    "best": {
+     "name": "Haunted Castle Revisited (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "M2's 2024 remake of the 1987 arcade Haunted Castle, part of the Dominus Collection: new art, a new soundtrack and a difficulty rebalanced to feel like the console classics (https://kotaku.com/castlevania-haunted-castle-revisited-ds-dominus-1851639420, https://www.nintendolife.com/reviews/switch-eshop/castlevania-dominus-collection). See Haunted Castle for the comparison.",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Haunted Castle Revisited (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A fair, widescreen remake (https://www.gamesradar.com/games/platformer/castlevanias-incredible-ds-games-have-returned-and-the-best-part-is-a-full-remake-of-the-forgotten-arcade-game-from-before-the-series-went-metroidvania)."
+      ],
+      "cons": [
+       "Short."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Haunted Castle (arcade, in the Dominus Collection)",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [
+       "The original, for comparison."
+      ],
+      "cons": [
+       "Very hard and coin-hungry (https://www.nintendolife.com/reviews/switch-eshop/castlevania-dominus-collection)."
+      ],
+      "verdict": "Only as history.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1118,
+    "best": {
+     "name": "Castlevania: The Adventure (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The first Game Boy Castlevania (1989): a short, slow platformer starring Christopher Belmont. It is in the Anniversary Collection, though Worthplaying found its controls sluggish (https://worthplaying.com/article/2019/7/30/reviews/115431). M2 remade it for WiiWare in 2009 as The Adventure ReBirth (https://www.gamesradar.com/games/platformer/castlevanias-incredible-ds-games-have-returned-and-the-best-part-is-a-full-remake-of-the-forgotten-arcade-game-from-before-the-series-went-metroidvania), which is the better game but is no longer sold.",
+    "pros": [],
+    "cons": [
+     "Very slow movement and no sub-weapons."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: The Adventure (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the 2019 Anniversary Collection, with a save state, replays, display options and the Japanese versions added in an update (https://worthplaying.com/article/2019/7/30/reviews/115431).",
+       "Game Boy display filters, including one that imitates the Super Game Boy palette (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "cons": [
+       "Sluggish controls (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "verdict": "The only way to buy it today.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: The Adventure ReBirth (WiiWare)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "M2's full remake (https://www.gamesradar.com/games/platformer/castlevanias-incredible-ds-games-have-returned-and-the-best-part-is-a-full-remake-of-the-forgotten-arcade-game-from-before-the-series-went-metroidvania)."
+      ],
+      "cons": [
+       "No longer sold; only existing downloads still work."
+      ],
+      "verdict": "The better game, for anyone who downloaded it before sales ended.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: The Adventure (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "Same slow game."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest of the early games; Belmont's Revenge is the Game Boy Castlevania worth playing.",
+    "requires": null
+   },
+   {
+    "game_id": 1146,
+    "best": {
+     "name": "Castlevania: The Adventure ReBirth (WiiWare)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "M2's 2009 WiiWare remake of The Adventure (https://www.gamesradar.com/games/platformer/castlevanias-incredible-ds-games-have-returned-and-the-best-part-is-a-full-remake-of-the-forgotten-arcade-game-from-before-the-series-went-metroidvania), a full redesign in the style of the 16-bit games. It was never re-released, so only existing Wii downloads remain.",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Castlevania: The Adventure ReBirth (WiiWare)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "The best version of The Adventure's concept (https://www.gamesradar.com/games/platformer/castlevanias-incredible-ds-games-have-returned-and-the-best-part-is-a-full-remake-of-the-forgotten-arcade-game-from-before-the-series-went-metroidvania)."
+      ],
+      "cons": [
+       "No longer sold."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: The Adventure (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original Game Boy game, still sold (https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/)."
+      ],
+      "cons": [
+       "Sluggish (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "verdict": "The only purchasable version of this story.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 151162,
+    "best": {
+     "name": "Castlevania III / Akumajo Densetsu (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Dracula's Curse (1989 in Japan, 1990 in the West) is the high point of the NES games: Trevor Belmont crosses 16 stages split into two routes and can recruit Sypha, Grant or Alucard, carrying one at a time, with the ending depending on who he has (https://en.wikipedia.org/wiki/Castlevania_III:_Dracula%27s_Curse). The Japanese version, Akumajo Densetsu, differs a lot: its VRC6 chip adds sound channels for a richer soundtrack, Grant throws daggers as his main attack, enemy damage varies by enemy instead of by stage, and some art was censored in the West (https://www.tcrf.net/Castlevania_III:_Dracula%27s_Curse/Regional_Differences). The Anniversary Collection includes both versions (https://en.wikipedia.org/wiki/Castlevania_III:_Dracula%27s_Curse).",
+    "pros": [
+     "Branching routes and four characters give it more variety than any other 8-bit game in the series.",
+     "One of the best soundtracks on the system, especially in its Japanese form (https://www.tcrf.net/Castlevania_III:_Dracula%27s_Curse/Regional_Differences)."
+    ],
+    "cons": [
+     "Very hard in the Western version, with long stages and limited continues."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania III / Akumajo Densetsu (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Both the NES version and the Famicom version, the latter added about a month after launch (https://en.wikipedia.org/wiki/Castlevania_III:_Dracula%27s_Curse).",
+       "Part of the 2019 Anniversary Collection, with a save state, replays, display options and the Japanese versions added in an update (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "cons": [
+       "One save state per game and no rewind (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "verdict": "The way to play: start with the Japanese version for its music and fairer damage.",
+      "avoid": null
+     },
+     {
+      "name": "Akumajo Densetsu (Famicom)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "VRC6 soundtrack, thrown-dagger Grant, generally easier and uncensored (https://www.tcrf.net/Castlevania_III:_Dracula%27s_Curse/Regional_Differences)."
+      ],
+      "cons": [
+       "Japanese text, though there is little of it."
+      ],
+      "verdict": "For collectors who want the better version on cartridge.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania III: Dracula's Curse (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Name codes such as HELP ME for extra lives (https://en.wikipedia.org/wiki/Castlevania_III:_Dracula%27s_Curse)."
+      ],
+      "cons": [
+       "Harder flat per-stage damage, a weaker sound chip and censored art (https://www.tcrf.net/Castlevania_III:_Dracula%27s_Curse/Regional_Differences)."
+      ],
+      "verdict": "For nostalgia; the Japanese version plays better.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania III (Wii, 3DS and Wii U Virtual Console)",
+      "platforms": [
+       "Wii",
+       "3DS",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released between 2008 and 2014 (https://en.wikipedia.org/wiki/Castlevania_III:_Dracula%27s_Curse)."
+      ],
+      "cons": [
+       "No longer sold."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the US and European versions, entering HELP ME as your name starts you with 10 lives (https://en.wikipedia.org/wiki/Castlevania_III:_Dracula%27s_Curse)."
+    ],
+    "fun_facts": [
+     "Igarashi has named it his favourite Castlevania, and the Konami sound programmer Hidenori Maezawa helped create its VRC6 chip (https://en.wikipedia.org/wiki/Castlevania_III:_Dracula%27s_Curse)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1123,
+    "best": {
+     "name": "Castlevania II: Belmont's Revenge (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The second Game Boy game (1991), starring Christopher Belmont again, and a big improvement on The Adventure. It is in the Anniversary Collection with the Game Boy display filters (https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/, https://worthplaying.com/article/2019/7/30/reviews/115431).",
+    "pros": [
+     "The best of the Game Boy platformers, with sub-weapons back."
+    ],
+    "cons": [
+     "Short."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania II: Belmont's Revenge (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the 2019 Anniversary Collection, with a save state, replays, display options and the Japanese versions added in an update (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "cons": [
+       "One save state per game and no rewind (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania II: Belmont's Revenge (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "Monochrome, no saves."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1124,
+    "best": {
+     "name": "Super Castlevania IV (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Super Castlevania IV (SNES, 1991) retells the first game with eight-way whipping, a whip that can grapple and dangle, and big Mode 7 set pieces. It is in the Anniversary Collection with button remapping, though Worthplaying heard an occasional small audio glitch (https://worthplaying.com/article/2019/7/30/reviews/115431). It is not in Switch Online's SNES library (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+    "pros": [
+     "The most flexible whip in the series makes it the easiest classic to get into.",
+     "Atmospheric soundtrack and set pieces like the rotating room."
+    ],
+    "cons": [
+     "Easier than III because the whip covers every angle."
+    ],
+    "versions": [
+     {
+      "name": "Super Castlevania IV (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the 2019 Anniversary Collection, with a save state, replays, display options and the Japanese versions added in an update (https://worthplaying.com/article/2019/7/30/reviews/115431).",
+       "Lets you remap the buttons (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "cons": [
+       "An occasional small audio glitch (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "verdict": "The way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Super Castlevania IV (SNES cartridge)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with no emulation quirks."
+      ],
+      "cons": [
+       "No saves, collector prices."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1120,
+    "best": {
+     "name": "Kid Dracula (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "A cute, self-parodying platformer starring a young Dracula (Famicom, 1990). It stayed in Japan until the Anniversary Collection released it in English for the first time (https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/, https://blog.playstation.com/?p=211347).",
+    "pros": [
+     "A light-hearted break from the main series."
+    ],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Kid Dracula (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The first English release (https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/)."
+      ],
+      "cons": [],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Akumajo Special: Boku Dracula-kun (Famicom)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1125,
+    "best": {
+     "name": "Kid Dracula (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "The Game Boy Kid Dracula (1993), released in the West at the time. The Anniversary Collection's Kid Dracula is the Famicom game, not this one (https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Kid Dracula (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The only release of this Game Boy game."
+      ],
+      "cons": [
+       "No modern re-release was found."
+      ],
+      "verdict": "The only way to play this particular game.",
+      "avoid": null
+     },
+     {
+      "name": "Kid Dracula (Famicom, in the Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The earlier game it follows, sold today (https://www.nintendo.com/us/store/products/castlevania-anniversary-collection-switch/)."
+      ],
+      "cons": [
+       "A different game."
+      ],
+      "verdict": "The easier Kid Dracula to find.",
+      "avoid": null
+     }
+    ],
+    "skip": "A minor spin-off; the Famicom Kid Dracula in the Anniversary Collection is easier to reach.",
+    "requires": null
+   },
+   {
+    "game_id": 215375,
+    "best": {
+     "name": "Castlevania Chronicles (PS1, Western release)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "A 1993 remake of the first game for Sharp's X68000 computer, released only in Japan. The 2001 PS1 release, Castlevania Chronicles, brings it West with an Original Mode (a direct port) and an Arrange Mode with new sprites, adjustable difficulty, better effects and a remade soundtrack by Sota Fujimori (https://en.wikipedia.org/wiki/Castlevania_Chronicles).",
+    "pros": [
+     "A richer take on the 1986 castle, with harder, longer stages."
+    ],
+    "cons": [
+     "Hard to buy today."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania Chronicles (PS1, Western release)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Both modes, and the Western release fixes the Japanese PS1 version's music slowdown (https://en.wikipedia.org/wiki/Castlevania_Chronicles).",
+       "Clearing Arrange Mode unlocks a gallery with Ayami Kojima art and an Igarashi interview, and Time Attack (https://en.wikipedia.org/wiki/Castlevania_Chronicles)."
+      ],
+      "cons": [
+       "Never re-released beyond a 2008 PSone Classic (https://en.wikipedia.org/wiki/Castlevania_Chronicles)."
+      ],
+      "verdict": "The version to play; start in Arrange Mode.",
+      "avoid": null
+     },
+     {
+      "name": "Akumajo Dracula (X68000)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "The original computer game."
+      ],
+      "cons": [
+       "Japan only, on rare hardware."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania Chronicles (PS1, Japanese release)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "Music slowdown (https://en.wikipedia.org/wiki/Castlevania_Chronicles)."
+      ],
+      "verdict": "No reason to choose it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 19468,
+    "best": {
+     "name": "Castlevania Chronicles (PS1, Western release)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "The 2001 PS1 release of the X68000 game, with Original and Arrange modes (https://en.wikipedia.org/wiki/Castlevania_Chronicles). See Castlevania Chronicles (1993) for the full comparison.",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Castlevania Chronicles (PS1, Western release)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Both modes and fixed music slowdown (https://en.wikipedia.org/wiki/Castlevania_Chronicles)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Akumajo Dracula (X68000)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Japan only."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1139,
+    "best": {
+     "name": "Castlevania Requiem (PS4)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Rondo of Blood (PC Engine Super CD-ROM, 1993) is the best classic Castlevania: Richter Belmont rescues captives across branching stages with hidden exits and alternate bosses, and the rescued Maria is playable (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood, https://www.nintendolife.com/reviews/2010/03/castlevania_rondo_of_blood_virtual_console). It stayed in Japan until 2007. Today the easy English option is Castlevania Requiem on PS4, which bundles it with Symphony of the Night; the PSP's The Dracula X Chronicles has more extras but is a PSP game (https://pushsquare.com/reviews/ps4/castlevania_requiem).",
+    "pros": [
+     "Branching paths, hidden rooms and two playable characters make it replayable.",
+     "Anime cutscenes and a superb soundtrack."
+    ],
+    "cons": [
+     "Maria makes it much easier once unlocked (https://www.nintendolife.com/reviews/2010/03/castlevania_rondo_of_blood_virtual_console)."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania Requiem (PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "The PC Engine original in English with the PSP retranslation, bundled with Symphony of the Night (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood, https://pushsquare.com/reviews/ps4/castlevania_requiem).",
+       "Display options including scanlines and smoothing (https://pushsquare.com/reviews/ps4/castlevania_requiem)."
+      ],
+      "cons": [
+       "No interviews or museum, and the PSP's Rondo sound test is gone (https://pushsquare.com/reviews/ps4/castlevania_requiem)."
+      ],
+      "verdict": "The simplest English way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: The Dracula X Chronicles (PSP)",
+      "platforms": [
+       "PSP",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "A 2.5D remake plus the original Rondo with Japanese and English voices, and an unlockable Symphony of the Night (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood).",
+       "Was sold digitally on PS3 and Vita for about half Requiem's price (https://pushsquare.com/reviews/ps4/castlevania_requiem)."
+      ],
+      "cons": [
+       "The original must be unlocked through play (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood)."
+      ],
+      "verdict": "The richest package, for PSP or Vita owners.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Rondo of Blood (Wii Virtual Console)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The original, released in the West in 2010 (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood)."
+      ],
+      "cons": [
+       "Untranslated Japanese, and no longer sold (https://www.nintendolife.com/reviews/2010/03/castlevania_rondo_of_blood_virtual_console)."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     },
+     {
+      "name": "Akumajo Dracula X: Chi no Rinne (PC Engine CD)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": false,
+      "pros": [
+       "The original disc."
+      ],
+      "cons": [
+       "Japanese only, and expensive."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Rondo of Blood (TurboGrafx-16 / PC Engine Mini)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": false,
+      "pros": [
+       "Built into the plug-and-play console (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood)."
+      ],
+      "cons": [
+       "Language of each Mini's version not checked."
+      ],
+      "verdict": "A fine option if you have one.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Press Up with the attack button to use an item crash, a powerful version of your sub-weapon (https://www.nintendolife.com/reviews/2010/03/castlevania_rondo_of_blood_virtual_console).",
+     "Look for hidden alternate exits: several stages branch to different stages and bosses (https://www.nintendolife.com/reviews/2010/03/castlevania_rondo_of_blood_virtual_console)."
+    ],
+    "fun_facts": [
+     "Netflix's Castlevania: Nocturne is based on it (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 266915,
+    "best": {
+     "name": "Akumajo Dracula Peke (in Castlevania Requiem, PS4)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Akumajo Dracula Peke is a hidden minigame inside Rondo of Blood, included in all its re-releases (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Akumajo Dracula Peke (in Castlevania Requiem, PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Comes with Rondo of Blood (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood)."
+      ],
+      "cons": [],
+      "verdict": "Find it inside Rondo of Blood.",
+      "avoid": null
+     },
+     {
+      "name": "Akumajo Dracula Peke (in The Dracula X Chronicles, PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Same minigame (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood)."
+      ],
+      "cons": [],
+      "verdict": "Also inside Rondo there.",
+      "avoid": null
+     }
+    ],
+    "skip": "A hidden extra, not a game to seek out on its own.",
+    "requires": null
+   },
+   {
+    "game_id": 16476,
+    "best": {
+     "name": "Castlevania: Dracula X (Castlevania Advance Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Castlevania: Dracula X (SNES, 1995) is not a port of Rondo of Blood but a separate, cut-down game with new levels, made under cartridge limits (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood). It is in the Advance Collection with rewind and save states (https://www.nintendo.com/en-ca/store/products/castlevania-advance-collection-switch/).",
+    "pros": [],
+    "cons": [
+     "Much shorter and harsher than Rondo of Blood."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Dracula X (Castlevania Advance Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, save anywhere and a choice of Japanese, American or European version (https://www.nintendo.com/en-ca/store/products/castlevania-advance-collection-switch/)."
+      ],
+      "cons": [],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Dracula X (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "No saves for a very hard game."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Play Rondo of Blood instead; this is a lesser version of the same story.",
+    "requires": null
+   },
+   {
+    "game_id": 1127,
+    "best": {
+     "name": "Castlevania: Bloodlines (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Bloodlines (Genesis, 1994) moves the series to 1917 with John Morris and Eric Lecarde and travels across Europe. The Japanese version (Vampire Killer) and European version (The New Generation) differ: Europe censored the gore and runs slower at 50Hz, and the US version is the hardest (https://new.tcrf.net/Castlevania_Bloodlines). It is in the Anniversary Collection (https://worthplaying.com/article/2019/7/30/reviews/115431) and in Switch Online's Genesis library (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+    "pros": [
+     "Two characters with different movement and a varied European tour."
+    ],
+    "cons": [
+     "Short, and hard in its US form."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Bloodlines (Castlevania Anniversary Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the 2019 Anniversary Collection, with a save state, replays, display options and the Japanese versions added in an update (https://worthplaying.com/article/2019/7/30/reviews/115431).",
+       "Includes the Japanese version: uncensored, easier, with passwords on game over (https://new.tcrf.net/Castlevania_Bloodlines)."
+      ],
+      "cons": [
+       "One save state per game and no rewind (https://worthplaying.com/article/2019/7/30/reviews/115431)."
+      ],
+      "verdict": "The best way to play; use the US version for the full challenge.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Bloodlines (Switch Online, Genesis)",
+      "platforms": [
+       "Switch",
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "In the Expansion Pack's Genesis library since October 2021 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier."
+      ],
+      "verdict": "Fine if you already subscribe.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Bloodlines (Genesis cartridge)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "The original US release."
+      ],
+      "cons": [
+       "Collector prices."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: The New Generation (Mega Drive, Europe)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Easier than the US release (https://new.tcrf.net/Castlevania_Bloodlines)."
+      ],
+      "cons": [
+       "Censored: green zombies, no hanging corpses, water instead of blood, and slower 50Hz play (https://new.tcrf.net/Castlevania_Bloodlines, https://www.hardcoregaming101.net/cvbackup/foreign/cvbl.htm)."
+      ],
+      "verdict": "Avoid it.",
+      "avoid": "Censored and slower than the other versions (https://new.tcrf.net/Castlevania_Bloodlines)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The Konami Code on the US title screen unlocks Expert mode (https://new.tcrf.net/Castlevania_Bloodlines)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1128,
+    "best": {
+     "name": "Castlevania Requiem (PS4)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Symphony of the Night (PS1, 1997) turned Castlevania into an open, exploration-driven action RPG starring Alucard, and its huge castle and inverted second castle defined the genre. It has had more versions than any other game in the series, and the choice comes down to script and extras. Castlevania Requiem on PS4 is the easiest today and the most complete, but it uses the 2007 retranslation and new voices with no option for the PS1 script (https://pushsquare.com/reviews/ps4/castlevania_requiem, https://destructoid.com/?p=238496). For the original 1997 script, the Xbox 360 version is the smoothest way to play the PS1 code (https://speedrun.com/sotn/guide/4yliu).",
+    "pros": [
+     "A huge castle with RPG systems, secrets everywhere and a second castle that doubles the game.",
+     "Michiru Yamane's soundtrack and Ayami Kojima's art set the series' look for a decade."
+    ],
+    "cons": [
+     "Easy once Alucard is equipped well."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania Requiem (PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Bundled with Rondo of Blood; Maria is unlockable and playable (https://pushsquare.com/reviews/ps4/castlevania_requiem).",
+       "Includes the familiars the English PS1 release cut (https://www.tcrf.net/Castlevania:_Symphony_of_the_Night_(PlayStation), https://pushsquare.com/reviews/ps4/castlevania_requiem)."
+      ],
+      "cons": [
+       "Uses the PSP script and voice acting, with no option for the PS1 originals (https://www.pushsquare.com/news/2018/10/castlevania_requiem_is_based_on_the_psp_version_of_symphony_of_the_night, https://destructoid.com/?p=238496)."
+      ],
+      "verdict": "The best choice for most players.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Symphony of the Night (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The smoothest version of the PS1 game, with short loads (https://speedrun.com/sotn/guide/4yliu).",
+       "Keeps the original PS1 script."
+      ],
+      "cons": [
+       "No Maria and none of the PSP extras."
+      ],
+      "verdict": "For the classic script and voices.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Symphony of the Night (PS1, North America)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original release and script."
+      ],
+      "cons": [
+       "The English release cut two familiars and the voice-actor interviews (https://www.tcrf.net/Castlevania:_Symphony_of_the_Night_(PlayStation))."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Symphony of the Night (PS1 and PSone Classic, Europe)",
+      "platforms": [
+       "PS1",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original script."
+      ],
+      "cons": [
+       "Runs at 50Hz, noticeably slower, and the PS3 PSone Classic has long menu loads (https://speedrun.com/sotn/guide/4yliu)."
+      ],
+      "verdict": "Avoid it.",
+      "avoid": "Slower PAL version (https://speedrun.com/sotn/guide/4yliu)."
+     },
+     {
+      "name": "Akumajo Dracula X: Gekka no Yasoukyoku (Saturn, Japan)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "Extra areas, Saturn-only items and enemies, and Maria and Richter playable from the start (https://castlevania.fandom.com/wiki/Demon_Castle_Dracula_X:_Nocturne_in_the_Moonlight_(Saturn_Edition))."
+      ],
+      "cons": [
+       "Longer loads, new slowdown, a stretched picture and missing transparencies (https://castlevania.fandom.com/wiki/Demon_Castle_Dracula_X:_Nocturne_in_the_Moonlight_(Saturn_Edition))."
+      ],
+      "verdict": "For curiosity; a 2024 fan patch restores its effects and translates it, but needs your own disc (https://gamesradar.com/after-25-years-you-can-finally-play-the-original-metroidvania-without-compromises).",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: The Dracula X Chronicles (PSP)",
+      "platforms": [
+       "PSP",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The source of Requiem's version, with Maria and the restored familiars (https://www.tcrf.net/Castlevania:_Symphony_of_the_Night_(PlayStation))."
+      ],
+      "cons": [
+       "Same new script; a fan wiki reports crash bugs (https://castlevania.fandom.com/wiki/Demon_Castle_Dracula_X:_Nocturne_in_the_Moonlight_(Saturn_Edition))."
+      ],
+      "verdict": "Fine for PSP or Vita owners.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Symphony of the Night (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The PSP script and voices, Maria and Richter by name entry, controller support (https://toucharcade.com/2020/03/09/castlevania-symphony-of-the-night-iphone-review/)."
+      ],
+      "cons": [
+       "Fixed virtual buttons, no cloud save, and slight input lag with a controller (https://toucharcade.com/2020/03/09/castlevania-symphony-of-the-night-iphone-review/)."
+      ],
+      "verdict": "For phone play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The English PS1 release still contains a sealed cave behind a hatch at the castle entrance; it counts toward the map but can only be reached with glitches or cheats (https://www.tcrf.net/Castlevania:_Symphony_of_the_Night_(PlayStation))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 21888,
+    "best": {
+     "name": "Castlevania: The Dracula X Chronicles (PSP)",
+     "platforms": [
+      "PSP",
+      "PS Vita"
+     ]
+    },
+    "why": "The Dracula X Chronicles (PSP, 2007) is a 2.5D remake of Rondo of Blood that also contains the original Rondo and Symphony of the Night, both unlocked through play (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood). Its Symphony uses the new script and voices and restores the cut familiars (https://www.tcrf.net/Castlevania:_Symphony_of_the_Night_(PlayStation)).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Castlevania: The Dracula X Chronicles (PSP)",
+      "platforms": [
+       "PSP",
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "The only home of the Rondo remake, with both originals included (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood).",
+       "Was sold digitally for PS3 and Vita (https://pushsquare.com/reviews/ps4/castlevania_requiem)."
+      ],
+      "cons": [
+       "The originals are hidden behind unlocks (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood)."
+      ],
+      "verdict": "The full package.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania Requiem (PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Both originals, without unlocks, on a current console (https://pushsquare.com/reviews/ps4/castlevania_requiem)."
+      ],
+      "cons": [
+       "No 2.5D remake (https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood)."
+      ],
+      "verdict": "For the two originals only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1129,
+    "best": {
+     "name": "Castlevania Legends (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "A 1997 Game Boy game starring Sonia Belmont, the first female Belmont lead (https://nintendolife.com/reviews/gameboy/castlevania-legends). Nintendo Life gave it 4/10, and Igarashi removed it from the series timeline (https://nintendolife.com/reviews/gameboy/castlevania-legends). It joined Switch Online's Game Boy library in October 2023 (https://www.siliconera.com/nintendo-switch-online-october-2023-games-include-castlevania-legends/).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Castlevania Legends (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The only current legal release (https://nintendolife.com/reviews/gameboy/castlevania-legends)."
+      ],
+      "cons": [],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania Legends (Game Boy cartridge)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Collector prices."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak, non-canon spin-off (https://nintendolife.com/reviews/gameboy/castlevania-legends).",
+    "requires": null
+   },
+   {
+    "game_id": 1130,
+    "best": {
+     "name": "Castlevania: Legacy of Darkness (N64)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "The first 3D Castlevania (N64, 1999), with Reinhardt Schneider and Carrie Fernandez. Legacy of Darkness, released at the end of the same year, is an expanded remake that adds Cornell's and Henry's stories and keeps Reinhardt's and Carrie's quests with new bosses and levels, with tighter controls and camera (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness). Neither has been re-released.",
+    "pros": [],
+    "cons": [
+     "An awkward early 3D camera and platforming."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Legacy of Darkness (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "Contains almost everything in Castlevania 64 plus two new stories (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness)."
+      ],
+      "cons": [
+       "Reinhardt's and Carrie's quests lose some voice acting and cutscenes (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Full voice acting and cutscenes for Reinhardt and Carrie (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness)."
+      ],
+      "cons": [
+       "Clumsier controls and camera (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness)."
+      ],
+      "verdict": "For completists.",
+      "avoid": null
+     }
+    ],
+    "skip": "Play Legacy of Darkness instead; it covers this game.",
+    "requires": null
+   },
+   {
+    "game_id": 1131,
+    "best": {
+     "name": "Castlevania: Legacy of Darkness (N64, North America and Europe)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "The expanded remake of Castlevania 64 (N64, 1999): Cornell's werewolf story, then Henry's, then Reinhardt's and Carrie's quests with new bosses and levels (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness). The Japanese version opens Henry from the start and saves to the cartridge (https://tcrf.net/Castlevania:_Legacy_of_Darkness).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Castlevania: Legacy of Darkness (N64, North America and Europe)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "English text, and the fullest 3D Castlevania of its era (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness)."
+      ],
+      "cons": [
+       "Saves to a Controller Pak, and the Expansion Pak hi-res mode hurts the frame rate (https://tcrf.net/Castlevania:_Legacy_of_Darkness, https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness)."
+      ],
+      "verdict": "The version to play, in low resolution.",
+      "avoid": null
+     },
+     {
+      "name": "Akumajo Dracula Mokushiroku Gaiden: Legend of Cornell (N64, Japan)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Saves to the cartridge, supports Rumble, and Henry is playable from the start (https://tcrf.net/Castlevania:_Legacy_of_Darkness)."
+      ],
+      "cons": [
+       "Japanese text."
+      ],
+      "verdict": "For importers.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "The fully voiced original quests."
+      ],
+      "cons": [
+       "Less content (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness)."
+      ],
+      "verdict": "For completists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play in the standard resolution: the Expansion Pak hi-res mode drags the frame rate down (https://en.wikipedia.org/wiki/Castlevania:_Legacy_of_Darkness)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1132,
+    "best": {
+     "name": "Castlevania: Circle of the Moon (Castlevania Advance Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The first Game Boy Advance Castlevania (2001): Nathan Graves explores a castle and combines DSS cards for abilities. The Advance Collection adds a card-drop indicator that makes the card grind much lighter (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection).",
+    "pros": [
+     "The DSS card system offers many combinations."
+    ],
+    "cons": [
+     "Card drops are rare without the collection's indicator (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection)."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Circle of the Moon (Castlevania Advance Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, save anywhere, replays and a choice of Japanese, American or European version, plus an encyclopedia and music player (https://www.nintendo.com/en-ca/store/products/castlevania-advance-collection-switch/, https://store.steampowered.com/app/1552550/Castlevania_Advance_Collection/).",
+       "Easier to see than on the original GBA screen (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection)."
+      ],
+      "cons": [
+       "No screen filters or revised palette (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection)."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Circle of the Moon (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "No rewind or saves anywhere; colours tuned for an unlit screen (https://kotaku.com/castlevania-advance-collection-is-great-but-emulators-1847798120)."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1133,
+    "best": {
+     "name": "Castlevania: Harmony of Dissonance (Castlevania Advance Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The second GBA game (2002), starring Juste Belmont, with two parallel castles and bright colours chosen for the unlit original GBA screen. In the Advance Collection those colours look overdone on modern screens, with no filter to tone them down (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection, https://kotaku.com/castlevania-advance-collection-is-great-but-emulators-1847798120).",
+    "pros": [
+     "Fast movement and a large two-castle map."
+    ],
+    "cons": [
+     "Garish colours and a weak sound chip use."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Harmony of Dissonance (Castlevania Advance Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, save anywhere, replays and a choice of Japanese, American or European version, plus an encyclopedia and music player (https://www.nintendo.com/en-ca/store/products/castlevania-advance-collection-switch/, https://store.steampowered.com/app/1552550/Castlevania_Advance_Collection/).",
+       "Easier to see than on the original GBA screen (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection)."
+      ],
+      "cons": [
+       "No screen filters or revised palette (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection)."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Harmony of Dissonance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "No rewind or saves anywhere; colours tuned for an unlit screen (https://kotaku.com/castlevania-advance-collection-is-great-but-emulators-1847798120)."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1134,
+    "best": {
+     "name": "Castlevania: Aria of Sorrow (Castlevania Advance Collection (Switch, PS4, Xbox One, PC))",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The best GBA game (2003) and one of the best in the series, Nintendo Life says (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection): Soma Cruz absorbs enemy souls for abilities in a castle set in 2035. The Advance Collection adds a soul-drop indicator (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection).",
+    "pros": [
+     "The Tactical Soul system turns every enemy into a potential ability.",
+     "A tight, well-paced castle."
+    ],
+    "cons": [
+     "Short next to Symphony of the Night."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Aria of Sorrow (Castlevania Advance Collection (Switch, PS4, Xbox One, PC))",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, save anywhere, replays and a choice of Japanese, American or European version, plus an encyclopedia and music player (https://www.nintendo.com/en-ca/store/products/castlevania-advance-collection-switch/, https://store.steampowered.com/app/1552550/Castlevania_Advance_Collection/).",
+       "Easier to see than on the original GBA screen (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection)."
+      ],
+      "cons": [
+       "No screen filters or revised palette (https://www.nintendolife.com/reviews/switch-eshop/castlevania_advance_collection)."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Aria of Sorrow (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "No rewind or saves anywhere; colours tuned for an unlit screen (https://kotaku.com/castlevania-advance-collection-is-great-but-emulators-1847798120)."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1135,
+    "best": {
+     "name": "Castlevania: Lament of Innocence (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "The first PS2 Castlevania (2003), a 3D action game in the 11th century with Leon Belmont. It has never been re-released; Konami's 40th-anniversary teaser in September 2026 showed its portrait, but no collection has been announced (https://www.gamesradar.com/games/action-rpg/the-most-underrated-castlevania-games-could-be-making-a-comeback-as-a-konami-teaser-gives-fans-hope-for-a-3d-collection/).",
+    "pros": [
+     "Smooth, combo-based combat."
+    ],
+    "cons": [
+     "Repetitive corridors and a small castle."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Lament of Innocence (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1137,
+    "best": {
+     "name": "Castlevania: Curse of Darkness (PS2, Xbox)",
+     "platforms": [
+      "PS2",
+      "Xbox"
+     ]
+    },
+    "why": "The second PS2-era 3D game (2005), on PS2 and the original Xbox: Hector crafts and raises Innocent Devils that fight beside him. Like Lament of Innocence it has never been re-released, and a 3D collection is only fan speculation (https://www.gamesradar.com/games/action-rpg/the-most-underrated-castlevania-games-could-be-making-a-comeback-as-a-konami-teaser-gives-fans-hope-for-a-3d-collection/).",
+    "pros": [
+     "Innocent Devils add a creature-raising layer."
+    ],
+    "cons": [
+     "Bland, repetitive environments."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Curse of Darkness (PS2, Xbox)",
+      "platforms": [
+       "PS2",
+       "Xbox"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The original discs are the only option.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1136,
+    "best": {
+     "name": "Castlevania: Dawn of Sorrow (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Aria of Sorrow's DS sequel (2005): Soma returns, with the soul system expanded. The Dominus Collection gathers the three DS games with rewind, quick saves and switchable regional versions (https://www.konami.com/games/castlevania/dominus_collection/us/en-us/).",
+    "pros": [
+     "The soul system at its richest."
+    ],
+    "cons": [
+     "Anime art replaces Ayami Kojima's style."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Dawn of Sorrow (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, quick save, Japanese and European versions with separate saves, a gallery, music player and compendium (https://www.konami.com/games/castlevania/dominus_collection/us/en-us/).",
+       "Nintendo Life called the collection possibly the best compilation Konami and M2 have made, 9/10 (https://www.nintendolife.com/reviews/switch-eshop/castlevania-dominus-collection)."
+      ],
+      "cons": [],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Dawn of Sorrow (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge with both screens."
+      ],
+      "cons": [
+       "No rewind or saves anywhere."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1138,
+    "best": {
+     "name": "Castlevania: Portrait of Ruin (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The second DS game (2006), set in 1944: Jonathan Morris and Charlotte Aulin work as a tag team and enter painted worlds beyond the castle. In the Dominus Collection (https://www.konami.com/games/castlevania/dominus_collection/us/en-us/).",
+    "pros": [
+     "Two-character switching and varied painting levels."
+    ],
+    "cons": [
+     "Reuses some areas through the paintings."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Portrait of Ruin (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, quick save, Japanese and European versions with separate saves, a gallery, music player and compendium (https://www.konami.com/games/castlevania/dominus_collection/us/en-us/).",
+       "Nintendo Life called the collection possibly the best compilation Konami and M2 have made, 9/10 (https://www.nintendolife.com/reviews/switch-eshop/castlevania-dominus-collection)."
+      ],
+      "cons": [],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Portrait of Ruin (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge with both screens."
+      ],
+      "cons": [
+       "No rewind or saves anywhere."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1141,
+    "best": {
+     "name": "Castlevania: Order of Ecclesia (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The last DS game (2008) and the hardest of the trio: Shanoa absorbs glyphs, and the game spreads out across a map of separate areas before reaching the castle. In the Dominus Collection (https://www.konami.com/games/castlevania/dominus_collection/us/en-us/).",
+    "pros": [
+     "The glyph system and a real challenge."
+    ],
+    "cons": [
+     "Grinding for drops and a slow start."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Order of Ecclesia (Castlevania Dominus Collection (Switch, PS5, Xbox Series, PC))",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, quick save, Japanese and European versions with separate saves, a gallery, music player and compendium (https://www.konami.com/games/castlevania/dominus_collection/us/en-us/).",
+       "Nintendo Life called the collection possibly the best compilation Konami and M2 have made, 9/10 (https://www.nintendolife.com/reviews/switch-eshop/castlevania-dominus-collection)."
+      ],
+      "cons": [],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Order of Ecclesia (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge with both screens."
+      ],
+      "cons": [
+       "No rewind or saves anywhere."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1142,
+    "best": {
+     "name": "Castlevania Judgment (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "A 3D fighting game for Wii (2008) with characters redesigned by Death Note's Takeshi Obata (https://www.konami.com/games/castlevania/eu/en/page/history_2009_wii). Metacritic averaged 49 (https://legacy.prod.metacritic.com/game/wii/castlevania-judgment). Linking it with Order of Ecclesia unlocked extras in both games (https://castlevania.fandom.com/wiki/Castlevania:_Judgement).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Castlevania Judgment (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Supports the Classic Controller and GameCube controller as well as motion controls (https://castlevania.fandom.com/wiki/Castlevania:_Judgement)."
+      ],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A poorly reviewed fighting spin-off (https://legacy.prod.metacritic.com/game/wii/castlevania-judgment).",
+    "requires": null
+   },
+   {
+    "game_id": 1145,
+    "best": {
+     "name": "Castlevania: The Arcade (Arcade)",
+     "platforms": [
+      "Arcade"
+     ]
+    },
+    "why": "A Japan-only 2009 arcade rail shooter with a whip-shaped controller for up to two players (https://en.wikipedia.org/wiki/Castlevania:_The_Arcade, https://tcrf.net/Akumajou_Dracula:_The_Arcade). Its online service closed in January 2023, so some content can no longer be unlocked (https://tcrf.net/Akumajou_Dracula:_The_Arcade).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Castlevania: The Arcade (Arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, in Japanese arcades.",
+      "avoid": null
+     }
+    ],
+    "skip": "Never released at home (https://tcrf.net/Akumajou_Dracula:_The_Arcade).",
+    "fun_facts": [
+     "Shooting certain ducks as the Little Witch triggers a joke ending parodying Tokimeki Memorial (https://tcrf.net/Akumajou_Dracula:_The_Arcade)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1147,
+    "best": {
+     "name": "Castlevania: Harmony of Despair (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A co-op Castlevania (Xbox 360 2010, PS3 2011) built from DS-era sprites: up to six players race through chapters with characters from across the series, extended by DLC chapters and characters (https://www.wikiwand.com/en/articles/Castlevania:_Harmony_of_Despair, https://castlevania.fandom.com/wiki/Castlevania:_Harmony_of_Despair). Reviews were mixed, from Eurogamer's 4 to GameSpot's 7.5 (https://www.wikiwand.com/en/articles/Castlevania:_Harmony_of_Despair).",
+    "pros": [],
+    "cons": [
+     "Thin alone: built for co-op."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Harmony of Despair (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Adds four-player local co-op and includes Chapter 7 and Julius and Yoko at no extra cost (https://www.wikiwand.com/en/articles/Castlevania:_Harmony_of_Despair, https://www.siliconera.com/castlevania-harmony-of-despair-plays-on-playstation-3-with-bonus-content/)."
+      ],
+      "cons": [],
+      "verdict": "The version for friends on one couch.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Harmony of Despair (Xbox 360)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Backward compatible on Xbox One and Series since March 2019 (https://www.windowscentral.com/castlevania-harmony-despair-joins-xbox-backward-compatibility)."
+      ],
+      "cons": [
+       "No local co-op; more DLC to buy (https://www.wikiwand.com/en/articles/Castlevania:_Harmony_of_Despair)."
+      ],
+      "verdict": "For modern Xbox owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 491,
+    "best": {
+     "name": "Castlevania: Lords of Shadow (Xbox 360, on Xbox One and Series)",
+     "platforms": [
+      "Xbox 360",
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "MercurySteam's 2010 reboot: Gabriel Belmont's God of War-style action adventure, with combat built on Light and Shadow magic. It started a separate trilogy outside the main timeline. On consoles, Digital Foundry found PS3 and Xbox 360 both at 720p with the PS3 a few frames faster in heavy scenes, and the 360 version on two discs (https://gamrconnect.vgchartz.com/thread/117423/digital-foundry-castlevania-analyzed/1). All three Lords of Shadow games are backward compatible on Xbox One (https://comicbook.com/gaming/news/castlevania-lords-of-shadow-games-backward-compatible-xbox-one-x).",
+    "pros": [
+     "Large set pieces and a sweeping orchestral score."
+    ],
+    "cons": [
+     "Fixed camera and long, linear levels; very little of classic Castlevania remains."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Lords of Shadow (Xbox 360, on Xbox One and Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Playable on current Xbox consoles through backward compatibility since October 2018 (https://comicbook.com/gaming/news/castlevania-lords-of-shadow-games-backward-compatible-xbox-one-x)."
+      ],
+      "cons": [
+       "Two discs on 360 (https://gamrconnect.vgchartz.com/thread/117423/digital-foundry-castlevania-analyzed/1)."
+      ],
+      "verdict": "The easiest way on a modern console.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Lords of Shadow Ultimate Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Sold on Steam as the Ultimate Edition (https://store.steampowered.com/app/234080/_/)."
+      ],
+      "cons": [],
+      "verdict": "The choice for PC players.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Lords of Shadow (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Slightly smoother than 360 in demanding scenes, on one disc (https://gamrconnect.vgchartz.com/thread/117423/digital-foundry-castlevania-analyzed/1)."
+      ],
+      "cons": [
+       "No PS4 or PS5 version."
+      ],
+      "verdict": "For PS3 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1149,
+    "best": {
+     "name": "Castlevania: Lords of Shadow - Mirror of Fate HD (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A 2D side-scrolling bridge between the two Lords of Shadow games, made for 3DS (2013). An HD version followed on Xbox 360, PS3 and PC, but Siliconera found it essentially the same game with muddy visuals, more a port than a remaster (https://www.siliconera.com/castlevania-lords-shadow-mirror-fate-mirror-3ds-version/, https://www.gematsu.com/tag/castlevania-lords-of-shadow-mirror-of-fate-hd).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Castlevania: Lords of Shadow - Mirror of Fate HD (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "On Steam, released alongside Lords of Shadow 2's Revelations DLC (https://www.dsogaming.com/news/castlevania-lords-of-shadow-2-revelation-dlc-mirror-of-fate-hd-available-now-on-pc/)."
+      ],
+      "cons": [
+       "Muddy upscaled art (https://www.siliconera.com/castlevania-lords-shadow-mirror-fate-mirror-3ds-version/)."
+      ],
+      "verdict": "The most convenient version today.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Lords of Shadow - Mirror of Fate HD (Xbox 360, PS3)",
+      "platforms": [
+       "Xbox 360",
+       "PS3",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "On Xbox One through backward compatibility (https://www.gematsu.com/tag/castlevania-lords-of-shadow-mirror-of-fate-hd)."
+      ],
+      "cons": [
+       "Same port; the extra buttons only duplicate L and R (https://www.siliconera.com/castlevania-lords-shadow-mirror-fate-mirror-3ds-version/)."
+      ],
+      "verdict": "For Xbox owners.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Lords of Shadow - Mirror of Fate (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original, sized for the small screen."
+      ],
+      "cons": [
+       "Cartridge only since the 3DS eShop stopped sales."
+      ],
+      "verdict": "For 3DS owners.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a weak bridge between two 3D games.",
+    "requires": null
+   },
+   {
+    "game_id": 1182,
+    "best": {
+     "name": "Castlevania: Lords of Shadow 2 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2014 conclusion of the Lords of Shadow trilogy: Dracula wakes in a modern city. The PC version runs at 1080p near 60fps with better textures and anti-aliasing, while PS3 and 360 target 30fps at sub-HD (https://gamingbolt.com/castlevania-lords-of-shadow-2-visual-analysis-pc-vs-xbox-360-vs-ps3). The Revelations DLC adds an Alucard prequel (https://www.engadget.com/2014/03/26/psa-castlevania-lords-of-shadow-2-revelations-dlc-now-availa/).",
+    "pros": [
+     "Dracula's story closes the trilogy, with an Alucard prequel in Revelations (https://www.engadget.com/2014/03/26/psa-castlevania-lords-of-shadow-2-revelations-dlc-now-availa/)."
+    ],
+    "cons": [
+     "Its modern-city setting is far from classic Castlevania."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Lords of Shadow 2 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "1080p near 60fps and better image quality (https://gamingbolt.com/castlevania-lords-of-shadow-2-visual-analysis-pc-vs-xbox-360-vs-ps3).",
+       "Revelations DLC still listed on Steam (https://www.engadget.com/2014/03/26/psa-castlevania-lords-of-shadow-2-revelations-dlc-now-availa/)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Lords of Shadow 2 (Xbox 360, on Xbox One and Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Backward compatible on Xbox One (https://comicbook.com/gaming/news/castlevania-lords-of-shadow-games-backward-compatible-xbox-one-x)."
+      ],
+      "cons": [
+       "30fps target at sub-HD (https://gamingbolt.com/castlevania-lords-of-shadow-2-visual-analysis-pc-vs-xbox-360-vs-ps3)."
+      ],
+      "verdict": "For Xbox owners.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Lords of Shadow 2 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Nearly identical to 360 (https://gamingbolt.com/castlevania-lords-of-shadow-2-visual-analysis-pc-vs-xbox-360-vs-ps3)."
+      ],
+      "cons": [
+       "30fps target at sub-HD (https://gamingbolt.com/castlevania-lords-of-shadow-2-visual-analysis-pc-vs-xbox-360-vs-ps3)."
+      ],
+      "verdict": "For PS3 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 389434,
+    "best": {
+     "name": "Castlevania: Belmont's Curse (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The first new Castlevania in 12 years (October 2026), a metroidvania made by Evil Empire with Motion Twin, the teams behind The Rogue Prince of Persia and Dead Cells; you play Rose Belmont, Trevor's daughter, in Paris (https://www.videogameschronicle.com/review/castlevania-belmonts-curse-review/, https://gameinformer.com/2026/02/13/konami-promises-numerous-new-castlevania-products-for-40th-anniversary, https://www.pcgamer.com/games/action/castlevania-belmonts-curse-is-like-playing-classic-vania-on-fast-forward-with-a-whip-to-die-for/). Metacritic averages 86, behind only Symphony of the Night, the GBA trilogy and Dawn of Sorrow among the series' own games (https://www.gamesradar.com/games/action/castlevania-belmonts-curse-metacritic-score-is-only-behind-the-beloved-gba-trilogy-dawn-of-sorrow-and-symphony-of-the-night-as-the-series-best/). VGC was cooler, at 3/5 (https://www.videogameschronicle.com/review/castlevania-belmonts-curse-review/).",
+    "pros": [
+     "A proper metroidvania again, with no roguelite structure (https://www.pcgamer.com/games/action/castlevania-belmonts-curse-is-like-playing-classic-vania-on-fast-forward-with-a-whip-to-die-for/)."
+    ],
+    "cons": [
+     "VGC found it solid but safe (https://www.videogameschronicle.com/review/castlevania-belmonts-curse-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Castlevania: Belmont's Curse (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "No differences between these versions were found in reviews."
+      ],
+      "cons": [
+       "On Steam Deck it runs about 45 to 50fps, lower where the camera zooms out, and has some menu text bugs (https://steamdeckhq.com/game-reviews/castlevania-belmonts-curse/)."
+      ],
+      "verdict": "The safe choice.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Belmont's Curse (Switch, on Switch 2)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Runs at 60fps on Switch 2 through backward compatibility (https://nintendoeverything.com/castlevania-belmonts-curse-supports-60-fps-on-nintendo-switch-2/)."
+      ],
+      "cons": [
+       "No native Switch 2 version, and a soft image (https://www.gamesradar.com/games/action/castlevania-belmonts-curse-still-isnt-getting-a-native-switch-2-version-but-at-least-it-runs-at-60fps-on-the-console/)."
+      ],
+      "verdict": "A good portable option on Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Castlevania: Belmont's Curse (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "30fps on the original Switch (https://nintendoeverything.com/castlevania-belmonts-curse-supports-60-fps-on-nintendo-switch-2/)."
+      ],
+      "verdict": "Only if Switch 1 is your only system.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Study the map: secrets sit behind breakable walls and there are no waypoints (https://www.pcgamer.com/games/action/castlevania-belmonts-curse-is-like-playing-classic-vania-on-fast-forward-with-a-whip-to-die-for/).",
+     "Food drops are rare and you start with three potions, so save healing for bosses (https://www.pcgamer.com/games/action/castlevania-belmonts-curse-is-like-playing-classic-vania-on-fast-forward-with-a-whip-to-die-for/)."
+    ],
+    "fun_facts": [
+     "The Midnight Edition, the only physical edition, adds an art and music app and Trevor and Sypha costumes (https://www.konami.com/games/castlevania/belmonts_curse/eu/en/product)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "preferred": true,
+    "why": "The strongest games in their easiest versions first, then the classics, then the 3D and spin-off games.",
+    "preferred_why": "The games share a loose timeline but little story, and the 1986 to 1991 games are hard enough to put newcomers off. Starting with the exploration games, which are more forgiving, and moving to the classics with the collections' save states, gives the best introduction; the 3D games and Lords of Shadow are a different style and can come last.",
+    "games": [
+     {
+      "game_id": 1134,
+      "note": "Advance Collection."
+     },
+     {
+      "game_id": 1128,
+      "note": "Castlevania Requiem on PS4, or Xbox 360 for the original script."
+     },
+     {
+      "game_id": 1136,
+      "note": "Dominus Collection."
+     },
+     {
+      "game_id": 389434,
+      "note": null
+     },
+     {
+      "game_id": 1141,
+      "note": null
+     },
+     {
+      "game_id": 1138,
+      "note": null
+     },
+     {
+      "game_id": 1139,
+      "note": "The best classic, in Castlevania Requiem."
+     },
+     {
+      "game_id": 1124,
+      "note": "The most approachable classic."
+     },
+     {
+      "game_id": 151162,
+      "note": "Japanese version first."
+     },
+     {
+      "game_id": 1114,
+      "note": null
+     },
+     {
+      "game_id": 1127,
+      "note": null
+     },
+     {
+      "game_id": 1133,
+      "note": null
+     },
+     {
+      "game_id": 1132,
+      "note": null
+     },
+     {
+      "game_id": 314976,
+      "note": null
+     },
+     {
+      "game_id": 1123,
+      "note": null
+     },
+     {
+      "game_id": 1131,
+      "note": null
+     },
+     {
+      "game_id": 491,
+      "note": "A different series in all but name."
+     },
+     {
+      "game_id": 1182,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games and notable spin-offs in release order, remakes in their own year.",
+    "games": [
+     {
+      "game_id": 1114,
+      "note": null
+     },
+     {
+      "game_id": 1115,
+      "note": null
+     },
+     {
+      "game_id": 1116,
+      "note": null
+     },
+     {
+      "game_id": 1117,
+      "note": null
+     },
+     {
+      "game_id": 1118,
+      "note": null
+     },
+     {
+      "game_id": 151162,
+      "note": null
+     },
+     {
+      "game_id": 1120,
+      "note": null
+     },
+     {
+      "game_id": 1123,
+      "note": null
+     },
+     {
+      "game_id": 1124,
+      "note": null
+     },
+     {
+      "game_id": 1125,
+      "note": null
+     },
+     {
+      "game_id": 215375,
+      "note": null
+     },
+     {
+      "game_id": 1139,
+      "note": null
+     },
+     {
+      "game_id": 1127,
+      "note": null
+     },
+     {
+      "game_id": 16476,
+      "note": null
+     },
+     {
+      "game_id": 1128,
+      "note": null
+     },
+     {
+      "game_id": 1129,
+      "note": null
+     },
+     {
+      "game_id": 1130,
+      "note": null
+     },
+     {
+      "game_id": 1131,
+      "note": null
+     },
+     {
+      "game_id": 1132,
+      "note": null
+     },
+     {
+      "game_id": 19468,
+      "note": null
+     },
+     {
+      "game_id": 1133,
+      "note": null
+     },
+     {
+      "game_id": 1134,
+      "note": null
+     },
+     {
+      "game_id": 1135,
+      "note": null
+     },
+     {
+      "game_id": 1136,
+      "note": null
+     },
+     {
+      "game_id": 1137,
+      "note": null
+     },
+     {
+      "game_id": 1138,
+      "note": null
+     },
+     {
+      "game_id": 21888,
+      "note": null
+     },
+     {
+      "game_id": 1141,
+      "note": null
+     },
+     {
+      "game_id": 1142,
+      "note": null
+     },
+     {
+      "game_id": 1145,
+      "note": null
+     },
+     {
+      "game_id": 1146,
+      "note": null
+     },
+     {
+      "game_id": 1147,
+      "note": null
+     },
+     {
+      "game_id": 491,
+      "note": null
+     },
+     {
+      "game_id": 1149,
+      "note": null
+     },
+     {
+      "game_id": 1182,
+      "note": null
+     },
+     {
+      "game_id": 314976,
+      "note": null
+     },
+     {
+      "game_id": 389434,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "metroidvania",
+    "label": "The exploration games",
+    "why": "Only the Symphony-style games, in release order, for readers who want that style alone.",
+    "games": [
+     {
+      "game_id": 1128,
+      "note": null
+     },
+     {
+      "game_id": 1132,
+      "note": null
+     },
+     {
+      "game_id": 1133,
+      "note": null
+     },
+     {
+      "game_id": 1134,
+      "note": null
+     },
+     {
+      "game_id": 1136,
+      "note": null
+     },
+     {
+      "game_id": 1138,
+      "note": null
+     },
+     {
+      "game_id": 1141,
+      "note": null
+     },
+     {
+      "game_id": 389434,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Three collections cover most of the series: Anniversary (NES, SNES, Game Boy, Genesis), Advance (GBA trilogy and Dracula X) and Dominus (DS trilogy and Haunted Castle). Advance and Dominus have rewind; Anniversary has one save state per game (https://worthplaying.com/article/2019/7/30/reviews/115431, https://www.nintendo.com/en-ca/store/products/castlevania-advance-collection-switch/, https://www.konami.com/games/castlevania/dominus_collection/us/en-us/).",
+   "Switch Online has only Bloodlines and Castlevania Legends; the NES and SNES games are not in its libraries (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+  ],
+  "fun_facts": [
+   "Konami called Belmont's Curse the first of numerous new Castlevania products for the series' 40th anniversary in 2026 (https://gameinformer.com/2026/02/13/konami-promises-numerous-new-castlevania-products-for-40th-anniversary)."
+  ],
+  "uncertain": [
+   "Vampire Killer's content and any digital re-release were not checked; only its absence from the modern collections is sourced.",
+   "The Adventure ReBirth's and Rondo's Wii Virtual Console releases are described as no longer sold based on the Wii Shop closure, which was not sourced here.",
+   "The Game Boy Kid Dracula's differences from the Famicom game and its re-release status were not checked.",
+   "Whether the Japanese Super Castlevania IV in the Anniversary Collection restores censored art was not confirmed.",
+   "Which language the TurboGrafx-16 and PC Engine Mini versions of Rondo of Blood use, and whether Castlevania Requiem and The Dracula X Chronicles are still sold digitally in December 2026.",
+   "That Requiem's Symphony of the Night runs at 60Hz is only reported by readers, so the guide does not claim it.",
+   "Differences between the PS2 and Xbox versions of Curse of Darkness were not researched.",
+   "Lords of Shadow Ultimate Edition's contents (DLC included) and PC performance were not confirmed; only its Steam title was.",
+   "Whether Harmony of Despair's online play still works, and whether it is still sold.",
+   "Belmont's Curse: no Digital Foundry or console comparison was found; the PS5, Xbox Series and PC versions are treated as equivalent.",
+   "No IGN guide pages were checked; tips come from Wikipedia, Nintendo Life, TCRF and PC Gamer. Well-known tips for Symphony of the Night and Aria of Sorrow were left out because no source was read.",
+   "The Lecarde Chronicles (a free fan game) has no entry."
+  ]
+ }
+]
