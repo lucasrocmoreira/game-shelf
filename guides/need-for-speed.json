@@ -1,0 +1,1701 @@
+[
+ {
+  "format": 2,
+  "id": 729,
+  "franchise": "Need for Speed",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "EA's arcade racing series, running since 1994. It has no single studio: EA Canada, Black Box, Criterion, Slightly Mad and Ghost Games each made their own kind of Need for Speed. The series swings between a few styles: exotic cars on scenic roads with police chases (the early games, Hot Pursuit 2, Criterion's Hot Pursuit and Most Wanted 2012, Rivals), tuner street racing with customisation (Underground, Underground 2, Most Wanted 2005, Carbon, the 2015 reboot, Heat, Unbound), and circuit sims (ProStreet, Shift, Shift 2). Two games share the name Most Wanted (2005 and 2012) and two share Hot Pursuit (1998's Need for Speed III and 2010). Many older games are no longer sold: EA delisted Carbon, Undercover, Shift, Shift 2 and The Run in 2021 (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers), and the 2010 Hot Pursuit in 2020 (https://delistedgames.com/?p=12072).",
+  "evolution": [
+   {
+    "period": "1994-2000",
+    "title": "Road & Track and the PC era",
+    "text": "The original game, NFS II, III: Hot Pursuit, High Stakes and Porsche Unleashed. PC and PlayStation versions often came from different studios and differ in content; High Stakes and Porsche Unleashed are the clearest cases (https://en.wikipedia.org/wiki/Need_for_Speed:_High_Stakes; https://en.wikipedia.org/wiki/Need_for_Speed:_Porsche_Unleashed)."
+   },
+   {
+    "period": "2002-2006",
+    "title": "Black Box and street racing",
+    "text": "Hot Pursuit 2 on PS2 (https://www.gamespot.com/reviews/need-for-speed-hot-pursuit-2-review/1900-2895260/), then Underground, Underground 2, Most Wanted and Carbon, which loosely share a story about street racing and police in fictional cities."
+   },
+   {
+    "period": "2007-2011",
+    "title": "Searching for a direction",
+    "text": "ProStreet, Undercover, Shift, Nitro, World, Shift 2 and The Run each tried something different. World was shut down in 2015 and five of these were delisted in 2021 (https://www.ea.com/en-gb/legal/service-updates/i-q; https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers)."
+   },
+   {
+    "period": "2010-2013",
+    "title": "Criterion",
+    "text": "The Burnout studio made Hot Pursuit (2010, remastered in 2020) and Most Wanted (2012), and co-developed Rivals, whose online services ended on 7 October 2025 (https://wccftech.com/ea-endings-need-for-speed-rivals-online-support-october-2025/)."
+   },
+   {
+    "period": "2015-2025",
+    "title": "Ghost Games reboot, then Criterion again",
+    "text": "The 2015 reboot, Payback and Heat by Ghost Games, then Criterion's Unbound, which stopped receiving updates in February 2025 as the team moved to Battlefield (https://www.gtplanet.net/need-for-speed-unbound-end-of-life-20250204/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 105,
+   "why": "Hot Pursuit Remastered is on every current platform including Switch, plays offline, and teaches the series' core of fast arcade racing and police chases in short events (https://gamingbolt.com/need-for-speed-hot-pursuit-remastered-vs-original-graphics-comparison-the-definitive-version). Heat is the next step for customisation and open-world chases."
+  },
+  "games": [
+   {
+    "game_id": 90,
+    "best": {
+     "name": "The Need for Speed: Special Edition (PC)",
+     "platforms": [
+      "DOS"
+     ]
+    },
+    "why": "The 1994 original, made with input from the magazine Road & Track: a handful of real sports cars, point-to-point and circuit tracks, and a police car that chases you on some roads. It started on 3DO and was then ported to DOS, PlayStation and Saturn. None of these versions is sold today, so it is a game for history and original hardware. The PC Special Edition is the most complete version.",
+    "pros": [
+     "Real car data and the Road & Track presentation gave it a simulation feel the later arcade games dropped.",
+     "The first appearance of the police chases that define the series."
+    ],
+    "cons": [
+     "Very few cars and tracks by later standards.",
+     "Not sold anywhere today; playing it means old discs and DOS or console emulation."
+    ],
+    "versions": [
+     {
+      "name": "The Need for Speed: Special Edition (PC)",
+      "platforms": [
+       "DOS"
+      ],
+      "best": true,
+      "pros": [
+       "The most content of any version, with extra tracks added to the PC release."
+      ],
+      "cons": [
+       "Needs DOSBox or an old Windows setup to run today."
+      ],
+      "verdict": "The version to try if you want to see where the series started.",
+      "avoid": null
+     },
+     {
+      "name": "The Need for Speed (3DO)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "3DO hardware is rare and expensive."
+      ],
+      "verdict": "For 3DO collectors only.",
+      "avoid": null
+     },
+     {
+      "name": "The Need for Speed (PS1 / Saturn)",
+      "platforms": [
+       "PS1",
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "Easy to play on common hardware."
+      ],
+      "cons": [
+       "Ports of the 3DO game with no real advantage over the PC edition."
+      ],
+      "verdict": "Fine if that is the hardware at hand.",
+      "avoid": null
+     }
+    ],
+    "skip": "Historically important but rough to play now; nothing later in the series depends on it.",
+    "requires": null
+   },
+   {
+    "game_id": 91,
+    "best": {
+     "name": "Need for Speed II: Special Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A short follow-up that dropped the police and focused on exotic cars (McLaren F1, Ferrari F50 and others) on fictional tracks around the world. PC and PS1 only. It is the weakest of the early games and is mostly of interest for completeness.",
+    "pros": [
+     "A wide set of 1990s supercars."
+    ],
+    "cons": [
+     "No police chases at all.",
+     "Very little content."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed II: Special Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "3D accelerator support and an extra track over the original PC release."
+      ],
+      "cons": [
+       "Not sold today; old Windows games like this need compatibility work."
+      ],
+      "verdict": "The fullest version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed II (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Plays on any PlayStation."
+      ],
+      "cons": [
+       "Lower detail than the accelerated PC version."
+      ],
+      "verdict": "For PS1 collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "The thinnest early entry; skip straight to Hot Pursuit (NFS III).",
+    "requires": null
+   },
+   {
+    "game_id": 92,
+    "best": {
+     "name": "Need for Speed III: Hot Pursuit (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The game that introduced Hot Pursuit: you race while the police try to stop you with roadblocks and spike strips. It had PC and PS1 versions made by different teams. Neither is sold today, but it remains one of the best-liked early entries.",
+    "pros": [
+     "Hot Pursuit mode, the core idea that later games keep returning to.",
+     "Track design that still holds up."
+    ],
+    "cons": [
+     "Not available on any current store."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed III: Hot Pursuit (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Higher resolution with 3D acceleration and a large modding scene for extra cars."
+      ],
+      "cons": [
+       "Needs fan patches to run well on modern Windows."
+      ],
+      "verdict": "The version most fans play today.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed III: Hot Pursuit (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Easy to run on original hardware or emulation."
+      ],
+      "cons": [
+       "Lower detail than the PC version."
+      ],
+      "verdict": "Fine on PlayStation.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 93,
+    "best": {
+     "name": "Need for Speed: High Stakes (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "High Stakes added car damage and races where the loser forfeits a car. The PC and PS1 versions were built by different studios and differ a lot: the PS1 version by EA Canada keeps High Stakes as an optional two-player mode, while the PC version by EA Seattle builds it into a tiered career (https://en.wikipedia.org/wiki/Need_for_Speed:_High_Stakes).",
+    "pros": [
+     "Damage that affects performance, new for the series.",
+     "The pink-slip High Stakes races give the career real stakes."
+    ],
+    "cons": [
+     "Not sold today."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: High Stakes (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Career mode with tiers, online play for up to eight players, higher-polygon cars, 3D dashboards and nine tracks carried over from Hot Pursuit (https://en.wikipedia.org/wiki/Need_for_Speed:_High_Stakes).",
+       "Won Computer Gaming World's Racing Game of the Year (https://en.wikipedia.org/wiki/Need_for_Speed:_High_Stakes)."
+      ],
+      "cons": [
+       "Critics found keyboard controls awkward; use a gamepad or wheel (https://en.wikipedia.org/wiki/Need_for_Speed:_High_Stakes)."
+      ],
+      "verdict": "The fuller game: more content and a real career.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: High Stakes (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Two-player split screen and strong reviews (IGN 8.8 against 7.5 on PC) (https://en.wikipedia.org/wiki/Need_for_Speed:_High_Stakes)."
+      ],
+      "cons": [
+       "Inconsistent frame rate, and High Stakes is only a two-player mode rather than the career structure (https://en.wikipedia.org/wiki/Need_for_Speed:_High_Stakes)."
+      ],
+      "verdict": "Pick it for couch multiplayer.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 94,
+    "best": {
+     "name": "Need for Speed: Porsche Unleashed (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A Porsche-only game that runs through the company's history from 1950 to 2000, with more realistic handling than the earlier games. The PC and PS1 versions are effectively different games: EA Canada made the PC version, Eden Studios made the PS1 one (https://en.wikipedia.org/wiki/Need_for_Speed:_Porsche_Unleashed). The PC version is the one that made its reputation.",
+    "pros": [
+     "The Evolution mode walks you through Porsche's history car by car.",
+     "The handling model rewards smooth driving more than any earlier entry."
+    ],
+    "cons": [
+     "Only one make of car.",
+     "Not sold today."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Porsche Unleashed (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The better received version: PC Gamer US gave it 94 percent and named it the best racing game of 2000 (https://en.wikipedia.org/wiki/Need_for_Speed:_Porsche_Unleashed)."
+      ],
+      "cons": [
+       "No police pursuit modes (https://en.wikipedia.org/wiki/Need_for_Speed:_Porsche_Unleashed)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Porsche Unleashed (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Has an exclusive chase mode where a second player can drive the police car (https://en.wikipedia.org/wiki/Need_for_Speed:_Porsche_Unleashed)."
+      ],
+      "cons": [
+       "Mixed reviews, from IGN's 8.3 to GameSpot's 5.9 (https://en.wikipedia.org/wiki/Need_for_Speed:_Porsche_Unleashed)."
+      ],
+      "verdict": "For PS1 players who want the cop mode.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Porsche Unleashed (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "A separate 2004 game by Pocketeers with mixed reviews, Metacritic 62 (https://en.wikipedia.org/wiki/Need_for_Speed:_Porsche_Unleashed)."
+      ],
+      "verdict": "Not a substitute for the PC game.",
+      "avoid": "A weak, unrelated handheld game sold under the same name."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 95,
+    "best": {
+     "name": "Need for Speed: Hot Pursuit 2 (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Hot Pursuit returns with arcade handling, long scenic tracks and a career in which you can also play as the police. Black Box made the PS2 version; EA Seattle made the Xbox and GameCube versions, and the PC got a port of those (https://www.gamespot.com/reviews/need-for-speed-hot-pursuit-2-review/1900-2895260/). The PS2 version is clearly the better game.",
+    "pros": [
+     "Fast, readable pursuit racing with helicopters and spike strips.",
+     "A separate police career."
+    ],
+    "cons": [
+     "No open world or customisation, which later games made standard.",
+     "Not sold today."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Hot Pursuit 2 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "More detailed cars with visible damage, an extreme handling setting, rewards for risky driving, about a dozen more cars and a three-strike police rule (https://www.gamespot.com/reviews/need-for-speed-hot-pursuit-2-review/1900-2895260/)."
+      ],
+      "cons": [
+       "Lower resolution than the PC version."
+      ],
+      "verdict": "The best version by a wide margin.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Hot Pursuit 2 (Xbox / GameCube / PC)",
+      "platforms": [
+       "Xbox",
+       "GameCube",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "PC supports higher resolutions (https://www.gamespot.com/reviews/need-for-speed-hot-pursuit-2-review/1900-2895260/)."
+      ],
+      "cons": [
+       "No car damage, floaty handling with a slight input delay, a one-strike police rule and fewer cars on PC; the PC online service ended in 2014 (https://www.gamespot.com/reviews/need-for-speed-hot-pursuit-2-review/1900-2895260/; https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "Only if the PS2 version is not an option.",
+      "avoid": "A tamer, different build of the game; GameSpot calls these versions noticeably weaker."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 96,
+    "best": {
+     "name": "Need for Speed: Underground (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The reboot into tuner culture: night-time city circuits, drag and drift events, and visual and performance customisation, inspired by The Fast and the Furious. There is no open world yet; races are picked from a menu. It sold enormously and set the template for the next five years.",
+    "pros": [
+     "Drift and drag modes add variety beyond circuit racing.",
+     "Customisation that changes how the car looks and performs."
+    ],
+    "cons": [
+     "Menu-based structure with no free roam.",
+     "Rubber-band AI that catches up no matter how well you drive."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Underground (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Higher resolution than the consoles; ThirteenAG's widescreen fix covers it (https://thirteenag.github.io/wfp#nfsu2)."
+      ],
+      "cons": [
+       "Not sold today; needs the fan fix for widescreen."
+      ],
+      "verdict": "Best looking, with fixes applied.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Underground (PS2 / Xbox / GameCube)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Plays well with a pad on original hardware."
+      ],
+      "cons": [
+       "Lower resolution; PS2 online is long gone (https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "A good choice on original consoles.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 97,
+    "best": {
+     "name": "Need for Speed: Underground 2 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Underground 2 opens the city of Bayview for free driving between events, adds SUVs, and makes customisation much deeper. It is still the fan favourite for car tuning. GameSpot found the Xbox controls best and the GameCube version weakest (https://www.gamespot.com/reviews/need-for-speed-underground-2-review/1900-6113360/). On PC it needs a fan widescreen patch (https://www.wsgf.org/dr/need-speed-underground-2).",
+    "pros": [
+     "The deepest visual customisation in the series until the reboot era.",
+     "An open city with shops and hidden events to find."
+    ],
+    "cons": [
+     "A lot of driving between events, and weak AI (https://www.gamespot.com/reviews/need-for-speed-underground-2-review/1900-6113360/).",
+     "Heavy product placement and no damage modelling (https://www.gamespot.com/reviews/need-for-speed-underground-2-review/1900-6113360/)."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Underground 2 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Slightly sharper than PS2 and runs at higher resolutions; ThirteenAG's patch adds proper widescreen and handles cutscenes (https://www.wsgf.org/dr/need-speed-underground-2)."
+      ],
+      "cons": [
+       "Poor keyboard controls, so use a gamepad (https://www.gamespot.com/reviews/need-for-speed-underground-2-review/1900-6113360/); not sold today."
+      ],
+      "verdict": "The best version with the widescreen fix and a pad.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Underground 2 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The heaviest motion blur and effects of the console versions (https://www.gamespot.com/reviews/need-for-speed-underground-2-review/1900-6113360/)."
+      ],
+      "cons": [
+       "Lowest resolution of the main versions."
+      ],
+      "verdict": "A good choice on original hardware or emulation.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Underground 2 (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Slightly sharper than PS2 and the best controls thanks to analog triggers (https://www.gamespot.com/reviews/need-for-speed-underground-2-review/1900-6113360/)."
+      ],
+      "cons": [
+       "Online services are gone (https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "The best console version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Underground 2 (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "No online play and an unstable frame rate that gets worse in split screen (https://www.gamespot.com/reviews/need-for-speed-underground-2-review/1900-6113360/)."
+      ],
+      "verdict": "Only if nothing else is available.",
+      "avoid": "The frame rate hurts some races."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On PC, install the widescreen fix before the first run; it also lets cutscenes be pillarboxed instead of stretched (https://www.wsgf.org/dr/need-speed-underground-2)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 98,
+    "best": {
+     "name": "Need for Speed: Most Wanted (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2005 Most Wanted, not to be confused with the 2012 game. It moves from night to daytime, brings back police chases in an open city, and frames the career around the Blacklist of 15 rivals. Most fans consider it the high point of the series. EA Black Box made the PC version and EA Canada the console ones (https://tcrf.net/Need_for_Speed:_Most_Wanted_(2005)). It launched alongside the Xbox 360, where it was one of the first games to look next-generation, with some stutter and texture pop-in (https://www.gamespot.com/reviews/need-for-speed-most-wanted-review/1900-6140037/).",
+    "pros": [
+     "Escalating police pursuits with heat levels, roadblocks and pursuit breakers.",
+     "The Blacklist gives the career clear goals and memorable rivals."
+    ],
+    "cons": [
+     "Rubber-band AI in Blacklist races.",
+     "Online on the 360 was racing only, with no pursuit modes (https://www.gamespot.com/reviews/need-for-speed-most-wanted-review/1900-6140037/)."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Most Wanted (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at any resolution and frame rate with fan fixes; the PC version has the most active modding scene."
+      ],
+      "cons": [
+       "Not sold digitally today and its online service is gone (https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "The best way to play it now.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Most Wanted (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The best looking console version, sharp on an HDTV (https://www.gamespot.com/reviews/need-for-speed-most-wanted-review/1900-6140037/)."
+      ],
+      "cons": [
+       "Stutter and texture pop-in when turning (https://www.gamespot.com/reviews/need-for-speed-most-wanted-review/1900-6140037/)."
+      ],
+      "verdict": "The best console choice.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Most Wanted (PS2 / Xbox / GameCube)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Same career and police chases."
+      ],
+      "cons": [
+       "Lower detail than PC and 360."
+      ],
+      "verdict": "Fine on original sixth-generation hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Most Wanted 5-1-0 (PSP) and DS/GBA versions",
+      "platforms": [
+       "PSP",
+       "DS",
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Different, smaller games without the open city."
+      ],
+      "verdict": "Not a substitute.",
+      "avoid": "Separate handheld games under the same name."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 99,
+    "best": {
+     "name": "Need for Speed: Carbon (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Carbon continues the Most Wanted story in Palmont City, adds canyon duels and a crew of AI wingmen, and lets you sculpt body parts with Autosculpt. It is shorter and easier than Most Wanted. Every version was delisted in 2021 and its online servers shut on 31 August 2021 (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers; https://www.ea.com/en-gb/legal/service-updates/i-q).",
+    "pros": [
+     "Canyon duels, a tense new event type.",
+     "Autosculpt customisation."
+    ],
+    "cons": [
+     "A short career with weaker police chases than Most Wanted.",
+     "Night-only city."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Carbon (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Highest resolution and frame rate; playable offline."
+      ],
+      "cons": [
+       "Delisted in 2021, so only existing copies or discs (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers)."
+      ],
+      "verdict": "The best version for anyone with a copy.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Carbon (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "HD visuals on console."
+      ],
+      "cons": [
+       "Online gone since 2021 (https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "A good console choice.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Carbon (PS2 / Xbox / GameCube / Wii)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube",
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Same career."
+      ],
+      "cons": [
+       "Lower detail."
+      ],
+      "verdict": "Fine on older hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 100,
+    "best": {
+     "name": "Need for Speed: ProStreet (PC / PS3 / Xbox 360)",
+     "platforms": [
+      "Steam",
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "ProStreet leaves the city for organised track days with grip, drag, drift and speed events, and adds real damage. It was poorly received by fans who wanted street racing, and its online services are closed (https://www.ea.com/en-gb/legal/service-updates/i-q).",
+    "pros": [
+     "Damage that matters, and tuning that changes handling.",
+     "Speed challenge events on long closed roads."
+    ],
+    "cons": [
+     "No police and no open world.",
+     "A long, repetitive career."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: ProStreet (PC / PS3 / Xbox 360)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The full-detail version with all event types."
+      ],
+      "cons": [
+       "Online services shut down (https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "The version to choose if you play it.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: ProStreet (PS2 / Wii / PSP / DS)",
+      "platforms": [
+       "PS2",
+       "Wii",
+       "PSP",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable on PSP."
+      ],
+      "cons": [
+       "Reduced versions of the game; the DS online service shut in 2014 (https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "Only on that hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": "A track-day racer that drops what the series is known for; skippable unless you want a Need for Speed take on circuit racing.",
+    "requires": null
+   },
+   {
+    "game_id": 101,
+    "best": {
+     "name": "Need for Speed: Undercover (PC / PS3 / Xbox 360)",
+     "platforms": [
+      "Steam",
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "Undercover returns to open-world police chases in Tri-City Bay with an undercover-cop story told in live-action scenes. It was rushed and criticised, and EA delisted it in 2021 and shut its servers on 31 August 2021 (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers; https://www.ea.com/en-gb/legal/service-updates/i-q).",
+    "pros": [
+     "Large open world with highway pursuits."
+    ],
+    "cons": [
+     "Weak AI and a short, easy career.",
+     "Delisted since 2021."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Undercover (PC / PS3 / Xbox 360)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The full open world."
+      ],
+      "cons": [
+       "Delisted and online gone (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers)."
+      ],
+      "verdict": "The only full version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Undercover (PS2 / Wii / PSP / DS)",
+      "platforms": [
+       "PS2",
+       "Wii",
+       "PSP",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Plays on older or handheld hardware."
+      ],
+      "cons": [
+       "Reduced versions; DS and PSP online closed (https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "Only on that hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": "Most Wanted (2005) does the same open-world police chases much better.",
+    "requires": null
+   },
+   {
+    "game_id": 102,
+    "best": {
+     "name": "Need for Speed: Shift (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Shift, made by Slightly Mad Studios, turns the series into a circuit sim with a cockpit view that shakes and blurs to sell the speed. It was a surprise success. Delisted in 2021 with servers closed on 31 August 2021 (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers; https://www.ea.com/en-gb/legal/service-updates/i-q).",
+    "pros": [
+     "An excellent cockpit view.",
+     "Real licensed circuits."
+    ],
+    "cons": [
+     "No street racing or police.",
+     "Handling that many found twitchy on a pad."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Shift (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Best for wheels and higher frame rates."
+      ],
+      "cons": [
+       "Delisted since 2021 (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers)."
+      ],
+      "verdict": "The version for wheel users.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Shift (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Comfortable on a pad."
+      ],
+      "cons": [
+       "Lower frame rate than PC."
+      ],
+      "verdict": "Fine on console.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Shift (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "A much smaller game."
+      ],
+      "verdict": "Only for PSP players.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shift 2 Unleashed is the same idea done better.",
+    "requires": null
+   },
+   {
+    "game_id": 103,
+    "best": {
+     "name": "Need for Speed: Nitro (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Nitro is a cartoonish arcade racer for Wii and DS by EA Montreal, aimed at younger players, with tags that colour the track in your style. It shares only the name with the main games.",
+    "pros": [
+     "Bright, simple racing that suits the Wii Remote."
+    ],
+    "cons": [
+     "Shallow content and no open world."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Nitro (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "The full home version with four-player split screen."
+      ],
+      "cons": [
+       "Standard-definition only."
+      ],
+      "verdict": "The main version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Nitro (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "A smaller game."
+      ],
+      "verdict": "For DS players.",
+      "avoid": null
+     }
+    ],
+    "skip": "A light kids' racer with little in common with the rest of the series.",
+    "requires": null
+   },
+   {
+    "game_id": 104,
+    "best": {
+     "name": "Need for Speed: World (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "World was a free-to-play online game for PC set in the Rockport and Palmont maps of Most Wanted and Carbon. EA shut it down on 14 July 2015 (https://www.ea.com/en-gb/legal/service-updates/i-q), so it cannot be played officially.",
+    "pros": [
+     "Reused the beloved Most Wanted and Carbon cities."
+    ],
+    "cons": [
+     "Shut down since 2015 (https://www.ea.com/en-gb/legal/service-updates/i-q).",
+     "Free-to-play grind with paid power-ups."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: World (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "No longer playable officially.",
+      "avoid": null
+     }
+    ],
+    "skip": "Offline since 2015; Most Wanted (2005) is the same city without the monetisation.",
+    "requires": null
+   },
+   {
+    "game_id": 105,
+    "best": {
+     "name": "Need for Speed: Hot Pursuit Remastered (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Criterion's Hot Pursuit, made by the Burnout team: pure arcade racing as either racer or cop across Seacrest County, with Autolog comparing your times with friends. The original (2010) was delisted in October 2020 when EA announced the Remastered version (https://delistedgames.com/?p=12072). The Remastered (2020) adds higher car detail, longer draw distance and sharper reflections (https://gamingbolt.com/need-for-speed-hot-pursuit-remastered-vs-original-graphics-comparison-the-definitive-version), and is the version to buy today.",
+    "pros": [
+     "Clean, fast racing with cop and racer careers.",
+     "Autolog keeps short events replayable."
+    ],
+    "cons": [
+     "Linear event list; the free-roam mode is empty (https://www.nintendolife.com/reviews/nintendo-switch/need_for_speed_hot_pursuit_remastered).",
+     "No customisation."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Hot Pursuit Remastered (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Only version that reaches 4K at 60 fps (https://gamingbolt.com/need-for-speed-hot-pursuit-remastered-vs-original-graphics-comparison-the-definitive-version).",
+       "Sold on current stores."
+      ],
+      "cons": [],
+      "verdict": "The best version if your PC can run it.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Hot Pursuit Remastered (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "1080p30 on base consoles; PS4 Pro and One X offer 4K30 or a 1080p60 performance mode (https://gamingbolt.com/need-for-speed-hot-pursuit-remastered-vs-original-graphics-comparison-the-definitive-version)."
+      ],
+      "cons": [
+       "No 4K60 option (https://gamingbolt.com/need-for-speed-hot-pursuit-remastered-vs-original-graphics-comparison-the-definitive-version)."
+      ],
+      "verdict": "The best console choice; use the performance mode.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Hot Pursuit Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable; 1080p docked and 720p handheld (https://www.nintendolife.com/reviews/nintendo-switch/need_for_speed_hot_pursuit_remastered)."
+      ],
+      "cons": [
+       "30 fps, with rare stutter in rain at night with many police (https://www.nintendolife.com/reviews/nintendo-switch/need_for_speed_hot_pursuit_remastered)."
+      ],
+      "verdict": "Good for handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Hot Pursuit (2010, PS3 / Xbox 360 / PC)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "720p and 30 fps on consoles (https://gamingbolt.com/need-for-speed-hot-pursuit-remastered-vs-original-graphics-comparison-the-definitive-version); delisted in October 2020 (https://delistedgames.com/?p=12072)."
+      ],
+      "verdict": "No reason to choose it over the Remastered.",
+      "avoid": "Superseded by the Remastered and no longer sold."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The Remastered's performance mode on PS4 Pro (and on PS5 through backwards compatibility) doubles the frame rate at 1080p (https://gamingbolt.com/need-for-speed-hot-pursuit-remastered-vs-original-graphics-comparison-the-definitive-version)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 7115,
+    "best": {
+     "name": "Need for Speed: Shift 2 Unleashed (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Shift 2 Unleashed refines Shift with a helmet camera, better handling and night racing. Slightly Mad later built Project CARS on the same ideas. Delisted in 2021 and offline since 31 August 2021 (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers; https://www.ea.com/en-gb/legal/service-updates/i-q).",
+    "pros": [
+     "The helmet cam, which turns your head into corners.",
+     "Night races and a broad car list."
+    ],
+    "cons": [
+     "Handling still feels uneven on a pad without tuning."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Shift 2 Unleashed (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Best for wheels and frame rate."
+      ],
+      "cons": [
+       "Delisted (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers)."
+      ],
+      "verdict": "The best version for anyone with a copy.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Shift 2 Unleashed (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Fine on a pad."
+      ],
+      "cons": [
+       "Lower frame rate."
+      ],
+      "verdict": "Fine on console.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 526,
+    "best": {
+     "name": "Need for Speed: The Run (PC / PS3 / Xbox 360)",
+     "platforms": [
+      "Steam",
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "The Run is a story-driven race from San Francisco to New York, built on the Frostbite engine, with short on-foot action scenes. The campaign takes only a few hours. Delisted in 2021 and offline since 31 August 2021 (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers; https://www.ea.com/en-gb/legal/service-updates/i-q).",
+    "pros": [
+     "Varied scenery across the whole United States.",
+     "A focused, cinematic campaign."
+    ],
+    "cons": [
+     "Very short.",
+     "Quick-time-event scenes that add little."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: The Run (PC / PS3 / Xbox 360)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The full game."
+      ],
+      "cons": [
+       "Delisted (https://videogameschronicle.com/news/ea-has-pulled-five-need-for-speed-games-from-sale-and-will-be-shutting-down-their-servers)."
+      ],
+      "verdict": "The only full version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: The Run (Wii / 3DS)",
+      "platforms": [
+       "Wii",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable on 3DS."
+      ],
+      "cons": [
+       "Separate, smaller games."
+      ],
+      "verdict": "Not a substitute.",
+      "avoid": null
+     }
+    ],
+    "skip": "A short curiosity; fine to skip.",
+    "requires": null
+   },
+   {
+    "game_id": 3193,
+    "best": {
+     "name": "Need for Speed: Most Wanted (2012) (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Criterion's 2012 Most Wanted shares a name with the 2005 game but is a different game: an open city (Fairhaven) where every car is found parked in the world and can be driven at once, Burnout-style takedowns, and Autolog everywhere. The Wii U version (Most Wanted U, 2013) is the best console version according to Digital Foundry (https://www.nintendolife.com/news/2013/03/digital_foundry_need_for_speed_most_wanted_u_delivers_as_definitive_console_version), but its online play ended with Nintendo's Wii U shutdown in April 2024 (https://www.ea.com/en-gb/legal/service-updates/i-q).",
+    "pros": [
+     "Every car is available from the start once found.",
+     "Dense, fast open city built for chases."
+    ],
+    "cons": [
+     "No customisation and thin progression.",
+     "No story to speak of."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Most Wanted (2012) (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Highest texture and lighting quality (https://www.nintendolife.com/news/2013/03/digital_foundry_need_for_speed_most_wanted_u_delivers_as_definitive_console_version)."
+      ],
+      "cons": [],
+      "verdict": "The best version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Most Wanted U (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Textures between PS3/360 and top PC settings, darker natural night lighting and a smoother frame rate; GamePad off-screen play (https://www.nintendolife.com/news/2013/03/digital_foundry_need_for_speed_most_wanted_u_delivers_as_definitive_console_version)."
+      ],
+      "cons": [
+       "Online limited to six players (https://www.nintendolife.com/news/2013/03/digital_foundry_need_for_speed_most_wanted_u_delivers_as_definitive_console_version), and Wii U online ended in April 2024 (https://www.ea.com/en-gb/legal/service-updates/i-q)."
+      ],
+      "verdict": "The best console version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Most Wanted (2012) (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same game."
+      ],
+      "cons": [
+       "Lower detail and a less stable frame rate than Wii U (https://www.nintendolife.com/news/2013/03/digital_foundry_need_for_speed_most_wanted_u_delivers_as_definitive_console_version)."
+      ],
+      "verdict": "Fine.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Most Wanted (2012) (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "A real portable version of the open city."
+      ],
+      "cons": [
+       "Reduced detail."
+      ],
+      "verdict": "Good for portable play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 2074,
+    "best": {
+     "name": "Need for Speed: Rivals (PS4 / Xbox One)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "Rivals, by Ghost Games with Criterion, blends Hot Pursuit's cop-versus-racer careers with an open world (Redview County) where other players drop in. Its online services ended on 7 October 2025 on every platform; single-player still works (https://wccftech.com/ea-endings-need-for-speed-rivals-online-support-october-2025/; https://www.carthrottle.com/news/ea-taking-decade-old-need-speed-game-offline). It was still on sale in mid-2025 (https://www.playstationlifestyle.net/2025/07/10/ps3-ps4-game-need-for-speed-rivals-shutting-down/).",
+    "pros": [
+     "Cop and racer careers in a shared open world.",
+     "Dynamic weather and pursuit tech."
+    ],
+    "cons": [
+     "Online features (AllDrive) are gone since October 2025 (https://www.carthrottle.com/news/ea-taking-decade-old-need-speed-game-offline).",
+     "Repetitive event list."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Rivals (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Plays on PS5 and Xbox Series by backwards compatibility (https://wccftech.com/ea-endings-need-for-speed-rivals-online-support-october-2025/)."
+      ],
+      "cons": [
+       "Online trophies and AllDrive no longer work (https://www.playstationlifestyle.net/2025/07/10/ps3-ps4-game-need-for-speed-rivals-shutting-down/)."
+      ],
+      "verdict": "The best version to play now.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Rivals (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Higher resolution."
+      ],
+      "cons": [
+       "Delisting risk after the server shutdown, like earlier NFS games (https://www.carthrottle.com/news/ea-taking-decade-old-need-speed-game-offline)."
+      ],
+      "verdict": "Fine if PC is the only option.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed: Rivals (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same game."
+      ],
+      "cons": [
+       "Lower detail."
+      ],
+      "verdict": "Only on that hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 26297,
+    "best": {
+     "name": "Need for Speed: No Limits (Mobile)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "No Limits is a free-to-play mobile game by Firemonkeys with short races, car upgrades and timers.",
+    "pros": [
+     "Short races suited to phones."
+    ],
+    "cons": [
+     "Energy timers and paid upgrades."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: No Limits (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A free-to-play mobile game with little to offer next to the console games.",
+    "requires": null
+   },
+   {
+    "game_id": 10965,
+    "best": {
+     "name": "Need for Speed (2015) (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2015 reboot by Ghost Games: a night-only city (Ventura Bay), deep customisation and a live-action story. It needs a permanent internet connection. The PC version came months after the consoles.",
+    "pros": [
+     "Deep visual and handling tuning.",
+     "Night lighting that looks good even today."
+    ],
+    "cons": [
+     "Always online, even for solo play.",
+     "Weak police and an irritating story."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed (2015) (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Unlocked frame rate and added manual transmission at launch."
+      ],
+      "cons": [
+       "Still needs an online connection."
+      ],
+      "verdict": "The best version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed (2015) (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on PS5 and Xbox Series by backwards compatibility."
+      ],
+      "cons": [
+       "30 fps."
+      ],
+      "verdict": "Fine on console.",
+      "avoid": null
+     }
+    ],
+    "skip": "Heat does the same night racing and customisation better, and plays offline.",
+    "requires": null
+   },
+   {
+    "game_id": 36662,
+    "best": {
+     "name": "Need for Speed: Payback (PC / PS4 / Xbox One)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Xbox One",
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "Payback is a heist-movie story in Fortune Valley with off-road and drag racing, built around random Speed Card upgrades that drew heavy criticism for grind.",
+    "pros": [
+     "Large map with varied off-road areas."
+    ],
+    "cons": [
+     "Speed Card progression that turns upgrading into a slot machine.",
+     "Scripted chases instead of real pursuits."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed: Payback (PC / PS4 / Xbox One)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "The same game everywhere; PC runs at higher frame rates."
+      ],
+      "cons": [],
+      "verdict": "Any version; pick by hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest of the modern games; Heat replaced its progression with a better one.",
+    "requires": null
+   },
+   {
+    "game_id": 119161,
+    "best": {
+     "name": "Need for Speed Heat (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Heat splits Palm City into day and night: daytime sanctioned races pay bank to buy cars and parts, while night races earn Rep but put it at risk, since a police bust before you return to a garage loses it (https://pcgamer.com/need-for-speed-heat-review). PC Gamer called it the best Need for Speed in years (https://pcgamer.com/need-for-speed-heat-review).",
+    "pros": [
+     "The day and night risk loop gives the police real weight.",
+     "Deep customisation and handling tuning."
+    ],
+    "cons": [
+     "Obnoxious characters and story (https://pcgamer.com/need-for-speed-heat-review)."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed Heat (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Higher frame rates than consoles."
+      ],
+      "cons": [
+       "Limited graphics options and some menu quirks, such as Tab instead of Escape (https://pcgamer.com/need-for-speed-heat-review)."
+      ],
+      "verdict": "The best version.",
+      "avoid": null
+     },
+     {
+      "name": "Need for Speed Heat (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on PS5 and Xbox Series by backwards compatibility."
+      ],
+      "cons": [
+       "Lower frame rate than PC."
+      ],
+      "verdict": "Good on console.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 219442,
+    "best": {
+     "name": "Need for Speed Unbound (PC / PS5 / Xbox Series)",
+     "platforms": [
+      "Steam",
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "Criterion's Unbound (2022) adds cel-shaded effects and characters over realistic cars in Lakeshore City, keeps Heat's risk and police systems, and sets races in weekly cycles. It is current-generation only. Criterion ended support in February 2025 after Volume 9, which added the first motorbike, and EA released an Ultimate Collection with all the post-launch content (https://www.gtplanet.net/need-for-speed-unbound-end-of-life-20250204/).",
+    "pros": [
+     "Stylised effects that stand out from the rest of the series.",
+     "Strong police chases and a weekly structure that makes money matter."
+    ],
+    "cons": [
+     "No further updates since early 2025 (https://www.gtplanet.net/need-for-speed-unbound-end-of-life-20250204/).",
+     "The comic effects are divisive."
+    ],
+    "versions": [
+     {
+      "name": "Need for Speed Unbound (PC / PS5 / Xbox Series)",
+      "platforms": [
+       "Steam",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "The same game on each; Ultimate Collection bundles all extra content (https://www.gtplanet.net/need-for-speed-unbound-end-of-life-20250204/)."
+      ],
+      "cons": [],
+      "verdict": "Any version; buy the Ultimate Collection.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every main game by release. There is no real continuity, apart from the loose Underground 2, Most Wanted (2005) and Carbon arc.",
+    "games": [
+     {
+      "game_id": 90,
+      "note": null
+     },
+     {
+      "game_id": 91,
+      "note": null
+     },
+     {
+      "game_id": 92,
+      "note": null
+     },
+     {
+      "game_id": 93,
+      "note": null
+     },
+     {
+      "game_id": 94,
+      "note": null
+     },
+     {
+      "game_id": 95,
+      "note": null
+     },
+     {
+      "game_id": 96,
+      "note": null
+     },
+     {
+      "game_id": 97,
+      "note": null
+     },
+     {
+      "game_id": 98,
+      "note": "the 2005 game"
+     },
+     {
+      "game_id": 99,
+      "note": "follows on from Most Wanted 2005"
+     },
+     {
+      "game_id": 100,
+      "note": null
+     },
+     {
+      "game_id": 101,
+      "note": null
+     },
+     {
+      "game_id": 102,
+      "note": null
+     },
+     {
+      "game_id": 103,
+      "note": "Wii and DS"
+     },
+     {
+      "game_id": 104,
+      "note": "offline since 2015"
+     },
+     {
+      "game_id": 105,
+      "note": null
+     },
+     {
+      "game_id": 7115,
+      "note": null
+     },
+     {
+      "game_id": 526,
+      "note": null
+     },
+     {
+      "game_id": 3193,
+      "note": "the 2012 game, unrelated to 2005"
+     },
+     {
+      "game_id": 2074,
+      "note": null
+     },
+     {
+      "game_id": 26297,
+      "note": "mobile"
+     },
+     {
+      "game_id": 10965,
+      "note": null
+     },
+     {
+      "game_id": 36662,
+      "note": null
+     },
+     {
+      "game_id": 119161,
+      "note": null
+     },
+     {
+      "game_id": 219442,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "The strongest games, current ones first, then the classics that need older hardware or a PC copy.",
+    "preferred": true,
+    "preferred_why": "The games do not depend on each other and many of the best older ones are delisted, so starting with what is sold today and then going back to the classics avoids both the weak entries and the hardest-to-find ones.",
+    "games": [
+     {
+      "game_id": 105,
+      "note": "Remastered"
+     },
+     {
+      "game_id": 119161,
+      "note": null
+     },
+     {
+      "game_id": 219442,
+      "note": null
+     },
+     {
+      "game_id": 3193,
+      "note": null
+     },
+     {
+      "game_id": 2074,
+      "note": "offline only since October 2025"
+     },
+     {
+      "game_id": 98,
+      "note": "the 2005 game, the series high point"
+     },
+     {
+      "game_id": 97,
+      "note": null
+     },
+     {
+      "game_id": 99,
+      "note": null
+     },
+     {
+      "game_id": 95,
+      "note": "PS2 version"
+     },
+     {
+      "game_id": 7115,
+      "note": "for sim fans"
+     },
+     {
+      "game_id": 94,
+      "note": "PC version"
+     },
+     {
+      "game_id": 92,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Check the year: Most Wanted (2005) and Most Wanted (2012), and Hot Pursuit (1998, Need for Speed III) and Hot Pursuit (2010), are different games."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether Need for Speed Rivals is still sold after its online shutdown in October 2025; it was on the PlayStation Store in July 2025.",
+   "Whether Most Wanted (2012), Shift-era PC versions or the 2015 game are still sold on Steam and the EA App as of December 2026.",
+   "Whether Unbound's and Heat's online servers are still running in December 2026; EA's retirement list showed no scheduled shutdown for them as of late 2025.",
+   "Exact content differences between the PC and PS1 versions of NFS III: Hot Pursuit, and the content of the 1996 PC Special Edition of the first game.",
+   "Console frame rates of Heat and the 2015 game on PS5 and Xbox Series through backwards compatibility.",
+   "Whether No Limits is still running on mobile.",
+   "Fan-run servers exist for World, but this guide did not verify their current state.",
+   "Rivals on PC is widely reported to be locked to 30 fps, so the console version is preferred here; this was not checked against a source."
+  ]
+ }
+]
