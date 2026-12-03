@@ -1,0 +1,2058 @@
+[
+ {
+  "format": 2,
+  "id": 942,
+  "franchise": "Tales of",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Bandai Namco's (originally Namco's) series of anime-styled Japanese role-playing games, begun by Wolf Team with Tales of Phantasia in 1995. Every game is built on the Linear Motion Battle System, real-time combat on a battle field where combos of artes are strung together, and on skits, optional conversations between party members. Almost every mainline game is a standalone story in its own world; the few direct sequels are Destiny 2, Dawn of the New World and Xillia 2, and Zestiria and Berseria share a world. Many entries never left Japan, so for several games the real choice is between a Japanese original with a fan translation and nothing. Since 2023 a remaster line has brought Symphonia, Graces f, Xillia, Berseria and Eternia to current systems (https://en.wikipedia.org/wiki/Tales_(video_game_series)).",
+  "evolution": [
+   {
+    "period": "1995-2002",
+    "title": "Wolf Team and the PlayStation games",
+    "text": "Tales of Phantasia (1995, Super Famicom) set the pattern, and was remade on PS1 in 1998 and twice more on PSP. Tales of Destiny (1997) and Tales of Eternia (2000, released in North America as Tales of Destiny II) followed; the real Tales of Destiny 2 (2002) stayed in Japan (https://en.wikipedia.org/wiki/Tales_of_Destiny_2). Namco took over the studio in 2003 as Namco Tales Studio (https://en.wikipedia.org/wiki/Tales_(video_game_series))."
+   },
+   {
+    "period": "2003-2008",
+    "title": "3D and the series' best-known games",
+    "text": "Tales of Symphonia (2003, GameCube) was the first 3D mainline game and the series' Western breakthrough; Rebirth (2004), Legendia and Abyss (2005) came on PS2, and outside studios made DS side games (Tempest with Dimps, Innocence with Alfa System, https://en.wikipedia.org/wiki/Tales_of_Innocence). Tales of Vesperia (2008, Xbox 360) was the first HD game; its PS3 version added content that reached the West only with the 2019 Definitive Edition (https://www.pushsquare.com/reviews/ps4/tales_of_vesperia_definitive_edition)."
+   },
+   {
+    "period": "2009-2016",
+    "title": "The PS3 generation",
+    "text": "Tales of Graces (Wii, 2009) was recalled for bugs in Japan and reissued on PS3 as Graces f (https://kotaku.com/buggy-tales-game-ported-to-ps3-5631584). Xillia (2011) and Xillia 2 (2012) form a pair, Zestiria (2015) marked the 20th anniversary, and Berseria (2016) is a prequel set in the same world. 7th Chord remade Innocence and Hearts on Vita (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+   },
+   {
+    "period": "2021-2026",
+    "title": "Arise and the remasters",
+    "text": "Tales of Arise (2021) rebuilt the series in Unreal Engine 4 and reached Switch 2 in May 2026 as the Beyond the Dawn Edition (https://www.nintendolife.com/news/2026/02/tales-of-arise-switch-2-performance-and-resolution-revealed). After Symphonia Remastered (2023), the Tales of Remastered Project released Graces f (January 2025), Xillia (October 2025), Berseria (February 2026) and Eternia (October 2026), with Xillia 2 in development (https://www.gematsu.com/2025/10/tales-of-xillia-2-remaster-in-the-works-next-remastered-tales-of-title-to-be-announced-relatively-soon). The Switch versions of the remasters run at 30fps (https://www.rpgsite.net/feature/18872-tales-of-xillia-remastered-switch-2-performance-vs-ps5-comparison). Fan groups have meanwhile translated Rebirth (2025) and Phantasia X (2026) (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 119270,
+   "why": "Tales of Arise is the most modern game in the series, a standalone story with the fastest combat, on every current system. For a classic start, Tales of Vesperia: Definitive Edition or Tales of Symphonia are the usual recommendations."
+  },
+  "games": [
+   {
+    "game_id": 1200,
+    "best": {
+     "name": "Tales of Phantasia X (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Tales of Phantasia, made by Wolf Team for the Super Famicom in 1995, started the series: a time-travel RPG with real-time side-view battles (the Linear Motion Battle System), a vocal theme song and voiced spells. It has been remade more often than any other Tales game. The 1998 PS1 remake added skits, a new party member and faster combat; the 2006 PSP Full Voice Edition voiced the whole script; and Tales of Phantasia X (2010) refined that again with faster casting. All of those stayed in Japan, and the only official English console release is the 2006 GBA port, which has a stiff translation and lost the vocal theme. Since January 2026 a fan translation makes the X version playable in English (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english), so it is now the version to pick.",
+    "pros": [
+     "The time-travel plot moves the party across three eras of the same world, which keeps the story moving.",
+     "Laid down the series template: real-time side-view battles, cooking, skits (from the PS1 remake on) and a party built around a swordsman, an archer, a healer and casters.",
+     "Short by later Tales standards, so it is a reasonable first look at the series' roots."
+    ],
+    "cons": [
+     "Combat is simpler than in later entries: one battle line and only the lead character under player control.",
+     "High random encounter rate in the original versions, which the GBA port lowered."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Phantasia X (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "The 2010 'Cross Edition', bundled with Tales of Phantasia: Narikiri Dungeon X in Japan, reworks the battle system so spellcasting no longer pauses the action and several characters can cast at once (https://en.wikipedia.org/wiki/Dhaos; https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english).",
+       "Builds on the Full Voice Edition, so all story text is voiced, with eight-direction movement on maps and the Grade Shop (https://en.wikipedia.org/wiki/Dhaos).",
+       "An English fan translation by Life Bottle Productions with mziab and Phantasian Productions came out in January 2026, in a 'vanilla' patch and a tweaked one with a skit prompt on the world map, battle subtitle toggles and an alphabetised Monster Book (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english)."
+      ],
+      "cons": [
+       "Japan-only release: in English it needs the fan patch on a Japanese copy, run on a PSP or emulator.",
+       "Never sold outside Japan and no longer sold anywhere."
+      ],
+      "verdict": "The most refined version of the game and, since 2026, playable in English; pick it if a fan patch is acceptable.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The 1998 remake added an animated opening by Production I.G., redrawn sprites and backgrounds, a 3D world map, re-recorded CD audio, animated skits, a faster battle system with more combo potential and Suzu as an optional party member (https://en.wikipedia.org/wiki/Dhaos).",
+       "RPGFan's GBA review rated the PS1 remake the best version of the game at the time (https://www.rpgfan.com/review/tales-of-phantasia-2003/).",
+       "Phantasian Productions released an English fan patch for it on 31 December 2012 (https://aselia.fandom.com/wiki/Phantasian_Productions)."
+      ],
+      "cons": [
+       "Japan-only: English needs the fan patch.",
+       "Lacks the full story voice acting and faster casting of the PSP versions."
+      ],
+      "verdict": "A strong second choice and the version most fans played in English before 2026.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The only official English release on a console: Nintendo published it in North America and Europe in March 2006 (https://en.wikipedia.org/wiki/Dhaos).",
+       "Mixes the SFC opening and 2D world map with the PS1 character voices, and lowers the encounter rate (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "cons": [
+       "The localisation is weak: Eurogamer called the interface messy and the text rough compared with the DeJap fan translation, Klarth is renamed Claus, and the 'War of Ragnarok' became the 'War of Kangaroo', probably through a spell-checker (https://en.wikipedia.org/wiki/Dhaos; https://www.rpgfan.com/review/tales-of-phantasia-2003/; https://legendsoflocalization.com/?p=2748).",
+       "The Yukari Yoshida vocal opening was replaced by an instrumental because of licensing, and RPGFan found the English battle voices poor and battle animation choppy (https://www.rpgfan.com/review/tales-of-phantasia-2003/; https://en.wikipedia.org/wiki/Dhaos).",
+       "Lacks the PS1 remake's 3D world map and the PSP versions' voiced story."
+      ],
+      "verdict": "For anyone who wants an official English cartridge; otherwise the patched PS1 or PSP X versions are better.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia: Full Voice Edition (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Released in Japan in September 2006: all story text voiced, eight-direction movement on maps and a Grade Shop for New Game+ style bonuses (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "cons": [
+       "Superseded by Tales of Phantasia X, which keeps these additions and speeds up battles (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english).",
+       "Japanese only, with no dedicated English patch confirmed."
+      ],
+      "verdict": "Only worth it for a Japanese reader who finds this disc cheaper than Narikiri Dungeon X.",
+      "avoid": "Tales of Phantasia X contains a better version of the same remake."
+     },
+     {
+      "name": "Tales of Phantasia (SNES, Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1995 original by Wolf Team used a 48-megabit cartridge to fit voice clips and the vocal opening theme 'Yume wa Owaranai' (https://en.wikipedia.org/wiki/Dhaos).",
+       "DeJap's English fan translation, released 12 February 2001, was the first way to play it in English and Eurogamer judged it better than the later official GBA script (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "cons": [
+       "Japan-only cartridge, so English needs the DeJap patch.",
+       "Missing everything the 1998 remake added: skits, Suzu, the redrawn graphics and faster battles."
+      ],
+      "verdict": "For historians who want the game as first released, with the vocal opening intact.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia (Mobile, iOS)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Kept the Japanese voices (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "cons": [
+       "Free-to-play with heavy in-app purchases and some save points removed; it scored 35 on Metacritic (https://en.wikipedia.org/wiki/Dhaos).",
+       "Shut down in 2014 (Japan in May, the West in August) and no longer playable (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "verdict": "Gone; only of historical interest.",
+      "avoid": "Discontinued in 2014 and unplayable; it was also the weakest version, built around in-app purchases."
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "In the official GBA script the 'War of Ragnarok' became the 'War of Kangaroo', most likely because a spell-checker suggested 'Kangaroo' as a replacement (https://legendsoflocalization.com/?p=2748).",
+     "Namco skipped an English PS1 release partly because its US team was busy with Tales of Eternia (https://en.wikipedia.org/wiki/Dhaos)."
+    ],
+    "requires": "Every version except the GBA and iOS releases is Japan-only: English needs a fan translation patch (PSP X: Life Bottle Productions, 2026; PS1: Phantasian Productions, 2012; SFC: DeJap, 2001)."
+   },
+   {
+    "game_id": 1201,
+    "best": {
+     "name": "Tales of Destiny: Director's Cut (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Tales of Destiny (1997) was the first Tales game released in North America: Stahn, a country boy, finds a talking sword (a Swordian) and is drawn into a war over an ancient power source. It got an official English PS1 release in 1998, but the 2006 PS2 remake and its 2008 Director's Cut, which rebuilt the game with modern Tales combat and added Leon's Side, stayed in Japan (https://en.wikipedia.org/wiki/Tales_of_Destiny). Fan translations now cover both PS2 versions (https://en.wikipedia.org/wiki/Tales_of_Destiny; https://retrogametalk.com/repo/ps2-iso/tales-of-destiny-directors-cut/), so Director's Cut, the most complete, is the pick.",
+    "pros": [
+     "Swordians talk and comment throughout, which gives the cast an extra layer.",
+     "Leon Magnus is one of the series' best-remembered characters, and Director's Cut gives him his own story.",
+     "Its sequel, Tales of Destiny 2, continues the story 18 years later."
+    ],
+    "cons": [
+     "The PS1 version's combat and graphics were dated even in 1998.",
+     "The best versions need a fan patch on Japanese PS2 discs."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Destiny: Director's Cut (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "Contains the full 2006 remake plus Leon's Side, a second story told from Leon's point of view, a Lilith side story, a 'Second' difficulty, higher stat caps, new artes and new arena content (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)).",
+       "An English fan patch (v1.5, April 2024) lists the scenario, menus, skits and descriptions as complete (https://retrogametalk.com/repo/ps2-iso/tales-of-destiny-directors-cut/)."
+      ],
+      "cons": [
+       "Japan-only (January 2008): English needs the fan patch on a Japanese disc.",
+       "Shares the remake's cuts, such as the Gourmet sidequest and some original scenes."
+      ],
+      "verdict": "The most complete version of the story, playable in English through a fan patch.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Destiny (PS2, 2006 remake)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "A full remake: 3D world map and isometric towns, the newer AR-LMBS battle system with Chain Capacity so artes can be chained freely, Lilith and Bruiser Khang as party members, any character can lead in battle, a bonus dungeon and remixed music (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)).",
+       "Wikipedia reports a full English fan translation in 2021 (https://en.wikipedia.org/wiki/Tales_of_Destiny)."
+      ],
+      "cons": [
+       "Director's Cut has everything here plus Leon's Side and more (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)).",
+       "Japan-only."
+      ],
+      "verdict": "Fine if it is the disc to hand, but Director's Cut is the same game with more.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Destiny (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The only official English version: released in North America in September 1998 with the original Japanese voices (https://en.wikipedia.org/wiki/Tales_of_Destiny).",
+       "The fan patch Tales of Destiny Reforged (March 2025) fixes translation errors and the wrong enemy weaknesses, adds a font for full names, reverts censorship and restores the original opening FMV (https://www.timeextension.com/news/2025/03/tales-of-destiny-reforged-aims-to-overhaul-the-localized-version-of-the-ps1-classic)."
+      ],
+      "cons": [
+       "Older, stiffer battle system and only two non-Swordian characters allowed in the final party (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)).",
+       "The US release had translation errors and bugs, changed sprites and items and cut content such as overworld skits (https://www.timeextension.com/news/2025/03/tales-of-destiny-reforged-aims-to-overhaul-the-localized-version-of-the-ps1-classic).",
+       "Mixed reviews in the West: 73% average on GameRankings, with GameSpot giving it 4.9 (https://en.wikipedia.org/wiki/Tales_of_Destiny)."
+      ],
+      "verdict": "For anyone who wants the official release or the 1997 original; play it with the Reforged patch.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "The PS2 remake and Director's Cut are Japan-only and need fan translation patches for English."
+   },
+   {
+    "game_id": 196633,
+    "best": {
+     "name": "Tales of Phantasia X (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "The 1998 PlayStation remake of Tales of Phantasia, Japan only. It is the base of every later version: it added an animated opening by Production I.G., redrawn sprites, a 3D world map, skits, a faster battle system and Suzu as an optional party member (https://en.wikipedia.org/wiki/Dhaos). RPGFan rated it the best version before the PSP releases (https://www.rpgfan.com/review/tales-of-phantasia-2003/), and Phantasian Productions translated it in 2012 (https://aselia.fandom.com/wiki/Phantasian_Productions). Tales of Phantasia X (PSP, 2010) keeps the remake's content, voices the whole script and lets spells be cast without pausing battles, and has an English fan patch since 2026 (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english), so it is now the better pick. The full comparison is in the Tales of Phantasia (1995) entry.",
+    "pros": [
+     "Skits and Suzu, both missing from the SFC original.",
+     "Faster, more combo-friendly combat than the 1995 version."
+    ],
+    "cons": [
+     "Japanese only.",
+     "Story scenes are not fully voiced, unlike the PSP versions."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Phantasia X (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "The 2010 'Cross Edition', bundled with Tales of Phantasia: Narikiri Dungeon X in Japan, reworks the battle system so spellcasting no longer pauses the action and several characters can cast at once (https://en.wikipedia.org/wiki/Dhaos; https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english).",
+       "Builds on the Full Voice Edition, so all story text is voiced, with eight-direction movement on maps and the Grade Shop (https://en.wikipedia.org/wiki/Dhaos).",
+       "An English fan translation by Life Bottle Productions with mziab and Phantasian Productions came out in January 2026, in a 'vanilla' patch and a tweaked one with a skit prompt on the world map, battle subtitle toggles and an alphabetised Monster Book (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english)."
+      ],
+      "cons": [
+       "Japan-only release: in English it needs the fan patch on a Japanese copy, run on a PSP or emulator.",
+       "Never sold outside Japan and no longer sold anywhere."
+      ],
+      "verdict": "The most refined version of the game and, since 2026, playable in English; pick it if a fan patch is acceptable.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The 1998 remake added an animated opening by Production I.G., redrawn sprites and backgrounds, a 3D world map, re-recorded CD audio, animated skits, a faster battle system with more combo potential and Suzu as an optional party member (https://en.wikipedia.org/wiki/Dhaos).",
+       "RPGFan's GBA review rated the PS1 remake the best version of the game at the time (https://www.rpgfan.com/review/tales-of-phantasia-2003/).",
+       "Phantasian Productions released an English fan patch for it on 31 December 2012 (https://aselia.fandom.com/wiki/Phantasian_Productions)."
+      ],
+      "cons": [
+       "Japan-only: English needs the fan patch.",
+       "Lacks the full story voice acting and faster casting of the PSP versions."
+      ],
+      "verdict": "A strong second choice and the version most fans played in English before 2026.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The only official English release on a console: Nintendo published it in North America and Europe in March 2006 (https://en.wikipedia.org/wiki/Dhaos).",
+       "Mixes the SFC opening and 2D world map with the PS1 character voices, and lowers the encounter rate (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "cons": [
+       "The localisation is weak: Eurogamer called the interface messy and the text rough compared with the DeJap fan translation, Klarth is renamed Claus, and the 'War of Ragnarok' became the 'War of Kangaroo', probably through a spell-checker (https://en.wikipedia.org/wiki/Dhaos; https://www.rpgfan.com/review/tales-of-phantasia-2003/; https://legendsoflocalization.com/?p=2748).",
+       "The Yukari Yoshida vocal opening was replaced by an instrumental because of licensing, and RPGFan found the English battle voices poor and battle animation choppy (https://www.rpgfan.com/review/tales-of-phantasia-2003/; https://en.wikipedia.org/wiki/Dhaos).",
+       "Lacks the PS1 remake's 3D world map and the PSP versions' voiced story."
+      ],
+      "verdict": "For anyone who wants an official English cartridge; otherwise the patched PS1 or PSP X versions are better.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia (SNES, Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1995 original by Wolf Team used a 48-megabit cartridge to fit voice clips and the vocal opening theme 'Yume wa Owaranai' (https://en.wikipedia.org/wiki/Dhaos).",
+       "DeJap's English fan translation, released 12 February 2001, was the first way to play it in English and Eurogamer judged it better than the later official GBA script (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "cons": [
+       "Japan-only cartridge, so English needs the DeJap patch.",
+       "Missing everything the 1998 remake added: skits, Suzu, the redrawn graphics and faster battles."
+      ],
+      "verdict": "For historians who want the game as first released, with the vocal opening intact.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese only: English needs the Phantasian Productions fan patch (2012)."
+   },
+   {
+    "game_id": 1202,
+    "best": {
+     "name": "Tales of Eternia Remastered (PS5, PS4, Xbox Series, Switch, Switch 2, Steam)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Switch",
+      "Switch 2",
+      "Steam"
+     ]
+    },
+    "why": "Tales of Eternia (PS1, Japan 2000) follows Reid and Farah after a girl from a twin world crash-lands in their village. It came to North America in 2001 as Tales of Destiny II, a rename for brand recognition, and to Europe only as a 2006 PSP port (https://en.wikipedia.org/wiki/Tales_of_Eternia). The October 2026 remaster restores the skits earlier English releases lacked, with a new translation and English dub, and adds encounter and speed options (https://www.rpgsite.net/review/21563-tales-eternia-remastered-review; https://www.pushsquare.com/reviews/ps5/tales-of-eternia-remastered), so it is clearly the version to play.",
+    "pros": [
+     "Detailed 2D sprite work and a battle system that rewards timing (Push Square calls the combat inflexible but the story worthwhile) (https://www.pushsquare.com/reviews/ps5/tales-of-eternia-remastered).",
+     "The two worlds facing each other across the sky give the setting a clear identity.",
+     "Large amount of optional content, including Nereid's Labyrinth."
+    ],
+    "cons": [
+     "Battles stay on a single 2D plane and can get hard to read (https://www.pushsquare.com/reviews/ps5/tales-of-eternia-remastered).",
+     "Chat and Max get little to do in the story (https://www.pushsquare.com/reviews/ps5/tales-of-eternia-remastered)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Eternia Remastered (PS5, PS4, Xbox Series, Switch, Switch 2, Steam)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Released in October 2026 as part of the Tales of Remastered Project, based on the PS1 game (https://en.bandainamcoent.eu/tales-of/news/journey-between-two-worlds-begins-tales-of-eternia-remastered-october; https://www.pushsquare.com/reviews/ps5/tales-of-eternia-remastered).",
+       "New English script with updated names, a new English dub covering most story scenes and over 250 skits (skits were cut from earlier English releases), plus the Japanese voices (https://www.rpgsite.net/review/21563-tales-eternia-remastered-review).",
+       "Encounter rate can be set to low or off, objective markers, a fast auto-battle mode, EXP and Gald boosts that do not disable trophies, New Game+, and a toggle between original and remastered graphics (https://en.bandainamcoent.eu/tales-of/news/journey-between-two-worlds-begins-tales-of-eternia-remastered-october; https://www.pushsquare.com/reviews/ps5/tales-of-eternia-remastered; https://www.rpgsite.net/review/21563-tales-eternia-remastered-review)."
+      ],
+      "cons": [
+       "Environments and the world map still look dated, and new item sprites clash with the backgrounds (https://www.pushsquare.com/reviews/ps5/tales-of-eternia-remastered; https://www.rpgsite.net/review/21563-tales-eternia-remastered-review).",
+       "No 4:3 option or CRT filter, and the original English voices are gone (https://www.rpgsite.net/review/21563-tales-eternia-remastered-review).",
+       "No Grade Shop (https://www.pushsquare.com/reviews/ps5/tales-of-eternia-remastered)."
+      ],
+      "verdict": "The version to play: the full Japanese content with skits, in a new English translation, on current systems.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Eternia (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Much shorter loading with the loading screens removed, widescreen battles and a smoother overworld frame rate (https://en.wikipedia.org/wiki/Tales_of_Eternia).",
+       "Released in English in Europe and Australia in February 2006 (https://en.wikipedia.org/wiki/Tales_of_Eternia)."
+      ],
+      "cons": [
+       "Field graphics are cropped to fit widescreen (https://en.wikipedia.org/wiki/Tales_of_Eternia).",
+       "First UMD prints have the 'Volt glitch' that makes the game impossible to finish (https://www.rpgsite.net/review/21563-tales-eternia-remastered-review).",
+       "Never released in North America, uses the older English script and has no skits (https://en.wikipedia.org/wiki/Tales_of_Eternia; https://www.rpgsite.net/review/21563-tales-eternia-remastered-review)."
+      ],
+      "verdict": "Superseded by the remaster; only for PSP collectors, and check that the copy is a fixed reprint.",
+      "avoid": "Early UMD prints have a glitch that blocks the ending."
+     },
+     {
+      "name": "Tales of Destiny II (PS1, North America)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2001 US release, renamed to link it to Tales of Destiny for brand recognition (https://en.wikipedia.org/wiki/Tales_of_Eternia)."
+      ],
+      "cons": [
+       "The misleading title: it is not a sequel to Tales of Destiny.",
+       "Older translation with no skits (https://www.rpgsite.net/review/21563-tales-eternia-remastered-review).",
+       "Long loading compared with the PSP port."
+      ],
+      "verdict": "Only for collectors of the original PS1 discs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Namco released the PSP port in Japan on 3 March 2005 because Eternia was the third 'unique' Tales title (https://en.wikipedia.org/wiki/Tales_of_Eternia)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1203,
+    "best": {
+     "name": "Tales of Destiny 2 (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Tales of Destiny 2 (PS2, Japan 2002) is set 18 years after Tales of Destiny and follows Kyle, son of Stahn and Rutee (https://en.wikipedia.org/wiki/Tales_of_Destiny_2). It sold close to a million copies, but neither the PS2 game nor the 2007 PSP port was released in the West (https://en.wikipedia.org/wiki/Tales_of_Destiny_2). Unlike Destiny, Rebirth and Phantasia, it has no finished English fan translation that could be confirmed: the Lumina Destiny Project was editing in 2022 (https://wccftech.com/tales-of-destiny-2-english-fan-translation-project-complete/). The PSP port, with its extra dungeon, is the most complete version for Japanese readers.",
+    "pros": [
+     "Direct sequel to Tales of Destiny with returning characters (https://en.wikipedia.org/wiki/Tales_of_Destiny_2).",
+     "Strong sales in Japan: over 700,000 PS2 copies within weeks (https://en.wikipedia.org/wiki/Tales_of_Destiny_2)."
+    ],
+    "cons": [
+     "Not playable in English without a finished fan translation.",
+     "Best enjoyed after Tales of Destiny, which adds to the time needed."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Destiny 2 (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "Alfa System's 2007 port switches to 16:9, adjusts controls and adds a new dungeon with extra story (https://en.wikipedia.org/wiki/Tales_of_Destiny_2)."
+      ],
+      "cons": [
+       "Japanese only, with no English patch confirmed for this version.",
+       "Smaller screen than the PS2 original."
+      ],
+      "verdict": "The most complete version for readers of Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Destiny 2 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2002 original, co-developed by Wolf Team and Telenet Japan, and the series' first direct sequel (https://en.wikipedia.org/wiki/Tales_of_Destiny_2).",
+       "The target of the Lumina Destiny Project's English fan translation, which reported the translation complete and editing 70% done in January 2022 (https://wccftech.com/tales-of-destiny-2-english-fan-translation-project-complete/)."
+      ],
+      "cons": [
+       "Lacks the PSP's extra dungeon and widescreen (https://en.wikipedia.org/wiki/Tales_of_Destiny_2).",
+       "No finished English patch confirmed: an older Phantasian Productions project only got as far as a menu patch (https://retrogametalk.com/repo/ps2-iso/tales-of-destiny-2/)."
+      ],
+      "verdict": "The version to watch if the Lumina fan translation is finished.",
+      "avoid": null
+     }
+    ],
+    "skip": "Unless Japanese is no barrier, there is no complete English way to play it yet; the story of Tales of Destiny stands on its own.",
+    "requires": "Japanese reading ability; Japan-only on both systems."
+   },
+   {
+    "game_id": 1204,
+    "best": {
+     "name": "Tales of Symphonia (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "Tales of Symphonia (2003) was the series' first fully 3D entry and, for many Western players, the first Tales game. Lloyd and the Chosen, Colette, set out to regenerate a dying world, and the story turns midway when a second world, Tethe'alla, is revealed. The GameCube original is still the best-playing version because its battles run at 60fps; every later version, including the 2023 Remaster, runs at 30fps. The Remaster is the one to buy if the PS2 extras and Japanese voices matter more, or if a GameCube is not an option.",
+    "pros": [
+     "Fast real-time battles with four party members on screen, and Unison Attacks that chain the whole party's artes.",
+     "The two-world structure gives the second half a real shift in tone and stakes.",
+     "Hundreds of optional skits and side events, plus a relationship system that changes one late-game scene."
+    ],
+    "cons": [
+     "The first act is slow, with a long string of seal dungeons before the story turns.",
+     "The world map and dungeon textures look dated in every version.",
+     "Much of the game can't be completed on one run: titles and side content push toward New Game+ (https://gameplay.tips/guides/12906-tales-of-symphonia.html)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Symphonia (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Battles run at 60fps; every later version (PS2, PS3, PC, Remastered) halves that to 30fps (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review) (https://www.nintendolife.com/reviews/nintendo-switch/tales-of-symphonia-remastered).",
+       "Keeps the thick black cel-shaded outlines that the PS3 version lost (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review).",
+       "The original release in English: North America in July 2004 and Europe in November 2004 (https://en.wikipedia.org/wiki/Tales_of_Symphonia)."
+      ],
+      "cons": [
+       "Lacks everything added in the Japan-only PS2 version: Mystic Artes, extra costumes, a few extra fights and more scenes with Mithos (https://www.siliconera.com/tales-symphonia-chronicles-timeless-tale/).",
+       "English voices only, with skits unvoiced; the Japanese audio that voices those skits arrived only with the PS3 version (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review).",
+       "Two discs on a long-discontinued console, with no digital release."
+      ],
+      "verdict": "The best-playing version: full-speed battles and the intended look. Pick it if smooth combat matters more than the PS2 extras.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Symphonia Remastered (PS4, Xbox One, Switch)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The only version on current stores, released February 2023 (https://en.wikipedia.org/wiki/Tales_of_Symphonia).",
+       "Includes the PS2 and PS3 additions: costumes, Compound Unison Attacks, Mystic Artes, both opening themes, and a toggle between English and Japanese voices (https://www.bandainamcoent.com/news/tales-of-symphonia-remastered-team-q-and-a).",
+       "Some events and cutscenes can be skipped, and the save screen shows more information (https://www.bandainamcoent.com/news/tales-of-symphonia-remastered-team-q-and-a).",
+       "Patch 1.2 in May 2023 fixed black screens, music glitches, freezes in boss fights and slowdown around Triet (https://www.siliconera.com/tales-of-symphonia-switch-patch-finally-fixes-issues/)."
+      ],
+      "cons": [
+       "Capped at 30fps, with Nintendo Life measuring drops to 20 or lower on Switch in dungeons and combat (https://www.nintendolife.com/reviews/nintendo-switch/tales-of-symphonia-remastered).",
+       "Long loads, even between random encounters, no autosave, and missing transition effects such as scene fades (https://kotaku.com/tales-symphonia-switch-remaster-framerate-patch-jrpg-1850157873).",
+       "Muddy textures and missing cel-shading effects; Metacritic averages of 69 (PS4) and 63 (Switch) (https://en.wikipedia.org/wiki/Tales_of_Symphonia).",
+       "Dawn of the New World is not included, unlike the PS3 Chronicles collection (https://www.bandainamcoent.com/news/tales-of-symphonia-remastered-team-q-and-a)."
+      ],
+      "verdict": "The practical choice for most readers today: the complete content on current hardware, best on PS4 or Xbox where it holds 30fps better than on Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Symphonia Chronicles (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The first time English players got the PS2 content: Mystic Artes, more costumes (some from other Tales games) and extra fights (https://www.siliconera.com/tales-symphonia-chronicles-timeless-tale/) (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review).",
+       "First Tales release with a Japanese voice option, which also voices the skits left silent in English (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review).",
+       "Bundles Dawn of the New World on the same disc (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review)."
+      ],
+      "cons": [
+       "Battle frame rate is halved from the GameCube's 60fps (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review).",
+       "Some textures were left untouched and blurry, and the black outlines were lost (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review).",
+       "New English voice lines for the added skills often don't match the skill names (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review)."
+      ],
+      "verdict": "Good value on a PS3 for the two-game pack, with the same content as the Remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Symphonia (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Based on the PS3 version, so it has the PS2 content and Japanese voices (https://www.pcgamer.com/au/broken-pc-ports-like-tales-of-symphonia-are-unacceptable).",
+       "Fan fixes remove the 720p lock and stutter, fix enemy rendering and add anti-aliasing (https://www.siliconera.com/tales-symphonia-fan-made-fix-stops-stuttering-framerate-720p-resolution-lock-touchscreen-laptop-crashes/)."
+      ],
+      "cons": [
+       "Launched in February 2016 locked to 720p and 30fps, with stutter, crashes on alt-tab and touchscreen laptops, long menu loads and VMProtect DRM (https://www.pcgamer.com/au/broken-pc-ports-like-tales-of-symphonia-are-unacceptable) (https://www.siliconera.com/tales-symphonia-fan-made-fix-stops-stuttering-framerate-720p-resolution-lock-touchscreen-laptop-crashes/).",
+       "PC Gamer also reported broken localisations and limited save slots (https://www.pcgamer.com/au/broken-pc-ports-like-tales-of-symphonia-are-unacceptable)."
+      ],
+      "verdict": "Usable only with fan fixes; on PC there is no better official option.",
+      "avoid": "As shipped it is a poor port: install the fan fixes before playing."
+     },
+     {
+      "name": "Tales of Symphonia (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2004 enhanced version that introduced the Mystic Artes, costumes and extra fights later carried over to every release (https://en.wikipedia.org/wiki/Tales_of_Symphonia) (https://www.siliconera.com/tales-symphonia-chronicles-timeless-tale/).",
+       "New theme song by Day After Tomorrow (https://en.wikipedia.org/wiki/Tales_of_Symphonia)."
+      ],
+      "cons": [
+       "Japanese only, and battles run at half the GameCube frame rate (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review).",
+       "Longer loading and slowdown on the world map than the PS3 version (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review)."
+      ],
+      "verdict": "Only for Japanese collectors; its content is in the PS3, PC and Remastered versions.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "EX Gems can't be unequipped once set, only destroyed, so check which combinations give the EX Skills you want before committing (https://gameplay.tips/guides/12906-tales-of-symphonia.html).",
+     "Don't spend Grade during the first run; carry it into New Game+ for options like keeping titles and EX Gem levels (https://gameplay.tips/guides/12906-tales-of-symphonia.html).",
+     "Some side content can be missed for good; don't aim for 100% on a first playthrough (https://gameplay.tips/guides/12906-tales-of-symphonia.html)."
+    ],
+    "fun_facts": [
+     "The PS2 version sold 486,000 copies in Japan by 2007, and the 2016 Steam release passed 250,000 copies by April 2018 (https://en.wikipedia.org/wiki/Tales_of_Symphonia)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1205,
+    "best": {
+     "name": "Tales of Rebirth (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Tales of Rebirth (PS2, Japan 2004), made by Namco Tales Studio's 2D team, is about the conflict between humans and the beast-like Gajuma, and it uses a Three-Line battle system where characters switch between three lanes (https://en.wikipedia.org/wiki/Tales_of_Rebirth). It never left Japan, but a fan translation finished in October 2025 (https://www.gamesradar.com/games/jrpg/20-years-later-cult-classic-ps2-jrpg-tales-of-rebirth-is-finally-fully-playable-in-english-thanks-to-a-fan-translation-thats-been-in-the-works-for-nearly-4-years), so the PS2 version, which that patch targets, is the one to play.",
+    "pros": [
+     "The three-lane battle system adds positioning to the side-view combat (https://en.wikipedia.org/wiki/Tales_of_Rebirth).",
+     "Detailed 2D sprites on 3D backgrounds, one of the last 2D-style mainline entries."
+    ],
+    "cons": [
+     "No official English release on any system.",
+     "No remaster announced as of December 2026."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Rebirth (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "Life Bottle Productions' English fan translation reached version 1.0 in October 2025, with bug fixes, after a 0.9 release in December 2024 (https://www.gamesradar.com/games/jrpg/20-years-later-cult-classic-ps2-jrpg-tales-of-rebirth-is-finally-fully-playable-in-english-thanks-to-a-fan-translation-thats-been-in-the-works-for-nearly-4-years; https://en.wikipedia.org/wiki/Tales_of_Rebirth).",
+       "Plays on original 4:3 PS2 hardware or emulation."
+      ],
+      "cons": [
+       "Japan-only (December 2004): needs the fan patch on a Japanese disc.",
+       "Lacks the PSP port's extra scenes and arena (https://en.wikipedia.org/wiki/Tales_of_Rebirth)."
+      ],
+      "verdict": "The way to play it in English.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Rebirth (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The 2008 port adds widescreen adjustments, extra minor story scenes, a concept art gallery and an optional battle arena with multiplayer (https://en.wikipedia.org/wiki/Tales_of_Rebirth)."
+      ],
+      "cons": [
+       "Japanese only, and the full English fan translation targets the PS2 version.",
+       "A port, not a remake: otherwise the same game (https://en.wikipedia.org/wiki/Tales_of_Rebirth)."
+      ],
+      "verdict": "For Japanese readers who want the small extras.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japan-only: English needs the Life Bottle Productions fan patch on the PS2 version."
+   },
+   {
+    "game_id": 1206,
+    "best": {
+     "name": "Tales of Legendia (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Made by a different Namco team from the mainline games, Legendia is set on a giant ship-island, the Legacy, and is remembered for Go Shiina's orchestral score with violin solos in the battle themes (https://www.rpgfan.com/review/tales-of-legendia). The main story is followed by long post-credits Character Quests that hold most of the party's development. It had a single release on PS2.",
+    "pros": [
+     "Go Shiina's soundtrack, RPGFan's highest sub-score for the game (82) (https://www.rpgfan.com/review/tales-of-legendia).",
+     "Lots of English voice acting for a PS2 Tales game (https://www.rpgfan.com/review/tales-of-legendia)."
+    ],
+    "cons": [
+     "Battles happen on one line and feel clunky with poor hit detection; skill upgrades require repeating artes (https://www.rpgfan.com/review/tales-of-legendia).",
+     "The Character Quests come after the credits, add 20 hours or more of retracing the island, and are where the cast finally develops (https://www.rpgfan.com/review/tales-of-legendia).",
+     "Frequent random encounters (https://www.rpgfan.com/review/tales-of-legendia)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Legendia (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version: a PS2 disc from 2005 (Japan) and 2006 (North America), never re-released.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional for most readers: RPGFan scored it 64 for its weak story and combat (https://www.rpgfan.com/review/tales-of-legendia); worth it mainly for the music and the Character Quests.",
+    "requires": null
+   },
+   {
+    "game_id": 1207,
+    "best": {
+     "name": "Tales of the Abyss (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Luke fon Fabre, a spoiled noble, causes a disaster early on and spends the rest of the game earning back the trust of his party. Abyss introduced free running in battle and has one of the series' strongest casts. The 3DS port is the same game with slightly faster loading, touch-screen arte shortcuts and the first European release (https://www.engadget.com/2012-02-27-deja-review-tales-of-the-abyss-3ds.html) (https://en.wikipedia.org/wiki/Tales_of_the_Abyss). The PS2 original looks a little sharper.",
+    "pros": [
+     "Free Run lets characters move off the battle line, a big change from earlier games.",
+     "Luke's change across the story is among the best character arcs in the series.",
+     "Large number of side events, titles and skits."
+    ],
+    "cons": [
+     "Combat feels dated next to later entries, and the port didn't add their improvements (https://gameinformer.com/games/tales_of_the_abyss/b/3ds/archive/2012/03/08/tales-of-the-abyss-review-not-improving-with-age).",
+     "Many side events and Mystic Arte requirements are time-limited and easy to miss (https://www.ludo.guide/guide/tales-of-the-abyss/4-sidequests-subevents)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of the Abyss (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Loading is shorter than on PS2, a benefit of the cartridge (https://www.rpgsite.net/review/3043-tales-of-the-abyss-3ds-review) (https://www.engadget.com/2012-02-27-deja-review-tales-of-the-abyss-3ds.html).",
+       "Four artes can be set on the touch screen, replacing the PS2's right-stick shortcuts; the bottom screen shows the world map outside battle (https://www.engadget.com/2012-02-27-deja-review-tales-of-the-abyss-3ds.html) (https://en.wikipedia.org/wiki/Tales_of_the_Abyss).",
+       "First release in Europe and Australia, in November 2011; the Japanese 3DS version gained the Mystic Artes added to the North American PS2 version (https://en.wikipedia.org/wiki/Tales_of_the_Abyss)."
+      ],
+      "cons": [
+       "Lines referring to PS2 controller buttons were cut, and the speakers make dialogue sound tinny (https://www.engadget.com/2012-02-27-deja-review-tales-of-the-abyss-3ds.html).",
+       "Game Informer found it looks sharper on PS2, and the 3D effect adds little (https://gameinformer.com/games/tales_of_the_abyss/b/3ds/archive/2012/03/08/tales-of-the-abyss-review-not-improving-with-age) (https://www.rpgsite.net/review/3043-tales-of-the-abyss-3ds-review).",
+       "No new content (https://www.rpgsite.net/review/3043-tales-of-the-abyss-3ds-review); the 3DS eShop stopped selling games in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "The pick for most readers: the full game with quicker loading, and the only version ever sold in Europe.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of the Abyss (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Sharper image than the 3DS port (https://gameinformer.com/games/tales_of_the_abyss/b/3ds/archive/2012/03/08/tales-of-the-abyss-review-not-improving-with-age).",
+       "Played on a TV, without the 3DS speaker issue."
+      ],
+      "cons": [
+       "Released only in Japan (December 2005) and North America (October 2006), never in Europe (https://en.wikipedia.org/wiki/Tales_of_the_Abyss).",
+       "Loads slightly longer than the 3DS version (https://www.engadget.com/2012-02-27-deja-review-tales-of-the-abyss-3ds.html)."
+      ],
+      "verdict": "A good choice for North American PS2 players who want the original on a TV.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Many sidequests and subevents close as the story moves on; follow a list of time-limited events, and start the Collector's Book before leaving for Cheagle Woods (https://www.ludo.guide/guide/tales-of-the-abyss/4-sidequests-subevents).",
+     "Save before starting Jade's hunt for his forbidden spells, since some events have failed to trigger correctly (https://www.ludo.guide/guide/tales-of-the-abyss/4-sidequests-subevents)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 152164,
+    "best": {
+     "name": "Tales of Phantasia X (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "The 2006 PSP Full Voice Edition of Tales of Phantasia, Japan only: it voices all story text, adds eight-direction movement on maps and a Grade Shop (https://en.wikipedia.org/wiki/Dhaos). Four years later Tales of Phantasia X, bundled with Narikiri Dungeon X, improved it again with spellcasting that no longer pauses battles, and X has had an English fan translation since January 2026 (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english). That makes this edition redundant. The full comparison is in the Tales of Phantasia (1995) entry.",
+    "pros": [
+     "The first version with a fully voiced script."
+    ],
+    "cons": [
+     "Superseded by Tales of Phantasia X on the same system.",
+     "Japanese only."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Phantasia X (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "The 2010 'Cross Edition', bundled with Tales of Phantasia: Narikiri Dungeon X in Japan, reworks the battle system so spellcasting no longer pauses the action and several characters can cast at once (https://en.wikipedia.org/wiki/Dhaos; https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english).",
+       "Builds on the Full Voice Edition, so all story text is voiced, with eight-direction movement on maps and the Grade Shop (https://en.wikipedia.org/wiki/Dhaos).",
+       "An English fan translation by Life Bottle Productions with mziab and Phantasian Productions came out in January 2026, in a 'vanilla' patch and a tweaked one with a skit prompt on the world map, battle subtitle toggles and an alphabetised Monster Book (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english)."
+      ],
+      "cons": [
+       "Japan-only release: in English it needs the fan patch on a Japanese copy, run on a PSP or emulator.",
+       "Never sold outside Japan and no longer sold anywhere."
+      ],
+      "verdict": "The most refined version of the game and, since 2026, playable in English; pick it if a fan patch is acceptable.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia: Full Voice Edition (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Released in Japan in September 2006: all story text voiced, eight-direction movement on maps and a Grade Shop for New Game+ style bonuses (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "cons": [
+       "Superseded by Tales of Phantasia X, which keeps these additions and speeds up battles (https://www.timeextension.com/news/2026/02/the-definitive-version-of-tales-of-phantasias-psp-remake-is-now-available-in-english).",
+       "Japanese only, with no dedicated English patch confirmed."
+      ],
+      "verdict": "Only worth it for a Japanese reader who finds this disc cheaper than Narikiri Dungeon X.",
+      "avoid": "Tales of Phantasia X contains a better version of the same remake."
+     },
+     {
+      "name": "Tales of Phantasia (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The 1998 remake added an animated opening by Production I.G., redrawn sprites and backgrounds, a 3D world map, re-recorded CD audio, animated skits, a faster battle system with more combo potential and Suzu as an optional party member (https://en.wikipedia.org/wiki/Dhaos).",
+       "RPGFan's GBA review rated the PS1 remake the best version of the game at the time (https://www.rpgfan.com/review/tales-of-phantasia-2003/).",
+       "Phantasian Productions released an English fan patch for it on 31 December 2012 (https://aselia.fandom.com/wiki/Phantasian_Productions)."
+      ],
+      "cons": [
+       "Japan-only: English needs the fan patch.",
+       "Lacks the full story voice acting and faster casting of the PSP versions."
+      ],
+      "verdict": "A strong second choice and the version most fans played in English before 2026.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Phantasia (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The only official English release on a console: Nintendo published it in North America and Europe in March 2006 (https://en.wikipedia.org/wiki/Dhaos).",
+       "Mixes the SFC opening and 2D world map with the PS1 character voices, and lowers the encounter rate (https://en.wikipedia.org/wiki/Dhaos)."
+      ],
+      "cons": [
+       "The localisation is weak: Eurogamer called the interface messy and the text rough compared with the DeJap fan translation, Klarth is renamed Claus, and the 'War of Ragnarok' became the 'War of Kangaroo', probably through a spell-checker (https://en.wikipedia.org/wiki/Dhaos; https://www.rpgfan.com/review/tales-of-phantasia-2003/; https://legendsoflocalization.com/?p=2748).",
+       "The Yukari Yoshida vocal opening was replaced by an instrumental because of licensing, and RPGFan found the English battle voices poor and battle animation choppy (https://www.rpgfan.com/review/tales-of-phantasia-2003/; https://en.wikipedia.org/wiki/Dhaos).",
+       "Lacks the PS1 remake's 3D world map and the PSP versions' voiced story."
+      ],
+      "verdict": "For anyone who wants an official English cartridge; otherwise the patched PS1 or PSP X versions are better.",
+      "avoid": null
+     }
+    ],
+    "skip": "Tales of Phantasia X on the same PSP contains this remake with faster battles and has an English fan patch; there is no reason to choose this edition over it.",
+    "requires": "Japanese only."
+   },
+   {
+    "game_id": 19096,
+    "best": {
+     "name": "Tales of the Tempest (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The first Tales game on DS, made by Dimps with Namco Tales Studio and released only in Japan in October 2006 (https://en.wikipedia.org/wiki/Tales_of_the_Tempest). It uses a 3-on-3 battle system with movement across three planes and touch-screen healing and item use, and lasts around 12 hours. It never had a re-release or English localisation.",
+    "pros": [
+     "Action battles with three lines of movement, unusual for a 2D-plane Tales game (https://en.wikipedia.org/wiki/Tales_of_the_Tempest).",
+     "Critics praised the story and soundtrack (https://en.wikipedia.org/wiki/Tales_of_the_Tempest)."
+    ],
+    "cons": [
+     "Short, with limited content, weak ally AI and rough 3D models (https://en.wikipedia.org/wiki/Tales_of_the_Tempest).",
+     "Multiplayer is limited to one special dungeon after a point in the story (https://en.wikipedia.org/wiki/Tales_of_the_Tempest).",
+     "Mixed reviews (Famitsu 28/40, RPGamer 2.5/5) and modest sales for the series (https://en.wikipedia.org/wiki/Tales_of_the_Tempest)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of the Tempest (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version: a Japan-only DS cartridge.",
+      "avoid": null
+     }
+    ],
+    "skip": "Safe to skip: a short, minor entry that critics found thin, and Japanese-only (https://en.wikipedia.org/wiki/Tales_of_the_Tempest).",
+    "requires": "Japanese text: there was never an official English release (https://en.wikipedia.org/wiki/Tales_of_the_Tempest)."
+   },
+   {
+    "game_id": 229160,
+    "best": {
+     "name": "Tales of Destiny: Director's Cut (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "The 2006 PS2 remake of Tales of Destiny, Japan only, rebuilt the 1997 game with 3D maps, the AR-LMBS battle system, Lilith as a party member and a bonus dungeon (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)). Its January 2008 Director's Cut adds Leon's Side and harder modes on top (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)), and both have English fan patches (https://en.wikipedia.org/wiki/Tales_of_Destiny; https://retrogametalk.com/repo/ps2-iso/tales-of-destiny-directors-cut/). Director's Cut is the version to play; the full comparison with the PS1 original is in the Tales of Destiny (1997) entry.",
+    "pros": [
+     "Much faster, freer combat than the PS1 original.",
+     "More party members available at the end of the game."
+    ],
+    "cons": [
+     "Japan-only.",
+     "Cuts the Gourmet sidequest and a few original scenes."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Destiny: Director's Cut (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "Contains the full 2006 remake plus Leon's Side, a second story told from Leon's point of view, a Lilith side story, a 'Second' difficulty, higher stat caps, new artes and new arena content (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)).",
+       "An English fan patch (v1.5, April 2024) lists the scenario, menus, skits and descriptions as complete (https://retrogametalk.com/repo/ps2-iso/tales-of-destiny-directors-cut/)."
+      ],
+      "cons": [
+       "Japan-only (January 2008): English needs the fan patch on a Japanese disc.",
+       "Shares the remake's cuts, such as the Gourmet sidequest and some original scenes."
+      ],
+      "verdict": "The most complete version of the story, playable in English through a fan patch.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Destiny (PS2, 2006 remake)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "A full remake: 3D world map and isometric towns, the newer AR-LMBS battle system with Chain Capacity so artes can be chained freely, Lilith and Bruiser Khang as party members, any character can lead in battle, a bonus dungeon and remixed music (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)).",
+       "Wikipedia reports a full English fan translation in 2021 (https://en.wikipedia.org/wiki/Tales_of_Destiny)."
+      ],
+      "cons": [
+       "Director's Cut has everything here plus Leon's Side and more (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)).",
+       "Japan-only."
+      ],
+      "verdict": "Fine if it is the disc to hand, but Director's Cut is the same game with more.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Destiny (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The only official English version: released in North America in September 1998 with the original Japanese voices (https://en.wikipedia.org/wiki/Tales_of_Destiny).",
+       "The fan patch Tales of Destiny Reforged (March 2025) fixes translation errors and the wrong enemy weaknesses, adds a font for full names, reverts censorship and restores the original opening FMV (https://www.timeextension.com/news/2025/03/tales-of-destiny-reforged-aims-to-overhaul-the-localized-version-of-the-ps1-classic)."
+      ],
+      "cons": [
+       "Older, stiffer battle system and only two non-Swordian characters allowed in the final party (https://aselia.fandom.com/wiki/Tales_of_Destiny_(PS2)).",
+       "The US release had translation errors and bugs, changed sprites and items and cut content such as overworld skits (https://www.timeextension.com/news/2025/03/tales-of-destiny-reforged-aims-to-overhaul-the-localized-version-of-the-ps1-classic).",
+       "Mixed reviews in the West: 73% average on GameRankings, with GameSpot giving it 4.9 (https://en.wikipedia.org/wiki/Tales_of_Destiny)."
+      ],
+      "verdict": "For anyone who wants the official release or the 1997 original; play it with the Reforged patch.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japan-only: English needs a fan translation patch."
+   },
+   {
+    "game_id": 1208,
+    "best": {
+     "name": "Tales of Innocence R (PS Vita)",
+     "platforms": [
+      "PS Vita"
+     ]
+    },
+    "why": "Tales of Innocence follows Ruca, who learns he is the reincarnation of a warrior from a mythical war. Alfa System made the DS original (December 2007); 7th Chord remade it for Vita as Innocence R (January 2012) with a new battle system, two new characters and more story (https://en.wikipedia.org/wiki/Tales_of_Innocence). Neither was released outside Japan. R is the fuller game, though RPGFan found its new systems poorly tuned (https://www.rpgfan.com/review/tales-of-innocence-r/).",
+    "pros": [
+     "A compact handheld Tales game, built around reincarnated characters remembering their past lives."
+    ],
+    "cons": [
+     "Japan-only in both versions (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Innocence R (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "Adds two new party members, QQ Selezneva and Kongwai Tao, with extra story content and an extra dungeon tied to it (https://en.wikipedia.org/wiki/Tales_of_Innocence).",
+       "Fully voiced main story with re-recorded voices and remixed music; four characters fight at once and can be ordered with the touch screen (https://en.wikipedia.org/wiki/Tales_of_Innocence).",
+       "Dungeons were rebuilt with new puzzles, and an arena with cameo fights from earlier Tales games was added (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+      ],
+      "cons": [
+       "The new Rave Gauge and counter system feel poorly tuned and clash with the party AI (https://www.rpgfan.com/review/tales-of-innocence-r/).",
+       "Random encounters replace the DS version's visible enemies, and only half the skits are voiced (https://www.rpgfan.com/review/tales-of-innocence-r/).",
+       "Graphics are only around PS2 level; RPGFan scored it 73 (https://www.rpgfan.com/review/tales-of-innocence-r/)."
+      ],
+      "verdict": "The fuller version for anyone who reads Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Innocence (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Visible enemies on the field instead of random encounters (https://www.rpgfan.com/review/tales-of-innocence-r/).",
+       "A fan patch by Absolute Zero translates the text into English and fixes bugs (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+      ],
+      "cons": [
+       "Lacks the two extra party members, the extra dungeon and the full voice acting of R (https://en.wikipedia.org/wiki/Tales_of_Innocence).",
+       "Japanese only as released, in December 2007 (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+      ],
+      "verdict": "The version for English readers, through the fan translation.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: RPGFan recommends it only to Tales fans (https://www.rpgfan.com/review/tales-of-innocence-r/), and it requires Japanese or a fan patch.",
+    "requires": "Japanese text: no official English release of either version (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+   },
+   {
+    "game_id": 5210,
+    "best": {
+     "name": "Tales of Symphonia Chronicles (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A direct sequel set two years after Symphonia, following Emil and Marta, with the old cast mostly as guests. Its main hook is recruiting and evolving more than 200 monsters as party members (https://en.wikipedia.org/wiki/Tales_of_Symphonia:_Dawn_of_the_New_World). It is only on Wii and in the PS3 Chronicles collection, which adds Japanese voices and standard controls; the 2023 Symphonia Remastered left it out (https://www.bandainamcoent.com/news/tales-of-symphonia-remastered-team-q-and-a).",
+    "pros": [
+     "Monster capture and evolution give the battles a collecting goal.",
+     "The battle system is fully 3D and plays faster than Symphonia's (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review)."
+    ],
+    "cons": [
+     "No explorable world map: travel is a point-and-click menu, cut because of the schedule (https://en.wikipedia.org/wiki/Tales_of_Symphonia:_Dawn_of_the_New_World).",
+     "Only two new playable characters, and returning Symphonia characters are often level-capped (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review).",
+     "Metacritic average of 68 (https://en.wikipedia.org/wiki/Tales_of_Symphonia:_Dawn_of_the_New_World); Push Square calls it the weakest part of Chronicles (https://www.pushsquare.com/reviews/ps3/tales_of_symphonia_chronicles)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Symphonia Chronicles (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Uses the PS3 controller and includes the North American and PAL updates as standard (https://en.wikipedia.org/wiki/Tales_of_Symphonia:_Dawn_of_the_New_World).",
+       "Adds HD, widescreen and a Japanese voice option, and comes with Symphonia (https://rpgsite.net/review/3346-tales-of-symphonia-chronicles-review)."
+      ],
+      "cons": [
+       "Still sold only as part of the PS3 package; no current-console release (https://www.bandainamcoent.com/news/tales-of-symphonia-remastered-team-q-and-a)."
+      ],
+      "verdict": "The better version, with both voice tracks and Symphonia included.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Symphonia: Dawn of the New World (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The original release: North America in November 2008, Europe in November 2009 (https://en.wikipedia.org/wiki/Tales_of_Symphonia:_Dawn_of_the_New_World)."
+      ],
+      "cons": [
+       "Menu travel uses Wii Remote pointing, and there is no Japanese audio option (https://en.wikipedia.org/wiki/Tales_of_Symphonia:_Dawn_of_the_New_World)."
+      ],
+      "verdict": "Fine on a Wii, but Chronicles has the same game with more options.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: it is a weaker sequel aimed at Symphonia fans; Push Square suggests buying Symphonia alone (https://www.pushsquare.com/reviews/ps3/tales_of_symphonia_chronicles).",
+    "requires": null
+   },
+   {
+    "game_id": 1209,
+    "best": {
+     "name": "Tales of Vesperia: Definitive Edition (PS4, Steam)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "Vesperia follows Yuri Lowell, a former imperial knight who leaves the guard to deal out his own kind of justice, and his friend Flynn, who stays inside the system to change it. It came out on Xbox 360 in 2008; a Japan-only PS3 version in 2009 added full voice acting, new scenes and two party members, Flynn and the pirate Patty (https://kotaku.com/whats-new-about-ps3-tales-of-vesperia-5201634). The 2019 Definitive Edition brought that PS3 content to the West for the first time, so it is the version to play. On PS4 it runs at 1080p and 60fps everywhere, while Xbox One and Switch drop to 30fps outside battle (https://gematsu.com/2018/12/tales-of-vesperia-definitive-edition-details-version-resolution-and-frame-rate-differences).",
+    "pros": [
+     "Yuri is a sharper, more morally grey lead than most of the series, and the story is willing to let him act on it.",
+     "The 2D-plane Flex Range battle system is quick to learn and the Overlimit and Fatal Strike systems give fights a clear rhythm.",
+     "Cel-shaded art that has aged better than most HD-era games."
+    ],
+    "cons": [
+     "No minimap and a zoomed-out world map make navigation awkward (https://www.pushsquare.com/reviews/ps4/tales_of_vesperia_definitive_edition).",
+     "Early boss difficulty spikes and stiff cutscene animation (https://www.pushsquare.com/reviews/ps4/tales_of_vesperia_definitive_edition)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Vesperia: Definitive Edition (PS4, Steam)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the extra playable characters and scenarios from the Japanese PS3 version (https://www.pushsquare.com/reviews/ps4/tales_of_vesperia_definitive_edition).",
+       "1080p at 60fps on PS4 in and out of battle; the Steam version goes up to 4K with a variable frame rate (https://gematsu.com/2018/12/tales-of-vesperia-definitive-edition-details-version-resolution-and-frame-rate-differences).",
+       "The whole game can be played with Japanese voices (https://www.pushsquare.com/reviews/ps4/tales_of_vesperia_definitive_edition)."
+      ],
+      "cons": [
+       "Troy Baker was not asked back, so a different actor voices Yuri in the newly added scenes, which Push Square found jarring (https://www.pushsquare.com/reviews/ps4/tales_of_vesperia_definitive_edition)."
+      ],
+      "verdict": "The best way to play Vesperia: all the PS3 content, in English, at a steady 60fps.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Vesperia: Definitive Edition (Switch, Xbox One)",
+      "platforms": [
+       "Switch",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the PS4 and Steam versions.",
+       "Switch runs at 1080p docked and 720p handheld (https://gematsu.com/2018/12/tales-of-vesperia-definitive-edition-details-version-resolution-and-frame-rate-differences); Nintendo Life found it ran well in both modes (https://nintendolife.com/reviews/nintendo-switch/tales_of_vesperia_definitive_edition).",
+       "On Switch 2, through backward compatibility, it reaches 60fps across the board and loads faster (https://www.rpgsite.net/feature/17719-heres-how-every-tales-of-game-runs-on-switch-2-vesperia-definitive-symphonia-and-graces-f-remastered)."
+      ],
+      "cons": [
+       "Both target 60fps in battle but only 30fps on the field (https://gematsu.com/2018/12/tales-of-vesperia-definitive-edition-details-version-resolution-and-frame-rate-differences).",
+       "On Switch 1 it hitches often, and the image stays soft, below 720p in places, even on Switch 2 (https://www.rpgsite.net/feature/17719-heres-how-every-tales-of-game-runs-on-switch-2-vesperia-definitive-symphonia-and-graces-f-remastered)."
+      ],
+      "verdict": "Fine for portable play, and a good choice on Switch 2 where it holds 60fps; the PS4 and PC versions are cleaner.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Vesperia (PS3, Japan)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The first version with full voice acting, new cutscenes and subplots, Patty and a playable Flynn (https://kotaku.com/whats-new-about-ps3-tales-of-vesperia-5201634)."
+      ],
+      "cons": [
+       "Japanese only, at 720p (https://gematsu.com/2018/12/tales-of-vesperia-definitive-edition-details-version-resolution-and-frame-rate-differences)."
+      ],
+      "verdict": "Only for collectors; the Definitive Edition has all of its content in English.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Vesperia (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original English release, with Troy Baker as Yuri in every scene."
+      ],
+      "cons": [
+       "No Patty, no playable Flynn, and much less voice acting than the PS3 version, whose voice script alone was nearly as long as the whole 360 script (https://kotaku.com/whats-new-about-ps3-tales-of-vesperia-5201634)."
+      ],
+      "verdict": "Superseded by the Definitive Edition.",
+      "avoid": "Missing the content every later version has."
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "One voice actor said the PS3 version's voice script was nearly as long as the entire Xbox 360 script (https://kotaku.com/whats-new-about-ps3-tales-of-vesperia-5201634)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1210,
+    "best": {
+     "name": "Tales of Hearts R (PS Vita)",
+     "platforms": [
+      "PS Vita"
+     ]
+    },
+    "why": "Kor (Shing in Japan) uses a Soma weapon to enter the heart of Kohaku, whose spirit has been shattered, and the party travels to recover the pieces. The DS original (2008) came in Anime and CG Movie editions and stayed in Japan; the Vita remake, Tales of Hearts R, rebuilt it in 3D, added two playable characters and new scenes, and reached the West in 2014 (https://en.wikipedia.org/wiki/Tales_of_Hearts). R is the clear pick.",
+    "pros": [
+     "Fast combat that Push Square calls brilliant, with touch commands for allies on Vita (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r).",
+     "The story keeps improving as it goes, by Push Square's account (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r)."
+    ],
+    "cons": [
+     "A cast of familiar JRPG types (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r).",
+     "Random encounters slow down travel between areas (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Hearts R (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "Full remake in 3D with a fully voiced main story and more than ten new Production I.G anime scenes (https://www.siliconera.com/whats-new-in-tales-of-hearts-r-its-not-just-3d-graphics/) (https://en.wikipedia.org/wiki/Tales_of_Hearts).",
+       "Adds Chalcedony and Gall Gruner as playable characters, a fourth AI ally in battle, and an aerial chase mechanic for combos (https://en.wikipedia.org/wiki/Tales_of_Hearts).",
+       "A field map replaces the DS version's dungeon roads between areas (https://www.siliconera.com/whats-new-in-tales-of-hearts-r-its-not-just-3d-graphics/).",
+       "The only version released in English: North America and Europe in November 2014 (https://en.wikipedia.org/wiki/Tales_of_Hearts). Push Square scored it 8/10 (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r)."
+      ],
+      "cons": [
+       "Japanese voices only in the West, and the translation often doesn't match the audio (https://www.siliconera.com/tales-hearts-r-quality-tales-game-localization-issues/).",
+       "Many names were changed in the English release, starting with the hero, Shing, renamed Kor (https://www.siliconera.com/tales-hearts-r-quality-tales-game-localization-issues/).",
+       "Random encounters remain (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r)."
+      ],
+      "verdict": "The version to play: more content, the only English release, and still on a portable.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Hearts (DS, Anime Edition / CG Movie Edition)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Detailed sprite art that some players prefer to the stiffer 3D models of R (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r).",
+       "A fan translation of the DS game was released in 2009 (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+      ],
+      "cons": [
+       "Japanese only, released December 2008 (https://en.wikipedia.org/wiki/Tales_of_Hearts).",
+       "Two editions differing only in cutscenes: Production I.G anime or Shirogumi CG, and fans liked the CG less (https://en.wikipedia.org/wiki/Tales_of_Hearts).",
+       "No Chalcedony or Gall in the party, no full voice acting and no fourth ally (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+      ],
+      "verdict": "For readers curious about the sprite original; pick the Anime Edition.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Hearts R (iOS)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "A Japan-only port of R from October 2013 (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+      ],
+      "cons": [
+       "Removed from the App Store on 31 March 2016 (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+      ],
+      "verdict": "No longer available.",
+      "avoid": "Delisted and Japanese only."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1211,
+    "best": {
+     "name": "Tales of Graces f Remastered (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Graces is a story of childhood friends split apart and reunited seven years later, built around Asbel, his brother Hubert and the amnesiac girl Sophie. The Wii original (Japan, 2009) was buggy enough to be recalled, and the PS3 port Graces f fixed it and added an expanded story (https://kotaku.com/buggy-tales-game-ported-to-ps3-5631584); that is the version that reached the West in 2012. The 2025 Remastered keeps Graces f, including the Lineage and Legacies after-story, and adds autosave, skip options and an encounter toggle (https://www.playstation.com/en-us/games/tales-of-graces-f-remastered/). On PS5 and PC it keeps 60fps; the Switch version is capped at 30fps.",
+    "pros": [
+     "The Style Shift battle system, with two arte sets per character and a Chain Capacity that refills as you move, is fast and rewards switching up attacks.",
+     "Lineage and Legacies, an after-story set six months later, adds a full extra chapter (https://www.playstation.com/en-us/games/tales-of-graces-f-remastered/).",
+     "Titles grant skills as you use them, a levelling system that keeps every character developing."
+    ],
+    "cons": [
+     "The childhood prologue is long and slow before the main story starts.",
+     "Maps are long corridors with a lot of backtracking, and animations are stiff by modern standards (https://nintendolife.com/reviews/nintendo-switch/tales-of-graces-f-remastered)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Graces f Remastered (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Autosave, skip functions and an option to switch off field and dungeon encounters (https://www.playstation.com/en-us/games/tales-of-graces-f-remastered/).",
+       "A Grade Shop from the start (double damage, triple experience) and a double movement speed setting outside combat (https://nintendolife.com/reviews/nintendo-switch/tales-of-graces-f-remastered).",
+       "The Steam version offers 30, 60 and 120fps caps, up to 4K and full key rebinding for all four players, and includes many of the original DLC items (https://www.rpgsite.net/feature/16746-tales-of-graces-f-remastered-nintendo-switch-performance-vs-steam-deck-review-impressions-rog-ally).",
+       "The PS4 purchase includes the PS5 version at no extra cost (https://www.playstation.com/en-us/games/tales-of-graces-f-remastered/)."
+      ],
+      "cons": [
+       "Visual upgrades are modest: the character models and animation are the PS3 ones."
+      ],
+      "verdict": "The version to play: the full Graces f content with modern conveniences and the original 60fps combat.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Graces f Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content and features as the other remastered versions.",
+       "Runs on Switch 2 through backward compatibility with much faster loading (https://www.rpgsite.net/feature/17719-heres-how-every-tales-of-game-runs-on-switch-2-vesperia-definitive-symphonia-and-graces-f-remastered)."
+      ],
+      "cons": [
+       "Capped at 30fps, battles included, where the original ran battles at 60fps, with noticeable input latency (https://www.rpgsite.net/feature/16746-tales-of-graces-f-remastered-nintendo-switch-performance-vs-steam-deck-review-impressions-rog-ally).",
+       "Still 30fps and the same resolution on Switch 2 (https://www.rpgsite.net/feature/17719-heres-how-every-tales-of-game-runs-on-switch-2-vesperia-definitive-symphonia-and-graces-f-remastered)."
+      ],
+      "verdict": "Only for those who need it portable on a Nintendo system; a fast combat game loses something at 30fps.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Graces f (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The 2012 English release, with the expanded story and the epilogue, at 60fps in battle."
+      ],
+      "cons": [
+       "No autosave, skips or encounter toggle, which the remaster added."
+      ],
+      "verdict": "Superseded by the remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Graces (Wii, Japan)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Japanese only, without the after-story, and so buggy that the game had to be recalled (https://kotaku.com/buggy-tales-game-ported-to-ps3-5631584)."
+      ],
+      "verdict": "Of historical interest only.",
+      "avoid": "Buggy, Japanese-only, and missing the content Graces f added."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1212,
+    "best": {
+     "name": "Tales of Xillia Remastered (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Xillia lets the player choose between two leads, the medical student Jude and the spirit Milla, whose routes share most of the story but split at key points. It came out on PS3 in 2011 in Japan and 2013 in the West. Tales of Xillia Remastered (31 October 2025, PS5, Xbox Series, Switch, PC) adds autosave, an encounter toggle, objective markers, more than 40 original DLC items and the Grade Shop from the start (https://en.bandainamcoent.eu/tales-of/news/whats-new-tales-of-xillia-remastered). The PS5 version runs at a near-stable 60fps and loads in seconds, while Switch is capped at 30fps (https://www.rpgsite.net/feature/18872-tales-of-xillia-remastered-switch-2-performance-vs-ps5-comparison).",
+    "pros": [
+     "Two protagonists with their own scenes, so a second run on the other route shows new material.",
+     "Linked Artes pair two characters in battle, and the Lilium Orb levelling grid gives some control over growth.",
+     "Milla is one of the series' most distinctive leads."
+    ],
+    "cons": [
+     "Pacing is slow to get going, and side quests are basic (https://www.pushsquare.com/reviews/ps5/tales-of-xillia-remastered).",
+     "Lots of backtracking through similar-looking areas (https://www.pushsquare.com/reviews/ps5/tales-of-xillia-remastered)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Xillia Remastered (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Autosave, a battle retry, an encounter toggle, a dash toggle, destination markers, chests on the map, auto-skip of seen events, remappable controls and English or Japanese voices (https://en.bandainamcoent.eu/tales-of/news/whats-new-tales-of-xillia-remastered).",
+       "Over 40 original DLC items included, and the Grade Shop is open from the first playthrough with 5000 GRADE (https://en.bandainamcoent.eu/tales-of/news/whats-new-tales-of-xillia-remastered).",
+       "Near-stable 60fps on PS5 with 6 to 7 second loads to the title screen (https://www.rpgsite.net/feature/18872-tales-of-xillia-remastered-switch-2-performance-vs-ps5-comparison)."
+      ],
+      "cons": [
+       "A limited graphical upgrade, with no new voice recording (https://www.pushsquare.com/reviews/ps5/tales-of-xillia-remastered).",
+       "Textures are soft and there is no anti-aliasing on any version (https://www.rpgsite.net/feature/18872-tales-of-xillia-remastered-switch-2-performance-vs-ps5-comparison).",
+       "Some licensed DLC is not included, and one English item description and accessory were changed (a pipe became a moustache) (https://en.bandainamcoent.eu/tales-of/news/whats-new-tales-of-xillia-remastered)."
+      ],
+      "verdict": "The way to play Xillia today: the PS3 game with modern conveniences, at 60fps.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Xillia Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The same content and conveniences as the other versions, portable.",
+       "On Switch 2 it holds 30fps without dips and loads roughly twice as fast (https://www.rpgsite.net/feature/18872-tales-of-xillia-remastered-switch-2-performance-vs-ps5-comparison)."
+      ],
+      "cons": [
+       "Capped at 30fps including battles, with dips below 30 in towns on Switch 1, 720p handheld and slow loads (43 to 45 seconds to the title) (https://www.rpgsite.net/feature/18872-tales-of-xillia-remastered-switch-2-performance-vs-ps5-comparison)."
+      ],
+      "verdict": "Only for portable play when a Steam Deck or another platform is not an option.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Xillia (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with the same story."
+      ],
+      "cons": [
+       "No autosave, map markers or encounter toggle, and the DLC sold separately."
+      ],
+      "verdict": "Superseded by the remaster.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 42673,
+    "best": {
+     "name": "Tales of Innocence R (PS Vita)",
+     "platforms": [
+      "PS Vita"
+     ]
+    },
+    "why": "The 2012 Vita remake of the DS Tales of Innocence, by 7th Chord. Compared with the DS game it adds two party members, a fully voiced story, a four-character battle system and rebuilt dungeons, but swaps visible enemies for random encounters (https://en.wikipedia.org/wiki/Tales_of_Innocence) (https://www.rpgfan.com/review/tales-of-innocence-r/). See the Tales of Innocence entry for the full comparison.",
+    "pros": [
+     "The most complete version of the story, with an extra dungeon (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+    ],
+    "cons": [
+     "RPGFan scored it 73 and found the Rave Gauge and counter systems poorly tuned (https://www.rpgfan.com/review/tales-of-innocence-r/)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Innocence R (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "Adds two new party members, QQ Selezneva and Kongwai Tao, with extra story content and an extra dungeon tied to it (https://en.wikipedia.org/wiki/Tales_of_Innocence).",
+       "Fully voiced main story with re-recorded voices and remixed music; four characters fight at once and can be ordered with the touch screen (https://en.wikipedia.org/wiki/Tales_of_Innocence).",
+       "Dungeons were rebuilt with new puzzles, and an arena with cameo fights from earlier Tales games was added (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+      ],
+      "cons": [
+       "The new Rave Gauge and counter system feel poorly tuned and clash with the party AI (https://www.rpgfan.com/review/tales-of-innocence-r/).",
+       "Random encounters replace the DS version's visible enemies, and only half the skits are voiced (https://www.rpgfan.com/review/tales-of-innocence-r/).",
+       "Graphics are only around PS2 level; RPGFan scored it 73 (https://www.rpgfan.com/review/tales-of-innocence-r/)."
+      ],
+      "verdict": "The fuller version for anyone who reads Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Innocence (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Visible enemies on the field instead of random encounters (https://www.rpgfan.com/review/tales-of-innocence-r/).",
+       "A fan patch by Absolute Zero translates the text into English and fixes bugs (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+      ],
+      "cons": [
+       "Lacks the two extra party members, the extra dungeon and the full voice acting of R (https://en.wikipedia.org/wiki/Tales_of_Innocence).",
+       "Japanese only as released, in December 2007 (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+      ],
+      "verdict": "The version for English readers, through the fan translation.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: RPGFan recommends it only to Tales fans (https://www.rpgfan.com/review/tales-of-innocence-r/).",
+    "requires": "Japanese text: never localised (https://en.wikipedia.org/wiki/Tales_of_Innocence)."
+   },
+   {
+    "game_id": 1213,
+    "best": {
+     "name": "Tales of Xillia 2 (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A direct sequel set a year after Xillia, with a silent new lead, Ludger, who is forced into a huge debt and into destroying alternate worlds. Choices in dialogue shape a few relationships and one of several endings. It is still a PS3-only game, but series producer Yusuke Tomizawa said in October 2025 that a remaster is in development, with no platforms or date yet (https://www.gematsu.com/2025/10/tales-of-xillia-2-remaster-in-the-works-next-remastered-tales-of-title-to-be-announced-relatively-soon). Play Xillia first; most of the cast returns.",
+    "pros": [
+     "Ludger can switch between swords, hammer and guns mid-fight, on top of Xillia's Linked Artes.",
+     "The fractured-world missions make a darker story than the first game, with endings that depend on late choices.",
+     "Character episodes give the returning Xillia cast closure."
+    ],
+    "cons": [
+     "The debt repayment system gates story progress behind payments, which slows the pace.",
+     "Reuses many of Xillia's maps."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Xillia 2 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version so far; worth waiting for the announced remaster if a PS3 is not at hand.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Assumes Tales of Xillia has been played first."
+   },
+   {
+    "game_id": 19797,
+    "best": {
+     "name": "Tales of Hearts R (PS Vita)",
+     "platforms": [
+      "PS Vita"
+     ]
+    },
+    "why": "The 2013 Vita remake of the DS Tales of Hearts by 7th Chord with Bandai Namco staff (https://en.wikipedia.org/wiki/Tales_of_Hearts). It moves the game to 3D, voices the main story, adds over ten anime scenes, two playable characters and a new aerial battle mechanic, and was the first version released in English, in November 2014 with Japanese voices only (https://www.siliconera.com/whats-new-in-tales-of-hearts-r-its-not-just-3d-graphics/) (https://www.siliconera.com/tales-hearts-r-quality-tales-game-localization-issues/). See the Tales of Hearts entry for the full comparison.",
+    "pros": [
+     "Siliconera called it the closest thing to a console-quality Tales game on a handheld (https://www.siliconera.com/tales-hearts-r-quality-tales-game-localization-issues/)."
+    ],
+    "cons": [
+     "The localisation renames many characters and artes, and its text often doesn't match the Japanese audio (https://www.siliconera.com/tales-hearts-r-quality-tales-game-localization-issues/)."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Hearts R (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "Full remake in 3D with a fully voiced main story and more than ten new Production I.G anime scenes (https://www.siliconera.com/whats-new-in-tales-of-hearts-r-its-not-just-3d-graphics/) (https://en.wikipedia.org/wiki/Tales_of_Hearts).",
+       "Adds Chalcedony and Gall Gruner as playable characters, a fourth AI ally in battle, and an aerial chase mechanic for combos (https://en.wikipedia.org/wiki/Tales_of_Hearts).",
+       "A field map replaces the DS version's dungeon roads between areas (https://www.siliconera.com/whats-new-in-tales-of-hearts-r-its-not-just-3d-graphics/).",
+       "The only version released in English: North America and Europe in November 2014 (https://en.wikipedia.org/wiki/Tales_of_Hearts). Push Square scored it 8/10 (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r)."
+      ],
+      "cons": [
+       "Japanese voices only in the West, and the translation often doesn't match the audio (https://www.siliconera.com/tales-hearts-r-quality-tales-game-localization-issues/).",
+       "Many names were changed in the English release, starting with the hero, Shing, renamed Kor (https://www.siliconera.com/tales-hearts-r-quality-tales-game-localization-issues/).",
+       "Random encounters remain (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r)."
+      ],
+      "verdict": "The version to play: more content, the only English release, and still on a portable.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Hearts (DS, Anime Edition / CG Movie Edition)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Detailed sprite art that some players prefer to the stiffer 3D models of R (https://www.pushsquare.com/reviews/psvita/tales_of_hearts_r).",
+       "A fan translation of the DS game was released in 2009 (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+      ],
+      "cons": [
+       "Japanese only, released December 2008 (https://en.wikipedia.org/wiki/Tales_of_Hearts).",
+       "Two editions differing only in cutscenes: Production I.G anime or Shirogumi CG, and fans liked the CG less (https://en.wikipedia.org/wiki/Tales_of_Hearts).",
+       "No Chalcedony or Gall in the party, no full voice acting and no fourth ally (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+      ],
+      "verdict": "For readers curious about the sprite original; pick the Anime Edition.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Hearts R (iOS)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "A Japan-only port of R from October 2013 (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+      ],
+      "cons": [
+       "Removed from the App Store on 31 March 2016 (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+      ],
+      "verdict": "No longer available.",
+      "avoid": "Delisted and Japanese only."
+     }
+    ],
+    "skip": null,
+    "requires": "A PS Vita (or PlayStation TV, which it supports) (https://en.wikipedia.org/wiki/Tales_of_Hearts)."
+   },
+   {
+    "game_id": 6452,
+    "best": {
+     "name": "Tales of Zestiria (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Zestiria follows Sorey, a young man raised among invisible spirits called Seraphim, who becomes the Shepherd meant to purify a land filled with malevolence. It was released for the series' 20th anniversary on PS3 in Japan in 2015 and on PS4 and PC worldwide later that year, with an ufotable anime as a tie-in. All versions are locked at 30fps (https://wccftech.com/tales-of-zestiria-frame-locked-30-pc-playstation-4/), but the PC port handles high resolutions well and a fan fix unlocks 60fps (https://www.pcgamer.com/tales-of-zestiria-now-runs-at-60-fps-thanks-to-fan-made-fix), so Steam is the version to pick.",
+    "pros": [
+     "Armatization fuses Sorey with a Seraph in battle, a new idea for the series.",
+     "Large open fields replaced the world map, a step toward Berseria and Arise."
+    ],
+    "cons": [
+     "Alisha, promoted as a major character, has a minor role in the main game; her epilogue was sold as DLC, and producer Hideo Baba had to apologise to fans (https://animenewsnetwork.com/news/2015-05-08/tales-of-series-producer-baba-addresses-zestiria-controversy/.87958).",
+     "The camera struggles in tight spaces during battles."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Zestiria (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "No resolution cap, consistent frame delivery and sensible graphics options; Durante found it performed very well (https://www.pcgamer.com/tales-of-zestiria-port-analysis-durantes-verdict).",
+       "A fan-made fix raises the frame rate to 60fps (https://www.pcgamer.com/tales-of-zestiria-now-runs-at-60-fps-thanks-to-fan-made-fix)."
+      ],
+      "cons": [
+       "Locked at 30fps out of the box, which Durante called a poor fit for an action game (https://www.pcgamer.com/tales-of-zestiria-port-analysis-durantes-verdict)."
+      ],
+      "verdict": "The best version, especially with the 60fps fix applied.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Zestiria (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The easiest console version to find, and it runs on PS5 through backward compatibility."
+      ],
+      "cons": [
+       "Locked to 30fps, as on PC (https://wccftech.com/tales-of-zestiria-frame-locked-30-pc-playstation-4/)."
+      ],
+      "verdict": "Fine for a console player who does not mind 30fps.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Zestiria (PS3, Japan)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "For collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Fine to skip if time is short: it is a prequel in the same world as Berseria, but Berseria stands on its own and is the stronger game.",
+    "requires": null
+   },
+   {
+    "game_id": 18812,
+    "best": {
+     "name": "Tales of Berseria Remastered (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Berseria follows Velvet Crowe, a woman out for revenge on the man who killed her brother, with a crew of outlaws and demons. It is set long before Zestiria in the same world. It came out on PS3 and PS4 in Japan in 2016 and on PS4 and PC worldwide in early 2017. Tales of Berseria Remastered (27 February 2026, PS5, Xbox Series, Switch, PC) adds autosave, an encounter toggle, auto-skip of seen events, map markers and faster movement, and includes most of the original DLC (https://en.bandainamcoent.eu/tales-of/news/whats-new-tales-of-berseria-remastered). On PS5 it renders at a higher resolution than PS4, without the base PS4's performance problems, and loads much faster (https://www.rpgsite.net/feature/19697-tales-of-berseria-remastered-for-ps5-improves-over-the-ps4-original-in-a-few-notable-ways).",
+    "pros": [
+     "Velvet is a villain-protagonist, and the story commits to her revenge rather than redeeming her early.",
+     "The Soul Gauge combo system lets fast, aggressive play take enemies apart.",
+     "The party's banter in skits is some of the series' best."
+    ],
+    "cons": [
+     "Dungeons are plain and repetitive.",
+     "Leans on Zestiria's world, with ties that land harder for players who know it."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Berseria Remastered (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Autosave, battle retry, encounter toggle, auto-skip of seen events, map icons for chests, fast travel items from the start, 20% faster movement and remappable controls (https://en.bandainamcoent.eu/tales-of/news/whats-new-tales-of-berseria-remastered).",
+       "Higher resolution than PS4 and loads cut from about 14 seconds to 7, with save loads of about one second; screenshots and video capture are allowed, which the PS4 original blocked (https://www.rpgsite.net/feature/19697-tales-of-berseria-remastered-for-ps5-improves-over-the-ps4-original-in-a-few-notable-ways).",
+       "Almost all original DLC included (https://www.rpgsite.net/feature/19697-tales-of-berseria-remastered-for-ps5-improves-over-the-ps4-original-in-a-few-notable-ways)."
+      ],
+      "cons": [
+       "Some DLC is excluded, and the battle music pack needs the Deluxe Edition (https://en.bandainamcoent.eu/tales-of/news/whats-new-tales-of-berseria-remastered).",
+       "Anti-aliasing is still weak (https://www.rpgsite.net/feature/19697-tales-of-berseria-remastered-for-ps5-improves-over-the-ps4-original-in-a-few-notable-ways)."
+      ],
+      "verdict": "The version for a first playthrough: the full game at a budget price, with real conveniences.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Berseria (Steam, original)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "A native 60fps that held regardless of settings, resolution up to 5120x2880 and short loads (https://primagames.com/gaming/tales-of-berseria-pc-technical-review)."
+      ],
+      "cons": [
+       "Without the remaster's conveniences.",
+       "Mouse and keyboard play is close to unworkable: mouse buttons cannot be rebound and Shift does not work as a modifier, so a controller is needed (https://primagames.com/gaming/tales-of-berseria-pc-technical-review)."
+      ],
+      "verdict": "Fine for PC players with a controller who already have it.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Berseria (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Targets 1080p and 60fps, and plays on PS5 through backward compatibility."
+      ],
+      "cons": [
+       "Performance problems on base PS4, poor draw distance and shimmering shadows (https://www.rpgsite.net/feature/19697-tales-of-berseria-remastered-for-ps5-improves-over-the-ps4-original-in-a-few-notable-ways)."
+      ],
+      "verdict": "Superseded by the remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Berseria Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The only portable console version, with all the remaster's additions."
+      ],
+      "cons": [
+       "Locked at 30fps on Switch and on Switch 2 via backward compatibility, where the base PS4 ran at 60fps, with shadow flicker and no graphics options (https://rpgsite.net/feature/19719-tales-of-berseria-remastered-switch-2-and-switch-1-impressions).",
+       "Gaming Trend scored it 30, citing blurry textures, shimmering and heavy input lag that makes perfect dodges hard to time (https://gamingtrend.com/reviews/tales-of-berseria-remastered-review/)."
+      ],
+      "verdict": "Not recommended; every other version plays better.",
+      "avoid": "Half the frame rate of the 2016 original, with input lag that hurts a combat-heavy game."
+     },
+     {
+      "name": "Tales of Berseria (PS3, Japan)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original Japanese release alongside PS4."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "For collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 119270,
+    "best": {
+     "name": "Tales of Arise (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Arise follows Alphen, a masked slave with no memory and no sense of pain, and Shionne, a woman from the ruling world whose touch hurts others, as they bring down the lords of five realms. It launched in September 2021 on PS4, PS5, Xbox One, Xbox Series and PC. The Beyond the Dawn expansion adds a story set a year later with over 20 hours of play (https://www.rpgsite.net/news/19536-tales-of-arise-is-coming-to-switch-2-as-tales-of-arise-beyond-the-dawn-edition-on-may-22). On PS5 the performance mode targets 1620p at 60fps, while PS4 versions often ran in the 30s (https://www.rpgsite.net/feature/20397-tales-of-arise-beyond-the-dawn-edition-on-switch-2-delivers-a-competent-but-not-perfect-handheld-experience).",
+    "pros": [
+     "Fast, flashy combat built on dodges, Boost Attacks and Boost Strikes that call in allies (https://en.bandainamcoent.eu/tales-of/news/tales-of-arise-beginner-guide-10-tips-know-when-starting-the-game).",
+     "The first act's realm-by-realm structure gives each region its own tyrant and story.",
+     "The best-looking game in the series, with a painterly art style."
+    ],
+    "cons": [
+     "Later bosses are damage sponges, and the final third leans on long exposition.",
+     "No guard button, so the dodge-centric combat is less flexible than Graces or Berseria."
+    ],
+    "versions": [
+     {
+      "name": "Tales of Arise (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "PS5 offers a Graphics mode aiming for 4K and a Performance mode aiming for 60fps (https://www.psu.com/news/tales-of-arise-on-ps5-to-feature-graphics-and-performance-modes-dualsense-support-confirmed).",
+       "Performance mode targets 1620p at 60fps, with the fastest loading of any version (https://www.rpgsite.net/feature/20397-tales-of-arise-beyond-the-dawn-edition-on-switch-2-delivers-a-competent-but-not-perfect-handheld-experience).",
+       "DualSense haptics on PS5 (https://www.psu.com/news/tales-of-arise-on-ps5-to-feature-graphics-and-performance-modes-dualsense-support-confirmed)."
+      ],
+      "cons": [
+       "Beyond the Dawn is sold separately unless the Beyond the Dawn Edition is bought."
+      ],
+      "verdict": "The best version; buy the Beyond the Dawn Edition to get the expansion with it.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Arise: Beyond the Dawn Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the base game, Beyond the Dawn and extra costumes and items (https://www.rpgsite.net/news/19536-tales-of-arise-is-coming-to-switch-2-as-tales-of-arise-beyond-the-dawn-edition-on-may-22).",
+       "1080p in both modes, sharper in handheld than the Steam Deck version, with a steadier 30fps than PS4 or PS4 Pro (https://www.nintendolife.com/news/2026/02/tales-of-arise-switch-2-performance-and-resolution-revealed) (https://www.rpgsite.net/feature/20397-tales-of-arise-beyond-the-dawn-edition-on-switch-2-delivers-a-competent-but-not-perfect-handheld-experience)."
+      ],
+      "cons": [
+       "Gameplay targets 30fps, with frame pacing hitches; reduced textures, foliage and draw distance; slow loads (45 to 48 seconds to the title) (https://www.rpgsite.net/feature/20397-tales-of-arise-beyond-the-dawn-edition-on-switch-2-delivers-a-competent-but-not-perfect-handheld-experience).",
+       "The physical release is a Game-Key Card, and the download is about 54GB (https://www.nintendolife.com/news/2026/02/tales-of-arise-switch-2-performance-and-resolution-revealed)."
+      ],
+      "verdict": "The best way to play Arise portably, released 22 May 2026; weaker than PS5 on a TV.",
+      "avoid": null
+     },
+     {
+      "name": "Tales of Arise (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The PlayStation Store sells the Beyond the Dawn Edition as a PS4 & PS5 product (https://store.playstation.com/en-ca/concept/234823)."
+      ],
+      "cons": [
+       "Frame rates often in the 30s even on PS4 Pro, with slow loads (57 seconds to the title on PS4 Pro) (https://www.rpgsite.net/feature/20397-tales-of-arise-beyond-the-dawn-edition-on-switch-2-delivers-a-competent-but-not-perfect-handheld-experience)."
+      ],
+      "verdict": "Only for those without newer hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "There is no guard: dodge with the left stick and L1, and a well-timed perfect evade avoids damage entirely (https://en.bandainamcoent.eu/tales-of/news/tales-of-arise-beginner-guide-10-tips-know-when-starting-the-game).",
+     "Match attacks to the enemy: aerial artes for flying foes, ground artes for grounded ones (https://en.bandainamcoent.eu/tales-of/news/tales-of-arise-beginner-guide-10-tips-know-when-starting-the-game).",
+     "Difficulty can be lowered from the System menu when retrying a hard fight, with no penalty (https://en.bandainamcoent.eu/tales-of/news/tales-of-arise-beginner-guide-10-tips-know-when-starting-the-game)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games and remakes in the order they came out, Japan-only entries included.",
+    "games": [
+     {
+      "game_id": 1200,
+      "note": null
+     },
+     {
+      "game_id": 1201,
+      "note": null
+     },
+     {
+      "game_id": 196633,
+      "note": null
+     },
+     {
+      "game_id": 1202,
+      "note": null
+     },
+     {
+      "game_id": 1203,
+      "note": null
+     },
+     {
+      "game_id": 1204,
+      "note": null
+     },
+     {
+      "game_id": 1205,
+      "note": null
+     },
+     {
+      "game_id": 1206,
+      "note": null
+     },
+     {
+      "game_id": 1207,
+      "note": null
+     },
+     {
+      "game_id": 152164,
+      "note": null
+     },
+     {
+      "game_id": 19096,
+      "note": null
+     },
+     {
+      "game_id": 229160,
+      "note": null
+     },
+     {
+      "game_id": 1208,
+      "note": null
+     },
+     {
+      "game_id": 5210,
+      "note": null
+     },
+     {
+      "game_id": 1209,
+      "note": null
+     },
+     {
+      "game_id": 1210,
+      "note": null
+     },
+     {
+      "game_id": 1211,
+      "note": null
+     },
+     {
+      "game_id": 1212,
+      "note": null
+     },
+     {
+      "game_id": 42673,
+      "note": null
+     },
+     {
+      "game_id": 1213,
+      "note": null
+     },
+     {
+      "game_id": 19797,
+      "note": null
+     },
+     {
+      "game_id": 6452,
+      "note": null
+     },
+     {
+      "game_id": 18812,
+      "note": null
+     },
+     {
+      "game_id": 119270,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Connected stories",
+    "why": "Most games stand alone, so only the games that share a world are grouped here, each group in its own story order.",
+    "games": [
+     {
+      "game_id": 1204,
+      "note": "Symphonia, then its sequel"
+     },
+     {
+      "game_id": 5210,
+      "note": null
+     },
+     {
+      "game_id": 1201,
+      "note": "Destiny, then Destiny 2"
+     },
+     {
+      "game_id": 1203,
+      "note": null
+     },
+     {
+      "game_id": 1212,
+      "note": "Xillia, then Xillia 2"
+     },
+     {
+      "game_id": 1213,
+      "note": null
+     },
+     {
+      "game_id": 18812,
+      "note": "Berseria is set long before Zestiria"
+     },
+     {
+      "game_id": 6452,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first, English releases",
+    "why": "The strongest games with official English versions, starting with the most modern, then the Japan-only ones for those willing to use fan translations.",
+    "preferred": true,
+    "preferred_why": "Each game stands alone and early entries are Japan-only or dated, so release order sends a newcomer to fan patches first. This order starts with the games reviewers rate most highly and that are easiest to buy today, keeps the sequels right after the games they continue, and leaves the Japan-only games to the end.",
+    "games": [
+     {
+      "game_id": 119270,
+      "note": null
+     },
+     {
+      "game_id": 1209,
+      "note": null
+     },
+     {
+      "game_id": 1204,
+      "note": null
+     },
+     {
+      "game_id": 18812,
+      "note": null
+     },
+     {
+      "game_id": 1212,
+      "note": null
+     },
+     {
+      "game_id": 1213,
+      "note": "Right after Xillia"
+     },
+     {
+      "game_id": 1211,
+      "note": null
+     },
+     {
+      "game_id": 1207,
+      "note": null
+     },
+     {
+      "game_id": 1202,
+      "note": "Eternia Remastered"
+     },
+     {
+      "game_id": 6452,
+      "note": "Optional, before or after Berseria"
+     },
+     {
+      "game_id": 19797,
+      "note": "Needs a Vita"
+     },
+     {
+      "game_id": 1200,
+      "note": "Japan-only versions with fan translations from here on"
+     },
+     {
+      "game_id": 1205,
+      "note": null
+     },
+     {
+      "game_id": 229160,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the Lumina Destiny Project's Tales of Destiny 2 English patch was ever released; the last confirmed update is January 2022 (editing 70%).",
+   "Which group made the 2021 English patch for the 2006 Tales of Destiny PS2 remake (Wikipedia only says a full fan translation came out in 2021).",
+   "Which group made the Director's Cut v1.5 patch (the listing credits a GitHub repository, furiousg4m3r/Tales-of-Destiny-DC).",
+   "Whether Tales of Phantasia Full Voice Edition and X include all PS1 remake additions such as Suzu; sources only say X improves on Full Voice Edition.",
+   "Eternia Remastered release day: Bandai Namco Europe says 16 October 2026, Push Square lists 15 October for North America.",
+   "No search result confirmed any remaster announcement for Phantasia, Destiny, Destiny 2 or Rebirth by December 2026; a Xillia 2 remaster was reported in development.",
+   "No Tales of Hearts remaster was found as of December 2026; the 2025-2026 remasters were Xillia, Berseria and Eternia.",
+   "Whether the 2016 Steam version of Tales of Symphonia is still sold on Steam was not confirmed.",
+   "Whether the Abyss 3DS and Hearts R Vita downloads can still be bought was not checked beyond the 3DS eShop closure.",
+   "A fan translation of Tales of the Tempest is said to exist, but no reliable source was checked; status of any Innocence R fan translation not confirmed.",
+   "RPGFan lists no European publisher for Tales of Legendia; a European release was not otherwise checked.",
+   "Exact release date of Arise's Beyond the Dawn expansion (2023) not confirmed with a source this run.",
+   "Whether the Xbox One version of Arise has the same issues as PS4 not checked directly.",
+   "Steam reception of Berseria Remastered reported as Mixed by a Notebookcheck headline; not verified why.",
+   "Whether Xillia 2 (PS3) is still sold digitally on PS3 not checked.",
+   "Graces f Remastered Xbox Series and PS5 frame rates assumed from the PC 60fps option and the original's 60fps battles; not directly measured in a source found.",
+   "Zestiria PS4 on PS5 backward compatibility not directly sourced.",
+   "The Tales of the World, Narikiri Dungeon, Radiant Mythology, Fandom, VS. and Twin Brave spin-offs and Tales of Eternia Online were not researched and have no entries."
+  ]
+ }
+]
