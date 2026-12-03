@@ -1,0 +1,3269 @@
+[
+ {
+  "format": 2,
+  "id": 4,
+  "franchise": "Final Fantasy",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Square Enix's flagship RPG series. Each numbered game is a new world, cast and story, linked by recurring ideas: crystals, chocobos, moogles, airships and a character named Cid. The series moved from turn-based NES games through the Active Time Battle era to real-time action, with two online games and many spin-offs, including the Final Fantasy VII compilation and the Tactics, Crystal Chronicles and Mana lines.",
+  "evolution": [
+   {
+    "period": "1987–1990",
+    "title": "NES foundations",
+    "text": "Final Fantasy, II and III set out crystals, airships and jobs. III stayed Japan-only until the 2021 Pixel Remaster (https://eternal-wind.neocities.org/Versions)."
+   },
+   {
+    "period": "1991–1994",
+    "title": "The SNES trilogy",
+    "text": "IV adds the Active Time Battle system and a dramatic story, V the deepest job system, and VI an ensemble opera. All three are in the Pixel Remaster collection (https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster)."
+   },
+   {
+    "period": "1997–2000",
+    "title": "PlayStation",
+    "text": "VII brings 3D, video cutscenes and global success, followed by VIII and IX and Final Fantasy Tactics."
+   },
+   {
+    "period": "2001–2006",
+    "title": "Voices and online",
+    "text": "X adds voice acting, XI moves online (https://en.wikipedia.org/wiki/Final_Fantasy_XI), X-2 is the first direct sequel, and XII has seamless real-time battles with gambits (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XII_version_differences)."
+   },
+   {
+    "period": "2009–2016",
+    "title": "HD and reboots",
+    "text": "The XIII trilogy, XIV's failed 2010 launch and A Realm Reborn relaunch (https://pcgamer.com/uk/final-fantasy-xiv-shuts-down-will-return-next-year-as-a-realm-reborn), and the road trip of XV."
+   },
+   {
+    "period": "2020 on",
+    "title": "Remakes and action",
+    "text": "The VII Remake trilogy, the action-led XVI, the Pixel Remasters of I to VI, and remasters such as The Ivalice Chronicles (https://www.pushsquare.com/reviews/ps5/final-fantasy-tactics-the-ivalice-chronicles). Remake Intergrade and Rebirth reached Switch 2 and Xbox in 2026 (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared, https://www.rpgsite.net/news/19529-final-fantasy-vii-rebirth-launches-on-june-3-for-nintendo-switch-2-and-xbox-series-xs)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 418,
+   "why": "Final Fantasy X is the most approachable classic: turn-based battles you can plan, a clear story and the HD Remaster's conveniences (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences). Players who prefer action combat can start with Final Fantasy VII Remake."
+  },
+  "games": [
+   {
+    "game_id": 385,
+    "best": {
+     "name": "Final Fantasy Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "Four Warriors of Light restore four crystals in a short, classic dungeon crawl. You pick a party of four from six classes, and the game is all about that choice. The Pixel Remaster wins: it restores the original NES magic rules with new sprites and optional boosts (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive, https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster). The GBA Dawn of Souls adds bonus dungeons but is far easier (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls).",
+    "pros": [
+     "Party building from six classes gives real replay value.",
+     "Short enough to finish in a weekend."
+    ],
+    "cons": [
+     "Thin story.",
+     "Spell charges and blind dungeon layouts feel dated without the boosts."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Restores the NES spell-charge magic system (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive).",
+       "Pixel font option, original or rearranged soundtrack, EXP and gil boosts up to 4x, an encounter toggle and autosave (https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster, https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "cons": [
+       "No Dawn of Souls bonus dungeons (https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "verdict": "Everyone: the most faithful version and the only one on sale.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy I & II: Dawn of Souls (GBA, 2004)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Four bonus dungeons with monsters from later games, unlocked by beating the Fiends; save anywhere (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls)."
+      ],
+      "cons": [
+       "Switches to an MP system and makes the game much easier with cheaper items and bigger rewards (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls, https://www.gamespot.com/reviews/final-fantasy-i-and-ii-dawn-of-souls-review/1900-6114260/)."
+      ],
+      "verdict": "Players who want extra dungeons and a gentler game.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy (PSP 20th Anniversary, 2007)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the four Dawn of Souls dungeons (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls)."
+      ],
+      "cons": [
+       "Only on old hardware."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Origins (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Introduced the bestiary (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls)."
+      ],
+      "cons": [
+       "Superseded by every later version."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy (WonderSwan Color, 2000)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "The redrawn graphics later versions build on (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls)."
+      ],
+      "cons": [
+       "Japan only."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy (NES, 1987)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "No boosts, autosave or encounter toggle."
+      ],
+      "verdict": "Historians.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "A balanced first party is Fighter, Black Belt, Black Mage and White Mage; a White Mage is close to essential (https://www.rpgsite.net/feature/11509-final-fantasy-1-job-classes-ff1-character-class-list-and-best-team-party-options).",
+     "Cast Haste (a level 4 spell) on your physical attackers; it nearly doubles their hits (https://www.rpgsite.net/feature/11509-final-fantasy-1-job-classes-ff1-character-class-list-and-best-team-party-options)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 121688,
+    "best": {
+     "name": "Final Fantasy Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "Bandai WonderSwan Color remake of the first game from 2000, Japan only. Its redrawn graphics set the look later versions use (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls). See the 1987 entry: the Pixel Remaster is the version to play.",
+    "pros": [
+     "Nicer graphics than the NES game."
+    ],
+    "cons": [
+     "Japan only, on a dead handheld."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Restores the NES spell-charge magic system (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive).",
+       "Pixel font option, original or rearranged soundtrack, EXP and gil boosts up to 4x, an encounter toggle and autosave (https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster, https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "cons": [
+       "No Dawn of Souls bonus dungeons (https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "verdict": "Everyone: the most faithful version and the only one on sale.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy (WonderSwan Color, 2000)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "The redrawn graphics later versions build on (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls)."
+      ],
+      "cons": [
+       "Japan only."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by the Pixel Remaster.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 16474,
+    "best": {
+     "name": "Final Fantasy II Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "A darker story about rebels fighting an empire, with no experience levels: stats rise from use, so taking hits raises HP and casting raises spell levels. The Pixel Remaster is the best version; its stat-gain boosts tame the grind, though Nintendo Life warns that even 2x can make fights trivial (https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster). Dawn of Souls adds the Soul of Rebirth epilogue (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls).",
+    "pros": [
+     "A real story with named characters, a first for the series.",
+     "The use-based growth system is unlike any other Final Fantasy."
+    ],
+    "cons": [
+     "Easy to build lopsided characters or exploit the system.",
+     "Grinding stats can feel tedious."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy II Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Attribute and skill gain boosts specific to FF2, plus the shared Pixel Remaster options (https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster, https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster).",
+       "Departing party members' gear is unequipped automatically (https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide)."
+      ],
+      "cons": [
+       "No Soul of Rebirth (https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy I & II: Dawn of Souls (GBA, 2004)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Soul of Rebirth, a post-game chapter with characters who died in the story (https://finalfantasy.fandom.com/wiki/Final_Fantasy_I_%26_II:_Dawn_of_Souls, https://www.gamespot.com/reviews/final-fantasy-i-and-ii-dawn-of-souls-review/1900-6114260/)."
+      ],
+      "cons": [
+       "Only on GBA hardware."
+      ],
+      "verdict": "Completionists.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy II (older mobile version)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Had the later bonus content."
+      ],
+      "cons": [
+       "Delisted on 28 July 2021 when the Pixel Remasters launched (https://nichegamer.com/final-fantasy-i-ii-v-and-vi-to-be-delisted-on-mobile-july-28-for-pixel-remasters)."
+      ],
+      "verdict": "Only existing owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Clear the Dreadnought, Leviathan, Cyclone and Palamecia Castle fully; they are one-visit dungeons (https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide).",
+     "Finishing the Mysidian Tower destroys several towns; shop and loot there first (https://www.rpgsite.net/feature/11551-final-fantasy-ii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 77234,
+    "best": {
+     "name": "Final Fantasy III Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "The job system debuts: four orphans switch between classes as they gather crystal powers. Japan-only in its original form until the 2021 Pixel Remaster, which is the best version for most players (https://www.rpgfan.com/review/final-fantasy-iii-pixel-remaster-2/). The 2006 DS remake is a valid alternative with named characters and a harder balance (https://eternal-wind.neocities.org/Versions).",
+    "pros": [
+     "The first full job system.",
+     "Large world with airships and a famous final dungeon."
+    ],
+    "cons": [
+     "A long final dungeon without saves in the original design.",
+     "Thin characters in the 2D versions."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy III Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Follows the Famicom script and dungeons in 2D, with no job-change penalty and saving almost anywhere (https://eternal-wind.neocities.org/Versions, https://www.rpgfan.com/review/final-fantasy-iii-pixel-remaster-2/).",
+       "Pixel font option, original or rearranged soundtrack, EXP and gil boosts up to 4x, an encounter toggle and autosave (https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster, https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "cons": [
+       "Nameless heroes, and the Crystal Tower is still a grind (https://www.rpgfan.com/review/final-fantasy-iii-pixel-remaster-2/)."
+      ],
+      "verdict": "Most players: the classic game, finally official in English.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy III 3D remake (DS 2006; Steam and mobile)",
+      "platforms": [
+       "DS",
+       "Steam",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Named heroes, expanded story and rebalanced jobs that stay viable to the end (https://eternal-wind.neocities.org/Versions).",
+       "The Steam and mobile versions are still sold (https://nichegamer.com/final-fantasy-i-ii-v-and-vi-to-be-delisted-on-mobile-july-28-for-pixel-remasters)."
+      ],
+      "cons": [
+       "A divisive stat penalty after changing jobs, tougher bosses, and the Steam and mobile port drops Mognet (https://eternal-wind.neocities.org/Versions)."
+      ],
+      "verdict": "Players who want a harder game with real characters.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy III (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The 3D remake plus auto-battle and a switch between the Famicom and remake soundtracks (https://eternal-wind.neocities.org/Versions)."
+      ],
+      "cons": [
+       "Only on old hardware."
+      ],
+      "verdict": "Collectors who want both soundtracks.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy III (Famicom, 1990)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original game."
+      ],
+      "cons": [
+       "Never released in English officially (https://eternal-wind.neocities.org/Versions)."
+      ],
+      "verdict": "Purists with Japanese hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Saronia, talk to the two old men in the southwest while Alus is in the party for Dragoon gear, the most easily missed items (https://rpgsite.net/feature/11553-final-fantasy-iii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide).",
+     "The top of the Crystal Tower is the point of no return; prepare before the five-dragon-statue room (https://rpgsite.net/feature/11553-final-fantasy-iii-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 393,
+    "best": {
+     "name": "Final Fantasy III Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "The 2006 DS remake of Final Fantasy III. See the 1990 entry: it adds named heroes, story and a harder balance, while the Pixel Remaster is closer to the original and the better first pick (https://eternal-wind.neocities.org/Versions, https://www.rpgfan.com/review/final-fantasy-iii-pixel-remaster-2/).",
+    "pros": [
+     "Named characters and more story."
+    ],
+    "cons": [
+     "Job-change penalty is divisive (https://eternal-wind.neocities.org/Versions)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy III Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Follows the Famicom script and dungeons in 2D, with no job-change penalty and saving almost anywhere (https://eternal-wind.neocities.org/Versions, https://www.rpgfan.com/review/final-fantasy-iii-pixel-remaster-2/).",
+       "Pixel font option, original or rearranged soundtrack, EXP and gil boosts up to 4x, an encounter toggle and autosave (https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster, https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "cons": [
+       "Nameless heroes, and the Crystal Tower is still a grind (https://www.rpgfan.com/review/final-fantasy-iii-pixel-remaster-2/)."
+      ],
+      "verdict": "Most players: the classic game, finally official in English.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy III 3D remake (DS 2006; Steam and mobile)",
+      "platforms": [
+       "DS",
+       "Steam",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Named heroes, expanded story and rebalanced jobs that stay viable to the end (https://eternal-wind.neocities.org/Versions).",
+       "The Steam and mobile versions are still sold (https://nichegamer.com/final-fantasy-i-ii-v-and-vi-to-be-delisted-on-mobile-july-28-for-pixel-remasters)."
+      ],
+      "cons": [
+       "A divisive stat penalty after changing jobs, tougher bosses, and the Steam and mobile port drops Mognet (https://eternal-wind.neocities.org/Versions)."
+      ],
+      "verdict": "Players who want a harder game with real characters.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy III (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The 3D remake plus auto-battle and a switch between the Famicom and remake soundtracks (https://eternal-wind.neocities.org/Versions)."
+      ],
+      "cons": [
+       "Only on old hardware."
+      ],
+      "verdict": "Collectors who want both soundtracks.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 16587,
+    "best": {
+     "name": "Final Fantasy IV Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "Cecil, a dark knight who doubts his king, becomes a paladin in the first Final Fantasy built around a dramatic story and the Active Time Battle system. The Pixel Remaster is the best first version: the faithful 2D game with a modern, uncensored script (https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster, https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive). The GBA and PSP versions have the most content (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive, https://www.rpgsite.net/review/2984-final-fantasy-iv-the-complete-collection-review).",
+    "pros": [
+     "Fast, eventful story with a large rotating cast.",
+     "ATB battles reward quick decisions."
+    ],
+    "cons": [
+     "The party is fixed by the story, with little customisation."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy IV Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Retranslated script close to the GBA's, uncensored, with the Pixel Remaster options (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive, https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster)."
+      ],
+      "cons": [
+       "No GBA bonus dungeon or late-game party switching (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive)."
+      ],
+      "verdict": "Everyone playing it for the first time.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IV 3D remake (DS 2007; Steam and mobile)",
+      "platforms": [
+       "DS",
+       "Steam",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Voiced cutscenes, swappable Augment abilities and New Game Plus (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_(3D_Remake)_version_differences).",
+       "The Steam version adds 21:9 and higher frame rates, and it is still sold (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_(3D_Remake)_version_differences, https://nichegamer.com/final-fantasy-i-ii-v-and-vi-to-be-delisted-on-mobile-july-28-for-pixel-remasters)."
+      ],
+      "cons": [
+       "Harder, with less gil; summon books and some extras were removed (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_(3D_Remake)_version_differences)."
+      ],
+      "verdict": "Players who want a harder, voiced reimagining.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IV: The Complete Collection (PSP, 2011)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the GBA content, Interlude and The After Years, with a switchable soundtrack (https://www.rpgsite.net/review/2984-final-fantasy-iv-the-complete-collection-review)."
+      ],
+      "cons": [
+       "New HD sprites look odd with no option for the old ones (https://www.rpgsite.net/review/2984-final-fantasy-iv-the-complete-collection-review, https://www.gamespew.com/2016/11/many-ports-remakes-final-fantasy-iv/)."
+      ],
+      "verdict": "Completionists who want everything in one package.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IV Advance (GBA, 2005)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Improved script, new areas and gear, and party switching late in the game (https://www.gamespew.com/2016/11/many-ports-remakes-final-fantasy-iv/, https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive)."
+      ],
+      "cons": [
+       "Only on GBA hardware."
+      ],
+      "verdict": "Completionists with a GBA.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy II (SNES, North America, 1991)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original 16-bit presentation."
+      ],
+      "cons": [
+       "Easier, with abilities cut and censored scenes and dialogue (https://www.mobygames.com/game/4572/final-fantasy-ii/trivia/)."
+      ],
+      "verdict": "Historians.",
+      "avoid": "The US release was simplified and censored (https://www.mobygames.com/game/4572/final-fantasy-ii/trivia/)."
+     },
+     {
+      "name": "Final Fantasy IV (PS1, Chronicles)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "CG cutscenes and restored content (https://www.gamespew.com/2016/11/many-ports-remakes-final-fantasy-iv/, https://www.mobygames.com/game/4572/final-fantasy-ii/trivia/)."
+      ],
+      "cons": [
+       "Long load times even in menus (https://www.gamespew.com/2016/11/many-ports-remakes-final-fantasy-iv/)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Troia, talk to Edward before the Dark Elf fight or you miss the Twin Harp scene (https://rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide).",
+     "The Tower of Zot, both Tower of Babil visits and the Giant of Babil are one-way; loot them before the boss (https://rpgsite.net/feature/11733-final-fantasy-iv-walkthrough-where-to-go-missable-bestiary-entries-and-chests-step-by-step-guide)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 399,
+    "best": {
+     "name": "Final Fantasy IV Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "Matrix Software's 2007 DS remake of Final Fantasy IV, still sold on Steam and mobile. See the 1991 entry: it is harder and voiced, with Augments, while the Pixel Remaster is the better first version (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_(3D_Remake)_version_differences).",
+    "pros": [
+     "Augments add some customisation."
+    ],
+    "cons": [
+     "Tougher balance with less gil (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_(3D_Remake)_version_differences)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy IV Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Retranslated script close to the GBA's, uncensored, with the Pixel Remaster options (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive, https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster)."
+      ],
+      "cons": [
+       "No GBA bonus dungeon or late-game party switching (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive)."
+      ],
+      "verdict": "Everyone playing it for the first time.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IV 3D remake (DS 2007; Steam and mobile)",
+      "platforms": [
+       "DS",
+       "Steam",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Voiced cutscenes, swappable Augment abilities and New Game Plus (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_(3D_Remake)_version_differences).",
+       "The Steam version adds 21:9 and higher frame rates, and it is still sold (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_(3D_Remake)_version_differences, https://nichegamer.com/final-fantasy-i-ii-v-and-vi-to-be-delisted-on-mobile-july-28-for-pixel-remasters)."
+      ],
+      "cons": [
+       "Harder, with less gil; summon books and some extras were removed (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_(3D_Remake)_version_differences)."
+      ],
+      "verdict": "Players who want a harder, voiced reimagining.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IV: The Complete Collection (PSP, 2011)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the GBA content, Interlude and The After Years, with a switchable soundtrack (https://www.rpgsite.net/review/2984-final-fantasy-iv-the-complete-collection-review)."
+      ],
+      "cons": [
+       "New HD sprites look odd with no option for the old ones (https://www.rpgsite.net/review/2984-final-fantasy-iv-the-complete-collection-review, https://www.gamespew.com/2016/11/many-ports-remakes-final-fantasy-iv/)."
+      ],
+      "verdict": "Completionists who want everything in one package.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 388,
+    "best": {
+     "name": "Final Fantasy IV: The After Years (PSP Complete Collection, 2011)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A sequel set 17 years later, starring Cecil's son Ceodore, first released in episodes on Japanese phones and WiiWare. The PSP Complete Collection is the most complete version; the 3D remake on Steam and mobile is the one you can buy, but it cuts the challenge dungeons (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV:_The_After_Years_version_differences).",
+    "pros": [
+     "Revisits the whole FFIV cast.",
+     "Moon-phase system changes battles."
+    ],
+    "cons": [
+     "Recycles FFIV's dungeons heavily."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy IV: The After Years (PSP Complete Collection, 2011)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "HD sprites, Challenge Dungeons, Ceodore's restored bonus dungeon and the Lost Babil superboss (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV:_The_After_Years_version_differences)."
+      ],
+      "cons": [
+       "The new sprites are divisive (https://www.rpgsite.net/review/2984-final-fantasy-iv-the-complete-collection-review)."
+      ],
+      "verdict": "Anyone with a PSP or Vita.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IV: The After Years 3D (mobile 2013, Steam 2015)",
+      "platforms": [
+       "Mobile",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "FFIV 3D-style graphics, New Game Plus and new superbosses (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV:_The_After_Years_version_differences)."
+      ],
+      "cons": [
+       "Challenge Dungeons and the Developers' Room removed, dungeons shortened (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV:_The_After_Years_version_differences)."
+      ],
+      "verdict": "Players on modern platforms.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IV: The After Years (WiiWare, 2009)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The first Western release, in episodes (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV:_The_After_Years_version_differences)."
+      ],
+      "cons": [
+       "No longer sold; episodic purchases (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV:_The_After_Years_version_differences)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": "Only for players who loved Final Fantasy IV.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 419,
+    "best": {
+     "name": "Final Fantasy V Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "A lighter story built around the deepest classic job system: characters learn abilities in one job and carry them into another. First released in English on PS1 in 1999. The Pixel Remaster is the best version you can buy, ideally on PC or PlayStation, where the chocobo section scrolls smoothly (https://www.rpgsite.net/feature/17025-which-is-the-best-version-of-the-final-fantasy-pixel-remasters-in-2025-steam-console-and-mobile-compared). The GBA version adds four jobs and a bonus dungeon (https://www.tomsguide.com/opinion/final-fantasy-v-versions).",
+    "pros": [
+     "The job system allows endless combinations.",
+     "Bartz's crew and Gilgamesh bring humour."
+    ],
+    "cons": [
+     "Story is the thinnest of the SNES trio (https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy V Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Called the definitive version by Tom's Guide (https://www.tomsguide.com/opinion/final-fantasy-v-versions); smooth on PC and PlayStation (https://www.rpgsite.net/feature/17025-which-is-the-best-version-of-the-final-fantasy-pixel-remasters-in-2025-steam-console-and-mobile-compared).",
+       "Pixel font option, original or rearranged soundtrack, EXP and gil boosts up to 4x, an encounter toggle and autosave (https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster, https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "cons": [
+       "No GBA jobs or bonus dungeon; hitching in the chocobo sequence on Switch, mobile and Xbox (https://www.tomsguide.com/opinion/final-fantasy-v-versions, https://www.rpgsite.net/feature/17025-which-is-the-best-version-of-the-final-fantasy-pixel-remasters-in-2025-steam-console-and-mobile-compared)."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy V Advance (GBA, 2006)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Better translation, quick save, four new jobs and a very hard bonus dungeon (https://www.tomsguide.com/opinion/final-fantasy-v-versions)."
+      ],
+      "cons": [
+       "Hard to find today (https://www.tomsguide.com/opinion/final-fantasy-v-versions)."
+      ],
+      "verdict": "Completionists with GBA hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy V (2013 mobile, 2015 Steam)",
+      "platforms": [
+       "Mobile",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the GBA extras (https://www.tomsguide.com/opinion/final-fantasy-v-versions)."
+      ],
+      "cons": [
+       "Delisted in 2021 (https://nichegamer.com/final-fantasy-i-ii-v-and-vi-to-be-delisted-on-mobile-july-28-for-pixel-remasters)."
+      ],
+      "verdict": "Existing owners.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Anthology (PS1, 1999)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "First Western release."
+      ],
+      "cons": [
+       "Shoddy translation and technical glitches (https://www.tomsguide.com/opinion/final-fantasy-v-versions)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": "Poor translation and glitches (https://www.tomsguide.com/opinion/final-fantasy-v-versions)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Save before Karnak Castle: the escape is timed and one-way (https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide).",
+     "Before leaving the first world, get Shiva at Walse Castle and steal Genji gear from Gilgamesh at each meeting (https://www.rpgsite.net/feature/12064-final-fantasy-v-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 426,
+    "best": {
+     "name": "Final Fantasy VI Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Mobile"
+     ]
+    },
+    "why": "An ensemble opera of fourteen playable characters against the Empire and the clown Kefka, with a world that ends halfway through. The Pixel Remaster is the best version on sale, with a better script and optional pixel font (https://toucharcade.com/2022/02/25/final-fantasy-6-pixel-remaster-review-font-gameplay-features-ios-iphone-android-pc-steam/, https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster), though its redone opera scene divides fans (https://www.nintendolife.com/features/the-pitch-perfect-storytelling-of-final-fantasy-virs-opera-and-how-the-pixel-remaster-missed-a-note). The SNES original remains a near equal for purists (https://toucharcade.com/2022/02/25/final-fantasy-6-pixel-remaster-review-font-gameplay-features-ios-iphone-android-pc-steam/).",
+    "pros": [
+     "Kefka and the World of Ruin are high points of the series.",
+     "Every character gets a moment."
+    ],
+    "cons": [
+     "Customisation flattens out once Espers teach everyone everything."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy VI Pixel Remaster (Steam, PS4, Switch, Xbox, mobile)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Improved script; sometimes looks and sounds better than the SNES (https://toucharcade.com/2022/02/25/final-fantasy-6-pixel-remaster-review-font-gameplay-features-ios-iphone-android-pc-steam/).",
+       "Opera scene staged with real sung vocals (https://toucharcade.com/2022/02/25/final-fantasy-6-pixel-remaster-review-font-gameplay-features-ios-iphone-android-pc-steam/).",
+       "Pixel font option, original or rearranged soundtrack, EXP and gil boosts up to 4x, an encounter toggle and autosave (https://en.wikipedia.org/wiki/Final_Fantasy_Pixel_Remaster, https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "cons": [
+       "The opera's dance and stair run became single button presses (https://www.nintendolife.com/features/the-pitch-perfect-storytelling-of-final-fantasy-virs-opera-and-how-the-pixel-remaster-missed-a-note); no GBA espers or Dragons' Den (https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster)."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy III (SNES, North America, 1994)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "TouchArcade still rates it the best official version, barely ahead of the Pixel Remaster (https://toucharcade.com/2022/02/25/final-fantasy-6-pixel-remaster-review-font-gameplay-features-ios-iphone-android-pc-steam/)."
+      ],
+      "cons": [
+       "Nintendo's rules forced rewording of deaths and dramatic moments (https://www.gonintendo.com/stories/360527-final-fantasy-vi-translator-recalls-working-around-nintendo-s-ove)."
+      ],
+      "verdict": "Purists.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VI Advance (GBA, 2006)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Extra espers, dungeons and bosses, and a more accurate script (https://www.rpgsite.net/feature/12256-the-pixel-remasters-are-nice-but-for-16-bit-final-fantasy-gba-is-still-definitive)."
+      ],
+      "cons": [
+       "Compromised soundtrack (https://toucharcade.com/2022/02/25/final-fantasy-6-pixel-remaster-review-font-gameplay-features-ios-iphone-android-pc-steam/)."
+      ],
+      "verdict": "Completionists.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VI (2014 mobile and Steam)",
+      "platforms": [
+       "Mobile",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Had the GBA extras."
+      ],
+      "cons": [
+       "A clashing new art style; delisted in 2021 (https://toucharcade.com/2022/02/25/final-fantasy-6-pixel-remaster-review-font-gameplay-features-ios-iphone-android-pc-steam/, https://nichegamer.com/final-fantasy-i-ii-v-and-vi-to-be-delisted-on-mobile-july-28-for-pixel-remasters)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": "Clashing art (https://toucharcade.com/2022/02/25/final-fantasy-6-pixel-remaster-review-font-gameplay-features-ios-iphone-android-pc-steam/)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On the Floating Continent, wait for Shadow until the last seconds or he is gone for good (https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide).",
+     "At the start of the World of Ruin, feed Cid only fast-moving fish (https://www.rpgsite.net/feature/12480-final-fantasy-vi-walkthrough-where-to-go-missable-bestiary-entries-and-chests-blue-magic-step-by-step-guide)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 393025,
+    "best": {
+     "name": "Final Fantasy VII (PS4, Switch, Xbox, Steam port)",
+     "platforms": [
+      "PS4",
+      "Switch",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Cloud and the eco-terrorists of AVALANCHE fight Shinra and Sephiroth in the game that took Final Fantasy to 3D and worldwide fame. The original 1997 game is the full story in one game; the Remake trilogy expands it into three huge action RPGs. For the original, the modern ports are best: the original music plus speed and encounter toggles, now that the battle music bug is patched (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_version_differences, https://www.nintendolife.com/news/2019/05/final_fantasy_vii_switch_update_finally_fixes_that_annoying_music_bug).",
+    "pros": [
+     "Materia lets any character learn any role.",
+     "Midgar and the twist on the way to the Northern Crater remain iconic."
+    ],
+    "cons": [
+     "Blocky field models and a famously rough translation."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy VII (PS4, Switch, Xbox, Steam port)",
+      "platforms": [
+       "PS4",
+       "Switch",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Toggles for 3x speed, a full Limit gauge and no random encounters (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_version_differences).",
+       "Patched in 2019 to fix the music restarting after every battle (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_version_differences, https://www.nintendolife.com/news/2019/05/final_fantasy_vii_switch_update_finally_fixes_that_annoying_music_bug)."
+      ],
+      "cons": [
+       "No control remapping, and the Switch version slows down in places such as Chocobo Square (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_version_differences)."
+      ],
+      "verdict": "Everyone: the original game with optional conveniences.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII (PS1, 1997)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Original presentation; the International version is sold on PSN (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_version_differences)."
+      ],
+      "cons": [
+       "No speed-up or encounter toggles."
+      ],
+      "verdict": "Purists.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII (1998 PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "10 save slots and a cleaner script (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_version_differences)."
+      ],
+      "cons": [
+       "MIDI music, a 15fps battle UI and broken chocobo racing on modern Windows without patches (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_version_differences)."
+      ],
+      "verdict": "Nobody today.",
+      "avoid": "MIDI music and broken minigames (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_version_differences)."
+     },
+     {
+      "name": "Final Fantasy VII Remake and Rebirth (the remake trilogy)",
+      "platforms": [
+       "PS5",
+       "Switch 2",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Modern action combat and full voice acting across a much longer story (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared, https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared)."
+      ],
+      "cons": [
+       "Covers the story in three parts; the third is not out yet."
+      ],
+      "verdict": "See the Remake and Rebirth entries.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Take every Huge Materia sequence seriously: failing one loses that materia for good, and losing Bahamut or Neo Bahamut makes Bahamut ZERO unobtainable (https://finalfantasy.fandom.com/wiki/Permanently_missable_content).",
+     "Do the Wutai Lost Materia quest early, or HP Absorb and MP Absorb are lost (https://finalfantasy.fandom.com/wiki/Permanently_missable_content)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 11169,
+    "best": {
+     "name": "Final Fantasy VII Remake Intergrade (PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "The first part of the remake trilogy, covering Midgar as a full action RPG. PS5 Intergrade is the best TV version; Switch 2 is the best handheld one, with DLSS but only 30fps (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared).",
+    "pros": [
+     "Hybrid real-time and ATB combat.",
+     "Midgar's characters gain real depth."
+    ],
+    "cons": [
+     "Padding in some chapters.",
+     "Only the first part of the original story."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy VII Remake Intergrade (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "60fps performance mode, fixed textures, the Yuffie episode INTERmission and loads of 1 to 2 seconds (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared)."
+      ],
+      "cons": [
+       "Covers only Midgar, the first part of the story."
+      ],
+      "verdict": "TV play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII Remake Intergrade (Xbox Series, 2026)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Same modes as PS5, with Streamlined Progression from launch (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared); Series X offers native 4K at 30fps or about 1512p at 60fps (https://gamingbolt.com/buying-final-fantasy-7-remake-on-xbox-or-switch-2-here-are-15-things-to-know)."
+      ],
+      "cons": [
+       "Series S is 1080p in both modes; no physical edition (https://gamingbolt.com/buying-final-fantasy-7-remake-on-xbox-or-switch-2-here-are-15-things-to-know)."
+      ],
+      "verdict": "Xbox owners: a close second for TV.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII Remake Intergrade (Switch 2, 2026)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Official DLSS, good load times and INTERmission included (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared)."
+      ],
+      "cons": [
+       "30fps only, resolution cuts and a game-key card physical release (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared, https://gamingbolt.com/buying-final-fantasy-7-remake-on-xbox-or-switch-2-here-are-15-things-to-know)."
+      ],
+      "verdict": "Handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII Remake Intergrade (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "Stutter and bare settings; one of Square Enix's weakest recent PC ports (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared)."
+      ],
+      "verdict": "Only with mods.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII Remake (PS4, 2020)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "No INTERmission, poor textures and 30-second loads (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared)."
+      ],
+      "verdict": "Nobody.",
+      "avoid": "RPG Site advises against it (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Story-focused players can turn on Streamlined Progression, now in every Intergrade version (https://www.rpgsite.net/feature/19379-which-is-the-best-version-of-final-fantasy-vii-remake-ps5-xbox-switch-2-pc-steam-deck-and-ps4-compared, https://gamingbolt.com/buying-final-fantasy-7-remake-on-xbox-or-switch-2-here-are-15-things-to-know)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 133236,
+    "best": {
+     "name": "Final Fantasy VII Rebirth (PS5 Pro)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "The second part of the remake trilogy, from leaving Midgar to the Forgotten Capital, with a big open world. The PS5 Pro is the best version; on a base PS5 RPG Site prefers the 30fps mode, and Switch 2 is the only handheld version it recommends (https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared).",
+    "pros": [
+     "Huge, varied open regions and the Queen's Blood card game.",
+     "Party synergy abilities deepen combat."
+    ],
+    "cons": [
+     "Open-world checklists pad the length."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy VII Rebirth (PS5 Pro)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "RPG Site's best console version: sharp Versatility mode and no ghosting (https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared)."
+      ],
+      "cons": [
+       "Needs a PS5 Pro."
+      ],
+      "verdict": "Best overall.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII Rebirth (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Fastest loads among base consoles; patches added sharper performance mode and later the PC lighting (https://pushsquare.com/news/2024/03/final-fantasy-7-rebirths-ps5-graphics-enhanced-here-are-the-patch-notes, https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared)."
+      ],
+      "cons": [
+       "Blurry 60fps mode and ghosting (https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared)."
+      ],
+      "verdict": "Base PS5 owners, in 30fps mode.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII Rebirth (Xbox Series, 2026)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Streamlined Progression added (https://www.rpgsite.net/news/19529-final-fantasy-vii-rebirth-launches-on-june-3-for-nintendo-switch-2-and-xbox-series-xs)."
+      ],
+      "cons": [
+       "60fps modes hitch (https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared)."
+      ],
+      "verdict": "Xbox owners, in 30fps mode.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII Rebirth (Switch 2, 2026)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "DLSS keeps handheld play clear (https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared)."
+      ],
+      "cons": [
+       "Cut draw distance and foliage, drops below 30fps (https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared); game-key card (https://www.rpgsite.net/news/19529-final-fantasy-vii-rebirth-launches-on-june-3-for-nintendo-switch-2-and-xbox-series-xs)."
+      ],
+      "verdict": "Handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VII Rebirth (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Better lighting and draw distance (https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared)."
+      ],
+      "cons": [
+       "Constant stutter, worst on handheld PCs (https://www.rpgsite.net/feature/20495-which-is-the-best-version-of-final-fantasy-vii-rebirth-ps5-pro-switch-2-xbox-steam-deck-more-compared)."
+      ],
+      "verdict": "Only with mods.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 425,
+    "best": {
+     "name": "Final Fantasy VIII Remastered (PS4, Switch, Xbox, Steam, mobile)",
+     "platforms": [
+      "PS4",
+      "Switch",
+      "Xbox One",
+      "Steam",
+      "Mobile"
+     ]
+    },
+    "why": "Squall and the SeeD mercenaries in a love story with junctioning: you draw magic from enemies and attach it to stats. The 2019 Remastered is the best version on any platform: new character models, the original PlayStation music, slowdown fixes and speed and encounter boosters (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VIII_version_differences, https://www.rpgfan.com/review/final-fantasy-viii-remastered/).",
+    "pros": [
+     "Triple Triad is one of the best minigames in any RPG.",
+     "Junctioning can break the game wide open."
+    ],
+    "cons": [
+     "Drawing magic is tedious.",
+     "The story loses focus in the late game."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy VIII Remastered (PS4, Switch, Xbox, Steam, mobile)",
+      "platforms": [
+       "PS4",
+       "Switch",
+       "Xbox One",
+       "Steam",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Remodelled characters, original PS1 music, slowdown fixed, and 3x speed, encounter and battle boosters (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VIII_version_differences)."
+      ],
+      "cons": [
+       "Blurry upscaled backgrounds, some MIDI tracks remain, and Chocobo World is gone (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VIII_version_differences, https://www.rpgfan.com/review/final-fantasy-viii-remastered/)."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VIII (Steam, 2013)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Many boosters (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VIII_version_differences)."
+      ],
+      "cons": [
+       "MIDI-quality music and blurrier re-encoded video (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VIII_version_differences)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy VIII (PS1, 1999)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Original music and analogue movement (https://finalfantasy.fandom.com/wiki/Final_Fantasy_VIII_version_differences)."
+      ],
+      "cons": [
+       "Low-resolution models and no conveniences."
+      ],
+      "verdict": "Purists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Get Odin before the final Seifer fight at Lunatic Pandora, or Gilgamesh can never be obtained (https://finalfantasy.fandom.com/wiki/Permanently_missable_content).",
+     "Give PuPu five Elixirs for the only permanently missable Triple Triad card (https://finalfantasy.fandom.com/wiki/Permanently_missable_content)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 421,
+    "best": {
+     "name": "Final Fantasy IX (PS4 or Steam, 2016 port)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "A fairy-tale return to the series' roots with Zidane, Vivi and Garnet. The 2016 port on PS4 or Steam is the best version: HD character models, boosters, and patches that fixed the music restarting after battles (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_version_differences). Purists may prefer the PS1 original's font and audio (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_version_differences).",
+    "pros": [
+     "A warm cast and the series' most charming world.",
+     "Ability learning through equipment encourages trying gear."
+    ],
+    "cons": [
+     "Slow battles in the original.",
+     "Random encounters are frequent."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy IX (PS4 or Steam, 2016 port)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "HD models, skippable video, autosave and high-speed, no-encounter and battle boosters (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_version_differences)."
+      ],
+      "cons": [
+       "New typeface, compressed audio, 30fps menus and 8-direction movement (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_version_differences)."
+      ],
+      "verdict": "Most players.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IX (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable play with the same content."
+      ],
+      "cons": [
+       "720p, slower loads and occasional crashes (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_version_differences)."
+      ],
+      "verdict": "Handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy IX (PS1, 2000)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Original font, uncompressed audio and analogue movement (https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_version_differences)."
+      ],
+      "cons": [
+       "Slow loads and no boosters."
+      ],
+      "verdict": "Purists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Before entering the portal on the Shimmering Island, buy the limited shop weapons such as the Rune Blade and Octagon Rod (https://finalfantasy.fandom.com/wiki/Permanently_missable_content).",
+     "Ignore Excalibur II on a first run: it needs you to reach part of Memoria in under 12 hours (https://finalfantasy.fandom.com/wiki/Permanently_missable_content)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 418,
+    "best": {
+     "name": "Final Fantasy X/X-2 HD Remaster (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Tidus and Yuna's pilgrimage across Spira: the first fully voiced Final Fantasy, with turn-based battles where you swap party members mid-fight and the Sphere Grid for growth. The HD Remaster on Steam is the best version, based on the International release with boosters, autosave and skippable video (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences). On console, PS4 has the toggle between original and rearranged music (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences).",
+    "pros": [
+     "Turn-order battles let you plan every move.",
+     "Spira's culture and the story's twist hold up."
+    ],
+    "cons": [
+     "Linear first half.",
+     "Blitzball and some late minigames are a grind."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy X/X-2 HD Remaster (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Based on the PS4 version with International content, plus speed, encounter and auto-battle boosters, autosave and skippable video (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "cons": [
+       "New character models and typeface; battle quotes removed (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "verdict": "Everyone with a PC.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy X/X-2 HD Remaster (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Original soundtrack toggle and faster loads (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "cons": [
+       "No boosters."
+      ],
+      "verdict": "Console players.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy X/X-2 HD Remaster (Switch, Xbox One)",
+      "platforms": [
+       "Switch",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Switch regains Quick Recovery (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "cons": [
+       "No autosave, skippable video or boosters (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "verdict": "Handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy X (PS2, North America)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Original release."
+      ],
+      "cons": [
+       "Lacks the International content such as Dark Aeons and the Expert Sphere Grid (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy X (PS2, Europe)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Has the International extras (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "cons": [
+       "Runs at 50Hz, slowing the game (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Collect the Al Bhed Primers in Home and Bevelle before leaving; they cannot be revisited (https://finalfantasy.fandom.com/wiki/Permanently_missable_content).",
+     "Pick up Kimahri's Halberd outside Djose Temple before crossing the Moonflow (https://finalfantasy.fandom.com/wiki/Permanently_missable_content)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 413,
+    "best": {
+     "name": "Final Fantasy X/X-2 HD Remaster (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The first direct sequel: Yuna, Rikku and Paine hunt spheres as sky pirates, with dressphere job changes in fast ATB battles. The HD Remaster is the best version; it is bundled with Final Fantasy X and adds the Mascot dressphere route through the Youth League (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences, https://finalfantasy.fandom.com/wiki/Permanently_missable_content).",
+    "pros": [
+     "Fast, flashy battles with mid-fight job swaps."
+    ],
+    "cons": [
+     "Lighthearted tone clashes with X.",
+     "Completion percentage encourages a guide."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy X/X-2 HD Remaster (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Same boosters and conveniences as the Steam X (https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_version_differences)."
+      ],
+      "cons": [],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy X-2 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Original release."
+      ],
+      "cons": [
+       "No later additions."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Crimson Spheres are missable, and New Game Plus resets key items (https://finalfantasy.fandom.com/wiki/Permanently_missable_content)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 411,
+    "best": {
+     "name": "Final Fantasy XI (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "The first online Final Fantasy, still running and updated on Windows PC; PlayStation 2 and Xbox 360 support ended in March 2016 (https://en.wikipedia.org/wiki/Final_Fantasy_XI, https://www.gamespot.com/articles/final-fantasy-xi-shuts-down-for-good-on-xbox-360-p/1100-6436192/). Subscription based, with several servers closed to new characters after a 2025 player surge (https://en.wikipedia.org/wiki/Final_Fantasy_XI).",
+    "pros": [
+     "A huge, old-school world with decades of content."
+    ],
+    "cons": [
+     "Dated interface and a slow, group-heavy design."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XI (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only platform still online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Pick a world open to new characters: Asura, Bahamut, Odin and Phoenix are closed (https://en.wikipedia.org/wiki/Final_Fantasy_XI).",
+     "Start on the free trial, which a September 2026 listing reports now goes to level 75 with no time limit (https://www.hotukdeals.com/deals/final-fantasy-xi-free-trial-level-cap-raised-to-level-75-and-time-limit-removed-4992295)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 398,
+    "best": {
+     "name": "Final Fantasy XII: The Zodiac Age (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Political drama in Ivalice with seamless real-time battles and gambits, programmable behaviour rules for the party. The Zodiac Age on PC is the best version: 12 job boards with dual jobs, speed mode, 60fps and the choice of original or new music (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XII_version_differences).",
+    "pros": [
+     "Gambits let you build the party AI.",
+     "A huge world with hunts and optional bosses."
+    ],
+    "cons": [
+     "Vaan is a weak lead.",
+     "The original license board made characters interchangeable."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XII: The Zodiac Age (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Dual jobs, 4x speed, 60fps, ultrawide and three music options (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XII_version_differences)."
+      ],
+      "cons": [],
+      "verdict": "Everyone with a PC.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XII: The Zodiac Age (Switch, Xbox One, PS4)",
+      "platforms": [
+       "Switch",
+       "Xbox One",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Switch and Xbox add job reset and three gambit sets; Xbox One X and Series X run at 60fps (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XII_version_differences)."
+      ],
+      "cons": [
+       "Fewer PC options such as ultrawide and boosters."
+      ],
+      "verdict": "Console players; Switch for portable play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XII International Zodiac Job System (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Introduced the 12 job boards (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XII_version_differences)."
+      ],
+      "cons": [
+       "Japan only."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XII (PS2, 2006)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Original release."
+      ],
+      "cons": [
+       "One shared license board per character (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XII_version_differences)."
+      ],
+      "verdict": "Nostalgia only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Loot the Royal Palace of Rabanastre thoroughly; you cannot return (https://finalfantasy.fandom.com/wiki/Permanently_missable_content)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 389,
+    "best": {
+     "name": "Final Fantasy XIII (Xbox 360 disc on Xbox One X or Series X)",
+     "platforms": [
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "Lightning and five fugitives in a gorgeous, very linear first half that opens up on Gran Pulse. Paradigm Shift battles are fast and tactical. The Xbox version on Xbox One X or Series X is the best official way to play: 1728p instead of the original 360's sub-HD 576p (https://gamingbolt.com/final-fantasy-xiii-on-xbox-one-x-has-two-graphical-modes-can-render-at-1728p, https://www.windowscentral.com/final-fantasy-xiii-2-and-lightning-returns-run-native-4k-resolution-xbox-one-x).",
+    "pros": [
+     "Fast, tactical Paradigm battles.",
+     "Lavish art direction."
+    ],
+    "cons": [
+     "Corridor design for twenty hours.",
+     "Confusing mythology."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XIII (Xbox 360 disc on Xbox One X or Series X)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Backward compatibility renders at 1728p with better cutscenes (https://gamingbolt.com/final-fantasy-xiii-on-xbox-one-x-has-two-graphical-modes-can-render-at-1728p)."
+      ],
+      "cons": [
+       "Some frame drops in graphics mode (https://gamingbolt.com/final-fantasy-xiii-on-xbox-one-x-has-two-graphical-modes-can-render-at-1728p)."
+      ],
+      "verdict": "Anyone with a modern Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XIII (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Custom resolutions since a December 2014 patch (https://www.pcgamer.com/square-enix-dates-final-fantasy-xiii-resolution-update)."
+      ],
+      "cons": [
+       "Launched locked to 720p with stutter (https://pcgamer.com/finfal-fantasy-xiii-locked-to-720p-on-pc)."
+      ],
+      "verdict": "PC players, ideally with community fixes.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XIII (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Single disc."
+      ],
+      "cons": [
+       "No enhancements."
+      ],
+      "verdict": "PS3 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XIII (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same game."
+      ],
+      "cons": [
+       "Sub-HD 1024x576 (https://www.windowscentral.com/final-fantasy-xiii-2-and-lightning-returns-run-native-4k-resolution-xbox-one-x)."
+      ],
+      "verdict": "Only on a modern Xbox.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 384,
+    "best": {
+     "name": "Final Fantasy XIII-2 (Xbox 360 disc on Xbox One X or Series X)",
+     "platforms": [
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "A time-travel sequel with Serah and Noel, more open structure and monster party members. Native 4K through backward compatibility on Xbox One X and Series X makes the Xbox version the best (https://www.windowscentral.com/final-fantasy-xiii-2-and-lightning-returns-run-native-4k-resolution-xbox-one-x).",
+    "pros": [
+     "Less linear than XIII.",
+     "Monster collecting adds variety."
+    ],
+    "cons": [
+     "Convoluted plot and a cliffhanger ending."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XIII-2 (Xbox 360 disc on Xbox One X or Series X)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Native 4K (https://www.windowscentral.com/final-fantasy-xiii-2-and-lightning-returns-run-native-4k-resolution-xbox-one-x)."
+      ],
+      "cons": [],
+      "verdict": "Anyone with a modern Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XIII-2 (PS3, PC)",
+      "platforms": [
+       "PS3",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Same game."
+      ],
+      "cons": [
+       "No native 4K enhancement outside Xbox (https://www.windowscentral.com/final-fantasy-xiii-2-and-lightning-returns-run-native-4k-resolution-xbox-one-x)."
+      ],
+      "verdict": "Other platforms.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2449,
+    "best": {
+     "name": "Lightning Returns: Final Fantasy XIII (Xbox 360 disc on Xbox One X or Series X)",
+     "platforms": [
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "The finale of the XIII saga: Lightning has 13 days to save souls before the world ends, with real-time combat and costume-based schemata. Best on a modern Xbox at native 4K (https://www.windowscentral.com/final-fantasy-xiii-2-and-lightning-returns-run-native-4k-resolution-xbox-one-x).",
+    "pros": [
+     "Action-heavy combat and a ticking clock."
+    ],
+    "cons": [
+     "The time limit is stressful on a first run."
+    ],
+    "versions": [
+     {
+      "name": "Lightning Returns: Final Fantasy XIII (Xbox 360 disc on Xbox One X or Series X)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Native 4K (https://www.windowscentral.com/final-fantasy-xiii-2-and-lightning-returns-run-native-4k-resolution-xbox-one-x)."
+      ],
+      "cons": [],
+      "verdict": "Anyone with a modern Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Lightning Returns: Final Fantasy XIII (PS3, PC)",
+      "platforms": [
+       "PS3",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Same game."
+      ],
+      "cons": [
+       "No native 4K enhancement outside Xbox (https://www.windowscentral.com/final-fantasy-xiii-2-and-lightning-returns-run-native-4k-resolution-xbox-one-x)."
+      ],
+      "verdict": "Other platforms.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 14729,
+    "best": {
+     "name": "Final Fantasy XIV (2010, PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "The 2010 original of Final Fantasy XIV was a troubled launch that Square Enix shut down on 12 November 2012 and rebuilt from the ground up as A Realm Reborn (https://pcgamer.com/uk/final-fantasy-xiv-shuts-down-will-return-next-year-as-a-realm-reborn). It cannot be played.",
+    "pros": [],
+    "cons": [
+     "Unplayable since 2012."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XIV (2010, PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Gone: play A Realm Reborn instead.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shut down in 2012 (https://pcgamer.com/uk/final-fantasy-xiv-shuts-down-will-return-next-year-as-a-realm-reborn).",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 386,
+    "best": {
+     "name": "Final Fantasy XIV Online (PC and PS5)",
+     "platforms": [
+      "Steam",
+      "PS5"
+     ]
+    },
+    "why": "The relaunched online Final Fantasy, now with five expansions through Dawntrail and a sixth, Evercold, due in January 2027 (https://www.vgchartz.com/article/468572/final-fantasy-xiv-launches-august-4-for-switch-2-evercold-expansion-in-january-2027/, https://www.gematsu.com/2026/04/final-fantasy-xiv-evercold-expansion-switch-2-version-and-evangelion-collaboration-announced). It runs on PC, PS5, PS4, Xbox Series and, since August 2026, Switch 2 (https://www.gematsu.com/2026/04/final-fantasy-xiv-evercold-expansion-switch-2-version-and-evangelion-collaboration-announced, https://www.vgchartz.com/article/468572/final-fantasy-xiv-launches-august-4-for-switch-2-evercold-expansion-in-january-2027/). The free trial covers the story through Shadowbringers, so start there (https://www.gematsu.com/2026/04/final-fantasy-xiv-evercold-expansion-switch-2-version-and-evangelion-collaboration-announced). PC or PS5 is the best home; Switch 2 needs its own subscription.",
+    "pros": [
+     "One of the best Final Fantasy stories, especially from Heavensward to Shadowbringers.",
+     "Generous free trial."
+    ],
+    "cons": [
+     "The base story is slow and full of fetch quests.",
+     "Subscription required after the trial."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XIV Online (PC and PS5)",
+      "platforms": [
+       "Steam",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Full platform support and the free trial through Shadowbringers (https://www.gematsu.com/2026/04/final-fantasy-xiv-evercold-expansion-switch-2-version-and-evangelion-collaboration-announced)."
+      ],
+      "cons": [
+       "Subscription after the trial."
+      ],
+      "verdict": "Most players.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XIV Online (Xbox Series)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Launched with all expansions in March 2024 (https://rpgamer.com/2024/03/final-fantasy-xiv-xbox-series-xs-version-launching-this-month/)."
+      ],
+      "cons": [],
+      "verdict": "Xbox owners.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XIV Online (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Portable; no Switch Online needed (https://www.vgchartz.com/article/468572/final-fantasy-xiv-launches-august-4-for-switch-2-evercold-expansion-in-january-2027/)."
+      ],
+      "cons": [
+       "Separate subscription (half price for existing subscribers) and 117GB of storage (https://www.vgchartz.com/article/468572/final-fantasy-xiv-launches-august-4-for-switch-2-evercold-expansion-in-january-2027/, https://nintendowire.com/news/2026/08/04/final-fantasy-xiv-is-finally-available-on-switch-2-complete-edition-30-off-for-next-few-days/)."
+      ],
+      "verdict": "Players who want it portable.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XIV Online (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Still supported."
+      ],
+      "cons": [
+       "Support expected to end after patch 8.3 (https://www.gematsu.com/2026/04/final-fantasy-xiv-evercold-expansion-switch-2-version-and-evangelion-collaboration-announced)."
+      ],
+      "verdict": "Avoid starting here.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The free trial covers A Realm Reborn through Shadowbringers with a level 80 cap but limited social features (https://www.gematsu.com/2026/04/final-fantasy-xiv-evercold-expansion-switch-2-version-and-evangelion-collaboration-announced, https://nintendowire.com/news/2026/08/04/final-fantasy-xiv-is-finally-available-on-switch-2-complete-edition-30-off-for-next-few-days/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 359,
+    "best": {
+     "name": "Final Fantasy XV Windows Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Prince Noctis road-trips with three friends across an open world before a linear, rushed second half. The Windows Edition is the best version: all Royal Edition content and up to 120fps (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_version_differences). On console, get the Royal Edition (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_version_differences).",
+    "pros": [
+     "The four friends' banter and photos make the road trip.",
+     "Fast warp-strike combat."
+    ],
+    "cons": [
+     "Late chapters are rushed and linear.",
+     "Story relies on outside media."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XV Windows Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Royal Edition content, 120fps and cloud saves (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_version_differences)."
+      ],
+      "cons": [],
+      "verdict": "Players with a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XV Royal Edition (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Insomnia ruins dungeon, boat travel, Armiger Unleashed and earlier DLC (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_version_differences)."
+      ],
+      "cons": [
+       "Xbox One X's quality mode dips below 20fps; PS4 Pro's performance mode is steadier (https://comicbook.com/gaming/news/playstation-4-pro-xbox-one-x-final-fantasy-xv)."
+      ],
+      "verdict": "Console players.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XV (2016 release)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The base game."
+      ],
+      "cons": [
+       "Lacks the Royal additions (https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_version_differences)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In chapter 3, finish The Pilgrimage and Photo Op: Disc before going to the Disc of Cauthess (https://rpgsite.net/feature/6882-final-fantasy-xv-missables-guide-all-the-content-you-can-miss-in-ff15).",
+     "Never sell the Engine Blade; it upgrades toward the Ultima Weapon (https://rpgsite.net/feature/6882-final-fantasy-xv-missables-guide-all-the-content-you-can-miss-in-ff15)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 31551,
+    "best": {
+     "name": "Final Fantasy XVI Complete Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Clive Rosfield's revenge story in a dark medieval world, with real-time action combat designed by a Devil May Cry veteran and huge Eikon battles. The PC Complete Edition is the best version: DLSS, frame generation and both story DLCs (https://gamingtrend.com/feature/reviews/final-fantasy-xvi-complete-edition-pc-review-an-excellent-story-now-with-mods/). On console, PS5 is sharper; Xbox Series X holds 60fps but at 720p (https://www.videogameschronicle.com/news/final-fantasy-16-runs-at-720p-on-xbox-series-x-in-performance-mode).",
+    "pros": [
+     "Spectacular Eikon fights.",
+     "Mature story and strong voice cast."
+    ],
+    "cons": [
+     "Side quests are mostly fetch tasks.",
+     "RPG systems are shallow."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy XVI Complete Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "DLSS, frame generation, 165fps cap and mod support (https://gamingtrend.com/feature/reviews/final-fantasy-xvi-complete-edition-pc-review-an-excellent-story-now-with-mods/)."
+      ],
+      "cons": [
+       "About 170GB; cutscenes locked to 30fps without mods (https://gamingtrend.com/feature/reviews/final-fantasy-xvi-complete-edition-pc-review-an-excellent-story-now-with-mods/)."
+      ],
+      "verdict": "Players with a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XVI (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Sharper image: about 1440p in quality mode (https://www.videogameschronicle.com/news/final-fantasy-16-runs-at-720p-on-xbox-series-x-in-performance-mode)."
+      ],
+      "cons": [
+       "Performance mode swings between 45 and 60fps (https://www.videogameschronicle.com/news/final-fantasy-16-runs-at-720p-on-xbox-series-x-in-performance-mode)."
+      ],
+      "verdict": "PS5 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy XVI (Xbox Series, 2025)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Locked 60fps in performance mode and Play Anywhere (https://www.videogameschronicle.com/news/final-fantasy-16-runs-at-720p-on-xbox-series-x-in-performance-mode, https://news.xbox.com/en-us/2025/06/08/final-fantasy-16-xbox-games-showcase/)."
+      ],
+      "cons": [
+       "Only 720p in performance mode (https://www.videogameschronicle.com/news/final-fantasy-16-runs-at-720p-on-xbox-series-x-in-performance-mode)."
+      ],
+      "verdict": "Xbox owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Clear early side quests before The Crystal's Curse at Drake's Head; the time skip locks them (https://wccftech.com/how-to/final-fantasy-xvi-guide-missable-content/).",
+     "Buy the Complete Edition: Echoes of the Fallen and The Rising Tide are worth it (https://news.xbox.com/en-us/2025/06/08/final-fantasy-16-xbox-games-showcase/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 428,
+    "best": {
+     "name": "Final Fantasy Tactics: The Ivalice Chronicles (PS5, PC, Switch 2, Xbox)",
+     "platforms": [
+      "PS5",
+      "Steam",
+      "Switch 2",
+      "Xbox Series"
+     ]
+    },
+    "why": "A tactical RPG about Ramza in the War of the Lions, with a deep job system and one of the series' best stories. The Ivalice Chronicles (2025) in Enhanced mode is the best version: full voice acting, a reworked script, difficulty options and speed-up (https://www.pushsquare.com/reviews/ps5/final-fantasy-tactics-the-ivalice-chronicles, https://www.rpgsite.net/feature/18591-which-is-the-best-version-of-final-fantasy-tactics-the-ivalice-chronicles-war-of-the-lions-and-ps1-compared).",
+    "pros": [
+     "Political story full of betrayals.",
+     "Job system with enormous depth."
+    ],
+    "cons": [
+     "Difficulty spikes, notably early chapter fights."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Tactics: The Ivalice Chronicles (PS5, PC, Switch 2, Xbox)",
+      "platforms": [
+       "PS5",
+       "Steam",
+       "Switch 2",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Enhanced mode adds voice acting, a reworked script, three difficulties, speed-up and autosave; Classic mode keeps the 1997 look (https://www.pushsquare.com/reviews/ps5/final-fantasy-tactics-the-ivalice-chronicles, https://www.rpgsite.net/feature/18591-which-is-the-best-version-of-final-fantasy-tactics-the-ivalice-chronicles-war-of-the-lions-and-ps1-compared)."
+      ],
+      "cons": [
+       "Cuts War of the Lions' cel-shaded cutscenes, Dark Knight and Onion Knight jobs and multiplayer (https://www.pushsquare.com/reviews/ps5/final-fantasy-tactics-the-ivalice-chronicles); Switch versions hitch on the world map (https://www.rpgsite.net/feature/18591-which-is-the-best-version-of-final-fantasy-tactics-the-ivalice-chronicles-war-of-the-lions-and-ps1-compared)."
+      ],
+      "verdict": "Everyone; Switch 2 or Steam Deck for portable play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Tactics: The War of the Lions (PSP, mobile)",
+      "platforms": [
+       "PSP",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "New jobs, characters and cutscenes; the mobile version fixes the PSP slowdown (https://www.rpgsite.net/feature/18591-which-is-the-best-version-of-final-fantasy-tactics-the-ivalice-chronicles-war-of-the-lions-and-ps1-compared)."
+      ],
+      "cons": [
+       "PSP slowdown and weaker music; no controller support on mobile (https://www.rpgsite.net/feature/18591-which-is-the-best-version-of-final-fantasy-tactics-the-ivalice-chronicles-war-of-the-lions-and-ps1-compared)."
+      ],
+      "verdict": "Players after the extra jobs, best on iPad.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Tactics (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Weaker translation (https://www.rpgsite.net/feature/18591-which-is-the-best-version-of-final-fantasy-tactics-the-ivalice-chronicles-war-of-the-lions-and-ps1-compared)."
+      ],
+      "verdict": "Historians.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Never let Ladd or Boco crystallise or dismiss them; they are gone for good (https://finalfantasy.fandom.com/wiki/Permanently_missable_content)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 414,
+    "best": {
+     "name": "Final Fantasy Tactics Advance (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "A lighter GBA tactics game in which children are pulled into Ivalice; laws set by judges restrict each battle. The GBA cartridge is the best version; the Wii U Virtual Console release removed link-cable features and is no longer sold (https://www.nintendolife.com/reviews/wiiu-eshop/final_fantasy_tactics_advance_gba, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a).",
+    "pros": [
+     "Hundreds of missions and a deep job system."
+    ],
+    "cons": [
+     "Laws can feel arbitrary; early difficulty spikes (https://www.nintendolife.com/reviews/wiiu-eshop/final_fantasy_tactics_advance_gba)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Tactics Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "Keeps link-cable trading and multiplayer."
+      ],
+      "cons": [],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Tactics Advance (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Screen modes and smoothing (https://www.nintendolife.com/reviews/wiiu-eshop/final_fantasy_tactics_advance_gba)."
+      ],
+      "cons": [
+       "Link features removed; not sold since 2023 (https://www.nintendolife.com/reviews/wiiu-eshop/final_fantasy_tactics_advance_gba, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Existing owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2407,
+    "best": {
+     "name": "Crisis Core: Final Fantasy VII Reunion (PS5, PS4, Switch, Xbox, PC)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Switch",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Prequel to Final Fantasy VII following Zack Fair. Crisis Core Reunion (2022) is the best version: full voice acting, much better models and faster combat on modern platforms (https://www.rpgsite.net/review/13562-crisis-core-final-fantasy-vii-reunion-review).",
+    "pros": [
+     "Zack's story enriches FFVII."
+    ],
+    "cons": [
+     "Repetitive side missions and slot-machine limit breaks (https://www.rpgsite.net/review/13562-crisis-core-final-fantasy-vii-reunion-review)."
+    ],
+    "versions": [
+     {
+      "name": "Crisis Core: Final Fantasy VII Reunion (PS5, PS4, Switch, Xbox, PC)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Switch",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Re-recorded voices, new models, dedicated attack button and free camera (https://www.rpgsite.net/review/13562-crisis-core-final-fantasy-vii-reunion-review)."
+      ],
+      "cons": [
+       "Upscaled grainy cutscenes; too easy once recovery perks kick in (https://www.rpgsite.net/review/13562-crisis-core-final-fantasy-vii-reunion-review)."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Crisis Core: Final Fantasy VII (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Original release."
+      ],
+      "cons": [
+       "Clunkier combat and dated visuals."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Treat the 300 side missions as optional; build materia sets before tough fights because they cannot be swapped mid-battle (https://www.rpgsite.net/review/13562-crisis-core-final-fantasy-vii-reunion-review)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 412,
+    "best": {
+     "name": "Final Fantasy Crystal Chronicles Remastered Edition (Switch, PS4, mobile)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Mobile"
+     ]
+    },
+    "why": "An action RPG built for couch co-op: players link Game Boy Advances to a GameCube and carry a chalice through dungeons. The 2020 Remastered Edition is better solo and adds online play, but removed local multiplayer, so the GameCube original remains the co-op choice (https://www.rpgsite.net/review/10131-final-fantasy-crystal-chronicles-remastered-edition-review).",
+    "pros": [
+     "Charming world and music."
+    ],
+    "cons": [
+     "Solo play is lonely and repetitive."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Crystal Chronicles Remastered Edition (Switch, PS4, mobile)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Online drop-in play, post-game dungeons and a free Lite version (https://www.rpgsite.net/review/10131-final-fantasy-crystal-chronicles-remastered-edition-review, https://store.playstation.com/en-us/product/UP0082-CUSA16912_00-FFCCRE00LITE00PS)."
+      ],
+      "cons": [
+       "No local multiplayer, and online helpers do not advance their own story (https://www.rpgsite.net/review/10131-final-fantasy-crystal-chronicles-remastered-edition-review)."
+      ],
+      "verdict": "Solo or online players.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Crystal Chronicles (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Local co-op with shared caravan (https://www.rpgsite.net/review/10131-final-fantasy-crystal-chronicles-remastered-edition-review)."
+      ],
+      "cons": [
+       "Each player needs a GBA and link cable."
+      ],
+      "verdict": "Couch co-op groups.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "GameCube version: a Game Boy Advance and link cable per player for multiplayer."
+   },
+   {
+    "game_id": 383,
+    "best": {
+     "name": "Final Fantasy Type-0 HD (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "A darker, war-focused action RPG about Class Zero, released only in Japan on PSP. Type-0 HD (2015) is the only official English version, but Push Square calls it a straight port with muddy textures and a poor camera (https://www.pushsquare.com/reviews/ps4/final_fantasy_type-0_hd).",
+    "pros": [
+     "Strong art and characters; 14 playable cadets."
+    ],
+    "cons": [
+     "Camera problems and forced motion blur (https://www.pushsquare.com/reviews/ps4/final_fantasy_type-0_hd)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Type-0 HD (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Second-stick camera and lock-on (https://www.pushsquare.com/reviews/ps4/final_fantasy_type-0_hd)."
+      ],
+      "cons": [
+       "Muddy textures and a weak remaster (https://www.pushsquare.com/reviews/ps4/final_fantasy_type-0_hd)."
+      ],
+      "verdict": "Everyone who reads English.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Type-0 (PSP, Japan)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "Japanese speakers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 36831,
+    "best": {
+     "name": "Dissidia Final Fantasy NT Deluxe Edition (PS4, PC)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "A 3-on-3 arena brawler starring heroes and villains from across the series. A Free Edition with rotating characters lets you try it, and progress carries into the paid game (https://store.steampowered.com/app/921590?l=english). The mobile Opera Omnia shut down in February 2024 (https://toucharcade.com/2023/11/29/dissidia-final-fantasy-opera-omnia-server-shut-down-date-february-2024-iphone-android-free/).",
+    "pros": [
+     "Huge roster of series characters."
+    ],
+    "cons": [
+     "Busy, hard-to-read team battles."
+    ],
+    "versions": [
+     {
+      "name": "Dissidia Final Fantasy NT Deluxe Edition (PS4, PC)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Story mode and 34 characters with the season pass (https://store.steampowered.com/app/921590?l=english)."
+      ],
+      "cons": [],
+      "verdict": "Players who enjoy the free version.",
+      "avoid": null
+     },
+     {
+      "name": "Dissidia Final Fantasy NT Free Edition (PS4, PC)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Free, saves carry over (https://store.steampowered.com/app/921590?l=english)."
+      ],
+      "cons": [
+       "Four rotating characters and no story (https://store.steampowered.com/app/921590?l=english)."
+      ],
+      "verdict": "Trying it out.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 217556,
+    "best": {
+     "name": "Theatrhythm Final Bar Line (Switch, PS4)",
+     "platforms": [
+      "Switch",
+      "PS4"
+     ]
+    },
+    "why": "A rhythm game built on nearly 400 Final Fantasy songs, with light RPG elements. RPG Site gave it 10/10 (https://www.rpgsite.net/review/13799-theatrhythm-final-bar-line-review).",
+    "pros": [
+     "Huge song list (https://www.rpgsite.net/review/13799-theatrhythm-final-bar-line-review)."
+    ],
+    "cons": [
+     "Light on RPG depth."
+    ],
+    "versions": [
+     {
+      "name": "Theatrhythm Final Bar Line (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Either platform; the Digital Deluxe adds 27 songs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 11214,
+    "best": {
+     "name": "World of Final Fantasy Maxima (PS4, PC)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "A chibi-styled monster-collecting RPG crossing over the whole series. Maxima is the best version: extra monster slots, Avatar Change into series heroes and post-game content, best on PS4 or PC because the Switch port slows down (https://rpgsite.net/review/8026-world-of-final-fantasy-maxima-review).",
+    "pros": [
+     "Mirage stacking is a clever twist on monster collecting."
+    ],
+    "cons": [
+     "Slow start."
+    ],
+    "versions": [
+     {
+      "name": "World of Final Fantasy Maxima (PS4, PC)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All Maxima content without the Switch problems (https://rpgsite.net/review/8026-world-of-final-fantasy-maxima-review)."
+      ],
+      "cons": [],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "World of Final Fantasy Maxima (Switch, Xbox One)",
+      "platforms": [
+       "Switch",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Portable on Switch."
+      ],
+      "cons": [
+       "Reduced graphics and menu slowdown on Switch (https://rpgsite.net/review/8026-world-of-final-fantasy-maxima-review)."
+      ],
+      "verdict": "Handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "World of Final Fantasy (2016)",
+      "platforms": [
+       "PS4",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The base game."
+      ],
+      "cons": [
+       "Without Maxima's additions (https://rpgsite.net/review/8026-world-of-final-fantasy-maxima-review)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 152250,
+    "best": {
+     "name": "Stranger of Paradise: Final Fantasy Origin (PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "Team Ninja's dark action reimagining of the first Final Fantasy, with job-based Soulslike combat. The Digital Deluxe on PS5 in performance mode is the best pick, though Digital Foundry found no ideal version (https://wccftech.com/stranger-of-paradise-final-fantasy-origin-analysis-ps5-xbox-series-x-series-s/, https://store.playstation.com/en-us/concept/10002585).",
+    "pros": [
+     "Fast, deep job combat."
+    ],
+    "cons": [
+     "Rough visuals and an abrupt story."
+    ],
+    "versions": [
+     {
+      "name": "Stranger of Paradise: Final Fantasy Origin (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Ambient occlusion and a mostly 50 to 60fps performance mode (https://wccftech.com/stranger-of-paradise-final-fantasy-origin-analysis-ps5-xbox-series-x-series-s/)."
+      ],
+      "cons": [
+       "Clumsy checkerboard upscaling (https://wccftech.com/stranger-of-paradise-final-fantasy-origin-analysis-ps5-xbox-series-x-series-s/)."
+      ],
+      "verdict": "Most players.",
+      "avoid": null
+     },
+     {
+      "name": "Stranger of Paradise: Final Fantasy Origin (Xbox Series)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "Frame-pacing issues; Series S looks very rough (https://wccftech.com/stranger-of-paradise-final-fantasy-origin-analysis-ps5-xbox-series-x-series-s/)."
+      ],
+      "verdict": "Xbox owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 405454,
+    "best": {
+     "name": "Final Fantasy Resonance (PS5, PC)",
+     "platforms": [
+      "PS5",
+      "Steam"
+     ]
+    },
+    "why": "Square Enix's first HD-2D Final Fantasy, developed by Lancarse: a full console retelling of Brave Exvius's first arc without gacha, released on 22 October 2026 (https://rpgamer.com/2026/06/final-fantasy-resonance-announced/, https://www.rpgsite.net/feature/21299-final-fantasy-resonance-switch-2-vs-ps5-pro-steam-deck-rog-ally-comparison-visuals-graphics-performance-demo). OpenCritic's average is 85 (https://opencritic.com/game/20820/view/reviews). Play it on PS5 or PC; Switch 2 is the portable pick, and the Switch 1 version drops below 30fps (https://www.rpgsite.net/feature/21299-final-fantasy-resonance-switch-2-vs-ps5-pro-steam-deck-rog-ally-comparison-visuals-graphics-performance-demo).",
+    "pros": [
+     "Strong turn-based combat and HD-2D visuals (https://opencritic.com/game/20820/view/reviews)."
+    ],
+    "cons": [
+     "Story criticised by several reviewers (https://opencritic.com/game/20820/view/reviews)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Resonance (PS5, PC)",
+      "platforms": [
+       "PS5",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Near-instant loads and the best image (https://www.rpgsite.net/feature/21299-final-fantasy-resonance-switch-2-vs-ps5-pro-steam-deck-rog-ally-comparison-visuals-graphics-performance-demo)."
+      ],
+      "cons": [],
+      "verdict": "TV play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Resonance (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Crisp, 60fps target in handheld (https://www.rpgsite.net/feature/21299-final-fantasy-resonance-switch-2-vs-ps5-pro-steam-deck-rog-ally-comparison-visuals-graphics-performance-demo)."
+      ],
+      "cons": [
+       "Longer loads and some dithering (https://www.rpgsite.net/feature/21299-final-fantasy-resonance-switch-2-vs-ps5-pro-steam-deck-rog-ally-comparison-visuals-graphics-performance-demo)."
+      ],
+      "verdict": "Portable play.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Resonance (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on Switch 1."
+      ],
+      "cons": [
+       "Sub-native resolution and drops below 30fps (https://www.rpgsite.net/feature/21299-final-fantasy-resonance-switch-2-vs-ps5-pro-steam-deck-rog-ally-comparison-visuals-graphics-performance-demo)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "Poor performance, worse than the Switch 2 version even on Switch 2 (https://www.rpgsite.net/feature/21299-final-fantasy-resonance-switch-2-vs-ps5-pro-steam-deck-rog-ally-comparison-visuals-graphics-performance-demo)."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 407,
+    "best": {
+     "name": "Adventures of Mana (mobile, PS Vita)",
+     "platforms": [
+      "Mobile",
+      "PS Vita"
+     ]
+    },
+    "why": "The first Mana game, a Zelda-like action RPG on Game Boy. Adventures of Mana (2016) is the best version: a faithful 3D remake with better controls (https://rpgsite.net/review/4726-adventures-of-mana-review). Collection of Mana on Switch carries the original (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch).",
+    "pros": [
+     "Clever spells and puzzles."
+    ],
+    "cons": [
+     "Tight inventory and key juggling (https://rpgamer.com/2020/03/looking-back-at-the-final-fantasy-adventure/)."
+    ],
+    "versions": [
+     {
+      "name": "Adventures of Mana (mobile, PS Vita)",
+      "platforms": [
+       "Mobile",
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "Same maps with quick weapon switching and a ring menu (https://rpgsite.net/review/4726-adventures-of-mana-review)."
+      ],
+      "cons": [
+       "Almost too faithful; plain 3D art (https://rpgsite.net/review/4726-adventures-of-mana-review)."
+      ],
+      "verdict": "Most players.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Adventure in Collection of Mana (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Pixel-perfect port with Secret and Trials of Mana included (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch)."
+      ],
+      "cons": [
+       "Original clunkiness."
+      ],
+      "verdict": "Purists.",
+      "avoid": null
+     },
+     {
+      "name": "Sword of Mana (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Expanded story and choice of hero (https://www.siliconera.com/adventures-manas-screenshots-seem-similar-final-fantasy-adventure-sword-mana/)."
+      ],
+      "cons": [
+       "Mixed reception and fetch quests (https://rpgsite.net/review/4726-adventures-of-mana-review)."
+      ],
+      "verdict": "Curious fans.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Adventure (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Tight inventory (https://rpgamer.com/2020/03/looking-back-at-the-final-fantasy-adventure/)."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 396,
+    "best": {
+     "name": "Collection of SaGa: Final Fantasy Legend (Switch, Steam, mobile)",
+     "platforms": [
+      "Switch",
+      "Steam",
+      "Mobile"
+     ]
+    },
+    "why": "The first SaGa game, renamed Final Fantasy Legend in the West. Collection of SaGa (Switch, Steam, mobile) bundles all three Game Boy games with a speed-up mode and portrait display (https://www.square-enix-games.com/home/collection-saga-final-fantasy-legend-out-now-steam, https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend).",
+    "pros": [
+     "Strange, experimental RPG ideas."
+    ],
+    "cons": [
+     "Opaque mechanics and high encounter rates (https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend)."
+    ],
+    "versions": [
+     {
+      "name": "Collection of SaGa: Final Fantasy Legend (Switch, Steam, mobile)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "High Speed Mode, cleaned text, borders (https://www.square-enix-games.com/home/collection-saga-final-fantasy-legend-out-now-steam, https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend)."
+      ],
+      "cons": [
+       "No extras."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "The Final Fantasy Legend (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware."
+      ],
+      "cons": [
+       "No speed-up."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "For SaGa fans; not a Final Fantasy in play style.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 403,
+    "best": {
+     "name": "Collection of SaGa: Final Fantasy Legend (Switch, Steam, mobile)",
+     "platforms": [
+      "Switch",
+      "Steam",
+      "Mobile"
+     ]
+    },
+    "why": "The second SaGa game. Best in Collection of SaGa with high speed mode (https://www.square-enix-games.com/home/collection-saga-final-fantasy-legend-out-now-steam).",
+    "pros": [
+     "More refined than the first."
+    ],
+    "cons": [
+     "Opaque systems (https://www.nintendolife.com/reviews/switch-eshop/collection_of_saga_final_fantasy_legend)."
+    ],
+    "versions": [
+     {
+      "name": "Collection of SaGa: Final Fantasy Legend (Switch, Steam, mobile)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "High Speed Mode (https://www.square-enix-games.com/home/collection-saga-final-fantasy-legend-out-now-steam)."
+      ],
+      "cons": [],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Legend II (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Original."
+      ],
+      "cons": [
+       "No speed-up."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 415,
+    "best": {
+     "name": "Final Fantasy Mystic Quest (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "A simplified RPG made for Western beginners in 1992. It was last sold on the Wii and Wii U Virtual Consoles, both closed (https://www.giantbomb.com/app.php/final-fantasy-mystic-quest/3030-3638/releases/, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a).",
+    "pros": [
+     "Great soundtrack."
+    ],
+    "cons": [
+     "Very easy and thin."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Mystic Quest (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only way to buy it today.",
+      "avoid": null
+     }
+    ],
+    "skip": "Made for beginners; the main games are better entry points.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 18069,
+    "best": {
+     "name": "Chocobo's Mystery Dungeon Every Buddy! (Switch, PS4)",
+     "platforms": [
+      "Switch",
+      "PS4"
+     ]
+    },
+    "why": "A Wii roguelike dungeon crawler starring Chocobo. Its 2019 remaster, Chocobo's Mystery Dungeon Every Buddy!, adds 100 recruitable buddies, local co-op and harder modes (https://www.rpgsite.net/review/8387-chocobo-s-mystery-dungeon-every-buddy-review).",
+    "pros": [
+     "Cute and approachable roguelike."
+    ],
+    "cons": [
+     "Repetitive, random loot (https://www.rpgsite.net/review/8387-chocobo-s-mystery-dungeon-every-buddy-review)."
+    ],
+    "versions": [
+     {
+      "name": "Chocobo's Mystery Dungeon Every Buddy! (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Buddy system and post-game dungeons (https://www.rpgsite.net/review/8387-chocobo-s-mystery-dungeon-every-buddy-review)."
+      ],
+      "cons": [],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Fables: Chocobo's Dungeon (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Original."
+      ],
+      "cons": [
+       "Lacks Every Buddy's additions (https://www.rpgsite.net/review/8387-chocobo-s-mystery-dungeon-every-buddy-review)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every main game and the notable spin-offs as they came out.",
+    "games": [
+     {
+      "game_id": 385,
+      "note": null
+     },
+     {
+      "game_id": 16474,
+      "note": null
+     },
+     {
+      "game_id": 396,
+      "note": null
+     },
+     {
+      "game_id": 77234,
+      "note": null
+     },
+     {
+      "game_id": 403,
+      "note": null
+     },
+     {
+      "game_id": 407,
+      "note": null
+     },
+     {
+      "game_id": 16587,
+      "note": null
+     },
+     {
+      "game_id": 415,
+      "note": null
+     },
+     {
+      "game_id": 419,
+      "note": null
+     },
+     {
+      "game_id": 426,
+      "note": null
+     },
+     {
+      "game_id": 393025,
+      "note": null
+     },
+     {
+      "game_id": 428,
+      "note": null
+     },
+     {
+      "game_id": 425,
+      "note": null
+     },
+     {
+      "game_id": 421,
+      "note": null
+     },
+     {
+      "game_id": 121688,
+      "note": null
+     },
+     {
+      "game_id": 418,
+      "note": null
+     },
+     {
+      "game_id": 411,
+      "note": null
+     },
+     {
+      "game_id": 414,
+      "note": null
+     },
+     {
+      "game_id": 413,
+      "note": null
+     },
+     {
+      "game_id": 412,
+      "note": null
+     },
+     {
+      "game_id": 398,
+      "note": null
+     },
+     {
+      "game_id": 393,
+      "note": null
+     },
+     {
+      "game_id": 2407,
+      "note": null
+     },
+     {
+      "game_id": 18069,
+      "note": null
+     },
+     {
+      "game_id": 399,
+      "note": null
+     },
+     {
+      "game_id": 388,
+      "note": null
+     },
+     {
+      "game_id": 389,
+      "note": null
+     },
+     {
+      "game_id": 14729,
+      "note": null
+     },
+     {
+      "game_id": 383,
+      "note": null
+     },
+     {
+      "game_id": 384,
+      "note": null
+     },
+     {
+      "game_id": 2449,
+      "note": null
+     },
+     {
+      "game_id": 386,
+      "note": null
+     },
+     {
+      "game_id": 359,
+      "note": null
+     },
+     {
+      "game_id": 11214,
+      "note": null
+     },
+     {
+      "game_id": 36831,
+      "note": null
+     },
+     {
+      "game_id": 11169,
+      "note": null
+     },
+     {
+      "game_id": 152250,
+      "note": null
+     },
+     {
+      "game_id": 217556,
+      "note": null
+     },
+     {
+      "game_id": 31551,
+      "note": null
+     },
+     {
+      "game_id": 133236,
+      "note": null
+     },
+     {
+      "game_id": 405454,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Final Fantasy VII saga in story order",
+    "why": "Most numbered games are standalone; Compilation of Final Fantasy VII is the one connected saga.",
+    "games": [
+     {
+      "game_id": 2407,
+      "note": null
+     },
+     {
+      "game_id": 393025,
+      "note": "Or the Remake trilogy below."
+     },
+     {
+      "game_id": 11169,
+      "note": null
+     },
+     {
+      "game_id": 133236,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "preferred": true,
+    "preferred_why": "Each numbered Final Fantasy is a separate world and story, so there is no need to start at I. The NES games are the roughest; starting with the most approachable highlights and going back to the classics in their Pixel Remaster versions shows what the series does best first.",
+    "why": "The strongest entries in their best versions, from most approachable to more demanding.",
+    "games": [
+     {
+      "game_id": 418,
+      "note": null
+     },
+     {
+      "game_id": 426,
+      "note": "The 2D high point."
+     },
+     {
+      "game_id": 11169,
+      "note": "Then Rebirth."
+     },
+     {
+      "game_id": 133236,
+      "note": null
+     },
+     {
+      "game_id": 421,
+      "note": null
+     },
+     {
+      "game_id": 428,
+      "note": null
+     },
+     {
+      "game_id": 398,
+      "note": null
+     },
+     {
+      "game_id": 16587,
+      "note": null
+     },
+     {
+      "game_id": 419,
+      "note": null
+     },
+     {
+      "game_id": 393025,
+      "note": "The original, for the full story in one game."
+     },
+     {
+      "game_id": 31551,
+      "note": null
+     },
+     {
+      "game_id": 386,
+      "note": "Free trial first."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The Pixel Remasters of I to VI share the same options: switch to the pixel font, use 2x boost on the NES games, and turn off encounters when backtracking (https://www.nintendolife.com/reviews/switch-eshop/final-fantasy-i-vi-pixel-remaster). Steam is the most flexible version and PlayStation the smoothest console one (https://www.rpgsite.net/feature/17025-which-is-the-best-version-of-the-final-fantasy-pixel-remasters-in-2025-steam-console-and-mobile-compared).",
+   "The older mobile and Steam versions of I, II, V and VI were delisted in July 2021; the 3D remakes of III and IV are still sold (https://nichegamer.com/final-fantasy-i-ii-v-and-vi-to-be-delisted-on-mobile-july-28-for-pixel-remasters)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "The WonderSwan Color, PS1 Origins and PSP versions of I and II were not compared in detail beyond the bonus dungeons.",
+   "Whether the PSP Complete Collection of IV and the PSP I and II are still sold on PSN.",
+   "Whether the Pixel Remasters have a native Switch 2 version, and their Xbox Game Pass status in 2026.",
+   "Final Fantasy XIII's PS3 resolution and the Xbox 360 disc count were not confirmed.",
+   "Final Fantasy XV Pocket Edition was not researched, so it has no entry.",
+   "Whether X HD's original soundtrack toggle exists on Switch and Xbox; it is confirmed on PS4 and Steam.",
+   "Final Fantasy XIV on Switch 2: no resolution or frame-rate data was found.",
+   "Dissidia (PSP), Dissidia 012, The 4 Heroes of Light, Revenant Wings and Dirge of Cerberus were not researched and have no entries.",
+   "Final Fantasy Legend III and Tactics A2 were not researched.",
+   "No first-playthrough tips were sourced for XIII, Type-0 or Stranger of Paradise.",
+   "Final Fantasy XI's free-trial terms come from a deals listing, not an official page."
+  ]
+ }
+]
