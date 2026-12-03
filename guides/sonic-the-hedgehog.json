@@ -1,0 +1,3785 @@
+[
+ {
+  "id": 457,
+  "franchise": "Sonic The Hedgehog",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "format": 2,
+  "summary": "Sega's mascot series, born in 1991 as a fast Mega Drive platformer built on momentum, loops and springs. It splits into three strands that coexist: the 2D classics (the Mega Drive games, their Game Gear cousins, the Advance and Rush handheld games, Mania and Superstars), the 3D games that began with Sonic Adventure on Dreamcast and settled into the 'boost' formula with Unleashed, Colors and Generations before opening up in Frontiers, and a long tail of racers, puzzle games and party games. The stories are light and mostly standalone, so the series can be played in any order. Today almost every classic is bundled in Sonic Origins Plus, after Sega delisted the standalone versions (https://videogameschronicle.com/news/sega-is-delisting-the-sonic-games-included-in-the-sonic-origins-collection).",
+  "evolution": [
+   {
+    "period": "1991 to 1994",
+    "title": "The Mega Drive years",
+    "text": "Sonic Team made Sonic the Hedgehog for the Mega Drive in 1991 (https://djcube.co.uk/sonic-the-hedgehog-mega-drive/). Sonic 2 was made at Sega Technical Institute in California, while Aspect made the separate 8-bit Sonic 2 for Master System and Game Gear (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game)). Sonic CD went its own way on the Mega-CD with time travel, and Sonic 3 and Sonic & Knuckles, two halves of one game joined by lock-on cartridge, closed the era. STI made Spinball in nine months because Sonic 3 would miss Christmas 1993 (https://en.wikipedia.org/wiki/Sonic_Spinball)."
+   },
+   {
+    "period": "1994 to 1997",
+    "title": "The missing Saturn Sonic",
+    "text": "After Sonic & Knuckles, Yuji Naka returned to Japan to make NiGHTS (https://en.wikipedia.org/wiki/Sonic_X-treme). Knuckles' Chaotix began as a Saturn plan and ended up on the 32X (https://en.wikipedia.org/wiki/Knuckles%27_Chaotix). STI's Sonic X-treme was cancelled in 1996, leaving the Saturn with no original 3D Sonic platformer, only a quick Saturn port of the isometric Sonic 3D Blast, programmed by Traveller's Tales (https://en.wikipedia.org/wiki/Sonic_X-treme, https://en.wikipedia.org/wiki/Sonic_3D_Blast)."
+   },
+   {
+    "period": "1998 to 2006",
+    "title": "Adventure, Advance and the Dreamcast fallout",
+    "text": "Sonic Adventure (1998) was the first full 3D Sonic and the Dreamcast's best-selling game (https://en.wikipedia.org/wiki/Sonic_Adventure). After Sega left hardware, Sonic went multiplatform with Adventure 2 Battle, Heroes and Shadow, while Dimps took over 2D on handhelds, starting with Sonic Advance (https://en.wikipedia.org/wiki/Sonic_Advance). Sonic Rush on DS introduced the boost gauge (https://www.techradar.com/au/news/how-takahashi-iizuka-made-sonic-feel-like-the-fastest-creature-on-the-planet) and was the last mainline game Naka produced before leaving Sega (https://en.wikipedia.org/wiki/Sonic_Rush). Sonic the Hedgehog (2006) was so badly received that Sega withdrew it from sale in 2010 (https://delistedgames.com/?p=13293)."
+   },
+   {
+    "period": "2007 to 2016",
+    "title": "The boost era",
+    "text": "Sonic Unleashed (2008) brought the Rush boost to 3D on the new Hedgehog Engine, while the Wii and PS2 got a different version co-developed with Dimps (https://www.wikiwand.com/en/articles/Sonic_Unleashed). Colors and Generations refined it into the series' most consistent stretch of 3D games; Sonic 4 tried to revive the classic style in episodes, and Lost World experimented with tube-shaped planets. Alongside, Sumo Digital's All-Stars racers became some of the best-reviewed Sonic games."
+   },
+   {
+    "period": "2017 to now",
+    "title": "Mania, Frontiers and the collections",
+    "text": "Sonic Mania (2017) was made by Christian Whitehead, Headcannon and PagodaWest Games, fans whose remasters of the classics got Sega's attention (https://gamedeveloper.com/design/how-i-sonic-mania-i-s-devs-made-the-old-new-and-good-again). Sega then wanted to move past pixel art, so Arzest made Sonic Superstars instead of a Mania 2 (https://gameinformer.com/2023/07/26/why-didnt-sonic-mania-2-happen). Sonic Frontiers (2022) moved 3D Sonic into open zones, which Takashi Iizuka called the series' next step (https://www.nintendolife.com/news/2022/06/takashi-iizuka-sonic-frontiers-is-sonics-next-step-for-the-next-10-years). Sonic X Shadow Generations (2024) and Sonic Racing: CrossWorlds (2025) followed, and Sega delisted its standalone classic releases in 2022 and the Mega Drive Classics collection in December 2024 (https://destructoid.com/?p=634089)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 4438,
+   "why": "Sonic 2 is the purest version of the original idea: short, fast, with Tails for a second player, and it teaches the momentum physics every later 2D game builds on. Play it in Sonic Origins Plus, which also gets you the rest of the classics in one purchase."
+  },
+  "games": [
+   {
+    "game_id": 3192,
+    "best": {
+     "name": "Sonic the Hedgehog (Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sonic Team's 1991 Mega Drive debut is a momentum platformer: six zones of three acts, loops and slopes that reward rolling downhill, rings as a health buffer, and hidden giant rings that lead to the rotating special stages where the six Chaos Emeralds are won (https://djcube.co.uk/sonic-the-hedgehog-mega-drive/). It has no Spin Dash: that arrived in Sonic 2, and every modern release that adds it to Sonic 1 is changing the original design (https://www.nintendolife.com/reviews/3ds-eshop/3d_sonic_the_hedgehog).\n\nSonic Origins remade the four Mega Drive-era games in the Retro Engine, with a widescreen Anniversary Mode (no lives, Drop Dash) and a 4:3 Classic Mode with lives and the ten-minute time limit (https://www.tcrf.net/Sonic_Origins). Plus adds Amy as a playable character, and Sonic 1 can also be played as Tails and Knuckles (https://primagames.com/tips/sonic-origins-all-games-included-playable-characters-and-features-listed). It is the version still sold on every current platform, and patches through 2023 fixed most of its launch bugs and removed the blurry filter (https://www.tcrf.net/Sonic_Origins). Purists who want the untouched ROM should take Sega Ages Sonic the Hedgehog on Switch instead, which emulates the original and lets you pick Japanese, international or arcade Mega Play builds (https://nintendoworldreport.com/review/48491/sega-ages-sonic-the-hedgehog-switch-review).",
+    "pros": [
+     "Green Hill, Marble and Spring Yard set the look and music the series still returns to.",
+     "Short enough to finish in an evening, with a clear difficulty curve up to Scrap Brain."
+    ],
+    "cons": [
+     "Marble and Labyrinth zones are slow, puzzle-like stages that fight against the speed the game is known for (https://www.nintendolife.com/reviews/3ds-eshop/3d_sonic_the_hedgehog).",
+     "No Spin Dash in the original, so getting back up to speed after stopping is slow.",
+     "Special stages rotate the whole maze, which many players find disorienting."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog (Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Retro Engine remake rather than emulation: widescreen Anniversary Mode without lives and with the Drop Dash, or a 4:3 Classic Mode with the original lives and time limit (https://www.tcrf.net/Sonic_Origins).",
+       "Tails, Knuckles and (in Plus) Amy are playable (https://primagames.com/tips/sonic-origins-all-games-included-playable-characters-and-features-listed), and the package adds Mirror Mode, missions, boss rush and a museum (https://primagames.com/tips/sonic-origins-all-games-included-playable-characters-and-features-listed) and new animated intros and endings (https://store.steampowered.com/app/1794960/Sonic_Origins).",
+       "Keeps the original Mega Drive soundtrack rather than the remixed mobile one (https://www.tcrf.net/Sonic_Origins).",
+       "Runs at 60fps on every platform (https://www.nintendolife.com/news/2022/06/video-digital-foundrys-technical-analysis-of-sonic-origins), and the Switch version is listed as working on Switch 2 (https://nintendo.com/store/products/sonic-origins-plus-switch)."
+      ],
+      "cons": [
+       "Launched with a bilinear filter and AI bugs for Tails; the filter was removed and the bugs fixed in 2023 patches, though one August 2023 patch briefly added crashes in Sonic 1 (https://www.tcrf.net/Sonic_Origins).",
+       "Audio mixing is uneven: music is quiet and some speed-up jingles differ from the original (https://www.tcrf.net/Sonic_Origins).",
+       "The Drop Dash lacks a proper animation and is not part of the 1991 design (https://www.tcrf.net/Sonic_Origins)."
+      ],
+      "verdict": "The best way to play Sonic 1 today, especially in Anniversary Mode; use Classic Mode for the original rules.",
+      "avoid": null
+     },
+     {
+      "name": "Sega Ages Sonic the Hedgehog (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "M2's emulation of the original with a choice of the Japanese Mega Drive, international Genesis and arcade Mega Play versions (https://nintendoworldreport.com/review/48491/sega-ages-sonic-the-hedgehog-switch-review).",
+       "Optional Spin Dash, Drop Dash and a Ring Keep mode that only takes half your rings on a hit, plus a level select, online time attack and CRT-style display options (https://nintendoworldreport.com/review/48491/sega-ages-sonic-the-hedgehog-switch-review).",
+       "Kept on sale when Sega delisted the other standalone Sonic releases in 2022 (https://videogameschronicle.com/news/sega-is-delisting-the-sonic-games-included-in-the-sonic-origins-collection)."
+      ],
+      "cons": [
+       "Locked to 4:3 and to Sonic only, with no widescreen or extra characters.",
+       "Nintendo World Report hit occasional crashes on the game over screen (https://nintendoworldreport.com/review/48491/sega-ages-sonic-the-hedgehog-switch-review)."
+      ],
+      "verdict": "The purist's pick: the real ROM, cheap, with sensible optional helpers.",
+      "avoid": null
+     },
+     {
+      "name": "3D Sonic the Hedgehog (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "M2 port with stereoscopic 3D that does not hurt the frame rate, Mega Drive or Mega Drive 2 sound, and Japanese or international versions; the Japanese one is the default and has fewer bugs (https://www.nintendolife.com/reviews/3ds-eshop/3d_sonic_the_hedgehog).",
+       "Introduced the optional Spin Dash later reused in Sega Ages (https://www.nintendolife.com/reviews/3ds-eshop/3d_sonic_the_hedgehog)."
+      ],
+      "cons": [
+       "No widescreen, and the 3D makes the rotating special stages hard to read (https://www.nintendolife.com/reviews/3ds-eshop/3d_sonic_the_hedgehog).",
+       "The 3DS eShop no longer sells games."
+      ],
+      "verdict": "Worth playing if it is already on a 3DS; otherwise Sega Ages has the same options.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog (2013 mobile remaster)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Widescreen remake with extra characters that later formed part of the basis for Origins' versions."
+      ],
+      "cons": [
+       "Sega announced the end of service in February 2026, removing leaderboards, and its delisting of the mobile Sonic CD in May 2025 suggests this one will follow (https://segabits.com/blog/2026/02/17/sega-announces-end-of-service-for-sonic-the-hedgehog-1-2-for-apple-and-android-devices/).",
+       "Touch controls."
+      ],
+      "verdict": "Superseded by Origins; only for playing on a phone while it lasts.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog (Mega Drive / Genesis, Mega Drive Mini)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, also built into the 2019 Mega Drive Mini alongside Sonic 2, Spinball and Mean Bean Machine (https://www.nintendolife.com/news/2019/06/mega_drive_mini_games_list_all_42_titles_revealed)."
+      ],
+      "cons": [
+       "The European 50Hz cartridge was never adjusted for PAL: Sonic, the timer and the music all run slower than the 60Hz US and Japanese versions (https://djcube.co.uk/sonic-the-hedgehog-mega-drive/)."
+      ],
+      "verdict": "For hardware collectors; in Europe, use a 60Hz console or any modern release.",
+      "avoid": "The PAL 50Hz version runs noticeably slower, music included (https://djcube.co.uk/sonic-the-hedgehog-mega-drive/)."
+     },
+     {
+      "name": "Sonic the Hedgehog (Sonic Mega Collection / Mega Collection Plus)",
+      "platforms": [
+       "GameCube",
+       "PS2",
+       "Xbox",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Sonic Team's custom emulator was praised as near perfect, and the disc holds the whole Mega Drive series plus lock-on combinations (https://en.wikipedia.org/wiki/Sonic_Mega_Collection)."
+      ],
+      "cons": [
+       "Mega Collection Plus has frame-rate stutters and a black border around the picture (https://en.wikipedia.org/wiki/Sonic_Mega_Collection).",
+       "Out of print since the 2000s."
+      ],
+      "verdict": "A fine way to own all the Mega Drive games on a GameCube, but nothing beats Origins or Sega Ages now.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog (Sega Mega Drive and Genesis Classics)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Emulated ROM with save states, for those who bought it before 2022."
+      ],
+      "cons": [
+       "The Sonic games were removed from the collection in May 2022 (https://gamingonlinux.com/2024/11/sega-mega-drive-and-genesis-classics-dreamcast-classics-get-delisted-in-december), and the collection itself was delisted on 6 December 2024 (https://destructoid.com/?p=634089)."
+      ],
+      "verdict": "Only for existing owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Sega Ages or 3D Sonic, pick the Japanese version: it has minor visual improvements, an extra life every 50,000 points and fewer of the international version's spike and hitbox bugs (https://www.nintendolife.com/reviews/3ds-eshop/3d_sonic_the_hedgehog).",
+     "In Origins, Anniversary Mode removes lives entirely; switch to Classic Mode only if you want the original game over and ten-minute time limit (https://www.tcrf.net/Sonic_Origins)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 106274,
+    "best": {
+     "name": "Sonic the Hedgehog (Game Gear, Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Not a port but a separate 8-bit game, the first by Ancient, Yuzo Koshiro's studio, for the Master System and then the Game Gear (https://www.nintendolife.com/reviews/3ds-eshop/sonic_the_hedgehog_gamegear). It has six zones of two acts plus a boss, with Green Hill shared with the Mega Drive game and new zones such as Bridge and Jungle; Chaos Emeralds are hidden inside the levels rather than in special stages, and lost rings cannot be picked up again (https://www.nintendolife.com/reviews/3ds-eshop/sonic_the_hedgehog_gamegear).\n\nThe Master System and Game Gear versions differ more than most ports: almost every stage layout changes, the Game Gear's sprites are smaller for its screen, the Green Hill boss is much easier, the Bridge boss is harder, special stages get a longer time limit and the final boss loses its second phase (https://tcrf.net/Sonic_the_Hedgehog_(Sega_Master_System,_Game_Gear)). The Master System version shows more of the stage around Sonic, but no current release sells it: Origins Plus contains only the Game Gear games and none of the Master System versions (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus). Origins Plus is therefore the one to buy, with the Master System cartridge as the better pick for anyone with the hardware.",
+    "pros": [
+     "Koshiro's soundtrack and the Bridge and Jungle zones are highlights; Nintendo Life calls the exclusive zones among the best in the game (https://www.nintendolife.com/reviews/3ds-eshop/sonic_the_hedgehog_gamegear).",
+     "Designed for 8-bit hardware rather than cut down from the Mega Drive game, so it plays as a deliberate, platform-heavy Sonic."
+    ],
+    "cons": [
+     "Sprite slowdown when the screen gets busy, especially around falling platforms (https://www.nintendolife.com/reviews/3ds-eshop/sonic_the_hedgehog_gamegear).",
+     "Rings vanish for good after a hit and are not usable in boss fights, which makes bosses one-hit affairs (https://www.nintendolife.com/reviews/3ds-eshop/sonic_the_hedgehog_gamegear)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog (Game Gear, Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only current release, bundled with eleven other Game Gear games (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus).",
+       "A 2023 patch added a mono audio option for the Game Gear games (https://www.tcrf.net/Sonic_Origins)."
+      ],
+      "cons": [
+       "Straight ROM emulation that Nintendo Life found tinny, with visual glitches and frame drops, and no widescreen or enhancements (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus).",
+       "Game Gear screen only; the larger-view Master System version is not included (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "verdict": "The practical way to play it today, as part of a collection worth buying for the Mega Drive games anyway.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog (Master System)",
+      "platforms": [
+       "Master System"
+      ],
+      "best": false,
+      "pros": [
+       "Wider view of each stage, and a different set of layouts with the Chaos Emeralds placed differently (https://tcrf.net/Sonic_the_Hedgehog_(Sega_Master_System,_Game_Gear))."
+      ],
+      "cons": [
+       "Only on original cartridges or the closed Wii Shop today.",
+       "Harder final boss with a second phase (https://tcrf.net/Sonic_the_Hedgehog_(Sega_Master_System,_Game_Gear))."
+      ],
+      "verdict": "The better version of the design if you have a Master System; not sold anywhere now.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog (Game Gear, 3DS Virtual Console / Game Gear Micro)",
+      "platforms": [
+       "3DS",
+       "Game Gear"
+      ],
+      "best": false,
+      "pros": [
+       "The 3DS release had restore points; the black Japanese Game Gear Micro also includes it (https://www.denofgeek.com/games/sega-game-gear-micro-price-release-date-games/)."
+      ],
+      "cons": [
+       "The 3DS eShop no longer sells games, and the Game Gear Micro was a Japan-focused novelty with a tiny screen (https://www.denofgeek.com/games/sega-game-gear-micro-price-release-date-games/)."
+      ],
+      "verdict": "Same game as Origins Plus for those who already own these.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The Chaos Emeralds are hidden in the acts themselves, and finishing an act with at least fifty rings opens the special stage; explore off the main path (https://www.nintendolife.com/reviews/3ds-eshop/sonic_the_hedgehog_gamegear)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 4438,
+    "best": {
+     "name": "Sonic the Hedgehog 2 (Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 1992 sequel, built largely at Sega Technical Institute in California (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game)), adds the Spin Dash, Tails as a CPU or second-player partner, a split-screen versus mode, Super Sonic and half-pipe special stages, and it is faster and more open than the first game. It is the classic most people should play first.\n\nThere are more ways to play it than any other Sonic game. Origins Plus remakes it in widescreen with Knuckles and Amy playable and the Drop Dash (https://www.tcrf.net/Sonic_Origins). Sega Ages Sonic 2 on Switch is the accurate emulation, with Knuckles, the Drop Dash and Ring Keep as options (https://www.nintendolife.com/reviews/switch-eshop/sega_ages_sonic_the_hedgehog_2). Nintendo Switch Online carries the plain Genesis ROM (https://videogameschronicle.com/news/sega-is-delisting-the-sonic-games-included-in-the-sonic-origins-collection). The 2013 mobile remaster restored the cut Hidden Palace Zone (https://www.engadget.com/2013-12-11-remastered-sonic-the-hedgehog-2-hits-android-ios-tomorrow-with.html); Origins keeps it, but only behind a cheat and Debug Mode (https://www.tcrf.net/Sonic_Origins). Origins Plus wins for widescreen and the extra characters; Sega Ages is the pick for purists.",
+    "pros": [
+     "Chemical Plant, Casino Night and Mystic Cave are some of the best-known stages in the series.",
+     "The Spin Dash fixes Sonic 1's biggest weakness: regaining speed from a standstill.",
+     "Two-player co-op with Tails and a split-screen race mode."
+    ],
+    "cons": [
+     "Metropolis Zone's three acts and the boss-only Death Egg make for a sharp, uneven spike at the end.",
+     "The half-pipe special stages can be failed by a CPU Tails who keeps losing rings."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog 2 (Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Retro Engine remake in widescreen, with Anniversary (no lives, Drop Dash) and Classic modes (https://www.tcrf.net/Sonic_Origins).",
+       "Sonic, Tails, Knuckles and Amy playable, with Knuckles and Tails as a default pairing (https://www.tcrf.net/Sonic_Origins); Mirror Mode, missions and boss rush on top (https://primagames.com/tips/sonic-origins-all-games-included-playable-characters-and-features-listed).",
+       "Hidden Palace Zone is in the game, though gated behind a cheat code and Debug Mode (https://www.tcrf.net/Sonic_Origins)."
+      ],
+      "cons": [
+       "At launch Tails often got stuck and his jump sound looped until the end of the act (https://www.nintendolife.com/news/2022/06/video-digital-foundrys-technical-analysis-of-sonic-origins); fixed in an August 2022 patch (https://www.tcrf.net/Sonic_Origins).",
+       "Uses the original soundtrack but with quieter, uneven mixing (https://www.tcrf.net/Sonic_Origins)."
+      ],
+      "verdict": "The best all-round version, and the one still sold everywhere.",
+      "avoid": null
+     },
+     {
+      "name": "Sega Ages Sonic the Hedgehog 2 (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "M2 emulation with Japanese and international versions, Knuckles mode, the Drop Dash and a Ring Keep mode that starts each stage with ten rings and only takes half on a hit (https://www.nintendolife.com/reviews/switch-eshop/sega_ages_sonic_the_hedgehog_2).",
+       "Effective HD Rumble, $7.99, and listed as supported on Switch 2 (https://www.nintendo.com/store/products/sega-ages-sonic-the-hedgehog-2-switch/)."
+      ],
+      "cons": [
+       "Only two time trials as challenge content (https://www.nintendolife.com/reviews/switch-eshop/sega_ages_sonic_the_hedgehog_2).",
+       "No widescreen and no Hidden Palace."
+      ],
+      "verdict": "The best emulation of the original, for players who want the 1992 game exactly.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog 2 (Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Included with the Expansion Pack subscription (https://videogameschronicle.com/news/sega-is-delisting-the-sonic-games-included-in-the-sonic-origins-collection)."
+      ],
+      "cons": [
+       "Plain Genesis ROM with no extra characters or modes.",
+       "Lost if the subscription lapses."
+      ],
+      "verdict": "Fine if you already subscribe; buy Origins or Sega Ages to keep it.",
+      "avoid": null
+     },
+     {
+      "name": "3D Sonic the Hedgehog 2 (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "M2 port with stereoscopic 3D, region swap, sound modes and the Ring Keeper mode later used in Sega Ages (https://nintendolife.com/reviews/3ds-eshop/3d_sonic_the_hedgehog_2)."
+      ],
+      "cons": [
+       "Versus mode needs two copies, Hidden Palace is absent (https://nintendolife.com/reviews/3ds-eshop/3d_sonic_the_hedgehog_2), and the 3DS eShop no longer sells games."
+      ],
+      "verdict": "Good if already owned; otherwise Sega Ages does the same on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog 2 (2013 mobile remaster)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Widescreen remake that restored Hidden Palace Zone as a playable stage (https://www.engadget.com/2013-12-11-remastered-sonic-the-hedgehog-2-hits-android-ios-tomorrow-with.html)."
+      ],
+      "cons": [
+       "Sega ended service in February 2026, removing leaderboards and online multiplayer, and delisting looks likely (https://segabits.com/blog/2026/02/17/sega-announces-end-of-service-for-sonic-the-hedgehog-1-2-for-apple-and-android-devices/)."
+      ],
+      "verdict": "Superseded by Origins, which carries its additions.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog 2 (Mega Drive / Genesis, Mega Drive Mini, Sonic Mega Collection)",
+      "platforms": [
+       "Genesis",
+       "GameCube",
+       "PS2",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, also on the Mega Drive Mini (https://www.nintendolife.com/news/2019/06/mega_drive_mini_games_list_all_42_titles_revealed); Mega Collection adds Knuckles in Sonic 2 as an unlockable lock-on game (https://en.wikipedia.org/wiki/Sonic_Mega_Collection)."
+      ],
+      "cons": [
+       "European 50Hz cartridges run slower, like Sonic 1 (https://djcube.co.uk/sonic-the-hedgehog-mega-drive/).",
+       "Mega Collection Plus has stutters (https://en.wikipedia.org/wiki/Sonic_Mega_Collection)."
+      ],
+      "verdict": "For collectors with 60Hz hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Origins, Hidden Palace Zone is not on the normal route: it needs the level select cheat plus Debug Mode (https://www.tcrf.net/Sonic_Origins)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 112884,
+    "best": {
+     "name": "Sonic the Hedgehog 2 (Game Gear, Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Aspect's 8-bit Sonic 2 shares only its name with the Mega Drive game: Robotnik kidnaps Tails, Sonic crosses seven two-act zones with minecarts and hang gliders, and only finding all six Chaos Emeralds unlocks the true ending; checkpoints and shields are gone (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game)). It is the best-selling Game Gear game and won EGM's portable game of the year (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game)).\n\nThe two versions differ in difficulty. The Game Gear's smaller screen forced smaller boss arenas, and several bosses are harder there: the notorious Under Ground Zone boss throws rocks that bounce at unpredictable heights on Game Gear (https://new.tcrf.net/Sonic_the_Hedgehog_2_(Sega_Master_System,_Game_Gear)). Critics found the Game Gear version harder overall (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game)). The Master System version is the easier, wider-view game, but it was PAL-only until a 2008 Wii release and is not sold today; Origins Plus carries the Game Gear version (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus).",
+    "pros": [
+     "Minecart and hang-glider sections were new for an 8-bit Sonic (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game)).",
+     "Dropped rings can be collected again, unlike the first 8-bit game (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game))."
+    ],
+    "cons": [
+     "The Under Ground Zone boss, the first in the game, is a difficulty wall, worse on Game Gear (https://new.tcrf.net/Sonic_the_Hedgehog_2_(Sega_Master_System,_Game_Gear)).",
+     "No checkpoints, and Tails is only seen at the end, despite the title (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game))."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog 2 (Game Gear, Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only version on sale now, in the twelve-game Game Gear set (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "cons": [
+       "Plain ROM emulation with tinny sound and frame drops (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus).",
+       "The harder Game Gear boss fights (https://new.tcrf.net/Sonic_the_Hedgehog_2_(Sega_Master_System,_Game_Gear))."
+      ],
+      "verdict": "The available way to play it; be ready for a stiff first boss.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog 2 (Master System)",
+      "platforms": [
+       "Master System"
+      ],
+      "best": false,
+      "pros": [
+       "Larger view and gentler bosses than the Game Gear original (https://new.tcrf.net/Sonic_the_Hedgehog_2_(Sega_Master_System,_Game_Gear))."
+      ],
+      "cons": [
+       "PAL-only cartridge; the Wii Virtual Console release from 2008 is no longer sold (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game))."
+      ],
+      "verdict": "The better version if you have a European Master System.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog 2 (Game Gear, Sonic Adventure DX / Sonic Gems Collection / 3DS)",
+      "platforms": [
+       "GameCube",
+       "Steam",
+       "PS2",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Unlockable in Sonic Adventure DX and included in Gems Collection; the 3DS Virtual Console release added restore points (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game))."
+      ],
+      "cons": [
+       "No longer sold, except as an unlock inside the Steam Sonic Adventure DX, whose Game Gear menu breaks above 640x480 (https://tcrf.net/Sonic_Adventure_DX_(Windows,_2011))."
+      ],
+      "verdict": "Only for those who already own them.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Collect all six Chaos Emeralds before the last zone: without them you get the bad ending and cannot rescue Tails (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game))."
+    ],
+    "fun_facts": [
+     "Aspect had little contact with the Sega Technical Institute team making the Mega Drive Sonic 2, which is why the two games share almost nothing (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2_(8-bit_video_game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 4499,
+    "best": {
+     "name": "Dr. Robotnik's Mean Bean Machine (Genesis, Nintendo Switch Online)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Compile's Puyo Puyo rebuilt for Western players: Sega swapped the original's cast for Robotnik and his robots from the Adventures of Sonic the Hedgehog cartoon (https://en.wikipedia.org/wiki/Dr._Robotnik%27s_Mean_Bean_Machine). Match four beans of a colour, chain combos and bury your opponent in refugee beans. The Mega Drive version has a 13-opponent Scenario Mode, 1P vs 2P and an Exercise Mode; the 8-bit Game Gear and Master System versions are adapted from Nazo Puyo and add a Puzzle Mode of set challenges (https://en.wikipedia.org/wiki/Dr._Robotnik%27s_Mean_Bean_Machine).\n\nThe Mega Drive version is on Nintendo Switch Online, and the Game Gear version is in Origins Plus (https://en.wikipedia.org/wiki/Dr._Robotnik%27s_Mean_Bean_Machine). The Mega Drive one, on Switch Online, is the better game: a bigger playfield and two-player play on one screen. The Game Gear version is the pick for its Puzzle Mode.",
+    "pros": [
+     "Puyo Puyo's chain system is a deep competitive puzzle game under the Sonic paint.",
+     "Excellent two-player mode."
+    ],
+    "cons": [
+     "The later Scenario opponents are punishingly hard, a common complaint in reviews (https://en.wikipedia.org/wiki/Dr._Robotnik%27s_Mean_Bean_Machine).",
+     "Later Puyo Puyo games (Puyo Puyo Tsu onward) refined the formula; this is the first-game ruleset."
+    ],
+    "versions": [
+     {
+      "name": "Dr. Robotnik's Mean Bean Machine (Genesis, Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Included in the Expansion Pack since 2021 (https://en.wikipedia.org/wiki/Dr._Robotnik%27s_Mean_Bean_Machine), with rewind and suspend.",
+       "Full Mega Drive version with all three modes and local two-player."
+      ],
+      "cons": [
+       "Subscription only."
+      ],
+      "verdict": "The easiest way to play the full version today.",
+      "avoid": null
+     },
+     {
+      "name": "Dr. Robotnik's Mean Bean Machine (Game Gear, Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Puzzle Mode, such as clearing all red beans (https://www.nintendolife.com/reviews/3ds-eshop/dr_robotniks_mean_bean_machine_gamegear).",
+       "Bought outright inside Origins Plus (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "cons": [
+       "Smaller 8-bit version of the game."
+      ],
+      "verdict": "Good second helping for Puzzle Mode.",
+      "avoid": null
+     },
+     {
+      "name": "Dr. Robotnik's Mean Bean Machine (Mega Drive / Genesis, Mega Drive Mini, collections)",
+      "platforms": [
+       "Genesis",
+       "GameCube",
+       "PS2",
+       "Xbox",
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Built into the Western Mega Drive Mini (https://www.nintendolife.com/news/2019/06/mega_drive_mini_games_list_all_42_titles_revealed) and many collections, from Mega Collection to Sega Genesis Classics (https://en.wikipedia.org/wiki/Dr._Robotnik%27s_Mean_Bean_Machine)."
+      ],
+      "cons": [
+       "Genesis Classics was delisted in December 2024 (https://destructoid.com/?p=634089)."
+      ],
+      "verdict": "Any of these is the same good game.",
+      "avoid": null
+     },
+     {
+      "name": "Puyo Puyo (Mega Drive, Japan)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "The original game with its own cast."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "For Puyo fans; otherwise Mean Bean Machine is the same rules in English.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Puyo Puyo's Carbuncle survives as Has Bean (https://en.wikipedia.org/wiki/Dr._Robotnik%27s_Mean_Bean_Machine)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 5452,
+    "best": {
+     "name": "Sonic CD (Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sonic CD, made in Japan for the Mega-CD in 1993, is built around time travel: each zone exists in past, present, good future and bad future versions, and destroying the robot generator in the past of every act leads to a good ending. It introduced Amy Rose and Metal Sonic and has the most exploratory level design of the classics.\n\nIt also has two soundtracks. The Japanese and European release has a house and techno score by Naofumi Hataya and Masafumi Ogata; Sega of America replaced it with a new score by Spencer Nilsen, David Young and Mark Crew and delayed the US release two months to do so, keeping only the past tracks (https://www.denofgeek.com/games/sonic-cd-soundtrack-controversy/). The 1996 PC port had only the US score, and Gems Collection ports that PC version (https://new.tcrf.net/Sonic_Gems_Collection). The 2011 remaster offered both scores but made the Japanese vocal songs instrumental (https://tcrf.net/Sonic_the_Hedgehog_CD_(2011)/Changes_from_the_Sega_CD_Version). Origins is based on the mobile Sega Forever version, offers both scores, and restores vocals to the Japanese opening and ending (from a prototype take) (https://new.tcrf.net/Sonic_Origins/Sonic_CD). With Knuckles added in Plus, it is the most complete version and the one still on sale.",
+    "pros": [
+     "Time travel turns each act into a set of variations worth exploring rather than a straight run.",
+     "Two very different soundtracks, both of which have fans (https://www.denofgeek.com/games/sonic-cd-soundtrack-controversy/).",
+     "First appearances of Amy Rose and Metal Sonic, with the Stardust Speedway race against Metal Sonic as a highlight."
+    ],
+    "cons": [
+     "Layouts are mazy and heavy on springs and bumpers, so hitting 88 mph signs to time travel can feel like luck.",
+     "The good ending asks for every past generator or all the Time Stones, which pushes players to replay acts."
+    ],
+    "versions": [
+     {
+      "name": "Sonic CD (Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Both soundtracks; the Japanese opening and ending regain their vocals, which the 2011 version cut (https://new.tcrf.net/Sonic_Origins/Sonic_CD).",
+       "Remastered opening and ending animations (https://new.tcrf.net/Sonic_Origins/Sonic_CD), widescreen Anniversary Mode with the Drop Dash and a 4:3 Classic Mode with lives (https://www.tcrf.net/Sonic_Origins).",
+       "Plus adds Knuckles with some new routes, and Amy (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "cons": [
+       "The vocals come from a prototype take rather than the final recording, several video clips now play silently, and many music loop points differ from 2011 (https://new.tcrf.net/Sonic_Origins/Sonic_CD).",
+       "Knuckles' levels were not designed around gliding and climbing (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "verdict": "The version to play: every soundtrack, extra characters and current-platform support.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic CD (2011 remaster)",
+      "platforms": [
+       "Xbox 360",
+       "PS3",
+       "Steam",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Both soundtracks, Tails playable with his Sonic 3 moves, removed speed caps and level fixes (https://tcrf.net/Sonic_the_Hedgehog_CD_(2011)/Changes_from_the_Sega_CD_Version)."
+      ],
+      "cons": [
+       "Japanese opening and ending are instrumental for licensing reasons (https://tcrf.net/Sonic_the_Hedgehog_CD_(2011)/Changes_from_the_Sega_CD_Version).",
+       "Delisted from Xbox, PlayStation and PC in May 2022 (https://videogameschronicle.com/news/sega-is-delisting-the-sonic-games-included-in-the-sonic-origins-collection), and from mobile in May 2025 (https://segabits.com/blog/2026/02/17/sega-announces-end-of-service-for-sonic-the-hedgehog-1-2-for-apple-and-android-devices/)."
+      ],
+      "verdict": "Superseded by Origins; only for existing owners.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic CD (Mega-CD / Sega CD, 1993)",
+      "platforms": [
+       "Sega CD"
+      ],
+      "best": false,
+      "pros": [
+       "The original with its CD-quality soundtrack: Japanese score in Japan and Europe, Spencer Nilsen's in North America (https://www.denofgeek.com/games/sonic-cd-soundtrack-controversy/).",
+       "Also on the Genesis Mini 2 (https://gizmodo.com/sega-genesis-mini-2-console-full-game-list-cd-sonic-1849432275)."
+      ],
+      "cons": [
+       "Each copy has only one soundtrack, chosen by region.",
+       "No Tails, Knuckles or widescreen."
+      ],
+      "verdict": "For Mega-CD owners; the European disc for the Japanese score.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic CD (PC 1996, Sonic Gems Collection)",
+      "platforms": [
+       "DOS",
+       "GameCube",
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Gems Collection's PS2 version contains both soundtracks, picked by system language (https://new.tcrf.net/Sonic_Gems_Collection)."
+      ],
+      "cons": [
+       "The 1996 PC port had only the US score (https://new.tcrf.net/Sonic_Gems_Collection), and the GameCube Gems version used the US score outside Japan (https://www.denofgeek.com/games/sonic-cd-soundtrack-controversy/).",
+       "Gems' port of the PC version has inaccuracies and can crash in Stardust Speedway Zone 3 time attack with Debug Mode on (https://new.tcrf.net/Sonic_Gems_Collection)."
+      ],
+      "verdict": "Historical interest only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Origins' Classic Mode restores lives and 4:3, but Spin Dash is the only remaining setting, so the 2011 version's Super Peel-Out-only option is gone (https://new.tcrf.net/Sonic_Origins/Sonic_CD)."
+    ],
+    "fun_facts": [
+     "Sega never officially explained the US soundtrack change; the common theory is it doubted Americans would take to house music (https://www.denofgeek.com/games/sonic-cd-soundtrack-controversy/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 16036,
+    "best": {
+     "name": "Sonic the Hedgehog Spinball (Genesis, Nintendo Switch Online)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Sega Technical Institute made Spinball in nine months when it became clear Sonic 3 would miss Christmas 1993 (https://en.wikipedia.org/wiki/Sonic_Spinball). Sonic is the ball across four pinball-machine levels, collecting every Chaos Emerald to open the boss at the top. Retrospective reviews were mixed, mostly over controls and unconvincing ball physics (https://en.wikipedia.org/wiki/Sonic_Spinball). The Mega Drive version is on Nintendo Switch Online since 2022 and the Western Mega Drive Mini, and Origins Plus includes the weaker 8-bit Game Gear version (https://en.wikipedia.org/wiki/Sonic_Spinball). Its Steam release and Genesis Classics appearance were delisted in December 2024 (https://gamingonlinux.com/2024/11/sega-mega-drive-and-genesis-classics-dreamcast-classics-get-delisted-in-december).",
+    "pros": [
+     "A distinct concept: pinball tables with platforming in between.",
+     "Toxic Caves theme and grungy STI art style."
+    ],
+    "cons": [
+     "Clunky engine and floaty ball physics (https://en.wikipedia.org/wiki/Sonic_Spinball).",
+     "Only four levels."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog Spinball (Genesis, Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Mega Drive version on Expansion Pack since 2022 (https://en.wikipedia.org/wiki/Sonic_Spinball), with rewind to soften the drops."
+      ],
+      "cons": [
+       "Subscription only."
+      ],
+      "verdict": "The best way to try it.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Spinball (Game Gear, Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Bought outright, with more platforming in its bonus stages (https://en.wikipedia.org/wiki/Sonic_Spinball)."
+      ],
+      "cons": [
+       "Downgraded 8-bit visuals (https://en.wikipedia.org/wiki/Sonic_Spinball)."
+      ],
+      "verdict": "A curiosity next to the Mega Drive game.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Spinball (Mega Drive / Genesis, Mega Drive Mini, collections)",
+      "platforms": [
+       "Genesis",
+       "GameCube",
+       "PS2",
+       "Xbox",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "On the Western Mega Drive Mini (https://www.nintendolife.com/news/2019/06/mega_drive_mini_games_list_all_42_titles_revealed) and Mega Collection (https://en.wikipedia.org/wiki/Sonic_Spinball)."
+      ],
+      "cons": [
+       "Standalone Steam release delisted December 2024 (https://gamingonlinux.com/2024/11/sega-mega-drive-and-genesis-classics-dreamcast-classics-get-delisted-in-december)."
+      ],
+      "verdict": "Same game as the Switch Online version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A rushed stopgap with awkward physics; worth a look only for its concept.",
+    "tips": [],
+    "fun_facts": [
+     "The team switched from assembly to C during development to make the deadline (https://en.wikipedia.org/wiki/Sonic_Spinball)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 43322,
+    "best": {
+     "name": "Sonic Chaos (Game Gear, Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Aspect's 1993 handheld game was the first portable Sonic with Tails as a separately playable character, able to fly over hazards, while Sonic gets Rocket Shoes for brief flight; 100 rings in an act opens a special stage for a Chaos Emerald (https://en.wikipedia.org/wiki/Sonic_Chaos). It was released on Game Gear worldwide and on Master System only in PAL regions. EGM named it the best Game Gear game of 1993, but later critics found it easy and bland, with a slow frame rate (https://en.wikipedia.org/wiki/Sonic_Chaos).\n\nOrigins Plus and the blue Game Gear Micro (as Sonic & Tails) include the Game Gear version (https://en.wikipedia.org/wiki/Sonic_Chaos). The Master System version came to the Wii Virtual Console in 2009, but that shop is closed. Origins Plus is the only current option.",
+    "pros": [
+     "Tails' flight changes how stages play compared with Sonic (https://en.wikipedia.org/wiki/Sonic_Chaos).",
+     "The Spin Dash and Super Peel-Out make it the fastest-feeling 8-bit Sonic up to that point."
+    ],
+    "cons": [
+     "Very easy, with bland level design (https://en.wikipedia.org/wiki/Sonic_Chaos).",
+     "Hardcore Gaming 101 criticised its frame rate, soundtrack and presentation (https://en.wikipedia.org/wiki/Sonic_Chaos)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Chaos (Game Gear, Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Only current release, part of the Game Gear set (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "cons": [
+       "Basic ROM emulation with tinny sound and frame drops (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "verdict": "Play it here if you have Origins Plus; not worth seeking out otherwise.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Chaos (Master System)",
+      "platforms": [
+       "Master System"
+      ],
+      "best": false,
+      "pros": [
+       "A larger view than the Game Gear screen."
+      ],
+      "cons": [
+       "PAL-only (https://en.wikipedia.org/wiki/Sonic_Chaos); its 2009 Wii release is no longer sold.",
+       "Nintendo Life gave it 4/10 (https://en.wikipedia.org/wiki/Sonic_Chaos)."
+      ],
+      "verdict": "For PAL Master System owners.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Chaos (Sonic Adventure DX, Mega Collection Plus, Game Gear Micro)",
+      "platforms": [
+       "GameCube",
+       "PS2",
+       "Xbox",
+       "Steam",
+       "Game Gear"
+      ],
+      "best": false,
+      "pros": [
+       "Unlockable in Sonic Adventure DX and included in Mega Collection Plus (https://en.wikipedia.org/wiki/Sonic_Chaos)."
+      ],
+      "cons": [
+       "Mega Collection Plus showed Game Gear games blurry and interpolated, with no sharp-pixel option (https://en.wikipedia.org/wiki/Sonic_Mega_Collection)."
+      ],
+      "verdict": "Only if already owned.",
+      "avoid": null
+     }
+    ],
+    "skip": "An easy, forgettable handheld Sonic; Triple Trouble and the 8-bit Sonic 1 are the Game Gear games to play first.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 6797,
+    "best": {
+     "name": "Sonic 3 & Knuckles (Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sonic 3 (February 1994) and Sonic & Knuckles (October 1994) are halves of one game split across two cartridges. Sonic 3 adds save files, elemental shields, Knuckles as a rival and the Blue Sphere special stages; Sonic & Knuckles' lock-on slot joins them into Sonic 3 & Knuckles, where Knuckles can play the Sonic 3 zones, the Super Emeralds and Hyper forms appear, and the story ends in the Doomsday Zone (https://www.tcrf.net/Sonic_3_%26_Knuckles). Played together, it is the largest and most polished of the Mega Drive games.\n\nThe soundtrack is the catch. Yuji Naka confirmed in 2022 that Michael Jackson worked on Sonic 3's music (https://pcgamer.com/sonic-creator-confirms-michael-jacksons-long-rumoured-involvement-in-sonic-3), and Sonic Origins replaces Carnival Night, IceCap, Launch Base, the Competition theme and the credits with versions built from prototype material (https://tcrf.net/Sonic_Origins/Sonic_3_%26_Knuckles). The original music survives only on the cartridges and older collections such as Mega Collection (https://en.wikipedia.org/wiki/Sonic_Mega_Collection). The standalone digital Sonic 3 & Knuckles was delisted in May 2022 (https://videogameschronicle.com/news/sega-is-delisting-the-sonic-games-included-in-the-sonic-origins-collection), which leaves Origins as the only version sold. It wins anyway: widescreen, playable Tails and Knuckles throughout, and fixes for many of the original's bugs. Players who care most about the original music should use the cartridges.",
+    "pros": [
+     "Each zone has two acts with mid-act transitions, so the whole adventure flows as one journey.",
+     "Elemental shields and the Blue Sphere stages are some of the series' best additions.",
+     "Three characters with different routes through the same zones (https://www.tcrf.net/Sonic_3_%26_Knuckles)."
+    ],
+    "cons": [
+     "Sonic 3 on its own stops after six zones; it is only half the game.",
+     "Carnival Night's barrel, which moves when you press up and down, has stumped players since 1994."
+    ],
+    "versions": [
+     {
+      "name": "Sonic 3 & Knuckles (Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rebuilt in the Retro Engine for the collection (https://www.tcrf.net/Sonic_Origins), with widescreen, the Drop Dash in Anniversary Mode, a standard Super form for Tails and full-size Competition Mode (https://tcrf.net/Sonic_Origins/Sonic_3_%26_Knuckles).",
+       "Many original bugs were fixed in later patches (https://tcrf.net/Sonic_Origins/Sonic_3_%26_Knuckles), and Amy is playable in Plus (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus).",
+       "The only edition of Sonic 3 sold today."
+      ],
+      "cons": [
+       "Replacement tracks for Carnival Night, IceCap, Launch Base, Competition and credits; TCRF questions how refined some are (https://tcrf.net/Sonic_Origins/Sonic_3_%26_Knuckles), and Steam reviews complained of muffled audio on them (https://pcgamer.com/sonic-creator-confirms-michael-jacksons-long-rumoured-involvement-in-sonic-3).",
+       "At launch Sonic could outrun the camera and die in Marble Garden (https://www.nintendolife.com/news/2022/06/video-digital-foundrys-technical-analysis-of-sonic-origins); some crashes remain in rare cases (https://tcrf.net/Sonic_Origins/Sonic_3_%26_Knuckles)."
+      ],
+      "verdict": "The best version overall and the only one on sale, if you accept the new music in three zones.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic 3 and Sonic & Knuckles (Mega Drive / Genesis cartridges, locked on)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "The original soundtrack, including the Michael Jackson-linked tracks (https://pcgamer.com/sonic-creator-confirms-michael-jacksons-long-rumoured-involvement-in-sonic-3).",
+       "Locking Sonic 2 into Sonic & Knuckles also gives Knuckles in Sonic 2."
+      ],
+      "cons": [
+       "Needs both cartridges for the full game, and PAL hardware runs at 50Hz.",
+       "No widescreen or bug fixes."
+      ],
+      "verdict": "For players who want the soundtrack exactly as it shipped.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic 3 & Knuckles (Sonic Mega Collection / Plus)",
+      "platforms": [
+       "GameCube",
+       "PS2",
+       "Xbox",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Original music, and the lock-on combinations are included as unlockable games (https://en.wikipedia.org/wiki/Sonic_Mega_Collection)."
+      ],
+      "cons": [
+       "The lock-on games must be unlocked by repeatedly launching other games, and Plus has stutters (https://en.wikipedia.org/wiki/Sonic_Mega_Collection).",
+       "Out of print."
+      ],
+      "verdict": "The easiest way to get the original music on a disc.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic 3 & Knuckles (Steam, Sega Mega Drive and Genesis Classics)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Original ROMs with save states, for owners."
+      ],
+      "cons": [
+       "Delisted in May 2022 (https://videogameschronicle.com/news/sega-is-delisting-the-sonic-games-included-in-the-sonic-origins-collection); the collection itself went in December 2024 (https://destructoid.com/?p=634089)."
+      ],
+      "verdict": "Only for those who bought it before 2022.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the Blue Sphere stages, walking around the outside of a block of blue spheres turns the whole block into rings, and the block must have a blue sphere in the middle (https://strategywiki.org/wiki/Sonic_%26_Knuckles/Special_stages).",
+     "Get all seven Chaos Emeralds in the Sonic 3 zones to unlock the Super Emeralds in Hidden Palace; Sonic or Tails get the bad ending without all fourteen (https://www.tcrf.net/Sonic_3_%26_Knuckles)."
+    ],
+    "fun_facts": [
+     "Naka confirmed Jackson's involvement after seeing Origins change the Sonic 3 songs (https://pcgamer.com/sonic-creator-confirms-michael-jacksons-long-rumoured-involvement-in-sonic-3)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 9475,
+    "best": {
+     "name": "Sonic 3 & Knuckles (Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sonic & Knuckles is the second half of Sonic 3: Mushroom Hill to Death Egg and Doomsday, playable as Sonic or, for the first time, Knuckles, who glides and climbs. On its own it is a complete game, but its lock-on slot is the point: with Sonic 3 attached it becomes Sonic 3 & Knuckles, with Knuckles in the Sonic 3 zones and the Super Emeralds (https://www.tcrf.net/Sonic_3_%26_Knuckles). See the Sonic 3 entry for the full version comparison: Origins Plus is the version to play and the only one sold, with new music in three Sonic 3 zones (https://tcrf.net/Sonic_Origins/Sonic_3_%26_Knuckles); the cartridges and Mega Collection keep the original soundtrack (https://en.wikipedia.org/wiki/Sonic_Mega_Collection).",
+    "pros": [
+     "Knuckles' routes are harder and reach places Sonic cannot.",
+     "Sky Sanctuary and Doomsday give the saga its biggest finale."
+    ],
+    "cons": [
+     "Sandopolis Act 2's ghosts and darkness drag.",
+     "Played alone it loses the Sonic 3 save progress and the true ending."
+    ],
+    "versions": [
+     {
+      "name": "Sonic 3 & Knuckles (Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The two halves combined, in widescreen, with bug fixes and Tails, Knuckles and Amy (https://tcrf.net/Sonic_Origins/Sonic_3_%26_Knuckles).",
+       "The Sonic & Knuckles music is untouched; the replaced tracks are all from Sonic 3's zones and credits (https://tcrf.net/Sonic_Origins/Sonic_3_%26_Knuckles)."
+      ],
+      "cons": [
+       "Sonic & Knuckles is not offered on its own."
+      ],
+      "verdict": "Play the combined game here.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic & Knuckles (Mega Drive / Genesis cartridge)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Lock-on with Sonic 3 or Sonic 2 on real hardware (https://www.tcrf.net/Sonic_3_%26_Knuckles)."
+      ],
+      "cons": [
+       "Needs the other cartridges for the full experience."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic & Knuckles (Sonic Mega Collection / Plus)",
+      "platforms": [
+       "GameCube",
+       "PS2",
+       "Xbox",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the lock-on combinations as unlockables (https://en.wikipedia.org/wiki/Sonic_Mega_Collection)."
+      ],
+      "cons": [
+       "Out of print; Plus stutters (https://en.wikipedia.org/wiki/Sonic_Mega_Collection)."
+      ],
+      "verdict": "Fine for existing owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Once you start collecting Super Emeralds, ordinary Chaos Emeralds can no longer trigger Super forms; collect all fourteen for Hyper Sonic and Hyper Knuckles (https://strategywiki.org/wiki/Sonic_%26_Knuckles/Special_stages)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 19556,
+    "best": {
+     "name": "Sonic Triple Trouble (Game Gear, Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Aspect's 1994 sequel to Sonic Chaos, planned as Sonic Chaos 2 for both 8-bit systems but released only on Game Gear (in Japan as Sonic & Tails 2), is now seen as one of the best Game Gear Sonic games (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog:_Triple_Trouble). Sonic or Tails cross six zones of three acts; Robotnik has tricked Knuckles again; and Fang the Sniper (Nack the Weasel) debuts. Sonic gets a jet board and Tails the Sea Fox, and breaking an emerald box with 50 rings opens a bonus stage (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog:_Triple_Trouble).\n\nThe only version sold today is the Game Gear ROM in Origins Plus. The 3DS release is gone with that shop. Sonic Triple Trouble 16-Bit, a free 2022 fan remake by Noah Copeland for PC and Android, was praised as a big improvement (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog:_Triple_Trouble), but it is unofficial.",
+    "pros": [
+     "More detailed sprites and backgrounds than the earlier Game Gear games (https://www.nintendolife.com/reviews/eshop/sonic_the_hedgehog_triple_trouble_gamegear).",
+     "Solid level design with hidden routes behind springs and breakable floors (https://www.nintendolife.com/reviews/eshop/sonic_the_hedgehog_triple_trouble_gamegear)."
+    ],
+    "cons": [
+     "Very easy for anyone who has played a Sonic game (https://www.nintendolife.com/reviews/eshop/sonic_the_hedgehog_triple_trouble_gamegear).",
+     "Slowdown when the action gets busy, and sluggish pacing (https://www.nintendolife.com/reviews/eshop/sonic_the_hedgehog_triple_trouble_gamegear)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Triple Trouble (Game Gear, Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only current release (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "cons": [
+       "Bare ROM emulation with frame drops and tinny audio (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "verdict": "The official way to play it now.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Triple Trouble (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Released in 2012 with restore points (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog:_Triple_Trouble)."
+      ],
+      "cons": [
+       "The 3DS eShop no longer sells games."
+      ],
+      "verdict": "Same game for existing owners.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Triple Trouble (Sonic Adventure DX, Sonic Gems Collection, Game Gear)",
+      "platforms": [
+       "Game Gear",
+       "GameCube",
+       "PS2",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Unlockable in Sonic Adventure DX, included in Gems Collection (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog:_Triple_Trouble)."
+      ],
+      "cons": [
+       "Only the Steam Sonic Adventure DX is still sold, and its Game Gear menu breaks above 640x480 (https://tcrf.net/Sonic_Adventure_DX_(Windows,_2011))."
+      ],
+      "verdict": "Only if already owned.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Fang was called Jet during development, and early screenshots showed him with a gun that was cut (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog:_Triple_Trouble)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 19715,
+    "best": {
+     "name": "Tails Adventure (Game Gear, Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Aspect's 1995 Game Gear game makes Tails the lead in a slow, exploratory platformer: he can walk and briefly fly but cannot run, and 26 items found across twelve non-linear stages open paths in earlier ones (https://en.wikipedia.org/wiki/Tails_Adventure). Reviews at the time found it slow; later critics praised it as a friendlier Metroid-style game, and Nintendo Life gave the 3DS release 8/10 (https://www.nintendolife.com/reviews/3ds-eshop/tails_adventure_gamegear). The original saves with 16-character passwords; the 3DS version's restore points made it much more playable, but that shop is closed (https://www.nintendolife.com/reviews/3ds-eshop/tails_adventure_gamegear). Gems Collection's version was criticised for glitches and poor emulation (https://en.wikipedia.org/wiki/Tails_Adventure). Origins Plus is the only current release.",
+    "pros": [
+     "Creative items, including a remote robot that becomes the Sea Fox submarine (https://www.nintendolife.com/reviews/3ds-eshop/tails_adventure_gamegear).",
+     "A real change of pace from every other Sonic game (https://en.wikipedia.org/wiki/Tails_Adventure)."
+    ],
+    "cons": [
+     "Only four items can be carried into a stage, and changing them means leaving for the map and restarting the stage (https://en.wikipedia.org/wiki/Tails_Adventure).",
+     "Backtracking gets repetitive (https://en.wikipedia.org/wiki/Tails_Adventure)."
+    ],
+    "versions": [
+     {
+      "name": "Tails Adventure (Game Gear, Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only version on sale (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "cons": [
+       "Basic emulation (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus); no confirmed save-state support, so expect the original passwords."
+      ],
+      "verdict": "Play it here, and note the passwords.",
+      "avoid": null
+     },
+     {
+      "name": "Tails Adventure (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Restore points at any time (https://www.nintendolife.com/reviews/3ds-eshop/tails_adventure_gamegear)."
+      ],
+      "cons": [
+       "The 3DS eShop no longer sells games."
+      ],
+      "verdict": "The most comfortable version, if already owned.",
+      "avoid": null
+     },
+     {
+      "name": "Tails Adventure (Sonic Gems Collection, Sonic Adventure DX)",
+      "platforms": [
+       "GameCube",
+       "PS2",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Unlockable in Sonic Adventure DX and included in Gems (https://en.wikipedia.org/wiki/Tails_Adventure)."
+      ],
+      "cons": [
+       "Gems' version has glitches and weak emulation (https://en.wikipedia.org/wiki/Tails_Adventure)."
+      ],
+      "verdict": "Avoid the Gems version.",
+      "avoid": "Glitchy emulation in Gems Collection (https://en.wikipedia.org/wiki/Tails_Adventure)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Collecting Chaos Emeralds raises Tails' health and flight meters, so explore old stages with new items (https://www.nintendolife.com/reviews/3ds-eshop/tails_adventure_gamegear)."
+    ],
+    "fun_facts": [
+     "One item is a radio that changes the background music (https://www.nintendolife.com/reviews/3ds-eshop/tails_adventure_gamegear)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 19762,
+    "best": {
+     "name": "Knuckles' Chaotix (32X)",
+     "platforms": [
+      "32X"
+     ]
+    },
+    "why": "A 1995 32X game, grown from the Sonic Crackers prototype and first planned for the Saturn, that stars Knuckles and introduces Espio and the Chaotix team (https://en.wikipedia.org/wiki/Knuckles%27_Chaotix). Two characters are always tied by an elastic ring tether; pulling and releasing it slings them forward (https://www.sonicstadium.org/news/features/reviews/tss-review-knuckles-chaotix-r2184/). The five playable characters each move differently, partners are chosen by a claw machine, and the 3D blue-sphere special stages are among the best in the classics; but the levels are wide and gimmick-free, the bosses easy and the partner AI erratic (https://www.sonicstadium.org/news/features/reviews/tss-review-knuckles-chaotix-r2184/). It has never been re-released apart from a short 2005 run on GameTap, and it is now a collector's item (https://en.wikipedia.org/wiki/Knuckles%27_Chaotix). It is not in Origins Plus (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus). The 32X cartridge is the only version.",
+    "pros": [
+     "The tether is a real new idea for Sonic movement (https://www.sonicstadium.org/news/features/reviews/tss-review-knuckles-chaotix-r2184/).",
+     "Strong 32X soundtrack, including Door into Summer (https://www.sonicstadium.org/news/features/reviews/tss-review-knuckles-chaotix-r2184/).",
+     "Special stages praised as some of the best of the classic era (https://www.sonicstadium.org/news/features/reviews/tss-review-knuckles-chaotix-r2184/)."
+    ],
+    "cons": [
+     "Open, loosely designed levels and random elements such as a roulette level select (https://www.sonicstadium.org/news/features/reviews/tss-review-knuckles-chaotix-r2184/).",
+     "Only 20 special stage attempts per save, and a finished save cannot go back for missed rings (https://www.sonicstadium.org/news/features/reviews/tss-review-knuckles-chaotix-r2184/)."
+    ],
+    "versions": [
+     {
+      "name": "Knuckles' Chaotix (32X)",
+      "platforms": [
+       "32X"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only official release; expensive today.",
+      "avoid": null
+     }
+    ],
+    "skip": "Interesting but messy, and only on a 32X; the Sonic history it adds is the Chaotix cast.",
+    "tips": [
+     "Special stage tries are limited to 20 and need 50 rings at the end of an act, so do not waste them early (https://www.sonicstadium.org/news/features/reviews/tss-review-knuckles-chaotix-r2184/)."
+    ],
+    "fun_facts": [
+     "Of the Chaotix, only Espio was new: Vector was a scrapped Sonic 1 design, Charmy came from the manga and Mighty from the SegaSonic arcade game (https://en.wikipedia.org/wiki/Knuckles%27_Chaotix)."
+    ],
+    "requires": "A Mega Drive / Genesis with the 32X add-on."
+   },
+   {
+    "game_id": 9476,
+    "best": {
+     "name": "Sonic 3D Blast (Saturn)",
+     "platforms": [
+      "Saturn"
+     ]
+    },
+    "why": "An isometric 1996 game made mostly by Traveller's Tales because Sonic Team was busy with NiGHTS: Sonic frees Flickies from badniks and leads them to a ring in each act, with blue, pink and orange Flickies following him and green and red ones wandering (https://en.wikipedia.org/wiki/Sonic_3D_Blast). It sold over a million on Mega Drive, but retrospective reviews criticise the angled controls and the fetch-quest pace (https://en.wikipedia.org/wiki/Sonic_3D_Blast).\n\nSega commissioned the Saturn port in case Sonic X-treme was cancelled; it took seven weeks and plays the same, but adds weather effects, sharper textures, polygonal special stages, analogue support and a new CD soundtrack by Richard Jacques (https://en.wikipedia.org/wiki/Sonic_3D_Blast). The 1997 PC version is based on the Saturn one but slows down when the camera scrolls (https://en.wikipedia.org/wiki/Sonic_3D_Blast). The Mega Drive version was the one widely re-released, but its Steam release and the Genesis Classics collection were delisted in December 2024 (https://gamingonlinux.com/2024/11/sega-mega-drive-and-genesis-classics-dreamcast-classics-get-delisted-in-december), and it is not in Origins (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus); the Genesis Mini 2 is its only recent home (https://en.wikipedia.org/wiki/Sonic_3D_Blast). The Saturn version is the best one. Its lead programmer Jon Burton's unofficial 2017 Director's Cut patch for the Mega Drive ROM fixes the controls, loses only one Flicky per hit and adds passwords, but it is a fan patch (https://gamesbeat.com/?p=149271).",
+    "pros": [
+     "Detailed isometric graphics for the Mega Drive, and two strong soundtracks (https://en.wikipedia.org/wiki/Sonic_3D_Blast).",
+     "Short and easy to finish."
+    ],
+    "cons": [
+     "Diagonal movement on a d-pad makes precise platforming awkward (https://en.wikipedia.org/wiki/Sonic_3D_Blast).",
+     "Rounding up Flickies that wander off repeats in every act; IGN called it a looping, lazy fetch quest (https://en.wikipedia.org/wiki/Sonic_3D_Blast).",
+     "Getting hit scatters every Flicky you have gathered (https://gamesbeat.com/?p=149271)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic 3D Blast (Saturn)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": true,
+      "pros": [
+       "Weather effects, higher-resolution textures, fully 3D polygonal special stages and analogue control (https://en.wikipedia.org/wiki/Sonic_3D_Blast).",
+       "Richard Jacques' all-new CD soundtrack (https://www.tcrf.net/Sonic_3D_Blast_(Sega_Saturn))."
+      ],
+      "cons": [
+       "Never re-released; original discs only.",
+       "The same gameplay, which is why it got mixed reviews at the time (https://en.wikipedia.org/wiki/Sonic_3D_Blast)."
+      ],
+      "verdict": "The best version, for Saturn owners.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic 3D Blast (Mega Drive / Genesis, Genesis Mini 2, collections)",
+      "platforms": [
+       "Genesis",
+       "GameCube",
+       "PS2",
+       "Xbox",
+       "PS3",
+       "Xbox 360",
+       "Steam",
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The version in Mega Collection, Ultimate Genesis Collection, Genesis Classics and Genesis Mini 2 (https://en.wikipedia.org/wiki/Sonic_3D_Blast).",
+       "Base for Jon Burton's Director's Cut patch (https://gamesbeat.com/?p=149271)."
+      ],
+      "cons": [
+       "Steam and Genesis Classics copies were delisted in December 2024 (https://gamingonlinux.com/2024/11/sega-mega-drive-and-genesis-classics-dreamcast-classics-get-delisted-in-december).",
+       "Flat special stages compared with Saturn."
+      ],
+      "verdict": "The easiest version to find, especially on the Genesis Mini 2.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic 3D Blast (PC, 1997)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Based on the Saturn version (https://en.wikipedia.org/wiki/Sonic_3D_Blast)."
+      ],
+      "cons": [
+       "Slowdown during camera scrolling (https://en.wikipedia.org/wiki/Sonic_3D_Blast).",
+       "Long out of print."
+      ],
+      "verdict": "The Saturn content without a Saturn, if you can run it.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a slow, awkward detour from the series, for curiosity or its music.",
+    "tips": [],
+    "fun_facts": [
+     "The Saturn ending song, You're My Hero, is sung by Debbie Morris (https://en.wikipedia.org/wiki/Sonic_3D_Blast)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 19538,
+    "best": {
+     "name": "Sonic Blast (Game Gear, Sonic Origins Plus)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The last Game Gear platformer (1996) swaps hand-drawn sprites for pre-rendered ones in the style of Donkey Kong Country, and it is Knuckles' only playable 8-bit appearance, with gliding and climbing (https://www.nintendolife.com/games/gamegear/sonic_blast/review). Nintendo Life found the rendered look muddy, with shaky animation, and the cramped screen means using the double jump to find unseen platforms; it calls it competent but recommends the 8-bit Sonic 1 and 2 first (https://www.nintendolife.com/games/gamegear/sonic_blast/review). It is on Origins Plus and was in Mega Collection Plus (https://en.wikipedia.org/wiki/Sonic_Mega_Collection).",
+    "pros": [
+     "Knuckles playable, with his glide and climb (https://www.nintendolife.com/games/gamegear/sonic_blast/review).",
+     "Large sprites look clear and bright on a modern screen (https://www.nintendolife.com/games/gamegear/sonic_blast/review)."
+    ],
+    "cons": [
+     "Big pre-rendered sprites leave little visible area on the Game Gear screen (https://www.nintendolife.com/games/gamegear/sonic_blast/review).",
+     "Muddy colours and shaky animation have aged worse than the earlier Game Gear games (https://www.nintendolife.com/games/gamegear/sonic_blast/review)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Blast (Game Gear, Sonic Origins Plus)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Only current release (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "cons": [
+       "Plain emulation with frame drops (https://nintendolife.com/reviews/nintendo-switch/sonic-origins-plus)."
+      ],
+      "verdict": "Try it if you already own Origins Plus.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Blast (3DS Virtual Console, Sonic Mega Collection Plus)",
+      "platforms": [
+       "3DS",
+       "PS2",
+       "Xbox",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "3DS screen shows it clearly (https://www.nintendolife.com/games/gamegear/sonic_blast/review)."
+      ],
+      "cons": [
+       "No longer sold; Mega Collection Plus blurs the Game Gear games (https://en.wikipedia.org/wiki/Sonic_Mega_Collection)."
+      ],
+      "verdict": "Only if already owned.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest 8-bit platformer here; play Triple Trouble or the 8-bit Sonic 1 and 2 instead, as Nintendo Life suggests (https://www.nintendolife.com/games/gamegear/sonic_blast/review).",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 202757,
+    "best": {
+     "name": "Sonic R (Sonic Gems Collection, GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "A 1997 Saturn racer by Traveller's Tales and Sonic Team, with characters running rather than driving, a handful of tracks full of shortcuts and collectibles, and a famous vocal soundtrack by Richard Jacques. It is short and the controls are loose, but it has a cult following.\n\nThe 1998 PC version improved the graphics over the Saturn original (https://new.tcrf.net/Sonic_R_(PC)), but it crashes a lot on newer systems; a leaner 2004 PC release is more stable (https://new.tcrf.net/Sonic_R_(PC)). Sonic Gems Collection (2005) ports that 2004 PC version with minor differences; the PS2 version cuts multiplayer from four players to two, and Gems reached North America only on GameCube (https://new.tcrf.net/Sonic_Gems_Collection). Gems on GameCube is the easiest stable version with four players; none is sold today.",
+    "pros": [
+     "Richard Jacques' vocal songs are some of the best-remembered music in the series.",
+     "Shortcuts, tokens and unlockable characters give the small track list some depth."
+    ],
+    "cons": [
+     "Few tracks, so it is over in an afternoon.",
+     "Steering is slippery and the camera is low."
+    ],
+    "versions": [
+     {
+      "name": "Sonic R (Sonic Gems Collection, GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Port of the more stable 2004 PC version with four-player support (https://new.tcrf.net/Sonic_Gems_Collection).",
+       "On a disc with Sonic CD and the Game Gear games (https://new.tcrf.net/Sonic_Gems_Collection)."
+      ],
+      "cons": [
+       "Keeps a botched EggRobo gun texture from the Saturn-to-PC conversion (https://new.tcrf.net/Sonic_R_(PC))."
+      ],
+      "verdict": "The most convenient way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic R (Saturn)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with 3D-positioned sound effects (https://new.tcrf.net/Sonic_R_(PC))."
+      ],
+      "cons": [
+       "Lower graphical quality than the PC version (https://new.tcrf.net/Sonic_R_(PC))."
+      ],
+      "verdict": "For Saturn owners.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic R (PC, 1998 and 2004)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Better graphics than Saturn (https://new.tcrf.net/Sonic_R_(PC))."
+      ],
+      "cons": [
+       "Known to crash a lot on newer systems, though the 2004 build is better (https://new.tcrf.net/Sonic_R_(PC)).",
+       "Not sold digitally."
+      ],
+      "verdict": "Only if you can get the 2004 release running.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic R (Sonic Gems Collection, PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Same port as GameCube, sold in Europe and Japan (https://new.tcrf.net/Sonic_Gems_Collection)."
+      ],
+      "cons": [
+       "Multiplayer reduced to two players (https://new.tcrf.net/Sonic_Gems_Collection)."
+      ],
+      "verdict": "Fine solo; take the GameCube disc for parties.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 7860,
+    "best": {
+     "name": "Sonic Adventure (Dreamcast)",
+     "platforms": [
+      "Dreamcast"
+     ]
+    },
+    "why": "Sonic Team's first full 3D Sonic, a Dreamcast launch-era game from December 1998 in Japan (September 1999 in the West, with the localised International version), tells one story through six characters: Sonic's high-speed stages, Tails' races, Knuckles' emerald hunts, Amy's escapes, Big's fishing and Gamma's shooting, plus the Chao virtual pets (https://en.wikipedia.org/wiki/Sonic_Adventure). It became the best-selling Dreamcast game (https://en.wikipedia.org/wiki/Sonic_Adventure).\n\nEvery later version changed things for the worse in some way. Sonic Adventure DX (GameCube 2003, PC 2004) added 60 missions, Metal Sonic and the Game Gear games and targets 60fps, but swapped the Dreamcast's per-stage lighting for a generic setup, gave the cast Sonic Adventure 2-style models and dropped Dreamcast features (https://new.tcrf.net/Sonic_Adventure_DX:_Director%27s_Cut_(GameCube)/Changes_from_the_Dreamcast_Version). GameSpot found more noticeable frame drops and collision glitches than on Dreamcast and recommended the original (https://www.gamespot.com/reviews/sonic-adventure-dx-review/1900-6030492/). The 2010 HD release on Xbox 360 and PS3 is locked to 4:3, with the DX content sold as DLC (https://en.wikipedia.org/wiki/Sonic_Adventure), and the 2011 Steam version is that port with DX included (https://tcrf.net/Sonic_Adventure_DX_(Windows,_2011)). The Dreamcast original is the one to play; the Steam Sonic Adventure DX, still on sale, is the fallback (https://store.steampowered.com/app/71250/Sonic_Adventure_DX).",
+    "pros": [
+     "Sonic's stages, such as Speed Highway and the whale chase in Emerald Coast, were a showcase for 3D speed in 1998.",
+     "Six stories with different playstyles that intersect.",
+     "The Chao Garden is a deep side activity on its own (https://www.gamesradar.com/sonic-adventure-guide)."
+    ],
+    "cons": [
+     "The camera snags on walls and swings at speed (https://www.gamespot.com/reviews/sonic-adventure-dx-review/1900-6030492/).",
+     "Big's fishing and Amy's stages are slow fillers.",
+     "Stiff animation and awkward voice acting in cutscenes (https://worthplaying.com/article/2010/10/18/reviews/77610-xbla-review-sonic-adventure)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Adventure (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": true,
+      "pros": [
+       "The original palette-based lighting and models (https://new.tcrf.net/Sonic_Adventure_DX:_Director%27s_Cut_(GameCube)/Changes_from_the_Dreamcast_Version).",
+       "Chao Adventure on the VMU for raising Chao away from the console (https://en.wikipedia.org/wiki/Sonic_Adventure).",
+       "GameSpot judged it the better version (https://www.gamespot.com/reviews/sonic-adventure-dx-review/1900-6030492/)."
+      ],
+      "cons": [
+       "Gameplay below 60fps outside menus and Twinkle Circuit (https://new.tcrf.net/Sonic_Adventure_DX:_Director%27s_Cut_(GameCube)/Changes_from_the_Dreamcast_Version).",
+       "No mission mode or Metal Sonic; Dreamcast online events are long dead."
+      ],
+      "verdict": "The way to play it, for anyone with a Dreamcast.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Adventure DX (Steam, 2011)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Still sold, at $7.99 (https://store.steampowered.com/app/71250/Sonic_Adventure_DX), with the DX missions and Metal Sonic built in (https://tcrf.net/Sonic_Adventure_DX_(Windows,_2011)).",
+       "A fan mod restores Dreamcast-style lighting to the PC version (https://sonicretro.org/2017/02/morphs-lighting-mod-sonic-adventure-dx-restores-dreamcast-lighting-effects)."
+      ],
+      "cons": [
+       "A port of the 2010 console version; the Game Gear games don't display correctly above 640x480 and the controls menu only shows keyboard (https://tcrf.net/Sonic_Adventure_DX_(Windows,_2011)).",
+       "Inherits DX's lighting and model changes."
+      ],
+      "verdict": "The only version sold today; fine for PC players.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Adventure DX: Director's Cut (GameCube, PC 2004)",
+      "platforms": [
+       "GameCube",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "60 missions, Metal Sonic, unlockable Game Gear games and a 60fps target (https://en.wikipedia.org/wiki/Sonic_Adventure).",
+       "Slightly better water effects (https://www.gamespot.com/reviews/sonic-adventure-dx-review/1900-6030492/)."
+      ],
+      "cons": [
+       "Generic lighting, SA2-style models and a shoe texture bug (https://new.tcrf.net/Sonic_Adventure_DX:_Director%27s_Cut_(GameCube)/Changes_from_the_Dreamcast_Version).",
+       "More noticeable frame drops, characters passing through objects (https://www.gamespot.com/reviews/sonic-adventure-dx-review/1900-6030492/)."
+      ],
+      "verdict": "For players who want the extras and own a GameCube.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Adventure (Xbox 360, PS3, 2010)",
+      "platforms": [
+       "Xbox 360",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "A steady frame rate drew some praise (https://en.wikipedia.org/wiki/Sonic_Adventure)."
+      ],
+      "cons": [
+       "4:3 only with a plain blue border (https://worthplaying.com/article/2010/10/18/reviews/77610-xbla-review-sonic-adventure).",
+       "DX missions and Metal Sonic cost extra as DLC; no VMU Chao training (https://worthplaying.com/article/2010/10/18/reviews/77610-xbla-review-sonic-adventure)."
+      ],
+      "verdict": "Reviews were generally unfavourable; pick Steam or Dreamcast instead.",
+      "avoid": "Low-effort HD port with DX content split off as DLC (https://en.wikipedia.org/wiki/Sonic_Adventure)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Finish all six starting stories to unlock the final story and Super Sonic (https://www.gamesradar.com/sonic-adventure-guide).",
+     "After Sonic's first stage, find the Light Speed Shoes in the Station Square sewer (https://www.gamesradar.com/sonic-adventure-guide).",
+     "Chao take on traits from the animals you give them, so feed one only green animals for a Sonic-like Chao (https://www.gamesradar.com/sonic-adventure-guide)."
+    ],
+    "fun_facts": [
+     "About 2.5 million copies sold by 2006, the most of any Dreamcast game (https://en.wikipedia.org/wiki/Sonic_Adventure)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 43323,
+    "best": {
+     "name": "Sonic the Hedgehog Pocket Adventure (Neo Geo Pocket Color)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "SNK made this 1999 Neo Geo Pocket Color game under Sonic Team's supervision. It reuses Sonic 2's zone themes and bonus stages with new layouts and bosses, plays 8-bit versions of Sonic 3 and Sonic & Knuckles music, and adds a save system, time trials, link-cable races against a friend as Tails, and hidden puzzle pieces that build character portraits (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Pocket_Adventure). Critics praised its speed and faithfulness to the Mega Drive games (IGN gave it 10/10) and noted occasional slowdown and no parallax scrolling (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Pocket_Adventure). It was never re-released and is not among the Neo Geo Pocket Color games on Switch (https://retroxp.substack.com/p/re-release-this-sonic-the-hedgehog?s=w), so the cartridge is the only version.",
+    "pros": [
+     "The closest a 1990s handheld came to the Mega Drive games' speed and physics (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Pocket_Adventure).",
+     "Saving and replayable levels, unlike the Game Gear games (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Pocket_Adventure)."
+    ],
+    "cons": [
+     "Borrowed themes make it feel like a remix of Sonic 2; AllGame called it a slightly dumbed-down port (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Pocket_Adventure).",
+     "Occasional slowdown (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Pocket_Adventure)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog Pocket Adventure (Neo Geo Pocket Color)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; needs the original handheld.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Hunt for the puzzle pieces hidden in levels: completing the portraits unlocks a sound test (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Pocket_Adventure)."
+    ],
+    "fun_facts": [
+     "Released in North America in December 1999, months before Japan (May 2000) (https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_Pocket_Adventure)."
+    ],
+    "requires": "A Neo Geo Pocket Color (or Neo Geo Pocket compatible hardware); no re-release."
+   },
+   {
+    "game_id": 6283,
+    "best": {
+     "name": "Sonic Advance (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Dimps' first Sonic game and the first Sonic on a Nintendo system: a 2D platformer in the Genesis style with Sonic, Tails, Knuckles and Amy, six two-act zones and special stages for the Chaos Emeralds (https://en.wikipedia.org/wiki/Sonic_Advance). Reviewers liked its graphics, music and feel; the complaints were short length and hard special stages (https://en.wikipedia.org/wiki/Sonic_Advance). The GBA cartridge is the version to play. The N-Gage port (SonicN) has a choppy frame rate and no multiplayer, the 2015 Wii U Virtual Console release was Japan only, and the Android and J2ME phone versions were Japan-only or cut down (https://en.wikipedia.org/wiki/Sonic_Advance).",
+    "pros": [
+     "Four characters with their own moves, close to how the Genesis games played (https://en.wikipedia.org/wiki/Sonic_Advance).",
+     "Tiny Chao Garden can exchange Chao with Sonic Adventure 2: Battle on GameCube (https://en.wikipedia.org/wiki/Sonic_Advance)."
+    ],
+    "cons": [
+     "Short, and the special stages are difficult (https://en.wikipedia.org/wiki/Sonic_Advance)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "Full game with four-player link multiplayer (https://en.wikipedia.org/wiki/Sonic_Advance)."
+      ],
+      "cons": [
+       "No re-release outside Japan, so it means an original cartridge."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Advance (Wii U Virtual Console, Japan)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The GBA game on a TV, released 18 February 2015 (https://en.wikipedia.org/wiki/Sonic_Advance)."
+      ],
+      "cons": [
+       "Japan only (https://en.wikipedia.org/wiki/Sonic_Advance), and the Wii U eShop no longer sells new games."
+      ],
+      "verdict": "Only of interest to Japanese Wii U owners who already bought it.",
+      "avoid": null
+     },
+     {
+      "name": "SonicN (N-Gage)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Choppy frame rate and no multiplayer (https://en.wikipedia.org/wiki/Sonic_Advance)."
+      ],
+      "verdict": "A curiosity only.",
+      "avoid": "A weaker port of the GBA game on unsuitable hardware (https://en.wikipedia.org/wiki/Sonic_Advance)."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 7858,
+    "best": {
+     "name": "Sonic Adventure 2 (2012) with Battle DLC (Steam, Xbox 360, PS3)",
+     "platforms": [
+      "Steam",
+      "Xbox 360",
+      "PS3"
+     ]
+    },
+    "why": "Sonic Team's 2001 Dreamcast game splits its story into a Hero side (Sonic, Tails, Knuckles) and a Dark side (Shadow, Eggman, Rouge), each mixing high-speed running stages, Mech shooting stages and emerald-hunting stages, with a final story unlocked after both. The Chao Garden pet-raising mode sits on top. The speed stages (City Escape, Crazy Gadget, Final Rush) are the reason people still play it; the emerald hunts and the camera are the reason people complain about it.\n\nThree releases matter. The GameCube's Sonic Adventure 2: Battle (2001) dropped the Dreamcast's online features but added 21 multiplayer stages, Chao Karate, new Chao types, 60fps multiplayer and longer draw distance, while losing some lighting and shadow effects (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version). The 2012 HD port (Xbox 360, PS3, PC) is based on that game but sells the Battle additions separately as cheap DLC (https://pushsquare.com/reviews/psn/sonic_adventure_2) and adds 16:9 gameplay (https://tcrf.net/Sonic_Adventure_2_(PS3)). The 2012 version with the Battle DLC is the pick, because it is the only one still sold: on Steam the Battle DLC is a $2.99 add-on (https://store.steampowered.com/app/217900) and both are in Sega's Legacy Bundle (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable). Battle on GameCube is the best original-hardware version; the Dreamcast version is for collectors who want its lighting and the full original presentation.",
+    "pros": [
+     "The Sonic and Shadow stages (City Escape's truck chase, Final Rush's grind rails) are among the best 3D Sonic levels.",
+     "Hero and Dark stories cross over and meet in a final story that recasts Shadow as a lasting series character.",
+     "Chao raising is a deep side mode with its own stats, races and karate (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version)."
+    ],
+    "cons": [
+     "The Knuckles and Rouge emerald hunts and the slow Mech stages fill much of the running time.",
+     "The camera snags on corners and fails to centre at speed; it was never fixed for the HD port (https://pushsquare.com/reviews/psn/sonic_adventure_2)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Adventure 2 (2012) with Battle DLC (Steam, Xbox 360, PS3)",
+      "platforms": [
+       "Steam",
+       "Xbox 360",
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "16:9 gameplay and remade HD interface (https://tcrf.net/Sonic_Adventure_2_(PS3)).",
+       "Big the Cat cameos that Battle removed are back in most stages (https://tcrf.net/Sonic_Adventure_2_(PS3)).",
+       "The Battle DLC adds the extra characters, 21 two-player maps and Chao Karate for $2.99 on Steam (https://store.steampowered.com/app/217900).",
+       "Still sold: Sonic Adventure 2 and its Battle DLC are in the Steam and Xbox Legacy Bundle (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable)."
+      ],
+      "cons": [
+       "Some cutscenes are still 4:3 (https://tcrf.net/Sonic_Adventure_2_(PS3)).",
+       "SOAP shoe branding was removed because the licence expired (https://tcrf.net/Sonic_Adventure_2_(PS3)).",
+       "The Omochao in-game tutorial was replaced with a manual-style one (https://tcrf.net/Sonic_Adventure_2_(PS3)).",
+       "The Dreamcast online features are gone and the Battle extras cost extra (https://pushsquare.com/reviews/psn/sonic_adventure_2)."
+      ],
+      "verdict": "The default choice: Battle's content in widescreen on a platform you can still buy it for.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Adventure 2: Battle (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "21 new multiplayer stages, Chao Karate, the Black Market and new Chao breeds (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version).",
+       "Multiplayer and cutscenes run at 60fps instead of 30fps, and draw distance is much longer (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version).",
+       "Chao can be moved to and from GBA games such as Sonic Advance (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version)."
+      ],
+      "cons": [
+       "Many shadows and lighting effects were removed or changed, and new layering bugs crept in (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version).",
+       "Big's cameos and the Dreamcast's downloadable events are gone (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version)."
+      ],
+      "verdict": "The best version on original hardware, and the base the HD port was built on.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Adventure 2 (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "The original lighting and shadows that Battle cut (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version)."
+      ],
+      "cons": [
+       "Online Chao features and download events no longer work, and multiplayer runs at 30fps with fewer stages (https://tcrf.net/Sonic_Adventure_2:_Battle/Changes_from_the_Dreamcast_Version)."
+      ],
+      "verdict": "For Dreamcast collectors; everyone else gets more from Battle or the HD port.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The final story (Last) only unlocks after you finish both the Hero and Dark stories, so play both to the end (https://pushsquare.com/reviews/psn/sonic_adventure_2)."
+    ],
+    "fun_facts": [
+     "The GameCube version lets Chao travel to Sonic Advance's Tiny Chao Garden on GBA (https://en.wikipedia.org/wiki/Sonic_Advance)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 6598,
+    "best": {
+     "name": "Sonic Advance 2 (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Dimps' 2002 sequel is the fastest of the GBA trilogy, built around running at top speed and introducing Cream the Rabbit. It was only ever sold on GBA outside Japan; Japan also got it on the Wii U Virtual Console (https://archive.sonicstadium.org/?p=41286), which no longer sells new games. Play the cartridge.",
+    "pros": [
+     "Big, fast zones that reward knowing the layout."
+    ],
+    "cons": [
+     "Bottomless pits and boss chases punish players who run without memorising."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Advance 2 (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "The only version ever released outside Japan; the Wii U Virtual Console release was Japan only (https://archive.sonicstadium.org/?p=41286)."
+      ],
+      "cons": [
+       "No modern re-release in the West, so it means an original cartridge."
+      ],
+      "verdict": "Everyone; it is the version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Advance 2 (Wii U Virtual Console, Japan)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same game on a TV."
+      ],
+      "cons": [
+       "Japan only (https://archive.sonicstadium.org/?p=41286)."
+      ],
+      "verdict": "Only for those who already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 4156,
+    "best": {
+     "name": "Sonic Heroes (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "Sonic Team USA's 2003 multiplatform game has you control a team of three at once (one speed, one flight, one power character) and switch leader on the fly, across four teams (Sonic, Dark, Rose and Chaotix) that play almost the same stages (https://www.gamespot.com/reviews/sonic-heroes-review/1900-6087045/). It was Sega's first Sonic built for PS2, GameCube and Xbox together, and the versions differ more than usual.\n\nThe GameCube version is the pick: it runs at 480p and 60fps (https://tcrf.net/Sonic_Heroes/Platform_Differences) and GameSpot called it the superior release (https://www.gamespot.com/reviews/sonic-heroes-review/1900-6087045/). The PS2 version is the weakest, capped at 30fps with drops, poor texture filtering and a shorter Chaos Control (https://tcrf.net/Sonic_Heroes/Platform_Differences). Xbox has the best audio and FMVs but more slowdown (https://tcrf.net/Sonic_Heroes/Platform_Differences). The PC port has the best visuals and smoothest controls but no speed cap and loud, unbalanced sound (https://tcrf.net/Sonic_Heroes/Platform_Differences). A remake has been rumoured since 2024, but an insider called it only an idea Sega was considering (https://www.levelup.com/en/news/is-sega-working-on-a-sonic-heroes-remake-accurate-insider-clarifies-misunderstanding/) and nothing had been announced in the sources checked.",
+    "pros": [
+     "Switching between speed, flight and power to handle each obstacle is a mechanic no other Sonic uses.",
+     "Bright, wide stages such as Seaside Hill and Casino Park."
+    ],
+    "cons": [
+     "The four teams play nearly identical stages, so finishing every story is repetitive (https://www.gamespot.com/reviews/sonic-heroes-review/1900-6087045/).",
+     "Camera and clipping problems and frequent falls into pits (https://www.gamespot.com/reviews/sonic-heroes-review/1900-6087045/)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Heroes (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at 480p60 (https://tcrf.net/Sonic_Heroes/Platform_Differences).",
+       "Mostly clean textures and real-time shadows (https://tcrf.net/Sonic_Heroes/Platform_Differences)."
+      ],
+      "cons": [
+       "Rough analog control and a slow trigger camera (https://tcrf.net/Sonic_Heroes/Platform_Differences).",
+       "Voice clips are hard to hear over the effects (https://tcrf.net/Sonic_Heroes/Platform_Differences)."
+      ],
+      "verdict": "The best console version.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Heroes (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Best texture filtering and resolutions up to 960p60 (https://tcrf.net/Sonic_Heroes/Platform_Differences).",
+       "Smoothest controls (https://tcrf.net/Sonic_Heroes/Platform_Differences)."
+      ],
+      "cons": [
+       "No speed cap, so characters can clip through walls, and very loud sound effects (https://tcrf.net/Sonic_Heroes/Platform_Differences)."
+      ],
+      "verdict": "The best-looking version for those who already have it and can tune it.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Heroes (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Best audio mix with 5.1 throughout and the highest-quality FMVs (https://tcrf.net/Sonic_Heroes/Platform_Differences)."
+      ],
+      "cons": [
+       "Can run at 60fps but often has worse slowdown than the PS2 (https://tcrf.net/Sonic_Heroes/Platform_Differences)."
+      ],
+      "verdict": "A fine alternative, especially for audio.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Heroes (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Higher-quality character textures and smooth controls (https://tcrf.net/Sonic_Heroes/Platform_Differences)."
+      ],
+      "cons": [
+       "Capped at 30fps with drops, low colour depth and no mipmapping (https://tcrf.net/Sonic_Heroes/Platform_Differences).",
+       "Team Dark's Chaos Control lasts 5 seconds instead of 10 (https://tcrf.net/Sonic_Heroes/Platform_Differences)."
+      ],
+      "verdict": "The last choice.",
+      "avoid": "Half the frame rate and the weakest visuals of the four (https://www.gamespot.com/reviews/sonic-heroes-review/1900-6087045/)."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 6600,
+    "best": {
+     "name": "Sonic Battle (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Sonic Team's 2003 GBA fighting game puts sprite characters in 3D arenas for up to four players, with assignable Shot, Power and Trap specials and a one-hit KO gauge (https://wikiwand.com/en/articles/Sonic_Battle). Its story mode follows Emerl, a robot that learns moves from opponents and can be built from skill cards, over about ten hours (https://www.gamespot.com/sonic-battle/reviews/sonic-battle-review-6086442/). Arenas are flat and the fighting is fairly simple (https://www.gamespot.com/sonic-battle/reviews/sonic-battle-review-6086442/). GBA only.",
+    "pros": [
+     "Building a custom Emerl from hundreds of moves (https://www.gamespot.com/sonic-battle/reviews/sonic-battle-review-6086442/)."
+    ],
+    "cons": [
+     "Grinding for skill points in story mode (https://wikiwand.com/en/articles/Sonic_Battle)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Battle (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Four-player matches need four GBAs, four cartridges and link cables (https://www.gamespot.com/sonic-battle/reviews/sonic-battle-review-6086442/)."
+   },
+   {
+    "game_id": 6599,
+    "best": {
+     "name": "Sonic Advance 3 (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "The 2004 end of Dimps' GBA trilogy pairs two characters at once: the partner changes your special move, so any pair of the five playable characters plays differently. Like Advance 2, it was only ever a GBA cartridge outside Japan; Japan got a Wii U Virtual Console release on 25 May (https://archive.sonicstadium.org/?p=41286).",
+    "pros": [
+     "Character pairs change how each zone can be tackled, and there are many combinations."
+    ],
+    "cons": [
+     "Collecting the Chao in each act to open the special stages is a chore."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Advance 3 (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "The only version ever released outside Japan; the Wii U Virtual Console release was Japan only (https://archive.sonicstadium.org/?p=41286)."
+      ],
+      "cons": [
+       "No modern re-release in the West, so it means an original cartridge."
+      ],
+      "verdict": "Everyone; it is the version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Advance 3 (Wii U Virtual Console, Japan)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same game on a TV, at the same price as the first two (https://archive.sonicstadium.org/?p=41286)."
+      ],
+      "cons": [
+       "Japan only (https://archive.sonicstadium.org/?p=41286)."
+      ],
+      "verdict": "Only for those who already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 4105,
+    "best": {
+     "name": "Shadow the Hedgehog (Xbox)",
+     "platforms": [
+      "Xbox"
+     ]
+    },
+    "why": "Sega Studio USA's 2005 spin-off gives Shadow guns and vehicles and a branching path: each of 22 levels has hero and dark objectives that lead to different next stages and eleven endings, which you need several runs to see (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html). The controls are slippery for the precise jumps the levels demand and the camera gets stuck (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html). All three versions look about the same, but the PS2 one has frequent slowdown (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html). Pick the Xbox version: it uses the later, fixed build of the game in every region (https://www.tcrf.net/Shadow_the_Hedgehog) and keeps Japanese voices as an option (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html).",
+    "pros": [
+     "Branching routes and many endings give it more replay structure than other 3D Sonics (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html)."
+    ],
+    "cons": [
+     "Weak auto-aim that does not separate friend from foe, and imprecise platforming (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html).",
+     "You must replay many times to reach the true ending (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html)."
+    ],
+    "versions": [
+     {
+      "name": "Shadow the Hedgehog (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": true,
+      "pros": [
+       "Every Xbox copy has the later build that fixed a Chaos Control glitch and the Black Arms worm boss (https://www.tcrf.net/Shadow_the_Hedgehog).",
+       "Japanese voices can be used, though this switches subtitles to Japanese too (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html)."
+      ],
+      "cons": [],
+      "verdict": "The version to pick.",
+      "avoid": null
+     },
+     {
+      "name": "Shadow the Hedgehog (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "No reported slowdown problems (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html)."
+      ],
+      "cons": [
+       "English voices only (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html).",
+       "Early US copies have the unfixed build (https://www.tcrf.net/Shadow_the_Hedgehog)."
+      ],
+      "verdict": "Equal to Xbox for most players.",
+      "avoid": null
+     },
+     {
+      "name": "Shadow the Hedgehog (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Japanese voices are easy to switch on (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html)."
+      ],
+      "cons": [
+       "Serious, frequent slowdown (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html)."
+      ],
+      "verdict": "Last choice.",
+      "avoid": "Frequent slowdown on top of a game that already controls poorly (https://www.gamespot.com/ps2/action/shadowthehedgehog/review.html)."
+     }
+    ],
+    "skip": "Optional: its gun play and morality system were not repeated, and Sonic Adventure 2 and Generations cover Shadow better.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 19258,
+    "best": {
+     "name": "Sonic Rush (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Sonic Team and Dimps' 2005 DS game introduced Blaze the Cat and the Tension Gauge, filled by tricks and defeating enemies and spent on boosts (https://en.wikipedia.org/wiki/Sonic_Rush): the mechanic that became the boost of Unleashed and Generations (https://www.techradar.com/au/news/how-takahashi-iizuka-made-sonic-feel-like-the-fastest-creature-on-the-planet). It spreads 2D stages across both screens, ends each zone with a 3D boss, and has Hideki Naganuma's soundtrack (https://en.wikipedia.org/wiki/Sonic_Rush). It was the last mainline Sonic Yuji Naka produced before leaving Sega (https://en.wikipedia.org/wiki/Sonic_Rush). It has only ever been sold on DS.",
+    "pros": [
+     "Very fast stages with a trick system that rewards skill (https://en.wikipedia.org/wiki/Sonic_Rush).",
+     "Naganuma's music is unlike any other Sonic soundtrack (https://en.wikipedia.org/wiki/Sonic_Rush)."
+    ],
+    "cons": [
+     "So fast that some critics found it hard to see what was happening (https://en.wikipedia.org/wiki/Sonic_Rush).",
+     "Bottomless pits catch players who boost without knowing the stage."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Rush (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; it also runs on 3DS.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "The final boss theme, Wrapped in Black, samples a Malcolm X speech (https://en.wikipedia.org/wiki/Sonic_Rush)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 4158,
+    "best": {
+     "name": "Sonic Riders (GameCube, PS2, Xbox, PC)",
+     "platforms": [
+      "GameCube",
+      "PS2",
+      "Xbox",
+      "Steam"
+     ]
+    },
+    "why": "A 2006 hoverboard racer from Sonic Team where riding the turbulence behind other racers and doing tricks refills your air tank. Tricks use only the stick and the racing is shallow (https://gamesradar.com/sonic-riders-2/2). Released on GameCube, PS2, Xbox and PC; no version differences were confirmed for this guide.",
+    "pros": [
+     "Turbulence riding gives races a distinct feel (https://gamesradar.com/sonic-riders-2/2)."
+    ],
+    "cons": [
+     "Shallow tricks and racing, and turbulence can push you into walls (https://gamesradar.com/sonic-riders-2/2)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Riders (GameCube, PS2, Xbox, PC)",
+      "platforms": [
+       "GameCube",
+       "PS2",
+       "Xbox",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Any version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: Transformed and CrossWorlds are the better Sonic racers.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 6231,
+    "best": {
+     "name": "Sonic the Hedgehog (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "Sonic Team's 2006 attempt to reboot the series on Xbox 360 and PS3, with three main campaigns (Sonic, Shadow, Silver) and a realistic human world. It shipped unfinished: long loading, bugs and an erratic camera made it the series' low point. Sega withdrew it from sale in 2010 (https://delistedgames.com/?p=13293). Neither version is worth tracking down except as history, but the Xbox 360 one runs and loads better (https://tcrf.net/Sonic_%2706).",
+    "pros": [
+     "Silver's psychokinesis and some stage ideas (Crisis City, Kingdom Valley) were good starting points."
+    ],
+    "cons": [
+     "Bugs, long load screens and a broken camera."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Less slowdown and much shorter loading than on PS3 (https://tcrf.net/Sonic_%2706).",
+       "Has heat and reflection effects the PS3 version lacks, and fuller shadows (https://tcrf.net/Sonic_%2706)."
+      ],
+      "cons": [
+       "Pulled from sale in 2010, so it means a used disc (https://delistedgames.com/?p=13293)."
+      ],
+      "verdict": "The better way to see the 2006 game, for those curious about the series' history.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Point lights are less buggy than on Xbox 360 (https://tcrf.net/Sonic_%2706)."
+      ],
+      "cons": [
+       "Came out two to four months later outside Japan, with more slowdown and much longer loading (https://tcrf.net/Sonic_%2706).",
+       "Lower-resolution or missing shadows, no heat effects, and the Shadow and Silver music tracks removed (https://tcrf.net/Sonic_%2706)."
+      ],
+      "verdict": "Only if a PS3 is the only option.",
+      "avoid": "The weaker port of an already rough game: slower loading and more slowdown than the Xbox 360 version (https://tcrf.net/Sonic_%2706)."
+     }
+    ],
+    "skip": "Skip it: a broken game that Sega itself withdrew from sale (https://delistedgames.com/?p=13293).",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5167,
+    "best": {
+     "name": "Sonic and the Secret Rings (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "A 2007 Wii-only game set in the Arabian Nights: Sonic runs forward on a mostly fixed path and you steer by tilting the Wii Remote, with motion gestures for jumps, homing attacks and moving backward (https://www.trustedreviews.com/reviews/sonic-and-the-secret-rings). Ring loadouts let you set Sonic up for speed or combat (https://www.trustedreviews.com/reviews/sonic-and-the-secret-rings). The fixed camera often pushes you into hazards with no time to react, the motion inputs are unreliable, and the party mode is weak (https://www.trustedreviews.com/reviews/sonic-and-the-secret-rings). One version only.",
+    "pros": [
+     "Back-to-basics focus on running fast, and impressive visuals for the Wii (https://www.trustedreviews.com/reviews/sonic-and-the-secret-rings).",
+     "Skill rings let you customise Sonic's abilities (https://www.trustedreviews.com/reviews/sonic-and-the-secret-rings)."
+    ],
+    "cons": [
+     "Moving backward and aiming homing attacks by motion is unreliable (https://www.trustedreviews.com/reviews/sonic-and-the-secret-rings).",
+     "Repeated challenge missions are needed to progress (https://www.trustedreviews.com/reviews/sonic-and-the-secret-rings)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic and the Secret Rings (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; it also runs on Wii U.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a motion-control experiment that the series dropped.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Wii Remote held sideways (tilt controls)."
+   },
+   {
+    "game_id": 19261,
+    "best": {
+     "name": "Sonic Rush Adventure (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Dimps and Sonic Team's 2007 DS sequel to Sonic Rush keeps the boost and trick stages, seven zones of two acts and a boss, and adds sailing between islands in four boats, each with its own touch-screen minigame, plus Marine the Raccoon and 100 missions (https://en.wikipedia.org/wiki/Sonic_Rush_Adventure). Critics liked the stages and music but called the story slow and the materials grind for boats artificial (https://en.wikipedia.org/wiki/Sonic_Rush_Adventure). Only on DS.",
+    "pros": [
+     "The core stages are as fast as Sonic Rush's (https://en.wikipedia.org/wiki/Sonic_Rush_Adventure)."
+    ],
+    "cons": [
+     "Building boats means collecting materials by replaying stages (https://en.wikipedia.org/wiki/Sonic_Rush_Adventure)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Rush Adventure (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; it also runs on 3DS.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It was the first Sonic game Nintendo published, in South Korea (https://en.wikipedia.org/wiki/Sonic_Rush_Adventure)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 217,
+    "best": {
+     "name": "Sonic Chronicles: The Dark Brotherhood (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "BioWare's first handheld game and the series' only RPG (2008, DS): turn-based battles with stylus-rhythm POW moves and team attacks, and a story that ends on a cliffhanger nobody resolved after EA bought BioWare and sales disappointed (https://en.wikipedia.org/wiki/Sonic_Chronicles:_The_Dark_Brotherhood). Critics liked the visuals but split on the combat (https://en.wikipedia.org/wiki/Sonic_Chronicles:_The_Dark_Brotherhood). DS only.",
+    "pros": [
+     "Team attacks that need specific characters (https://en.wikipedia.org/wiki/Sonic_Chronicles:_The_Dark_Brotherhood)."
+    ],
+    "cons": [
+     "Low difficulty and a cliffhanger ending without a sequel (https://en.wikipedia.org/wiki/Sonic_Chronicles:_The_Dark_Brotherhood)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Chronicles: The Dark Brotherhood (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; also runs on 3DS.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5169,
+    "best": {
+     "name": "Sonic Unleashed (Xbox 360 on Xbox Series)",
+     "platforms": [
+      "Xbox Series",
+      "Xbox One",
+      "Xbox 360"
+     ]
+    },
+    "why": "Unleashed (2008) exists as two different games. The Xbox 360 and PS3 version, made by Sonic Team on the new Hedgehog Engine, brought the Sonic Rush boost into 3D for fast day stages (https://www.techradar.com/au/news/how-takahashi-iizuka-made-sonic-feel-like-the-fastest-creature-on-the-planet), alternating with slow brawling night stages as the Werehog and explorable town hubs (https://www.wikiwand.com/en/articles/Sonic_Unleashed). The Wii and PS2 version, co-developed with Dimps, has menu hubs, fewer day stages, more night stages and motion-controlled Werehog arms on Wii (https://www.wikiwand.com/en/articles/Sonic_Unleashed).\n\nPlay the Xbox 360 version on an Xbox Series console: FPS Boost lifts it from the original's 30fps cap to a steady 60fps (https://archive.sonicstadium.org/2022/05/how-the-xbox-series-s-x-redeems-sonic-unleashed-sort-of), and the Xbox store still sells it for Xbox One and Series (https://xbox.com/en-gb/games/store/SONIC-UNLEASHED/C098FGNMTS8F). The PS3 version has an uncapped frame rate that swings between 48 and 24fps or lower (https://archive.sonicstadium.org/2022/05/how-the-xbox-series-s-x-redeems-sonic-unleashed-sort-of). The Wii version scored a little higher on Metacritic thanks to better Werehog stages, and GameSpot preferred it (https://www.wikiwand.com/en/articles/Sonic_Unleashed), but it lacks the HD day stages that make the game worth playing today.",
+    "pros": [
+     "The HD day stages set the template for Colors, Generations and Forces."
+    ],
+    "cons": [
+     "The Werehog night stages are long and make up much of the game.",
+     "Sun and Moon Medal requirements force you to hunt collectibles before new stages open (https://www.wikiwand.com/en/articles/Sonic_Unleashed)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Unleashed (Xbox 360 on Xbox Series)",
+      "platforms": [
+       "Xbox Series",
+       "Xbox One",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "FPS Boost on Xbox Series raises it to a steady 60fps (https://archive.sonicstadium.org/2022/05/how-the-xbox-series-s-x-redeems-sonic-unleashed-sort-of).",
+       "Still sold on the Xbox store for Xbox One and Series (https://xbox.com/en-gb/games/store/SONIC-UNLEASHED/C098FGNMTS8F)."
+      ],
+      "cons": [
+       "On an Xbox 360 or Xbox One it is capped at 24 to 30fps (https://archive.sonicstadium.org/2022/05/how-the-xbox-series-s-x-redeems-sonic-unleashed-sort-of)."
+      ],
+      "verdict": "The way to play it today, on Xbox Series hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Unleashed (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Uncapped frame rate that can reach the high 40s (https://archive.sonicstadium.org/2022/05/how-the-xbox-series-s-x-redeems-sonic-unleashed-sort-of)."
+      ],
+      "cons": [
+       "Often drops to 24fps or lower (https://archive.sonicstadium.org/2022/05/how-the-xbox-series-s-x-redeems-sonic-unleashed-sort-of)."
+      ],
+      "verdict": "Fine on a PS3, but the boosted Xbox version is smoother.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Unleashed (Wii, PS2)",
+      "platforms": [
+       "Wii",
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Better-received Werehog stages and camera (https://www.wikiwand.com/en/articles/Sonic_Unleashed).",
+       "25 night stages with Wii Remote and Nunchuk arm controls on Wii (https://www.wikiwand.com/en/articles/Sonic_Unleashed)."
+      ],
+      "cons": [
+       "Menu-based hubs instead of explorable towns, and fewer day stages (https://www.wikiwand.com/en/articles/Sonic_Unleashed)."
+      ],
+      "verdict": "A different, smaller game; worth it only for players who prefer the Werehog.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5166,
+    "best": {
+     "name": "Sonic and the Black Knight (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The 2009 Wii sequel to Secret Rings, set in Arthurian legend: Sonic carries a sword swung by flicking the Wii Remote while running with the Nunchuk stick (https://www.videogamer.com/reviews/sonic-and-the-black-knight-review/). The fast, mostly hands-off sections are fun, but sword fights constantly stop the run, the motion sensing is unresponsive and waving through most fights is enough (https://www.videogamer.com/reviews/sonic-and-the-black-knight-review/). Lots of unlockables and good presentation (https://www.videogamer.com/reviews/sonic-and-the-black-knight-review/). One version only.",
+    "pros": [
+     "Many missions and unlockables, and strong visuals for the Wii (https://www.videogamer.com/reviews/sonic-and-the-black-knight-review/)."
+    ],
+    "cons": [
+     "Stop-start design: enemy knights break up the running (https://www.videogamer.com/reviews/sonic-and-the-black-knight-review/).",
+     "Unresponsive motion controls in combat (https://www.videogamer.com/reviews/sonic-and-the-black-knight-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic and the Black Knight (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; it also runs on Wii U.",
+      "avoid": null
+     }
+    ],
+    "skip": "Skip unless you want every Sonic: the sword fighting undermines the speed.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Wii Remote and Nunchuk."
+   },
+   {
+    "game_id": 2267,
+    "best": {
+     "name": "Sonic Colors: Ultimate (PS5, Xbox Series, PC, PS4, Xbox One)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Sonic Team's 2010 Wii game is a tight boost platformer set on Eggman's space amusement park, with alien Wisps that give Sonic temporary powers. There are three ways to play it. The Wii original runs at 30fps with quick loading (https://www.nintendolife.com/news/2021/09/video_heres_digital_foundrys_technical_analysis_of_sonic_colors_ultimate_on_nintendo_switch). The 2021 remaster Sonic Colors: Ultimate adds the Jade Wisp, a Rival Rush mode against Metal Sonic and cosmetics, and runs at a mostly steady 60fps at up to 4K on PS5 and Xbox Series (https://www.pushsquare.com/reviews/ps4/sonic_colors_ultimate). On Switch, Ultimate is capped at 30fps at 900p docked and 600p handheld, loads slower than the Wii, and launched with crashes, soft locks and visual glitches (https://www.nintendolife.com/news/2021/09/video_heres_digital_foundrys_technical_analysis_of_sonic_colors_ultimate_on_nintendo_switch, https://www.videogameschronicle.com/news/sonic-colors-ultimate-on-switch-takes-flak-for-release-bugs-and-crashes).\n\nColors: Ultimate on PS5, Xbox Series or PC is the pick. The DS game of the same name is a different, Dimps-made 2D game in the Sonic Rush style, and Destructoid rated it above the Wii game (https://www.destructoid.com/reviews/review-sonic-colors-ds/).",
+    "pros": [
+     "Short, fast stages with varied Wisp powers and plenty of 2D sections.",
+     "Its levels are among the most consistent of the boost games."
+    ],
+    "cons": [
+     "Controls can be finicky: boost and drift share a button, and the homing attack can fire instead of a double jump (https://www.pushsquare.com/reviews/ps4/sonic_colors_ultimate).",
+     "Recycled bosses (https://www.pushsquare.com/reviews/ps4/sonic_colors_ultimate)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Colors: Ultimate (PS5, Xbox Series, PC, PS4, Xbox One)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Mostly steady 60fps at up to 4K depending on hardware (https://www.pushsquare.com/reviews/ps4/sonic_colors_ultimate).",
+       "Adds the Jade Wisp, Rival Rush races against Metal Sonic and customisation (https://www.pushsquare.com/reviews/ps4/sonic_colors_ultimate)."
+      ],
+      "cons": [
+       "Occasional performance hitches and no HDR (https://www.pushsquare.com/reviews/ps4/sonic_colors_ultimate)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Colors (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Steady 30fps and far faster loading than the Switch remaster (https://www.nintendolife.com/news/2021/09/video_heres_digital_foundrys_technical_analysis_of_sonic_colors_ultimate_on_nintendo_switch, https://www.nintendoworldreport.com/review/58290/sonic-colors-ultimate-switch-review)."
+      ],
+      "cons": [
+       "480p and none of Ultimate's additions (https://www.nintendoworldreport.com/review/58290/sonic-colors-ultimate-switch-review)."
+      ],
+      "verdict": "Still a good way to play on Wii or Wii U.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Colors: Ultimate (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Ultimate's additions in portable form (https://www.pushsquare.com/reviews/ps4/sonic_colors_ultimate)."
+      ],
+      "cons": [
+       "30fps, 900p docked and 600p handheld, with lower-quality assets (https://www.nintendolife.com/news/2021/09/video_heres_digital_foundrys_technical_analysis_of_sonic_colors_ultimate_on_nintendo_switch).",
+       "Load times nearly triple the Wii's, and frame drops below 30fps during Wisp powers (https://www.nintendoworldreport.com/review/58290/sonic-colors-ultimate-switch-review)."
+      ],
+      "verdict": "Only if Switch is your only option.",
+      "avoid": "At launch it crashed and soft-locked, and Digital Foundry called it the most problematic version (https://www.videogameschronicle.com/news/sonic-colors-ultimate-on-switch-takes-flak-for-release-bugs-and-crashes, https://www.nintendolife.com/news/2021/09/video_heres_digital_foundrys_technical_analysis_of_sonic_colors_ultimate_on_nintendo_switch)."
+     },
+     {
+      "name": "Sonic Colors (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "A separate 2D game by Dimps where the Wisps are built into the level design, with touch-screen special stages (https://www.destructoid.com/reviews/review-sonic-colors-ds/)."
+      ],
+      "cons": [
+       "Some later stages need tightening and the sub-missions are dull (https://www.destructoid.com/reviews/review-sonic-colors-ds/)."
+      ],
+      "verdict": "Worth playing as its own game; see it as a companion, not a substitute.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 9473,
+    "best": {
+     "name": "Sonic the Hedgehog 4: Episode I (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Sega and Dimps' 2010 downloadable 2D sequel to Sonic 3 & Knuckles, with zones modelled on the Genesis games. It is still sold: on Steam as a standalone $9.99 game and in the Legacy Bundle (https://store.steampowered.com/app/202530, https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable). The PC version is the easy pick today. It was also released on Xbox 360, PS3, Wii and mobile in 2010; how those versions differ and whether they are still sold was not checked.",
+    "pros": [
+     "Short and cheap, with Genesis-style zone themes."
+    ],
+    "cons": [
+     "Sonic's physics feel floaty next to the Genesis games, which Sonic Mania later got right."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog 4: Episode I (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Still sold on its own and in the Legacy Bundle (https://store.steampowered.com/app/202530)."
+      ],
+      "cons": [
+       "Episode II is sold separately on PC, so the full story costs more than in the Legacy Bundle (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable)."
+      ],
+      "verdict": "The easiest version to buy today.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: Sonic Mania is the better modern 2D Sonic.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 506,
+    "best": {
+     "name": "Sonic X Shadow Generations (Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2011 20th-anniversary game pairs Classic Sonic's 2D stages with Modern Sonic's boost stages through remakes of zones from across the series, and many rank it as the best boost game. It has three versions.\n\nThe original Xbox 360, PS3 and PC release ran at 30fps on consoles (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations). The standalone PC version was delisted on 9 September 2024, though it remains in Sega's Legacy Bundle on Steam and Xbox (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable), and the Xbox 360 version runs at 4K60 with Auto HDR on Xbox Series via FPS Boost (https://purexbox.com/news/2021/11/sonics-xbox-360-games-have-been-transformed-thanks-to-fps-boost). The 3DS game is a different, shorter Dimps game with text-box cutscenes and no hub (https://www.nintendolife.com/reviews/2011/11/sonic_generations_3ds). The 2024 Sonic X Shadow Generations remaster bundles the game with the new Shadow Generations campaign. Its Switch 2 Edition runs Sonic Generations at 60fps (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations), while the Switch 1 version runs it at an uneven 31.5fps with stutter (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations).\n\nSonic X Shadow Generations on Switch 2, PS5, Xbox Series or PC is the pick: it is what is sold today, and it adds the Shadow campaign.",
+    "pros": [
+     "Remade stages from every era give the classic and modern styles a direct comparison.",
+     "Modern Sonic's stages are the boost formula at its most polished."
+    ],
+    "cons": [
+     "Short: the main campaign is a few hours.",
+     "Some challenge acts are weaker than the main stages."
+    ],
+    "versions": [
+     {
+      "name": "Sonic X Shadow Generations (Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the Shadow Generations campaign alongside Sonic Generations.",
+       "On Switch 2, Sonic Generations defaults to 60fps with a much sharper image than on Switch 1 (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+      ],
+      "cons": [
+       "The Switch 2 Edition has no upgrade path from Switch 1 and adds no content (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+      ],
+      "verdict": "The version to buy today.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Generations (Xbox 360 on Xbox Series)",
+      "platforms": [
+       "Xbox Series",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "FPS Boost gives 4K60 with Auto HDR (https://purexbox.com/news/2021/11/sonics-xbox-360-games-have-been-transformed-thanks-to-fps-boost)."
+      ],
+      "cons": [
+       "No Shadow campaign."
+      ],
+      "verdict": "A strong option for those who already own the 360 game.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Generations (PC, PS3, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The PC version keeps its big modding scene, unaffected by the delisting (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable)."
+      ],
+      "cons": [
+       "880x720 at 30fps on PS3 and Xbox 360 (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations).",
+       "No longer sold on its own on PC (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable)."
+      ],
+      "verdict": "For existing owners and modders.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Generations (Switch, as Sonic X Shadow Generations)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "1080p docked (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations)."
+      ],
+      "cons": [
+       "Sonic Generations runs at an odd 31.5fps with constant stutter, and loading is much longer (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations)."
+      ],
+      "verdict": "Only if you have no other system.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Generations (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "A separate Dimps game with online multiplayer, time attack and 100 missions (https://www.nintendolife.com/reviews/2011/11/sonic_generations_3ds)."
+      ],
+      "cons": [
+       "Short, text-box cutscenes, no hub, and Classic Sonic has a homing attack (https://www.nintendolife.com/reviews/2011/11/sonic_generations_3ds)."
+      ],
+      "verdict": "A curiosity; not a replacement for the console game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2174,
+    "best": {
+     "name": "Sonic & All-Stars Racing Transformed Collection (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Sumo Digital's 2012 kart racer where vehicles turn into boats and planes mid-race, across Sega-themed tracks. Ports and DLC aside, the Steam Collection with the Metal Sonic and Ryo Hazuki DLC included is still sold (https://store.steampowered.com/app/212480/Sonic__AllStars_Racing_Transformed_Collection), and the Xbox 360 version gets FPS Boost on Xbox Series (https://purexbox.com/news/2021/11/sonics-xbox-360-games-have-been-transformed-thanks-to-fps-boost). Pick the Steam Collection.",
+    "pros": [
+     "Transforming between car, boat and plane mid-track keeps races varied (https://store.steampowered.com/app/212480/Sonic__AllStars_Racing_Transformed_Collection)."
+    ],
+    "cons": [
+     "The Yogscast DLC is still sold separately (https://store.steampowered.com/app/212480/Sonic__AllStars_Racing_Transformed_Collection)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic & All-Stars Racing Transformed Collection (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes Metal Sonic, Outrun and Ryo Hazuki DLC, and is still sold (https://store.steampowered.com/app/212480/Sonic__AllStars_Racing_Transformed_Collection)."
+      ],
+      "cons": [],
+      "verdict": "The version to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic & All-Stars Racing Transformed (Xbox 360 on Xbox Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "FPS Boost and Auto HDR make it smoother (https://purexbox.com/news/2021/11/sonics-xbox-360-games-have-been-transformed-thanks-to-fps-boost)."
+      ],
+      "cons": [],
+      "verdict": "Good for Xbox owners.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic & All-Stars Racing Transformed (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the content of the home console versions (https://nintendolife.com/reviews/3ds/sonic_and_all_stars_racing_transformed)."
+      ],
+      "cons": [
+       "Low resolution and a juddering frame rate that Nintendo Life called often borderline unacceptable (https://nintendolife.com/reviews/3ds/sonic_and_all_stars_racing_transformed)."
+      ],
+      "verdict": "Only if a 3DS is the only option.",
+      "avoid": "Nintendo Life recommends the home console version instead; the 3DS port struggles to hold its frame rate (https://nintendolife.com/reviews/3ds/sonic_and_all_stars_racing_transformed)."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 9474,
+    "best": {
+     "name": "Sonic the Hedgehog 4: Episode II (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2012 second and last episode of Sonic 4 adds Tails as a partner for combo moves and continues the story with Metal Sonic. It is still sold: the Xbox store lists it for Xbox One and Series at $14.99 (https://www.xbox.com/en-US/games/store/sonic-4-episode-ii/BZCKRXK87G28), and it is in the Legacy Bundle on Steam (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable). PC is the easy pick.",
+    "pros": [
+     "Tails combo moves give it more variety than Episode I."
+    ],
+    "cons": [
+     "Same floaty physics as Episode I, and the planned Episode III never came."
+    ],
+    "versions": [
+     {
+      "name": "Sonic the Hedgehog 4: Episode II (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "In the Legacy Bundle with Episode I (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable)."
+      ],
+      "cons": [],
+      "verdict": "The easiest version to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog 4: Episode II (Xbox 360 on Xbox One/Series, PS3)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Still sold on the Xbox store (https://www.xbox.com/en-US/games/store/sonic-4-episode-ii/BZCKRXK87G28)."
+      ],
+      "cons": [],
+      "verdict": "Same game; fine on Xbox.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: Sonic Mania does the classic style much better.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2607,
+    "best": {
+     "name": "Sonic Lost World (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Sonic Team's 2013 game replaces the boost with a run button and parkour moves, set on tube-shaped worlds inspired by Super Mario Galaxy, against the Deadly Six. Its Wii U version was Sonic Team's, and the 3DS version, co-developed with Dimps, has the same story with different levels (https://kotaku.com/sonic-lost-world-the-kotaku-review-x2-1448002806). The Wii U levels can be choppy and punishing, and Kotaku preferred the 3DS game (https://kotaku.com/sonic-lost-world-the-kotaku-review-x2-1448002806); Nintendo Life found the 3DS one average, with cruel sudden deaths and compressed cutscenes (https://www.nintendolife.com/reviews/3ds/sonic_lost_world). A full-HD PC version followed in November 2015 (https://www.nintendolife.com/news/2015/10/sonic_lost_worlds_wii_u_exclusivity_ends_with_budget_pc_release).\n\nPick the PC version: the same console game at a higher resolution, on a platform still in use. The 3DS version is a worthwhile alternative and not a lesser port.",
+    "pros": [
+     "Tube worlds and the parkour run button make it play unlike other 3D Sonics."
+    ],
+    "cons": [
+     "Wall-running grabs the wrong surface too often (https://kotaku.com/sonic-lost-world-the-kotaku-review-x2-1448002806).",
+     "Difficulty spikes feel hostile rather than fair (https://kotaku.com/sonic-lost-world-the-kotaku-review-x2-1448002806)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Lost World (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Full HD (https://www.nintendolife.com/news/2015/10/sonic_lost_worlds_wii_u_exclusivity_ends_with_budget_pc_release)."
+      ],
+      "cons": [
+       "Does not include the Wii U's two Nintendo-themed DLC stages (https://www.nintendolife.com/news/2015/10/sonic_lost_worlds_wii_u_exclusivity_ends_with_budget_pc_release)."
+      ],
+      "verdict": "The best way to play the console game today.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Lost World (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Has the two Nintendo-themed DLC stages (https://www.nintendolife.com/news/2015/10/sonic_lost_worlds_wii_u_exclusivity_ends_with_budget_pc_release)."
+      ],
+      "cons": [
+       "GamePad minigames that cut off part of the screen (https://kotaku.com/sonic-lost-world-the-kotaku-review-x2-1448002806)."
+      ],
+      "verdict": "Fine for Wii U owners.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Lost World (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Levels that flow better and teach moves by repetition (https://kotaku.com/sonic-lost-world-the-kotaku-review-x2-1448002806).",
+       "Local, Download Play and online multiplayer (https://www.nintendolife.com/reviews/3ds/sonic_lost_world)."
+      ],
+      "cons": [
+       "Heavily compressed cutscenes and very difficult special stages (https://www.nintendolife.com/reviews/3ds/sonic_lost_world)."
+      ],
+      "verdict": "A different take; some critics rate it above the Wii U game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 21062,
+    "best": {
+     "name": "Sonic Mania Plus (Switch, PS4, Xbox One, PC)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Sonic Mania (2017) was made by developers from outside Sega: Christian Whitehead, Headcannon and PagodaWest Games, under Sonic Team's supervision (https://gamedeveloper.com/design/how-i-sonic-mania-i-s-devs-made-the-old-new-and-good-again). It remixes classic zones and adds new ones, with Genesis-accurate physics, and is widely seen as the best Sonic since the 1990s.\n\nSonic Mania Plus (2018) adds Encore Mode (a remixed playthrough with new palettes and layouts and a party of up to five characters instead of lives), Mighty and Ray, four-player Competition and pinball bonus stages; owners of Mania buy it as the $4.99 Encore DLC (https://www.touchtapplay.com/differences-between-sonic-mania-plus-and-sonic-mania/). The Netflix mobile version, out since May 2024, includes the Plus content (https://www.netflix.com/tudum/articles/sonic-mania-plus-mobile-game-news). Play Mania Plus on any console or PC.",
+    "pros": [
+     "Classic Sonic physics done right, with remixed zones that surprise even players who know the originals.",
+     "Encore Mode makes a second playthrough worth doing (https://www.touchtapplay.com/differences-between-sonic-mania-plus-and-sonic-mania/)."
+    ],
+    "cons": [
+     "The physics and level design follow the Genesis games closely, so it offers little to players who never liked classic Sonic."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Mania Plus (Switch, PS4, Xbox One, PC)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Encore Mode, Mighty and Ray, four-player Competition and pinball bonus stages (https://www.touchtapplay.com/differences-between-sonic-mania-plus-and-sonic-mania/).",
+       "Mania owners can add it as the Encore DLC (https://www.touchtapplay.com/differences-between-sonic-mania-plus-and-sonic-mania/)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Mania Plus (Netflix, Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Included with a Netflix subscription, with Encore, Mighty and Ray (https://www.netflix.com/tudum/articles/sonic-mania-plus-mobile-game-news)."
+      ],
+      "cons": [
+       "Touch controls for a precision platformer; a controller is advisable."
+      ],
+      "verdict": "Good if you already have Netflix and a controller for your phone.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Mania (without Encore DLC)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "No Encore Mode, Mighty, Ray or four-player mode (https://www.touchtapplay.com/differences-between-sonic-mania-plus-and-sonic-mania/)."
+      ],
+      "verdict": "Add the Encore DLC.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "A Mania 2 reached concept and prototyping stage but never full production, because Sega wanted to move away from pixel art (https://gameinformer.com/2023/07/26/why-didnt-sonic-mania-2-happen, https://gameinformer.com/interview/2026/09/24/iizuka-working-with-sonic-mania-devs-again-not-off-the-books-yet-theres)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 21063,
+    "best": {
+     "name": "Sonic Forces (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Sonic Team's 2017 boost game splits stages between Modern Sonic, Classic Sonic and a custom avatar with a weapon and grappling hook. The campaign is about five hours of short stages, and the Classic Sonic stages feel undercooked (https://www.nintendolife.com/reviews/nintendo-switch/sonic_forces). On PS4, Xbox One and PC it runs at 1080p60; on Switch it is 720p30 (https://www.nintendolife.com/reviews/nintendo-switch/sonic_forces).",
+    "pros": [
+     "Generous avatar customisation (https://www.nintendolife.com/reviews/nintendo-switch/sonic_forces)."
+    ],
+    "cons": [
+     "Short campaign of short stages (https://www.nintendolife.com/reviews/nintendo-switch/sonic_forces).",
+     "Classic Sonic's stages lack the feel of Mania (https://www.nintendolife.com/reviews/nintendo-switch/sonic_forces)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Forces (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "1080p60 on PS4 (https://www.nintendolife.com/reviews/nintendo-switch/sonic_forces)."
+      ],
+      "cons": [],
+      "verdict": "The version to play if you play it.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Forces (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "720p30 with blurry models (https://www.nintendolife.com/reviews/nintendo-switch/sonic_forces)."
+      ],
+      "verdict": "Playable, but half the frame rate.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: the weakest of the boost games; Generations does the same idea better.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 103018,
+    "best": {
+     "name": "Team Sonic Racing (PS4, Xbox One, Switch, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Switch",
+      "Steam"
+     ]
+    },
+    "why": "Sumo Digital's 2019 Sonic-only kart racer built around teams of three: you slingshot off teammates' boost trails, pass items and build a team ultimate, and a race can be lost even after finishing first (https://www.gamesradar.com/uk/team-sonic-racing-review). The driving is stiff and the tracks forgettable (https://www.gamesradar.com/uk/team-sonic-racing-review). Released on PS4, Xbox One, Switch and PC.",
+    "pros": [
+     "Team mechanics make races cooperative (https://www.gamesradar.com/uk/team-sonic-racing-review)."
+    ],
+    "cons": [
+     "Stiff handling and weak drifting (https://www.gamesradar.com/uk/team-sonic-racing-review)."
+    ],
+    "versions": [
+     {
+      "name": "Team Sonic Racing (PS4, Xbox One, Switch, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Any version; no differences confirmed.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: CrossWorlds and Transformed are better racers.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 150010,
+    "best": {
+     "name": "Sonic Frontiers (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sonic Team's 2022 game moves Sonic into open zones: islands full of rails, puzzles and Guardian enemies, with short Cyber Space stages in the older boost style and Titan boss fights. Iizuka called it the basis for the next ten years of Sonic (https://www.nintendolife.com/news/2022/06/takashi-iizuka-sonic-frontiers-is-sonics-next-step-for-the-next-10-years). Updates added Sonic's Birthday Bash, Sights, Sounds and Speed and The Final Horizon story campaign (https://www.gematsu.com/2026/06/sonic-frontiers-definitive-edition-now-available-for-switch-2).\n\nPick it on PS5, Xbox Series or PC with 60fps chosen in the menu (https://www.gameinformer.com/2022/11/07/sonic-frontiers-10-top-tips-to-help-you-build-momentum-in-sonics-newest-adventure). The June 2026 Switch 2 Definitive Edition includes all updates plus earlier bonus items, has a 60fps performance mode with dips in boss fights and a 30fps graphics mode at 1080p docked, but no upgrade path from Switch 1 (https://nintendoeverything.com/sonic-frontiers-definitive-edition-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution/, https://www.gematsu.com/2026/06/sonic-frontiers-definitive-edition-now-available-for-switch-2). The Switch 1 version ran at roughly 576p to 720p docked (https://nintendoeverything.com/sonic-frontiers-definitive-edition-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution/).",
+    "pros": [
+     "Running freely across the open zones feels new for the series.",
+     "The Final Horizon adds a harder final campaign (https://www.gematsu.com/2026/06/sonic-frontiers-definitive-edition-now-available-for-switch-2)."
+    ],
+    "cons": [
+     "Pop-in in the open zones, even on stronger hardware (https://nintendoeverything.com/sonic-frontiers-definitive-edition-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution/).",
+     "Cyber Space stages are short and often reuse older zone themes."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Frontiers (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A 60fps mode on PS5 and Xbox Series (https://www.gameinformer.com/2022/11/07/sonic-frontiers-10-top-tips-to-help-you-build-momentum-in-sonics-newest-adventure).",
+       "Has all the same updates, including The Final Horizon (https://www.gematsu.com/2026/06/sonic-frontiers-definitive-edition-now-available-for-switch-2)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Frontiers: Definitive Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "All updates and bonus items in one package, with Switch save transfer (https://www.gematsu.com/2026/06/sonic-frontiers-definitive-edition-now-available-for-switch-2).",
+       "Performance mode targets 60fps; graphics mode is native 1080p docked (https://nintendoeverything.com/sonic-frontiers-definitive-edition-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution/)."
+      ],
+      "cons": [
+       "Dips in boss fights, 480p to 720p in portable performance mode, and no paid upgrade from Switch 1 (https://nintendoeverything.com/sonic-frontiers-definitive-edition-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution/, https://www.gematsu.com/2026/06/sonic-frontiers-definitive-edition-now-available-for-switch-2)."
+      ],
+      "verdict": "The best portable version.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Frontiers (PS4, Xbox One, Switch)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Switch runs at about 576p to 720p docked, with weaker shadows and detail (https://nintendoeverything.com/sonic-frontiers-definitive-edition-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution/)."
+      ],
+      "verdict": "Last-generation versions; pick a newer one if you can.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Complete the red-marked map challenges on each island early: filling the map unlocks fast travel to Cyber Space portals (https://www.gameinformer.com/2022/11/07/sonic-frontiers-10-top-tips-to-help-you-build-momentum-in-sonics-newest-adventure).",
+     "Learn the parry (both shoulder buttons together) early, and fill your rings with Cyloop before Titan fights to extend Super Sonic's time (https://www.gameinformer.com/2022/11/07/sonic-frontiers-10-top-tips-to-help-you-build-momentum-in-sonics-newest-adventure).",
+     "Save manually before Titan battles, since the autosave can lock you into one (https://www.gameinformer.com/2022/11/07/sonic-frontiers-10-top-tips-to-help-you-build-momentum-in-sonics-newest-adventure)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 243385,
+    "best": {
+     "name": "The Murder of Sonic the Hedgehog (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A free April Fools visual novel released on Steam on 31 March 2023: Amy hosts a murder-mystery birthday party and you work out who killed Sonic (https://www.windowscentral.com/gaming/new-sonic-the-hedgehog-visual-novel-lets-you-solve-sonics-murder-and-its-free). It passed a million downloads and became the highest-rated Sonic game on Steam (https://pcgamer.com/segas-april-fools-joke-has-become-its-best-rated-sonic-game-on-pc). Steam only.",
+    "pros": [
+     "Free, short, and funny (https://pcgamer.com/segas-april-fools-joke-has-become-its-best-rated-sonic-game-on-pc)."
+    ],
+    "cons": [
+     "A joke game, not a platformer."
+    ],
+    "versions": [
+     {
+      "name": "The Murder of Sonic the Hedgehog (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release, and free (https://www.windowscentral.com/gaming/new-sonic-the-hedgehog-visual-novel-lets-you-solve-sonics-murder-and-its-free).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 252478,
+    "best": {
+     "name": "Sonic Superstars (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Arzest and Sonic Team's 2023 2D game in 3D graphics, designed for up to four players, with new character Trip and Emerald Powers usable once per checkpoint (https://nintendolife.com/reviews/nintendo-switch/sonic-superstars). Local co-op is weak because the camera follows only one player and there is no split screen, and the Battle mode feels tacked on (https://nintendolife.com/reviews/nintendo-switch/sonic-superstars). The PS5, Xbox Series and PC versions share the same visuals; Switch keeps 60fps by cutting resolution to 720p and dropping lighting, fog and Sonic's shadow, with dips below 50fps in boss fights (https://www.nintendolife.com/news/2023/11/video-digital-foundrys-technical-analysis-of-sonic-superstars).",
+    "pros": [
+     "Emerald Powers open optional routes and help with difficult bosses (https://nintendolife.com/reviews/nintendo-switch/sonic-superstars)."
+    ],
+    "cons": [
+     "Co-op loses players off-screen (https://nintendolife.com/reviews/nintendo-switch/sonic-superstars).",
+     "Long boss fights, especially at the end."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Superstars (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Full lighting and effects (https://www.nintendolife.com/news/2023/11/video-digital-foundrys-technical-analysis-of-sonic-superstars)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Superstars (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Targets 60fps and reportedly feels most responsive (https://www.nintendolife.com/news/2023/11/video-digital-foundrys-technical-analysis-of-sonic-superstars)."
+      ],
+      "cons": [
+       "720p, reduced lighting, no fog or bloom, no shadow for Sonic, and boss fights below 50fps (https://www.nintendolife.com/news/2023/11/video-digital-foundrys-technical-analysis-of-sonic-superstars)."
+      ],
+      "verdict": "A solid portable option.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 274840,
+    "best": {
+     "name": "Sonic Dream Team (Apple Arcade)",
+     "platforms": [
+      "Mobile",
+      "Other"
+     ]
+    },
+    "why": "Hardlight's 2023 3D platformer for Apple Arcade, set in Dr. Eggman's dream world: six characters with different abilities, linear stages with time trials and Dream Orbs to find, about six hours long (https://www.destructoid.com/reviews/review-sonic-dream-team/). Only on Apple Arcade (iPhone, iPad, Mac and Apple TV) (https://www.destructoid.com/reviews/review-sonic-dream-team/).",
+    "pros": [
+     "Each character opens different paths in the same stages (https://www.destructoid.com/reviews/review-sonic-dream-team/)."
+    ],
+    "cons": [
+     "Moderately hard with frequent deaths; occasional crashes on Mac (https://www.destructoid.com/reviews/review-sonic-dream-team/)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Dream Team (Apple Arcade)",
+      "platforms": [
+       "Mobile",
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; needs an Apple Arcade subscription (https://www.destructoid.com/reviews/review-sonic-dream-team/).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Apple Arcade subscription; a controller is recommended."
+   },
+   {
+    "game_id": 284716,
+    "best": {
+     "name": "Sonic X Shadow Generations (Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2024 package of a remastered Sonic Generations and Shadow Generations, a new, shorter boost-style campaign for Shadow with an open hub, Doom powers and stages from Shadow's history. The two campaigns take about five to six hours each (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations). Shadow Generations is the reason to buy it, and it is the best-reviewed part.\n\nThe Switch 2 Edition (June 2025) runs Sonic Generations at 60fps and gives Shadow Generations a 60fps mode, a big step up from Switch 1, which runs Sonic Generations at an odd 31.5fps and Shadow at 30fps with uneven pacing (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations, https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations). Pick Switch 2, PS5, Xbox Series or PC.",
+    "pros": [
+     "Shadow Generations' stages and Doom powers are some of the best 3D Sonic design.",
+     "Two full campaigns in one package."
+    ],
+    "cons": [
+     "Shadow's campaign is short (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic X Shadow Generations (Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "On Switch 2: Sonic Generations at 60fps, and a choice of 60fps performance or 30fps quality mode for Shadow Generations (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+      ],
+      "cons": [
+       "The Switch 2 Edition costs $49.99 with no upgrade from Switch 1, and Shadow's performance mode is a little blurry handheld (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+      ],
+      "verdict": "The versions to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic X Shadow Generations (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content portable."
+      ],
+      "cons": [
+       "Sonic Generations at an uneven 31.5fps with stutter, Shadow Generations at 30fps with poor frame pacing and 720p, and long loads (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations, https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+      ],
+      "verdict": "Only if you have no other system.",
+      "avoid": "The weakest version by a wide margin (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations)."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 320861,
+    "best": {
+     "name": "Sonic X Shadow Generations (Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Shadow Generations is the new campaign inside Sonic X Shadow Generations (2024) and is not sold on its own; see that entry for the full version comparison. Same verdict: pick Switch 2, PS5, Xbox Series or PC. On Switch 2 it offers a 60fps performance mode and a 30fps quality mode (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations), while on Switch 1 it is 30fps with uneven frame pacing (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations).",
+    "pros": [
+     "Doom powers and stages from Shadow's history make it the best part of the package."
+    ],
+    "cons": [
+     "Short campaign (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic X Shadow Generations (Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "On Switch 2: Sonic Generations at 60fps, and a choice of 60fps performance or 30fps quality mode for Shadow Generations (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+      ],
+      "cons": [
+       "The Switch 2 Edition costs $49.99 with no upgrade from Switch 1, and Shadow's performance mode is a little blurry handheld (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+      ],
+      "verdict": "The versions to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic X Shadow Generations (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content portable."
+      ],
+      "cons": [
+       "Sonic Generations at an uneven 31.5fps with stutter, Shadow Generations at 30fps with poor frame pacing and 720p, and long loads (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations, https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-x-shadow-generations)."
+      ],
+      "verdict": "Only if you have no other system.",
+      "avoid": "The weakest version by a wide margin (https://www.nintendolife.com/news/2024/11/video-digital-foundrys-technical-analysis-of-sonic-x-shadow-generations)."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 325608,
+    "best": {
+     "name": "Sonic Racing: CrossWorlds (Switch 2 Edition, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sonic Team's 2025 kart racer where races jump through rings into other worlds mid-race, with guest characters such as SpongeBob added later (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition). The Switch 1 version was capped around 30fps (https://www.nintendolife.com/news/2025/11/sonic-racing-crossworlds-nintendo-switch-2-edition-performance-and-resolution-revealed). The Switch 2 Edition (December 2025) runs at 1440p60 docked and 1080p60 handheld in single and two-player, 30fps with four players, with sharper textures; Switch owners upgrade for $10 (https://www.nintendolife.com/news/2025/11/sonic-racing-crossworlds-nintendo-switch-2-edition-performance-and-resolution-revealed, https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition).",
+    "pros": [
+     "Nintendo Life calls it a credible alternative to Mario Kart World on Switch 2 (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition)."
+    ],
+    "cons": [
+     "Guest characters such as SpongeBob and Patrick have no voice clips (https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition)."
+    ],
+    "versions": [
+     {
+      "name": "Sonic Racing: CrossWorlds (Switch 2 Edition, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "On Switch 2: 1440p60 docked, 1080p60 handheld, cross-platform matchmaking (https://www.nintendolife.com/news/2025/11/sonic-racing-crossworlds-nintendo-switch-2-edition-performance-and-resolution-revealed)."
+      ],
+      "cons": [
+       "Four-player split screen drops to 30fps (https://www.nintendolife.com/news/2025/11/sonic-racing-crossworlds-nintendo-switch-2-edition-performance-and-resolution-revealed)."
+      ],
+      "verdict": "The versions to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Racing: CrossWorlds (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Around 30fps with visual issues the Switch 2 Edition fixes (https://www.nintendolife.com/news/2025/11/sonic-racing-crossworlds-nintendo-switch-2-edition-performance-and-resolution-revealed, https://www.nintendolife.com/reviews/nintendo-switch-2/sonic-racing-crossworlds-nintendo-switch-2-edition)."
+      ],
+      "verdict": "Upgrade to the Switch 2 Edition if you can.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every game in this guide by original release year.",
+    "games": [
+     {
+      "game_id": 3192,
+      "note": null
+     },
+     {
+      "game_id": 106274,
+      "note": null
+     },
+     {
+      "game_id": 4438,
+      "note": null
+     },
+     {
+      "game_id": 112884,
+      "note": null
+     },
+     {
+      "game_id": 4499,
+      "note": null
+     },
+     {
+      "game_id": 5452,
+      "note": null
+     },
+     {
+      "game_id": 16036,
+      "note": null
+     },
+     {
+      "game_id": 43322,
+      "note": null
+     },
+     {
+      "game_id": 6797,
+      "note": null
+     },
+     {
+      "game_id": 9475,
+      "note": null
+     },
+     {
+      "game_id": 19556,
+      "note": null
+     },
+     {
+      "game_id": 19715,
+      "note": null
+     },
+     {
+      "game_id": 19762,
+      "note": null
+     },
+     {
+      "game_id": 9476,
+      "note": null
+     },
+     {
+      "game_id": 19538,
+      "note": null
+     },
+     {
+      "game_id": 202757,
+      "note": null
+     },
+     {
+      "game_id": 7860,
+      "note": null
+     },
+     {
+      "game_id": 43323,
+      "note": null
+     },
+     {
+      "game_id": 6283,
+      "note": null
+     },
+     {
+      "game_id": 7858,
+      "note": null
+     },
+     {
+      "game_id": 6598,
+      "note": null
+     },
+     {
+      "game_id": 4156,
+      "note": null
+     },
+     {
+      "game_id": 6600,
+      "note": null
+     },
+     {
+      "game_id": 6599,
+      "note": null
+     },
+     {
+      "game_id": 4105,
+      "note": null
+     },
+     {
+      "game_id": 19258,
+      "note": null
+     },
+     {
+      "game_id": 4158,
+      "note": null
+     },
+     {
+      "game_id": 6231,
+      "note": null
+     },
+     {
+      "game_id": 5167,
+      "note": null
+     },
+     {
+      "game_id": 19261,
+      "note": null
+     },
+     {
+      "game_id": 217,
+      "note": null
+     },
+     {
+      "game_id": 5169,
+      "note": null
+     },
+     {
+      "game_id": 5166,
+      "note": null
+     },
+     {
+      "game_id": 2267,
+      "note": null
+     },
+     {
+      "game_id": 9473,
+      "note": null
+     },
+     {
+      "game_id": 506,
+      "note": null
+     },
+     {
+      "game_id": 2174,
+      "note": null
+     },
+     {
+      "game_id": 9474,
+      "note": null
+     },
+     {
+      "game_id": 2607,
+      "note": null
+     },
+     {
+      "game_id": 21062,
+      "note": null
+     },
+     {
+      "game_id": 21063,
+      "note": null
+     },
+     {
+      "game_id": 103018,
+      "note": null
+     },
+     {
+      "game_id": 150010,
+      "note": null
+     },
+     {
+      "game_id": 243385,
+      "note": null
+     },
+     {
+      "game_id": 252478,
+      "note": null
+     },
+     {
+      "game_id": 274840,
+      "note": null
+     },
+     {
+      "game_id": 284716,
+      "note": null
+     },
+     {
+      "game_id": 320861,
+      "note": null
+     },
+     {
+      "game_id": 325608,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "The series is uneven and the stories barely connect, so this order puts the strongest game of each style first, then widens out.",
+    "preferred": true,
+    "preferred_why": "Sonic has no story worth following in order, and the release order runs through several weak stretches (the Saturn gap, the 2006 to 2009 games). Starting from the best 2D games and moving to the best 3D ones shows what the series does well before its experiments.",
+    "games": [
+     {
+      "game_id": 4438,
+      "note": "Sonic Origins Plus"
+     },
+     {
+      "game_id": 6797,
+      "note": "play as Sonic 3 & Knuckles"
+     },
+     {
+      "game_id": 21062,
+      "note": "Mania Plus"
+     },
+     {
+      "game_id": 5452,
+      "note": null
+     },
+     {
+      "game_id": 19258,
+      "note": "the best handheld 2D"
+     },
+     {
+      "game_id": 7858,
+      "note": "the first 3D game that holds up best"
+     },
+     {
+      "game_id": 2267,
+      "note": "Colors: Ultimate"
+     },
+     {
+      "game_id": 284716,
+      "note": "Generations plus the Shadow campaign"
+     },
+     {
+      "game_id": 5169,
+      "note": "Xbox Series for 60fps"
+     },
+     {
+      "game_id": 150010,
+      "note": null
+     },
+     {
+      "game_id": 2174,
+      "note": "the best spin-off"
+     }
+    ]
+   },
+   {
+    "kind": "2d",
+    "label": "The 2D games",
+    "why": "For players who only want the classic side-scrolling style, in release order.",
+    "games": [
+     {
+      "game_id": 3192,
+      "note": null
+     },
+     {
+      "game_id": 4438,
+      "note": null
+     },
+     {
+      "game_id": 5452,
+      "note": null
+     },
+     {
+      "game_id": 6797,
+      "note": null
+     },
+     {
+      "game_id": 9475,
+      "note": null
+     },
+     {
+      "game_id": 6283,
+      "note": null
+     },
+     {
+      "game_id": 6598,
+      "note": null
+     },
+     {
+      "game_id": 6599,
+      "note": null
+     },
+     {
+      "game_id": 19258,
+      "note": null
+     },
+     {
+      "game_id": 19261,
+      "note": null
+     },
+     {
+      "game_id": 9473,
+      "note": null
+     },
+     {
+      "game_id": 9474,
+      "note": null
+     },
+     {
+      "game_id": 21062,
+      "note": null
+     },
+     {
+      "game_id": 252478,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [
+   "Yuji Naka confirmed in 2022 that Michael Jackson worked on Sonic 3's music, after Sonic Origins replaced several of its tracks (https://pcgamer.com/sonic-creator-confirms-michael-jacksons-long-rumoured-involvement-in-sonic-3)."
+  ],
+  "uncertain": [
+   "Whether Sega Ages Sonic the Hedgehog (Sonic 1) is still on the eShop in December 2026: only the Sega Ages Sonic 2 store page was checked ($7.99, Switch 2 compatible).",
+   "Whether the 2013 Sonic 1 and 2 mobile remasters have been delisted since February 2026; also their developers (Christian Whitehead and Simon Thomley), which I did not confirm in a source.",
+   "Whether Sonic Origins' Sonic 1 and 2 are directly based on the 2013 mobile remasters (TCRF only confirms Retro Engine and that Sonic CD uses the Sega Forever version).",
+   "Whether Origins Plus offers save states or rewind for the Game Gear games (only reader comments say it does not).",
+   "Exact current Nintendo Switch Online Genesis Sonic list beyond Sonic 2, Spinball and Mean Bean Machine (Sonic 3D Blast not confirmed on NSO).",
+   "Which Sonic CD soundtrack the Genesis Mini 2 uses.",
+   "Sonic R details from Wikipedia (release dates, track count, composer credits) could not be fetched; the Sonic R prose relies on general knowledge for the Traveller's Tales/Richard Jacques credits and on TCRF for version differences.",
+   "Availability of the 2010 Sonic Adventure on PS3 and Xbox 360 stores today.",
+   "No IGN guide pages found for these games; tips use GamesRadar, StrategyWiki, TCRF, Nintendo Life and Wikipedia.",
+   "Sonic Retro, Sega Retro and Hardcore Gaming 101 blocked automated access, so their comparison pages were not used.",
+   "Whether any Sonic Advance game, Sonic Battle or Sonic Pinball Party is on Nintendo Switch Online's GBA library as of 2026-12-03: the only list checked (Shacknews, February 2023) had none, so this guide makes no claim.",
+   "Sonic Advance 2 and 3 Wii U Virtual Console: confirmed Japan-only for Advance 3 (and Advance 2 per the same article); no Western release found.",
+   "Sonic Heroes remake: only rumours (2024) and an insider saying it was merely under consideration; no Sega announcement found. Sonic Heroes PC is not on Steam and its current availability was not confirmed.",
+   "Sonic 2006: delistedgames says Sega delisted it in October 2010 but also says it was on sale until the Xbox 360 Marketplace closed in 2024; Xbox One backward compatibility not confirmed. PS3 vs 360 differences not checked.",
+   "Sonic Lost World PC and Team Sonic Racing current store availability not checked.",
+   "Sonic X Shadow Generations frame rate on PS5, Xbox Series and PC not confirmed from an article (only reader comments).",
+   "Sonic Frontiers on PS5/Xbox Series: 60fps mode confirmed via Game Informer tips; whether the Final Horizon update was free on all platforms was not explicitly confirmed in the pages read.",
+   "Sonic Riders and Team Sonic Racing version differences not researched; Transformed Vita/3DS/Wii U/mobile differences not researched.",
+   "Sonic 4 Episode I on WiiWare and mobile: current availability not checked.",
+   "Sonic Colors Ultimate Switch: whether later patches fixed the launch bugs was not confirmed.",
+   "Dream Team: no sign of a release outside Apple Arcade found, but not specifically searched for 2026.",
+   "Blocked fetches: en.wikipedia.org/wiki/Sonic_Heroes, en.wikipedia.org/wiki/Sonic_and_the_Black_Knight (permission), Sonic Retro and Sega Retro (bot protection).",
+   "Sonic & All-Stars Racing Transformed: a 2022 delisting was reported but not confirmed; the Steam Collection and the Xbox store page (https://xbox.com/en-us/games/store/game/C2S98G1ZC8HS) still list it, and the other console stores were not checked.",
+   "Sonic Pico Park (2026) and the many minor spin-offs (Sonic Pocket Adventure aside) were not researched and have no entries.",
+   "Sonic Superstars and Sonic X Shadow Generations on PS4 and Xbox One: performance against the PS5 and Xbox Series versions was not confirmed, so they are not compared.",
+   "Sonic 4 Episode I on Xbox 360, PS3, Wii and mobile, and Transformed on PS3, Wii U, PS Vita and mobile, were not compared in detail."
+  ]
+ }
+]
