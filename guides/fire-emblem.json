@@ -1,0 +1,1629 @@
+[
+ {
+  "format": 2,
+  "id": 769,
+  "franchise": "Fire Emblem",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Intelligent Systems' tactical RPG series, published by Nintendo since 1990. Each game is a war fought on grid maps, where units who fall are usually lost for good and conversations between them build a large cast. The games are grouped by world: Archanea (the Marth games, with Awakening set in its far future), Valentia (Gaiden and Echoes), Jugdral (Genealogy and Thracia 776), Elibe (The Binding Blade and The Blazing Blade), Magvel (The Sacred Stones), Tellius (Path of Radiance and Radiant Dawn), and the separate worlds of Fates, Three Houses, Engage and Fortune's Weave. Only from 2003 did the games reach the West, so six main games are still Japanese only, and the 3DS games are stuck on that system since its eShop closed.",
+  "evolution": [
+   {
+    "period": "1990-1994",
+    "title": "Archanea and Valentia on Famicom and Super Famicom",
+    "text": "Shadow Dragon and the Blade of Light (1990) sets the rules; Gaiden (1992) experiments with a world map and dungeons; Mystery of the Emblem (1994) remakes the first game and adds its sequel. All three stayed in Japan until the remakes, and only the first got an English release of its original form, a limited 2020 Switch download (https://retro.nintendolife.com/news/2020/10/the_original_fire_emblem_is_coming_to_the_west_for_the_first_time_ever_on_switch)."
+   },
+   {
+    "period": "1996-1999",
+    "title": "Jugdral",
+    "text": "Genealogy of the Holy War (1996) and Thracia 776 (1999) are the most ambitious and the hardest of the old games. Neither has an official English release; Thracia's complete fan translation arrived in 2019 (https://www.nintendolife.com/news/2019/06/super_famicom_exclusive_fire_emblem_thracia_776_english_fan_translation_released)."
+   },
+   {
+    "period": "2002-2004",
+    "title": "Game Boy Advance and the move West",
+    "text": "The Binding Blade (2002) stays in Japan, but its prequel, simply called Fire Emblem in the West (2003), and The Sacred Stones (2004) are the first released abroad. Both are now in the Switch Online GBA library (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube); The Binding Blade is only on Japan's (https://siliconera.com/?p=968481)."
+   },
+   {
+    "period": "2005-2010",
+    "title": "Tellius in 3D, then DS remakes",
+    "text": "Path of Radiance (GameCube) and Radiant Dawn (Wii) are the first 3D games. Path of Radiance became a costly collector's item until its January 2026 Switch 2 release (https://www.nintendolife.com/news/2026/01/nintendo-expands-switch-2s-gamecube-library-with-another-game). The DS remakes Shadow Dragon and New Mystery of the Emblem follow; the second, Japan-only, introduces Casual mode."
+   },
+   {
+    "period": "2012-2017",
+    "title": "Awakening and the 3DS era",
+    "text": "Awakening (2012) turns the series into a hit with Casual mode and marriages. Fates (2015) splits into three campaigns, Echoes (2017) remakes Gaiden, and spin-offs (Tokyo Mirage Sessions #FE, Fire Emblem Warriors) appear. Since the 3DS eShop closed in March 2023, Fates' Revelation path and all 3DS DLC can no longer be bought (https://3ds.nintendolife.com/news/2022/07/fire-emblem-fates-sales-will-end-on-the-3ds-eshop-in-february-2023)."
+   },
+   {
+    "period": "2019 on",
+    "title": "Switch and Switch 2",
+    "text": "Three Houses (2019) adds a school-life half and four routes; Engage (2023) returns to map-focused play with summoned heroes from past games. Both run better on Switch 2 through backward compatibility (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe). Fortune's Weave (2026) is the first Switch 2 game, at a locked 30fps (https://www.nintendolife.com/news/2026/09/video-digital-foundry-delivers-its-tech-analysis-of-fire-emblem-fortunes-weave)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 26845,
+   "why": "Three Houses is on Switch (better on Switch 2), easy to buy, has a Casual mode and a long, character-driven story that does not assume knowledge of any earlier game. Its four routes show what the series does best: making players care about every unit."
+  },
+  "games": [
+   {
+    "game_id": 1433,
+    "best": {
+     "name": "Fire Emblem: Shadow Dragon (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 1990 Famicom game that started the series: Prince Marth of Altea retakes his kingdom on grid maps where fallen units are gone for good. It set the rules (permadeath, recruiting enemies by talking to them, a lord whose death ends the game) but plays slowly by modern standards. Nintendo Life treats it as a Famicom release (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds). Its DS remake, Shadow Dragon (2008), keeps the story and maps and modernises the rules, and is the version to play. The 2020 Switch release was the first official English version but was sold only until 31 March 2021 (https://retro.nintendolife.com/news/2020/10/the_original_fire_emblem_is_coming_to_the_west_for_the_first_time_ever_on_switch).",
+    "pros": [
+     "The template for the whole series: Marth, Caeda, the Pegasus Knights, Jagen the old Paladin and the dragon Medeus all start here.",
+     "Short and direct: a single war with no branching."
+    ],
+    "cons": [
+     "Characters have almost no dialogue after they join.",
+     "Nintendo World Report found the 2020 release slow and cumbersome, with no tutorial (https://www.nintendoworldreport.com/review/55632/fire-emblem-shadow-dragon-n-the-blade-of-light-switch-review)."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: Shadow Dragon (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "A full remake with redrawn graphics, a remastered soundtrack, reclassing and an optional prologue, 25 chapters in all (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds).",
+       "Adds the weapon triangle and other systems from later games, which the 1990 original lacks (https://www.nintendoworldreport.com/review/55632/fire-emblem-shadow-dragon-n-the-blade-of-light-switch-review).",
+       "Officially released in English, Europe in December 2008 and North America in February 2009 (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds)."
+      ],
+      "cons": [
+       "No Casual mode, no branching map, no supports to speak of: permadeath is mandatory (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds).",
+       "Its online features are dead, and it is only available second-hand on cartridge."
+      ],
+      "verdict": "The best way to play Marth's first war: the same story with modern rules and an English script.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Shadow Dragon (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same DS remake, sold for £8.99 in Europe (July 2015) and $9.99 in North America (December 2016) (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds)."
+      ],
+      "cons": [
+       "Awkward on a TV: Nintendo Life recommends holding the GamePad vertically like a DS (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds).",
+       "No online features, and the Wii U eShop stopped selling games in March 2023 (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/)."
+      ],
+      "verdict": "Only for those who bought it before the Wii U eShop closed.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Shadow Dragon and the Blade of Light (Switch, 2020)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The first official English translation of the 1990 Famicom game (https://retro.nintendolife.com/news/2020/10/the_original_fire_emblem_is_coming_to_the_west_for_the_first_time_ever_on_switch).",
+       "Adds rewind, a speed-up option, one bookmark save state and a pixel-perfect mode (https://www.nintendoworldreport.com/review/55632/fire-emblem-shadow-dragon-n-the-blade-of-light-switch-review)."
+      ],
+      "cons": [
+       "Sold for $5.99 only from 4 December 2020 to 31 March 2021, so it can no longer be bought (https://retro.nintendolife.com/news/2020/10/the_original_fire_emblem_is_coming_to_the_west_for_the_first_time_ever_on_switch).",
+       "The original design is slow and thin: no weapon triangle, few promotions and no tutorial or manual in the download (https://www.nintendoworldreport.com/review/55632/fire-emblem-shadow-dragon-n-the-blade-of-light-switch-review)."
+      ],
+      "verdict": "A historical curiosity for those who grabbed it in time; the DS remake is the better game.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Shadow Dragon and the Blade of Light (Famicom, Virtual Console, Switch Online)",
+      "platforms": [
+       "NES",
+       "Wii",
+       "Wii U",
+       "3DS",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The untouched 1990 original, on Wii, Wii U and 3DS Virtual Console in Japan (https://www.fireemblemwiki.org/wiki/Virtual_Console) and in Japan's Switch Online NES library since 2019, with two 'SP' practice versions added in 2020 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "cons": [
+       "Japanese only in every one of these releases.",
+       "All the design limits of the 2020 Switch release, without its English text."
+      ],
+      "verdict": "For Japanese readers and historians only.",
+      "avoid": null
+     },
+     {
+      "name": "Mystery of the Emblem, Book 1 (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Book 1 of Mystery of the Emblem (1994) is a condensed 16-bit remake of this game, followed by the sequel on the same cartridge."
+      ],
+      "cons": [
+       "Book 1 cuts chapters and characters from the original, and the cartridge is Japanese only."
+      ],
+      "verdict": "Play it as part of Mystery of the Emblem, not as a substitute for Shadow Dragon.",
+      "avoid": null
+     }
+    ],
+    "skip": "The original is superseded by the DS remake, Shadow Dragon; play that instead.",
+    "requires": null,
+    "fun_facts": [
+     "The 2020 Switch release came with a 30th Anniversary Edition that included a replica NES box and cartridge art piece, a 222-page art book and a newly localised manual (https://retro.nintendolife.com/news/2020/10/the_original_fire_emblem_is_coming_to_the_west_for_the_first_time_ever_on_switch)."
+    ]
+   },
+   {
+    "game_id": 1444,
+    "best": {
+     "name": "Fire Emblem: Shadow Dragon (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2008 DS remake of the first game. It is the same war as the Famicom original (see that entry for the full comparison), rebuilt with later rules: weapon triangle, reclassing and an optional prologue (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds). It is the most demanding modern entry for newcomers because it has no Casual mode: lose a unit and it stays lost (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds).",
+    "pros": [
+     "Extra chapters and characters appear only if the army is small enough, a rule that rewards careful play.",
+     "A compact campaign that shows the series' roots without the Famicom's clunkiness."
+    ],
+    "cons": [
+     "The prologue asks the player to sacrifice a unit to continue on some paths, a choice many found off-putting.",
+     "Thin character writing: support conversations and base talks arrived in later games."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: Shadow Dragon (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Redrawn graphics, remastered music, reclassing and an optional prologue that teaches the basics (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds).",
+       "English release, unlike the Famicom and Super Famicom versions."
+      ],
+      "cons": [
+       "Online features no longer work (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds)."
+      ],
+      "verdict": "The version to play: on any DS or 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Shadow Dragon (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Same game; with the GamePad held vertically it works like a DS (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds)."
+      ],
+      "cons": [
+       "Clumsy on a TV, and no longer sold since the Wii U eShop closed in March 2023 (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/)."
+      ],
+      "verdict": "Fine if already on a Wii U.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Shadow Dragon and the Blade of Light (Switch, 2020)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The original 1990 game in English, with rewind and a save state (https://www.nintendoworldreport.com/review/55632/fire-emblem-shadow-dragon-n-the-blade-of-light-switch-review)."
+      ],
+      "cons": [
+       "Delisted after 31 March 2021 (https://retro.nintendolife.com/news/2020/10/the_original_fire_emblem_is_coming_to_the_west_for_the_first_time_ever_on_switch), and much cruder than the remake."
+      ],
+      "verdict": "Only to see where the series began.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The extra (gaiden) chapters only open when few units survive; Nintendo Life notes there is no branching map, so a full army means seeing fewer chapters (https://www.nintendolife.com/reviews/wiiu-eshop/fire_emblem_shadow_dragon_ds). Do not lose units on purpose on a first run: the extra chapters are optional."
+    ]
+   },
+   {
+    "game_id": 1435,
+    "best": {
+     "name": "Fire Emblem: New Mystery of the Emblem (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Mystery of the Emblem (1994) holds two books on one cartridge: Book 1 retells the first game, and Book 2 is a sequel in which Marth fights a revived Medeus a few years later. Neither book has had an official English release. The 2010 DS remake, New Mystery of the Emblem, remakes Book 2 only, while the 2008 Shadow Dragon covers Book 1, so the DS pair together replace the cartridge.",
+    "pros": [
+     "Book 2 is the climax of Marth's story, and the Archanea cast returns in larger roles.",
+     "Many Archanea characters seen in later crossover games (Smash Bros., Heroes, Engage) are drawn from here."
+    ],
+    "cons": [
+     "Japanese only in every official release.",
+     "Book 1 is a condensed version of the first game, missing chapters."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: New Mystery of the Emblem (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Remakes Book 2 with the DS engine of Shadow Dragon, adding the series' first Casual mode and a customisable avatar.",
+       "Book 1 is not lost: its story is covered by Shadow Dragon on DS."
+      ],
+      "cons": [
+       "Japanese only. An English fan translation exists for players who can patch the game themselves (no link given here).",
+       "Drops Book 1, so it is not a complete replacement for the Super Famicom cartridge."
+      ],
+      "verdict": "The most playable form of the Book 2 story, for those comfortable with an unofficial translation.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Mystery of the Emblem (Super Famicom, Switch Online Japan)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The only release that holds both books: a condensed Book 1 and the full Book 2.",
+       "In Japan's Switch Online Super Famicom library since 23 September 2020, with Switch Online's rewind and suspend (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "Also on Wii, Wii U and New 3DS Virtual Console in Japan (https://www.fireemblemwiki.org/wiki/Virtual_Console)."
+      ],
+      "cons": [
+       "Japanese only; the Western Switch Online app does not have it (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe).",
+       "Book 1 is cut down from the original game."
+      ],
+      "verdict": "For Japanese readers, or for players who want the whole 1994 package in one place.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese, or an unofficial fan translation."
+   },
+   {
+    "game_id": 1445,
+    "best": {
+     "name": "Fire Emblem: New Mystery of the Emblem (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2010 DS remake of Mystery of the Emblem's Book 2 (see the Mystery of the Emblem entry for the comparison). It introduced Casual mode, which Awakening later brought to the West, and an avatar who joins Marth's army. Nintendo never released it outside Japan.",
+    "pros": [
+     "The end of Marth's saga with modern conveniences.",
+     "Casual mode makes the Archanea games approachable for the first time."
+    ],
+    "cons": [
+     "Japanese only, and the DS cartridge is the sole official release.",
+     "The avatar's story sits awkwardly beside Marth's."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: New Mystery of the Emblem (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds Casual mode (fallen units return after the chapter), an avatar character and the Shadow Dragon engine to the Book 2 story."
+      ],
+      "cons": [
+       "Japanese only; English requires a fan translation patch."
+      ],
+      "verdict": "The version to play the Book 2 story.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Mystery of the Emblem (Super Famicom, Switch Online Japan)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Includes Book 1 as well, and is in Japan's Switch Online library (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "cons": [
+       "Older rules and no Casual mode; Japanese only."
+      ],
+      "verdict": "For players who want the 1994 original.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese, or an unofficial fan translation."
+   },
+   {
+    "game_id": 1434,
+    "best": {
+     "name": "Fire Emblem Echoes: Shadows of Valentia (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 1992 Famicom sequel moves to a new continent, Valentia, and splits the army between two leads, Alm and Celica. It experimented with ideas the series dropped and later revived: an overworld map, dungeons, villager units who can become any class, and spells that cost HP. The 2017 3DS remake, Echoes: Shadows of Valentia, keeps that structure and adds full voice acting, the Turnwheel and rebuilt dungeons (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia), so it is the clear pick.",
+    "pros": [
+     "Two armies with separate routes and a shared finale.",
+     "Class changes at Mila statues and villager promotions let players shape units freely."
+    ],
+    "cons": [
+     "Map design is uneven, with long walks across open terrain.",
+     "No weapon triangle and few unique weapons, so strategy is simpler than in later games."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem Echoes: Shadows of Valentia (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Almost every line is voiced, and support conversations are fully voiced from the start (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia).",
+       "Adds Mila's Turnwheel, which rewinds turns a limited number of times per battle (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia).",
+       "Dungeons are rebuilt with a behind-the-shoulder view and a fatigue system, and villages are explored in first person (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia).",
+       "Officially in English; Nintendo Life gave it 9/10 (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia)."
+      ],
+      "cons": [
+       "The 3DS eShop stopped sales in March 2023, so the game is a cartridge-only purchase and the DLC can no longer be bought (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/).",
+       "Keeps Gaiden's odd rules: no weapon triangle, no tomes, magic costs HP (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia)."
+      ],
+      "verdict": "The version to play for almost everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem Gaiden (Famicom, Japanese Virtual Console)",
+      "platforms": [
+       "NES",
+       "Wii",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 1992 original, on Wii, Wii U and 3DS Virtual Console in Japan (https://www.fireemblemwiki.org/wiki/Virtual_Console)."
+      ],
+      "cons": [
+       "Japanese only, no voices, no Turnwheel, and much thinner characterisation.",
+       "Not on Switch Online in any region (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "verdict": "Only for historians or those curious how much Echoes changed; a fan translation exists.",
+      "avoid": null
+     }
+    ],
+    "skip": "The Famicom original is superseded: play Echoes: Shadows of Valentia.",
+    "requires": null
+   },
+   {
+    "game_id": 26840,
+    "best": {
+     "name": "Fire Emblem Echoes: Shadows of Valentia (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2017 3DS remake of Gaiden (see the Gaiden entry for the comparison). It is the most faithful Fire Emblem remake, keeping Gaiden's quirks while rebuilding the presentation, and it is the only way to play the Valentia story in English. It is stuck on 3DS: since the eShop closed in March 2023 (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/), new players need the cartridge and cannot buy the DLC.",
+    "pros": [
+     "Strong voice cast and character writing for Alm, Celica and their companions.",
+     "Mila's Turnwheel softens permadeath without removing it (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia).",
+     "amiibo can summon illusory heroes from other games in battle (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia)."
+    ],
+    "cons": [
+     "Dungeons drag, with repeated enemy encounters.",
+     "The DLC was expensive: a $44.99 Season Pass, as much as the game (https://www.nintendolife.com/news/2017/05/nintendo_outlines_pricing_and_details_for_dlc_in_fire_emblem_echoes_shadows_of_valentia)."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem Echoes: Shadows of Valentia (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Almost every line is voiced, and support conversations are fully voiced from the start (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia).",
+       "Adds Mila's Turnwheel, which rewinds turns a limited number of times per battle (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia).",
+       "Dungeons are rebuilt with a behind-the-shoulder view and a fatigue system, and villages are explored in first person (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia).",
+       "Officially in English; Nintendo Life gave it 9/10 (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia)."
+      ],
+      "cons": [
+       "The 3DS eShop stopped sales in March 2023, so the game is a cartridge-only purchase and the DLC can no longer be bought (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/).",
+       "Keeps Gaiden's odd rules: no weapon triangle, no tomes, magic costs HP (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia)."
+      ],
+      "verdict": "The version to play for almost everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem Gaiden (Famicom, Japanese Virtual Console)",
+      "platforms": [
+       "NES",
+       "Wii",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The untouched 1992 game (https://www.fireemblemwiki.org/wiki/Virtual_Console)."
+      ],
+      "cons": [
+       "Japanese only, and far more primitive in presentation."
+      ],
+      "verdict": "Only to compare with the remake.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The Turnwheel starts with three uses per battle, and hidden cogs add more, so explore dungeons fully (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia).",
+     "Of the five DLC packs, only Lost Altars adds new classes, and Rise of the Deliverance adds a prologue story (https://www.nintendolife.com/news/2017/05/nintendo_outlines_pricing_and_details_for_dlc_in_fire_emblem_echoes_shadows_of_valentia). The DLC cannot be bought any more."
+    ]
+   },
+   {
+    "game_id": 1436,
+    "best": {
+     "name": "Fire Emblem: Genealogy of the Holy War (Switch Online Japan)",
+     "platforms": [
+      "Switch",
+      "SNES"
+     ]
+    },
+    "why": "The 1996 Super Famicom game, often named the series' most ambitious. It tells a two-generation war on the continent of Jugdral: the children of the first generation's couples inherit their parents' skills and weapons. Maps are huge, with castles to seize, and each chapter can take hours. It has never been released in English officially; every official release is Japanese.",
+    "pros": [
+     "A tragic, sweeping story whose midpoint is one of the series' most famous twists.",
+     "Pairings in the first generation decide the second generation's units."
+    ],
+    "cons": [
+     "Enormous, slow maps with long walks between objectives.",
+     "No trading between units (each unit's inventory is personal), which feels restrictive today."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: Genealogy of the Holy War (Switch Online Japan)",
+      "platforms": [
+       "Switch",
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "In Japan's Switch Online Super Famicom library since May 2021 (https://www.nintendolife.com/news/2021/05/fire_emblem_genealogy_of_the_holy_war_is_joining_japans_nso_super_famicom_library), with rewind and suspend points that make its very long chapters manageable."
+      ],
+      "cons": [
+       "Japanese only, and the Western Switch Online app does not have it (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "The best official way to play it, for those with a Japanese Switch Online account.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Genealogy of the Holy War (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge; this is the version long-standing English fan translations patch."
+      ],
+      "cons": [
+       "No rewind or suspend, which matters in chapters that last hours."
+      ],
+      "verdict": "For collectors, or for the fan-translated route.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Genealogy of the Holy War (Japanese Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Sold on Wii, Wii U and New 3DS Virtual Console in Japan (https://www.fireemblemwiki.org/wiki/Virtual_Console)."
+      ],
+      "cons": [
+       "Japanese only; those shops are closed for new purchases."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese, or an unofficial fan translation."
+   },
+   {
+    "game_id": 1437,
+    "best": {
+     "name": "Fire Emblem: Thracia 776 (Super Famicom)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "A 1999 side story set during Genealogy of the Holy War's second generation, following Leif's rebellion. It began as a small side project during Genealogy's development (https://www.nintendolife.com/news/2019/06/super_famicom_exclusive_fire_emblem_thracia_776_english_fan_translation_released). It first came out as a Nintendo Power kiosk download in September 1999, with a cartridge in early 2000, one of the last Super Famicom cartridges (https://www.nintendolife.com/news/2019/06/super_famicom_exclusive_fire_emblem_thracia_776_english_fan_translation_released). It is the hardest classic Fire Emblem, with fatigue, capturing enemies to steal their items, and fog of war.",
+    "pros": [
+     "Dense, puzzle-like maps that reward careful planning.",
+     "Capture and rescue mechanics give many ways to solve a chapter."
+    ],
+    "cons": [
+     "Brutal difficulty, with sudden reinforcements and low hit rates.",
+     "Makes most sense after Genealogy."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: Thracia 776 (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "The original, and the base of Project Exile's complete English fan translation released in 2019 (https://www.nintendolife.com/news/2019/06/super_famicom_exclusive_fire_emblem_thracia_776_english_fan_translation_released)."
+      ],
+      "cons": [
+       "Japanese only officially; the translation must be patched by the player."
+      ],
+      "verdict": "The way most English speakers play it.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Thracia 776 (Japanese Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Official release on Wii, Wii U and New 3DS Virtual Console in Japan (https://www.fireemblemwiki.org/wiki/Virtual_Console)."
+      ],
+      "cons": [
+       "Japanese only, and those shops are closed; not on Switch Online in any region (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "verdict": "Only if already bought, or for Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese, or an unofficial fan translation."
+   },
+   {
+    "game_id": 1438,
+    "best": {
+     "name": "Fire Emblem: The Binding Blade (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Roy's war on the continent of Elibe (2002), the first Game Boy Advance Fire Emblem. Roy's appearance in Super Smash Bros. Melee raised the series' profile in the West, but this game stayed Japan-only. Its prequel, The Blazing Blade, was made with a Western release in mind.",
+    "pros": [
+     "A large cast with many recruitable units and the GBA era's clean presentation.",
+     "Story payoffs for anyone who played The Blazing Blade first."
+    ],
+    "cons": [
+     "Low hit rates and harsh late chapters make it one of the more frustrating GBA games.",
+     "No official English release."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: The Binding Blade (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "The original cartridge, and the one English fan translations are made for."
+      ],
+      "cons": [
+       "Japanese only officially."
+      ],
+      "verdict": "The usual way to play it, with a fan translation.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: The Binding Blade (Switch Online Japan)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Added to Japan's Switch Online GBA library at the same time as The Blazing Blade in June 2023 (https://siliconera.com/?p=968481), with rewind and suspend."
+      ],
+      "cons": [
+       "Japan only: it is not in the Western library (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), and Western accounts cannot get it."
+      ],
+      "verdict": "The official option for those with a Japanese account who read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: The Binding Blade (Wii U Virtual Console Japan)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Japan's Wii U Virtual Console (https://www.fireemblemwiki.org/wiki/Virtual_Console)."
+      ],
+      "cons": [
+       "Japanese only; the Wii U eShop is closed."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese, or an unofficial fan translation."
+   },
+   {
+    "game_id": 1439,
+    "best": {
+     "name": "Fire Emblem (Switch Online)",
+     "platforms": [
+      "GBA",
+      "Switch"
+     ]
+    },
+    "why": "The first Fire Emblem released in the West (2003), titled simply Fire Emblem. A prequel to The Binding Blade, it follows Lyn, Eliwood and Hector across Elibe twenty years earlier. Lyn's story opens as a tutorial, which made it a gentle first game for a new audience, and Hector's mode is a harder second run.",
+    "pros": [
+     "Supports between units give the cast personality, and the music is among the GBA's best.",
+     "Hector Mode adds chapters and raises the difficulty for a second playthrough."
+    ],
+    "cons": [
+     "Lyn's tutorial chapters cannot be skipped on a first run and are slow for veterans.",
+     "Many story beats only fully land with knowledge of The Binding Blade."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem (Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In the Switch Online + Expansion Pack GBA library worldwide since June 2023 (https://siliconera.com/?p=968481), with rewind and suspend points.",
+       "Still listed in Game Informer's November 2026 list of every Switch Online game (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "cons": [
+       "The Switch Online GBA app has not been updated for Switch 2: same scaling and loading as on Switch 1 (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "The easiest, cheapest way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, playable on GBA, Nintendo DS and DS Lite."
+      ],
+      "cons": [
+       "No rewind or suspend; second-hand prices for complete copies are high."
+      ],
+      "verdict": "For collectors and original hardware players.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Sold on Wii U Virtual Console (https://www.fireemblemwiki.org/wiki/Virtual_Console), with restore points."
+      ],
+      "cons": [
+       "The Wii U eShop closed in March 2023 (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/)."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "fun_facts": [
+     "Western players met Marth and Roy in Super Smash Bros. Melee before any Fire Emblem game was released outside Japan; this was the first."
+    ]
+   },
+   {
+    "game_id": 1440,
+    "best": {
+     "name": "Fire Emblem: The Sacred Stones (Switch Online)",
+     "platforms": [
+      "GBA",
+      "Switch"
+     ]
+    },
+    "why": "The third GBA game (2004), set on its own continent, Magvel. The twins Eirika and Ephraim split onto separate routes midway. It adds a world map with optional battles, monsters and the Tower of Valni for grinding, and branching promotions.",
+    "pros": [
+     "The most forgiving GBA game: grinding on the world map lets players recover from mistakes.",
+     "Branching promotions (two choices per class) and two lord routes add replay value."
+    ],
+    "cons": [
+     "Grinding makes the main campaign easy for experienced players.",
+     "A shorter, simpler story than The Blazing Blade."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: The Sacred Stones (Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the Switch Online + Expansion Pack GBA library on 22 April 2025 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), with rewind and suspend points."
+      ],
+      "cons": [
+       "Same 720p-era scaling on Switch 2 as on Switch 1 (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "The way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: The Sacred Stones (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "No rewind or suspend."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: The Sacred Stones (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Wii U Virtual Console (https://Www.Gameinformer.com/b/news/archive/2015/06/21/fire-emblem-the-sacred-stones-available-now-on-wii-u-virtual-console.aspx)."
+      ],
+      "cons": [
+       "No longer sold since March 2023 (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/)."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: The Sacred Stones (3DS Ambassador Program)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Given free to early 3DS buyers through the Ambassador Program (https://www.fireemblemwiki.org/wiki/Virtual_Console)."
+      ],
+      "cons": [
+       "Never sold: only Ambassadors have it (https://www.fireemblemwiki.org/wiki/Virtual_Console)."
+      ],
+      "verdict": "Only for those who have it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1441,
+    "best": {
+     "name": "Fire Emblem: Path of Radiance (Switch 2, GameCube Nintendo Classics)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Ike's mercenary war on the continent of Tellius (2005), the first 3D Fire Emblem and the first on a home console since the Super Famicom. It adds laguz (shapeshifting units), a base with conversations between chapters, and bonus experience to distribute. Its Switch 2 release ended years of only an expensive second-hand disc.",
+    "pros": [
+     "Ike is one of the series' best leads, and the story deals with racism between beorc and laguz.",
+     "Bonus experience and base conversations give the player control over the army."
+    ],
+    "cons": [
+     "On the easy side: Nintendo Life found even the Western Difficult mode sedate for veterans (https://www.nintendolife.com/reviews/gamecube/fire-emblem-path-of-radiance).",
+     "Stiff 3D battle animations and simple map visuals."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: Path of Radiance (Switch 2, GameCube Nintendo Classics)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the GameCube library on 9 January 2026; it needs a Switch 2 and the Expansion Pack tier (https://www.nintendolife.com/news/2026/01/nintendo-expands-switch-2s-gamecube-library-with-another-game).",
+       "Nintendo Life says it still looks and plays well this way (https://www.nintendolife.com/reviews/gamecube/fire-emblem-path-of-radiance).",
+       "Avoids the original disc's second-hand price, regularly over $200 (https://www.gamesradar.com/games/strategy/forget-paying-over-usd200-for-one-of-the-gamecubes-rarest-games-because-excellent-strategy-rpg-classic-fire-emblem-path-of-radiance-is-now-playable-on-switch-2-via-switch-online)."
+      ],
+      "cons": [
+       "Western version only, so still no Maniac mode (https://tcrf.net/Fire_Emblem:_Path_of_Radiance/Regional_Differences).",
+       "Requires a Switch 2 and a running subscription."
+      ],
+      "verdict": "The way to play it for nearly everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Path of Radiance (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original disc, playable on GameCube and backward-compatible Wii.",
+       "A Path of Radiance memory card save can carry over into Radiant Dawn on Wii (https://tcrf.net/Fire_Emblem:_Radiant_Dawn/Version_Differences)."
+      ],
+      "cons": [
+       "One of the GameCube's most expensive games second-hand, regularly over $200 (https://www.gamesradar.com/games/strategy/forget-paying-over-usd200-for-one-of-the-gamecubes-rarest-games-because-excellent-strategy-rpg-classic-fire-emblem-path-of-radiance-is-now-playable-on-switch-2-via-switch-online)."
+      ],
+      "verdict": "For collectors, and for those who want the save transfer into Radiant Dawn.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Path of Radiance (Japanese GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Has Maniac mode, with stronger, more numerous enemies and harder recruitment in chapter 10 (https://tcrf.net/Fire_Emblem:_Path_of_Radiance/Regional_Differences)."
+      ],
+      "cons": [
+       "No Easy mode, Japanese text, and several Western bug fixes and balance changes are missing (https://tcrf.net/Fire_Emblem:_Path_of_Radiance/Regional_Differences)."
+      ],
+      "verdict": "Only for veterans who read Japanese and want Maniac.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The Western version replaced the Japanese Maniac mode with an Easy mode (https://tcrf.net/Fire_Emblem:_Path_of_Radiance/Regional_Differences). If planning to transfer the save into Radiant Dawn on original hardware, finish on Normal or higher: early North American copies of Radiant Dawn froze when they found Easy saves (https://tcrf.net/Fire_Emblem:_Radiant_Dawn/Version_Differences)."
+    ]
+   },
+   {
+    "game_id": 1442,
+    "best": {
+     "name": "Fire Emblem: Radiant Dawn (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The 2007 Wii sequel to Path of Radiance, set three years later. It starts with Micaiah's band of rebels in occupied Daein and moves between several armies across four parts before Ike returns. It is the biggest Tellius story and one of the hardest modern games. Unlike Path of Radiance, it has not been re-released.",
+    "pros": [
+     "Ties up Tellius with a huge cast and four distinct parts.",
+     "Third-tier classes and skills give late-game units real power."
+    ],
+    "cons": [
+     "Western Normal is the Japanese Hard mode, so the early parts are punishing for newcomers (https://tcrf.net/Fire_Emblem:_Radiant_Dawn/Version_Differences).",
+     "Uneven: some armies get very few chapters to develop."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: Radiant Dawn (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "The only release; it also plays on a backward-compatible Wii U.",
+       "The Western version adds permanent in-game saves on Easy and Normal, widescreen, extra base conversations and easier third-tier promotion than the Japanese release (https://tcrf.net/Fire_Emblem:_Radiant_Dawn/Version_Differences)."
+      ],
+      "cons": [
+       "Western difficulties were renamed: Western Normal is Japanese Hard, and Western Hard is Japanese Maniac (https://tcrf.net/Fire_Emblem:_Radiant_Dawn/Version_Differences).",
+       "The extended script of Japanese Hard and Maniac, about 5% of the story, is missing in English (https://tcrf.net/Fire_Emblem:_Radiant_Dawn/Version_Differences)."
+      ],
+      "verdict": "The only way to play it; there is no port or Switch Online release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Play Path of Radiance first: Radiant Dawn assumes its story and can import its save on original hardware (https://tcrf.net/Fire_Emblem:_Radiant_Dawn/Version_Differences).",
+     "Choose Easy for a first run if new to the series; the Western Easy is the Japanese Normal (https://tcrf.net/Fire_Emblem:_Radiant_Dawn/Version_Differences)."
+    ]
+   },
+   {
+    "game_id": 1443,
+    "best": {
+     "name": "Fire Emblem Awakening (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2012 3DS game that turned the series into a major success. Chrom and the avatar Robin fight in Ylisse, the old Archanea continent two thousand years later. It brought Casual mode to the West, pair-up, marriages and child units, and became the template for Fates and Heroes.",
+    "pros": [
+     "Casual or Classic choice and three difficulties make it the most flexible entry for new players.",
+     "Pair-up and supports between almost any pair give each army its own story.",
+     "Paralogues and child characters add a lot of optional content."
+    ],
+    "cons": [
+     "Pair-up makes the game easy to break on Normal.",
+     "The story is thin, with a time-travel plot that relies on the Archanea backstory."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem Awakening (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "The only release, on cartridge for any 3DS or 2DS."
+      ],
+      "cons": [
+       "Since the 3DS eShop closed on 27 March 2023, the digital game and its DLC maps and characters can no longer be bought (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/)."
+      ],
+      "verdict": "The only way to play it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Check enemy threat ranges at the start of each turn, and give units their own healing items, since healers cannot reach everyone (https://kotaku.com/tips-for-playing-fire-emblem-awakening-5981450).",
+     "Wait until level 20 before promoting a unit with a Master Seal for better stats (https://kotaku.com/tips-for-playing-fire-emblem-awakening-5981450).",
+     "Pair units on the same square to build supports: marriages unlock the child paralogues (https://kotaku.com/tips-for-playing-fire-emblem-awakening-5981450)."
+    ]
+   },
+   {
+    "game_id": 24220,
+    "best": {
+     "name": "Fire Emblem Fates: Special Edition (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Fates (2015 in Japan, 2016 in the West) splits one story into three campaigns. Corrin, raised by the kingdom of Nohr but born into the royal family of Hoshido, chooses a side in chapter 6: Birthright (Hoshido), Conquest (Nohr) or Revelation (neither). Each is a full game. Game Informer recommends Birthright for newcomers, Conquest for veterans, and Revelation last (https://gameinformer.com/b/features/archive/2016/02/17/this-is-the-best-order-to-play-fire-emblem-fates). The Western release removed the touch-screen petting mini-game but kept its rewards (https://www.nintendolife.com/news/2016/02/heres_exactly_what_has_changed_with_fire_emblem_fates_skinship_petting_mode).",
+    "pros": [
+     "Conquest has some of the best map design in the series, with objectives beyond routing the enemy.",
+     "Revelation's maps add restricted visibility, moving platforms and locked doors (https://nintendolife.com/news/2016/03/dlc_review_fire_emblem_fates_revelation).",
+     "My Castle base, supports and child units give a lot to do between battles."
+    ],
+    "cons": [
+     "The story is weak across all three paths, and you only see all of it by playing all three.",
+     "Stuck on 3DS: Revelation and the DLC maps can no longer be bought (https://3ds.nintendolife.com/news/2022/07/fire-emblem-fates-sales-will-end-on-the-3ds-eshop-in-february-2023)."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem Fates: Special Edition (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "All three campaigns, Birthright, Conquest and Revelation, on one cartridge (https://gameinformer.com/b/features/archive/2016/02/17/this-is-the-best-order-to-play-fire-emblem-fates).",
+       "The only way left to get Revelation: as DLC it can no longer be bought after the 3DS eShop closed on 27 March 2023 (https://3ds.nintendolife.com/news/2022/07/fire-emblem-fates-sales-will-end-on-the-3ds-eshop-in-february-2023)."
+      ],
+      "cons": [
+       "A limited printing, now expensive second-hand.",
+       "Western version, without the Japanese touch-screen petting mini-game (https://www.nintendolife.com/news/2016/02/heres_exactly_what_has_changed_with_fire_emblem_fates_skinship_petting_mode)."
+      ],
+      "verdict": "The edition to look for if all three paths matter.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem Fates: Birthright or Conquest (3DS cartridge)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Each cartridge is a complete campaign of about the same length; Birthright is easier and suits newcomers, Conquest is the harder one with more varied objectives (https://gameinformer.com/b/features/archive/2016/02/17/this-is-the-best-order-to-play-fire-emblem-fates)."
+      ],
+      "cons": [
+       "The other two paths were sold as DLC and stopped being sold in March 2023 (https://3ds.nintendolife.com/news/2022/07/fire-emblem-fates-sales-will-end-on-the-3ds-eshop-in-february-2023). Already-bought DLC stays re-downloadable (https://3ds.nintendolife.com/news/2022/07/fire-emblem-fates-sales-will-end-on-the-3ds-eshop-in-february-2023)."
+      ],
+      "verdict": "Fine for one path: pick Conquest for challenge, Birthright for a gentler start.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem if (Japanese 3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the original stylus 'skinship' interaction in the private quarters, which the West removed (https://www.nintendolife.com/news/2016/02/heres_exactly_what_has_changed_with_fire_emblem_fates_skinship_petting_mode)."
+      ],
+      "cons": [
+       "Japanese only; the rewards are the same in the Western version, so nothing playable is lost by skipping it (https://www.nintendolife.com/news/2016/02/heres_exactly_what_has_changed_with_fire_emblem_fates_skinship_petting_mode)."
+      ],
+      "verdict": "Only for Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The choice of path comes in chapter 6, so a single cartridge plus DLC once allowed switching; today the path on the cartridge is the one you get unless the DLC was already bought (https://3ds.nintendolife.com/news/2022/07/fire-emblem-fates-sales-will-end-on-the-3ds-eshop-in-february-2023).",
+     "Play Revelation last, after at least one of the other paths (https://gameinformer.com/b/features/archive/2016/02/17/this-is-the-best-order-to-play-fire-emblem-fates)."
+    ]
+   },
+   {
+    "game_id": 26845,
+    "best": {
+     "name": "Fire Emblem: Three Houses (Switch, played on Switch 2)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The 2019 Switch game splits its time between teaching at Garreg Mach Monastery and fighting. As the professor Byleth, the player picks one of three houses, each led by a future ruler; five years later the war turns them against each other. The house choice decides the route, and there are four routes in all because the Black Eagles split in two. It is the most widely recommended starting point among the modern games.",
+    "pros": [
+     "Four routes that recast the same war from different sides.",
+     "The monastery and teaching system let any student train toward any class.",
+     "Recruiting students from other houses makes each run different."
+    ],
+    "cons": [
+     "Monastery chores repeat for 20 or more months per run.",
+     "Maps and enemy variety are weaker than the character writing; the same maps recur across routes."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: Three Houses (Switch, played on Switch 2)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Backward compatibility holds about 30fps where Switch 1 was unstable, and roughly halves loading times, for example battles load in 8 to 9 seconds instead of 24 to 25 (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe).",
+       "With the Expansion Pass: the Cindered Shadows side story (seven chapters, about 9 hours on Normal) and four Ashen Wolves recruitable in the main game (https://www.nintendoworldreport.com/review/52904/fire-emblem-three-houses-cindered-shadows-switch-dlc-review)."
+      ],
+      "cons": [
+       "No Switch 2 Edition or patch: resolution and image quality are unchanged (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "The best way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem: Three Houses (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The same game and DLC, still sold on the Switch eShop and on cartridge."
+      ],
+      "cons": [
+       "Unstable frame rate and long loads: about 24 seconds to enter a battle (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "Perfectly playable on a Switch 1, just slower.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "For a first run, Kotaku calls the Blue Lions the easiest house; the Black Eagles have two very different paths and suit a second run as well (https://kotaku.com/what-to-know-before-choosing-a-house-in-fire-emblem-th-1836797635).",
+     "The Ashen Wolves from the Expansion Pass become recruitable in the main game after chapter 2 of Cindered Shadows, by talking to them in Abyss (https://www.nintendoworldreport.com/review/52904/fire-emblem-three-houses-cindered-shadows-switch-dlc-review)."
+    ]
+   },
+   {
+    "game_id": 217550,
+    "best": {
+     "name": "Fire Emblem Engage (Switch, played on Switch 2)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Engage (2023) is a gameplay-first entry: Alear, the Divine Dragon, gathers Emblem Rings that summon heroes from earlier games (Marth, Ike, Lyn and others) to fuse with units. Its maps and combat are some of the series' strongest; its story is light. The $29.99 Expansion Pass adds more Emblems (Edelgard, Dimitri and Claude, Tiki, Hector, Soren, Camilla, Chrom and Robin, Veronica) and the Fell Xenologue story (https://nintendo.com/store/products/fire-emblem-engage-expansion-pass-switch).",
+    "pros": [
+     "Emblem rings and the Break mechanic make combat fast and tactical.",
+     "Strong map variety and a good Maddening difficulty for veterans."
+    ],
+    "cons": [
+     "A simple, predictable story and thin supports.",
+     "Part of its appeal is nostalgia for the Emblem heroes."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem Engage (Switch, played on Switch 2)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Loads in about half the time: story battles take 26 seconds instead of 40 to 45 (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe), with less hitching."
+      ],
+      "cons": [
+       "Still 30fps and unchanged resolution: no Switch 2 Edition had been announced in the sources checked (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "The best way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem Engage (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Already a steady 30fps on Switch 1 (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "cons": [
+       "Long loads, about 44 seconds from the dashboard to the title screen (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "Fine on a Switch 1.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The Expansion Pass's Fell Xenologue (wave 4) is a separate scenario with new maps and characters; the earlier waves add Emblems to the main game (https://nintendo.com/store/products/fire-emblem-engage-expansion-pass-switch)."
+    ]
+   },
+   {
+    "game_id": 366896,
+    "best": {
+     "name": "Fire Emblem: Fortune's Weave (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The 2026 Switch 2 game, released on 17 September (https://www.nintendolife.com/news/2026/09/video-digital-foundry-delivers-its-tech-analysis-of-fire-emblem-fortunes-weave). In the kingdom of Dagda, four protagonists (Cai, Leda, Deitrich and Theodora) compete in the Heroic Games for a wish, while a fifth figure, Eshmel, rewrites their timelines from a ruined future (https://www.nintendolife.com/reviews/nintendo-switch-2/fire-emblem-fortunes-weave). The reveal trailer teased a link to Three Houses (https://finalweapon.net/2025/09/12/fire-emblem-fortunes-weave-switch-2-reveal-three-houses-connection/). It adds Blaze Arts that cost HP, Combat Arts that wear weapons, Clash Battles and a turn-limited overworld; Nintendo Life gave it 8/10 and estimated about 80 hours (https://www.nintendolife.com/reviews/nintendo-switch-2/fire-emblem-fortunes-weave).",
+    "pros": [
+     "More than 80 fully voiced recruitable characters across four protagonists' stories (https://www.nintendolife.com/reviews/nintendo-switch-2/fire-emblem-fortunes-weave).",
+     "Players can switch between permadeath and casual modes, and a Mouse Mode allows point-and-click controls (https://www.nintendolife.com/reviews/nintendo-switch-2/fire-emblem-fortunes-weave)."
+    ],
+    "cons": [
+     "The later chapters drag, and the turn-limited overworld becomes grindy (https://www.nintendolife.com/reviews/nintendo-switch-2/fire-emblem-fortunes-weave).",
+     "Clash Battles are weak enough that Nintendo Life often used Auto-Battle (https://www.nintendolife.com/reviews/nintendo-switch-2/fire-emblem-fortunes-weave)."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem: Fortune's Weave (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "A locked 30fps with no drops, a 1440p target docked and 1080p handheld through reconstruction, and quick loading (https://www.nintendolife.com/news/2026/09/video-digital-foundry-delivers-its-tech-analysis-of-fire-emblem-fortunes-weave)."
+      ],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5321,
+    "best": {
+     "name": "Tokyo Mirage Sessions #FE Encore (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "An Atlus-developed RPG (Wii U 2015 in Japan, 2016 in the West; Switch Encore in 2020) that mixes Shin Megami Tensei and Persona-style dungeon crawling with Fire Emblem. Tokyo idols team up with Mirages that are versions of Fire Emblem characters (Chrom, Caeda, Tharja). It has no strategy maps: battles are turn-based with chain 'sessions'. Voice acting is Japanese only (https://www.nintendolife.com/reviews/nintendo-switch/tokyo_mirage_sessions_fe_encore).",
+    "pros": [
+     "Fast, combo-driven turn-based combat.",
+     "A bright J-pop presentation with many songs and music videos."
+    ],
+    "cons": [
+     "Fire Emblem fans will find little of the series beyond names and cameos.",
+     "Plot and characters lean on idol-industry clichés."
+    ],
+    "versions": [
+     {
+      "name": "Tokyo Mirage Sessions #FE Encore (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Adds the EX Story with a new dungeon (Area of Aspiration), new songs, faster session attacks, and assists from Maiko, Tiki and Barry (https://www.nintendolife.com/reviews/nintendo-switch/tokyo_mirage_sessions_fe_encore).",
+       "Includes most Wii U DLC, such as the Mirage Hunter support dungeons (https://www.nintendolife.com/reviews/nintendo-switch/tokyo_mirage_sessions_fe_encore)."
+      ],
+      "cons": [
+       "Based on the Western Wii U version with its edited outfits, in every region including Japan (https://www.nintendolife.com/reviews/nintendo-switch/tokyo_mirage_sessions_fe_encore).",
+       "Capped at 720p including the UI, with shimmering, and no improvement on Switch 2 (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe).",
+       "Missing the Wii U's Hot Spring swimsuit DLC set (https://www.nintendolife.com/reviews/nintendo-switch/tokyo_mirage_sessions_fe_encore)."
+      ],
+      "verdict": "The version to play: more content and still sold.",
+      "avoid": null
+     },
+     {
+      "name": "Tokyo Mirage Sessions #FE (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The Japanese Wii U release is the only uncut version, with the original outfits and the third dungeon's swimsuit and lingerie photo shoots (https://kotaku.com/tokyo-mirage-sessions-for-switch-is-the-western-version-1839137769)."
+      ],
+      "cons": [
+       "The Western Wii U release already has the same edits as Encore: covered-up costumes, characters aged up one year and the photo shoots changed to streetwear (https://kotaku.com/tokyo-mirage-sessions-for-switch-is-the-western-version-1839137769).",
+       "No EX Story, and the Wii U eShop has closed (https://www.cgmagonline.com/articles/columns/wii-u-3ds-eshops-close/)."
+      ],
+      "verdict": "Only the Japanese disc offers something Encore does not; otherwise play Encore.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 26769,
+    "best": {
+     "name": "Fire Emblem Warriors (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "A 2017 Koei Tecmo musou crossover: hack-and-slash battles against hundreds of soldiers, with Fire Emblem's weapon triangle and pair-up, starring Marth, Chrom, Corrin and many others around two new twins, Rowan and Lianna.",
+    "pros": [
+     "Familiar heroes from Shadow Dragon, Awakening and Fates in fast action combat.",
+     "History mode recreates famous battles from the main games."
+    ],
+    "cons": [
+     "A thin original story.",
+     "The cast focuses on Archanea, Awakening and Fates; DLC added Three Houses characters later."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem Warriors (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Much better looking than the New 3DS version (https://www.nintendolife.com/news/2017/09/video_heres_how_the_switch_and_new_3ds_versions_of_fire_emblem_warriors_compare_to_each_other).",
+       "On Switch 2, both its 30fps Quality and 60fps Performance modes hold their targets, with halved loading (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "cons": [
+       "On Switch 1, neither mode always held its target (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "The version to play, ideally on Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem Warriors (New 3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable on New 3DS hardware."
+      ],
+      "cons": [
+       "Takes a large hit in visual quality compared with Switch (https://www.nintendolife.com/news/2017/09/video_heres_how_the_switch_and_new_3ds_versions_of_fire_emblem_warriors_compare_to_each_other).",
+       "Runs only on the New 3DS family, not on older 3DS models."
+      ],
+      "verdict": "Skip it unless the New 3DS is the only system available.",
+      "avoid": "A heavily downgraded version of a game that is still sold on Switch."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 191396,
+    "best": {
+     "name": "Fire Emblem Warriors: Three Hopes (Switch, played on Switch 2)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "A 2022 musou spin-off of Three Houses that retells the Fódlan war from an alternate start: the mercenary Shez joins one of the three houses. It plays like a Warriors game but borrows the monastery-style camp, supports and class system.",
+    "pros": [
+     "Three new routes that work as an alternate take on Three Houses' story.",
+     "The camp and support system carry over Three Houses' character focus."
+    ],
+    "cons": [
+     "Requires Three Houses to make sense of its characters.",
+     "Repetitive mission structure over three long routes."
+    ],
+    "versions": [
+     {
+      "name": "Fire Emblem Warriors: Three Hopes (Switch, played on Switch 2)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "The biggest improvement of any Fire Emblem game on Switch 2: it often reaches 60fps instead of the 30s, and loading drops from 45 to about 20 seconds at start-up (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "cons": [
+       "No higher resolution or better anti-aliasing (https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+      ],
+      "verdict": "The best way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Fire Emblem Warriors: Three Hopes (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Up to 1080p docked (https://gonintendo.com/contents/5408-digital-foundry-dives-into-the-technical-side-of-fire-emblem-warriors-three-hopes)."
+      ],
+      "cons": [
+       "Around 648p and blurry handheld, around 30fps with dips during special attacks (https://gonintendo.com/contents/5408-digital-foundry-dives-into-the-technical-side-of-fire-emblem-warriors-three-hopes)."
+      ],
+      "verdict": "Playable but rough on a Switch 1.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first, then backwards",
+    "preferred": true,
+    "preferred_why": "The games are almost all self-contained, the early ones have aged badly and several are Japan-only, so release order starts with the weakest experience. This order starts with the most approachable modern games, then goes back to the GBA and Tellius games once the rules are familiar, and leaves the Japan-only games for last.",
+    "why": "A curated path from the most approachable games to the hardest and least accessible.",
+    "games": [
+     {
+      "game_id": 26845,
+      "note": "Start here, Blue Lions on a first run."
+     },
+     {
+      "game_id": 217550,
+      "note": "Better maps and combat, lighter story."
+     },
+     {
+      "game_id": 366896,
+      "note": "The newest game, on Switch 2."
+     },
+     {
+      "game_id": 1439,
+      "note": "Switch Online; Lyn's story is a tutorial."
+     },
+     {
+      "game_id": 1440,
+      "note": "Switch Online; forgiving thanks to optional battles."
+     },
+     {
+      "game_id": 1441,
+      "note": "Switch 2 GameCube library."
+     },
+     {
+      "game_id": 1442,
+      "note": "Wii only; play on Easy if new."
+     },
+     {
+      "game_id": 1443,
+      "note": "3DS cartridge."
+     },
+     {
+      "game_id": 26840,
+      "note": "3DS cartridge."
+     },
+     {
+      "game_id": 24220,
+      "note": "Conquest for challenge; Revelation needs the Special Edition now."
+     },
+     {
+      "game_id": 191396,
+      "note": "After Three Houses."
+     },
+     {
+      "game_id": 1444,
+      "note": "No Casual mode."
+     },
+     {
+      "game_id": 1438,
+      "note": "Japanese only; after The Blazing Blade."
+     },
+     {
+      "game_id": 1436,
+      "note": "Japanese only."
+     },
+     {
+      "game_id": 1437,
+      "note": "Japanese only, very hard."
+     },
+     {
+      "game_id": 1445,
+      "note": "Japanese only."
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every game in this guide by original release.",
+    "games": [
+     {
+      "game_id": 1433,
+      "note": null
+     },
+     {
+      "game_id": 1434,
+      "note": null
+     },
+     {
+      "game_id": 1435,
+      "note": null
+     },
+     {
+      "game_id": 1436,
+      "note": null
+     },
+     {
+      "game_id": 1437,
+      "note": null
+     },
+     {
+      "game_id": 1438,
+      "note": null
+     },
+     {
+      "game_id": 1439,
+      "note": null
+     },
+     {
+      "game_id": 1440,
+      "note": null
+     },
+     {
+      "game_id": 1441,
+      "note": null
+     },
+     {
+      "game_id": 1442,
+      "note": null
+     },
+     {
+      "game_id": 1444,
+      "note": null
+     },
+     {
+      "game_id": 1445,
+      "note": null
+     },
+     {
+      "game_id": 1443,
+      "note": null
+     },
+     {
+      "game_id": 24220,
+      "note": null
+     },
+     {
+      "game_id": 5321,
+      "note": null
+     },
+     {
+      "game_id": 26840,
+      "note": null
+     },
+     {
+      "game_id": 26769,
+      "note": null
+     },
+     {
+      "game_id": 26845,
+      "note": null
+     },
+     {
+      "game_id": 191396,
+      "note": null
+     },
+     {
+      "game_id": 217550,
+      "note": null
+     },
+     {
+      "game_id": 366896,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "By world and chronology",
+    "why": "The worlds are separate, so this groups the games by continent and puts each world's games in story order.",
+    "games": [
+     {
+      "game_id": 1444,
+      "note": "Archanea: Marth's first war (or the 1990 original, 1433)."
+     },
+     {
+      "game_id": 26840,
+      "note": "Valentia: happens around the same time as Marth's wars (or Gaiden, 1434)."
+     },
+     {
+      "game_id": 1445,
+      "note": "Archanea: Marth's second war (or Mystery of the Emblem, 1435)."
+     },
+     {
+      "game_id": 1443,
+      "note": "Archanea's far future, as Ylisse."
+     },
+     {
+      "game_id": 1436,
+      "note": "Jugdral, first and second generation."
+     },
+     {
+      "game_id": 1437,
+      "note": "Jugdral: during Genealogy's second generation."
+     },
+     {
+      "game_id": 1439,
+      "note": "Elibe, twenty years before The Binding Blade."
+     },
+     {
+      "game_id": 1438,
+      "note": "Elibe."
+     },
+     {
+      "game_id": 1440,
+      "note": "Magvel, standalone."
+     },
+     {
+      "game_id": 1441,
+      "note": "Tellius."
+     },
+     {
+      "game_id": 1442,
+      "note": "Tellius, three years later."
+     },
+     {
+      "game_id": 24220,
+      "note": "Standalone world."
+     },
+     {
+      "game_id": 26845,
+      "note": "Fódlan."
+     },
+     {
+      "game_id": 191396,
+      "note": "Fódlan, alternate retelling."
+     },
+     {
+      "game_id": 366896,
+      "note": "Dagda, linked to Three Houses' world."
+     },
+     {
+      "game_id": 217550,
+      "note": "Standalone world (Elyos)."
+     },
+     {
+      "game_id": 26769,
+      "note": "Crossover, outside continuity."
+     },
+     {
+      "game_id": 5321,
+      "note": "Modern Tokyo, outside continuity."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Most games since Awakening offer Casual mode, where fallen units return after the chapter, and Classic mode with permadeath. Echoes adds a limited rewind (https://www.nintendolife.com/reviews/3ds/fire_emblem_echoes_shadows_of_valentia), and Switch Online releases add rewind to the GBA and Super Famicom games (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+   "The 3DS games (Awakening, Fates, Echoes) and their DLC can no longer be bought digitally since 27 March 2023; buy cartridges, and remember that DLC already bought can still be downloaded again (https://3ds.nintendolife.com/news/2022/07/fire-emblem-fates-sales-will-end-on-the-3ds-eshop-in-february-2023)."
+  ],
+  "fun_facts": [
+   "Of the eight Fire Emblem titles in Switch Online's libraries, only The Blazing Blade, The Sacred Stones and Path of Radiance are in English; the others are in Japan's apps only (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube, https://www.rpgsite.net/feature/17866-fire-emblem-three-houses-switch-2-upgrade-performance-load-times-backward-compatibility-warriors-engage-hopes-fe)."
+  ],
+  "uncertain": [
+   "No Switch 2 Edition or patch for Three Houses or Engage was found; the RPG Site test is from mid-2025, and nothing later was confirmed.",
+   "Radiant Dawn's current second-hand price was not checked; only Path of Radiance's (regularly over $200) was sourced.",
+   "Whether Path of Radiance on the Switch 2 GameCube library has rewind, and whether its Western release is the same everywhere, was not confirmed.",
+   "Localisation changes in Three Houses were not researched; no content cut was confirmed either way.",
+   "Fire Emblem Warriors' New 3DS resolution and frame rate were not confirmed; only Nintendo Life's statement that it looks much worse was sourced. That it requires a New 3DS rather than any 3DS is from general knowledge.",
+   "The current state of fan translations for Genealogy, The Binding Blade, New Mystery and Gaiden was not checked; only Thracia 776's 2019 translation was sourced.",
+   "The contents of the European Fates Limited Edition (whether it includes all three paths) were not checked.",
+   "Whether Fortune's Weave has paid DLC was not found in the review read.",
+   "Fortune's Weave's exact story connection to Three Houses is based on the reveal coverage only.",
+   "New Mystery of the Emblem being the first game with Casual mode is from general knowledge, not a source checked here.",
+   "Release dates for the Japanese Virtual Console versions were not listed in the source used."
+  ]
+ }
+]
