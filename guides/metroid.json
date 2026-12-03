@@ -1,0 +1,1091 @@
+[
+ {
+  "format": 2,
+  "id": 756,
+  "franchise": "Metroid",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Nintendo's science-fiction exploration series about the bounty hunter Samus Aran. Its 2D games, from Metroid (1986) to Metroid Dread (2021), set the template for interconnected maps opened up by new abilities that the genre name 'Metroidvania' half comes from. In 2002 Retro Studios moved it into first person with Metroid Prime, which became its own trilogy and returned with Metroid Prime 4: Beyond in 2025. Two of the 2D games have been remade (Metroid as Zero Mission, Metroid II as Samus Returns), and the remakes are usually the better way to play them. The story is loose: each game is a self-contained mission, but the 2D games follow one timeline (the Metroid species, the Chozo, the X Parasites) and the Prime games slot in between the first and second 2D games.",
+  "evolution": [
+   {
+    "period": "1986-1994",
+    "title": "The 2D foundation",
+    "text": "Metroid launched on the Famicom Disk System in 1986, with save files, and on the NES in 1987, with passwords instead (https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system). Metroid II (Game Boy, 1991) turns the formula into a hunt for 40 Metroids on their home planet. Super Metroid (SNES, 1994) adds a map, a fluid move set and a carefully built world, and is still the reference point for the genre. All three are on Switch Online today (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+   },
+   {
+    "period": "2002-2007",
+    "title": "Fusion, Zero Mission and the Prime trilogy",
+    "text": "After eight years away, 2002 brought two games on the same day in North America: Metroid Fusion (GBA), a more directed 2D game, and Metroid Prime (GameCube), Retro Studios' first-person adventure. Zero Mission (GBA, 2004) remade the NES game. Prime 2: Echoes (2004) and Prime 3: Corruption (Wii, 2007, with pointer aiming) finished the trilogy, and the DS got two Prime spin-offs, Hunters and Pinball. Metroid Prime: Trilogy (Wii, 2009) collected the three Prime games with Wii controls (https://metroid.retropixel.net/games/mprime/versions.php)."
+   },
+   {
+    "period": "2010-2017",
+    "title": "Experiments and a quiet spell",
+    "text": "Metroid: Other M (Wii, 2010), co-developed with Team Ninja, tried a story-led, cinematic Samus and divided players (https://www.nintendolife.com/reviews/wii/metroid_other_m). Metroid Prime: Federation Force (3DS, 2016) was a co-op shooter without Samus as the lead and was poorly received by many fans (https://www.nintendolife.com/news/2016/08/round_up_metroid_prime_federation_force_predictably_divides_opinion). The same summer, a fan remake of Metroid II, AM2R, was released and then taken down by Nintendo (https://www.nintendolife.com/news/2016/08/nintendo_issues_takedown_notices_for_impressive_fan-made_metroid_ii_remake_am2r). The official remake, MercurySteam's Samus Returns, followed on 3DS in 2017 (https://www.nintendolife.com/reviews/3ds/metroid_samus_returns)."
+   },
+   {
+    "period": "2021 on",
+    "title": "Dread, Remastered, Prime 4 and Ravenous",
+    "text": "MercurySteam's Metroid Dread (Switch, 2021) closed the 2D story arc that began in 1986. Metroid Prime Remastered (Switch, 2023) rebuilt the first Prime's visuals and controls (https://www.nintendolife.com/news/2023/02/video-digital-foundrys-technical-analysis-of-metroid-prime-remastered). Metroid Prime 4: Beyond arrived in December 2025 on Switch and as a Switch 2 Edition (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition). Prime 2 and 3 have still not been re-released on Switch (https://comicbook.com/gaming/news/metroid-prime-2-3-remasters-switch-2). A new 2D game, Metroid Ravenous, was announced in September 2026 for Switch 2, out 28 January 2027 (https://www.gamespress.com/NINTENDO-DIRECT-REVEALS-METROID-RAVENOUS-KIRBY-AND-THE-WORLD-BEYOND-AN)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 15698,
+   "why": "Metroid Dread is the most approachable modern 2D Metroid: tight controls, a clear map, checkpoints before every boss, and it is still sold on Switch. It also ends the story the 2D games have built since 1986, with a short recap at the start. For a first-person start, Metroid Prime Remastered."
+  },
+  "games": [
+   {
+    "game_id": 342602,
+    "best": {
+     "name": "Metroid: Zero Mission (GBA, Switch Online)",
+     "platforms": [
+      "GBA",
+      "Switch"
+     ]
+    },
+    "why": "The first Metroid: Samus explores the planet Zebes, finds upgrades that open new routes, and destroys Mother Brain. It invented the series' structure and its ending reveal, but it has no map, many corridors look alike, and Samus starts every session with 30 energy. Zero Mission (2004) remakes it with a map, hints, a reworked layout and a new final chapter, and is the better game for almost everyone. Play the NES original as history.",
+    "pros": [
+     "The core idea of the series is already here: a single connected world, ability gates and hidden upgrades.",
+     "Hirokazu Tanaka's sparse, unsettling music, unusual for a 1986 game."
+    ],
+    "cons": [
+     "No map, and many rooms are near copies of each other, so getting lost is part of the design.",
+     "Continuing resets Samus to 30 energy, which means long refill sessions on weak enemies.",
+     "Samus cannot shoot downward or crouch, which makes small enemies frustrating."
+    ],
+    "versions": [
+     {
+      "name": "Metroid: Zero Mission (GBA, Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "A full remake: in-game map, Chozo statues that hint at the next goal, new bosses and a new final section after Mother Brain.",
+       "In Switch Online's GBA library (Expansion Pack) since 18 June 2024 (https://gameinformer.com/nintendo-direct/2024/06/18/metroid-perfect-dark-zelda-and-turok-come-to-nintendo-switch-online)."
+      ],
+      "cons": [
+       "Changes the original's layout, so it is not a faithful way to see the 1986 game."
+      ],
+      "verdict": "The way to play the first Metroid. See its own entry.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid (NES, Switch Online)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "In Switch Online's NES library since November 2018, with suspend points and rewind; two 'SP' versions that start at the Ridley and Mother Brain fights were added in December 2018 and February 2019 (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "Suspend points remove the need for the NES password system."
+      ],
+      "cons": [
+       "The NES version, with the thinner music of the cartridge sound chip (https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system)."
+      ],
+      "verdict": "The easiest way to play the original as it was in the West.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid (Famicom Disk System)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Saves to disk instead of the NES version's long passwords, and uses the Disk System's extra sound channel for richer music (https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system)."
+      ],
+      "cons": [
+       "Japan only, needs the Disk System add-on, and its text is in Japanese."
+      ],
+      "verdict": "For collectors and anyone curious how the music was meant to sound.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid (NES cartridge)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original Western release."
+      ],
+      "cons": [
+       "Progress is kept with long passwords instead of saves (https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system)."
+      ],
+      "verdict": "Only for collectors; Switch Online is the same game with suspend points.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Zero Mission, which covers the same story with a map and better controls. Worth an hour for history.",
+    "tips": [
+     "Bombs and missiles reveal many hidden passages; when stuck, bomb floors and shoot walls in dead ends.",
+     "Draw a map or keep one open: the game never shows where Samus is."
+    ],
+    "fun_facts": [
+     "Finishing quickly reveals that Samus is a woman, a surprise in 1986; the fastest endings show her without the suit."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1107,
+    "best": {
+     "name": "Metroid: Zero Mission (GBA, Switch Online)",
+     "platforms": [
+      "GBA",
+      "Switch"
+     ]
+    },
+    "why": "Nintendo's 2004 remake of the first Metroid, built on Fusion's engine. It keeps the setting (Brinstar, Norfair, Kraid, Ridley, Tourian) but reworks the layout around Super Metroid's moves, adds a map, Chozo statues that point to the next goal, new bosses, and a stealth chapter after Mother Brain in which Samus loses her suit. It is short, a few hours, and built for replays and fast completion times. On Switch Online it runs the GBA game with suspend points, and the gallery that originally needed a link to Fusion is already open (https://www.nintendolife.com/news/2024/06/psa-metroid-zero-missions-fusion-gallery-is-already-unlocked-on-switch).",
+    "pros": [
+     "The best-controlling of the GBA games, with wall jumps, the Speed Booster and the Shinespark.",
+     "Sequence breaking is encouraged: many upgrades can be reached early with skill.",
+     "The final chapter adds a new area and changes the pace completely."
+    ],
+    "cons": [
+     "Short, and the hints make the main route easy to follow.",
+     "The stealth chapter is linear and can feel restrictive next to the rest."
+    ],
+    "versions": [
+     {
+      "name": "Metroid: Zero Mission (GBA, Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Switch Online's GBA library (Expansion Pack) since 18 June 2024 (https://gameinformer.com/nintendo-direct/2024/06/18/metroid-perfect-dark-zelda-and-turok-come-to-nintendo-switch-online), with suspend points and rewind.",
+       "The Fusion gallery is unlocked from the start, no link cable needed (https://www.nintendolife.com/news/2024/06/psa-metroid-zero-missions-fusion-gallery-is-already-unlocked-on-switch)."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier, not just the base subscription."
+      ],
+      "verdict": "The version to play today.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid: Zero Mission (GBA cartridge)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Beating the game unlocks the full NES Metroid on the cartridge."
+      ],
+      "cons": [
+       "The Fusion gallery needs a second GBA, a Fusion cartridge and a link cable (https://www.nintendolife.com/news/2024/06/psa-metroid-zero-missions-fusion-gallery-is-already-unlocked-on-switch).",
+       "The unlit original GBA screen is hard to see."
+      ],
+      "verdict": "For anyone with the hardware; the bundled NES game is a nice extra.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid: Zero Mission (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Played on a TV or the GamePad (https://www.nintendolife.com/reviews/wiiu-eshop/metroid_zero_mission_gba)."
+      ],
+      "cons": [
+       "The Wii U eShop stopped selling games in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only if it is already downloaded on a Wii U.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid (NES original)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The original layout and music, on Switch Online's NES library."
+      ],
+      "cons": [
+       "No map, no hints and passwords on the NES cartridge."
+      ],
+      "verdict": "History; see the Metroid entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Beat it once on Normal, then try Hard mode and faster times: the ending image changes with completion time and item percentage.",
+     "Unknown Items found early cannot be used until after the Mother Brain fight; that is intended."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1102,
+    "best": {
+     "name": "Metroid: Samus Returns (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Metroid II sends Samus to SR388 to wipe out the Metroids, area by area: killing the required number lowers the planet's acid and opens the next zone. It introduced the Metroid life cycle (Alpha, Gamma, Zeta, Omega) and the hatchling that sets up Super Metroid. The Game Boy original is cramped, monochrome and has no map. MercurySteam's 2017 remake, Samus Returns, rebuilds it with a map, a melee counter, free aiming and new abilities, and is the better game, though it is stuck on 3DS. The fan remake AM2R (2016) is also widely played, but it is unofficial and Nintendo had it taken down (https://www.nintendolife.com/news/2016/08/nintendo_issues_takedown_notices_for_impressive_fan-made_metroid_ii_remake_am2r).",
+    "pros": [
+     "The Metroid hunt gives the game a clear goal and a count to track.",
+     "The quiet, ambient soundtrack and the ending with the hatchling are memorable."
+    ],
+    "cons": [
+     "The Game Boy screen shows little of each room, and caves look alike without a map.",
+     "The Metroid fights repeat with small variations."
+    ],
+    "versions": [
+     {
+      "name": "Metroid: Samus Returns (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "A full reimagining: new map layout, Super Metroid upgrades like the Grapple Beam and Power Bombs, four Aeion abilities, a melee counter and 360-degree free aim (https://www.nintendolife.com/reviews/3ds/metroid_samus_returns).",
+       "Rated 10/10 by Nintendo Life (https://www.nintendolife.com/reviews/3ds/metroid_samus_returns)."
+      ],
+      "cons": [
+       "3DS only, and since the 3DS eShop closed in March 2023 it is only sold as a cartridge (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172).",
+       "The counter is so strong that many enemies are built around it."
+      ],
+      "verdict": "The way to play Metroid II for anyone with a 3DS. See its own entry.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid II: Return of Samus (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "In Switch Online's Game Boy library since 8 February 2023 (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), with suspend points that ease the long trips between save points.",
+       "The original design, short at about five hours."
+      ],
+      "cons": [
+       "No map, a small view of each room, and monochrome graphics."
+      ],
+      "verdict": "The choice without a 3DS, or for anyone curious about the original; keep a fan map handy.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid II: Return of Samus (Game Boy cartridge / 3DS Virtual Console)",
+      "platforms": [
+       "Game Boy",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "On a Game Boy Color the game shows a built-in colour palette (https://www.inverse.com/gaming/metroid-2-return-of-samus-nintendo-switch-online)."
+      ],
+      "cons": [
+       "The 3DS Virtual Console version is no longer sold (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for existing owners of the hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The Metroid counter at the bottom of the screen tells how many are left in the current zone; a tremor means the acid level has dropped somewhere."
+    ],
+    "fun_facts": [
+     "AM2R ('Another Metroid 2 Remake') was released in August 2016 after years of development and was taken down by Nintendo within days (https://www.nintendolife.com/news/2016/08/nintendo_issues_takedown_notices_for_impressive_fan-made_metroid_ii_remake_am2r)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 37140,
+    "best": {
+     "name": "Metroid: Samus Returns (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "MercurySteam's 2017 remake of Metroid II, and the studio's audition for Metroid Dread. It keeps the original's structure (hunt 40 Metroids to lower the acid and open new zones) but redesigns the whole map, adds Super Metroid's Grapple Beam, Super Missiles and Power Bombs, free aiming, a melee counter and four Aeion abilities such as the Scan Pulse that reveals the map (https://www.nintendolife.com/reviews/3ds/metroid_samus_returns). It is several times longer than the Game Boy game and adds a new final boss. Compared with the original, it is the better game in every way except faithfulness. See Metroid II for the full version comparison.",
+    "pros": [
+     "Free aim and the counter make combat more active than in any earlier 2D Metroid.",
+     "The Aeion abilities give exploration new tools without breaking the original's structure.",
+     "Uses the 3DS's 3D effect for background detail."
+    ],
+    "cons": [
+     "Combat leans on waiting for enemies to charge so they can be countered.",
+     "The 40 Metroid fights still repeat, even with the new variations."
+    ],
+    "versions": [
+     {
+      "name": "Metroid: Samus Returns (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "The only release of the remake; the Samus amiibo unlocks a harder Fusion mode (https://www.nintendolife.com/reviews/3ds/metroid_samus_returns)."
+      ],
+      "cons": [
+       "Not on Switch; the digital version can no longer be bought since the 3DS eShop closed in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "The best way to play Metroid II's story.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid II: Return of Samus (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Available on Switch Online (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "cons": [
+       "No map, monochrome, much smaller."
+      ],
+      "verdict": "The fallback without a 3DS.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Use the Scan Pulse in every new area: it fills in the map and highlights breakable blocks.",
+     "The counter (X when an enemy flashes) is the fastest way through most fights, especially against charging Metroids."
+    ],
+    "fun_facts": [],
+    "requires": "A 3DS or 2DS family system."
+   },
+   {
+    "game_id": 1103,
+    "best": {
+     "name": "Super Metroid (SNES, Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch"
+     ]
+    },
+    "why": "Samus returns to a rebuilt Zebes to rescue the baby Metroid from Ridley. Super Metroid is the series' 2D masterpiece: an automap, a large world that loops back on itself, environmental storytelling with almost no text, and an ending that pays off the Metroid II hatchling. Its move set (wall jumps, the Speed Booster, the Shinespark) rewards skill and makes it a speedrunning staple. Every version is the same game; the choice is about convenience and region.",
+    "pros": [
+     "The world design rewards exploration and allows many shortcuts and sequence breaks.",
+     "Atmosphere built from music and level art alone, with very little text.",
+     "Bosses like Kraid, Ridley and the final fight are still among the series' best."
+    ],
+    "cons": [
+     "The default controls assign separate buttons to run, jump, shoot and item select, which takes time to learn; the options menu allows remapping.",
+     "Wall jumps are hard to pull off at first, and the game never really teaches them."
+    ],
+    "versions": [
+     {
+      "name": "Super Metroid (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the SNES library since its launch on 5 September 2019 (https://www.gamespot.com/articles/all-20-snes-games-coming-to-nintendo-switch-online/1100-6469642/), with suspend points and rewind.",
+       "The cheapest way to play it today, on any Switch or Switch 2."
+      ],
+      "cons": [
+       "Needs a subscription."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Super Metroid (New 3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The European release is the 60Hz version, unlike the European Wii and Wii U downloads, and it has an original-resolution display mode (https://www.nintendolife.com/reviews/new-3ds/super_metroid_snes)."
+      ],
+      "cons": [
+       "New 3DS only, and no longer sold since the 3DS eShop closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Fine for existing downloads.",
+      "avoid": null
+     },
+     {
+      "name": "Super Metroid (Wii and Wii U Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released in 2007 on Wii and 2013 on Wii U (https://www.nintendolife.com/reviews/new-3ds/super_metroid_snes)."
+      ],
+      "cons": [
+       "Both shops are closed, and the European downloads were not the 60Hz version (https://www.nintendolife.com/reviews/new-3ds/super_metroid_snes)."
+      ],
+      "verdict": "Only for existing downloads, and in Europe the 3DS or Switch versions run at the right speed.",
+      "avoid": "European Wii and Wii U downloads run the slower 50Hz version."
+     },
+     {
+      "name": "Super Metroid (SNES cartridge)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware, with battery saves."
+      ],
+      "cons": [
+       "PAL cartridges run at 50Hz, slower than the Japanese and North American versions."
+      ],
+      "verdict": "For collectors; an NTSC cartridge for the intended speed.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The X-Ray Scope (in the item menu once found) reveals hidden blocks and passages; use it whenever stuck.",
+     "Some friendly creatures demonstrate techniques: the Etecoons show the wall jump and the Dachora shows the Shinespark."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1104,
+    "best": {
+     "name": "Metroid Fusion (GBA, Switch Online)",
+     "platforms": [
+      "GBA",
+      "Switch"
+     ]
+    },
+    "why": "Samus, infected by the X Parasite and saved by a vaccine made from Metroid cells, explores a research station while an X copy of her old self, the SA-X, hunts her. Fusion is the most directed 2D Metroid: a ship computer gives orders and sectors open in sequence, which suits its horror-tinged story and its sense of being chased. It has a single release design across all versions; the choice is between Switch Online, the cartridge and old Virtual Console downloads.",
+    "pros": [
+     "The SA-X encounters are tense scripted moments the series had not tried before.",
+     "Some of the hardest bosses in 2D Metroid, such as Nightmare and Yakuza.",
+     "Story told through the ship computer and Samus' monologues, without slowing the action much."
+    ],
+    "cons": [
+     "Much more linear than Super Metroid: exploration happens within sectors, rarely across them.",
+     "Few opportunities for sequence breaking."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Fusion (GBA, Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Switch Online's GBA library (Expansion Pack) since 8 March 2023 (https://www.gematsu.com/2023/03/game-boy-advance-nintendo-switch-online-adds-metroid-fusion-on-march-8), with suspend points and rewind."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid Fusion (GBA cartridge)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Links with the GameCube Metroid Prime to unlock the Fusion Suit and the NES Metroid in Prime, and with Zero Mission for its gallery."
+      ],
+      "cons": [
+       "The original GBA screen is unlit."
+      ],
+      "verdict": "For collectors with the hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid Fusion (Wii U and 3DS Virtual Console)",
+      "platforms": [
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Wii U, and on 3DS for the 2011 Ambassador Program."
+      ],
+      "cons": [
+       "No longer sold (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for existing downloads.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Save stations and Navigation rooms are frequent; save before every boss door, as some fights end runs quickly.",
+     "When the SA-X appears, run and hide; fighting it is not possible until late in the game."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1105,
+    "best": {
+     "name": "Metroid Prime Remastered (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Retro Studios' first game moved Metroid into first person without losing what made it Metroid: Samus explores Tallon IV, scans creatures and ruins to piece together the story of the Chozo and the Space Pirates, and opens the world with Morph Ball, beams and visors. It is often ranked among the best games of its generation. Metroid Prime Remastered (2023) rebuilds every model, texture and light while keeping the layout and cutscenes nearly one to one, runs at a steady 60fps (900p docked, 600p handheld) (https://www.nintendolife.com/news/2023/02/video-digital-foundrys-technical-analysis-of-metroid-prime-remastered), and adds modern twin-stick controls. It is the version to play; the Wii Trilogy is the alternative for pointer aiming.",
+    "pros": [
+     "Scanning turns the world into a story: lore entries, enemy weaknesses and Chozo history all come from exploration.",
+     "Visors (Thermal, X-Ray) change how areas look and play.",
+     "Phendrana Drifts and the soundtrack are series highlights."
+    ],
+    "cons": [
+     "The Chozo Artifact hunt near the end sends Samus back across the whole map.",
+     "Backtracking between areas through long elevators and corridors.",
+     "Boss fights like Meta Ridley and Metroid Prime itself are long and punishing on the first try."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Prime Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "New lighting, models and textures throughout, at a stable 60fps in both modes (https://www.nintendolife.com/news/2023/02/video-digital-foundrys-technical-analysis-of-metroid-prime-remastered).",
+       "Four control schemes: new twin-stick (default), Classic (GameCube-style), motion pointer, and a hybrid; a GameCube controller works with an adapter (https://nintendolife.com/reviews/nintendo-switch/metroid-prime-remastered).",
+       "Expanded unlockable gallery with a sound test and 3D model viewer, and separate original and remaster concept art (https://nintendolife.com/reviews/nintendo-switch/metroid-prime-remastered).",
+       "Still sold on the eShop and as a cartridge, and plays on Switch 2 (https://www.nintendo.com/us/store/products/metroid-prime-remastered-switch/)."
+      ],
+      "cons": [
+       "Pointer controls are not as good as the Wii version's: no advanced sensitivity option, and the cursor needs re-centring (https://nintendolife.com/reviews/nintendo-switch/metroid-prime-remastered).",
+       "Some original detail was lost, such as on doors, and Phendrana's snowfall is toned down (https://nintendolife.com/reviews/nintendo-switch/metroid-prime-remastered).",
+       "Weapon bob and beam lighting are reduced (https://www.nintendolife.com/news/2023/02/video-digital-foundrys-technical-analysis-of-metroid-prime-remastered)."
+      ],
+      "verdict": "The version almost everyone should play.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid Prime (Metroid Prime: Trilogy, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Wii Remote pointer aiming modelled on Prime 3, 16:9 widescreen, bloom lighting and shorter door loading (https://metroid.retropixel.net/games/mprime/versions.php).",
+       "Comes with Prime 2 and Prime 3 on one disc."
+      ],
+      "cons": [
+       "Normal difficulty is easier than the GameCube's, and some voice clips and effects (Charge Beam particles, water ripples) are cut; the NES Metroid unlockable is gone (https://metroid.retropixel.net/games/mprime/versions.php).",
+       "The disc is out of print, and the Wii U eShop download, released 29 January 2015 (https://www.nintendoworldreport.com/news/39377/metroid-prime-trilogy-super-mario-galaxy-2-punch-out-plus-more-heading-to-wii-u-eshop), stopped being sold in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Best for pointer aiming, and the only way to play the whole trilogy on one system.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid Prime (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with the full original effects; linking a GBA with Metroid Fusion unlocks the Fusion Suit and the NES Metroid."
+      ],
+      "cons": [
+       "Lock-on controls that cannot aim while moving freely, and 4:3 at 480p at best.",
+       "Revisions differ: the PAL and later NTSC versions change some text, bosses and refill sizes (https://metroid.retropixel.net/games/mprime/versions.php)."
+      ],
+      "verdict": "For collectors and purists who want the original effects and controls.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Scan everything with a red outline: those entries are one-time chances to log story and creature data for 100%.",
+     "Hints appear on the map if Samus wanders too long; they can be turned off in options for more exploration."
+    ],
+    "fun_facts": [
+     "Metroid Prime and Metroid Fusion launched on the same day in North America, 18 November 2002."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1108,
+    "best": {
+     "name": "Metroid Prime 2: Echoes (Metroid Prime: Trilogy, Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Samus answers a distress call from Aether, a planet split into a Light and a Dark dimension, and must move between them to restore the Luminoth's energy. Echoes is the hardest and most intricate Prime game: the Dark world drains energy outside safe zones, the bosses are demanding, and the key hunt near the end is long. Two versions exist: GameCube (2004) and the Wii version in Prime Trilogy (and Japan's standalone New Play Control). The Wii version is the one to pick for its pointer controls and easier, fairer Normal mode. It has never been re-released on Switch, and no remaster had been announced by December 2026 (https://comicbook.com/gaming/news/metroid-prime-2-3-remasters-switch-2).",
+    "pros": [
+     "The Light and Dark worlds give the map two layers to work out.",
+     "Sanctuary Fortress is one of the best areas in the series.",
+     "Atmosphere and art direction are darker and stranger than in Prime."
+    ],
+    "cons": [
+     "Difficulty spikes, especially bosses like Boost Guardian and Spider Guardian.",
+     "The Sky Temple Key hunt near the end is tedious.",
+     "The Dark world's draining atmosphere slows exploration."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Prime 2: Echoes (Metroid Prime: Trilogy, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Pointer aiming like Prime 3, 16:9 widescreen, sharper textures and shorter door loading (https://www.metroid.retropixel.net/games/mprime2/versions.php).",
+       "Normal, Veteran and Hypermode replace Normal and Hard; the new Normal is easier, so several bosses are less punishing, and the Spring Ball helps in some fights (https://www.metroid.retropixel.net/games/mprime2/versions.php).",
+       "Scanned Log Book entries carry over to a new file, and extras unlock with credits earned in play (https://www.metroid.retropixel.net/games/mprime2/versions.php)."
+      ],
+      "cons": [
+       "The disc is out of print and expensive, and the Wii U download is no longer sold (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172).",
+       "Luminoth Lore entries were moved, so old guides for the GameCube version are partly wrong (https://www.metroid.retropixel.net/games/mprime2/versions.php)."
+      ],
+      "verdict": "The best way to play Echoes, on a Wii or Wii U.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid Prime 2: Echoes (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original balance, for those who want the full difficulty."
+      ],
+      "cons": [
+       "Lock-on controls, 4:3, and the harder original Normal mode (https://www.metroid.retropixel.net/games/mprime2/versions.php)."
+      ],
+      "verdict": "For purists and collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Dark Aether, stand in the light bubbles to recover energy; the Light Beam and Light Suit later make the dark world less dangerous.",
+     "Collect Sky Temple Keys whenever their location becomes reachable, to shorten the hunt at the end."
+    ],
+    "fun_facts": [],
+    "requires": "On Wii, a Wii Remote and Nunchuk."
+   },
+   {
+    "game_id": 1111,
+    "best": {
+     "name": "Metroid Prime 3: Corruption (Metroid Prime: Trilogy, Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The end of the Phazon story: Samus, corrupted by Phazon, fights alongside other bounty hunters and the Galactic Federation across several planets. Corruption was built for the Wii Remote, and its pointer aiming is still among the best on a Nintendo console. It is more linear and more action-focused than Prime and Echoes, with voiced characters and a gunship to travel between worlds. The Trilogy version is the same game with the menus and extras of the collection; neither is sold new today, and no Switch release had been announced by December 2026 (https://comicbook.com/gaming/news/metroid-prime-2-3-remasters-switch-2).",
+    "pros": [
+     "Pointer aiming that feels quick and precise.",
+     "Hypermode turns Phazon overload into a combat tool with a risk.",
+     "Varied planets and set pieces, including Skytown on Elysia."
+    ],
+    "cons": [
+     "More linear than the earlier Prime games.",
+     "Some motion gestures (pulling levers, turning handles) are slow novelties."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Prime 3: Corruption (Metroid Prime: Trilogy, Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Comes with Prime and Echoes on one disc, and was sold digitally on Wii U from January 2015 (https://www.nintendoworldreport.com/news/39377/metroid-prime-trilogy-super-mario-galaxy-2-punch-out-plus-more-heading-to-wii-u-eshop).",
+       "Shared credits system across all three games for unlocking extras."
+      ],
+      "cons": [
+       "Out of print on disc, and the Wii U download stopped being sold in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "The best way to play Corruption.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid Prime 3: Corruption (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The same game and controls, usually cheaper second-hand than the Trilogy disc."
+      ],
+      "cons": [
+       "Some extras used Friend Vouchers traded over WiiConnect24, a service that no longer runs."
+      ],
+      "verdict": "A fine, cheaper choice if the Trilogy is not at hand.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Set the aiming sensitivity to Advanced in options for faster turning.",
+     "Hypermode drains energy and can corrupt Samus if held too long; end it before the bar fills."
+    ],
+    "fun_facts": [],
+    "requires": "A Wii Remote and Nunchuk."
+   },
+   {
+    "game_id": 1110,
+    "best": {
+     "name": "Metroid Prime Hunters (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A DS first-person shooter in which Samus races six rival bounty hunters through the Alimbic Cluster. It has a short campaign and its real draw was online multiplayer with the hunters' unique weapons and alternate forms. Aiming with the stylus on the touch screen works well, though holding the DS that way gets tiring. Online play ended when Nintendo Wi-Fi Connection closed in 2014, so only the campaign and local multiplayer remain. A demo, Metroid Prime Hunters: First Hunt, came bundled with the first DS in 2004; it is not worth tracking down.",
+    "pros": [
+     "Stylus aiming is quick and accurate for a handheld shooter.",
+     "Each rival hunter has a distinct weapon and alternate form in multiplayer."
+    ],
+    "cons": [
+     "The campaign repeats areas and boss fights (the same Slench boss several times).",
+     "Holding the DS for stylus aiming is uncomfortable in long sessions."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Prime Hunters (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Local multiplayer still works, including single-card Download Play."
+      ],
+      "cons": [
+       "Online play is gone."
+      ],
+      "verdict": "The version to play, on a DS or 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid Prime Hunters (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Played on the GamePad's touch screen, released in Japan in 2015 and North America in June 2016 (https://www.nintendolife.com/news/2016/06/metroid_prime_hunters_hits_the_wii_u_virtual_console_in_north_america_tomorrow)."
+      ],
+      "cons": [
+       "No multiplayer, and no longer sold (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for existing downloads.",
+      "avoid": null
+     }
+    ],
+    "skip": "A spin-off with a thin story; fine to skip unless curious about the hunters or local multiplayer.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "A DS or 3DS family system."
+   },
+   {
+    "game_id": 1109,
+    "best": {
+     "name": "Metroid Prime Pinball (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A pinball game by Fuse Games in which Samus as the Morph Ball rolls through tables based on Metroid Prime's areas, with bosses and wall-jump and shooting mini-modes. It came bundled with a Rumble Pak in the GBA slot. Nintendo Life found its physics solid but the touch-screen nudge awkward (https://www.nintendolife.com/games/ds/metroid_prime_pinball/review). Its single release makes the choice easy.",
+    "pros": [
+     "Ball physics behave as expected, and the tables are full of Prime references.",
+     "Eight-player local battles from one cartridge."
+    ],
+    "cons": [
+     "Nudging the table means dragging a thumb on the touch screen, which is fiddly.",
+     "Few tables, so it repeats quickly."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Prime Pinball (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; the Rumble Pak only works in a DS or DS Lite, not a DSi or 3DS.",
+      "avoid": null
+     }
+    ],
+    "skip": "A pleasant pinball spin-off; optional for the series.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "A DS or 3DS family system; rumble needs the bundled Rumble Pak and a GBA slot."
+   },
+   {
+    "game_id": 1113,
+    "best": {
+     "name": "Metroid: Other M (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Set between Super Metroid and Fusion, Other M follows Samus aboard the Bottle Ship with her former commanding officer Adam Malkovich. Co-developed by Team Ninja and Yoshio Sakamoto, it is played with the Wii Remote held sideways in 3D, with a switch to first person by pointing at the screen. Its combat is fast, with dodges and finishing moves, and Nintendo Life rated it 9/10 (https://www.nintendolife.com/reviews/wii/metroid_other_m), but its long cutscenes, its portrayal of Samus and the rule that she waits for Adam's permission to use her own weapons made it the most divisive game in the series. It had one release.",
+    "pros": [
+     "Fast, flashy combat with dodges and finishing moves.",
+     "High production values for a Wii game, with strong boss fights."
+    ],
+    "cons": [
+     "Upgrades are unlocked by Adam's authorisation, not found, which removes much of the exploration (https://www.nintendolife.com/reviews/wii/metroid_other_m).",
+     "Long cutscenes, and a story many fans dislike.",
+     "Some scenes force a first-person search for a single small object before the game continues."
+    ],
+    "versions": [
+     {
+      "name": "Metroid: Other M (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; plays on a Wii or a Wii U.",
+      "avoid": null
+     }
+    ],
+    "skip": "Fine to skip: it fills in the story between Super Metroid and Fusion, but its design and storytelling are the series' weakest, and the 2D and Prime games do not depend on it.",
+    "tips": [
+     "Hold the Wii Remote sideways, and press the D-pad just before an attack hits to dodge (Sense Move)."
+    ],
+    "fun_facts": [],
+    "requires": "A Wii Remote held sideways."
+   },
+   {
+    "game_id": 11217,
+    "best": {
+     "name": "Metroid Prime: Federation Force (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Next Level Games' co-op shooter about a Federation Marine squad in mechs, with 22 missions across three planets and Samus only in a supporting role. It also includes Blast Ball, a three-on-three sport mode that was first offered as a free download (https://www.nintendolife.com/reviews/3ds/metroid_prime_federation_force). Its announcement drew a strong backlash from fans who wanted a main Metroid, and reviews were split (https://www.nintendolife.com/news/2016/08/round_up_metroid_prime_federation_force_predictably_divides_opinion). Nintendo Life rated it 8/10 for its varied missions, but found it best with a full squad.",
+    "pros": [
+     "Varied missions, from shootouts to puzzle tasks, scored for replay (https://www.nintendolife.com/reviews/3ds/metroid_prime_federation_force).",
+     "Gyro aiming that comes close to the Prime Trilogy's feel."
+    ],
+    "cons": [
+     "Designed for four players; solo play needs the Lone Wolf mod to stay fair (https://www.nintendolife.com/reviews/3ds/metroid_prime_federation_force).",
+     "No voice chat online, and the chibi art style put many players off."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Prime: Federation Force (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; the digital version stopped being sold with the 3DS eShop in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172).",
+      "avoid": null
+     }
+    ],
+    "skip": "A co-op spin-off with little Metroid in it; skip unless three friends with 3DS systems are around. Its ending sets up Prime 4.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "A 3DS family system; a New 3DS or Circle Pad Pro allows twin-stick aiming."
+   },
+   {
+    "game_id": 15698,
+    "best": {
+     "name": "Metroid Dread (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "MercurySteam's 2021 sequel to Fusion, and the end of the story that began with the first Metroid. Samus lands on ZDR to investigate the X Parasite and is hunted by E.M.M.I. robots that kill in one hit unless she lands a split-second counter. It builds on Samus Returns' free aim and counter with much faster movement, and its bosses are hard but fair, with checkpoints right before each one. It had one release, improved by two free updates: Rookie and Dread (one-hit) modes in February 2022, and Boss Rush, Survival Rush and Dread Rush in April 2022 (https://www.nintendolife.com/news/2022/04/metroid-dreads-second-free-update-is-now-available-here-are-the-full-patch-notes).",
+    "pros": [
+     "The fastest, most fluid Samus in 2D, with slides, a flash shift dash and wall jumps that just work.",
+     "The E.M.M.I. zones add tension without overstaying their welcome.",
+     "Bosses that are learnable, with instant retries."
+    ],
+    "cons": [
+     "Some areas rely on one-way paths that lock routes behind Samus.",
+     "The E.M.M.I. encounters follow a similar pattern each time.",
+     "ZDR's areas look less distinct than Super Metroid's."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Dread (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Updated with Rookie, Dread and three boss rush modes (https://www.nintendolife.com/news/2022/04/metroid-dreads-second-free-update-is-now-available-here-are-the-full-patch-notes).",
+       "Still sold, and plays on Switch 2."
+      ],
+      "cons": [],
+      "verdict": "The only version; install the updates.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Rookie Mode, added in the first free update, is an easier difficulty for those new to the genre (https://www.nintendolife.com/news/2022/04/metroid-dreads-second-free-update-is-now-available-here-are-the-full-patch-notes).",
+     "Hold ZL to free aim and fire, and watch for the white flash that means an enemy can be countered with X.",
+     "The Boss Rush unlocks after beating the game once; Dread Rush needs a Dread Mode clear."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 37136,
+    "best": {
+     "name": "Metroid Prime 4: Beyond (Nintendo Switch 2 Edition)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Retro Studios' 2025 return to the Prime series after a public restart in 2019. Samus is pulled to the planet Viewros and gains psychic abilities; the biomes are linked by Sol Valley, an open desert crossed on the Vi-O-La bike, and a talkative Federation soldier, Myles, accompanies parts of the mission. Reviews were split: Nintendo Life rated it 9/10 for its visuals, music and exploration (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition), while others found the open world empty and the companions intrusive (https://www.npr.org/2025/12/02/nx-s1-5627515/metroid-prime-4-beyond-is-a-technical-marvel-and-game-design-nightmare). The main story takes around 10 hours, 100% around 16 to 20 (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition). The Switch 2 Edition is clearly the better version.",
+    "pros": [
+     "Art, lighting and creature design among Nintendo's best, and a soundtrack Nintendo Life called the best since the first Prime (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition).",
+     "Fast door transitions and short load times (https://www.nintendolife.com/news/2025/12/one-of-the-best-looking-games-on-switch-2-digital-foundry-dives-into-metroid-prime-4).",
+     "Playable without knowledge of the earlier games."
+    ],
+    "cons": [
+     "Sol Valley feels empty at first, and the open world adds travel time.",
+     "Myles' radio guidance interrupts often, with no option to mute him (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition).",
+     "Bike colours and the Vi-O-La radio are locked behind amiibo (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition)."
+    ],
+    "versions": [
+     {
+      "name": "Metroid Prime 4: Beyond (Nintendo Switch 2 Edition)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Quality mode at 4K and 60fps docked (1080p handheld), or Performance mode at 1080p and 120fps docked (720p handheld), both very stable (https://www.nintendolife.com/news/2025/12/one-of-the-best-looking-games-on-switch-2-digital-foundry-dives-into-metroid-prime-4).",
+       "HDR, and a mouse mode using a Joy-Con 2 on its side, alongside twin-stick and motion aiming (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition).",
+       "Owners of the Switch version can buy an upgrade pack instead of the full game (https://www.bestbuy.com/product/metroid-prime-4-beyond-upgrade-pack-nintendo-switch-2-nintendo-switch-2-digital/JCQ6HZ2WYL/sku/6646460)."
+      ],
+      "cons": [
+       "The mouse mode is erratic at first and needs a lower sensitivity (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition)."
+      ],
+      "verdict": "The version to buy for anyone with a Switch 2; Quality mode for the image, Performance for 120fps.",
+      "avoid": null
+     },
+     {
+      "name": "Metroid Prime 4: Beyond (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "A locked 60fps on original Switch hardware, with the same detail, shadows and effects as Switch 2 (https://www.nintendolife.com/news/2025/12/metroid-prime-4-on-switch-1-impresses-digital-foundry-nigh-imperceptible-dips)."
+      ],
+      "cons": [
+       "Far lower resolution (Digital Foundry measured about 504p), weaker texture filtering and no visible anti-aliasing (https://www.nintendolife.com/news/2025/12/metroid-prime-4-on-switch-1-impresses-digital-foundry-nigh-imperceptible-dips).",
+       "On Switch 2 it runs as the Switch game unless the upgrade pack is bought (https://en-americas-support.nintendo.com/app/answers/detail/a_id/68638/p/989/c/120)."
+      ],
+      "verdict": "A solid version for those still on an original Switch.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Try twin-stick with gyro fine-tuning first; it is the most precise scheme on a Pro Controller (https://www.nintendolife.com/reviews/nintendo-switch-2/metroid-prime-4-beyond-nintendo-switch-2-edition).",
+     "Install the latest update; version 1.1.0 arrived on 3 December 2025 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/68638/p/989/c/120)."
+    ],
+    "fun_facts": [
+     "Announced in 2017, it was restarted from scratch at Retro Studios in 2019, eight years before release."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games and notable spin-offs as they came out, remakes at their own year.",
+    "games": [
+     {"game_id": 342602, "note": null},
+     {"game_id": 1102, "note": null},
+     {"game_id": 1103, "note": null},
+     {"game_id": 1104, "note": "Same day as Prime in North America."},
+     {"game_id": 1105, "note": null},
+     {"game_id": 1107, "note": "Remake of Metroid."},
+     {"game_id": 1108, "note": null},
+     {"game_id": 1109, "note": null},
+     {"game_id": 1110, "note": null},
+     {"game_id": 1111, "note": null},
+     {"game_id": 1113, "note": null},
+     {"game_id": 11217, "note": null},
+     {"game_id": 37140, "note": "Remake of Metroid II."},
+     {"game_id": 15698, "note": null},
+     {"game_id": 37136, "note": null}
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "The in-universe timeline. The Prime games sit between the first Metroid and Metroid II; Other M sits between Super Metroid and Fusion.",
+    "games": [
+     {"game_id": 1107, "note": "Or the NES Metroid; same events."},
+     {"game_id": 1105, "note": null},
+     {"game_id": 1110, "note": "Set between Prime and Echoes."},
+     {"game_id": 1108, "note": null},
+     {"game_id": 1111, "note": null},
+     {"game_id": 11217, "note": "After Corruption; its ending leads into Prime 4."},
+     {"game_id": 37136, "note": "Placed after the other Prime games."},
+     {"game_id": 37140, "note": "Or Metroid II; same events."},
+     {"game_id": 1103, "note": null},
+     {"game_id": 1113, "note": null},
+     {"game_id": 1104, "note": null},
+     {"game_id": 15698, "note": null}
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "The best games in their best versions first, 2D and Prime alternating, the older and weaker games last.",
+    "preferred": true,
+    "preferred_why": "Metroid's story is loose and each game recaps what matters, so story order is not needed, and release order starts with the hardest game to return to, the 1986 NES original. Its two lines (2D and Prime) also play very differently, so this order gives a taste of both early, starting with the games that are easiest to get today.",
+    "games": [
+     {"game_id": 15698, "note": "The modern 2D starting point."},
+     {"game_id": 1105, "note": "Metroid Prime Remastered on Switch."},
+     {"game_id": 1103, "note": "The 2D classic, on Switch Online."},
+     {"game_id": 1107, "note": "Short and fast; the first Metroid done right."},
+     {"game_id": 1104, "note": "Sets up Dread's story; also fine before it."},
+     {"game_id": 1108, "note": "Prime Trilogy on Wii or Wii U."},
+     {"game_id": 1111, "note": "Prime Trilogy on Wii or Wii U."},
+     {"game_id": 37136, "note": "Switch 2 Edition."},
+     {"game_id": 37140, "note": "If a 3DS is at hand; otherwise Metroid II on Switch Online."},
+     {"game_id": 1113, "note": "Optional, for the story between Super Metroid and Fusion."},
+     {"game_id": 342602, "note": "Only for history."},
+     {"game_id": 1110, "note": "Spin-off."},
+     {"game_id": 1109, "note": "Spin-off."},
+     {"game_id": 11217, "note": "Spin-off, best in co-op."}
+    ]
+   }
+  ],
+  "tips": [
+   "The 3DS and Wii U eShops stopped selling games on 27 March 2023; Samus Returns, Federation Force and the Prime Trilogy download can be redownloaded by past buyers but not bought (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172).",
+   "The four classic 2D games are all on Switch Online: Metroid (NES), Metroid II (Game Boy), Super Metroid (SNES), and Fusion and Zero Mission (GBA, Expansion Pack) (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+  ],
+  "fun_facts": [
+   "No Metroid Prime game is in Switch Online's GameCube library (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+  ],
+  "uncertain": [
+   "Whether the Switch Online version of Zero Mission includes the unlockable NES Metroid was not confirmed.",
+   "Whether Switch Online's Metroid II uses a colour palette was not confirmed.",
+   "Whether the European Switch Online release of Super Metroid runs the 60Hz version was not checked.",
+   "Metroid Prime Remastered and Metroid Dread have no Switch 2 Edition as far as this guide could confirm; whether either gets any improvement on Switch 2 was not checked.",
+   "Metroid Other M was not confirmed as a Wii U eShop download, so no download version is listed.",
+   "How the Trilogy version of Corruption handles the original's Friend Vouchers was not confirmed.",
+   "Whether the Prime Trilogy version of Echoes keeps its multiplayer mode was not checked.",
+   "Metroid Prime 4's exact place in the timeline relative to Federation Force and Metroid II was not confirmed from an official source.",
+   "Fusion's Wii U Virtual Console release date was not checked.",
+   "Game Informer's November 2026 Switch Online list could not be read; its December 2025 list was used, so a Metroid Prime GameCube release in 2026 cannot be fully ruled out."
+  ]
+ }
+]
