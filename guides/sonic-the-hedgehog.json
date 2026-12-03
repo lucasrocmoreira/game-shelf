@@ -2159,15 +2159,12 @@
    {
     "game_id": 4158,
     "best": {
-     "name": "Sonic Riders (GameCube, PS2, Xbox, PC)",
+     "name": "Sonic Riders (GameCube)",
      "platforms": [
-      "GameCube",
-      "PS2",
-      "Xbox",
-      "Steam"
+      "GameCube"
      ]
     },
-    "why": "A 2006 hoverboard racer from Sonic Team where riding the turbulence behind other racers and doing tricks refills your air tank. Tricks use only the stick and the racing is shallow (https://gamesradar.com/sonic-riders-2/2). Released on GameCube, PS2, Xbox and PC; no version differences were confirmed for this guide.",
+    "why": "A 2006 hoverboard racer from Sonic Team where riding the turbulence behind other racers and doing tricks refills your air tank. Tricks use only the stick and the racing is shallow (https://gamesradar.com/sonic-riders-2/2). All four versions target 60fps, but The Cutting Room Floor finds the GameCube version runs best, the PS2 version has the most drops and much simpler race assets, and the PC port is missing many English voice lines (https://www.tcrf.net/Sonic_Riders). Pick the GameCube version.",
     "pros": [
      "Turbulence riding gives races a distinct feel (https://gamesradar.com/sonic-riders-2/2)."
     ],
@@ -2176,18 +2173,64 @@
     ],
     "versions": [
      {
-      "name": "Sonic Riders (GameCube, PS2, Xbox, PC)",
+      "name": "Sonic Riders (GameCube)",
       "platforms": [
-       "GameCube",
-       "PS2",
-       "Xbox",
-       "Steam"
+       "GameCube"
       ],
       "best": true,
-      "pros": [],
-      "cons": [],
-      "verdict": "Any version.",
+      "pros": [
+       "Runs best of the four versions at its 60fps target (https://www.tcrf.net/Sonic_Riders)."
+      ],
+      "cons": [
+       "No native widescreen; only the PS2 and Xbox versions have it (https://www.tcrf.net/Sonic_Riders)."
+      ],
+      "verdict": "The version to pick: the smoothest, with the full race assets.",
       "avoid": null
+     },
+     {
+      "name": "Sonic Riders (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Native widescreen, 640x480 and full Dolby Digital 5.1 (https://www.tcrf.net/Sonic_Riders)."
+      ],
+      "cons": [
+       "Many copies have choppy CG cutscenes, and it drops frames often on Xbox 360 backward compatibility (https://www.tcrf.net/Sonic_Riders)."
+      ],
+      "verdict": "A close second, best for widescreen on original Xbox hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic Riders (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Native widescreen (https://www.tcrf.net/Sonic_Riders)."
+      ],
+      "cons": [
+       "Much lower-fidelity race assets, simpler lighting and effects, weaker sound effects, and the most frame drops (https://www.tcrf.net/Sonic_Riders)."
+      ],
+      "verdict": "Only if a PS2 is all you have.",
+      "avoid": "The weakest console version: cut-down visuals and the worst frame rate (https://www.tcrf.net/Sonic_Riders)."
+     },
+     {
+      "name": "Sonic Riders (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on PC without a console."
+      ],
+      "cons": [
+       "Many characters' English voice lines are missing, music does not duck for pauses, and pupils are frozen in in-engine cutscenes (https://www.tcrf.net/Sonic_Riders). It was a 2006 boxed release, not a Steam one."
+      ],
+      "verdict": "Skip it unless you play in Japanese voices.",
+      "avoid": "Missing English voice lines and other port bugs (https://www.tcrf.net/Sonic_Riders)."
      }
     ],
     "skip": "Optional: Transformed and CrossWorlds are the better Sonic racers.",
@@ -2563,7 +2606,7 @@
       "Steam"
      ]
     },
-    "why": "Sega and Dimps' 2010 downloadable 2D sequel to Sonic 3 & Knuckles, with zones modelled on the Genesis games. It is still sold: on Steam as a standalone $9.99 game and in the Legacy Bundle (https://store.steampowered.com/app/202530, https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable). The PC version is the easy pick today. It was also released on Xbox 360, PS3, Wii and mobile in 2010; how those versions differ and whether they are still sold was not checked.",
+    "why": "Sega and Dimps' 2010 downloadable 2D sequel to Sonic 3 & Knuckles, with zones modelled on the Genesis games. The Cutting Room Floor finds the PC, Xbox 360 and PS3 versions mostly identical up to 1080p, while the Wii version runs at 480p with MIDI-like music and the mobile version swaps two acts for different ones (https://tcrf.net/Sonic_the_Hedgehog_4:_Episode_I). It is still sold on Steam, standalone and in the Legacy Bundle (https://store.steampowered.com/app/202530, https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable). The PC version is the easy pick today.",
     "pros": [
      "Short and cheap, with Genesis-style zone themes."
     ],
@@ -2584,6 +2627,52 @@
        "Episode II is sold separately on PC, so the full story costs more than in the Legacy Bundle (https://www.videogameschronicle.com/news/sonic-generations-is-being-delisted-next-month-but-wont-be-entirely-unavailable)."
       ],
       "verdict": "The easiest version to buy today.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog 4: Episode I (Xbox 360, PS3)",
+      "platforms": [
+       "Xbox 360",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Same game as PC at up to 1080p, with custom soundtrack support (https://tcrf.net/Sonic_the_Hedgehog_4:_Episode_I)."
+      ],
+      "cons": [
+       "Locked to old digital stores; current availability on them was not checked."
+      ],
+      "verdict": "Fine on those consoles; no reason to pick it over PC.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic the Hedgehog 4: Episode I (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Six save files instead of one, and autosaves after each zone (https://tcrf.net/Sonic_the_Hedgehog_4:_Episode_I)."
+      ],
+      "cons": [
+       "Limited to 480p, lower-quality MIDI-like music and no achievements (https://tcrf.net/Sonic_the_Hedgehog_4:_Episode_I). WiiWare stopped sales in 2019."
+      ],
+      "verdict": "Only for Wii collectors.",
+      "avoid": "The weakest version for sound and image (https://tcrf.net/Sonic_the_Hedgehog_4:_Episode_I)."
+     },
+     {
+      "name": "Sonic the Hedgehog 4: Episode I (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Portable; later got an iPad HD port (2011) and a universal app (2016) (https://tcrf.net/Sonic_the_Hedgehog_4:_Episode_I)."
+      ],
+      "cons": [
+       "Replaces Casino Street Act 2 and Lost Labyrinth Act 2 with different acts (a 100,000 point challenge and a mine cart ride) and uses a different Sonic model (https://tcrf.net/Sonic_the_Hedgehog_4:_Episode_I)."
+      ],
+      "verdict": "A curiosity for its two alternate acts, not the main way to play.",
       "avoid": null
      }
     ],
@@ -2710,7 +2799,7 @@
       "Steam"
      ]
     },
-    "why": "Sumo Digital's 2012 kart racer where vehicles turn into boats and planes mid-race, across Sega-themed tracks. Ports and DLC aside, the Steam Collection with the Metal Sonic and Ryo Hazuki DLC included is still sold (https://store.steampowered.com/app/212480/Sonic__AllStars_Racing_Transformed_Collection), and the Xbox 360 version gets FPS Boost on Xbox Series (https://purexbox.com/news/2021/11/sonics-xbox-360-games-have-been-transformed-thanks-to-fps-boost). Pick the Steam Collection.",
+    "why": "Sumo Digital's 2012 kart racer where vehicles turn into boats and planes mid-race, across Sega-themed tracks. Ports and DLC aside, the Steam Collection with the Metal Sonic and Ryo Hazuki DLC included is still sold (https://store.steampowered.com/app/212480/Sonic__AllStars_Racing_Transformed_Collection), and the Xbox 360 version gets FPS Boost on Xbox Series (https://purexbox.com/news/2021/11/sonics-xbox-360-games-have-been-transformed-thanks-to-fps-boost). Digital Foundry found the PC version has better textures, reflections and geometry than the consoles, and among the 2012 consoles the Wii U had no tearing while PS3 dropped the most frames (https://www.nintendolife.com/news/2013/02/sonic_and_all_stars_racing_transformed_comparisons_are_favourable_for_wii_u). Pick the Steam Collection.",
     "pros": [
      "Transforming between car, boat and plane mid-track keeps races varied (https://store.steampowered.com/app/212480/Sonic__AllStars_Racing_Transformed_Collection)."
     ],
@@ -2743,6 +2832,51 @@
       ],
       "cons": [],
       "verdict": "Good for Xbox owners.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic & All-Stars Racing Transformed (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "No screen tearing thanks to forced v-sync, five-player local play with the GamePad, a GamePad map and rear-view mirror, and support for every Wii controller (https://www.nintendolife.com/news/2013/02/sonic_and_all_stars_racing_transformed_comparisons_are_favourable_for_wii_u, https://nintendolife.com/reviews/wiiu/sonic_and_all_stars_racing_transformed)."
+      ],
+      "cons": [
+       "Sub-HD resolution and slight frame-rate dips on busier tracks (https://www.nintendolife.com/news/2013/02/sonic_and_all_stars_racing_transformed_comparisons_are_favourable_for_wii_u, https://nintendolife.com/reviews/wiiu/sonic_and_all_stars_racing_transformed)."
+      ],
+      "verdict": "The best of the 2012 console versions for local multiplayer.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic & All-Stars Racing Transformed (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the other HD consoles (https://www.nintendolife.com/news/2013/02/sonic_and_all_stars_racing_transformed_comparisons_are_favourable_for_wii_u)."
+      ],
+      "cons": [
+       "Digital Foundry found it has the most tearing and the biggest frame drops of the three home consoles (https://www.nintendolife.com/news/2013/02/sonic_and_all_stars_racing_transformed_comparisons_are_favourable_for_wii_u)."
+      ],
+      "verdict": "Only if it is your one option.",
+      "avoid": null
+     },
+     {
+      "name": "Sonic & All-Stars Racing Transformed (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the roster and unlockables (https://gamezone.com/reviews/review-sonic-all-stars-racing-transformed-chugs-along-at-a-good-pace-ps-vita/amp)."
+      ],
+      "cons": [
+       "Frame rate is less fluid than the console versions, and there is no cross-play with PS3 (https://gamezone.com/reviews/review-sonic-all-stars-racing-transformed-chugs-along-at-a-good-pace-ps-vita/amp)."
+      ],
+      "verdict": "Better on the go than the 3DS port.",
       "avoid": null
      },
      {
@@ -3018,15 +3152,12 @@
    {
     "game_id": 103018,
     "best": {
-     "name": "Team Sonic Racing (PS4, Xbox One, Switch, PC)",
+     "name": "Team Sonic Racing (PS4 Pro)",
      "platforms": [
-      "PS4",
-      "Xbox One",
-      "Switch",
-      "Steam"
+      "PS4"
      ]
     },
-    "why": "Sumo Digital's 2019 Sonic-only kart racer built around teams of three: you slingshot off teammates' boost trails, pass items and build a team ultimate, and a race can be lost even after finishing first (https://www.gamesradar.com/uk/team-sonic-racing-review). The driving is stiff and the tracks forgettable (https://www.gamesradar.com/uk/team-sonic-racing-review). Released on PS4, Xbox One, Switch and PC.",
+    "why": "Sumo Digital's 2019 Sonic-only kart racer built around teams of three: you slingshot off teammates' boost trails, pass items and build a team ultimate, and a race can be lost even after finishing first (https://www.gamesradar.com/uk/team-sonic-racing-review). The driving is stiff and the tracks forgettable (https://www.gamesradar.com/uk/team-sonic-racing-review). Content is the same on every platform, with no Switch-only features (https://nintendolife.com/news/2019/04/team_sonic_racing_is_the_same_experience_across_all_platforms). Digital Foundry found PS4 and Xbox One aim for 60fps while Switch is capped at 30fps (1600x900 docked, 720p portable), and called the PS4 Pro the definitive console version (https://www.nintendolife.com/news/2019/06/video_digital_foundrys_analysis_of_team_sonic_racing_on_the_switch). Pick the PS4 Pro version, or PC.",
     "pros": [
      "Team mechanics make races cooperative (https://www.gamesradar.com/uk/team-sonic-racing-review)."
     ],
@@ -3035,17 +3166,49 @@
     ],
     "versions": [
      {
-      "name": "Team Sonic Racing (PS4, Xbox One, Switch, PC)",
+      "name": "Team Sonic Racing (PS4 Pro)",
       "platforms": [
-       "PS4",
-       "Xbox One",
-       "Switch",
-       "Steam"
+       "PS4"
       ],
       "best": true,
-      "pros": [],
-      "cons": [],
-      "verdict": "Any version; no differences confirmed.",
+      "pros": [
+       "Digital Foundry's pick for the definitive console version, aiming for 60fps (https://www.nintendolife.com/news/2019/06/video_digital_foundrys_analysis_of_team_sonic_racing_on_the_switch)."
+      ],
+      "cons": [
+       "Frame rate drops in the busiest track sections, as on every version (https://www.nintendolife.com/news/2019/06/video_digital_foundrys_analysis_of_team_sonic_racing_on_the_switch)."
+      ],
+      "verdict": "The best console version; a base PS4 or PS5 runs the same game at 60fps targets too.",
+      "avoid": null
+     },
+     {
+      "name": "Team Sonic Racing (Xbox One, PC)",
+      "platforms": [
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the others, with a 60fps target on Xbox One (https://www.nintendolife.com/news/2019/06/video_digital_foundrys_analysis_of_team_sonic_racing_on_the_switch, https://nintendolife.com/news/2019/04/team_sonic_racing_is_the_same_experience_across_all_platforms)."
+      ],
+      "cons": [
+       "No platform-specific extras."
+      ],
+      "verdict": "Equal choices for Xbox and PC players.",
+      "avoid": null
+     },
+     {
+      "name": "Team Sonic Racing (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, and its 30fps is more consistent than the other versions' frame rates (https://www.nintendolife.com/news/2019/06/video_digital_foundrys_analysis_of_team_sonic_racing_on_the_switch)."
+      ],
+      "cons": [
+       "Capped at 30fps in both modes, 1600x900 docked and 1280x720 portable (https://www.nintendolife.com/news/2019/06/video_digital_foundrys_analysis_of_team_sonic_racing_on_the_switch)."
+      ],
+      "verdict": "For playing on the go; racers feel better at 60fps elsewhere.",
       "avoid": null
      }
     ],
@@ -3771,15 +3934,13 @@
    "Sonic Lost World PC and Team Sonic Racing current store availability not checked.",
    "Sonic X Shadow Generations frame rate on PS5, Xbox Series and PC not confirmed from an article (only reader comments).",
    "Sonic Frontiers on PS5/Xbox Series: 60fps mode confirmed via Game Informer tips; whether the Final Horizon update was free on all platforms was not explicitly confirmed in the pages read.",
-   "Sonic Riders and Team Sonic Racing version differences not researched; Transformed Vita/3DS/Wii U/mobile differences not researched.",
-   "Sonic 4 Episode I on WiiWare and mobile: current availability not checked.",
    "Sonic Colors Ultimate Switch: whether later patches fixed the launch bugs was not confirmed.",
    "Dream Team: no sign of a release outside Apple Arcade found, but not specifically searched for 2026.",
    "Blocked fetches: en.wikipedia.org/wiki/Sonic_Heroes, en.wikipedia.org/wiki/Sonic_and_the_Black_Knight (permission), Sonic Retro and Sega Retro (bot protection).",
    "Sonic & All-Stars Racing Transformed: a 2022 delisting was reported but not confirmed; the Steam Collection and the Xbox store page (https://xbox.com/en-us/games/store/game/C2S98G1ZC8HS) still list it, and the other console stores were not checked.",
    "Sonic Pico Park (2026) and the many minor spin-offs (Sonic Pocket Adventure aside) were not researched and have no entries.",
    "Sonic Superstars and Sonic X Shadow Generations on PS4 and Xbox One: performance against the PS5 and Xbox Series versions was not confirmed, so they are not compared.",
-   "Sonic 4 Episode I on Xbox 360, PS3, Wii and mobile, and Transformed on PS3, Wii U, PS Vita and mobile, were not compared in detail."
+   "Whether Sonic 4 Episode I is still sold on the Xbox 360, PS3 and mobile stores, and how Transformed's mobile version compares, was not checked."
   ]
  }
 ]
