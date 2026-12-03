@@ -1,0 +1,2689 @@
+[
+ {
+  "format": 2,
+  "id": 596,
+  "franchise": "The Legend of Zelda",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Nintendo's action-adventure series: Link explores Hyrule, collects items that open new paths, clears dungeons and faces Ganon, usually to save Princess Zelda. Each game is a separate story with recurring characters, loosely tied together by an official timeline. The line splits into top-down 2D games, 3D adventures from Ocarina of Time on, and the open-air games that began with Breath of the Wild, with musou and rhythm spin-offs alongside.",
+  "evolution": [
+   {
+    "period": "1986–1992",
+    "title": "The 2D foundation",
+    "text": "The Legend of Zelda launches on the Famicom Disk System with an open overworld and hidden dungeons (https://tcrf.net/The_Legend_of_Zelda/Console_Differences). Zelda II tries side-scrolling and experience levels, and A Link to the Past on SNES sets the template for everything after: a Light and Dark World, the Master Sword and an item-gated dungeon sequence."
+   },
+   {
+    "period": "1993–2004",
+    "title": "Handhelds and the jump to 3D",
+    "text": "Link's Awakening brings the formula to Game Boy. Ocarina of Time (1998) moves it to 3D with Z-targeting; Majora's Mask reuses its engine for a three-day time loop. Capcom's Flagship makes the Oracle games and The Minish Cap, and the Four Swords games add multiplayer. Three licensed CD-i games from Philips are widely considered the series' worst (https://timeextension.com/features/meet-the-unsung-pioneer-behind-the-most-hated-zelda-games-of-all-time)."
+   },
+   {
+    "period": "2002–2011",
+    "title": "Toon Link and realism",
+    "text": "The Wind Waker's cel-shading divides fans, then Twilight Princess goes realistic. The DS games use touch controls, and Skyward Sword is built around Wii MotionPlus. Official chronology splits after Ocarina of Time into three timeline branches (https://www.zeldadungeon.net/wiki/Adult_Timeline)."
+   },
+   {
+    "period": "2011–2016",
+    "title": "Remakes and experiments",
+    "text": "Grezzo remakes Ocarina and Majora's Mask on 3DS, Nintendo remasters Wind Waker and Twilight Princess for Wii U, A Link Between Worlds lets dungeons be done in any order, and Koei Tecmo's Hyrule Warriors starts a musou spin-off line."
+   },
+   {
+    "period": "2017–2024",
+    "title": "Open air",
+    "text": "Breath of the Wild rebuilds Zelda around an open world and physics, and Tears of the Kingdom adds building. Smaller games continue the classic style: the 2019 Link's Awakening remake and Echoes of Wisdom, Zelda's first game as the lead."
+   },
+   {
+    "period": "2025 on",
+    "title": "Switch 2",
+    "text": "Breath of the Wild and Tears of the Kingdom get Switch 2 Editions running at 60fps (https://www.nintendolife.com/news/2025/07/zelda-botw-and-totk-are-transformative-on-switch-2-says-digital-foundry), The Wind Waker joins Switch 2's GameCube library (https://www.gamesradar.com/games/gamecube-classics-finally-arrive-on-switch-2-including-absolute-hits-like-zelda-the-wind-waker-and-cult-classic-collectors-items-like-pokemon-xd-and-chibi-robo), and a full Ocarina of Time remake launches on 5 November 2026 (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game))."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 405460,
+   "why": "The 2026 Ocarina of Time remake is the most complete introduction to how Zelda works (dungeons, items, Z-targeting) with modern controls and 60fps (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time). Players who want an open world first should start with Breath of the Wild instead."
+  },
+  "games": [
+   {
+    "game_id": 1022,
+    "best": {
+     "name": "The Legend of Zelda (NES, Nintendo Classics)",
+     "platforms": [
+      "NES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The 1986 original drops Link into an open overworld with no directions: nine dungeons, hidden caves and a harder Second Quest after the credits. The NES version on Switch Online wins because it is the one you can actually get, and rewind plus the optional SP head start make its bluntness bearable. The Famicom Disk original sounds better and runs more smoothly (https://tcrf.net/The_Legend_of_Zelda/Console_Differences), but needs Japanese hardware.",
+    "pros": [
+     "Total freedom from the first screen: you can walk into later dungeons if you find them.",
+     "The Second Quest remixes every dungeon and much of the map for a real second game."
+    ],
+    "cons": [
+     "Many secrets (burnable bushes, bombable walls) are hinted at only by cryptic old men.",
+     "Combat is stiff and the overworld has no map until you draw your own."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda (NES, Nintendo Classics)",
+      "platforms": [
+       "NES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Included with the base Switch Online membership, with rewind (hold ZL and ZR) and, on Switch 2, a CRT filter (https://www.nintendo.com/us/store/products/nintendo-entertainment-system-nintendo-classics-switch/).",
+       "Also offers an 'SP' save that starts you with plenty of Rupees, the White Sword, Magical Shield, Blue Ring and Power Bracelet; beating Ganon from there opens the Second Quest (https://www.gamespot.com/articles/new-nintendo-switch-legend-of-zelda-version-fills-/1100-6462423/)."
+      ],
+      "cons": [
+       "It is the NES cartridge game, so it keeps the NES version's thinner music and extra slowdown compared with the Famicom Disk original (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+      ],
+      "verdict": "Everyone. It is the only version still officially offered, and rewind takes the sting out of the open, unexplained world.",
+      "avoid": null
+     },
+     {
+      "name": "The Hyrule Fantasy: Zelda no Densetsu (Famicom Disk System)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Uses the Disk System's extra sound channel for richer music and effects, and has much less slowdown than the cartridge versions (https://tcrf.net/The_Legend_of_Zelda/Console_Differences).",
+       "Nintendo Life calls it arguably the best way to experience the game as designed (https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system); Pols Voice dies when you shout into the Famicom controller's microphone (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+      ],
+      "cons": [
+       "'Please Wait' loading when flipping the disk or saving, odd English text, and a memory-corruption glitch in the Second Quest graveyard (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+      ],
+      "verdict": "Purists with Japanese hardware who want the original sound.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda (NES cartridge, 1987)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Battery save, fixes the Disk version's graveyard glitch, and adds the secret chime for push blocks (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+      ],
+      "cons": [
+       "No microphone, so Pols Voice is changed to die to arrows, and the music is plainer with more slowdown than on the Disk System (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+      ],
+      "verdict": "Collectors; the same game is on Switch Online with rewind.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda (2003 revision: GameCube, GBA Classic NES Series, Wii and Wii U Virtual Console)",
+      "platforms": [
+       "GameCube",
+       "GBA",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Corrects much of the English text and greatly reduces the screen flashing when you pick up a Triforce piece (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+      ],
+      "cons": [
+       "The Wii U and 3DS eShops stopped selling games in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a); the 3DS Virtual Console uses an older modified Rev 1 instead (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+      ],
+      "verdict": "Only if you already own one of these releases.",
+      "avoid": null
+     },
+     {
+      "name": "BS Zelda no Densetsu (Satellaview, 1995)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "A 16-bit redraw of the 1986 game with live voice narration, plus a remixed MAP 2 (https://www.zeldadungeon.net/wiki/BS_Zelda)."
+      ],
+      "cons": [
+       "Broadcast only at set times in Japan between 1995 and 1997; today it exists only through unofficial fan patches (https://www.zeldadungeon.net/wiki/BS_Zelda)."
+      ],
+      "verdict": "A historical curiosity, not a way to play the game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "If the start feels brutal, load the SP version on Switch Online: it begins with strong gear and plenty of Rupees, and rewind (ZL and ZR) undoes mistakes (https://www.gamespot.com/articles/new-nintendo-switch-legend-of-zelda-version-fills-/1100-6462423/, https://www.nintendo.com/us/store/products/nintendo-entertainment-system-nintendo-classics-switch/).",
+     "Pols Voice, the rabbit-eared ghost, dies to arrows in every NES-based version; the microphone trick only works on Famicom hardware (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+    ],
+    "fun_facts": [
+     "The Japanese title was 'The Hyrule Fantasy', and the Book of Magic was originally the 'Bible' (https://tcrf.net/The_Legend_of_Zelda/Console_Differences)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 38319,
+    "best": {
+     "name": "The Legend of Zelda (NES, Nintendo Classics)",
+     "platforms": [
+      "NES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "A Japan-only Satellaview reworking of the 1986 game, broadcast from August 1995 to January 1997. It redraws the original map in 16-bit graphics, swaps Link for the BS-X avatar, and was the first 'SoundLink' game: you played at set times each week while voice narration streamed live. MAP 2, a remixed layout like a Second Quest, aired from December 1995 (https://www.zeldadungeon.net/wiki/BS_Zelda). There is no official way to play it now; the original 1986 game on Switch Online is the version to choose.",
+    "pros": [
+     "A rare look at a 16-bit take on the first Zelda."
+    ],
+    "cons": [
+     "Without the live broadcast, the timed structure and narration are lost; fan patches are the only way in."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda (NES, Nintendo Classics)",
+      "platforms": [
+       "NES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "The game BS Zelda was built from, included with Switch Online and with rewind (https://www.nintendo.com/us/store/products/nintendo-entertainment-system-nintendo-classics-switch/)."
+      ],
+      "cons": [
+       "No 16-bit graphics or narration."
+      ],
+      "verdict": "Anyone who wants to play this design today.",
+      "avoid": null
+     },
+     {
+      "name": "BS Zelda no Densetsu (Satellaview)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "16-bit graphics, live voice narration and the remixed MAP 2 (https://www.zeldadungeon.net/wiki/BS_Zelda)."
+      ],
+      "cons": [
+       "Broadcast-only and Japan-only; not playable officially since 1997 (https://www.zeldadungeon.net/wiki/BS_Zelda)."
+      ],
+      "verdict": "Historians and fans of preserved broadcast games.",
+      "avoid": null
+     }
+    ],
+    "skip": "A historical curiosity; the 1986 game covers everything it offers that is still playable.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 134500,
+    "best": {
+     "name": "The Legend of Zelda (NES, Nintendo Classics)",
+     "platforms": [
+      "NES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The second BS Zelda broadcast, from December 1995 to March 1996: the same 16-bit engine with a remixed map, in the spirit of the original's Second Quest (https://www.zeldadungeon.net/wiki/BS_Zelda). See BS Zelda no Densetsu; the 1986 game's Second Quest on Switch Online is the playable equivalent.",
+    "pros": [
+     "A remixed map for players who know the first one by heart."
+    ],
+    "cons": [
+     "Broadcast-only and unplayable officially today."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda (NES, Nintendo Classics)",
+      "platforms": [
+       "NES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Its Second Quest is the official remix of the original map, and the SP save gets you there quickly (https://www.gamespot.com/articles/new-nintendo-switch-legend-of-zelda-version-fills-/1100-6462423/)."
+      ],
+      "cons": [
+       "Not the BS map."
+      ],
+      "verdict": "Anyone after a remixed first Zelda.",
+      "avoid": null
+     },
+     {
+      "name": "BS Zelda no Densetsu MAP 2 (Satellaview)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "A different remix with 16-bit graphics (https://www.zeldadungeon.net/wiki/BS_Zelda)."
+      ],
+      "cons": [
+       "Only through unofficial patches (https://www.zeldadungeon.net/wiki/BS_Zelda)."
+      ],
+      "verdict": "Broadcast-game historians.",
+      "avoid": null
+     }
+    ],
+    "skip": "Only of historical interest.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1025,
+    "best": {
+     "name": "Zelda II: The Adventure of Link (NES, Nintendo Classics)",
+     "platforms": [
+      "NES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The odd one out: side-scrolling combat, an overhead overworld map, experience levels and magic spells. It is famously hard. The NES version on Switch Online wins: the Western release made levelling fairer (levels persist between sessions, Life upgrades are cheapest and you can buy lives once a stat is maxed) and rewind helps with the brutal palaces (https://tcrf.net/Zelda_II:_The_Adventure_of_Link/Regional_Differences, https://www.nintendo.com/us/store/products/nintendo-entertainment-system-nintendo-classics-switch/).",
+    "pros": [
+     "Sword duels with high and low thrusts and blocks have real depth.",
+     "Down-thrust and up-thrust techniques add a platforming layer no other Zelda has."
+    ],
+    "cons": [
+     "Lives and a game over that sends you back to the palace at the start of the map are punishing.",
+     "Many towns hide what you need behind obscure NPC hints."
+    ],
+    "versions": [
+     {
+      "name": "Zelda II: The Adventure of Link (NES, Nintendo Classics)",
+      "platforms": [
+       "NES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "NES rules: levels kept after saving, cheaper Life upgrades, buyable extra lives at max stats, faster elevators and a cleaner script (https://tcrf.net/Zelda_II:_The_Adventure_of_Link/Regional_Differences).",
+       "Included with base Switch Online, with rewind and a CRT filter on Switch 2 (https://www.nintendo.com/us/store/products/nintendo-entertainment-system-nintendo-classics-switch/)."
+      ],
+      "cons": [
+       "Water and lava are static and the overworld slows down at times, unlike the Disk original (https://tcrf.net/Zelda_II:_The_Adventure_of_Link/Regional_Differences)."
+      ],
+      "verdict": "Everyone; rewind makes the difficulty manageable without changing the game.",
+      "avoid": null
+     },
+     {
+      "name": "Link no Bouken (Famicom Disk System, 1987)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Animated water and lava, no overworld slowdown, extra sound channel and a different battle theme (https://tcrf.net/Zelda_II:_The_Adventure_of_Link/Regional_Differences, https://www.nintendolife.com/news/2021/02/feature_8_nes_games_that_were_better_on_famicom_disk_system)."
+      ],
+      "cons": [
+       "Saving and quitting drops all three stats to the lowest one, every upgrade costs the same EXP, and the English is rough (https://tcrf.net/Zelda_II:_The_Adventure_of_Link/Regional_Differences)."
+      ],
+      "verdict": "Purists who want the original design and music, despite the harsher levelling.",
+      "avoid": null
+     },
+     {
+      "name": "Zelda II (later re-releases: GameCube Collector's Edition, GBA Classic NES Series, Virtual Console)",
+      "platforms": [
+       "GameCube",
+       "GBA",
+       "Wii",
+       "3DS",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Same NES game on later hardware."
+      ],
+      "cons": [
+       "No longer sold since the Wii U and 3DS eShops closed in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a); no rewind."
+      ],
+      "verdict": "Only if you already own one.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Put early experience into Life: on the NES version it is the cheapest stat, and more health matters most in the first palaces (https://tcrf.net/Zelda_II:_The_Adventure_of_Link/Regional_Differences).",
+     "Use rewind on Switch Online for the Great Palace and the Death Mountain caves; they are where most players give up (https://www.nintendo.com/us/store/products/nintendo-entertainment-system-nintendo-classics-switch/)."
+    ],
+    "fun_facts": [
+     "The Disk System version roars at you on the Game Over screen; the NES version replaced it with Ganon's laugh (https://tcrf.net/Zelda_II:_The_Adventure_of_Link/Regional_Differences)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1026,
+    "best": {
+     "name": "A Link to the Past (SNES, Nintendo Classics)",
+     "platforms": [
+      "SNES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The template for most Zelda games since: a Light World and a Dark World, the Master Sword, and twelve dungeons with a hookshot, a hammer and a magic cape. The SNES original on Switch Online is the pick: full screen, original audio and no added voice clips. The GBA version adds a bonus dungeon but crops the screen and changes the sound (https://new.tcrf.net/The_Legend_of_Zelda:_A_Link_to_the_Past/Game_Boy_Advance_Version).",
+    "pros": [
+     "The Light and Dark World map is one of the cleverest overworld designs in the series.",
+     "Dungeons are tight and varied, and the item set is still the series' backbone."
+    ],
+    "cons": [
+     "Early hints are sparse once the Dark World opens up.",
+     "Some Dark World dungeons hide their entrances behind obscure tricks."
+    ],
+    "versions": [
+     {
+      "name": "A Link to the Past (SNES, Nintendo Classics)",
+      "platforms": [
+       "SNES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "In the base Switch Online SNES library (https://nintendo.com/us/whatsnew/explore-some-of-links-earlier-adventures-available-now-with-nintendo-switch-online-and-nintendo-switch-online-expansion-pack); full-size screen and the original sound with no voice clips (https://new.tcrf.net/The_Legend_of_Zelda:_A_Link_to_the_Past/Game_Boy_Advance_Version).",
+       "Also on the Super NES Classic Edition micro-console (https://en-americas-support.nintendo.com/app/answers/detail/a_id/26387/~/which-games-are-included-in-the-super-nes-classic-edition%3F)."
+      ],
+      "cons": [
+       "Lacks the GBA version's Palace of the Four Sword and bug fixes (https://www.zeldadungeon.net/wiki/Palace_of_the_Four_Sword, https://new.tcrf.net/The_Legend_of_Zelda:_A_Link_to_the_Past/Game_Boy_Advance_Version)."
+      ],
+      "verdict": "Everyone playing it for the first time.",
+      "avoid": null
+     },
+     {
+      "name": "A Link to the Past & Four Swords (GBA)",
+      "platforms": [
+       "GBA",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Adds the Palace of the Four Sword (tougher versions of four bosses, then four Dark Links), unlocked by beating both games on one save (https://www.zeldadungeon.net/wiki/Palace_of_the_Four_Sword).",
+       "Fixes bugs, adds fairies, stops save-and-quit counting as a death, and retranslates the script (https://new.tcrf.net/The_Legend_of_Zelda:_A_Link_to_the_Past/Game_Boy_Advance_Version, https://www.zeldadungeon.net/wiki/A_Link_to_the_Past_(GBA)).",
+       "Added to Switch Online + Expansion Pack in June 2024, with Four Swords playable online (https://www.rpgfan.com/2024/06/19/link-to-the-past-four-swords-now-on-nso)."
+      ],
+      "cons": [
+       "Smaller screen, weaker audio samples, remapped buttons and Young Link's Ocarina of Time voice clips, which divide players (https://new.tcrf.net/The_Legend_of_Zelda:_A_Link_to_the_Past/Game_Boy_Advance_Version)."
+      ],
+      "verdict": "Completionists with the Expansion Pack and friends for Four Swords, as a second playthrough.",
+      "avoid": null
+     },
+     {
+      "name": "A Link to the Past (Wii, Wii U and 3DS Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The SNES game unchanged."
+      ],
+      "cons": [
+       "No longer sold since the Wii U and 3DS eShops closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Only if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On the GBA version, the extra dungeon needs Four Swords finished on the same save, so line up co-op partners before chasing 100% (https://www.zeldadungeon.net/wiki/Palace_of_the_Four_Sword, https://www.rpgfan.com/2024/06/19/link-to-the-past-four-swords-now-on-nso)."
+    ],
+    "fun_facts": [
+     "The GBA version removed Chris Houlihan's secret room, a prize from a Nintendo Power contest, and his name (https://www.zeldadungeon.net/wiki/A_Link_to_the_Past_(GBA))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1028,
+    "best": {
+     "name": "The Legend of Zelda: Link's Awakening (Switch, 2019), played on Switch 2",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Link washes up on Koholint Island and must wake the Wind Fish by collecting eight instruments. A dreamlike, funny Zelda with side-scrolling sections, cameo characters and a melancholy ending. The 2019 remake on Switch 2 is the best version: it keeps the layout, modernises the controls and, with the free Switch 2 update, loses the stutter that marred it on Switch 1 (https://www.nintendoworldreport.com/review/51752, https://www.nintendolife.com/news/2025/06/video-zelda-echoes-of-wisdom-and-links-awakening-are-improved-on-switch-2).",
+    "pros": [
+     "Some of the best-designed dungeons in the series, especially the late ones.",
+     "A long trading sequence ties the island's characters together."
+    ],
+    "cons": [
+     "The trading sequence and some dungeon keys are easy to get lost on without the owl's hints."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Link's Awakening (Switch, 2019), played on Switch 2",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Toy-like art, remixed music, sword, shield and Power Bracelet on their own buttons, a better map, more warp points and Hero Mode from the start (https://www.nintendoworldreport.com/review/51752).",
+       "A free Switch 2 update fixes most of the original Switch release's stutter; Nintendo Life calls the difference night and day (https://www.nintendolife.com/news/2025/06/video-zelda-echoes-of-wisdom-and-links-awakening-are-improved-on-switch-2)."
+      ],
+      "cons": [
+       "Drops DX's photo album; the new Chamber Dungeon builder replaces it and reviewers found it underwhelming (https://www.nintendoworldreport.com/review/51752)."
+      ],
+      "verdict": "Almost everyone, ideally on Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Link's Awakening DX (Game Boy Color, Nintendo Classics)",
+      "platforms": [
+       "Game Boy",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Adds colour, the Color Dungeon with a Red or Blue Mail reward, and the photographer's album (https://www.zeldadungeon.net/wiki/DX).",
+       "In Switch Online's Game Boy app since February 2023 (https://www.zeldadungeon.net/wiki/DX, https://nintendo.com/us/whatsnew/explore-some-of-links-earlier-adventures-available-now-with-nintendo-switch-online-and-nintendo-switch-online-expansion-pack)."
+      ],
+      "cons": [
+       "Two-button item juggling: the sword and shield take item slots."
+      ],
+      "verdict": "Anyone who wants the original design and its Game Boy music; it is the best way to play the 1990s game.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Link's Awakening (Switch, 2019), played on Switch 1",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as on Switch 2 (https://www.nintendoworldreport.com/review/51752)."
+      ],
+      "cons": [
+       "The overworld frame rate roughly halves as new areas load, and a blur filter softens the screen edges (https://www.nintendoworldreport.com/review/51752)."
+      ],
+      "verdict": "Fine on a Switch 1 if the stutter does not bother you; otherwise DX on Switch Online runs perfectly.",
+      "avoid": null
+     },
+     {
+      "name": "Link's Awakening (Game Boy, 1993)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The monochrome original."
+      ],
+      "cons": [
+       "No Color Dungeon or photos, which DX added (https://www.zeldadungeon.net/wiki/DX); only DX is in Switch Online (https://nintendo.com/us/whatsnew/explore-some-of-links-earlier-adventures-available-now-with-nintendo-switch-online-and-nintendo-switch-online-expansion-pack)."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The owl turns up to point you at the next instrument; if stuck, revisit where it last appeared (https://www.zeldadungeon.net/wiki/DX).",
+     "In DX, clear the Color Dungeon for a permanent Red Mail (attack) or Blue Mail (defence) upgrade (https://www.zeldadungeon.net/wiki/DX)."
+    ],
+    "fun_facts": [
+     "A stone tablet in a shrine in the southeast hints at the island's secret long before the ending (https://www.zeldadungeon.net/wiki/DX)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 115284,
+    "best": {
+     "name": "The Legend of Zelda: Link's Awakening (Switch, 2019), played on Switch 2",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Grezzo's 2019 remake of Link's Awakening for Switch. The full comparison is in the 1993 entry: it is the best version when played on Switch 2, where a free update fixes the overworld stutter (https://www.nintendolife.com/news/2025/06/video-zelda-echoes-of-wisdom-and-links-awakening-are-improved-on-switch-2). On a Switch 1 the slowdown is noticeable, and DX on Switch Online is a strong alternative (https://www.nintendoworldreport.com/review/51752).",
+    "pros": [
+     "Faithful layout with modern controls, map and warp points.",
+     "The toy-diorama look suits Koholint's dream world."
+    ],
+    "cons": [
+     "Chamber Dungeons are a weak replacement for DX's photo album (https://www.nintendoworldreport.com/review/51752)."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Link's Awakening (Switch, 2019), played on Switch 2",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Toy-like art, remixed music, sword, shield and Power Bracelet on their own buttons, a better map, more warp points and Hero Mode from the start (https://www.nintendoworldreport.com/review/51752).",
+       "A free Switch 2 update fixes most of the original Switch release's stutter; Nintendo Life calls the difference night and day (https://www.nintendolife.com/news/2025/06/video-zelda-echoes-of-wisdom-and-links-awakening-are-improved-on-switch-2)."
+      ],
+      "cons": [
+       "Drops DX's photo album; the new Chamber Dungeon builder replaces it and reviewers found it underwhelming (https://www.nintendoworldreport.com/review/51752)."
+      ],
+      "verdict": "Almost everyone, ideally on Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Link's Awakening DX (Game Boy Color, Nintendo Classics)",
+      "platforms": [
+       "Game Boy",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Adds colour, the Color Dungeon with a Red or Blue Mail reward, and the photographer's album (https://www.zeldadungeon.net/wiki/DX).",
+       "In Switch Online's Game Boy app since February 2023 (https://www.zeldadungeon.net/wiki/DX, https://nintendo.com/us/whatsnew/explore-some-of-links-earlier-adventures-available-now-with-nintendo-switch-online-and-nintendo-switch-online-expansion-pack)."
+      ],
+      "cons": [
+       "Two-button item juggling: the sword and shield take item slots."
+      ],
+      "verdict": "Anyone who wants the original design and its Game Boy music; it is the best way to play the 1990s game.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Link's Awakening (Switch, 2019), played on Switch 1",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as on Switch 2 (https://www.nintendoworldreport.com/review/51752)."
+      ],
+      "cons": [
+       "The overworld frame rate roughly halves as new areas load, and a blur filter softens the screen edges (https://www.nintendoworldreport.com/review/51752)."
+      ],
+      "verdict": "Fine on a Switch 1 if the stutter does not bother you; otherwise DX on Switch Online runs perfectly.",
+      "avoid": null
+     },
+     {
+      "name": "Link's Awakening (Game Boy, 1993)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The monochrome original."
+      ],
+      "cons": [
+       "No Color Dungeon or photos, which DX added (https://www.zeldadungeon.net/wiki/DX); only DX is in Switch Online (https://nintendo.com/us/whatsnew/explore-some-of-links-earlier-adventures-available-now-with-nintendo-switch-online-and-nintendo-switch-online-expansion-pack)."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1029,
+    "best": {
+     "name": "The Legend of Zelda: Ocarina of Time (Switch 2, 2026)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Link's first 3D adventure: the Kokiri Forest, the Master Sword, seven years lost in a sealed temple, and a Hyrule ruled by Ganondorf. Z-targeting and context-sensitive actions defined 3D action games. The 2026 Switch 2 remake is the best version: it rebuilds the game at 60fps with modern controls and quality-of-life changes while keeping the dungeon layouts, and reviews rank it among the best-reviewed games of 2026 (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time). The 3DS version is still worth keeping for Master Quest, which the remake leaves out (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+    "pros": [
+     "Dungeons such as the Forest and Shadow Temples are still among the series' best.",
+     "The jump between child and adult Link turns one map into two eras."
+    ],
+    "cons": [
+     "Navi's interruptions and the original Water Temple's Iron Boots juggling (both eased in later versions)."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Ocarina of Time (Switch 2, 2026)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Locked 60fps, against 20fps on N64 and about 30 on 3DS (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time, https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-was-an-unstable-20fps-on-n64-but-the-remake-is-a-rock-solid-60fps-on-switch-2/).",
+       "Modern controls: manual jump, sprint, full camera, gyro aiming and a quick-select item bar (https://allthings.how/ocarina-of-time-remake-every-change-from-the-n64-original-switch-2/, https://www.videogameschronicle.com/review/zelda-ocarina-of-time-remake-review/).",
+       "A fully 3D Castle Town, a day and night cycle everywhere, full NPC voice acting and a re-recorded orchestral score (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://www.videogameschronicle.com/review/zelda-ocarina-of-time-remake-review/).",
+       "New helpers: the Threads of Time quest log, an Echo Gem that finds Gold Skulltulas, a boss-rematch hall, and a 'Master UI' option that silences Navi (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+       "Metacritic 96 and an OpenCritic top-critic average of 96 (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://opencritic.com/game/21344/the-legend-of-zelda-ocarina-of-time)."
+      ],
+      "cons": [
+       "No Master Quest and no hard mode, and only one manual save slot plus autosaves (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+       "Some shimmer from upscaling, and a softer image in handheld mode (720p to 1080p) (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time).",
+       "The new semi-realistic art style split opinion (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game))."
+      ],
+      "verdict": "Anyone playing it for the first time, and most returning players.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Ocarina of Time 3D (3DS, 2011)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "30fps, redone models, touch-screen gear, gyro aiming and Sheikah Stone hint videos (https://www.zeldadungeon.net/wiki/OoT3D, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d).",
+       "Includes Master Quest after the credits, mirrored and with double damage, plus a Boss Challenge (https://www.zeldadungeon.net/wiki/OoT3D, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d)."
+      ],
+      "cons": [
+       "Removes glitches speedrunners use and the death counter (https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d); no longer sold digitally since the 3DS eShop closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Veterans who want the hardest Master Quest, or 3DS owners.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Ocarina of Time (N64, Nintendo Classics)",
+      "platforms": [
+       "N64",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The original game in Switch Online + Expansion Pack (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube); patches fixed the missing fog and the Water Temple water bug from launch (https://www.gamesradar.com/nintendo-switch-online-patch-has-made-ocarina-of-time-foggy-again, https://www.zeldadungeon.net/?p=187836)."
+      ],
+      "cons": [
+       "Runs at the original 20fps, and the January 2022 patch only cut input lag by a frame or two (https://www.zeldadungeon.net/?p=187836, https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-was-an-unstable-20fps-on-n64-but-the-remake-is-a-rock-solid-60fps-on-switch-2/)."
+      ],
+      "verdict": "Players who want the 1998 game as it was.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Ocarina of Time (N64 cartridge, 1998)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Version 1.0 keeps Ganondorf's red blood and the Fire Temple chant later removed (https://zeldadungeon.net/wiki/Ocarina_of_Time_Versions)."
+      ],
+      "cons": [
+       "20fps and N64 fog; versions 1.1 and 1.2 changed the content (https://zeldadungeon.net/wiki/Ocarina_of_Time_Versions)."
+      ],
+      "verdict": "Collectors and speedrunners.",
+      "avoid": null
+     },
+     {
+      "name": "Ocarina of Time (GameCube Master Quest disc and Collector's Edition, 2003)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Bundles the original with Master Quest (https://zeldadungeon.net/wiki/Ocarina_of_Time_Versions)."
+      ],
+      "cons": [
+       "Emulated, with the Gerudo moon-and-star symbol replaced and buttons recoloured for the GameCube pad (https://zeldadungeon.net/wiki/Ocarina_of_Time_Versions)."
+      ],
+      "verdict": "Only for its Master Quest without the 3DS mirroring.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Prioritise empty bottles: they hold fairies that revive you, potions and quest items, and Castle Town minigames reward bigger bags (https://kotaku.com/10-zelda-ocarina-of-time-tips-for-the-first-time-player-2000754728).",
+     "Gold Skulltulas pay off at milestones; listen for their scratching, roll into trees and check towns at night. In the 2026 version the Echo Gem detects them (https://kotaku.com/10-zelda-ocarina-of-time-tips-for-the-first-time-player-2000754728, https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+     "In the 2026 version, save manually before risky sections: there is only one manual slot plus autosaves (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time)."
+    ],
+    "fun_facts": [
+     "Early N64 cartridges have a Fire Temple chant and red Ganondorf blood that later revisions removed (https://zeldadungeon.net/wiki/Ocarina_of_Time_Versions).",
+     "The 3DS version hides Skyward Sword posters around Hyrule (https://www.zeldadungeon.net/wiki/OoT3D)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1039,
+    "best": {
+     "name": "The Legend of Zelda: Ocarina of Time (Switch 2, 2026)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Grezzo's 2011 3DS remake of Ocarina of Time. See the 1998 entry for the full comparison: it was the best version for 15 years, with 30fps, touch-screen gear, Sheikah Stone hints and a mirrored, harder Master Quest (https://www.zeldadungeon.net/wiki/OoT3D, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d). The 2026 Switch 2 remake now beats it on everything except Master Quest and hard mode (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+    "pros": [
+     "Includes the harder, mirrored Master Quest after the credits.",
+     "Touch-screen gear makes the Iron and Hover Boots easy to swap."
+    ],
+    "cons": [
+     "Digital copies can no longer be bought since the 3DS eShop closed in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Ocarina of Time (Switch 2, 2026)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Locked 60fps, against 20fps on N64 and about 30 on 3DS (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time, https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-was-an-unstable-20fps-on-n64-but-the-remake-is-a-rock-solid-60fps-on-switch-2/).",
+       "Modern controls: manual jump, sprint, full camera, gyro aiming and a quick-select item bar (https://allthings.how/ocarina-of-time-remake-every-change-from-the-n64-original-switch-2/, https://www.videogameschronicle.com/review/zelda-ocarina-of-time-remake-review/).",
+       "A fully 3D Castle Town, a day and night cycle everywhere, full NPC voice acting and a re-recorded orchestral score (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://www.videogameschronicle.com/review/zelda-ocarina-of-time-remake-review/).",
+       "New helpers: the Threads of Time quest log, an Echo Gem that finds Gold Skulltulas, a boss-rematch hall, and a 'Master UI' option that silences Navi (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+       "Metacritic 96 and an OpenCritic top-critic average of 96 (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://opencritic.com/game/21344/the-legend-of-zelda-ocarina-of-time)."
+      ],
+      "cons": [
+       "No Master Quest and no hard mode, and only one manual save slot plus autosaves (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+       "Some shimmer from upscaling, and a softer image in handheld mode (720p to 1080p) (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time).",
+       "The new semi-realistic art style split opinion (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game))."
+      ],
+      "verdict": "Anyone playing it for the first time, and most returning players.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Ocarina of Time 3D (3DS, 2011)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "30fps, redone models, touch-screen gear, gyro aiming and Sheikah Stone hint videos (https://www.zeldadungeon.net/wiki/OoT3D, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d).",
+       "Includes Master Quest after the credits, mirrored and with double damage, plus a Boss Challenge (https://www.zeldadungeon.net/wiki/OoT3D, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d)."
+      ],
+      "cons": [
+       "Removes glitches speedrunners use and the death counter (https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d); no longer sold digitally since the 3DS eShop closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Veterans who want the hardest Master Quest, or 3DS owners.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Ocarina of Time (N64, Nintendo Classics)",
+      "platforms": [
+       "N64",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The original game in Switch Online + Expansion Pack (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube); patches fixed the missing fog and the Water Temple water bug from launch (https://www.gamesradar.com/nintendo-switch-online-patch-has-made-ocarina-of-time-foggy-again, https://www.zeldadungeon.net/?p=187836)."
+      ],
+      "cons": [
+       "Runs at the original 20fps, and the January 2022 patch only cut input lag by a frame or two (https://www.zeldadungeon.net/?p=187836, https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-was-an-unstable-20fps-on-n64-but-the-remake-is-a-rock-solid-60fps-on-switch-2/)."
+      ],
+      "verdict": "Players who want the 1998 game as it was.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 405460,
+    "best": {
+     "name": "The Legend of Zelda: Ocarina of Time (Switch 2, 2026)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Nintendo's 2026 Switch 2 remake of Ocarina of Time, released on 5 November 2026 and directed by HokWai Ng with Eiji Aonuma producing (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://www.videogameschronicle.com/review/zelda-ocarina-of-time-remake-review/). It is the best way to play Ocarina of Time; the full version comparison is in the 1998 entry. It runs at a locked 60fps, adds a jump button, sprint, gyro aiming, a quest log, voice acting and a fully 3D Castle Town, but leaves out Master Quest and hard mode (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time, https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+    "pros": [
+     "Reviews average 96 on Metacritic and OpenCritic (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://opencritic.com/game/21344/the-legend-of-zelda-ocarina-of-time).",
+     "Navi's prompts can be silenced with the Master UI option (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time)."
+    ],
+    "cons": [
+     "Only one manual save slot (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+     "Shimmering distant detail, especially in handheld mode (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time)."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Ocarina of Time (Switch 2, 2026)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Locked 60fps, against 20fps on N64 and about 30 on 3DS (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time, https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-was-an-unstable-20fps-on-n64-but-the-remake-is-a-rock-solid-60fps-on-switch-2/).",
+       "Modern controls: manual jump, sprint, full camera, gyro aiming and a quick-select item bar (https://allthings.how/ocarina-of-time-remake-every-change-from-the-n64-original-switch-2/, https://www.videogameschronicle.com/review/zelda-ocarina-of-time-remake-review/).",
+       "A fully 3D Castle Town, a day and night cycle everywhere, full NPC voice acting and a re-recorded orchestral score (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://www.videogameschronicle.com/review/zelda-ocarina-of-time-remake-review/).",
+       "New helpers: the Threads of Time quest log, an Echo Gem that finds Gold Skulltulas, a boss-rematch hall, and a 'Master UI' option that silences Navi (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+       "Metacritic 96 and an OpenCritic top-critic average of 96 (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game), https://opencritic.com/game/21344/the-legend-of-zelda-ocarina-of-time)."
+      ],
+      "cons": [
+       "No Master Quest and no hard mode, and only one manual save slot plus autosaves (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+       "Some shimmer from upscaling, and a softer image in handheld mode (720p to 1080p) (https://www.nintendolife.com/news/2026/11/worth-your-time-digital-foundry-delivers-its-tech-review-for-zelda-ocarina-of-time).",
+       "The new semi-realistic art style split opinion (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_(2026_video_game))."
+      ],
+      "verdict": "Anyone playing it for the first time, and most returning players.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Ocarina of Time 3D (3DS, 2011)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "30fps, redone models, touch-screen gear, gyro aiming and Sheikah Stone hint videos (https://www.zeldadungeon.net/wiki/OoT3D, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d).",
+       "Includes Master Quest after the credits, mirrored and with double damage, plus a Boss Challenge (https://www.zeldadungeon.net/wiki/OoT3D, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d)."
+      ],
+      "cons": [
+       "Removes glitches speedrunners use and the death counter (https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d); no longer sold digitally since the 3DS eShop closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Veterans who want the hardest Master Quest, or 3DS owners.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Ocarina of Time (N64, Nintendo Classics)",
+      "platforms": [
+       "N64",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The original game in Switch Online + Expansion Pack (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube); patches fixed the missing fog and the Water Temple water bug from launch (https://www.gamesradar.com/nintendo-switch-online-patch-has-made-ocarina-of-time-foggy-again, https://www.zeldadungeon.net/?p=187836)."
+      ],
+      "cons": [
+       "Runs at the original 20fps, and the January 2022 patch only cut input lag by a frame or two (https://www.zeldadungeon.net/?p=187836, https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-was-an-unstable-20fps-on-n64-but-the-remake-is-a-rock-solid-60fps-on-switch-2/)."
+      ],
+      "verdict": "Players who want the 1998 game as it was.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Turn on Master UI in the options if Navi's reminders grate (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time)."
+    ],
+    "fun_facts": [
+     "Ocarina songs can be played on the buttons or hummed into the Switch 2 microphone (https://allthings.how/ocarina-of-time-remake-every-change-from-the-n64-original-switch-2/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 45142,
+    "best": {
+     "name": "Master Quest in Ocarina of Time 3D (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A remixed set of Ocarina of Time's dungeons with new puzzles and tougher layouts, first released in 2002 on a GameCube bonus disc. The 3DS version is the best home for it: it is unlocked after the credits, the whole world is mirrored and enemies deal double damage, which the GameCube disc lacks (https://www.zeldadungeon.net/wiki/OoT3D, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d). The 2026 remake does not include it (https://www.nintendolife.com/reviews/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time).",
+    "pros": [
+     "New dungeon puzzles for players who know the original by heart."
+    ],
+    "cons": [
+     "Meant for veterans: it assumes you already know where everything is."
+    ],
+    "versions": [
+     {
+      "name": "Master Quest in Ocarina of Time 3D (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Mirrored world and double damage make it a real second challenge (https://www.zeldadungeon.net/wiki/OoT3D)."
+      ],
+      "cons": [
+       "Must be unlocked by finishing the game; no longer sold digitally (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Veterans after the hardest version of Ocarina.",
+      "avoid": null
+     },
+     {
+      "name": "Ocarina of Time Master Quest (GameCube, 2002)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original remix on its own disc, alongside the original game (https://zeldadungeon.net/wiki/Ocarina_of_Time_Versions)."
+      ],
+      "cons": [
+       "Emulated N64 game at 20fps, without the 3DS version's damage boost (https://zeldadungeon.net/wiki/Ocarina_of_Time_Versions, https://www.thonky.com/ocarina-of-time/new-in-ocarina-3d)."
+      ],
+      "verdict": "Players who want the remix without the mirroring.",
+      "avoid": null
+     }
+    ],
+    "skip": "Only after the main game; it is a remix, not a new adventure.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1030,
+    "best": {
+     "name": "The Legend of Zelda: Majora's Mask (N64, Nintendo Classics)",
+     "platforms": [
+      "N64",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Ocarina's direct sequel and its strangest relative: Link has three days to stop the moon falling on Termina, relives them with the Song of Time, and helps a town full of people on fixed schedules. Masks turn him into a Deku, Goron or Zora. There is no clear winner: the 3DS remake is far friendlier but changed bosses and swimming that fans liked (https://www.thegamer.com/legend-zelda-majoras-mask-3d-changes-bad/). The N64 game on Switch Online wins for most readers because it is the original design and the one you can still get (https://nintendolife.com/news/2022/02/zelda-majoras-mask-cutscene-on-switch-apparently-more-accurate-to-n64-than-wii-virtual-console-emulation).",
+    "pros": [
+     "The town's schedules and the Bombers' Notebook make sidequests feel like the heart of the game.",
+     "Only four main dungeons, but each is dense and clever."
+    ],
+    "cons": [
+     "The three-day clock and limited saving can feel stressful at first.",
+     "Losing Rupees and items at each reset confuses new players."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Majora's Mask (N64, Nintendo Classics)",
+      "platforms": [
+       "N64",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "The original design, in Switch Online + Expansion Pack since February 2022 (https://nintendolife.com/news/2022/02/zelda-majoras-mask-cutscene-on-switch-apparently-more-accurate-to-n64-than-wii-virtual-console-emulation, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "Accurate frame-buffer emulation: the Giant cutscene timing is closer to the N64 than the Wii Virtual Console (https://nintendolife.com/news/2022/02/zelda-majoras-mask-cutscene-on-switch-apparently-more-accurate-to-n64-than-wii-virtual-console-emulation, https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "cons": [
+       "Noticeable audio lag, some input lag and overblown fog and lighting (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "verdict": "Most players: it is the original, and the only version easily available.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Majora's Mask 3D (3DS, 2015)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Big quality-of-life gains: the Bombers' Notebook becomes a real quest log with alarms, Song of Double Time can skip to any hour, and there are more save points (https://gamespot.com/reviews/the-legend-of-zelda-majora-s-mask-3d-review/1900-6416013/, https://www.zeldadungeon.net/wiki/MM3D).",
+       "New 3DS camera control with the C-stick and two fishing holes (https://gamespot.com/reviews/the-legend-of-zelda-majora-s-mask-3d-review/1900-6416013/)."
+      ],
+      "cons": [
+       "Bosses redesigned with obvious weak spots, slower Zora swimming tied to a magic-draining shield, and slower Deku hops (https://www.thegamer.com/legend-zelda-majoras-mask-3d-changes-bad/).",
+       "Clunky camera on an original 3DS, and no longer sold digitally (https://gamespot.com/reviews/the-legend-of-zelda-majora-s-mask-3d-review/1900-6416013/, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Players who want a friendlier time loop and accept the boss and swimming changes; best on a New 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "Majora's Mask (N64 cartridge, 2000)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "The game as designed with low input lag on a CRT (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "cons": [
+       "Needs the Expansion Pak and runs at about 20fps (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "verdict": "Collectors with original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Majora's Mask (GameCube Collector's Edition and Wii, Wii U Virtual Console)",
+      "platforms": [
+       "GameCube",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The Wii Virtual Console is the best of the older emulations (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "cons": [
+       "The GameCube version has inaccurate motion blur and runs at 15 to 20fps; the Wii U release has bad input lag, long loads and dark filters (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "verdict": "Only for existing owners; skip the Wii U release.",
+      "avoid": "The Wii U Virtual Console release has bad input lag, long loads and dark filters (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Bank your Rupees before playing the Song of Time: banked money survives the reset and earns a bigger wallet and a Heart Piece (https://www.gameinformer.com/b/features/archive/2015/02/03/seven-tips-for-returning-to-or-starting-fresh-with-zelda-majora-s-mask.aspx).",
+     "Play the Song of Time backwards to slow time down and get more hours out of each cycle (https://www.gameinformer.com/b/features/archive/2015/02/03/seven-tips-for-returning-to-or-starting-fresh-with-zelda-majora-s-mask.aspx)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 8593,
+    "best": {
+     "name": "The Legend of Zelda: Majora's Mask (N64, Nintendo Classics)",
+     "platforms": [
+      "N64",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Grezzo's 2015 3DS remake of Majora's Mask. See the 2000 entry for the full comparison: it is easier to follow, with a proper quest log, flexible Song of Double Time and more saves, but it redesigned the bosses and Zora swimming in ways many fans dislike (https://gamespot.com/reviews/the-legend-of-zelda-majora-s-mask-3d-review/1900-6416013/, https://www.thegamer.com/legend-zelda-majoras-mask-3d-changes-bad/).",
+    "pros": [
+     "The Bombers' Notebook alarms make it much easier to catch scheduled events (https://gamespot.com/reviews/the-legend-of-zelda-majora-s-mask-3d-review/1900-6416013/)."
+    ],
+    "cons": [
+     "Easier bosses with glaring weak points (https://www.thegamer.com/legend-zelda-majoras-mask-3d-changes-bad/)."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Majora's Mask (N64, Nintendo Classics)",
+      "platforms": [
+       "N64",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "The original design, in Switch Online + Expansion Pack since February 2022 (https://nintendolife.com/news/2022/02/zelda-majoras-mask-cutscene-on-switch-apparently-more-accurate-to-n64-than-wii-virtual-console-emulation, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "Accurate frame-buffer emulation: the Giant cutscene timing is closer to the N64 than the Wii Virtual Console (https://nintendolife.com/news/2022/02/zelda-majoras-mask-cutscene-on-switch-apparently-more-accurate-to-n64-than-wii-virtual-console-emulation, https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "cons": [
+       "Noticeable audio lag, some input lag and overblown fog and lighting (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "verdict": "Most players: it is the original, and the only version easily available.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Majora's Mask 3D (3DS, 2015)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Big quality-of-life gains: the Bombers' Notebook becomes a real quest log with alarms, Song of Double Time can skip to any hour, and there are more save points (https://gamespot.com/reviews/the-legend-of-zelda-majora-s-mask-3d-review/1900-6416013/, https://www.zeldadungeon.net/wiki/MM3D).",
+       "New 3DS camera control with the C-stick and two fishing holes (https://gamespot.com/reviews/the-legend-of-zelda-majora-s-mask-3d-review/1900-6416013/)."
+      ],
+      "cons": [
+       "Bosses redesigned with obvious weak spots, slower Zora swimming tied to a magic-draining shield, and slower Deku hops (https://www.thegamer.com/legend-zelda-majoras-mask-3d-changes-bad/).",
+       "Clunky camera on an original 3DS, and no longer sold digitally (https://gamespot.com/reviews/the-legend-of-zelda-majora-s-mask-3d-review/1900-6416013/, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Players who want a friendlier time loop and accept the boss and swimming changes; best on a New 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "Majora's Mask (N64 cartridge, 2000)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "The game as designed with low input lag on a CRT (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "cons": [
+       "Needs the Expansion Pak and runs at about 20fps (https://retrohandhelds.gg/the-best-way-to-play-majoras-mask/)."
+      ],
+      "verdict": "Collectors with original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1041,
+    "best": {
+     "name": "Oracle of Seasons and Oracle of Ages (Game Boy Color, Nintendo Classics)",
+     "platforms": [
+      "Game Boy",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Two Game Boy Color games made by Capcom's Flagship: Seasons is action-heavy with a rod that changes the seasons, Ages is puzzle-heavy with a harp that moves between eras. They link through passwords: finish one and the other continues the story to a combined final battle (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages). Switch Online's Game Boy app is the best version, with both games in one place since July 2023 and password linking supported (https://www.nintendolife.com/news/2023/07/nintendo-expands-switch-onlines-game-boy-color-library-with-two-zelda-classics).",
+    "pros": [
+     "Two full adventures with distinct personalities.",
+     "Linking adds story, rings and items carried across games."
+    ],
+    "cons": [
+     "The true ending needs both games and a password handoff."
+    ],
+    "versions": [
+     {
+      "name": "Oracle of Seasons and Oracle of Ages (Game Boy Color, Nintendo Classics)",
+      "platforms": [
+       "Game Boy",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Both games in the base Switch Online Game Boy app since 27 July 2023, with linked play through passwords (https://www.nintendolife.com/news/2023/07/nintendo-expands-switch-onlines-game-boy-color-library-with-two-zelda-classics)."
+      ],
+      "cons": [
+       "No cable linking; rings move by password only."
+      ],
+      "verdict": "Everyone: one subscription gives you both halves.",
+      "avoid": null
+     },
+     {
+      "name": "Oracle of Seasons and Oracle of Ages (Game Boy Color, 2001)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Cartridges can trade rings over a link cable as well as passwords (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages)."
+      ],
+      "cons": [
+       "Two cartridges to buy."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Oracle of Seasons and Oracle of Ages (3DS Virtual Console, 2013)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original games, released in May 2013 (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages)."
+      ],
+      "cons": [
+       "No longer sold since the 3DS eShop closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Only if you already own them.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Finish one game, write down the password at the end, then start the other in linked mode: only then do you see the true ending and final fight (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages).",
+     "Rings can be moved between the two games with passwords, so a ring missed in one is not lost (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages)."
+    ],
+    "fun_facts": [
+     "The Oracles were planned as a trilogy; the third game was cancelled (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 163572,
+    "best": {
+     "name": "A Link to the Past & Four Swords (GBA, Nintendo Classics)",
+     "platforms": [
+      "GBA",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "A short multiplayer Zelda bundled with A Link to the Past on GBA: two to four Links cooperate and compete for Rupees in randomly assembled dungeons. Finding enough players with their own GBA, cartridge and link cable was hard, and many never played it (https://www.nintendolife.com/news/2021/03/feature_zelda_four_swords_was_probably_great_but_finding_pals_to_play_with_talk_about_a_master_quest). The 2011 Anniversary Edition added a solo mode and new stages (https://www.nintendolife.com/reviews/2011/10/legend_of_zelda_four_swords_anniversary_edition_dsiware); today the online version on Switch Online is the realistic way to play.",
+    "pros": [
+     "Cooperation and Rupee rivalry make a fun party game."
+    ],
+    "cons": [
+     "Short, and it never worked alone on GBA."
+    ],
+    "versions": [
+     {
+      "name": "A Link to the Past & Four Swords (GBA, Nintendo Classics)",
+      "platforms": [
+       "GBA",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Added to Switch Online + Expansion Pack in June 2024 with online Four Swords, so you no longer need local players and cables (https://www.rpgfan.com/2024/06/19/link-to-the-past-four-swords-now-on-nso)."
+      ],
+      "cons": [
+       "Needs other players; no solo mode or Realm of Memories stages (https://www.nintendolife.com/reviews/2011/10/legend_of_zelda_four_swords_anniversary_edition_dsiware)."
+      ],
+      "verdict": "Anyone with the Expansion Pack and a friend online.",
+      "avoid": null
+     },
+     {
+      "name": "Four Swords Anniversary Edition (DSi and 3DS, 2011)",
+      "platforms": [
+       "DS",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "A single-player mode that lets you switch between two Links, plus the Realm of Memories stages based on older games (https://www.nintendolife.com/reviews/2011/10/legend_of_zelda_four_swords_anniversary_edition_dsiware)."
+      ],
+      "cons": [
+       "Local wireless only, and it was only ever given away for limited periods; it can no longer be obtained (https://www.nintendolife.com/reviews/2011/10/legend_of_zelda_four_swords_anniversary_edition_dsiware, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Those who claimed it then: the best version for solo play.",
+      "avoid": null
+     },
+     {
+      "name": "A Link to the Past & Four Swords (GBA cartridge, 2002)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Finishing it unlocks the Palace of the Four Sword in A Link to the Past (https://www.zeldadungeon.net/wiki/Palace_of_the_Four_Sword)."
+      ],
+      "cons": [
+       "Each player needs a GBA, a copy and a link cable (https://www.nintendolife.com/news/2021/03/feature_zelda_four_swords_was_probably_great_but_finding_pals_to_play_with_talk_about_a_master_quest)."
+      ],
+      "verdict": "Collectors with three friends and the hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the Anniversary Edition's solo mode, use X to call your partner and the shoulder buttons to switch, and plan which single item each Link carries (https://www.nintendolife.com/reviews/2011/10/legend_of_zelda_four_swords_anniversary_edition_dsiware)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1033,
+    "best": {
+     "name": "The Legend of Zelda: The Wind Waker (GameCube, Nintendo Classics on Switch 2)",
+     "platforms": [
+      "GameCube",
+      "Switch 2"
+     ]
+    },
+    "why": "Link sails a flooded Hyrule in cel-shaded style, conducting the wind with a baton. Its expressive animation has aged better than anything else from 2002. Wind Waker HD on Wii U is the better game, with the Swift Sail and a shorter Triforce hunt (https://zeldauniverse.net/2013/10/06/the-wind-waker-hd-changes-list/), but it is stuck on Wii U, whose eShop closed in 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a). The GameCube original on Switch 2's GameCube library is the version most readers can get, so it gets the nod, with a warning about the slow late-game Triforce quest.",
+    "pros": [
+     "Huge open sea dotted with islands and secrets.",
+     "Toon Link's faces tell the story without voice acting."
+    ],
+    "cons": [
+     "Sailing is slow without HD's Swift Sail.",
+     "The late Triforce Shard hunt is padding, especially on GameCube."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: The Wind Waker (GameCube, Nintendo Classics on Switch 2)",
+      "platforms": [
+       "GameCube",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "One of the GameCube app's three launch games in June 2025, with remappable controls and a CRT filter (https://www.gamesradar.com/games/gamecube-classics-finally-arrive-on-switch-2-including-absolute-hits-like-zelda-the-wind-waker-and-cult-classic-collectors-items-like-pokemon-xd-and-chibi-robo, https://www.nintendolife.com/features/talking-point-zelda-wind-waker-is-on-switch-2-do-you-still-want-a-wwhd-port).",
+       "Keeps the original flat shading, which some prefer to HD's bloom (https://www.nintendolife.com/features/talking-point-zelda-wind-waker-is-on-switch-2-do-you-still-want-a-wwhd-port)."
+      ],
+      "cons": [
+       "No rewind in the GameCube app, a 900p cap, and Digital Foundry found extra input latency across the app (https://www.mariowiki.com/Nintendo_GameCube_-_Nintendo_Classics, https://www.nintendolife.com/news/2025/07/video-digital-foundry-tests-switch-2s-gamecube-emulation).",
+       "All eight Triforce Shards require charts and underwater salvaging (https://gamerguides.com/the-legend-of-zelda-the-wind-waker/guide/welcome/wind-waker-strategy-guide/the-differences-between-wind-waker-and-wind-waker-hd)."
+      ],
+      "verdict": "Most readers: it is the only version on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: The Wind Waker HD (Wii U, 2013)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Swift Sail speeds up sailing and keeps the wind behind you, and five Triforce charts are replaced by the Shards themselves (https://zeldauniverse.net/2013/10/06/the-wind-waker-hd-changes-list/).",
+       "GamePad inventory, Hero Mode from the start and 1080p (https://zeldauniverse.net/2013/10/06/the-wind-waker-hd-changes-list/, https://www.zeldadungeon.net/?p=77825, https://www.zeldadungeon.net/?p=11814)."
+      ],
+      "cons": [
+       "Mostly 30fps with dips to about 20 in heavy effects (https://www.zeldadungeon.net/?p=11814); bloom lighting divides players (https://www.nintendolife.com/features/talking-point-zelda-wind-waker-is-on-switch-2-do-you-still-want-a-wwhd-port).",
+       "Not on Switch, and the Wii U eShop closed in March 2023 (https://www.notebookcheck.net/Nintendo-is-bringing-back-Wind-Waker-and-Twilight-Princess-just-not-how-Zelda-fans-wanted.1448584.0.html, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Wii U owners: the best version of the game.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: The Wind Waker (GameCube disc, 2002)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The Tingle Tuner works with a GBA and link cable (https://gamerguides.com/the-legend-of-zelda-the-wind-waker/guide/welcome/wind-waker-strategy-guide/the-differences-between-wind-waker-and-wind-waker-hd)."
+      ],
+      "cons": [
+       "Same slow Triforce quest as the Switch 2 version (https://gamerguides.com/the-legend-of-zelda-the-wind-waker/guide/welcome/wind-waker-strategy-guide/the-differences-between-wind-waker-and-wind-waker-hd)."
+      ],
+      "verdict": "Collectors with a GameCube.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In HD, buy the Swift Sail at the Windfall auction as soon as possible (https://gamerguides.com/the-legend-of-zelda-the-wind-waker/guide/welcome/wind-waker-strategy-guide/the-differences-between-wind-waker-and-wind-waker-hd).",
+     "In HD you can carry 12 pictographs and hand several in at once at the figurine gallery (https://zeldauniverse.net/2013/10/06/the-wind-waker-hd-changes-list/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1034,
+    "best": {
+     "name": "The Legend of Zelda: Four Swords Adventures (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "A GameCube adventure built on the Four Swords idea: one player controls four Links in formation, or up to four players each use a Game Boy Advance as a controller. Single-player works with a normal GameCube controller (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Four_Swords_Adventures). It has only ever had the one release.",
+    "pros": [
+     "Moving four Links in formation makes for unusual puzzles."
+    ],
+    "cons": [
+     "Multiplayer needs a GBA and link cable for every player (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Four_Swords_Adventures)."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Four Swords Adventures (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; Western copies lack the Japan and Korea-only Navi Trackers mode.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Navi Trackers, a stamp-collecting mode in the Japanese and Korean versions, started life as a standalone game called Tetra's Trackers (https://www.zeldadungeon.net/wiki/Navi_Trackers)."
+    ],
+    "requires": "GameCube controller for solo; a Game Boy Advance and GBA link cable per player for multiplayer (https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Four_Swords_Adventures)."
+   },
+   {
+    "game_id": 1035,
+    "best": {
+     "name": "The Legend of Zelda: The Minish Cap (GBA, Nintendo Classics)",
+     "platforms": [
+      "GBA",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Capcom's last Zelda: Link shrinks with the talking cap Ezlo to explore a miniature world, and fuses Kinstones with townsfolk to unlock secrets. Short, dense and beautifully animated. Switch Online + Expansion Pack is the best version because it is the only one still offered (https://zeldadungeon.net/wiki/Minish_Cap, https://www.inverse.com/gaming/legend-of-zelda-minish-cap-nintendo-switch-online).",
+    "pros": [
+     "Shrinking turns ordinary rooms into new dungeons.",
+     "Kinstone fusions reward talking to everyone."
+    ],
+    "cons": [
+     "Only six dungeons; a short game.",
+     "Kinstone hunting is random-feeling without a guide."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: The Minish Cap (GBA, Nintendo Classics)",
+      "platforms": [
+       "GBA",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Added to Switch Online + Expansion Pack on 8 February 2023 (https://zeldadungeon.net/wiki/Minish_Cap, https://www.inverse.com/gaming/legend-of-zelda-minish-cap-nintendo-switch-online)."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: The Minish Cap (Wii U and 3DS Virtual Console)",
+      "platforms": [
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The same game; the 3DS release went only to Ambassador Program members (https://zeldadungeon.net/wiki/Minish_Cap)."
+      ],
+      "cons": [
+       "Not sold since the eShops closed in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Existing owners.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: The Minish Cap (GBA cartridge, 2004)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware."
+      ],
+      "cons": [
+       "Only minor regional text changes, nothing extra (https://zeldadungeon.net/wiki/Minish_Cap)."
+      ],
+      "verdict": "Collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Fuse Kinstones with townsfolk early: some fusion chances move or close as the story progresses (https://www.thonky.com/zelda-minish-cap/kinstone-fusion).",
+     "Fuse with Librari before restoring the Four Sword; the library then closes, though the fusion can be made up later at Lake Hylia (https://www.thonky.com/zelda-minish-cap/kinstone-fusion)."
+    ],
+    "fun_facts": [
+     "Pre-release art showed the Master Sword, but it never appears in the game (https://zeldadungeon.net/wiki/Minish_Cap)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1036,
+    "best": {
+     "name": "The Legend of Zelda: Twilight Princess HD (Wii U, 2016)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "A darker, realistic Zelda in which Link turns into a wolf in the Twilight Realm, with Midna riding on his back. Huge dungeons and set pieces. Twilight Princess HD on Wii U is the best version: it uses the original GameCube layout with a left-handed Link, adds widescreen 1080p and cuts the grind (https://strategywiki.org/wiki/The_Legend_of_Zelda:_Twilight_Princess_HD/New_features, https://www.zeldadungeon.net/wiki/TPHD, https://www.nintendolife.com/news/2016/03/digital_foundry_gives_a_thumbs_up_to_twilight_princess_hd_though_there_are_framerate_dips). None of the versions is on Switch (https://www.tomsguide.com/gaming/nintendo/the-legend-of-zelda-at-40-every-game-you-can-play-on-the-nintendo-switch-and-switch-2, https://www.notebookcheck.net/Nintendo-is-bringing-back-Wind-Waker-and-Twilight-Princess-just-not-how-Zelda-fans-wanted.1448584.0.html).",
+    "pros": [
+     "Some of the series' largest and most varied dungeons, such as Arbiter's Grounds and Snowpeak Ruins.",
+     "Midna is one of Zelda's best characters."
+    ],
+    "cons": [
+     "A slow opening of several hours in Ordon Village.",
+     "The Tears of Light collecting in each Twilight province drags."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Twilight Princess HD (Wii U, 2016)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [
+       "Original GameCube orientation by default, with the mirrored Wii world in Hero Mode (https://strategywiki.org/wiki/The_Legend_of_Zelda:_Twilight_Princess_HD/New_features).",
+       "12 Tears of Light per province instead of 16, bigger wallets, and the Ghost Lantern for finding Poes (https://www.zeldadungeon.net/wiki/TPHD, https://www.gamesradar.com/legend-of-zelda-twilight-princess-hd-biggest-differences).",
+       "1080p with better textures and shadows (https://www.nintendolife.com/news/2016/03/digital_foundry_gives_a_thumbs_up_to_twilight_princess_hd_though_there_are_framerate_dips)."
+      ],
+      "cons": [
+       "Mostly 30fps with dips in Faron Woods' fog (https://www.nintendolife.com/news/2016/03/digital_foundry_gives_a_thumbs_up_to_twilight_princess_hd_though_there_are_framerate_dips); Wii U only, with the eShop closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Anyone with a Wii U.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Twilight Princess (GameCube, 2006)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The intended layout with a left-handed Link, camera on the C-stick and tight controls (https://www.zeldadungeon.net/?p=750)."
+      ],
+      "cons": [
+       "4:3 and 480p only, two item buttons instead of three (https://www.zeldadungeon.net/?p=750, https://www.nintendolife.com/news/2016/03/digital_foundry_gives_a_thumbs_up_to_twilight_princess_hd_though_there_are_framerate_dips)."
+      ],
+      "verdict": "The purest version for those without a Wii U.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Twilight Princess (Wii, 2006)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Widescreen, fast pointer aiming and three item slots (https://www.zeldadungeon.net/?p=750)."
+      ],
+      "cons": [
+       "The whole world is mirrored so Link is right-handed, there is no free camera, and sword attacks use waggle (https://gamerant.com/legend-zelda-twilight-princess-gamecube-wii-differences/)."
+      ],
+      "verdict": "Those who like pointer aiming.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In HD, pick difficulty carefully: Hero Mode cannot be switched after the file is created (https://www.zeldadungeon.net/wiki/TPHD).",
+     "In HD, collect 20 Poe Souls early for the Ghost Lantern, which makes the remaining Poes easy to find (https://www.zeldadungeon.net/wiki/TPHD)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1037,
+    "best": {
+     "name": "The Legend of Zelda: Phantom Hourglass (DS)",
+     "platforms": [
+      "DS",
+      "3DS"
+     ]
+    },
+    "why": "The Wind Waker's direct sequel on DS, played entirely with the stylus: you draw paths, sail routes and notes on the map. The central Temple of the Ocean King is revisited many times against a timer while invincible Phantoms patrol (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_phantom_hourglass_ds). The DS cartridge is the best version; the Wii U Virtual Console layout is excellent but loses multiplayer (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_phantom_hourglass_ds).",
+    "pros": [
+     "Writing notes on the map turns puzzle-solving into something tactile."
+    ],
+    "cons": [
+     "Repeated Ocean King temple runs wear thin for many players."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Phantom Hourglass (DS)",
+      "platforms": [
+       "DS",
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Keeps the Battle multiplayer mode, which the Wii U release lacks (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_phantom_hourglass_ds)."
+      ],
+      "cons": [
+       "Touch-only movement and attacks take getting used to (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_phantom_hourglass_ds)."
+      ],
+      "verdict": "Anyone with a DS or 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Phantom Hourglass (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "TV shows the top screen and the GamePad acts as the touchscreen, a layout Nintendo Life called probably the best Virtual Console setup (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_phantom_hourglass_ds)."
+      ],
+      "cons": [
+       "No Battle mode, and no longer sold (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_phantom_hourglass_ds, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Existing owners playing solo.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "To roll, touch the edge of the screen, drag toward Link and flick back out to the edge; the game barely explains it (https://www.engadget.com/2007-10-15-spoiler-free-phantom-hourglass-tips.html).",
+     "In the Temple of the Ocean King, move between safe zones to pause the timer; later visits get shorter as shortcuts open (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_phantom_hourglass_ds)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1038,
+    "best": {
+     "name": "The Legend of Zelda: Spirit Tracks (DS)",
+     "platforms": [
+      "DS",
+      "3DS"
+     ]
+    },
+    "why": "The second DS Zelda puts Link on a train and makes Princess Zelda, in spirit form, his partner who possesses Phantom armour. Dungeon co-operation with Zelda is the highlight. The DS cartridge is the best version: Nintendo Life found the Wii U Virtual Console release worse, mainly because the GamePad microphone struggles with the Spirit Flute (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_spirit_tracks_ds).",
+    "pros": [
+     "Zelda as an active partner gives the dungeons fresh puzzles."
+    ],
+    "cons": [
+     "Train travel on fixed tracks is slow and restrictive.",
+     "Spirit Flute sections rely on blowing into the microphone."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Spirit Tracks (DS)",
+      "platforms": [
+       "DS",
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "The microphone and touch controls work as designed (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_spirit_tracks_ds)."
+      ],
+      "cons": [
+       "Microphone sections can still be fiddly."
+      ],
+      "verdict": "Anyone with a DS or 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Spirit Tracks (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Same game as on DS (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_spirit_tracks_ds)."
+      ],
+      "cons": [
+       "Every screen layout has a drawback and the GamePad microphone struggles to register blowing; no longer sold (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_spirit_tracks_ds, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+      ],
+      "verdict": "Only if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On Wii U, switch to the horizontal GamePad layout for flute sections; the microphone works better that way (https://www.nintendolife.com/reviews/wiiu-eshop/the_legend_of_zelda_spirit_tracks_ds)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 534,
+    "best": {
+     "name": "The Legend of Zelda: Skyward Sword HD (Switch, 2021)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The earliest story in the timeline: Link and Zelda grow up on the floating island of Skyloft, and the Master Sword is forged. Dungeons are among the series' most intricate. Skyward Sword HD on Switch is the best version: 60fps, a button-only control option, skippable cutscenes and a quieter Fi (https://www.nintendolife.com/guides/zelda-skyward-sword-hd-differences-whats-different-in-skyward-sword-switch-vs-wii).",
+    "pros": [
+     "Dense, puzzle-heavy dungeons such as the Ancient Cistern and Sandship.",
+     "Directional sword combat makes every enemy a small puzzle."
+    ],
+    "cons": [
+     "Areas are revisited several times, and the late game has some padding.",
+     "The world is split into separate zones rather than one open map."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Skyward Sword HD (Switch, 2021)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "1080p and 60fps instead of 480p and 30fps, autosaves and fewer interruptions from Fi (https://www.nintendolife.com/guides/zelda-skyward-sword-hd-differences-whats-different-in-skyward-sword-switch-vs-wii).",
+       "Button controls are an option, and Switch 2's Joy-Con keep motion controls better centred (https://www.nintendolife.com/guides/zelda-skyward-sword-hd-differences-whats-different-in-skyward-sword-switch-vs-wii, https://opencritic.com/news/17894/switch-2-quietly-improves-the-most-underrated-zelda-game)."
+      ],
+      "cons": [
+       "Button mode puts the camera on the left bumper and right stick, which can cause accidental slashes (https://www.nintendolife.com/guides/zelda-skyward-sword-hd-differences-whats-different-in-skyward-sword-switch-vs-wii).",
+       "Instant travel between Sky and Surface is locked behind a separate amiibo (https://www.nintendolife.com/guides/zelda-skyward-sword-hd-differences-whats-different-in-skyward-sword-switch-vs-wii); on Switch 2 it is left out of the handheld boost and looks soft in handheld mode (https://opencritic.com/news/28248/zelda-skyward-sword-hd-fans-unhappy-with-switch-2-update)."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Skyward Sword (Wii, 2011)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Motion controls as originally designed."
+      ],
+      "cons": [
+       "480p and 30fps (https://www.nintendolife.com/guides/zelda-skyward-sword-hd-differences-whats-different-in-skyward-sword-switch-vs-wii), and a quest bug in early copies could break a save (https://www.gamespot.com/articles/zelda-skyward-sword-game-breaking-bug-confirmed/1100-6347222/, https://www.nintendolife.com/news/2011/12/skyward_sword_save_file_fix_wii_channel_out_now)."
+      ],
+      "verdict": "Wii owners only.",
+      "avoid": "Early copies have a save-breaking bug in the Song of the Hero quest; Nintendo released a repair channel (https://www.gamespot.com/articles/zelda-skyward-sword-game-breaking-bug-confirmed/1100-6347222/, https://www.nintendolife.com/news/2011/12/skyward_sword_save_file_fix_wii_channel_out_now)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Do the Skyloft sidequests (look for speech bubbles, visit by day and by night): they give Heart Pieces and wallet upgrades (https://www.zeldadungeon.net/helpful-tips-for-playing-skyward-sword/, https://twinfinite.net/2021/07/7-things-to-know-before-legend-of-zelda-skyward-sword-hd/?amp=1).",
+     "On Wii, collect the Water and Fire Dragon songs before the Thunder Dragon's to avoid the save-breaking bug (https://www.gamespot.com/articles/zelda-skyward-sword-game-breaking-bug-confirmed/1100-6347222/)."
+    ],
+    "fun_facts": [],
+    "requires": "Wii MotionPlus on Wii (https://en-americas-support.nintendo.com/app/answers/detail/a_id/2934/~/the-legend-of-zelda%3A-skyward-sword---cant-progress-past-controller-set-up); Joy-Con or a Pro Controller on Switch."
+   },
+   {
+    "game_id": 2909,
+    "best": {
+     "name": "The Legend of Zelda: A Link Between Worlds (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 3DS sequel to A Link to the Past set in the same Hyrule, where Link can merge into walls as a painting and rent or buy items from Ravio to tackle dungeons in almost any order (https://zeldawiki.wiki/wiki/ALBW). It runs at 60fps with stereoscopic 3D (https://zeldawiki.wiki/wiki/ALBW). Its only release is on 3DS; it is not on Switch (https://www.tomsguide.com/gaming/nintendo/the-legend-of-zelda-at-40-every-game-you-can-play-on-the-nintendo-switch-and-switch-2).",
+    "pros": [
+     "Wall-merging adds a new dimension to familiar layouts.",
+     "Freedom to choose dungeon order."
+    ],
+    "cons": [
+     "Easy for most of its length outside Hero Mode."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: A Link Between Worlds (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; the 3DS eShop closed in March 2023, so new players need a cartridge (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Buy your main items rather than renting: rented items return to Ravio if you die, and only bought items can be upgraded (https://zeldawiki.wiki/wiki/ALBW).",
+     "Collect lost Maiamai: their mother upgrades items Link has bought (https://zeldawiki.wiki/wiki/ALBW)."
+    ],
+    "fun_facts": [
+     "The Japanese TV ad features a rap by Scha Dara Parr, the same group who did the 1991 A Link to the Past ad (https://zeldawiki.wiki/wiki/ALBW)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 11194,
+    "best": {
+     "name": "The Legend of Zelda: Tri Force Heroes (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A three-player co-op Zelda in which Links stack into totems and swap costumes that change their abilities. Online play ended in April 2024 with the 3DS online services (https://en-americas-support.nintendo.com/app/answers/detail/a_id/63227); local play and the solo mode, where you switch between two Doppels, still work (https://www.zeldadungeon.net/wiki/The_Legend_of_Zelda:_Triforce_Heroes).",
+    "pros": [
+     "Totem puzzles are clever with good teammates.",
+     "Dozens of costumes change how you play."
+    ],
+    "cons": [
+     "Online matchmaking is gone, and solo play with Doppels is awkward."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Tri Force Heroes (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version: best with two friends playing locally.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest main Zelda for solo players now that online play has ended.",
+    "tips": [
+     "Pick outfits for each stage's challenges; they change powers and health (https://www.zeldadungeon.net/wiki/The_Legend_of_Zelda:_Triforce_Heroes)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 7346,
+    "best": {
+     "name": "The Legend of Zelda: Breath of the Wild (Nintendo Switch 2 Edition)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The open-air reinvention: Link wakes after 100 years and can climb anything, glide, cook and tackle Ganon whenever he likes. Physics and chemistry systems let puzzles and fights be solved many ways. The Switch 2 Edition is the best version: up to 1440p docked, a solid 60fps, HDR and much faster loading for the same content (https://www.nintendolife.com/news/2025/07/zelda-botw-and-totk-are-transformative-on-switch-2-says-digital-foundry, https://www.nintendo.com/sg/games/zelda/botw/edition/index.html).",
+    "pros": [
+     "Exploration rewards curiosity everywhere, with 120 shrines and hundreds of Koroks.",
+     "Systems interact in ways the game never spells out."
+    ],
+    "cons": [
+     "Weapons break constantly.",
+     "Only four main dungeons (the Divine Beasts), and they look alike."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Breath of the Wild (Nintendo Switch 2 Edition)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Digital Foundry measured up to 1440p docked and a rock-solid 60fps in towns, with loads more than halved (https://www.nintendolife.com/news/2025/07/zelda-botw-and-totk-are-transformative-on-switch-2-says-digital-foundry).",
+       "HDR, a second save slot and the Zelda Notes phone app (https://www.nintendo.com/sg/games/zelda/botw/edition/index.html)."
+      ],
+      "cons": [
+       "The upgrade costs $9.99 or £7.99 unless you have Switch Online + Expansion Pack (https://www.videogameschronicle.com/news/switch-2-edition-upgrades-vary-in-cost-nintendo-uk-reveals-differing-prices-for-first-party-upgrades); anti-aliasing stays weak (https://www.nintendolife.com/news/2025/07/zelda-botw-and-totk-are-transformative-on-switch-2-says-digital-foundry)."
+      ],
+      "verdict": "Anyone with a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Breath of the Wild (Switch, 2017)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "900p docked and better lighting and environmental audio than on Wii U (https://www.nintendolife.com/news/2017/03/video_digital_foundry_tackles_zelda_breath_of_the_wild_on_nintendo_switch_vs_wii_u, https://www.gamespot.com/articles/switch-vs-wii-u-all-the-zelda-breath-of-the-wild-d/1100-6447008/)."
+      ],
+      "cons": [
+       "30fps with drops, for example in Kakariko (https://www.nintendolife.com/news/2017/03/video_digital_foundry_tackles_zelda_breath_of_the_wild_on_nintendo_switch_vs_wii_u)."
+      ],
+      "verdict": "Switch 1 owners.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Breath of the Wild (Wii U, 2017)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the Switch game (https://www.gamespot.com/articles/switch-vs-wii-u-all-the-zelda-breath-of-the-wild-d/1100-6447008/)."
+      ],
+      "cons": [
+       "720p, lower-quality sound and the disc needs 3 GB of free storage (https://www.nintendolife.com/news/2017/03/video_digital_foundry_tackles_zelda_breath_of_the_wild_on_nintendo_switch_vs_wii_u, https://www.gamespot.com/articles/switch-vs-wii-u-all-the-zelda-breath-of-the-wild-d/1100-6447008/)."
+      ],
+      "verdict": "Only if Wii U is all you have.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On Switch 2, use the second save slot for a fresh run; those saves cannot go back to the Switch 1 version (https://www.nintendo.com/sg/games/zelda/botw/edition/index.html)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 119388,
+    "best": {
+     "name": "The Legend of Zelda: Tears of the Kingdom (Nintendo Switch 2 Edition)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The direct sequel to Breath of the Wild, adding sky islands, a vast underground Depths and Ultrahand, which lets Link glue objects into vehicles and machines. The Switch 2 Edition is the best version: Digital Foundry found it mostly holds 60fps even while building, up from an inconsistent 30 on Switch 1 (https://www.nintendolife.com/news/2025/07/zelda-botw-and-totk-are-transformative-on-switch-2-says-digital-foundry).",
+    "pros": [
+     "Ultrahand building makes nearly every problem open-ended.",
+     "The Depths double the map with a different kind of exploration."
+    ],
+    "cons": [
+     "Much of the surface is reused from Breath of the Wild.",
+     "Building menus get fiddly for complex machines."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Tears of the Kingdom (Nintendo Switch 2 Edition)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Mostly 60fps including combat and Ultrahand, up to 1440p docked; the game that gains most from Switch 2 (https://www.nintendolife.com/news/2025/07/zelda-botw-and-totk-are-transformative-on-switch-2-says-digital-foundry)."
+      ],
+      "cons": [
+       "Upgrade costs $9.99 or £7.99 unless included with the Expansion Pack (https://www.videogameschronicle.com/news/switch-2-edition-upgrades-vary-in-cost-nintendo-uk-reveals-differing-prices-for-first-party-upgrades)."
+      ],
+      "verdict": "Anyone with a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Tears of the Kingdom (Switch, 2023)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The same content."
+      ],
+      "cons": [
+       "Far less consistent performance than the Switch 2 Edition (https://www.nintendolife.com/news/2025/07/zelda-botw-and-totk-are-transformative-on-switch-2-says-digital-foundry)."
+      ],
+      "verdict": "Switch 1 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 306149,
+    "best": {
+     "name": "The Legend of Zelda: Echoes of Wisdom (Switch), played on Switch 2",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Zelda's first game as the playable lead: she copies objects and monsters as 'echoes' with the Tri Rod to solve puzzles and fight, in the toy-like style of the 2019 Link's Awakening. Its only release is the Switch game, best played on Switch 2, where a free update raises resolution and adds HDR (https://www.gameinformer.com/2025/05/16/nintendo-details-free-resolution-framerate-and-hdr-updates-for-select-switch-games-on, https://www.videogameschronicle.com/news/heres-the-legend-of-zelda-links-awakening-and-echoes-of-wisdom-running-on-nintendo-switch-2).",
+    "pros": [
+     "Echo combinations allow wildly different solutions to the same room.",
+     "Zelda's own story finally takes centre stage."
+    ],
+    "cons": [
+     "Spamming the strongest echoes can trivialise fights.",
+     "On Switch 1, the overworld frame rate drops toward 30fps (https://nintendolife.com/news/2024/09/zelda-echoes-of-wisdoms-frame-rate-is-even-worse-than-links-awakening)."
+    ],
+    "versions": [
+     {
+      "name": "The Legend of Zelda: Echoes of Wisdom (Switch), played on Switch 2",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Free Switch 2 update with higher resolution and HDR (https://www.gameinformer.com/2025/05/16/nintendo-details-free-resolution-framerate-and-hdr-updates-for-select-switch-games-on, https://www.videogameschronicle.com/news/heres-the-legend-of-zelda-links-awakening-and-echoes-of-wisdom-running-on-nintendo-switch-2)."
+      ],
+      "cons": [
+       "Nintendo did not announce a frame-rate change."
+      ],
+      "verdict": "Anyone with a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "The Legend of Zelda: Echoes of Wisdom (Switch), played on Switch 1",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "Overworld drops to as low as 30fps; Digital Foundry called it worse than Link's Awakening (https://nintendolife.com/news/2024/09/zelda-echoes-of-wisdoms-frame-rate-is-even-worse-than-links-awakening)."
+      ],
+      "verdict": "Switch 1 owners; it is still very playable.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "No chests are missable: rift dungeons can be revisited, so mark a chest on the map and come back (https://www.nintendolife.com/guides/zelda-echoes-of-wisdom-19-tips-to-get-you-started).",
+     "Press Y in the echo list to sort by most used, and on the map to count Heart Pieces and Might Crystals (https://www.nintendolife.com/guides/zelda-echoes-of-wisdom-19-tips-to-get-you-started).",
+     "Smoothies cost 10 Rupees and heal better than buying potions; revisit towns after story events for new side quests (https://www.nintendolife.com/guides/zelda-echoes-of-wisdom-19-tips-to-get-you-started)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5314,
+    "best": {
+     "name": "Hyrule Warriors: Definitive Edition (Switch, 2018)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Koei Tecmo's musou action game in the Zelda world: you mow down hundreds of enemies as Link, Zelda, Midna and dozens of others. Definitive Edition on Switch is the best version: it combines the Wii U game, all its DLC and the 3DS Legends content, and runs much better than either (https://www.nintendoworldreport.com/review/46887/hyrule-warriors-definitive-edition-switch-review, https://www.pocketgamer.com/articles/077513/hyrule-warriors-definitive-edition-switch-review-is-this-really-the-best-way-to-play-hyrule-warriors/).",
+    "pros": [
+     "A huge cast drawn from across the series.",
+     "Adventure Mode maps based on the original Zelda give it long legs."
+    ],
+    "cons": [
+     "Repetitive by design.",
+     "Graphics barely improved over Wii U."
+    ],
+    "versions": [
+     {
+      "name": "Hyrule Warriors: Definitive Edition (Switch, 2018)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Every piece of content from both versions plus DLC, with co-op (https://www.nintendoworldreport.com/review/46887/hyrule-warriors-definitive-edition-switch-review, https://www.pocketgamer.com/articles/077513/hyrule-warriors-definitive-edition-switch-review-is-this-really-the-best-way-to-play-hyrule-warriors/).",
+       "Holds 1080p60 handheld on Switch 2, with loads cut to about 6 seconds (https://www.rpgsite.net/feature/18887-hyrule-warriors-age-of-imprisonment-switch-2-performance-full-game-load-times-calamity-definitive-edition-backward-compatibility-frame-rate)."
+      ],
+      "cons": [
+       "Slightly fewer enemies in co-op (https://www.nintendoworldreport.com/review/46887/hyrule-warriors-definitive-edition-switch-review)."
+      ],
+      "verdict": "Everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Hyrule Warriors (Wii U, 2014)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Original co-op with the GamePad."
+      ],
+      "cons": [
+       "Frame dips that the Switch version removed (https://www.nintendoworldreport.com/review/46887/hyrule-warriors-definitive-edition-switch-review)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Hyrule Warriors Legends (3DS, 2016)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Introduced Linkle, the Wind Waker story and the Ocarina fast travel (https://www.nintendolife.com/reviews/new-3ds/hyrule_warriors_legends_3ds)."
+      ],
+      "cons": [
+       "Jerky on an original 3DS, downgraded graphics, no co-op or Challenge Mode (https://www.nintendolife.com/reviews/new-3ds/hyrule_warriors_legends_3ds)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": "Runs poorly on an original 3DS (https://www.nintendolife.com/reviews/new-3ds/hyrule_warriors_legends_3ds)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The My Fairy feature, from Legends, is easy to miss and boosts you with bonuses; look for it in the menus (https://www.nintendolife.com/reviews/new-3ds/hyrule_warriors_legends_3ds)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 138343,
+    "best": {
+     "name": "Hyrule Warriors: Age of Calamity (Switch), played on Switch 2",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "A Koei Tecmo musou prequel to Breath of the Wild about the Great Calamity, with the four Champions playable. It had only one release; play it on Switch 2 for shorter loads, though it stays capped at 30fps (https://www.rpgsite.net/feature/18887-hyrule-warriors-age-of-imprisonment-switch-2-performance-full-game-load-times-calamity-definitive-edition-backward-compatibility-frame-rate).",
+    "pros": [
+     "The Champions finally get a proper story.",
+     "Characters play very differently."
+    ],
+    "cons": [
+     "Locked to 30fps with dips on Switch 1 and aliasing even on Switch 2 (https://www.rpgsite.net/feature/18887-hyrule-warriors-age-of-imprisonment-switch-2-performance-full-game-load-times-calamity-definitive-edition-backward-compatibility-frame-rate)."
+    ],
+    "versions": [
+     {
+      "name": "Hyrule Warriors: Age of Calamity (Switch), played on Switch 2",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Loads cut roughly in half (https://www.rpgsite.net/feature/18887-hyrule-warriors-age-of-imprisonment-switch-2-performance-full-game-load-times-calamity-definitive-edition-backward-compatibility-frame-rate)."
+      ],
+      "cons": [
+       "Still capped at 30fps with no patch (https://www.rpgsite.net/feature/18887-hyrule-warriors-age-of-imprisonment-switch-2-performance-full-game-load-times-calamity-definitive-edition-backward-compatibility-frame-rate)."
+      ],
+      "verdict": "Anyone with a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Hyrule Warriors: Age of Calamity (Switch), played on Switch 1",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "Longer loads (https://www.rpgsite.net/feature/18887-hyrule-warriors-age-of-imprisonment-switch-2-performance-full-game-load-times-calamity-definitive-edition-backward-compatibility-frame-rate)."
+      ],
+      "verdict": "Switch 1 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 338085,
+    "best": {
+     "name": "Hyrule Warriors: Age of Imprisonment (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Koei Tecmo's 2025 Switch 2 musou set during Tears of the Kingdom's Imprisoning War, with a young Zelda and Rauru's era. Nintendo Life gave it 9/10 for its campaign, Sync Strikes and smooth 60fps (https://www.nintendolife.com/reviews/nintendo-switch-2/hyrule-warriors-age-of-imprisonment); OpenCritic's average is 79 (https://opencritic.com/game/19291/hyrule-warriors-age-of-imprisonment).",
+    "pros": [
+     "Sync Strikes pair characters for big combined attacks (https://www.nintendolife.com/reviews/nintendo-switch-2/hyrule-warriors-age-of-imprisonment).",
+     "Hard difficulties give real challenge (https://www.nintendolife.com/reviews/nintendo-switch-2/hyrule-warriors-age-of-imprisonment)."
+    ],
+    "cons": [
+     "Safe map design and repetition (https://www.nintendolife.com/reviews/nintendo-switch-2/hyrule-warriors-age-of-imprisonment); split-screen co-op targets 30fps (https://www.nintendolife.com/reviews/nintendo-switch-2/hyrule-warriors-age-of-imprisonment)."
+    ],
+    "versions": [
+     {
+      "name": "Hyrule Warriors: Age of Imprisonment (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 116419,
+    "best": {
+     "name": "Cadence of Hyrule + Season Pass (Switch)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Brace Yourself Games' crossover with Crypt of the NecroDancer: you move and attack to the beat of remixed Zelda music on a randomised Hyrule map. Nintendo's bundle with the Season Pass is the best version: it adds playable characters, 39 remixes and the Skull Kid story Symphony of the Mask (https://play.nintendo.com/news-tips/game-releases/cadence-hyrule-season-pass-features/, https://nintendo.com/au/games/nintendo-switch/cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda).",
+    "pros": [
+     "Remixed Zelda music drives every move.",
+     "Local two-player co-op ({CADN})."
+    ],
+    "cons": [
+     "Short main quest."
+    ],
+    "versions": [
+     {
+      "name": "Cadence of Hyrule + Season Pass (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Adds the Character Pack, Melody Pack and Symphony of the Mask campaign (https://play.nintendo.com/news-tips/game-releases/cadence-hyrule-season-pass-features/)."
+      ],
+      "cons": [
+       "Costs more than the base game."
+      ],
+      "verdict": "Anyone who enjoys the base game.",
+      "avoid": null
+     },
+     {
+      "name": "Cadence of Hyrule (Switch, base game)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Complete adventure on its own."
+      ],
+      "cons": [
+       "Lacks the extra characters, remixes and the second campaign (https://play.nintendo.com/news-tips/game-releases/cadence-hyrule-season-pass-features/)."
+      ],
+      "verdict": "Players trying it out.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 25840,
+    "best": {
+     "name": "Ripened Tingle's Balloon Trip of Love (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A Japan-only DS adventure starring Tingle in a Wizard of Oz parody. A fan translation released in 2018 makes it playable in English with the Japanese game (https://www.nintendolife.com/news/2018/01/random_you_can_now_play_ripened_tingles_balloon_trip_of_love_in_english).",
+    "pros": [
+     "A charming, odd parody with a cult following."
+    ],
+    "cons": [
+     "Never released in English officially."
+    ],
+    "versions": [
+     {
+      "name": "Ripened Tingle's Balloon Trip of Love (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Japanese text, or the English fan patch applied to the Japanese game (https://www.nintendolife.com/news/2018/01/random_you_can_now_play_ripened_tingles_balloon_trip_of_love_in_english)."
+   },
+   {
+    "game_id": 11607,
+    "best": {
+     "name": "Freshly-Picked Tingle's Rosy Rupeeland (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Tingle's first DS game, released in Japan and Europe: Rupees are his life force, and he gathers ingredients and haggles to climb toward Rupeeland. Nintendo Life found the hunting and haggling repetitive but liked the bosses (https://www.nintendolife.com/reviews/2010/01/freshly_picked_tingles_rosy_rupeeland_ds).",
+    "pros": [
+     "Funny and strange, unlike any Zelda."
+    ],
+    "cons": [
+     "Repetitive ingredient hunting (https://www.nintendolife.com/reviews/2010/01/freshly_picked_tingles_rosy_rupeeland_ds)."
+    ],
+    "versions": [
+     {
+      "name": "Freshly-Picked Tingle's Rosy Rupeeland (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A curiosity for Tingle fans; it is not a Zelda adventure.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 4973,
+    "best": {
+     "name": "Link's Crossbow Training (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "A short shooting gallery bundled with the Wii Zapper, built from Twilight Princess assets: nine levels across target, defender and ranger modes (https://www.nintendolife.com/reviews/wii/links_crossbow_training).",
+    "pros": [
+     "Score chasing with friends."
+    ],
+    "cons": [
+     "Very short (https://www.nintendolife.com/reviews/wii/links_crossbow_training)."
+    ],
+    "versions": [
+     {
+      "name": "Link's Crossbow Training (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A Zapper demo; skip unless you want score attack.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Wii Zapper recommended (it came bundled with it)."
+   },
+   {
+    "game_id": 152362,
+    "best": {
+     "name": "Zelda (Game & Watch, 1989)",
+     "platforms": [
+      "Game & Watch"
+     ]
+    },
+    "why": "Nintendo's 1989 Multi Screen Game & Watch Zelda, a two-screen LCD game. It was not included in the 2021 Game & Watch: The Legend of Zelda, which holds the NES Zelda games, Link's Awakening and a Zelda-themed Vermin (https://www.nintendolife.com/news/2021/06/retro_remember_the_first_time_nintendo_did_a_zelda_game_and_watch, https://nintendo.com/whatsnew/play-three-classic-legend-of-zelda-games-and-more-game-and-watch-style).",
+    "pros": [
+     "A neat early handheld take on Zelda."
+    ],
+    "cons": [
+     "A simple LCD game."
+    ],
+    "versions": [
+     {
+      "name": "Zelda (Game & Watch, 1989)",
+      "platforms": [
+       "Game & Watch"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A collector's piece.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every main game and the notable spin-offs as they came out.",
+    "games": [
+     {
+      "game_id": 1022,
+      "note": null
+     },
+     {
+      "game_id": 1025,
+      "note": null
+     },
+     {
+      "game_id": 152362,
+      "note": null
+     },
+     {
+      "game_id": 1026,
+      "note": null
+     },
+     {
+      "game_id": 1028,
+      "note": null
+     },
+     {
+      "game_id": 38319,
+      "note": null
+     },
+     {
+      "game_id": 134500,
+      "note": null
+     },
+     {
+      "game_id": 1029,
+      "note": null
+     },
+     {
+      "game_id": 1030,
+      "note": null
+     },
+     {
+      "game_id": 1041,
+      "note": null
+     },
+     {
+      "game_id": 45142,
+      "note": null
+     },
+     {
+      "game_id": 163572,
+      "note": null
+     },
+     {
+      "game_id": 1033,
+      "note": null
+     },
+     {
+      "game_id": 1034,
+      "note": null
+     },
+     {
+      "game_id": 1035,
+      "note": null
+     },
+     {
+      "game_id": 11607,
+      "note": null
+     },
+     {
+      "game_id": 1036,
+      "note": null
+     },
+     {
+      "game_id": 1037,
+      "note": null
+     },
+     {
+      "game_id": 4973,
+      "note": null
+     },
+     {
+      "game_id": 25840,
+      "note": null
+     },
+     {
+      "game_id": 1038,
+      "note": null
+     },
+     {
+      "game_id": 1039,
+      "note": null
+     },
+     {
+      "game_id": 534,
+      "note": null
+     },
+     {
+      "game_id": 2909,
+      "note": null
+     },
+     {
+      "game_id": 5314,
+      "note": null
+     },
+     {
+      "game_id": 8593,
+      "note": null
+     },
+     {
+      "game_id": 11194,
+      "note": null
+     },
+     {
+      "game_id": 7346,
+      "note": null
+     },
+     {
+      "game_id": 116419,
+      "note": null
+     },
+     {
+      "game_id": 115284,
+      "note": null
+     },
+     {
+      "game_id": 138343,
+      "note": null
+     },
+     {
+      "game_id": 119388,
+      "note": null
+     },
+     {
+      "game_id": 306149,
+      "note": null
+     },
+     {
+      "game_id": 338085,
+      "note": null
+     },
+     {
+      "game_id": 405460,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order (official timeline)",
+    "why": "Nintendo's chronology from Hyrule Historia: Skyward Sword first, then a split after Ocarina of Time into three branches. Breath of the Wild and Tears of the Kingdom sit at the far end (https://www.zeldadungeon.net/wiki/Adult_Timeline).",
+    "games": [
+     {
+      "game_id": 534,
+      "note": null
+     },
+     {
+      "game_id": 1035,
+      "note": null
+     },
+     {
+      "game_id": 163572,
+      "note": null
+     },
+     {
+      "game_id": 405460,
+      "note": "Ocarina of Time; the timeline splits after it."
+     },
+     {
+      "game_id": 1030,
+      "note": "Child timeline."
+     },
+     {
+      "game_id": 1036,
+      "note": "Child timeline."
+     },
+     {
+      "game_id": 1034,
+      "note": "Child timeline."
+     },
+     {
+      "game_id": 1026,
+      "note": "Fallen Hero timeline."
+     },
+     {
+      "game_id": 1041,
+      "note": null
+     },
+     {
+      "game_id": 1028,
+      "note": null
+     },
+     {
+      "game_id": 2909,
+      "note": null
+     },
+     {
+      "game_id": 11194,
+      "note": "Nintendo placed it a few years after A Link Between Worlds (https://www.destructoid.com/nintendo-officially-adds-tri-force-heroes-to-the-zelda-timeline/)."
+     },
+     {
+      "game_id": 1022,
+      "note": null
+     },
+     {
+      "game_id": 1025,
+      "note": null
+     },
+     {
+      "game_id": 1033,
+      "note": "Adult timeline."
+     },
+     {
+      "game_id": 1037,
+      "note": null
+     },
+     {
+      "game_id": 1038,
+      "note": null
+     },
+     {
+      "game_id": 338085,
+      "note": "Set in the distant past of Breath of the Wild's Hyrule."
+     },
+     {
+      "game_id": 138343,
+      "note": "Prequel to Breath of the Wild."
+     },
+     {
+      "game_id": 7346,
+      "note": null
+     },
+     {
+      "game_id": 119388,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "preferred": true,
+    "preferred_why": "Zelda games are separate stories with only loose links, and the timeline is more trivia than plot. The early 2D games have aged in ways that put newcomers off, so starting with the strongest modern versions shows what the series does best before going back to A Link to the Past and the classics.",
+    "why": "The strongest games in their best versions, from the most approachable to the more demanding.",
+    "games": [
+     {
+      "game_id": 405460,
+      "note": "The classic structure, modernised."
+     },
+     {
+      "game_id": 7346,
+      "note": "The open-air reinvention."
+     },
+     {
+      "game_id": 119388,
+      "note": null
+     },
+     {
+      "game_id": 1026,
+      "note": "The 2D template."
+     },
+     {
+      "game_id": 115284,
+      "note": null
+     },
+     {
+      "game_id": 1030,
+      "note": null
+     },
+     {
+      "game_id": 1033,
+      "note": null
+     },
+     {
+      "game_id": 534,
+      "note": null
+     },
+     {
+      "game_id": 1036,
+      "note": null
+     },
+     {
+      "game_id": 306149,
+      "note": null
+     },
+     {
+      "game_id": 2909,
+      "note": null
+     },
+     {
+      "game_id": 1035,
+      "note": null
+     },
+     {
+      "game_id": 1041,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "2d",
+    "label": "The top-down games",
+    "why": "The 2D line on its own, for players who prefer the overhead style.",
+    "games": [
+     {
+      "game_id": 1022,
+      "note": null
+     },
+     {
+      "game_id": 1026,
+      "note": null
+     },
+     {
+      "game_id": 1028,
+      "note": null
+     },
+     {
+      "game_id": 1041,
+      "note": null
+     },
+     {
+      "game_id": 1035,
+      "note": null
+     },
+     {
+      "game_id": 1037,
+      "note": null
+     },
+     {
+      "game_id": 1038,
+      "note": null
+     },
+     {
+      "game_id": 2909,
+      "note": null
+     },
+     {
+      "game_id": 11194,
+      "note": null
+     },
+     {
+      "game_id": 306149,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Nintendo Switch Online covers much of the back catalogue: the NES games and A Link to the Past in the base tier, plus the N64, GBA and Switch 2 GameCube games with the Expansion Pack (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+   "Phantom Hourglass, Spirit Tracks, A Link Between Worlds, Tri Force Heroes and Twilight Princess have no Switch release, and the Wii U and 3DS eShops no longer sell games (https://www.tomsguide.com/gaming/nintendo/the-legend-of-zelda-at-40-every-game-you-can-play-on-the-nintendo-switch-and-switch-2, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a)."
+  ],
+  "fun_facts": [
+   "The three Philips CD-i games (Link: The Faces of Evil, Zelda: The Wand of Gamelon, Zelda's Adventure) were licensed, not made by Nintendo, and are often called the most hated Zelda games (https://timeextension.com/features/meet-the-unsung-pioneer-behind-the-most-hated-zelda-games-of-all-time)."
+  ],
+  "uncertain": [
+   "Whether Twilight Princess or Four Swords Adventures will join Switch 2's GameCube library; the latest lists checked (November 2026) do not include them.",
+   "How the 1986 Famicom Disk System version saves compared with the NES battery was not confirmed from a primary source.",
+   "Exact differences between the 1993 Game Boy Link's Awakening and DX beyond the Color Dungeon, photos and colour; and whether the 2019 remake keeps the Color Dungeon.",
+   "Majora's Mask 3D's frame rate and the exact behaviour of its save statues were not checked.",
+   "Whether Echoes of Wisdom's frame rate improves on Switch 2; Nintendo's notes mention only resolution and HDR.",
+   "Whether Four Swords Anniversary Edition can still be redownloaded by those who claimed it; inferred from Nintendo's general redownload policy.",
+   "Wind Waker HD's Tingle Bottle relied on Miiverse; its state since Miiverse closed was not checked.",
+   "Tips for Breath of the Wild, Tears of the Kingdom, Age of Calamity and Cadence of Hyrule were not checked against IGN guides.",
+   "Release dates and any differences of Zelda II's re-releases (GameCube Collector's Edition, GBA Classic NES Series, Virtual Console) were not confirmed.",
+   "Ocarina of Time (2026) review aggregates moved as reviews came in (Metacritic 96, OpenCritic 96 top-critic average at last check)."
+  ]
+ }
+]
