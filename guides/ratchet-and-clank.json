@@ -1,0 +1,1228 @@
+[
+ {
+  "format": 2,
+  "id": 2416,
+  "franchise": "Ratchet & Clank",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Insomniac Games' platformer-shooter series, started on PS2 in 2002: Ratchet, a Lombax mechanic, and Clank, a small robot, travel between planets buying and levelling ever stranger weapons with bolts. It splits into three arcs: the four PS2 games, the PS3 Future saga (Tools of Destruction, Quest for Booty, A Crack in Time, then Into the Nexus), and the PS5 era with Rift Apart. The 2016 PS4 game is a reimagining of the 2002 original, and High Impact Games made two PSP spin-offs. Most older games are PlayStation only and today live on PS3 or in PS Plus Premium.",
+  "evolution": [
+   {
+    "period": "2002-2005",
+    "title": "PS2 years",
+    "text": "Ratchet & Clank, Going Commando, Up Your Arsenal and Deadlocked came out yearly. Going Commando added weapon levelling and strafing, Up Your Arsenal online multiplayer, and Deadlocked turned to arena combat. The first three were remastered at 720p and 60fps in the PS3 Ratchet & Clank Collection (2012), later ported to Vita in 2014 by Mass Media (https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Collection); Deadlocked got its own HD remaster by Idol Minds (https://ratchetandclank.fandom.com/wiki/Ratchet:_Deadlocked)."
+   },
+   {
+    "period": "2007-2008",
+    "title": "PSP spin-offs",
+    "text": "High Impact Games made Size Matters and Secret Agent Clank for PSP, both later ported to PS2. Sony re-released the PSP versions on PS4 and PS5 by emulation in 2024 (https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Size_Matters, https://store.playstation.com/en-us/concept/10007598)."
+   },
+   {
+    "period": "2007-2013",
+    "title": "The Future saga on PS3",
+    "text": "Tools of Destruction, Quest for Booty and A Crack in Time tell one story about the Lombaxes and the Zoni; Into the Nexus closes the PS3 era. Spin-offs All 4 One and Full Frontal Assault tried co-op and tower defence."
+   },
+   {
+    "period": "2016-2026",
+    "title": "Reboot and PS5",
+    "text": "The 2016 game retold the original alongside a film, and Rift Apart (2021) introduced Rivet on PS5, then came to PC in 2023 (https://www.pcgamer.com/ratchet-and-clank-rift-apart-pc-port-performance). In 2022 the PS3 versions of the PS2 games joined PS Plus Premium as streaming games (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month), and in September 2026 an emulated PS5 release of the 2002 PS2 game was announced (https://www.pushsquare.com/news/2026/09/ratchet-and-clanks-ps5-re-release-will-have-a-platinum-trophy-when-it-comes-to-ps-plus-premium)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1289,
+   "why": "The 2002 original on the PS3 Collection starts the story that Up Your Arsenal and the Future saga build on, and it is short. Players who struggle with older controls can start with the 2016 remake or Rift Apart, which both stand alone."
+  },
+  "games": [
+   {
+    "game_id": 1289,
+    "best": {
+     "name": "Ratchet & Clank (Ratchet & Clank Collection, PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Insomniac's first Ratchet & Clank (2002) set the template: a Lombax mechanic and a small robot travel planet to planet, buying gadgets and weapons with bolts. It plays more like a 3D platformer than the later games, with no weapon levelling and a harder, cheekier tone. The PS3 Collection remaster is the best way to play it today: the same game at 720p and 60fps with trophies. The 2016 remake on PS4 is a different take on the same premise, not a straight replacement, and some players prefer the original's story and stages.",
+    "pros": [
+     "Ratchet is abrasive and Clank sarcastic, and their friendship grows over the game, a tone the series later softened.",
+     "Weapons like the Suck Cannon and the Morph-o-Ray established the series' mix of silly and useful gadgets."
+    ],
+    "cons": [
+     "No strafing on the analog stick and no weapon experience, so combat feels stiff next to Going Commando.",
+     "Some late stages are tough, with frequent one-hit deaths from falls and hazards."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank (Ratchet & Clank Collection, PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at 720p and a fixed 60fps, with trophies and optional stereoscopic 3D (30fps in 3D) (https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Collection)."
+      ],
+      "cons": [
+       "Out of print on disc, and the PS3 store is the only digital source."
+      ],
+      "verdict": "The best way to play the 2002 original: the PS2 game, sharper and with trophies, on hardware that still runs it well.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with no remaster changes."
+      ],
+      "cons": [
+       "Standard definition only, and no trophies."
+      ],
+      "verdict": "For PS2 players and collectors; the Collection plays the same game at a higher resolution.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank (Ratchet & Clank Trilogy, PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with a steady frame rate (https://pushsquare.com/reviews/psvita/ratchet_and_clank_trilogy)."
+      ],
+      "cons": [
+       "Push Square found murky textures and aliasing, and calls the HD label a stretch; strafing is mapped to the rear touchpad (https://pushsquare.com/reviews/psvita/ratchet_and_clank_trilogy)."
+      ],
+      "verdict": "Only if portability matters more than image quality.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Part of the Premium catalogue since 15 November 2022, using the PS3 Collection version (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Cloud streaming of the PS3 version, so it depends on the connection and adds latency (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "verdict": "A way to try it on a PS5 without old hardware, but streaming makes the platforming less precise.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank (PS2 emulation, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Announced in September 2026 as an emulated PS2 release on PS5 with a new Platinum trophy, the first native way to play it on PS5 (https://www.pushsquare.com/news/2026/09/ratchet-and-clanks-ps5-re-release-will-have-a-platinum-trophy-when-it-comes-to-ps-plus-premium)."
+      ],
+      "cons": [
+       "Not out yet at the time of writing; a French report expects it in PS Plus Premium on 15 December 2026, but that date is a projection (https://www.gameblog.fr/jeu-video/ed/news/ps-plus-premium-ratchet-clank-decembre-2026-confirme-726926)."
+      ],
+      "verdict": "Worth a look once it is out and reviewed; until then the PS3 Collection is the proven choice.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank (2016 remake, PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Rebuilt from scratch with modern visuals, strafing and weapon upgrades, and runs at 60fps on PS5 after a March 2021 patch (https://www.pushsquare.com/news/2021/03/ratchet_and_clank_boosted_to_60_frames-per-second_on_ps5_with_new_patch)."
+      ],
+      "cons": [
+       "A reimagining tied to the 2016 film, with a different, shorter story and a narrator framing, so it is not the same game."
+      ],
+      "verdict": "Pick it for a modern, easier start; pick the original for its tone and level design. See its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1770,
+    "best": {
+     "name": "Ratchet & Clank: Going Commando (Ratchet & Clank Collection, PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The 2003 sequel, called Ratchet & Clank 2 in Europe, adds weapon levelling, strafing, armour, arena challenges, space combat and the first Challenge Mode (New Game Plus with a bolt multiplier). It is often named the high point of the PS2 era. The PS3 Collection version is the pick.",
+    "pros": [
+     "Weapons level up with use, which keeps the arsenal fresh throughout.",
+     "A long game with arenas, racing and ship fights between the platforming stages."
+    ],
+    "cons": [
+     "Difficulty spikes in some arena battles and the late game.",
+     "The story is thin compared with the first game's character arc."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank: Going Commando (Ratchet & Clank Collection, PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at 720p and a fixed 60fps, with trophies and optional stereoscopic 3D (30fps in 3D) (https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Collection)."
+      ],
+      "cons": [
+       "Out of print on disc, and the PS3 store is the only digital source."
+      ],
+      "verdict": "The best way to play Going Commando: the PS2 game, sharper and with trophies, on hardware that still runs it well.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Going Commando (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with no remaster changes."
+      ],
+      "cons": [
+       "Standard definition only, and no trophies."
+      ],
+      "verdict": "For PS2 players and collectors; the Collection plays the same game at a higher resolution.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Going Commando (Ratchet & Clank Trilogy, PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with a steady frame rate (https://pushsquare.com/reviews/psvita/ratchet_and_clank_trilogy)."
+      ],
+      "cons": [
+       "Push Square found murky textures and aliasing, and calls the HD label a stretch; strafing is mapped to the rear touchpad (https://pushsquare.com/reviews/psvita/ratchet_and_clank_trilogy)."
+      ],
+      "verdict": "Only if portability matters more than image quality.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Going Commando (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Part of the Premium catalogue since 15 November 2022, using the PS3 Collection version (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Cloud streaming of the PS3 version, so it depends on the connection and adds latency (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "verdict": "A way to try it on a PS5 without old hardware, but streaming makes the platforming less precise.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1773,
+    "best": {
+     "name": "Ratchet & Clank: Up Your Arsenal (Ratchet & Clank Collection, PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Up Your Arsenal (2004, Ratchet & Clank 3 in Europe) adds the Qwark vid-comics, the Phoenix ship hub, large battles with the Galactic Rangers, and Dr. Nefarious as the villain. Many fans consider it the best PS2 game in the series. Its online multiplayer is gone on every version today, so the PS3 Collection version wins on image quality and frame rate.",
+    "pros": [
+     "Dr. Nefarious and his butler Lawrence are the series' best villains.",
+     "Ranger battles on planets like Marcadia mix the platforming with large-scale shooting."
+    ],
+    "cons": [
+     "Online multiplayer, a big part of the original package, can no longer be played (https://comicbook.com/gaming/news/insomniac-games-ratchet-and-clank-multiplayer-shutting-down).",
+     "The Qwark vid-comic 2D levels are a weaker diversion."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank: Up Your Arsenal (Ratchet & Clank Collection, PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at 720p and a fixed 60fps, with trophies and optional stereoscopic 3D (30fps in 3D) (https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Collection).",
+       "Kept online multiplayer for up to eight players over PSN (https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Collection)."
+      ],
+      "cons": [
+       "Out of print on disc, and the PS3 store is the only digital source.",
+       "Its online servers closed on 15 February 2018, so only the campaign remains (https://comicbook.com/gaming/news/insomniac-games-ratchet-and-clank-multiplayer-shutting-down)."
+      ],
+      "verdict": "The best way to play Up Your Arsenal: the PS2 game, sharper and with trophies, on hardware that still runs it well.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Up Your Arsenal (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Shipped with online multiplayer, the first in the series.",
+       "The original release, with no remaster changes."
+      ],
+      "cons": [
+       "Standard definition only, and no trophies."
+      ],
+      "verdict": "For PS2 players and collectors; the Collection plays the same game at a higher resolution.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Up Your Arsenal (Ratchet & Clank Trilogy, PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with a steady frame rate (https://pushsquare.com/reviews/psvita/ratchet_and_clank_trilogy)."
+      ],
+      "cons": [
+       "Push Square found murky textures and aliasing, and calls the HD label a stretch; strafing is mapped to the rear touchpad (https://pushsquare.com/reviews/psvita/ratchet_and_clank_trilogy)."
+      ],
+      "verdict": "Only if portability matters more than image quality.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Up Your Arsenal (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Part of the Premium catalogue since 15 November 2022, using the PS3 Collection version (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Cloud streaming of the PS3 version, so it depends on the connection and adds latency (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "verdict": "A way to try it on a PS5 without old hardware, but streaming makes the platforming less precise.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1790,
+    "best": {
+     "name": "Ratchet: Deadlocked HD (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Deadlocked (2005), called Ratchet: Gladiator in PAL regions (https://pushsquare.com/news/2012/09/ratchet_deadlocked_breaking_out_in_psn_re_release), drops most of the platforming for arena combat: Ratchet is forced into a deadly game show and fights with two robot companions, with heavy weapon modding. It is the outlier of the PS2 games, best for players who enjoy the shooting more than the exploring. The PS3 HD version is the one to pick for single player; the PS2 disc keeps four-player local play.",
+    "pros": [
+     "The deepest weapon modding of the PS2 games.",
+     "Full campaign co-op for two players."
+    ],
+    "cons": [
+     "Little exploration or platforming, and Clank is almost absent.",
+     "Repetitive arena missions."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet: Deadlocked HD (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "A separate HD remaster by Idol Minds, released in 2013 outside the Collection (https://ratchetandclank.fandom.com/wiki/Ratchet:_Deadlocked)."
+      ],
+      "cons": [
+       "Local co-op drops from four players to two, and its online servers closed on 15 February 2018 (https://ratchetandclank.fandom.com/wiki/Ratchet:_Deadlocked, https://comicbook.com/gaming/news/insomniac-games-ratchet-and-clank-multiplayer-shutting-down)."
+      ],
+      "verdict": "The best way to play the campaign today.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet: Deadlocked (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Four-player local split-screen multiplayer, which the HD version cut (https://ratchetandclank.fandom.com/wiki/Ratchet:_Deadlocked)."
+      ],
+      "cons": [
+       "Standard definition only; the online mode is long gone."
+      ],
+      "verdict": "For players who want local four-player battles on the original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet: Deadlocked (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "In the Premium catalogue since November 2022 as the PS3 version (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Cloud streamed, with the input delay that brings."
+      ],
+      "verdict": "Fine for a try on modern consoles.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1791,
+    "best": {
+     "name": "Ratchet & Clank: Size Matters (PSP emulation, PS4/PS5)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "A PSP spin-off by High Impact Games (2007), set between Up Your Arsenal and Tools of Destruction in release order. It follows the PS2 formula closely, with shrinking-Ratchet sections and Clank minigames. Solid but slight. The 2024 emulated re-release of the PSP version on PS4 and PS5 is the pick.",
+    "pros": [
+     "Feels like a compact PS2 entry, with a full weapon set and armour pieces.",
+     "Short enough to finish in a few sittings."
+    ],
+    "cons": [
+     "Clank's Giant Clank and racing sections are weak.",
+     "The story is forgettable."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank: Size Matters (PSP emulation, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "The PSP version re-released on 16 July 2024 with enhanced graphics, rewind, save states, custom controls and trophies (https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Size_Matters)."
+      ],
+      "cons": [
+       "The camera stays close to Ratchet and strafing is awkward, as on PSP (https://pushsquare.com/reviews/psp/ratchet-and-clank-size-matters)."
+      ],
+      "verdict": "The best way to play it today: the better PSP version on a TV with modern conveniences.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Size Matters (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with ad hoc and online multiplayer, scored 85 on Metacritic (https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Size_Matters)."
+      ],
+      "cons": [
+       "Only one analog nub, so camera and strafing suffer."
+      ],
+      "verdict": "Fine for PSP or Vita owners.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Size Matters (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Released in 2008 for fans who wanted it on console, with tweaked controls (https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Size_Matters)."
+      ],
+      "cons": [
+       "Online multiplayer removed, and IGN criticised its graphics and technical issues; it scored 62 on Metacritic (https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Size_Matters)."
+      ],
+      "verdict": "Superseded by the emulated PSP version.",
+      "avoid": "A weaker port than the PSP original, now replaced by the PS4/PS5 release."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1792,
+    "best": {
+     "name": "Ratchet & Clank Future: Tools of Destruction (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The first PS3 game (2007) starts the Future saga: Ratchet learns he is one of the last Lombaxes, Emperor Tachyon hunts him, and Clank meets the Zoni. It is a big step up in scale and visuals, with Sixaxis motion sections. It ends on a cliffhanger that Quest for Booty and A Crack in Time resolve.",
+    "pros": [
+     "The Future saga's story begins here and carries through to A Crack in Time.",
+     "Combat feels like a polished version of Up Your Arsenal, with a large arsenal."
+    ],
+    "cons": [
+     "Sixaxis tilt sections (skydiving, Geo-Laser) are clumsy.",
+     "Ends on a cliffhanger."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank Future: Tools of Destruction (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Native PS3 game, the only full release."
+      ],
+      "cons": [
+       "Disc or PS3 store only."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank Future: Tools of Destruction (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "In the Premium catalogue since 15 November 2022 (https://pushsquare.com/news/2022/11/ps-plus-premium-gets-five-ratchet-and-clank-games-on-15th-november)."
+      ],
+      "cons": [
+       "Streaming only, per Push Square (https://pushsquare.com/news/2022/11/ps-plus-premium-gets-five-ratchet-and-clank-games-on-15th-november)."
+      ],
+      "verdict": "For players without a PS3.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1793,
+    "best": {
+     "name": "Secret Agent Clank (PSP emulation, PS4/PS5)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "A PSP spin-off from High Impact Games (2008) where Clank plays a James Bond spoof, mixing stealth, rhythm-based combat and Ratchet's prison sections. It is uneven and optional.",
+    "pros": [
+     "A different angle on the series, built around Clank and gadgets."
+    ],
+    "cons": [
+     "The minigames and stealth vary a lot in quality.",
+     "Ratchet's prison levels are thin."
+    ],
+    "versions": [
+     {
+      "name": "Secret Agent Clank (PSP emulation, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Released 17 September 2024 for $9.99, with up-rendering, rewind, quick save and video filters, and included in PS Plus Premium (https://store.playstation.com/en-us/concept/10007598)."
+      ],
+      "cons": [
+       "Still a PSP game, with its low-detail stages."
+      ],
+      "verdict": "The best way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Secret Agent Clank (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "No rewind, and the PSP controls are cramped."
+      ],
+      "verdict": "Only for PSP collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Secret Agent Clank (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "A console version for those without a PSP."
+      ],
+      "cons": [
+       "A port of the PSP game with no clear advantage today."
+      ],
+      "verdict": "Superseded by the PS4/PS5 release.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a light spin-off that adds nothing to the main story.",
+    "requires": null
+   },
+   {
+    "game_id": 1794,
+    "best": {
+     "name": "Ratchet & Clank Future: Quest for Booty (PS3, digital)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A short, cheaper episode (2008) that bridges Tools of Destruction and A Crack in Time: Ratchet searches for Clank among space pirates. It uses a small set of weapons and a few areas, and leans on puzzles with a new wrench tether.",
+    "pros": [
+     "Ties the two big Future games together with the Zoni and Clank's whereabouts.",
+     "A good look at the PS3 engine in pirate settings."
+    ],
+    "cons": [
+     "Only a few hours long with a limited arsenal.",
+     "Mostly reuses Tools of Destruction's weapons."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank Future: Quest for Booty (PS3, digital)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "The standard release; download only in North America and the UK (https://www.engadget.com/2008/09/11/quest-for-booty-no-longer-getting-blu-ray-release-in-uk/)."
+      ],
+      "cons": [
+       "About a quarter of the length of a full game."
+      ],
+      "verdict": "The way to play it, for owners of a PS3.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank Future: Quest for Booty (PS3, Blu-ray, Europe)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "A disc release in some European countries, which keeps it playable without the PS3 store (https://www.engadget.com/2008/09/11/quest-for-booty-no-longer-getting-blu-ray-release-in-uk/)."
+      ],
+      "cons": [
+       "Not released in the UK or North America; the same game as the download."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank Future: Quest for Booty (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Already in the Premium catalogue before November 2022 (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Cloud streamed PS3 version."
+      ],
+      "verdict": "A cheap way to cover the story gap without a PS3.",
+      "avoid": null
+     }
+    ],
+    "skip": "Can be skipped by players who only want the full games, but it adds story between Tools of Destruction and A Crack in Time.",
+    "requires": null
+   },
+   {
+    "game_id": 1795,
+    "best": {
+     "name": "Ratchet & Clank Future: A Crack in Time (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The Future saga's finale (2009): Ratchet explores small moons in his ship while Clank solves time-loop puzzles at the Great Clock, and Ratchet meets Alister Azimuth and the Lombax past. Many fans rank it as the series' best, with its hoverboots and open space hub.",
+    "pros": [
+     "Clank's time-recording puzzles, where he cooperates with copies of himself, are the most inventive in the series.",
+     "Free-roaming space sectors with small moons to explore."
+    ],
+    "cons": [
+     "Needs Tools of Destruction (and ideally Quest for Booty) for its story to land.",
+     "Clank's puzzles slow the pace for players who want shooting."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank Future: A Crack in Time (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "The full native release."
+      ],
+      "cons": [
+       "Disc or PS3 store only."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank Future: A Crack in Time (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "In the Premium catalogue before November 2022 (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Cloud streamed; the time-puzzle sections need precise inputs."
+      ],
+      "verdict": "For players without a PS3.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 19664,
+    "best": {
+     "name": "PlayStation Move Heroes (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A 2011 PS3 crossover with Jak and Daxter and Sly Cooper, built around PlayStation Move minigames. Not part of the story.",
+    "pros": [
+     "Ratchet, Jak and Sly in one game."
+    ],
+    "cons": [
+     "Shallow motion-control minigames."
+    ],
+    "versions": [
+     {
+      "name": "PlayStation Move Heroes (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "Skip: a minor Move minigame collection.",
+    "requires": "PlayStation Move controller."
+   },
+   {
+    "game_id": 1796,
+    "best": {
+     "name": "Ratchet & Clank: All 4 One (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A 2011 four-player co-op spin-off with a fixed camera: Ratchet, Clank, Qwark and Dr. Nefarious team up. It is built for couch co-op and feels thin alone.",
+    "pros": [
+     "Nefarious and Qwark as playable characters make for good banter.",
+     "Combo weapons reward players firing together."
+    ],
+    "cons": [
+     "Solo play with an AI partner is dull.",
+     "Fixed camera and simple levels."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank: All 4 One (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Disc or PS3 store."
+      ],
+      "cons": [
+       "Best with local players: four-player co-op is the point of the game."
+      ],
+      "verdict": "The way to play it, ideally with friends on the couch.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: All 4 One (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "In the Premium catalogue before November 2022 (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Streaming adds latency to a game about coordination."
+      ],
+      "verdict": "Fine to try it.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional unless you have three friends for co-op.",
+    "requires": null
+   },
+   {
+    "game_id": 1797,
+    "best": {
+     "name": "Ratchet & Clank: Full Frontal Assault (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A 2012 tower-defence and shooter hybrid (Ratchet & Clank: QForce in PAL regions and Japan, per https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Full_Frontal_Assault): you defend generators across a few planets while hunting weapon pods. Short, with a competitive mode.",
+    "pros": [
+     "Base defence adds a new layer to the familiar weapons."
+    ],
+    "cons": [
+     "Only five campaign planets.",
+     "Backtracking to defend bases breaks up exploration."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank: Full Frontal Assault (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "The smoother version; digital copies were cross-buy with Vita, with cross-play and cross-save (https://blog.playstation.com/2012/08/15/ratchet-clank-full-frontal-assault-unzips-ps-vita-support-and-competitive-mode/)."
+      ],
+      "cons": [
+       "Online modes depend on old PSN servers."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Full Frontal Assault (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, and included free with the PS3 download (https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Full_Frontal_Assault)."
+      ],
+      "cons": [
+       "IGN found the frame rate chugs and Pocket Gamer reported loads over 20 seconds (https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Full_Frontal_Assault)."
+      ],
+      "verdict": "Only as a bonus for PS3 buyers.",
+      "avoid": "A rough port with poor performance and long loads."
+     },
+     {
+      "name": "Ratchet & Clank: Full Frontal Assault (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "In the Premium catalogue before November 2022 (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Cloud streamed."
+      ],
+      "verdict": "To try it without a PS3.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a small experiment between the main games.",
+    "requires": null
+   },
+   {
+    "game_id": 2589,
+    "best": {
+     "name": "Ratchet & Clank: Into the Nexus (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The last PS3 game (2013) and the end of the Future era: a shorter adventure where Ratchet and Clank chase Vendra Prog, with Clank's 2D gravity puzzles in the Netherverse. It plays like a tighter, compact A Crack in Time.",
+    "pros": [
+     "Gravity-flipping Clank puzzles and jetpack sections are well made.",
+     "Good weapon variety for its length."
+    ],
+    "cons": [
+     "Short, and some planets feel unfinished.",
+     "The villain is weaker than Nefarious or Tachyon."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank: Into the Nexus (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "The full release; in Europe (titled Nexus) it was download only at €30 (https://www.thesixthaxis.com/2013/07/11/new-ratchet-and-clank-is-download-only-in-europe/)."
+      ],
+      "cons": [
+       "Shorter than A Crack in Time."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Into the Nexus (PS Plus Premium, PS4/PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "In the Premium catalogue before November 2022 (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month)."
+      ],
+      "cons": [
+       "Cloud streamed."
+      ],
+      "verdict": "For players without a PS3.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 11065,
+    "best": {
+     "name": "Ratchet & Clank (2016, PS4 on PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "Insomniac's 2016 reimagining of the first game, made alongside the animated film. It reuses some planets and weapons from 2002 but adds Going Commando-style weapon levelling, strafing and new content, and retells the story through Captain Qwark's narration. It is the friendlier, prettier introduction; the 2002 version has better characters. On PS5 it runs at 60fps.",
+    "pros": [
+     "Modern controls and weapon levelling make it the easiest series entry to pick up.",
+     "Still impressive visuals for a PS4 game."
+    ],
+    "cons": [
+     "The retold story loses the original's character arc between Ratchet and Clank.",
+     "Shorter than the original."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank (2016, PS4 on PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "A March 2021 patch lifts it from 30fps to 60fps on PS5 (https://www.pushsquare.com/news/2021/03/ratchet_and_clank_boosted_to_60_frames-per-second_on_ps5_with_new_patch)."
+      ],
+      "cons": [
+       "No other PS5 upgrade was announced beyond the frame rate (https://www.pushsquare.com/news/2021/03/ratchet_and_clank_boosted_to_60_frames-per-second_on_ps5_with_new_patch)."
+      ],
+      "verdict": "The best way to play the remake.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank (2016, PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Same content, on disc or digital."
+      ],
+      "cons": [
+       "30fps on PS4 (https://www.pushsquare.com/news/2021/03/ratchet_and_clank_boosted_to_60_frames-per-second_on_ps5_with_new_patch)."
+      ],
+      "verdict": "Fine for PS4 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank (2002, Ratchet & Clank Collection, PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original game with its own levels, a sharper tone and a longer story; 720p and 60fps on PS3 (https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Collection)."
+      ],
+      "cons": [
+       "No strafing, older controls and graphics."
+      ],
+      "verdict": "Pick it to see the story the remake rewrote; see the 2002 entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 134582,
+    "best": {
+     "name": "Ratchet & Clank: Rift Apart (PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "Rift Apart (2021) is the current-generation entry and the first with a second playable Lombax, Rivet, from another dimension. It follows Into the Nexus loosely and is the most technically impressive game in the series, with instant rift jumps between worlds. The PS5 version is the pick; the PC port is now in good shape after patches.",
+    "pros": [
+     "Rivet and Kit are well written, and the game works as a starting point despite its links to older games.",
+     "Huge arsenal with DualSense trigger modes for each weapon."
+    ],
+    "cons": [
+     "Easy on default difficulty and quite linear.",
+     "References to the Future saga land harder for players who know it."
+    ],
+    "versions": [
+     {
+      "name": "Ratchet & Clank: Rift Apart (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Fidelity (30fps), Performance and Performance RT modes; the 40fps Fidelity option on 120Hz TVs came with patch 1.002 (https://www.pushsquare.com/news/2021/06/ratchet_and_clank_rift_apart_patch_1_002_adds_40fps_mode_for_120hz_tvs).",
+       "On PS5 Pro, Performance Pro (60fps with all ray tracing) and Fidelity Pro modes added in 2024 (https://gamingbolt.com/ratchet-and-clank-rift-apart-ps5-pro-update-adds-new-modes-and-ray-tracing-options).",
+       "The DualSense haptics and adaptive triggers are used for every weapon."
+      ],
+      "cons": [
+       "Single platform, no extras over PC."
+      ],
+      "verdict": "The reference version, especially on PS5 Pro.",
+      "avoid": null
+     },
+     {
+      "name": "Ratchet & Clank: Rift Apart (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Nixxes port (July 2023) with DLSS, FSR, XeSS and DLSS 3 frame generation (https://www.pcgamer.com/ratchet-and-clank-rift-apart-pc-port-performance); a 2026 patch added FSR 3.1.4 and FSR 4 support (https://www.gamingonlinux.com/2026/07/ratchet-clank-rift-apart-also-got-a-nice-amd-fsr-upgrade/).",
+       "Steam Deck Verified (https://www.gamingonlinux.com/2026/07/ratchet-clank-rift-apart-also-got-a-nice-amd-fsr-upgrade/)."
+      ],
+      "cons": [
+       "Launched with crashes and texture and ray-traced shadow problems flagged by Digital Foundry (https://wccftech.com/ratchet-clank-rift-apart-pc-not-polished/); ray tracing on AMD cards only arrived in patch 1.808 (https://www.thefpsreview.com/2023/08/09/ratchet-clank-rift-apart-v1-808-0-0-patch-enables-ray-tracing-for-amd-radeon-gpus).",
+       "Needs an SSD; on a hard drive the rift transitions stall (https://www.videogameschronicle.com/news/video-shows-ratchet-clank-pc-port-struggling-to-run-on-a-ps4-hdd)."
+      ],
+      "verdict": "A good choice on a strong PC with an SSD; now patched past its launch problems.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Turn on the 120Hz Display Mode with a compatible TV to get the 40fps Fidelity mode (https://www.pushsquare.com/news/2021/06/ratchet_and_clank_rift_apart_patch_1_002_adds_40fps_mode_for_120hz_tvs)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "How the series developed, from PS2 platformer-shooters to PS5.",
+    "games": [
+     {
+      "game_id": 1289,
+      "note": null
+     },
+     {
+      "game_id": 1770,
+      "note": null
+     },
+     {
+      "game_id": 1773,
+      "note": null
+     },
+     {
+      "game_id": 1790,
+      "note": null
+     },
+     {
+      "game_id": 1791,
+      "note": "PSP spin-off"
+     },
+     {
+      "game_id": 1792,
+      "note": null
+     },
+     {
+      "game_id": 1793,
+      "note": "PSP spin-off"
+     },
+     {
+      "game_id": 1794,
+      "note": null
+     },
+     {
+      "game_id": 1795,
+      "note": null
+     },
+     {
+      "game_id": 19664,
+      "note": "Move crossover"
+     },
+     {
+      "game_id": 1796,
+      "note": "co-op spin-off"
+     },
+     {
+      "game_id": 1797,
+      "note": "spin-off"
+     },
+     {
+      "game_id": 2589,
+      "note": null
+     },
+     {
+      "game_id": 11065,
+      "note": "reimagining of the 2002 game"
+     },
+     {
+      "game_id": 134582,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "The PS2 games and the Future saga are separate arcs; Rift Apart follows Into the Nexus. The 2016 remake is a separate continuity.",
+    "games": [
+     {
+      "game_id": 1289,
+      "note": null
+     },
+     {
+      "game_id": 1770,
+      "note": null
+     },
+     {
+      "game_id": 1773,
+      "note": null
+     },
+     {
+      "game_id": 1790,
+      "note": null
+     },
+     {
+      "game_id": 1791,
+      "note": "set after Deadlocked"
+     },
+     {
+      "game_id": 1793,
+      "note": null
+     },
+     {
+      "game_id": 1792,
+      "note": "Future saga begins"
+     },
+     {
+      "game_id": 1794,
+      "note": null
+     },
+     {
+      "game_id": 1795,
+      "note": "Future saga ends"
+     },
+     {
+      "game_id": 1796,
+      "note": null
+     },
+     {
+      "game_id": 1797,
+      "note": null
+     },
+     {
+      "game_id": 2589,
+      "note": null
+     },
+     {
+      "game_id": 134582,
+      "note": null
+     },
+     {
+      "game_id": 11065,
+      "note": "separate retelling; play any time"
+     }
+    ]
+   },
+   {
+    "kind": "curated",
+    "label": "Main games, best versions first",
+    "preferred": true,
+    "why": "The main line without the spin-offs, starting where the series is easiest to love.",
+    "preferred_why": "The PS2 games are best played in release order because their mechanics build on each other, and the Future saga is a tight story arc, but none of the spin-offs are needed. This order skips them and keeps Quest for Booty for the story.",
+    "games": [
+     {
+      "game_id": 1289,
+      "note": "PS3 Collection"
+     },
+     {
+      "game_id": 1770,
+      "note": null
+     },
+     {
+      "game_id": 1773,
+      "note": null
+     },
+     {
+      "game_id": 1790,
+      "note": "optional"
+     },
+     {
+      "game_id": 1792,
+      "note": null
+     },
+     {
+      "game_id": 1794,
+      "note": "short bridge"
+     },
+     {
+      "game_id": 1795,
+      "note": null
+     },
+     {
+      "game_id": 2589,
+      "note": null
+     },
+     {
+      "game_id": 134582,
+      "note": null
+     },
+     {
+      "game_id": 11065,
+      "note": "optional retelling"
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "PS Plus Premium streams the PS3 versions of most games; on PS5 the 2016 game and Rift Apart are the only native options until the emulated 2002 release arrives (https://www.videogameschronicle.com/news/playstation-plus-premium-is-adding-5-more-ratchet-clank-games-this-month, https://www.pushsquare.com/news/2026/09/ratchet-and-clanks-ps5-re-release-will-have-a-platinum-trophy-when-it-comes-to-ps-plus-premium)."
+  ],
+  "fun_facts": [
+   "Several games have different names in Europe: Going Commando is Ratchet & Clank 2 and Up Your Arsenal is Ratchet & Clank 3, Deadlocked is Ratchet: Gladiator (https://pushsquare.com/news/2012/09/ratchet_deadlocked_breaking_out_in_psn_re_release), and Into the Nexus is Nexus (https://www.thesixthaxis.com/2013/07/11/new-ratchet-and-clank-is-download-only-in-europe/)."
+  ],
+  "uncertain": [
+   "Exact release date, price and resolution of the emulated 2002 Ratchet & Clank on PS4/PS5 (announced, expected mid December 2026).",
+   "Whether the PS3 Collection games on PS Plus Premium can be downloaded on PS5 or are streaming only in every region.",
+   "Whether the Vita Trilogy kept Up Your Arsenal's online multiplayer before the 2018 shutdown.",
+   "Regions where Deadlocked HD was sold separately on PSN versus bundled.",
+   "Whether Into the Nexus had a North American disc release.",
+   "Current online status of All 4 One and Full Frontal Assault.",
+   "Differences between the PSP and PS2 versions of Secret Agent Clank.",
+   "PCGamingWiki page for Rift Apart could not be fetched; PC facts come from press reports."
+  ]
+ }
+]
