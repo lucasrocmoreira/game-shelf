@@ -1,0 +1,1569 @@
+[
+ {
+  "format": 2,
+  "id": 1752,
+  "franchise": "Wario",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Wario began as Mario's greedy rival in Super Mario Land 2 (1992) and got two series of his own. Wario Land, made mostly by Nintendo R&D1, is a line of treasure-hunting platformers where Wario is strong and, from Wario Land II on, cannot die: enemies set him on fire, flatten him or freeze him, and those states solve puzzles (https://www.mariowiki.com/Wario_Land_II). WarioWare, started in 2003, is a different thing entirely: hundreds of microgames lasting a few seconds each, built around whatever each new piece of hardware could do (buttons, a gyro sensor, a touch screen, the Wii Remote, a camera, the GamePad). The two series share only Wario and his cast, so either can be played without the other.",
+  "evolution": [
+   {
+    "period": "1993-1995",
+    "title": "From Mario's rival to his own games",
+    "text": "Wario's first starring role was Wario Land: Super Mario Land 3 (1994), still branded as a Mario Land game; the Japan-only SNES Mouse game Mario & Wario and the puzzle game Wario's Woods came out around it, and Virtual Boy Wario Land (1995) used the console's depth for jumps between background and foreground (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3)."
+   },
+   {
+    "period": "1998-2008",
+    "title": "Wario Land grows up",
+    "text": "Wario Land II (1998) made Wario immortal and built the levels around his reactions, Wario Land 3 (2000) turned that into a Metroid-like world, and Wario Land 4 (2001) on GBA tightened it into timed escapes. Treasure made the 3D brawler Wario World (2003) for GameCube (https://en.wikipedia.org/wiki/Wario_World), and Good-Feel made Wario Land: Shake It! (2008) on Wii, with animation by Production I.G (https://en.wikipedia.org/wiki/Wario_Land:_Shake_It!). No new Wario Land game has followed."
+   },
+   {
+    "period": "2003-2013",
+    "title": "WarioWare and the hardware gimmicks",
+    "text": "WarioWare, Inc.: Mega Microgame$! (2003, GBA) was remade for GameCube as a party game the same year (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube). Then came Twisted! with a gyro sensor in the cartridge (made with Intelligent Systems, https://en.wikipedia.org/wiki/WarioWare:_Twisted!), Touched! on DS, Smooth Moves on Wii, Snapped! with the DSi camera, the creation tool D.I.Y. on DS and WiiWare, and Game & Wario on Wii U."
+   },
+   {
+    "period": "2018-2026",
+    "title": "Compilation and Switch",
+    "text": "WarioWare Gold (2018, 3DS) gathered over 300 microgames from earlier games (https://en.wikipedia.org/wiki/WarioWare_Gold), and Switch got Get It Together! (2021) and Move It! (2023). Switch Online now carries most of the older games: Super Mario Land 3, Wario Land 3 and 4, Mega Microgame$!, Virtual Boy Wario Land (with a viewer) and, on Switch 2, Wario World (https://www.gamesradar.com/games/platformer/nintendo-finally-adds-the-first-wario-land-to-switch-online-with-almost-every-other-game-in-the-series-already-available/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1699,
+   "why": "Wario Land 4 is the most polished Wario Land and the easiest to reach, on Switch Online's GBA library: short levels with a timed escape back to the start, and bosses that reward collecting. For the microgame side, start with WarioWare, Inc.: Mega Microgame$!, in the same library."
+  },
+  "games": [
+   {
+    "game_id": 1709,
+    "best": {
+     "name": "Mario & Wario (SNES, Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch"
+     ]
+    },
+    "why": "A 1993 Japan-only Super Famicom puzzle game by Game Freak, built for the SNES mouse: Wario drops a bucket on Mario's head and the player guides him to safety with the cursor (https://gameinformer.com/2025/10/09/1993s-mario-wario-finally-comes-west-as-nintendo-switch-online-adds-three-snes-games). It came west for the first time on SNES Switch Online on 9 October 2025 (https://mariowiki.com/NSOSNES).",
+    "pros": [
+     "A rare Game Freak puzzle game from before Pokémon (https://gameinformer.com/2025/10/09/1993s-mario-wario-finally-comes-west-as-nintendo-switch-online-adds-three-snes-games)."
+    ],
+    "cons": [
+     "Needs mouse controls: a Joy-Con 2 on Switch 2, or a USB mouse on the original Switch (https://gameinformer.com/2025/10/09/1993s-mario-wario-finally-comes-west-as-nintendo-switch-online-adds-three-snes-games)."
+    ],
+    "versions": [
+     {
+      "name": "Mario & Wario (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The only official release outside Japan (https://gameinformer.com/2025/10/09/1993s-mario-wario-finally-comes-west-as-nintendo-switch-online-adds-three-snes-games)."
+      ],
+      "cons": [
+       "Needs a subscription and mouse-style input."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Mario & Wario (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original cartridge with the SNES mouse."
+      ],
+      "cons": [
+       "Japan only, Japanese text, and needs the SNES mouse."
+      ],
+      "verdict": "For import collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A small mouse-driven puzzle curiosity with no bearing on the Wario Land games.",
+    "fun_facts": [],
+    "requires": "Mouse input: SNES mouse, Joy-Con 2 mouse mode on Switch 2 or a USB mouse on Switch."
+   },
+   {
+    "game_id": 1072,
+    "best": {
+     "name": "Wario Land: Super Mario Land 3 (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "Nintendo R&D1's 1994 Game Boy platformer turned the villain of Super Mario Land 2 into a lead character and started the Wario Land series. Wario body-slams instead of stomping, collects coins to buy the way forward, and wears pot power-ups that turn him into Bull, Jet or Dragon Wario (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3). It is a single game with one design across releases; Switch Online is the easy way to play it today, since it joined the Game Boy library in July 2026 (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3).",
+    "pros": [
+     "Three hat transformations change how stages are played: Bull Wario breaks blocks and holds onto ceilings, Jet Wario flies a short distance, Dragon Wario breathes fire (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3).",
+     "Six endings depending on coins and treasure, so the hunt for the 15 hidden treasures matters (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3).",
+     "Seven worlds and 40 courses, a large game for a 1994 handheld."
+    ],
+    "cons": [
+     "Still a Mario-style lives system: in any powered form a hit drops Wario to Small Wario, and the next one kills him, unlike the deathless sequels (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3).",
+     "Most courses charge ten coins to open the next one, which can push a struggling player into grinding coins (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3)."
+    ],
+    "versions": [
+     {
+      "name": "Wario Land: Super Mario Land 3 (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to Game Boy Nintendo Classics on 7 July 2026 in the US and 8 July elsewhere (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3); it was the last of the handheld Wario Land games to arrive apart from Wario Land II (https://www.gamesradar.com/games/platformer/nintendo-finally-adds-the-first-wario-land-to-switch-online-with-almost-every-other-game-in-the-series-already-available/).",
+       "The app has rewind (hold the suspend button) and Game Boy, Pocket and Color screen filters (https://www.mariowiki.com/Game_Boy_-_Nintendo_Switch_Online)."
+      ],
+      "cons": [
+       "Super Game Boy palettes are not available in the app (https://www.mariowiki.com/Game_Boy_-_Nintendo_Switch_Online).",
+       "Needs a Switch Online subscription."
+      ],
+      "verdict": "The pick for nearly everyone: the original game, with rewind for the harder late worlds.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land: Super Mario Land 3 (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "A one-off purchase with restore points, released 2011 to 2012 (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3)."
+      ],
+      "cons": [
+       "The 3DS eShop stopped selling games on 27 March 2023, so only earlier buyers can redownload it (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Fine for anyone who already bought it; otherwise use Switch Online.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land: Super Mario Land 3 (Game Boy cartridge)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original hardware experience, with battery saves on the cartridge."
+      ],
+      "cons": [
+       "No rewind or suspend points, and old battery saves can fail."
+      ],
+      "verdict": "For collectors playing on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Go back for every treasure before the final world: a course with missing treasure flashes on the map, and the best ending needs all 15 treasures and 99,999 coins (https://www.mariowiki.com/Wario_Land:_Super_Mario_Land_3)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1711,
+    "best": {
+     "name": "Wario's Woods (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "A 1994 falling-block puzzle game by Nintendo R&D1 and Intelligent Systems starring Toad, released on Famicom, NES and SNES (https://www.mariowiki.com/WW_NES). The SNES version plays almost the same but adds a VS COM mode against computer bosses with cutscenes and a different soundtrack (https://www.mariowiki.com/Wario's_Woods_Again), so it is the fuller game. Only the NES version is on Switch Online.",
+    "pros": [
+     "Toad moves around inside the well, carrying and kicking monsters and bombs, unlike most falling-block games.",
+     "Several modes: Round Game, Time Race, two-player VS and a tutorial Lesson mode (https://www.mariowiki.com/WW_NES)."
+    ],
+    "cons": [
+     "Moving Toad around takes practice; the Lesson mode is worth doing first (https://www.mariowiki.com/WW_NES)."
+    ],
+    "versions": [
+     {
+      "name": "Wario's Woods (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Adds VS COM against computer opponents with bosses and cutscenes, and an airplane cutscene and themed settings in the 100-round Round Game (https://www.mariowiki.com/Wario's_Woods_Again)."
+      ],
+      "cons": [
+       "Not on SNES Switch Online; the app only has the NES version (https://mariowiki.com/NSOSNES).",
+       "Never released as a Super Famicom cartridge; Japan got it only through Satellaview broadcasts (https://www.mariowiki.com/Wario's_Woods_Again)."
+      ],
+      "verdict": "The most complete version, on an SNES cartridge.",
+      "avoid": null
+     },
+     {
+      "name": "Wario's Woods (NES, Switch Online)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "In the NES Switch Online library since December 2018 (https://www.mariowiki.com/WW_NES), the easiest way to play it now."
+      ],
+      "cons": [
+       "No single-player boss mode against the computer, which the SNES version adds (https://www.mariowiki.com/Wario's_Woods_Again)."
+      ],
+      "verdict": "The practical pick on Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Wario's Woods (NES, Virtual Console: Wii, 3DS, Wii U)",
+      "platforms": [
+       "Wii",
+       "3DS",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The NES version, released 2006 to 2014 (https://www.mariowiki.com/WW_NES)."
+      ],
+      "cons": [
+       "All three shops are closed for purchases (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "It was the last officially licensed NES game released in North America, and the only NES game of its time with an ESRB rating (https://www.mariowiki.com/WW_NES)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1696,
+    "best": {
+     "name": "Virtual Boy Wario Land (Virtual Boy Nintendo Classics, Switch)",
+     "platforms": [
+      "Virtual Boy",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The best game on Nintendo's 1995 Virtual Boy: a Wario Land platformer where jump boards throw Wario between the foreground and the background, with bosses that use the depth too. Nintendo Life gave it 9/10 (https://www.nintendolife.com/reviews/virtualboy/virtual_boy_wario_land). Since 17 February 2026 it is part of Virtual Boy Nintendo Classics on Switch and Switch 2 (https://nintendolife.com/news/2026/01/nintendo-announces-launch-line-up-for-switch-online-virtual-boy), which is the only practical way to play it without a 30-year-old headset, though it still needs a viewer accessory.",
+    "pros": [
+     "Moving between two planes is a real part of level and boss design, not just a visual trick (https://www.nintendolife.com/reviews/virtualboy/virtual_boy_wario_land).",
+     "Multiple endings and three save files encourage replays (https://www.nintendolife.com/reviews/virtualboy/virtual_boy_wario_land)."
+    ],
+    "cons": [
+     "Only 14 levels, four of them boss fights (https://www.nintendolife.com/reviews/virtualboy/virtual_boy_wario_land).",
+     "Losing all lives takes away a treasure piece, and with no map screen it means backtracking through levels to get it back (https://www.nintendolife.com/reviews/virtualboy/virtual_boy_wario_land)."
+    ],
+    "versions": [
+     {
+      "name": "Virtual Boy Wario Land (Virtual Boy Nintendo Classics, Switch)",
+      "platforms": [
+       "Virtual Boy",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Available from the app's launch on 17 February 2026 on Switch and Switch 2 (https://www.mariowiki.com/Virtual_Boy_%E2%80%93_Nintendo_Classics).",
+       "GamesRadar found the Switch screen far clearer than the original's LED display, while keeping the red look and without the headaches of the 1995 hardware (https://www.gamesradar.com/hardware/retro/virtual-boy-for-switch-2-review/)."
+      ],
+      "cons": [
+       "Requires the Switch Online + Expansion Pack subscription (https://www.mariowiki.com/Virtual_Boy_%E2%80%93_Nintendo_Classics) and a viewer: the plastic replica costs $99.99 / £66.99, the cardboard model $24.99 / £16.99 (https://nintendolife.com/news/2026/01/nintendo-announces-launch-line-up-for-switch-online-virtual-boy).",
+       "There is no real non-3D mode, so it cannot be played comfortably on the TV or the handheld screen alone (https://www.gamesradar.com/hardware/retro/virtual-boy-for-switch-2-review/).",
+       "The replica stand is not adjustable and needs a table at the right height (https://www.gamesradar.com/hardware/retro/virtual-boy-for-switch-2-review/)."
+      ],
+      "verdict": "The way to play it now, for anyone with the Expansion Pack and willing to buy a viewer; the cardboard one is enough for this game.",
+      "avoid": null
+     },
+     {
+      "name": "Virtual Boy Wario Land (Virtual Boy)",
+      "platforms": [
+       "Virtual Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, no subscription needed."
+      ],
+      "cons": [
+       "Virtual Boy hardware and the cartridge are expensive collector items, and the original red LED display gave many players headaches (https://www.gamesradar.com/hardware/retro/virtual-boy-for-switch-2-review/)."
+      ],
+      "verdict": "Only for collectors who already have a working Virtual Boy.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": "A Virtual Boy viewer accessory for Switch (plastic or cardboard) and Switch Online + Expansion Pack."
+   },
+   {
+    "game_id": 1697,
+    "best": {
+     "name": "Wario Land II (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "Wario Land II (1998) is where the series found its identity: Wario cannot die. Hits knock him back and cost coins, and enemy attacks turn him into temporary forms (on fire, flattened, fat, frozen) that are needed to solve puzzles (https://www.mariowiki.com/Wario_Land_II). Secret exits branch into five extra chapters and endings. It came out first as a black-and-white Game Boy game in March 1998, then as a Game Boy Color version in Japan in October 1998 and the West in February 1999 (https://www.mariowiki.com/Wario_Land_II). The colour version is the one to play, on a cartridge or the 3DS Virtual Console; it is not on Switch Online.",
+    "pros": [
+     "Wario's reactions to enemies, rather than power-ups, drive the puzzles, a design Wario Land 3 built on (https://www.mariowiki.com/Wario_Land_II).",
+     "Hidden exits lead to five extra chapters, and a true ending unlocks after a time-attack level (https://www.mariowiki.com/Wario_Land_II).",
+     "Cubed3 praised the inventive stages and hidden treasure rooms (https://www.cubed3.com/games/reviews/game-boy-color/wario-land-ii)."
+    ],
+    "cons": [
+     "Without death, the challenge is low for experienced platformer players (https://www.cubed3.com/games/reviews/game-boy-color/wario-land-ii).",
+     "Not on any current store or subscription service."
+    ],
+    "versions": [
+     {
+      "name": "Wario Land II (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "Adds coloured sprites and backgrounds to the same game; Cubed3 calls it a port with colour and only minor graphical changes (https://www.cubed3.com/games/reviews/game-boy-color/wario-land-ii).",
+       "The black cartridge also runs on an original Game Boy in monochrome."
+      ],
+      "cons": [
+       "The Kamukamu fish enemies of the original are replaced by Drills (https://www.mariowiki.com/Wario_Land_II)."
+      ],
+      "verdict": "The standard version: same game, easier to read in colour.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land II (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The Color version, released on 3DS in 2012 (https://www.mariowiki.com/Wario_Land_II), with colours that Cubed3 found brighter on the 3DS screen (https://www.cubed3.com/games/reviews/game-boy-color/wario-land-ii)."
+      ],
+      "cons": [
+       "No extras beyond restore points, which also make minigames and bosses easy to cheese (https://www.cubed3.com/games/reviews/game-boy-color/wario-land-ii).",
+       "The 3DS eShop stopped sales on 27 March 2023; redownload only (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Good for 3DS owners who bought it before the shop closed.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land II (Game Boy, 1998)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Super Game Boy enhancements, and the original Kamukamu enemies (https://www.mariowiki.com/Wario_Land_II)."
+      ],
+      "cons": [
+       "Monochrome only, and saves cannot be carried over to the Color version (https://www.mariowiki.com/Wario_Land_II)."
+      ],
+      "verdict": "A curiosity for collectors; the Color release supersedes it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The Game Boy and Game Boy Color versions differ in one enemy: the original's Kamukamu fish became Drills in colour (https://www.mariowiki.com/Wario_Land_II)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1698,
+    "best": {
+     "name": "Wario Land 3 (Game Boy Color, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "Nintendo R&D1's 2000 Game Boy Color game is the most ambitious handheld Wario Land: 25 levels on an open map, each with four coloured treasure chests, and treasures that unlock new abilities and change older levels, so the game plays like a small Metroidvania built from Wario Land II's reaction system (https://www.mariowiki.com/Wario_Land_3). It was a GBC-only game; Switch Online has carried it since February 2023 (https://www.mariowiki.com/Wario_Land_3), which is the easiest way to play it.",
+    "pros": [
+     "Treasures reshape earlier levels, giving reasons to revisit them with new abilities (https://www.mariowiki.com/Wario_Land_3).",
+     "A day and night cycle changes some levels, and some treasures are reachable only at one time of day (https://www.mariowiki.com/Wario_Land_3).",
+     "Wario still cannot be killed outside the final boss, keeping Wario Land II's puzzle focus (https://www.mariowiki.com/Wario_Land_3)."
+    ],
+    "cons": [
+     "Working out where to go next can take trial and error; the Temple only gives hints (https://www.mariowiki.com/Wario_Land_3).",
+     "Collecting chests in the required order means a lot of walking back through finished levels."
+    ],
+    "versions": [
+     {
+      "name": "Wario Land 3 (Game Boy Color, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In Game Boy Nintendo Classics since 8 and 9 February 2023 (https://www.mariowiki.com/Wario_Land_3), with rewind and screen filters (https://www.mariowiki.com/Game_Boy_-_Nintendo_Switch_Online)."
+      ],
+      "cons": [
+       "Needs a Switch Online subscription; Game Boy Color colour-palette tricks are not available (https://www.mariowiki.com/Game_Boy_-_Nintendo_Switch_Online)."
+      ],
+      "verdict": "The pick for nearly everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land 3 (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Released 2012 to 2013 (https://www.mariowiki.com/Wario_Land_3); a one-off purchase with restore points."
+      ],
+      "cons": [
+       "No longer sold since the 3DS eShop closed for purchases on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for those who already bought it.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land 3 (Game Boy Color cartridge)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware."
+      ],
+      "cons": [
+       "Game Boy Color only, no rewind."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Hold B on the map to preview Wario's route, then press a direction to travel quickly (https://www.mariowiki.com/Wario_Land_3).",
+     "When stuck, return to earlier levels at the other time of day or with a new power: some chests need both (https://www.mariowiki.com/Wario_Land_3)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1699,
+    "best": {
+     "name": "Wario Land 4 (GBA, Switch Online)",
+     "platforms": [
+      "GBA",
+      "Switch"
+     ]
+    },
+    "why": "Wario Land 4 (2001) moved the series to the GBA and back to a more direct structure: a pyramid with an entry passage, four passages of four levels each and a final passage, 18 levels in total (https://www.mariowiki.com/Wario_Land_4). It adds a heart meter and its best-known idea: hitting the switch at the end of each level starts an escape timer back to the entrance. It is on Switch Online's GBA library since February 2025 (https://www.mariowiki.com/Wario_Land_4), the easiest of its several re-releases to get today.",
+    "pros": [
+     "The escape run back through each level after hitting the switch gives every stage a second, faster half (https://www.mariowiki.com/Wario_Land_4).",
+     "Three difficulties, with S-Hard starting Wario on one heart and tighter timers, unlocked by finishing Hard (https://www.mariowiki.com/Wario_Land_4).",
+     "Each level hides four jewel pieces, a CD and a Keyzer, enough collecting to replay without dragging (https://www.mariowiki.com/Wario_Land_4)."
+    ],
+    "cons": [
+     "Short at 18 levels compared with Wario Land 3's 25 (https://www.mariowiki.com/Wario_Land_4).",
+     "Missing the Keyzer locks the next level, forcing a replay (https://www.mariowiki.com/Wario_Land_4)."
+    ],
+    "versions": [
+     {
+      "name": "Wario Land 4 (GBA, Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to Game Boy Advance Nintendo Classics on 13 February 2025 in the US and 14 February elsewhere (https://www.mariowiki.com/Wario_Land_4; https://www.nintendolife.com/news/2025/02/nintendo-expands-switch-onlines-gba-library-with-wario-land-4).",
+       "Rewind and suspend points on modern hardware."
+      ],
+      "cons": [
+       "Requires the Switch Online + Expansion Pack tier, which the GBA library needs (https://www.nintendolife.com/news/2025/02/nintendo-expands-switch-onlines-gba-library-with-wario-land-4)."
+      ],
+      "verdict": "The pick for most players today.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land 4 (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released in 2014 (https://www.mariowiki.com/Wario_Land_4), playable on the GamePad or TV."
+      ],
+      "cons": [
+       "The Wii U eShop stopped sales on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for existing buyers.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land 4 (3DS Ambassador Program)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Given free in December 2011 to early 3DS buyers (https://www.mariowiki.com/Wario_Land_4)."
+      ],
+      "cons": [
+       "Never sold; only Ambassador systems have it."
+      ],
+      "verdict": "Only relevant to Ambassador 3DS owners.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land 4 (GBA cartridge)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware, no subscription."
+      ],
+      "cons": [
+       "No rewind; the original GBA screen is unlit."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Always grab the Keyzer before leaving a level, or the next door stays locked (https://www.mariowiki.com/Wario_Land_4).",
+     "Collect all twelve treasure chests from the four passage bosses: the number collected changes the ending (https://www.mariowiki.com/Wario_Land_4)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1703,
+    "best": {
+     "name": "WarioWare, Inc.: Mega Microgame$! (GBA, Switch Online)",
+     "platforms": [
+      "GBA",
+      "Switch"
+     ]
+    },
+    "why": "The first WarioWare (2003, GBA) invented the microgame: hundreds of tasks lasting a few seconds, each with a one-word instruction, strung into stages that speed up. Its GameCube remake, Mega Party Game$!, reuses the same microgames but rebuilds the game for groups and weakens the solo mode, so for one player the GBA original is the version to play, and Switch Online is the easy way to reach it.",
+    "pros": [
+     "Microgames that each take about three seconds and need only the D-pad and A, so a new player understands the series at once (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review).",
+     "Each character's stage has its own theme and style of microgame, from Jimmy's sports games to 9-Volt's Nintendo references."
+    ],
+    "cons": [
+     "Short: Nintendo Life notes the single-player stages are few and there is not much beyond them (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review).",
+     "Storytelling is minimal (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare, Inc.: Mega Microgame$! (GBA, Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "In the Game Boy Advance library of Nintendo Switch Online + Expansion Pack since 8 February 2023 (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review), and still listed there (https://www.mariowiki.com/Game_Boy_Advance_–_Nintendo_Classics).",
+       "Keeps everything the GameCube remake cut from the solo game: the story cutscenes between each character's stage and the full set of unlockable extras such as Pyoro (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube, https://vooks.net/warioware-inc-minigame-mania-wii-u-virtual-console-review/amp)."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier, not the base Switch Online subscription (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review).",
+       "Not available in South Korea (https://www.mariowiki.com/Game_Boy_Advance_–_Nintendo_Classics)."
+      ],
+      "verdict": "The pick for almost everyone: the original handheld game, legally playable on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "WarioWare, Inc.: Mega Party Game$! (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Built around multiplayer: Jimmy's Dance Fever, a Mario Party-style board game, Mona's Doctor Doctor and survivor modes for up to 16 players passing the pad, plus new multiplayer-only microgames (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube).",
+       "Remixed music that NWR found clearer than the GBA original (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube)."
+      ],
+      "cons": [
+       "The GBA microgames are scaled up and look blurry on a TV (NWR scored graphics 5.5) (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube).",
+       "The single-player mode loses the story cutscenes, replaced by elevator floor markers, and NWR found it less charming (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube).",
+       "Not in the GameCube library of Switch Online: Mario Wiki lists only Wario World among Wario titles there (https://www.mariowiki.com/Game_Boy_Advance_–_Nintendo_Classics); only the 2003 disc exists."
+      ],
+      "verdict": "For groups of friends on a GameCube or Wii; solo players get more from the GBA game.",
+      "avoid": null
+     },
+     {
+      "name": "WarioWare, Inc.: Mega Microgame$! (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released 10 April 2014 (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review); Vooks reported no emulation problems and a crisp image on both TV and GamePad (https://vooks.net/warioware-inc-minigame-mania-wii-u-virtual-console-review/amp)."
+      ],
+      "cons": [
+       "Nintendo Life found some low-detail backgrounds pixelated even with smoothing on (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review).",
+       "The Wii U eShop stopped selling games on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for those who already downloaded it.",
+      "avoid": null
+     },
+     {
+      "name": "WarioWare, Inc.: Mega Microgame$! (GBA cartridge)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2003 release, called Minigame Mania in Europe (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review)."
+      ],
+      "cons": [
+       "Same content as the Switch Online version, with no extra reason to pay collector prices."
+      ],
+      "verdict": "For playing on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The bonus game Pyoro was later expanded into the DSiWare launch title Bird & Beans (https://www.mariowiki.com/Bird_and_Beans)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1700,
+    "best": {
+     "name": "Wario World (GameCube, Switch 2 Nintendo Classics)",
+     "platforms": [
+      "GameCube",
+      "Switch 2"
+     ]
+    },
+    "why": "Wario's only 3D platformer, made by Treasure for GameCube in 2003. It is as much a brawler as a platformer: Wario punches, spins and piledrives enemies through four themed worlds, with trapdoors leading to puzzle and platforming rooms (https://en.wikipedia.org/wiki/Wario_World). Critics liked the combat and bosses but found it short, at about a weekend (https://en.wikipedia.org/wiki/Wario_World; https://www.inverse.com/gaming/wario-world-nintendo-switch-online). It joined the Switch 2's GameCube library on 10 December 2025 (https://www.mariowiki.com/Nintendo_GameCube_%E2%80%93_Nintendo_Classics), which is the easy way to play it now.",
+    "pros": [
+     "Treasure's combat: grabbing, swinging and piledriving enemies feels heavy and fits Wario (https://en.wikipedia.org/wiki/Wario_World).",
+     "Large, inventive boss fights, singled out by reviewers (https://en.wikipedia.org/wiki/Wario_World)."
+    ],
+    "cons": [
+     "Short: GameSpot called it too short and simple to hold attention for more than a day (https://en.wikipedia.org/wiki/Wario_World).",
+     "A fixed camera that feels dated (https://www.inverse.com/gaming/wario-world-nintendo-switch-online)."
+    ],
+    "versions": [
+     {
+      "name": "Wario World (GameCube, Switch 2 Nintendo Classics)",
+      "platforms": [
+       "GameCube",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Available since 10 December 2025 to Switch Online + Expansion Pack members on Switch 2 (https://www.mariowiki.com/Nintendo_GameCube_%E2%80%93_Nintendo_Classics; https://www.nintendoworldreport.com/news/73598/wario-world-drops-into-nintendo-classics-game-library).",
+       "Sharper output than the original 480p, up to 900p (https://www.mariowiki.com/Nintendo_GameCube_%E2%80%93_Nintendo_Classics)."
+      ],
+      "cons": [
+       "Switch 2 only, and the GameCube app has no rewind, unlike the other Classics apps (https://www.mariowiki.com/Nintendo_GameCube_%E2%80%93_Nintendo_Classics)."
+      ],
+      "verdict": "The pick for Switch 2 players; much cheaper than a GameCube disc.",
+      "avoid": null
+     },
+     {
+      "name": "Wario World (GameCube disc)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Collecting every treasure unlocks WarioWare, Inc. microgames playable on a GBA through the link cable (https://en.wikipedia.org/wiki/Wario_World)."
+      ],
+      "cons": [
+       "Out of print since the 2004 Player's Choice reissue (https://en.wikipedia.org/wiki/Wario_World); the link feature needs a GBA and cable."
+      ],
+      "verdict": "For GameCube and Wii owners and collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The Japanese release came almost a year after the Western ones, in May 2004 (https://en.wikipedia.org/wiki/Wario_World)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1712,
+    "best": {
+     "name": "WarioWare, Inc.: Mega Party Game$! (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "A 2003 GameCube remake of the GBA WarioWare that turns its microgames into party modes for up to 16 people passing one controller. As a party game it wins; as a solo game the GBA original is better, see that entry's comparison.",
+    "pros": [
+     "Party modes give the microgames a structure for groups, such as eliminations in Jimmy's Dance Fever (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube)."
+    ],
+    "cons": [
+     "No handicap option, so players who know the GBA microgames dominate newcomers (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare, Inc.: Mega Party Game$! (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Built around multiplayer: Jimmy's Dance Fever, a Mario Party-style board game, Mona's Doctor Doctor and survivor modes for up to 16 players passing the pad, plus new multiplayer-only microgames (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube).",
+       "Remixed music that NWR found clearer than the GBA original (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube)."
+      ],
+      "cons": [
+       "The GBA microgames are scaled up and look blurry on a TV (NWR scored graphics 5.5) (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube).",
+       "The single-player mode loses the story cutscenes, replaced by elevator floor markers, and NWR found it less charming (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube).",
+       "Not in the GameCube library of Switch Online: Mario Wiki lists only Wario World among Wario titles there (https://www.mariowiki.com/Game_Boy_Advance_–_Nintendo_Classics); only the 2003 disc exists."
+      ],
+      "verdict": "The version to pick for a room full of players, since the GBA game only has a handful of two-player microgames; solo players should take the GBA original instead.",
+      "avoid": null
+     },
+     {
+      "name": "WarioWare, Inc.: Mega Microgame$! (GBA, Switch Online)",
+      "platforms": [
+       "GBA",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "In the Game Boy Advance library of Nintendo Switch Online + Expansion Pack since 8 February 2023 (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review), and still listed there (https://www.mariowiki.com/Game_Boy_Advance_–_Nintendo_Classics).",
+       "Keeps everything the GameCube remake cut from the solo game: the story cutscenes between each character's stage and the full set of unlockable extras such as Pyoro (https://nintendoworldreport.com/review/4229/wario-ware-inc-mega-party-game-gamecube, https://vooks.net/warioware-inc-minigame-mania-wii-u-virtual-console-review/amp)."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier, not the base Switch Online subscription (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review).",
+       "Not available in South Korea (https://www.mariowiki.com/Game_Boy_Advance_–_Nintendo_Classics)."
+      ],
+      "verdict": "Better for one player: the story scenes and unlockables are intact, and it is on Switch Online today (see the Mega Microgame$! entry).",
+      "avoid": null
+     },
+     {
+      "name": "WarioWare, Inc.: Mega Microgame$! (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released 10 April 2014 (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review); Vooks reported no emulation problems and a crisp image on both TV and GamePad (https://vooks.net/warioware-inc-minigame-mania-wii-u-virtual-console-review/amp)."
+      ],
+      "cons": [
+       "Nintendo Life found some low-detail backgrounds pixelated even with smoothing on (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review).",
+       "The Wii U eShop stopped selling games on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for those who already downloaded it.",
+      "avoid": null
+     },
+     {
+      "name": "WarioWare, Inc.: Mega Microgame$! (GBA cartridge)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2003 release, called Minigame Mania in Europe (https://www.nintendolife.com/games/gba/warioware_inc_mega_microgameusd/review)."
+      ],
+      "cons": [
+       "Same content as the Switch Online version, with no extra reason to pay collector prices."
+      ],
+      "verdict": "For playing on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": "Solo players can skip it: every microgame is in the GBA original, which has the better single-player mode.",
+    "requires": null
+   },
+   {
+    "game_id": 1704,
+    "best": {
+     "name": "WarioWare: Twisted! (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "The 2004 GBA game where nearly every microgame is played by rotating the whole console, read by a gyro sensor built into the cartridge, which also has rumble (https://en.wikipedia.org/wiki/WarioWare:_Twisted!). Nintendo Life gave it 9/10 and praised how the sensor is tuned (https://www.nintendolife.com/reviews/gba/warioware_twisted). It has never been re-released: Nintendo Life was still hoping for a Wii U version in 2015 (https://www.nintendolife.com/reviews/gba/warioware_twisted), and it does not appear in Switch Online's GBA library (https://www.mariowiki.com/Game_Boy_Advance_–_Nintendo_Classics).",
+    "pros": [
+     "Rotation controls that feel natural, like turning a steering wheel (https://www.nintendolife.com/reviews/gba/warioware_twisted).",
+     "Over 130 souvenirs to unlock, including toys and playable records of the soundtrack (https://www.nintendolife.com/reviews/gba/warioware_twisted).",
+     "One of only two GBA games with rumble, the other being Drill Dozer (https://en.wikipedia.org/wiki/WarioWare:_Twisted!)."
+    ],
+    "cons": [
+     "Kat and Ana's stage uses only the A button, and Fronk's microgames give half the usual time (https://www.nintendolife.com/reviews/gba/warioware_twisted).",
+     "Never sold in Europe: Nintendo of Europe kept delaying it, citing mandatory testing, and removed its page in 2008 (https://en.wikipedia.org/wiki/WarioWare:_Twisted!).",
+     "The manual says it does not work with the Game Boy Player, so it cannot be played on a TV through a GameCube (https://en.wikipedia.org/wiki/WarioWare:_Twisted!)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare: Twisted! (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version: play it on a GBA, GBA SP, DS or DS Lite with the original cartridge, since the gyro sensor and rumble are inside it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "A rumour that the cartridge held mercury is false: the gyro is a piezoelectric part made by NEC (https://en.wikipedia.org/wiki/WarioWare:_Twisted!)."
+    ],
+    "requires": "The original cartridge on Game Boy Advance or DS hardware (the gyro is in the cartridge)."
+   },
+   {
+    "game_id": 1705,
+    "best": {
+     "name": "WarioWare: Touched! (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2004 DS launch-window WarioWare, built around the stylus and microphone. Nintendo Life's review of the Wii U re-release called it frantic and still enjoyable a decade later, but short, with a main mode of about an hour (https://www.nintendolife.com/reviews/wiiu-eshop/warioware_touched_ds). Since the Wii U shop closed, the DS cartridge is the only way to buy it.",
+    "pros": [
+     "Microgames designed around drawing, rubbing and blowing into the mic, which the later Gold and D.I.Y. reuse."
+    ],
+    "cons": [
+     "The main mode lasts about an hour and microgames can feel repetitive (https://www.nintendolife.com/reviews/wiiu-eshop/warioware_touched_ds)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare: Touched! (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Both screens at native size with the stylus and microphone, as designed."
+      ],
+      "cons": [
+       "Only on cartridge today."
+      ],
+      "verdict": "The best way to play: the touch and microphone microgames work exactly as intended, and the cartridge also runs on 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "WarioWare: Touched! (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The GamePad's touchscreen and microphone stand in for the DS's, with six screen layouts; holding the GamePad upright shows both screens at full size (https://www.nintendolife.com/reviews/wiiu-eshop/warioware_touched_ds)."
+      ],
+      "cons": [
+       "The Wii U eShop stopped selling games on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Fine for anyone who already downloaded it; otherwise use a DS cartridge.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1706,
+    "best": {
+     "name": "WarioWare: Smooth Moves (Wii disc)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The 2006 Wii WarioWare, where each microgame first shows a 'form', a named way to hold the Wii Remote such as The Remote Control or The Waiter, then asks for a quick motion (https://www.nintendolife.com/reviews/wii/warioware_smooth_moves). Nintendo Life gave it 7/10: inventive, but short and slower-paced than the handheld games (https://www.nintendolife.com/reviews/wii/warioware_smooth_moves).",
+    "pros": [
+     "The forms turn holding the remote into part of the joke, and more are added as the story goes on (https://www.nintendolife.com/reviews/wii/warioware_smooth_moves).",
+     "Most motion controls respond well (https://www.nintendolife.com/reviews/wii/warioware_smooth_moves)."
+    ],
+    "cons": [
+     "Story mode takes under two hours for series veterans, with little to unlock (https://www.nintendolife.com/reviews/wii/warioware_smooth_moves).",
+     "Multiplayer is locked until the story is finished, and single microgames cannot be replayed for high scores (https://www.nintendolife.com/reviews/wii/warioware_smooth_moves)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare: Smooth Moves (Wii disc)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "The original disc, also playable on Wii U."
+      ],
+      "cons": [],
+      "verdict": "The version to get: same game, cheap on disc.",
+      "avoid": null
+     },
+     {
+      "name": "WarioWare: Smooth Moves (Wii U eShop)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "A digital release of the Wii game, listed on the US Wii U eShop in 2016 (https://www.nintendolife.com/reviews/wii/warioware_smooth_moves)."
+      ],
+      "cons": [
+       "The Wii U eShop stopped selling games on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172).",
+       "Runs in Wii mode, so it still needs Wii Remotes rather than the GamePad."
+      ],
+      "verdict": "Only for existing owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Wii Remote; some forms also use the Nunchuk."
+   },
+   {
+    "game_id": 1701,
+    "best": {
+     "name": "Wario: Master of Disguise (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2007 DS platformer by Suzak in which Wario switches between costumes by drawing shapes on the touch screen, each with its own powers (https://www.nintendolife.com/games/ds/wario_master_of_disguise/review). Nintendo Life gave it 4/10 for the controls and repetitive minigames.",
+    "pros": [
+     "Disguises can be swapped at any time, and some later stages and bosses use them well (https://www.nintendolife.com/games/ds/wario_master_of_disguise/review)."
+    ],
+    "cons": [
+     "Almost everything beyond walking uses the stylus, jumping is on the D-pad, and drawing disguise shapes is unreliable (https://www.nintendolife.com/games/ds/wario_master_of_disguise/review).",
+     "Every treasure chest opens with one of a few repeated minigames (https://www.nintendolife.com/games/ds/wario_master_of_disguise/review)."
+    ],
+    "versions": [
+     {
+      "name": "Wario: Master of Disguise (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Nintendo Life found shape recognition slightly better in the later European release than in the North American one (https://www.nintendolife.com/games/ds/wario_master_of_disguise/review)."
+      ],
+      "cons": [],
+      "verdict": "Only for completists.",
+      "avoid": null
+     },
+     {
+      "name": "Wario: Master of Disguise (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released in Europe in August 2015 (https://www.nintendolife.com/games/ds/wario_master_of_disguise/review)."
+      ],
+      "cons": [
+       "Wii U eShop sales ended on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for existing buyers.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak spin-off with awkward touch controls; nothing in it is needed to follow the series.",
+    "fun_facts": [],
+    "requires": "DS touch screen and stylus."
+   },
+   {
+    "game_id": 1702,
+    "best": {
+     "name": "Wario Land: Shake It! (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Good-Feel's 2008 Wii game, called The Shake Dimension in Europe (https://en.wikipedia.org/wiki/Wario_Land:_Shake_It!), is a return to 2D Wario Land with fully hand-drawn art; Production I.G helped with animation and cutscenes. It is played with the Wii Remote held sideways, and shaking it powers the ground punch and shakes coins out of enemies and bags. Each level ends with a timed dash back to the start, like Wario Land 4. The Wii disc is the version to get, since the Wii U download is no longer sold and it is not on Switch.",
+    "pros": [
+     "Nintendo Life called it one of the best-looking Wii games, with hand-drawn characters and backgrounds (https://www.nintendolife.com/reviews/wii/wario_land_shake_it).",
+     "Varied levels, including submarine and vehicle stages, each with hidden areas and three treasure chests (https://www.nintendolife.com/reviews/wii/wario_land_shake_it)."
+    ],
+    "cons": [
+     "Short: four to five hours for the main story, per Nintendo Life (https://www.nintendolife.com/reviews/wii/wario_land_shake_it).",
+     "Frequent shaking wears thin for some; GameSpot and X-Play both criticised the motion controls (https://en.wikipedia.org/wiki/Wario_Land:_Shake_It!).",
+     "4:3 only, with borders on widescreen TVs (https://www.nintendolife.com/reviews/wii/wario_land_shake_it)."
+    ],
+    "versions": [
+     {
+      "name": "Wario Land: Shake It! (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Plays on Wii and on Wii U through backwards compatibility.",
+       "The only version that can still be bought new or used."
+      ],
+      "cons": [
+       "No HD output."
+      ],
+      "verdict": "The version to get.",
+      "avoid": null
+     },
+     {
+      "name": "Wario Land: Shake It! (Wii U eShop)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "A digital release of the Wii game in 2016 (https://en.wikipedia.org/wiki/Wario_Land:_Shake_It!)."
+      ],
+      "cons": [
+       "Runs in Wii mode with the same Wii Remote controls, and the Wii U eShop stopped sales on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172)."
+      ],
+      "verdict": "Only for those who bought it already.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "An early plan to shake the remote in different directions for different moves was dropped because the controller could not tell them apart reliably (https://en.wikipedia.org/wiki/Wario_Land:_Shake_It!)."
+    ],
+    "requires": "A Wii Remote held sideways, with shaking and tilting."
+   },
+   {
+    "game_id": 70765,
+    "best": {
+     "name": "Bird & Beans (DSiWare)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2008 DSiWare launch title that remakes Pyoro and Pyoro 2, the bonus games from the GBA WarioWare: a bird eats falling beans with its tongue (https://www.mariowiki.com/Bird_and_Beans). It enlarges the playfield and adds two score backgrounds (https://www.mariowiki.com/Bird_and_Beans).",
+    "pros": [
+     "Larger playfield (30 footholds instead of 20) and up to 20 beans on screen (https://www.mariowiki.com/Bird_and_Beans)."
+    ],
+    "cons": [
+     "The same game is already included as an unlockable in WarioWare, Inc.: Mega Microgame$! (https://vooks.net/warioware-inc-minigame-mania-wii-u-virtual-console-review/amp)."
+    ],
+    "versions": [
+     {
+      "name": "Bird & Beans (DSiWare)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only standalone release, a 200-point DSiWare download (https://www.mariowiki.com/Bird_and_Beans).",
+      "avoid": null
+     }
+    ],
+    "skip": "The original Pyoro is unlocked in Mega Microgame$!, which is on Switch Online.",
+    "requires": null
+   },
+   {
+    "game_id": 85325,
+    "best": {
+     "name": "Paper Airplane Chase (DSiWare)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2009 DSiWare expansion of the Paper Airplane Chase bonus game from the GBA WarioWare, called Paper Plane in PAL regions (https://en.wikipedia.org/wiki/Paper_Airplane_Chase). It adds Time Attack on set tracks and a two-player race on one system, eight courses in all (https://en.wikipedia.org/wiki/Paper_Airplane_Chase).",
+    "pros": [
+     "Two-player race on one DSi, one player on the D-pad and one on the face buttons (https://en.wikipedia.org/wiki/Paper_Airplane_Chase)."
+    ],
+    "cons": [
+     "A small score-attack game built on a single idea."
+    ],
+    "versions": [
+     {
+      "name": "Paper Airplane Chase (DSiWare)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release, a 200-point DSiWare download (https://en.wikipedia.org/wiki/Paper_Airplane_Chase).",
+      "avoid": null
+     }
+    ],
+    "skip": "A bonus game spun out on its own; only for score chasers.",
+    "requires": null
+   },
+   {
+    "game_id": 1707,
+    "best": {
+     "name": "WarioWare: Snapped! (DSiWare)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A small 2008 DSiWare game (2009 in North America) that uses the DSi camera: the system sits on a table and the player poses to match on-screen outlines (https://en.wikipedia.org/wiki/WarioWare:_Snapped!). It has only 20 microgames, and it has the lowest Metacritic score in the Wario series, 53 (https://en.wikipedia.org/wiki/WarioWare:_Snapped!).",
+    "pros": [
+     "Camera recognition of head and hands, an early take on the body-movement idea Move It! later developed (https://en.wikipedia.org/wiki/WarioWare:_Snapped!)."
+    ],
+    "cons": [
+     "Only 20 microgames in four character sets (https://en.wikipedia.org/wiki/WarioWare:_Snapped!).",
+     "GameSpot (4/10) and IGN both criticised the camera's sensitivity, and photos of players cannot be saved (https://en.wikipedia.org/wiki/WarioWare:_Snapped!)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare: Snapped! (DSiWare)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, a 500-point DSiWare download (https://en.wikipedia.org/wiki/WarioWare:_Snapped!).",
+      "avoid": null
+     }
+    ],
+    "skip": "Very little content, a fussy camera and weak reviews; Smooth Moves and Move It! do the same idea better.",
+    "requires": "Nintendo DSi or 3DS with a camera."
+   },
+   {
+    "game_id": 1708,
+    "best": {
+     "name": "WarioWare: D.I.Y. (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "WarioWare: D.I.Y. (2009 in Japan, 2010 elsewhere, called Do It Yourself in Europe) is a DS game-maker: 90 premade microgames plus the Super MakerMatic 21, with which players draw and program microgames, compose music and make comics (https://www.mariowiki.com/WarioWare:_D.I.Y.). Its online half is gone: sharing, contests and the NinSoft store ran on Nintendo Wi-Fi Connection, which closed on 20 May 2014 (https://www.mariowiki.com/WarioWare:_D.I.Y.).",
+    "pros": [
+     "A full microgame editor with drawing tools and simple logic, plus a music tool similar to Mario Paint's that can turn singing into notes (https://www.mariowiki.com/WarioWare:_D.I.Y.).",
+     "90 premade microgames in five hosted sets (https://www.mariowiki.com/WarioWare:_D.I.Y.)."
+    ],
+    "cons": [
+     "Since Nintendo Wi-Fi Connection closed, creations cannot be shared online and medals 104 to 114 can no longer be earned (https://www.mariowiki.com/WarioWare:_D.I.Y.).",
+     "Weekly Games, Big Name Games from other developers and contests were download-only and are no longer obtainable (https://www.mariowiki.com/WarioWare:_D.I.Y.)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare: D.I.Y. (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version of the toolkit; the WiiWare Showcase is a companion, not a port.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "DS stylus; the Showcase link needs a Wii (or Wii U in Wii mode)."
+   },
+   {
+    "game_id": 50705,
+    "best": {
+     "name": "WarioWare: D.I.Y. Showcase (WiiWare)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "A WiiWare companion to the DS WarioWare: D.I.Y. that plays microgames on a TV; creations move between the two through D.I.Y.'s Distribution Center (https://www.mariowiki.com/WarioWare:_D.I.Y.). It is not a full creation tool in its own right.",
+    "pros": [
+     "Shows DS-made microgames on a big screen for groups (https://www.mariowiki.com/WarioWare:_D.I.Y.)."
+    ],
+    "cons": [
+     "Its online sharing went with Nintendo Wi-Fi Connection on 20 May 2014 (https://www.mariowiki.com/WarioWare:_D.I.Y.).",
+     "Only sold on the Wii Shop Channel, which no longer sells games."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare: D.I.Y. Showcase (WiiWare)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version: worth it only alongside the DS game.",
+      "avoid": null
+     }
+    ],
+    "skip": "A side piece for D.I.Y. owners; nothing here that the DS game lacks except a TV screen.",
+    "requires": "WarioWare: D.I.Y. on DS for transfers."
+   },
+   {
+    "game_id": 1710,
+    "best": {
+     "name": "Game & Wario (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "A 2013 Wii U collection of larger minigames built around the GamePad, rather than a microgame WarioWare; the reviews were mixed, and Engadget's headline called it 'Weary-o ware' (https://www.engadget.com/2013/06/21/game-and-wario-review/). It was never re-released, so it stays on Wii U.",
+    "pros": [
+     "Each game is a showcase of one GamePad idea, such as aiming with the screen or drawing."
+    ],
+    "cons": [
+     "Thin on single-player content compared with the microgame entries.",
+     "Its Miiverse features have gone with that service."
+    ],
+    "versions": [
+     {
+      "name": "Game & Wario (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, on a Wii U disc or an existing download.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: it is a GamePad demo collection more than a WarioWare game, and only on Wii U.",
+    "requires": "Wii U GamePad."
+   },
+   {
+    "game_id": 90108,
+    "best": {
+     "name": "WarioWare Gold (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2018 3DS compilation with over 300 microgames, the most in the series, mostly reworked from the GBA original, Twisted!, Touched!, Smooth Moves, D.I.Y. and Game & Wario, with the story split into button, tilt and touch stages (https://en.wikipedia.org/wiki/WarioWare_Gold). It added full voice acting to the story for the first time (https://en.wikipedia.org/wiki/WarioWare_Gold). Metacritic averages 78 (https://en.wikipedia.org/wiki/WarioWare_Gold). It is the best single game for sampling the handheld entries, including Twisted!'s tilt controls, which otherwise need the original cartridge.",
+    "pros": [
+     "Over 300 microgames across button, gyro tilt, touch and microphone controls (https://en.wikipedia.org/wiki/WarioWare_Gold).",
+     "A Challenge mode after the story adds distractions such as ink covering the screen, plus a split-screen mode across both 3DS screens (https://en.wikipedia.org/wiki/WarioWare_Gold).",
+     "An unlockable option lets players re-dub cutscenes with their own voice (https://en.wikipedia.org/wiki/WarioWare_Gold)."
+    ],
+    "cons": [
+     "Collectibles are lighter than in Twisted! and Touched!, and critics were split on them (https://en.wikipedia.org/wiki/WarioWare_Gold).",
+     "3DS only: the gyro and touch stages do not map to a single Switch release."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare Gold (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; on cartridge since the 3DS eShop stopped selling games on 27 March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/p/172).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Tilt stages use the 3DS's built-in gyro; any 3DS or 2DS model works."
+   },
+   {
+    "game_id": 152358,
+    "best": {
+     "name": "WarioWare: Get It Together! (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2021 Switch WarioWare puts a character inside each microgame: you steer one of 18 crew members, each with their own movement (Wario flies, 5-Volt teleports, 18-Volt cannot move and shoots from the floor), across about 200 microgames (https://www.videogameschronicle.com/review/warioware-get-it-together/). Every microgame works in two-player co-op, and the Wario Cup is a weekly online challenge with leaderboards (https://www.videogameschronicle.com/review/warioware-get-it-together/).",
+    "pros": [
+     "Any microgame can be played in co-op, where the character system works best (https://www.videogameschronicle.com/review/warioware-get-it-together/).",
+     "Changing characters changes how each microgame plays, which gives replays more variety (https://www.videogameschronicle.com/review/warioware-get-it-together/)."
+    ],
+    "cons": [
+     "The roster is uneven: some characters are too specialised and others clearly stronger (https://www.videogameschronicle.com/review/warioware-get-it-together/).",
+     "The story lasts about two hours, and solo play is weaker than co-op (https://www.videogameschronicle.com/review/warioware-get-it-together/).",
+     "Later stages make the platforming overly fiddly (https://www.videogameschronicle.com/review/warioware-get-it-together/)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare: Get It Together! (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, still sold on the Nintendo eShop (https://www.nintendo.com/us/store/products/warioware-get-it-together-switch/).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 254341,
+    "best": {
+     "name": "WarioWare: Move It! (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2023 Switch follow-up to Smooth Moves: over 200 microgames played with a Joy-Con in each hand, posed in 'forms' (https://www.nintendolife.com/reviews/nintendo-switch/warioware-move-it). Nintendo Life gave it 8/10 and found it at its best with friends, with a board game, Listen to the Doctor!, and 2v2 modes (https://www.nintendolife.com/reviews/nintendo-switch/warioware-move-it). It is the party pick of the Switch WarioWares; Get It Together! is the better solo game.",
+    "pros": [
+     "Over 200 microgames and a set of party modes for up to four players, plus post-game modes such as Thrill Ride and a super hard remix (https://www.nintendolife.com/reviews/nintendo-switch/warioware-move-it).",
+     "Two-player co-op in the story, with each player using one Joy-Con (https://www.nintendolife.com/reviews/nintendo-switch/warioware-move-it)."
+    ],
+    "cons": [
+     "Solo play is less fun than with friends, and Nintendo Life found little it had not seen in earlier games (https://www.nintendolife.com/reviews/nintendo-switch/warioware-move-it).",
+     "Handheld mode with attached Joy-Con is not supported (https://www.nintendolife.com/reviews/nintendo-switch/warioware-move-it)."
+    ],
+    "versions": [
+     {
+      "name": "WarioWare: Move It! (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, still sold on the Nintendo eShop (https://nintendo.com/us/whatsnew/you-think-you-got-the-moves-bring-em).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Two detached Joy-Con per player; a Switch Lite needs separate Joy-Con (https://www.nintendolife.com/reviews/nintendo-switch/warioware-move-it)."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Both series and the spin-offs with entries, in the order they came out.",
+    "games": [
+     {
+      "game_id": 1709,
+      "note": null
+     },
+     {
+      "game_id": 1072,
+      "note": null
+     },
+     {
+      "game_id": 1711,
+      "note": null
+     },
+     {
+      "game_id": 1696,
+      "note": null
+     },
+     {
+      "game_id": 1697,
+      "note": null
+     },
+     {
+      "game_id": 1698,
+      "note": null
+     },
+     {
+      "game_id": 1699,
+      "note": null
+     },
+     {
+      "game_id": 1703,
+      "note": null
+     },
+     {
+      "game_id": 1700,
+      "note": null
+     },
+     {
+      "game_id": 1712,
+      "note": null
+     },
+     {
+      "game_id": 1704,
+      "note": null
+     },
+     {
+      "game_id": 1705,
+      "note": null
+     },
+     {
+      "game_id": 1706,
+      "note": null
+     },
+     {
+      "game_id": 1701,
+      "note": null
+     },
+     {
+      "game_id": 1702,
+      "note": null
+     },
+     {
+      "game_id": 70765,
+      "note": null
+     },
+     {
+      "game_id": 85325,
+      "note": null
+     },
+     {
+      "game_id": 1707,
+      "note": null
+     },
+     {
+      "game_id": 1708,
+      "note": null
+     },
+     {
+      "game_id": 50705,
+      "note": null
+     },
+     {
+      "game_id": 1710,
+      "note": null
+     },
+     {
+      "game_id": 90108,
+      "note": null
+     },
+     {
+      "game_id": 152358,
+      "note": null
+     },
+     {
+      "game_id": 254341,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "sub-series",
+    "label": "Wario Land, then WarioWare",
+    "why": "Each series in release order, kept apart, since they share nothing but their cast.",
+    "games": [
+     {
+      "game_id": 1072,
+      "note": "Wario Land"
+     },
+     {
+      "game_id": 1696,
+      "note": null
+     },
+     {
+      "game_id": 1697,
+      "note": null
+     },
+     {
+      "game_id": 1698,
+      "note": null
+     },
+     {
+      "game_id": 1699,
+      "note": null
+     },
+     {
+      "game_id": 1700,
+      "note": null
+     },
+     {
+      "game_id": 1702,
+      "note": null
+     },
+     {
+      "game_id": 1703,
+      "note": "WarioWare"
+     },
+     {
+      "game_id": 1704,
+      "note": null
+     },
+     {
+      "game_id": 1705,
+      "note": null
+     },
+     {
+      "game_id": 1706,
+      "note": null
+     },
+     {
+      "game_id": 1708,
+      "note": null
+     },
+     {
+      "game_id": 90108,
+      "note": null
+     },
+     {
+      "game_id": 152358,
+      "note": null
+     },
+     {
+      "game_id": 254341,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "The strongest game of each style first, then the older or more niche ones.",
+    "preferred": true,
+    "preferred_why": "There is no story to follow and the two series play nothing alike, so release order only mixes an early Game Boy platformer with microgames. Starting with Wario Land 4 and Mega Microgame$!, both on Switch Online, shows what each series does best; the rest can then be picked by taste, with the hardware-gimmick WarioWare games last since several need old systems.",
+    "games": [
+     {
+      "game_id": 1699,
+      "note": null
+     },
+     {
+      "game_id": 1703,
+      "note": null
+     },
+     {
+      "game_id": 1698,
+      "note": null
+     },
+     {
+      "game_id": 1702,
+      "note": null
+     },
+     {
+      "game_id": 90108,
+      "note": "Gathers microgames from the early games"
+     },
+     {
+      "game_id": 152358,
+      "note": null
+     },
+     {
+      "game_id": 1697,
+      "note": null
+     },
+     {
+      "game_id": 1704,
+      "note": "Needs the original GBA cartridge"
+     },
+     {
+      "game_id": 1705,
+      "note": null
+     },
+     {
+      "game_id": 1706,
+      "note": null
+     },
+     {
+      "game_id": 1072,
+      "note": null
+     },
+     {
+      "game_id": 1700,
+      "note": null
+     },
+     {
+      "game_id": 254341,
+      "note": null
+     },
+     {
+      "game_id": 1696,
+      "note": "Needs a Virtual Boy or the Switch viewer"
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Wario Land II on Switch Online: GamesRadar's July 2026 report implies it is the only handheld Wario Land still missing, and Mario Wiki's Game Boy app page does not list it; the Game Informer November 2026 list could not be fetched to confirm.",
+   "Whether the Wario World GBA link minigames work in the Switch 2 GameCube app is not confirmed.",
+   "Mario & Wario on Switch Online: whether the text is translated into English was not confirmed.",
+   "Wario no Mori Futatabi (150208) was skipped as trivial: a Satellaview broadcast version of Wario's Woods without the single-player Round Game or story (https://www.mariowiki.com/Wario's_Woods_Again).",
+   "Switch Online availability comes from Mario Wiki's GBA Nintendo Classics page (Mega Microgame$! listed, Twisted! and Mega Party Game$! not).",
+   "Mega Microgame$! as a 3DS Ambassador title not confirmed by any source found; left out.",
+   "Twisted! on Wii U Virtual Console: no source confirms a release; Nintendo Life's 2015 review only hoped for one.",
+   "Snapped!: not confirmed whether it was sold on the 3DS eShop as well as the DSi Shop, or the DSi Shop closure date.",
+   "D.I.Y. Showcase: its own premade microgame count and Wii Shop closure date not confirmed.",
+   "Smooth Moves Wii U eShop: Nintendo Life lists two US Wii U eShop entries (2016) without explaining them; assumed a Wii digital release.",
+   "Game & Wario: Wikipedia page could not be fetched; game count (16 games, per an Iwata Asks title in search results) and Miiverse details left general.",
+   "Whether Get It Together! and Move It! have any Switch 2 update: none found.",
+   "Paper Airplane Chase: Wikipedia calls it an expansion of a minigame from Mega Microgame$!; whether it was also in Touched! not checked."
+  ]
+ }
+]
