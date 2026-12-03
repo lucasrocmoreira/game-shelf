@@ -1,83 +1,2212 @@
 [
-{
- "id": 763,
- "franchise": "Donkey Kong",
- "written_by": "Claude",
- "written_on": "2026-12-02",
- "summary": "Nintendo's ape starts as Mario's arcade villain, becomes the star of Rare's Donkey Kong Country platformers in 1994, and later returns as a puzzle foil in Mario vs. Donkey Kong. Retro Studios revived the Country line on Wii and Wii U, and Bananza (2025) took DK into 3D destruction. The three strands are separate; play each in its own order.",
- "evolution": [
-  {"period": "1981–1984", "title": "Arcade villain", "text": "Donkey Kong introduces Jumpman (later Mario) climbing girders to a barrel-throwing ape. Donkey Kong Jr. flips the roles, and Donkey Kong 3 turns it into a shooter starring Stanley."},
-  {"period": "1994–1999", "title": "Rare's Country era", "text": "Donkey Kong '94 on Game Boy turns the arcade game into 100 puzzle stages. Rare's Donkey Kong Country uses pre-rendered 3D sprites on the SNES, two sequels follow, plus three Game Boy Land games, Diddy Kong Racing and the collect-a-thon Donkey Kong 64."},
-  {"period": "2003–2009", "title": "Bongos and puzzles", "text": "Nintendo makes Jungle Beat and the Donkey Konga rhythm games for the GameCube's bongo controller. Mario vs. Donkey Kong continues the '94 puzzle idea, and its sequels switch to steering toy Mini Marios."},
-  {"period": "2010–2018", "title": "Retro Studios' revival", "text": "Donkey Kong Country Returns brings back hard, fast 2D platforming on Wii, and Tropical Freeze on Wii U, later Switch, is the high point of the series."},
-  {"period": "2024 on", "title": "Remakes and Bananza", "text": "Mario vs. Donkey Kong is remade for Switch, Country Returns gets an HD version, and Donkey Kong Bananza on Switch 2 reinvents DK as a 3D brawler who can smash through almost everything."}
- ],
- "where_to_start": {"game_id": 2923, "why": "Tropical Freeze is the best Donkey Kong game and its Funky Mode on Switch makes it approachable. For the classic, start with Donkey Kong Country on Switch Online; for 3D, Bananza."},
- "games": [
-  {"game_id": 1086, "best": {"name": "Arcade Archives Donkey Kong (Switch)", "platforms": ["Arcade", "Switch"]}, "why": "The 1981 arcade original: four screens of girders, rivets and elevators. Hamster's arcade release has all four stages; the NES port cut the cement factory.", "pros": ["One of the purest score-chasing games ever made.", "Every level teaches precise jump timing."], "cons": ["Brutally hard after the first loop."], "other_versions": [{"name": "Donkey Kong (NES, Switch Online)", "platforms": ["NES", "Switch"], "verdict": "Missing the cement factory stage and intermissions; play the arcade version."}], "requires": null},
-  {"game_id": 1087, "best": {"name": "Arcade Archives Donkey Kong Jr. (Switch)", "platforms": ["Arcade", "Switch"]}, "why": "The 1982 sequel where DK's son climbs vines to rescue him from Mario, the only time Mario is a villain.", "pros": ["Vine climbing feels different from the original."], "cons": ["Just four screens."], "other_versions": [{"name": "Donkey Kong Jr. (NES)", "platforms": ["NES"], "verdict": "A close port; fine on Switch Online."}], "requires": null},
-  {"game_id": 1088, "best": {"name": "Arcade Archives Donkey Kong 3 (Switch)", "platforms": ["Arcade", "Switch"]}, "why": "A 1983 fixed-screen shooter in which Stanley sprays bug spray at DK. An oddity in the series.", "pros": ["Quick to learn."], "cons": ["Little variety across its three screens."], "other_versions": [], "requires": null},
-  {"game_id": 1089, "best": {"name": "Donkey Kong (Game Boy)", "platforms": ["Game Boy"]}, "why": "The 1994 Game Boy game that starts with the arcade levels, then opens into 97 more puzzle-platforming stages with keys and handstands. One of the best Game Boy games and the root of Mario vs. Donkey Kong.", "pros": ["Mario's handstand and backflip make puzzles of movement.", "Super Game Boy borders and colour."], "cons": ["Later worlds can drag."], "other_versions": [{"name": "Donkey Kong (3DS Virtual Console)", "platforms": ["3DS"], "verdict": "Same game; no longer sold since the 3DS eShop closed."}], "requires": null},
-  {"game_id": 1090, "best": {"name": "Donkey Kong Country (SNES, Switch Online)", "platforms": ["SNES", "Switch"]}, "why": "Rare's 1994 platformer with pre-rendered 3D sprites, mine carts, animal buddies and David Wise's soundtrack. The SNES original on Switch Online, with rewind, is the version to play.", "pros": ["The soundtrack, especially Aquatic Ambience.", "Mine cart and barrel cannon levels."], "cons": ["Bosses are weak.", "Only DK and Diddy, who play nearly the same."], "other_versions": [{"name": "Donkey Kong Country (GBA)", "platforms": ["GBA"], "verdict": "Adds minigames, but has brightened colours and compressed music; only for the extras."}], "requires": "Nintendo Switch Online subscription."},
-  {"game_id": 1092, "best": {"name": "Donkey Kong Country 2: Diddy's Kong Quest (SNES, Switch Online)", "platforms": ["SNES", "Switch"]}, "why": "The best of the trilogy: a pirate theme, Dixie's helicopter hair, the Lost World and a better soundtrack.", "pros": ["Bramble and Stickerbush Symphony levels.", "Dixie and Diddy play differently."], "cons": ["Hard later worlds and bonus coins needed for the true ending."], "other_versions": [{"name": "Donkey Kong Country 2 (GBA)", "platforms": ["GBA"], "verdict": "Adds a Diddy-Dixie Kremling hunt; weaker sound and lighting."}], "requires": "Nintendo Switch Online subscription."},
-  {"game_id": 1094, "best": {"name": "Donkey Kong Country 3: Dixie Kong's Double Trouble! (SNES, Switch Online)", "platforms": ["SNES", "Switch"]}, "why": "The 1996 third game with Dixie and Kiddy, an overworld you explore by boat, and more puzzle-like levels.", "pros": ["The open overworld with secret areas.", "Inventive levels like Ripsaw Rage."], "cons": ["Kiddy is a heavier, less fun partner.", "The soundtrack moved to Eveline Fischer and is quieter."], "other_versions": [{"name": "Donkey Kong Country 3 (GBA)", "platforms": ["GBA"], "verdict": "A new David Wise soundtrack and an extra world; a real alternative, though the colours are brighter."}], "requires": "Nintendo Switch Online subscription."},
-  {"game_id": 1091, "best": {"name": "Donkey Kong Land (Game Boy, Switch Online)", "platforms": ["Game Boy", "Switch"]}, "why": "A 1995 Game Boy version of Country with new levels. All three Land games came to Switch Online in late 2024 (https://www.videogameschronicle.com/news/donkey-kong-land-3-is-now-on-switch-online-completing-the-game-boy-trilogy).", "pros": ["Impressive Game Boy rendering of Rare's sprites."], "cons": ["Blurry sprites make hazards hard to see."], "other_versions": [], "requires": "Nintendo Switch Online subscription."},
-  {"game_id": 1093, "best": {"name": "Donkey Kong Land 2 (Game Boy, Switch Online)", "platforms": ["Game Boy", "Switch"]}, "why": "A shrunken version of Country 2 reusing its world.", "pros": ["Keeps Country 2's level ideas."], "cons": ["Mostly a remix of a better game."], "other_versions": [], "requires": "Nintendo Switch Online subscription."},
-  {"game_id": 1095, "best": {"name": "Donkey Kong Land III (Game Boy, Switch Online)", "platforms": ["Game Boy", "Switch"]}, "why": "A Game Boy take on Country 3 with new levels.", "pros": ["The best of the Land games."], "cons": ["Same blur and small view."], "other_versions": [], "requires": "Nintendo Switch Online subscription."},
-  {"game_id": 1096, "best": {"name": "Donkey Kong 64 (Switch Online + Expansion Pack)", "platforms": ["N64", "Switch"]}, "why": "Rare's 1999 3D collect-a-thon with five playable Kongs and huge levels. On Switch Online, no Expansion Pak is needed.", "pros": ["Huge, varied levels and playable arcade Donkey Kong.", "Five Kongs with different abilities."], "cons": ["Each Kong collects its own colour of banana, so you revisit every level several times.", "Long backtracking and switching between characters."], "other_versions": [{"name": "Donkey Kong 64 (N64)", "platforms": ["N64"], "verdict": "Requires the Expansion Pak, which shipped in the box."}], "requires": "Nintendo Switch Online + Expansion Pack."},
-  {"game_id": 1097, "best": {"name": "Donkey Kong Jungle Beat (GameCube with DK Bongos)", "platforms": ["GameCube"]}, "why": "A 2004 platformer from the Mario Galaxy team played with bongo drums: drum left or right to move, clap to attack. The bongo version is the original design.", "pros": ["Combos of jumps and claps built around rhythm.", "Big, physical boss fights."], "cons": ["Requires the DK Bongos controller.", "Short, at about four hours."], "other_versions": [{"name": "New Play Control! Donkey Kong Jungle Beat (Wii)", "platforms": ["Wii"], "verdict": "Uses the Wii Remote and Nunchuk and changes health and scoring; good if you don't have bongos (https://www.giantbomb.com/profile/blazehedgehog/blog/the-differences-between-jungle-beats/34776/)."}], "requires": "DK Bongos controller (GameCube version)."},
-  {"game_id": 6505, "best": {"name": "Mario vs. Donkey Kong (Switch, 2024)", "platforms": ["Switch"]}, "why": "A 2004 GBA puzzle-platformer following Donkey Kong '94. The 2024 Switch remake adds two new worlds, co-op and a casual mode, so it is the one to play.", "pros": ["Key-and-door puzzles built around Mario's acrobatics."], "cons": ["Easier than Donkey Kong '94."], "other_versions": [{"name": "Mario vs. Donkey Kong (GBA)", "platforms": ["GBA"], "verdict": "The original with fewer worlds; fine, but outdone by the remake."}], "requires": null},
-  {"game_id": 266674, "best": {"name": "Mario vs. Donkey Kong (Switch, 2024)", "platforms": ["Switch"]}, "why": "The 2024 remake. See Mario vs. Donkey Kong.", "pros": ["New worlds Merry Mini-Land and Slippery Summit."], "cons": ["Short for its price."], "other_versions": [], "requires": null},
-  {"game_id": 6506, "best": {"name": "Mario vs. Donkey Kong 2: March of the Minis (DS)", "platforms": ["DS"]}, "why": "The 2006 switch to guiding wind-up Mini Marios with the stylus, Lemmings-style.", "pros": ["A level editor."], "cons": ["Less precise than the first game."], "other_versions": [], "requires": null},
-  {"game_id": 48032, "best": {"name": "Mario vs. Donkey Kong: Minis March Again! (DSiWare)", "platforms": ["DS"]}, "why": "A small 2009 download follow-up with more Mini puzzles.", "pros": ["Good puzzles for the price."], "cons": ["DSi Shop is long closed."], "other_versions": [], "requires": null},
-  {"game_id": 21093, "best": {"name": "Mario vs. Donkey Kong: Mini-Land Mayhem! (DS)", "platforms": ["DS"]}, "why": "The best Minis game, where all Minis move continuously and you place tools to guide them.", "pros": ["Over 180 levels and a level editor."], "cons": ["Online level sharing has closed."], "other_versions": [], "requires": null},
-  {"game_id": 18027, "best": {"name": "Mario and Donkey Kong: Minis on the Move (3DS)", "platforms": ["3DS"]}, "why": "A 2013 eShop tile-placing puzzle game, no longer sold.", "pros": ["Pipe Dream-style puzzles."], "cons": ["Only on the closed 3DS eShop."], "other_versions": [], "requires": null},
-  {"game_id": 8594, "best": {"name": "Mario vs. Donkey Kong: Tipping Stars (Wii U)", "platforms": ["Wii U", "3DS"]}, "why": "A 2015 Minis game built around sharing levels online, which no longer works.", "pros": ["Cross-buy between Wii U and 3DS at release."], "cons": ["Its online heart is gone."], "other_versions": [], "requires": null},
-  {"game_id": 18195, "best": {"name": "Mini Mario & Friends: Amiibo Challenge (Wii U)", "platforms": ["Wii U", "3DS"]}, "why": "A free-to-start 2016 Minis game tied to amiibo figures.", "pros": ["Each amiibo plays a little differently."], "cons": ["Requires amiibo to unlock most content."], "other_versions": [], "requires": "Mario-series amiibo figures."},
-  {"game_id": 1100, "best": {"name": "Donkey Kong Country Returns HD (Switch)", "platforms": ["Switch"]}, "why": "Retro Studios' 2010 Wii revival: hard, fast 2D levels and Rocket Barrel stages. The 2025 HD version includes the 3DS version's extra world and its easier Modern Mode (https://www.gameinformer.com/review/donkey-kong-country-returns-hd/decent-port-fantastic-game).", "pros": ["Inventive levels like the silhouette sunset stages.", "Two-player co-op."], "cons": ["Rocket Barrel and mine cart stages are one-hit kills.", "The HD version is expensive for a port."], "other_versions": [{"name": "Donkey Kong Country Returns (Wii)", "platforms": ["Wii"], "verdict": "The original, with forced shake controls for roll and blow."}, {"name": "Donkey Kong Country Returns 3D (3DS)", "platforms": ["3DS"], "verdict": "Adds the extra world and Modern Mode but runs at 30fps."}], "requires": null},
-  {"game_id": 2923, "best": {"name": "Donkey Kong Country: Tropical Freeze (Switch)", "platforms": ["Switch"]}, "why": "The 2014 sequel and the best 2D DK game: superb level design, three helper Kongs and a David Wise soundtrack. The Switch version adds Funky Mode for an easier route.", "pros": ["Every level has a new idea, from the Lion King-style Grassland Groove to the fruit-juice world.", "David Wise's return soundtrack."], "cons": ["Hard by default; long levels.", "Long load times on Wii U."], "other_versions": [{"name": "Donkey Kong Country: Tropical Freeze (Wii U)", "platforms": ["Wii U"], "verdict": "The original, with longer loads and no Funky Mode."}], "requires": null},
-  {"game_id": 338106, "best": {"name": "Donkey Kong Bananza (Switch 2)", "platforms": ["Switch 2"]}, "why": "A 2025 3D adventure from the Super Mario Odyssey team where DK punches through a world built from destructible voxels, with Pauline singing transformations. The paid DK Island and Emerald Rush DLC adds a roguelite mode (https://www.nintendolife.com/reviews/nintendo-switch-2/donkey-kong-bananza-dk-island-and-emerald-rush).", "pros": ["Smashing through any wall or floor is the point and it never gets old.", "Huge layered underground worlds."], "cons": ["Frame rate dips during heavy destruction.", "The camera struggles in tight tunnels."], "other_versions": [], "requires": null},
-  {"game_id": 2723, "best": {"name": "Diddy Kong Racing (N64)", "platforms": ["N64"]}, "why": "Rare's 1997 kart racer with cars, hovercraft and planes, and an adventure mode with bosses.", "pros": ["Three vehicle types on the same tracks.", "The adventure mode gives the single player a real structure."], "cons": ["Never re-released; Banjo and Conker now belong to Microsoft."], "other_versions": [{"name": "Diddy Kong Racing DS (DS)", "platforms": ["DS"], "verdict": "Drops Banjo and Conker and adds clumsy touch controls; play the N64 original."}], "requires": null},
-  {"game_id": 1099, "best": {"name": "DK: Jungle Climber (DS)", "platforms": ["DS"]}, "why": "A 2007 climbing game where DK swings from pegs with the shoulder buttons.", "pros": ["Unique controls that feel physical."], "cons": ["Repetitive later levels."], "other_versions": [{"name": "DK: King of Swing (GBA)", "platforms": ["GBA"], "verdict": "The original 2005 version; Jungle Climber is bigger and better."}], "requires": null},
-  {"game_id": 3889, "best": {"name": "Donkey Konga (GameCube)", "platforms": ["GameCube"]}, "why": "A 2003 Namco rhythm game for the DK Bongos, built on Taiko no Tatsujin.", "pros": ["A great party game with four sets of bongos."], "cons": ["The song list is mostly covers.", "Requires bongos."], "other_versions": [], "requires": "DK Bongos controller."}
- ],
- "orders": [
-  {"kind": "release", "label": "Release order", "why": "The main games as released.", "games": [
-   {"game_id": 1086, "note": null}, {"game_id": 1087, "note": null}, {"game_id": 1088, "note": null}, {"game_id": 1089, "note": null}, {"game_id": 1090, "note": null}, {"game_id": 1091, "note": null}, {"game_id": 1092, "note": null}, {"game_id": 1093, "note": null}, {"game_id": 1094, "note": null}, {"game_id": 1095, "note": null}, {"game_id": 1096, "note": null}, {"game_id": 6505, "note": null}, {"game_id": 1097, "note": null}, {"game_id": 6506, "note": null}, {"game_id": 48032, "note": null}, {"game_id": 21093, "note": null}, {"game_id": 1100, "note": null}, {"game_id": 18027, "note": null}, {"game_id": 2923, "note": null}, {"game_id": 8594, "note": null}, {"game_id": 18195, "note": null}, {"game_id": 266674, "note": null}, {"game_id": 338106, "note": null}
-  ]},
-  {"kind": "newcomer", "label": "Best for a newcomer", "why": "The best game of each style.", "games": [
-   {"game_id": 2923, "note": null}, {"game_id": 1092, "note": "The classic peak."}, {"game_id": 1100, "note": null}, {"game_id": 338106, "note": "For 3D."}, {"game_id": 1089, "note": "For puzzles."}, {"game_id": 266674, "note": null}
-  ]},
-  {"kind": "country", "label": "The Country line", "why": "The 2D platformers on their own, which build on each other loosely.", "games": [
-   {"game_id": 1090, "note": null}, {"game_id": 1092, "note": null}, {"game_id": 1094, "note": null}, {"game_id": 1100, "note": null}, {"game_id": 2923, "note": null}
-  ]}
- ],
- "skip": [
-  {"game_id": 4817, "why": "A waggle-controlled Wii racer, scored 53."},
-  {"game_id": 5692, "why": "An NES maths game, scored 54."},
-  {"game_id": 18195, "why": "Needs amiibo for most of its content."},
-  {"game_id": 1093, "why": "A shrunken remix of Country 2; play Country 2 instead."},
-  {"game_id": 20650, "why": "Weaker than the N64 original."}
- ],
- "avoid": [
-  {"game_id": 1090, "version": "The Donkey Kong Country GBA ports as the only way to play", "why": "Their brightened colours and compressed sound lose much of the SNES atmosphere; the SNES versions are on Switch Online."},
-  {"game_id": 1097, "version": "Donkey Kong Jungle Beat (GameCube) without bongos", "why": "The GameCube version needs the bongos; the Wii version is the one to get without them."}
- ],
- "tips": [
-  "In the Country games, collect K-O-N-G letters in each level and find bonus barrels; they unlock the true endings and Lost World.",
-  "Tropical Freeze's Funky Mode gives extra hearts, a double jump and hover; use it if the default difficulty is too much.",
-  "In Donkey Kong 64, switch Kongs at Tag Barrels and grab every Kong's bananas in an area before leaving to reduce backtracking.",
-  "Switch Online's rewind makes the Country games' late levels much less punishing."
- ],
- "fun_facts": [
-  "Donkey Kong (1981) is the first appearance of Mario, named Jumpman at the time.",
-  "Donkey Kong Country's graphics were rendered on Silicon Graphics workstations and turned into sprites.",
-  "Donkey Kong 64 needed the N64 Expansion Pak, which Nintendo included in the box.",
-  "Bananza's developers are the team behind Super Mario Odyssey."
- ],
- "uncertain": [
-  "Whether Donkey Kong 3 is sold as an Arcade Archives release in every region.",
-  "Whether the Game Boy Donkey Kong ('94) is on Switch Online; I've listed the cartridge and the closed 3DS store."
- ]
-}
+ {
+  "format": 2,
+  "id": 763,
+  "franchise": "Donkey Kong",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Nintendo's ape starts as Mario's arcade villain, becomes the star of Rare's Donkey Kong Country platformers in 1994, and later returns as a puzzle foil in Mario vs. Donkey Kong. Retro Studios revived the Country line on Wii and Wii U, and Bananza (2025) took DK into 3D destruction. The three strands are separate; play each in its own order.",
+  "evolution": [
+   {
+    "period": "1981–1984",
+    "title": "Arcade villain",
+    "text": "Donkey Kong introduces Jumpman (later Mario) climbing girders to a barrel-throwing ape. Donkey Kong Jr. flips the roles, and Donkey Kong 3 turns it into a shooter starring Stanley. All three are sold on Switch as Hamster's Arcade Archives releases and are in Switch Online's NES library as NES ports (https://nintendoworldreport.com/review/47554/arcade-archives-donkey-kong-switch-review, https://nintendowire.com/news/2019/07/17/nintendo-switch-online-adds-donkey-kong-3-wrecking-crew-and-a-brand-new-rewind-feature)."
+   },
+   {
+    "period": "1994–1999",
+    "title": "Rare's Country era",
+    "text": "Donkey Kong '94 on Game Boy turns the arcade game into a long puzzle-platformer. Rare's Donkey Kong Country uses pre-rendered 3D sprites on the SNES, two sequels follow, plus three Game Boy Land games, Diddy Kong Racing and the collect-a-thon Donkey Kong 64. The SNES trilogy got GBA ports in 2003 to 2005 that change the colours and sound but add extras (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Advance))."
+   },
+   {
+    "period": "2003–2009",
+    "title": "Bongos and puzzles",
+    "text": "Nintendo makes Jungle Beat and the Donkey Konga rhythm games for the GameCube's bongo controller; Jungle Beat was later redone for Wii remote controls (https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat). Mario vs. Donkey Kong continues the '94 puzzle idea, and its sequels switch to steering toy Mini Marios."
+   },
+   {
+    "period": "2010–2018",
+    "title": "Retro Studios' revival",
+    "text": "Donkey Kong Country Returns brings back hard, fast 2D platforming on Wii, and Tropical Freeze on Wii U, later Switch with a gentler Funky Mode, is the high point of the 2D games (https://www.nintendoworldreport.com/review/47138/donkey-kong-country-tropical-freeze-switch-review)."
+   },
+   {
+    "period": "2024 on",
+    "title": "Remakes and Bananza",
+    "text": "Mario vs. Donkey Kong is remade for Switch (2024), Country Returns gets an HD port (2025), and Donkey Kong Bananza on Switch 2 reinvents DK as a 3D brawler who can smash through almost everything, followed by the DK Island & Emerald Rush expansion (https://www.nintendoworldreport.com/review/73358/donkey-kong-bananza-dk-island-n-emerald-rush-switch-2-review). Donkey Kong 64 joined Switch Online's N64 library in June 2026 (https://www.gematsu.com/2026/05/nintendo-64-nintendo-classics-adds-donkey-kong-64-on-june-3)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 2923,
+   "why": "Tropical Freeze is the best 2D Donkey Kong game, and Funky Mode on Switch makes it approachable. For the classic, start with Donkey Kong Country on Switch Online; for 3D, Bananza."
+  },
+  "games": [
+   {
+    "game_id": 1086,
+    "best": {
+     "name": "Arcade Archives Donkey Kong (Switch)",
+     "platforms": [
+      "Arcade",
+      "Switch"
+     ]
+    },
+    "why": "The 1981 arcade game that introduced Jumpman, later Mario, climbing a construction site to save Pauline from a barrel-throwing ape. It has four screens: the girders, the cement factory, the elevators and the rivets, and its loops speed up until the infamous kill screen. Hamster's Arcade Archives release on Switch is the full arcade game, with the early and later Japanese builds and the international build to choose from (https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_donkey_kong). The NES port on Switch Online is shorter and easier because it cuts the cement factory (https://tcrf.net/Donkey_Kong_(NES,_Famicom_Disk_System)). The 1994 Game Boy Donkey Kong starts with these same four stages and then becomes a different, much longer puzzle game; it has its own entry.",
+    "pros": [
+     "Every death is the player's fault: barrel patterns and hammer timing reward study, which is why it is still a competitive score-chasing game.",
+     "Four screens with four different ideas, from rolling barrels to the rivets you pull out to drop Kong."
+    ],
+    "cons": [
+     "Mario dies from a fall only slightly higher than his own jump, which feels harsh today.",
+     "There is no ending: it just loops faster until the level counter breaks."
+    ],
+    "versions": [
+     {
+      "name": "Arcade Archives Donkey Kong (Switch)",
+      "platforms": [
+       "Arcade",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Holds three builds of the arcade game: the early Japanese version (with scoring bugs), the later Japanese version that fixed them, and the international version with its different stage order (https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_donkey_kong).",
+       "All four stages, including the cement factory the NES port cut, plus dip-switch settings, scan lines, screen size and a rotated tate mode for vertical play (https://nintendoworldreport.com/review/47554/arcade-archives-donkey-kong-switch-review).",
+       "Hi Score mode and the five-minute Caravan mode, with online leaderboards for every version (https://nintendoworldreport.com/review/47554/arcade-archives-donkey-kong-switch-review).",
+       "Sold on the Switch eShop since June 2018 for $7.99 / £6.29 (https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_donkey_kong)."
+      ],
+      "cons": [
+       "Eight-way joystick input is on by default, while the cabinet was four-way; NWR notes diagonals make the barrel stage easier, so switch it off for the real game (https://nintendoworldreport.com/review/47554/arcade-archives-donkey-kong-switch-review).",
+       "Mario's walking sound loops the same sample instead of varying as on the cabinet (https://nintendoworldreport.com/review/47554/arcade-archives-donkey-kong-switch-review).",
+       "No rewind, unlike Switch Online's NES version."
+      ],
+      "verdict": "The version to play: the full arcade game in every original build, with honest score-attack modes.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong (NES, Switch Online)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Included with the base Switch Online membership since its launch on 19 September 2018 (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), with rewind added in July 2019 (https://nintendowire.com/news/2019/07/17/nintendo-switch-online-adds-donkey-kong-3-wrecking-crew-and-a-brand-new-rewind-feature).",
+       "Easier and slower than the arcade, a gentler introduction."
+      ],
+      "cons": [
+       "Drops the 50m cement factory stage, likely for memory reasons, along with the hat and bouquet bonus items (https://tcrf.net/Donkey_Kong_(NES,_Famicom_Disk_System)).",
+       "Donkey Kong no longer carries Pauline up the ladders between stages (https://tcrf.net/Donkey_Kong_(NES,_Famicom_Disk_System))."
+      ],
+      "verdict": "Fine as a quick look for anyone already subscribed; the arcade version is the real game.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Original Edition (Wii, 3DS)",
+      "platforms": [
+       "Wii",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "A 2010 hack of the NES game that restores the cement factory stage and DK climbing ladders with Pauline (https://tcrf.net/Donkey_Kong_(NES,_Famicom_Disk_System))."
+      ],
+      "cons": [
+       "Only ever pre-installed on European Super Mario 25th anniversary Wiis or given out through Club Nintendo promotions, then sold on the 3DS eShop in Europe and Australia from 2014 (https://www.mariowiki.com/Donkey_Kong_Original_Edition); that shop closed in March 2023.",
+       "In the restored stage Donkey Kong stands still, unlike in the arcade (https://www.mariowiki.com/Donkey_Kong_Original_Edition), and TCRF calls it a sloppy hack of the retail ROM (https://tcrf.net/Donkey_Kong_(NES,_Famicom_Disk_System))."
+      ],
+      "verdict": "A curiosity for collectors; Arcade Archives does everything it does, better.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong (Atari and ColecoVision ports)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "1980s home ports by Coleco and Atari with simplified graphics and missing stages; never re-released by Nintendo."
+      ],
+      "verdict": "Only of historical interest.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Arcade Archives, set the joystick to four-way in the options before chasing scores; the default eight-way input makes the barrel stage easier than the cabinet ever was (https://nintendoworldreport.com/review/47554/arcade-archives-donkey-kong-switch-review).",
+     "Caravan mode gives five minutes to score as many points as possible, a good way to practise the first loop without a long run (https://nintendoworldreport.com/review/47554/arcade-archives-donkey-kong-switch-review)."
+    ],
+    "fun_facts": [
+     "The international version plays the stages in a different order from the Japanese release (https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_donkey_kong).",
+     "The full arcade game is playable as an unlockable inside Donkey Kong 64 on N64."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1087,
+    "best": {
+     "name": "Arcade Archives Donkey Kong Jr. (Switch)",
+     "platforms": [
+      "Arcade",
+      "Switch"
+     ]
+    },
+    "why": "The 1982 sequel swaps the roles: Mario has caged Donkey Kong, and his son climbs vines and chains to free him, the only time Mario is the villain. Junior climbs faster holding two vines and slides faster on one, a different feel from the original's jumping. The Arcade Archives release has both the Japanese and international versions (https://www.MarioWiki.com/Arcade_Archives); the NES port is on Switch Online.",
+    "pros": [
+     "Climbing with one or two vines gives a real speed choice on every screen.",
+     "The fruit you drop on enemies adds a bit of aiming to a platformer."
+    ],
+    "cons": [
+     "Only four screens, and the loops change little."
+    ],
+    "versions": [
+     {
+      "name": "Arcade Archives Donkey Kong Jr. (Switch)",
+      "platforms": [
+       "Arcade",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Includes both the original Japanese and the international versions of the arcade game (https://www.MarioWiki.com/Arcade_Archives).",
+       "Hamster's display options, Hi Score mode and online leaderboards, as with Donkey Kong."
+      ],
+      "cons": [
+       "No rewind."
+      ],
+      "verdict": "The full arcade game; released on 21 December 2018 (https://gematsu.com/2018/12/arcade-archives-donkey-kong-jr-for-switch-launches-december-21-in-japan).",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Jr. (NES, Switch Online)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "On the base Switch Online NES library since 15 May 2019 (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), with rewind (https://nintendowire.com/news/2019/07/17/nintendo-switch-online-adds-donkey-kong-3-wrecking-crew-and-a-brand-new-rewind-feature)."
+      ],
+      "cons": [
+       "A home conversion rather than the arcade board; collectors' notes on what changed were not checked for this guide."
+      ],
+      "verdict": "A reasonable choice for subscribers; pick Arcade Archives to play the original.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1088,
+    "best": {
+     "name": "Arcade Archives Donkey Kong 3 (Switch)",
+     "platforms": [
+      "Arcade",
+      "Switch"
+     ]
+    },
+    "why": "A 1983 fixed-screen shooter, not a platformer: Stanley the bugman sprays insecticide up at Donkey Kong in a greenhouse while bees steal his flowers, and earns a perfect bonus for driving Kong off without losing any (https://hamster.co.jp/american_hamster/arcadearchives/switch/donkey_kong3.htm). It is the odd one out in the series. Arcade Archives sells the arcade original with both regional versions (https://www.MarioWiki.com/Arcade_Archives); the NES port is free with Switch Online.",
+    "pros": [
+     "Pushing Kong upward with spray is a different idea from any other Donkey Kong game."
+    ],
+    "cons": [
+     "Three screens and little variety."
+    ],
+    "versions": [
+     {
+      "name": "Arcade Archives Donkey Kong 3 (Switch)",
+      "platforms": [
+       "Arcade",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Contains both the original Japanese and the international versions (https://www.MarioWiki.com/Arcade_Archives).",
+       "Adjustable difficulty, original display settings and online high scores (https://hamster.co.jp/american_hamster/arcadearchives/switch/donkey_kong3.htm), released on 5 April 2019 for $7.99 / £6.29 (https://www.nintendolife.com/news/2019/04/arcade_archives_donkey_kong_3_blasts_onto_switch_this_week)."
+      ],
+      "cons": [
+       "No rewind; with three screens there is not much to it."
+      ],
+      "verdict": "The original arcade game, for anyone curious about this oddity.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong 3 (NES, Switch Online)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Included in the base Switch Online NES library since 17 July 2019, the same update that added rewind (https://nintendowire.com/news/2019/07/17/nintendo-switch-online-adds-donkey-kong-3-wrecking-crew-and-a-brand-new-rewind-feature)."
+      ],
+      "cons": [
+       "A conversion released three years after the arcade game (https://www.nintendolife.com/news/2019/04/arcade_archives_donkey_kong_3_blasts_onto_switch_this_week)."
+      ],
+      "verdict": "Enough to see what Donkey Kong 3 is without paying for it.",
+      "avoid": null
+     }
+    ],
+    "skip": "An interesting side step, but a short shooter with little variety; try the free Switch Online version before buying it.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1089,
+    "best": {
+     "name": "Donkey Kong (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "Known as Donkey Kong '94, it opens with the four arcade screens and then turns into 101 stages across nine worlds, where Mario carries a key to a locked door in each level (https://www.mariowiki.com/Donkey_Kong_(Game_Boy), https://www.gamesradar.com/games/donkey-kong/forget-pokemon-red-and-blue-nintendos-finally-brought-the-secret-best-game-boy-game-to-switch-an-expanded-version-of-donkey-kong-with-2425-percent-more-levels). Mario gains a handstand, a backflip and the ability to pick up and throw objects, so each stage is a small movement puzzle. It is one of the best Game Boy games and the direct ancestor of Mario vs. Donkey Kong (https://www.mariowiki.com/Donkey_Kong_(Game_Boy)). Switch Online is the pick for availability and rewind; a Super Game Boy gives the nicest presentation.",
+    "pros": [
+     "Mario's handstand, backflip and high jump turn each stage into a puzzle about moving, not just timing.",
+     "Every fourth stage is a chase or fight with Donkey Kong, which breaks up the key-carrying stages."
+    ],
+    "cons": [
+     "101 stages is long, and the late worlds repeat ideas."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the base-tier Game Boy library on 6 March 2025 in the US and 7 March elsewhere (https://www.mariowiki.com/Donkey_Kong_(Game_Boy)), so it is playable today without hunting for a cartridge.",
+       "Rewind and suspend points soften the later worlds' long trial-and-error stages."
+      ],
+      "cons": [
+       "Plays the Game Boy game, not the Super Game Boy version with its arcade-cabinet border and extra colour."
+      ],
+      "verdict": "The easiest and cheapest way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong (Game Boy cartridge on Super Game Boy)",
+      "platforms": [
+       "Game Boy",
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The first Mario game with dedicated Super Game Boy colour support: a border modelled on the arcade cabinet, colour palettes and slightly enhanced audio, including a clearer cry for help from Pauline (https://www.mariowiki.com/Donkey_Kong_(Game_Boy))."
+      ],
+      "cons": [
+       "Needs the original cartridge and a Super Game Boy, with no rewind."
+      ],
+      "verdict": "The best-looking way to play it, for anyone with the hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Released at the 3DS eShop's launch in June 2011 (https://www.mariowiki.com/Donkey_Kong_(Game_Boy)), with Virtual Console restore points."
+      ],
+      "cons": [
+       "No longer sold since the 3DS eShop closed in March 2023."
+      ],
+      "verdict": "Only if it is already installed on a 3DS.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It introduced Mario's backflip and Pauline's modern design (https://www.mariowiki.com/Donkey_Kong_(Game_Boy)).",
+     "GamesRadar worked out that it has 2425% more levels than the four-stage arcade game (https://www.gamesradar.com/games/donkey-kong/forget-pokemon-red-and-blue-nintendos-finally-brought-the-secret-best-game-boy-game-to-switch-an-expanded-version-of-donkey-kong-with-2425-percent-more-levels)."
+    ],
+    "requires": "Nintendo Switch Online, base tier (the NES and Game Boy libraries are in the base membership; rewind and suspend points are available)."
+   },
+   {
+    "game_id": 1090,
+    "best": {
+     "name": "Donkey Kong Country (SNES, Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Rare's 1994 platformer turned pre-rendered 3D models into SNES sprites and built a fast, rolling platformer around them: barrel cannons, mine carts, animal buddies and a two-Kong tag system where a hit only costs you your partner. David Wise's soundtrack, with Aquatic Ambience as its best-known track, set the tone for the whole series.\n\nThe SNES original is still the version to play. Nintendo's own handheld remakes each traded its look and sound for extras: the 2000 Game Boy Color version by Rare adds a new level and minigames but shows one Kong at a time (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Color)), and the 2003 GBA version adds a time-attack mode, Hero Mode and save-anywhere but zooms out the camera and loses graphical and sound clarity (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Advance)). On Switch Online the SNES game comes with rewind and suspend points, which take the sting out of the late levels.",
+    "pros": [
+     "Mine cart levels like Mine Cart Carnage and the barrel-cannon stages are built for speed and memorisation, and every level is short.",
+     "The pre-rendered graphics still look striking on the SNES, especially the snow, rain and night effects of the later worlds.",
+     "Losing one Kong instead of a life gives a buffer that the later Retro games kept."
+    ],
+    "cons": [
+     "Bosses are mostly simple and some are recoloured repeats.",
+     "Donkey and Diddy play almost the same, unlike the Diddy and Dixie pairing of the sequel.",
+     "Saving only at Candy's huts makes the SNES cartridge harsh without Switch Online's suspend points."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Country (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "The original SNES look and sound, with rewind and suspend points added by the Switch Online SNES app.",
+       "Part of the base Switch Online tier, and the same app runs on Switch 2."
+      ],
+      "cons": [
+       "Needs an ongoing subscription; it cannot be bought on its own."
+      ],
+      "verdict": "The version to play: the original design with modern conveniences.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country (SNES cartridge, Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware; later US revisions (v1.1, v1.2) fixed several glitches, including mine cart bugs (https://tcrf.net/Donkey_Kong_Country_(SNES)/Version_Differences).",
+       "The Japanese Super Famicom version is easier, with extra DK Barrels and some enemies removed (https://tcrf.net/Donkey_Kong_Country_(SNES)/Version_Differences)."
+      ],
+      "cons": [
+       "The first European version gives mine carts less momentum, which makes those levels harder (https://tcrf.net/Donkey_Kong_Country_(SNES)/Version_Differences).",
+       "Save only at Candy's huts."
+      ],
+      "verdict": "For collectors; identical game to Switch Online without rewind.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country (Game Boy Advance)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Adds DK Attack (a time-attack mode), Hero Mode (unlocked at 90%, a lone Diddy with no Continue Barrels), a photo Scrapbook, Candy's Dance Studio and Funky's Fishing minigames (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Advance)).",
+       "Save anywhere, even mid-level, and more voice samples and sound effects, many from Donkey Kong 64 (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Advance))."
+      ],
+      "cons": [
+       "Camera zoomed out with scaled-down sprites, backgrounds redrawn and brightened for the unlit GBA screen (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Advance)).",
+       "Critics mostly faulted the downgraded visuals and audio; Metacritic 78 (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Advance)).",
+       "Some bosses and the level order changed, and the two-player Contest mode was removed (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Advance))."
+      ],
+      "verdict": "Only for players who want the extra modes after finishing the SNES game.",
+      "avoid": "Not as a first way to play: the brightened colours and thinner sound lose much of the SNES atmosphere, and the SNES version is on Switch Online."
+     },
+     {
+      "name": "Donkey Kong Country (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Rare's own port adds a new level, Necky Nutmare, plus Funky's Fishing, Crosshair Cranky, Candy's Challenge, two extra difficulty modes, autosave and Game Boy Printer stickers (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Color)).",
+       "Highly rated for a Game Boy Color game: GameSpot gave it 9.1 (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Color))."
+      ],
+      "cons": [
+       "Only one Kong is on screen at a time, adventure co-op is cut, weather effects are gone and two music tracks are missing (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Color))."
+      ],
+      "verdict": "A remarkable conversion for its hardware, now a curiosity.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country (Wii and Wii U Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The SNES game; the Wii version removes a one-frame white flash in Torchlight Trouble (https://tcrf.net/Donkey_Kong_Country_(SNES)/Version_Differences)."
+      ],
+      "cons": [
+       "Pulled from the Wii shop without explanation in November 2012, then brought back on Wii U in 2015 (https://kotaku.com/donkey-kong-country-back-on-wii-u-after-mysterious-two-1688194495); both shops have since closed to new purchases.",
+       "No rewind."
+      ],
+      "verdict": "Only if already bought; Switch Online replaces it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On the GBA version, reach 90% to unlock Hero Mode, a much harder run as Diddy alone without Continue Barrels (https://www.mariowiki.com/Donkey_Kong_Country_(Game_Boy_Advance))."
+    ],
+    "fun_facts": [
+     "The Japanese Super Famicom release has its own 256-colour title screen and an easier layout in several levels (https://tcrf.net/Donkey_Kong_Country_(SNES)/Version_Differences)."
+    ],
+    "requires": "Nintendo Switch Online (base tier, SNES app) for the recommended version; rewind is included."
+   },
+   {
+    "game_id": 1091,
+    "best": {
+     "name": "Donkey Kong Land (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "Rare's 1995 Game Boy follow-up to Donkey Kong Country, with around 34 new levels rather than a port of the SNES game (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy). It squeezes Country's rendered sprites onto the Game Boy with DK and Diddy, pirate ships, cloud levels and an underwater temple, and has some of the best music on the system (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy). Switch Online is the simple pick; a Super Game Boy makes it easier to read.",
+    "pros": [
+     "Level designs of its own instead of a shrunken copy of Country (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy).",
+     "David Wise and Graeme Norgate's soundtrack is one of the Game Boy's best (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy)."
+    ],
+    "cons": [
+     "In monochrome, enemies blend into the backgrounds and cause unfair hits (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy).",
+     "Saving needs all four KONG letters in a level, and there is no Funky Kong to fly between levels (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy)."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Land (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the base-tier Game Boy library on 22 November 2024 (https://www.nintendolife.com/games/gameboy/donkey_kong_land).",
+       "Rewind removes the need to replay levels just to find KONG letters for a save."
+      ],
+      "cons": [
+       "Loses the Super Game Boy border and colours."
+      ],
+      "verdict": "The easiest way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Land (Game Boy cartridge on Super Game Boy)",
+      "platforms": [
+       "Game Boy",
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The Super Game Boy adds a tree-top border and colour washes for each level's location, which help separate enemies from backgrounds (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy)."
+      ],
+      "cons": [
+       "On an original Game Boy screen, the detailed sprites blur when scrolling; Nintendo Power said the same of the series' third game ({WP_DKL3})."
+      ],
+      "verdict": "The nicest way to play it, on a Super Game Boy, not an original Game Boy.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Land (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Black-and-white or green palettes and restore points (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy)."
+      ],
+      "cons": [
+       "No Super Game Boy enhancements (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy), and no longer sold since March 2023."
+      ],
+      "verdict": "Only if already installed.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Saving is only possible after a level where you collected all four KONG letters; if a later level's letters are hard to find, replay an easier earlier level to save (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_gameboy)."
+    ],
+    "fun_facts": [],
+    "requires": "Nintendo Switch Online, base tier (the NES and Game Boy libraries are in the base membership; rewind and suspend points are available)."
+   },
+   {
+    "game_id": 1092,
+    "best": {
+     "name": "Donkey Kong Country 2: Diddy's Kong Quest (SNES, Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The 1995 sequel swaps Donkey for Dixie Kong, whose helicopter hair spin changes how every jump is judged, and moves the setting to Kaptain K. Rool's pirate island: ship rigging, lava, beehives, haunted amusement parks. Bonus barrels give Kremkoins that open the hidden Lost World, and the soundtrack, with Stickerbush Symphony, is the series' best. It is the high point of Rare's trilogy.\n\nThe SNES original, on Switch Online since September 2020 (https://www.nintendolife.com/news/2020/09/nintendo_expands_its_switch_online_snes_and_nes_service_with_four_more_titles), is the version to play. The 2004 GBA port is close in content and adds real extras (Diddy's Dash time attack, Expresso racing, Funky's Flights, a photo scrapbook and a new boss), but the graphics look washed out in places and some tracks sound worse (https://nintendoworldreport.com/review/4264/donkey-kong-country-2-game-boy-advance).",
+    "pros": [
+     "Dixie and Diddy handle differently: Dixie floats, Diddy is faster.",
+     "Bramble and beehive levels combine new animal buddies such as Squitter's web platforms and Rattly's high jump with tight platforming.",
+     "The Lost World and DK Coins give completionists a real goal."
+    ],
+    "cons": [
+     "The later worlds are hard, and reaching the true ending means hunting every bonus area.",
+     "On the SNES cartridge, saving costs Banana Coins at Kong Kollege after the first time."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Country 2: Diddy's Kong Quest (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Original visuals and soundtrack, plus rewind and suspend points in the base Switch Online SNES app (https://www.nintendolife.com/news/2020/09/nintendo_expands_its_switch_online_snes_and_nes_service_with_four_more_titles)."
+      ],
+      "cons": [
+       "Subscription only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country 2 (Game Boy Advance)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Diddy's Dash time attack, Expresso's Racing, Funky's Flights missions, a photo scrapbook and a new boss, Stronghold Showdown (https://nintendoworldreport.com/review/4264/donkey-kong-country-2-game-boy-advance).",
+       "Save at any time instead of at save points, and the difficulty is not toned down (https://nintendoworldreport.com/review/4264/donkey-kong-country-2-game-boy-advance)."
+      ],
+      "cons": [
+       "Graphics less rich and washed out in places, occasional slowdown, and some music sounds worse than on the SNES (https://nintendoworldreport.com/review/4264/donkey-kong-country-2-game-boy-advance)."
+      ],
+      "verdict": "A good second playthrough for the extras; the best of the three GBA ports.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country 2 (SNES cartridge, Wii and Wii U Virtual Console)",
+      "platforms": [
+       "SNES",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same SNES game."
+      ],
+      "cons": [
+       "The Wii release was pulled in November 2012 and returned on Wii U in 2015 (https://kotaku.com/donkey-kong-country-back-on-wii-u-after-mysterious-two-1688194495); both shops are closed.",
+       "No rewind."
+      ],
+      "verdict": "For collectors or existing owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Nintendo Switch Online (base tier, SNES app) for the recommended version; rewind is included."
+   },
+   {
+    "game_id": 1093,
+    "best": {
+     "name": "Donkey Kong Land 2 (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "A 1996 handheld version of Donkey Kong Country 2 with Diddy and Dixie: it follows the SNES game's story, map and most level names, with new layouts that ask for similar things (https://en.wikipedia.org/wiki/Donkey_Kong_Land_2, https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_2_gameboy). Unlike the first Land it leans heavily on its SNES counterpart, so it feels like a smaller remix (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_2_gameboy).",
+    "pros": [
+     "An 8-bit arrangement of David Wise's Country 2 soundtrack that holds up well (https://en.wikipedia.org/wiki/Donkey_Kong_Land_2).",
+     "Clearer visuals than the first Land, with wind currents, ropes and animal buddies (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_2_gameboy)."
+    ],
+    "cons": [
+     "Too close to Diddy's Kong Quest to stand on its own, with a few of its levels cut (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_2_gameboy).",
+     "Saving costs Banana Coins, poor for a portable game (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_2_gameboy)."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Land 2 (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the base-tier Game Boy library on 26 November 2024 (https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "Rewind and suspend points work around the Banana Coin save system."
+      ],
+      "cons": [
+       "No Super Game Boy border or colours."
+      ],
+      "verdict": "The easiest way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Land 2 (Game Boy cartridge on Super Game Boy)",
+      "platforms": [
+       "Game Boy",
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The Super Game Boy adds shades of colour and a banana border (https://en.wikipedia.org/wiki/Donkey_Kong_Land_2)."
+      ],
+      "cons": [
+       "Saving costs Banana Coins at Kong Kollege, which can force replaying levels ({NL_DKL2})."
+      ],
+      "verdict": "For collectors with a Super Game Boy.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Land 2 (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Restore points replace the coin-based saves, and Select is mapped to Y, which makes Squitter's web platforms easier (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_2_gameboy)."
+      ],
+      "cons": [
+       "No Super Game Boy enhancements (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_2_gameboy); no longer sold since March 2023."
+      ],
+      "verdict": "Only if already installed.",
+      "avoid": null
+     }
+    ],
+    "skip": "Mostly a smaller remix of Donkey Kong Country 2, which is better and also on Switch Online; play this only after the SNES game.",
+    "tips": [
+     "There are 40 levels plus a six-level Lost World; Dixie's helicopter spin makes it easy to float past bonus barrels and coins, so look around before gliding (https://www.nintendolife.com/reviews/3ds-eshop/donkey_kong_land_2_gameboy)."
+    ],
+    "fun_facts": [],
+    "requires": "Nintendo Switch Online, base tier (the NES and Game Boy libraries are in the base membership; rewind and suspend points are available)."
+   },
+   {
+    "game_id": 1094,
+    "best": {
+     "name": "Donkey Kong Country 3: Dixie Kong's Double Trouble! (SNES, Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The 1996 third game pairs Dixie with the heavy toddler Kiddy Kong, adds a free-roaming overworld you cross by boat, and leans more on puzzles: Banana Birds to free, Bear brothers to trade with, and DK Coins hidden behind odd level gimmicks. Eveline Fischer (now Novakovic) wrote most of the SNES score (https://www.mariowiki.com/Donkey_Kong_Country_3_(Game_Boy_Advance)).\n\nThis is the one Country game where the GBA version is a real alternative rather than a downgrade. Its 2005 port adds a whole new world, Pacifica, with six new levels, and replaces the soundtrack with a new, lighter one by David Wise; it also adds Cranky's Dojo and Swanky's Dash and lets you save anytime (https://www.mariowiki.com/Donkey_Kong_Country_3_(Game_Boy_Advance)). The SNES game, on Switch Online since December 2020 (https://www.nintendolife.com/news/2020/12/nintendo_expands_its_switch_online_snes_and_nes_service_with_five_more_titles), keeps the original music and look and is still the pick for a first playthrough.",
+    "pros": [
+     "The boat-driven overworld hides secrets of its own, a change from the linear maps of the first two games.",
+     "Level gimmicks such as Ripsaw Rage's rising saw and the fish-ordering Squeals on Wheels make each stage distinct."
+    ],
+    "cons": [
+     "Kiddy is slower and less fun than Diddy as a partner.",
+     "Many DK Coins depend on obscure tricks, which makes 100% tedious without a guide."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Country 3: Dixie Kong's Double Trouble! (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Original SNES music and visuals with rewind and suspend points in the base Switch Online tier (https://www.nintendolife.com/news/2020/12/nintendo_expands_its_switch_online_snes_and_nes_service_with_five_more_titles)."
+      ],
+      "cons": [
+       "No Pacifica world, which only the GBA version has (https://www.mariowiki.com/Donkey_Kong_Country_3_(Game_Boy_Advance))."
+      ],
+      "verdict": "The pick for a first playthrough.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country 3 (Game Boy Advance)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A new seventh world, Pacifica, with six new levels, and a new soundtrack by David Wise (https://www.mariowiki.com/Donkey_Kong_Country_3_(Game_Boy_Advance)).",
+       "Cranky's Dojo and Swanky's Dash minigames, four Funky bonus games, and save anywhere (https://www.mariowiki.com/Donkey_Kong_Country_3_(Game_Boy_Advance))."
+      ],
+      "cons": [
+       "The original SNES soundtrack is gone entirely, along with the cast roll and some effects such as Kastle Kaos's glow; Rocket Rush is harder (https://www.mariowiki.com/Donkey_Kong_Country_3_(Game_Boy_Advance)).",
+       "Smaller, brighter GBA presentation; reviews landed around 7 to 7.8, Metacritic 77 (https://www.mariowiki.com/Donkey_Kong_Country_3_(Game_Boy_Advance))."
+      ],
+      "verdict": "Worth playing after the SNES game for Pacifica and the Wise score; the most worthwhile of the GBA ports.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country 3 (SNES cartridge, Wii and Wii U Virtual Console)",
+      "platforms": [
+       "SNES",
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same SNES game."
+      ],
+      "cons": [
+       "Wii release pulled in November 2012, back on Wii U in 2015 (https://kotaku.com/donkey-kong-country-back-on-wii-u-after-mysterious-two-1688194495); both shops closed.",
+       "No rewind."
+      ],
+      "verdict": "For collectors or existing owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "The GBA version has 20 Banana Birds and 46 DK Coins, against 15 and 41 on the SNES (https://www.mariowiki.com/Donkey_Kong_Country_3_(Game_Boy_Advance))."
+    ],
+    "requires": "Nintendo Switch Online (base tier, SNES app) for the recommended version; rewind is included."
+   },
+   {
+    "game_id": 1095,
+    "best": {
+     "name": "Donkey Kong Land III (Game Boy, Switch Online)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "The 1997 Game Boy follow-up to Donkey Kong Country 3, with Dixie and her cousin Kiddy. It shares Country 3's themes but has its own level design, new enemies and scenery, and strays further from its SNES counterpart than the earlier Land games (https://en.wikipedia.org/wiki/Donkey_Kong_Land_III). Nintendo Life called it the best Land game (https://en.wikipedia.org/wiki/Donkey_Kong_Land_III). The international version on Switch Online is the pick; Japan got a colour remake in 2000.",
+    "pros": [
+     "Its own levels, not a shrunken copy of Country 3.",
+     "Praised for fluid animation and plenty of content (https://en.wikipedia.org/wiki/Donkey_Kong_Land_III)."
+    ],
+    "cons": [
+     "Critics found it easy (https://en.wikipedia.org/wiki/Donkey_Kong_Land_III).",
+     "Kiddy and Dixie still crowd a small screen."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Land III (Game Boy, Switch Online)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the base-tier Game Boy library on 4 December 2024, completing the trilogy (https://www.videogameschronicle.com/news/donkey-kong-land-3-is-now-on-switch-online-completing-the-game-boy-trilogy).",
+       "The international version, with animated world maps and Bear's full animation (https://tcrf.net/Donkey_Kong_Land_III)."
+      ],
+      "cons": [
+       "Keeps the Lost World glitch that lets players enter without 35 DK Coins, which the Japanese version fixed (https://tcrf.net/Donkey_Kong_Land_III)."
+      ],
+      "verdict": "The version to play in English.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong GB: Dinky Kong & Dixie Kong (Game Boy Color, Japan)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "A full-colour Game Boy Color remake released in Japan on 28 January 2000, with noticeably less slowdown in some levels (https://tcrf.net/Donkey_Kong_Land_III).",
+       "Joined the Japanese Switch Online service in December 2024 and the Japanese 3DS Virtual Console in 2014 (https://en.wikipedia.org/wiki/Donkey_Kong_Land_III)."
+      ],
+      "cons": [
+       "Japanese text; static world maps, a one-frame Bear, and some cut dialogue and animations (https://tcrf.net/Donkey_Kong_Land_III, https://en.wikipedia.org/wiki/Donkey_Kong_Land_III).",
+       "Does not run on an original Game Boy (https://tcrf.net/Donkey_Kong_Land_III), and was never released outside Japan."
+      ],
+      "verdict": "For fans who want it in colour and can read or ignore Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Land III (Game Boy cartridge on Super Game Boy)",
+      "platforms": [
+       "Game Boy",
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Super Game Boy enhancements, which Nintendo Power recommended to reduce the blur of scrolling on the Game Boy screen (https://en.wikipedia.org/wiki/Donkey_Kong_Land_III)."
+      ],
+      "cons": [
+       "Needs the hardware; no rewind."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Land III (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Released in 2014 (https://en.wikipedia.org/wiki/Donkey_Kong_Land_III), with restore points."
+      ],
+      "cons": [
+       "No longer sold since March 2023."
+      ],
+      "verdict": "Only if already installed.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It shipped on a banana-yellow cartridge (https://en.wikipedia.org/wiki/Donkey_Kong_Land_III)."
+    ],
+    "requires": "Nintendo Switch Online, base tier (the NES and Game Boy libraries are in the base membership; rewind and suspend points are available)."
+   },
+   {
+    "game_id": 2723,
+    "best": {
+     "name": "Diddy Kong Racing (N64)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "Rare's 1997 kart racer stands apart from Mario Kart through its three vehicles (car, hovercraft and plane, each suited to land, water or air tracks) and an adventure mode with a hub island, boss races and coin challenges (https://www.nintendolife.com/games/n64/diddy_kong_racing/review). It also introduced Banjo and Conker before their own games.\n\nThe N64 original is the version to play. The 2007 DS remake by Rare adds tracks and online play but replaces Banjo and Conker, whose rights stayed with Microsoft, and adds stylus and microphone tasks that most reviews disliked (https://mariowiki.com/Diddy_Kong_Racing_DS, https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/). The N64 game has not been re-released, and was still absent from Switch Online in 2024 while other Rare games arrived (https://gamesradar.com/xbox-and-nintendo-are-finally-allowing-more-rare-games-on-switch-but-3-obvious-n64-classics-are-still-missing).",
+    "pros": [
+     "Three vehicle types on shared tracks, each handling distinctly (https://www.nintendolife.com/games/n64/diddy_kong_racing/review).",
+     "Adventure mode gives single players structure, with a second, harder Adventure Two afterwards."
+    ],
+    "cons": [
+     "AI racers follow fixed lines, so most of the challenge comes from coin hunting (https://www.nintendolife.com/games/n64/diddy_kong_racing/review).",
+     "No modern way to buy it."
+    ],
+    "versions": [
+     {
+      "name": "Diddy Kong Racing (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "The original cast, with Banjo and Conker, and Dave Wise's soundtrack (https://www.nintendolife.com/games/n64/diddy_kong_racing/review).",
+       "Adventure mode with boss races, Silver Coin challenges and a reversed Adventure Two, playable in two-player co-op (https://www.nintendolife.com/games/n64/diddy_kong_racing/review)."
+      ],
+      "cons": [
+       "Only on the original cartridge; no re-release, and it was still missing from Switch Online in 2024 (https://gamesradar.com/xbox-and-nintendo-are-finally-allowing-more-rare-games-on-switch-but-3-obvious-n64-classics-are-still-missing)."
+      ],
+      "verdict": "The version to play: tighter, without the DS version's touch-screen chores.",
+      "avoid": null
+     },
+     {
+      "name": "Diddy Kong Racing DS (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Four new tracks, Taj and Wizpig playable, online play for up to six over Nintendo Wi-Fi Connection (now shut down) and a track editor (https://mariowiki.com/Diddy_Kong_Racing_DS, https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/)."
+      ],
+      "cons": [
+       "Banjo and Conker replaced by Tiny Kong and Dixie Kong (https://mariowiki.com/Diddy_Kong_Racing_DS).",
+       "Touch and microphone controls for boosts and balloon popping that GameSpot found frustrating, and convoluted unlocks (https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/).",
+       "Balloons come mainly from winning races; second place earns nothing (https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/)."
+      ],
+      "verdict": "For players without the N64 game who want online-era extras.",
+      "avoid": "Not as a replacement for the N64 game: the added touch-screen tasks bury the racing."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The Silver Coin challenges need both eight coins and first place in the same race; learn a track before going for its coins (https://www.nintendolife.com/games/n64/diddy_kong_racing/review)."
+    ],
+    "fun_facts": [
+     "Diddy is the only Kong in the N64 roster; the DS version adds Dixie and Tiny (https://www.nintendolife.com/games/n64/diddy_kong_racing/review)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1096,
+    "best": {
+     "name": "Donkey Kong 64 (Switch Online + Expansion Pack)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Rare's 1999 3D collect-a-thon follows Banjo-Kazooie's structure with five playable Kongs, each with their own gun, instrument and colour of bananas. It is huge (Nintendo Life puts it at 30 hours or more to the credits) and has Grant Kirkhope's soundtrack, but the colour-coded collectibles mean revisiting each area with several Kongs (https://nintendolife.com/reviews/n64/donkey-kong-64).\n\nThe N64 game needed the Expansion Pak, which shipped in the box; on Switch and Switch 2 no accessory is needed (https://www.thesixthaxis.com/2026/05/28/donkey-kong-64-drops-onto-nintendo-switch-online/). It joined Switch Online + Expansion Pack on 4 June 2026, with split-screen multiplayer included (https://www.nintendolife.com/news/2026/06/nintendo-expands-switch-onlines-n64-library-with-another-game). That makes the subscription the easiest legal way to play now that the Wii U Virtual Console release from 2015 (https://nintendolife.com/reviews/n64/donkey-kong-64) can no longer be bought.",
+    "pros": [
+     "Five Kongs with distinct moves give the levels more layers than most 3D platformers of its time.",
+     "Full arcade Donkey Kong and Jetpac are playable inside it.",
+     "Four-player split-screen battle arena (https://www.nintendolife.com/news/2026/06/nintendo-expands-switch-onlines-n64-library-with-another-game)."
+    ],
+    "cons": [
+     "Switching Kongs to collect each one's bananas causes a lot of backtracking (https://nintendolife.com/reviews/n64/donkey-kong-64).",
+     "The camera and some minigames, such as the beaver bother challenges, have aged badly."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong 64 (Switch Online + Expansion Pack)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "No Expansion Pak needed, and runs on both Switch and Switch 2 in the Nintendo 64 app (https://www.thesixthaxis.com/2026/05/28/donkey-kong-64-drops-onto-nintendo-switch-online/).",
+       "Suspend points and rewind from the Switch Online N64 app."
+      ],
+      "cons": [
+       "Requires the more expensive Expansion Pack tier.",
+       "Emulation quality has not been tested in detail by outlets yet; treat early reports on frame rate cautiously."
+      ],
+      "verdict": "The version to play for most people.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong 64 (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware; the Expansion Pak came bundled with the game (https://www.thesixthaxis.com/2026/05/28/donkey-kong-64-drops-onto-nintendo-switch-online/)."
+      ],
+      "cons": [
+       "Needs the Expansion Pak; a loose cartridge needs one bought separately."
+      ],
+      "verdict": "For collectors with the hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong 64 (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The N64 game on a Nintendo HD console, released April 2015 (https://nintendolife.com/reviews/n64/donkey-kong-64)."
+      ],
+      "cons": [
+       "The Wii U eShop closed to purchases in March 2023."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Before leaving an area, check which Kong is needed for its remaining bananas and switch at the Tag Barrel; it saves return trips."
+    ],
+    "fun_facts": [
+     "Nintendo Life's 2015 review was republished in June 2026 when the game reached Switch Online (https://nintendolife.com/reviews/n64/donkey-kong-64)."
+    ],
+    "requires": "Nintendo Switch Online + Expansion Pack tier (N64 app) for the recommended version; on N64 the Expansion Pak."
+   },
+   {
+    "game_id": 3889,
+    "best": {
+     "name": "Donkey Konga (GameCube, North America)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "A 2003 rhythm game by Namco's Taiko no Tatsujin team, published by Nintendo, which launched the DK Bongos (https://en.wikipedia.org/wiki/Donkey_Konga). You hit the left, right or both drums and clap into the built-in microphone in time with around thirty songs on three difficulties, with Street Performance, Challenge, Battle and four-player Jam Session modes (https://www.mariowiki.com/Donkey_Konga).\n\nEach region got a different song list: most of the roughly thirty songs differ between the Japanese, North American and European releases (https://new.tcrf.net/Donkey_Konga). Japan has Japanese children's and pop songs, North America adds the Pokemon theme, Rock Lobster and Whip It, and Europe has Tubthumping, Richard III and Rainbow Cruise (https://www.mariowiki.com/Donkey_Konga). In North America most licensed songs are shortened covers (https://en.wikipedia.org/wiki/Donkey_Konga). There are no ports or re-releases, so the choice is which song list you want; the North American disc is the easiest English-language pick, and the European one is equally good if its songs suit you better.",
+    "pros": [
+     "Clapping and drumming is immediately understandable to non-players (https://nintendoworldreport.com/review/4210/donkey-konga-gamecube).",
+     "Won a 2005 GDC innovation award and AIAS Console Family Game of the Year (https://en.wikipedia.org/wiki/Donkey_Konga)."
+    ],
+    "cons": [
+     "Few original Nintendo songs (https://nintendoworldreport.com/review/4210/donkey-konga-gamecube), and the licensed tracks are covers (https://en.wikipedia.org/wiki/Donkey_Konga).",
+     "Multiplayer needs a set of bongos per player (https://nintendoworldreport.com/review/4210/donkey-konga-gamecube)."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Konga (GameCube, North America)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Western pop and TV themes such as the Pokemon theme, Rock Lobster and Whip It (https://www.mariowiki.com/Donkey_Konga)."
+      ],
+      "cons": [
+       "Licensed songs are shortened covers (https://en.wikipedia.org/wiki/Donkey_Konga)."
+      ],
+      "verdict": "The default English pick.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Konga (GameCube, Europe)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Its own list with songs like Tubthumping and a Nintendo track, Rainbow Cruise, absent elsewhere (https://www.mariowiki.com/Donkey_Konga)."
+      ],
+      "cons": [
+       "Roughly the same number of songs, mostly different ones (https://new.tcrf.net/Donkey_Konga)."
+      ],
+      "verdict": "Equal to the US disc; choose by song list.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Konga (GameCube, Japan)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with Japanese pop, anime and children's songs (https://www.mariowiki.com/Donkey_Konga)."
+      ],
+      "cons": [
+       "Japanese menus and a song list aimed at a Japanese audience."
+      ],
+      "verdict": "For players who want the Taiko-style Japanese song list.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "A Japan-only Donkey Konga 3 (2005) has over 50 songs, including 21 Famicom tunes (https://en.wikipedia.org/wiki/Donkey_Konga)."
+    ],
+    "requires": "DK Bongos are strongly recommended; a standard GameCube controller also works (https://www.mariowiki.com/Donkey_Konga)."
+   },
+   {
+    "game_id": 6505,
+    "best": {
+     "name": "Mario vs. Donkey Kong (Switch, 2024)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The 2004 GBA puzzle-platformer builds on the level design of the Game Boy Donkey Kong (1994): each stage asks Mario to carry a key to a locked door, then rescue a wind-up Mini Mario toy, across six worlds that end in a Donkey Kong fight, with six harder Plus worlds and twelve Expert levels after the credits (https://www.mariowiki.com/Mario_vs._Donkey_Kong).\n\nThe 2024 Switch remake keeps the level design and changes almost everything around it. It is rendered in HD with 3D models in a Super Mario 3D World style, adds two worlds (Merry Mini-Land and Slippery Summit) with Plus versions and four more Expert levels, adds Casual Style (no timer, checkpoints, five hits, longer-lasting keys), Time Attack, and two-player co-op with Toad (https://www.mariowiki.com/MVDK_NS). It also rearranges the music, removes the score system, the e-Reader levels and the pre-level solution clips, and swaps the bonus minigames for small key-catching levels (https://www.mariowiki.com/MVDK_NS). Nintendo Life found it short and easy before the post-game but liked the co-op (https://nintendolife.com/reviews/nintendo-switch/mario-vs-donkey-kong).\n\nThe remake is the better pick for almost everyone: it has more levels and an easy mode, and loses little that mattered. The GBA original, now on Switch Online's GBA app for Expansion Pack members, remains a good choice for players who want its timer and score chase.",
+    "pros": [
+     "Key-and-door stages built around the handstand, triple jump and backflip from Donkey Kong (1994).",
+     "Each world ends with a Mini Mario escort stage and a Donkey Kong boss, giving it a steady rhythm.",
+     "A large post-game: Plus worlds where Mario carries the key through a single screen, and Expert levels unlocked with stars (https://www.mariowiki.com/Mario_vs._Donkey_Kong)."
+    ],
+    "cons": [
+     "Most stages are solved on sight; difficulty rises mainly in the post-game (https://nintendolife.com/reviews/nintendo-switch/mario-vs-donkey-kong).",
+     "Less varied than the Game Boy Donkey Kong, which had more puzzle types per world."
+    ],
+    "versions": [
+     {
+      "name": "Mario vs. Donkey Kong (Switch, 2024)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Rebuilt in HD with full 3D models in a Super Mario 3D World style instead of the GBA's pre-rendered sprites, and fully animated cutscenes (https://www.mariowiki.com/MVDK_NS).",
+       "Two new worlds, Merry Mini-Land and Slippery Summit, take it from six to eight worlds, each with a Plus version, and four new Expert levels bring those to 16 (https://www.mariowiki.com/MVDK_NS).",
+       "Casual Style removes the time limit, adds checkpoint flags, lets Mario take five hits and makes keys last 15 seconds instead of 12 (https://www.mariowiki.com/MVDK_NS).",
+       "Time Attack for every level and two-player co-op, with Toad as player two and a second key to fetch for each door (https://www.mariowiki.com/MVDK_NS); Nintendo Life called the co-op the highlight (https://nintendolife.com/reviews/nintendo-switch/mario-vs-donkey-kong).",
+       "A rearranged soundtrack with new world-themed boss tracks and Donkey Kong voiced by Takashi Nagasako (https://www.mariowiki.com/MVDK_NS); falls no longer kill and retrying a level no longer costs a life (https://www.mariowiki.com/MVDK_NS)."
+      ],
+      "cons": [
+       "The score system is gone, replaced by stars for collecting every present or beating a boss without damage (https://www.mariowiki.com/MVDK_NS).",
+       "The pre-level clips that showed how to solve each stage are removed, some replaced by static Help Boxes, and the bonus minigames became short key-catching levels (https://www.mariowiki.com/MVDK_NS).",
+       "The two new worlds follow the old formula closely, and the campaign is about five hours to the credits with little challenge before the post-game (https://nintendolife.com/reviews/nintendo-switch/mario-vs-donkey-kong)."
+      ],
+      "verdict": "The one to play: more content, an easy mode for newcomers and co-op, with the same level design as 2004.",
+      "avoid": null
+     },
+     {
+      "name": "Mario vs. Donkey Kong (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original six worlds plus six harder Plus worlds and twelve Expert levels (https://www.mariowiki.com/Mario_vs._Donkey_Kong).",
+       "A strict timer, score chase and lives make it tenser than the remake's default mode.",
+       "The Japanese release supported six e-Reader card levels, which the remake cuts (https://www.mariowiki.com/Mario_vs._Donkey_Kong; https://www.mariowiki.com/MVDK_NS)."
+      ],
+      "cons": [
+       "No co-op, Casual mode, Time Attack or the two 2024 worlds (https://www.mariowiki.com/MVDK_NS).",
+       "The e-Reader cards were never distributed in North America, so most players never had those levels anyway (https://www.mariowiki.com/Mario_vs._Donkey_Kong)."
+      ],
+      "verdict": "For players who want the original score-attack design or the pre-rendered sprite look.",
+      "avoid": null
+     },
+     {
+      "name": "Mario vs. Donkey Kong (Game Boy Advance, Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Added to the Game Boy Advance, Nintendo Classics app on 10 March 2026 (9 March in the US) (https://www.mariowiki.com/Mario_vs._Donkey_Kong); that app is part of the Expansion Pack tier and has rewind and suspend points.",
+       "The cheapest legal way to play the original today if you already subscribe."
+      ],
+      "cons": [
+       "Needs the Nintendo Switch Online + Expansion Pack tier, not the base tier.",
+       "Same content as the cartridge, so none of the remake's additions."
+      ],
+      "verdict": "The easy way to try the 2004 original on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Mario vs. Donkey Kong (Wii U Virtual Console, 3DS Ambassador)",
+      "platforms": [
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Wii U Virtual Console release from 2014 (Japan) to 2017 (US) (https://www.mariowiki.com/Mario_vs._Donkey_Kong).",
+       "3DS owners who bought the system before the August 2011 price cut got it free through the Ambassador Program (https://www.mariowiki.com/Mario_vs._Donkey_Kong)."
+      ],
+      "cons": [
+       "The Wii U eShop closed in March 2023 and the Ambassador copy was never sold, so neither can be bought now."
+      ],
+      "verdict": "Only relevant if it is already installed; Switch Online carries the same game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the remake, Casual Style can be switched for Classic; Casual removes the timer and adds checkpoints, so pick Classic if you want the original's pressure (https://www.mariowiki.com/MVDK_NS).",
+     "Beating Donkey Kong at the end of the main six worlds unlocks the Plus worlds, and their final boss gives you 300 seconds instead of 120 (https://www.mariowiki.com/Mario_vs._Donkey_Kong).",
+     "In the remake, gold stars come from collecting all three presents in a stage and from beating bosses without taking damage, not from score (https://www.mariowiki.com/MVDK_NS)."
+    ],
+    "fun_facts": [
+     "The remake gives Donkey Kong voice clips from Takashi Nagasako and gives Toad a playable role for the first time in the series, with a handstand that fits through one-block gaps (https://www.mariowiki.com/MVDK_NS).",
+     "The GBA cartridge holds an unused level editor in its data, which the remake does not include (https://www.mariowiki.com/MVDK_NS)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1097,
+    "best": {
+     "name": "Donkey Kong Jungle Beat (GameCube, DK Bongos)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "A 2004 GameCube platformer played on the DK Bongos: drum left or right to run, both to jump, clap to send out a shockwave. It is a score attack more than a survival test: your beat count is both score and health, damage costs beats, and crests are awarded for high totals (https://www.giantbomb.com/profile/blazehedgehog/blog/the-differences-between-jungle-beats/34776/; https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat). Bosses are big, physical brawls, and the rhythm of chaining jumps, swings and claps is the appeal.\n\nThe 2008 Wii New Play Control! version is a substantial rework rather than a port. It uses the Nunchuk stick to move and Wii Remote shakes to clap, drops bongo support entirely, adds hearts, lives and checkpoints so beats only act as health in boss fights, redesigns levels with new obstacles and Donkey Kong Country barrel cannons, adds two kingdoms, cuts the crest total from 72 to 60 and adds widescreen (https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat; https://www.destructoid.com/review-new-play-control-donkey-kong-jungle-beat/). Reviewers split on it: some found it more precise, others found the clap less reliable and the game easier once movement is exact (https://www.destructoid.com/review-new-play-control-donkey-kong-jungle-beat/). The Wii version was re-released digitally on Wii U in 2016, which closed in 2023 (https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat), and neither version appears on Switch 2's GameCube library listing (https://www.nintendo.com/us/store/products/nintendo-gamecube-nintendo-classics-switch-2/).\n\nThe GameCube original with bongos is the pick: the rhythm-and-score design only fully works on the drums. Without bongos, the Wii version is the better way to play.",
+    "pros": [
+     "A score-attack platformer with no real equivalent: chaining moves without touching the ground multiplies the beats.",
+     "Large boss fights with clap-to-punch exchanges that suit the drums."
+    ],
+    "cons": [
+     "Short: about three hours to rush through the twelve main kingdoms in the Wii version, with bonus kingdoms adding more (https://www.destructoid.com/review-new-play-control-donkey-kong-jungle-beat/).",
+     "The intended controller is an accessory made only for the GameCube."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Jungle Beat (GameCube, DK Bongos)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "The original design: beats are your health and score at once, so the challenge is keeping a combo going (https://www.giantbomb.com/profile/blazehedgehog/blog/the-differences-between-jungle-beats/34776/).",
+       "Bongo drumming is the feel the game was built for (https://www.giantbomb.com/profile/blazehedgehog/blog/the-differences-between-jungle-beats/34776/)."
+      ],
+      "cons": [
+       "Needs the DK Bongos, which are only sold second-hand now.",
+       "Not on the Switch 2 GameCube library listing (https://www.nintendo.com/us/store/products/nintendo-gamecube-nintendo-classics-switch-2/)."
+      ],
+      "verdict": "The one to play if you can get bongos; Wii consoles with GameCube ports also run it.",
+      "avoid": null
+     },
+     {
+      "name": "New Play Control! Donkey Kong Jungle Beat (Wii)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Nunchuk movement with widescreen, six save files, checkpoints and two new kingdoms (https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat).",
+       "Many reviewers found it more precise than the drums (https://www.destructoid.com/review-new-play-control-donkey-kong-jungle-beat/)."
+      ],
+      "cons": [
+       "No bongo support at all, even on a Wii with GameCube ports (https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat; https://www.giantbomb.com/profile/blazehedgehog/blog/the-differences-between-jungle-beats/34776/).",
+       "Hearts and lives replace the beat-as-health system, which turns enemies into hazards instead of score sources (https://www.giantbomb.com/profile/blazehedgehog/blog/the-differences-between-jungle-beats/34776/).",
+       "Fewer crests (60 instead of 72) and levels reworked with Country-style barrel cannons (https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat).",
+       "The Wii U digital release (2016) left sale when the Wii U eShop closed in March 2023 (https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat)."
+      ],
+      "verdict": "The version to get without bongos; a different, more conventional game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the Wii version, each kingdom awards one crest at 200 beats, two at 500 and three at 1,000 or more, and nine crests in a barrel open its fourth kingdom (https://www.mariowiki.com/New_Play_Control!_Donkey_Kong_Jungle_Beat)."
+    ],
+    "fun_facts": [],
+    "requires": "DK Bongos for the GameCube version (the Wii version uses Wii Remote and Nunchuk)."
+   },
+   {
+    "game_id": 1098,
+    "best": {
+     "name": "DK: King of Swing (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "A 2005 GBA climber from Paon controlled almost entirely with the shoulder buttons: L and R grab pegs with Donkey Kong's left and right hands, he rotates around a held peg, and letting go flings him in the direction he faces; holding both while gripping two objects charges a leap attack (https://www.nintendolife.com/games/gba/dk_king_of_swing/review). The GBA cartridge has linked multiplayer; the Wii U Virtual Console release (November 2014, $6.99) does not, so it is single-player only (https://www.nintendolife.com/games/gba/dk_king_of_swing/review). The cartridge is the better version, and since the Wii U eShop closed in 2023 it is also the only one you can still buy. The DS sequel, DK: Jungle Climber, refines the idea.",
+    "pros": [
+     "A control scheme no other platformer uses, which becomes natural with practice (https://www.nintendolife.com/games/gba/dk_king_of_swing/review).",
+     "Good mix of vertical and horizontal stages with levers and rotating pegs (https://www.nintendolife.com/games/gba/dk_king_of_swing/review)."
+    ],
+    "cons": [
+     "Some stages are repetitive, and a fall can mean a long climb back (https://www.nintendolife.com/games/gba/dk_king_of_swing/review).",
+     "Hand-drawn cartoon art that differs from the Country look (https://www.nintendolife.com/games/gba/dk_king_of_swing/review)."
+    ],
+    "versions": [
+     {
+      "name": "DK: King of Swing (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the link-cable competitive multiplayer (https://www.nintendolife.com/games/gba/dk_king_of_swing/review)."
+      ],
+      "cons": [
+       "Needs a GBA-compatible system."
+      ],
+      "verdict": "The complete version.",
+      "avoid": null
+     },
+     {
+      "name": "DK: King of Swing (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Plays well on the GamePad (https://www.nintendolife.com/games/gba/dk_king_of_swing/review)."
+      ],
+      "cons": [
+       "No multiplayer (https://www.nintendolife.com/games/gba/dk_king_of_swing/review).",
+       "No longer sold since the Wii U eShop closed in March 2023."
+      ],
+      "verdict": "Only if it is already installed.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 6506,
+    "best": {
+     "name": "Mario vs. Donkey Kong 2: March of the Minis (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2006 DS sequel turns the series into a Lemmings-style game: Mario no longer appears in levels, and you steer wind-up Mini Marios to the exit with stylus swipes that make each one walk, stop or jump, across eight floors of nine rooms plus a Donkey Kong boss each (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review). It also introduced the Construction Zone level editor (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review).\n\nThere are two versions with the same content: the DS cartridge and a Wii U Virtual Console release (Europe 2015, North America October 2016) (https://nintendoworldreport.com/game/41154). The Wii U version plays everything on the GamePad screen and has to show both DS screens for the boss fights, and neither version has online level sharing any more (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review). The DS cartridge is the better choice because it is the native two-screen layout and can still be bought second-hand; the Wii U eShop closed in 2023.",
+    "pros": [
+     "Direct control of each Mini gives it more depth than the later Minis games, where the toys move on their own (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review).",
+     "A level editor years before Super Mario Maker, with kits unlocked as floors are cleared (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review)."
+    ],
+    "cons": [
+     "Drops the puzzle-platforming of the first game; it is more about managing several Minis than solving puzzles (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review).",
+     "Level sharing went with Nintendo Wi-Fi Connection, so the editor is now local only (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review)."
+    ],
+    "versions": [
+     {
+      "name": "Mario vs. Donkey Kong 2: March of the Minis (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Native two-screen layout with the touch screen in hand.",
+       "The cartridge is still easy to find second-hand."
+      ],
+      "cons": [
+       "Online sharing of Construction Zone levels ended with Nintendo Wi-Fi Connection (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Mario vs. Donkey Kong 2: March of the Minis (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Same game on the Wii U GamePad, released in Europe in September 2015 and North America in October 2016 for $9.99 (https://www.nintendolife.com/news/2016/10/mario_vs_donkey_kong_2_march_of_the_minis_arrives_on_the_wii_u_eshop_this_week)."
+      ],
+      "cons": [
+       "Everything is played on the GamePad screen, and boss battles need both DS screens shown at once (https://www.nintendolife.com/games/ds/mario_vs_donkey_kong_2_march_of_the_minis/review).",
+       "No longer sold since the Wii U eShop closed in March 2023."
+      ],
+      "verdict": "Only if it is already installed on a Wii U.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 20650,
+    "best": {
+     "name": "Diddy Kong Racing (N64)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "Rare's first DS game, a 2007 remake of Diddy Kong Racing. It swaps Banjo and Conker for Tiny Kong and Dixie Kong, adds four tracks, playable Taj and Wizpig, online racing and a track editor, and turns several challenges into stylus and microphone tasks (https://mariowiki.com/Diddy_Kong_Racing_DS). GameSpot called it solid but bloated, with the unlock grind burying the racing (https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/). See Diddy Kong Racing for the full comparison; the N64 original is the better pick.",
+    "pros": [
+     "Four new tracks and an expanded roster (https://mariowiki.com/Diddy_Kong_Racing_DS)."
+    ],
+    "cons": [
+     "Touch and blow controls for boosts and balloon popping (https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/).",
+     "Online play ended with Nintendo Wi-Fi Connection."
+    ],
+    "versions": [
+     {
+      "name": "Diddy Kong Racing (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "The original cast, with Banjo and Conker, and Dave Wise's soundtrack (https://www.nintendolife.com/games/n64/diddy_kong_racing/review).",
+       "Adventure mode with boss races, Silver Coin challenges and a reversed Adventure Two, playable in two-player co-op (https://www.nintendolife.com/games/n64/diddy_kong_racing/review)."
+      ],
+      "cons": [
+       "Only on the original cartridge; no re-release, and it was still missing from Switch Online in 2024 (https://gamesradar.com/xbox-and-nintendo-are-finally-allowing-more-rare-games-on-switch-but-3-obvious-n64-classics-are-still-missing)."
+      ],
+      "verdict": "The version to play: tighter, without the DS version's touch-screen chores.",
+      "avoid": null
+     },
+     {
+      "name": "Diddy Kong Racing DS (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Four new tracks, Taj and Wizpig playable, online play for up to six over Nintendo Wi-Fi Connection (now shut down) and a track editor (https://mariowiki.com/Diddy_Kong_Racing_DS, https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/)."
+      ],
+      "cons": [
+       "Banjo and Conker replaced by Tiny Kong and Dixie Kong (https://mariowiki.com/Diddy_Kong_Racing_DS).",
+       "Touch and microphone controls for boosts and balloon popping that GameSpot found frustrating, and convoluted unlocks (https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/).",
+       "Balloons come mainly from winning races; second place earns nothing (https://www.gamespot.com/reviews/diddy-kong-racing-ds-review/1900-6165306/)."
+      ],
+      "verdict": "For players without the N64 game who want online-era extras.",
+      "avoid": "Not as a replacement for the N64 game: the added touch-screen tasks bury the racing."
+     }
+    ],
+    "skip": "A weaker version of the N64 game; play that instead.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1099,
+    "best": {
+     "name": "DK: Jungle Climber (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2007 DS sequel to King of Swing keeps the shoulder-button peg climbing but swaps the flat hand-drawn art for a Donkey Kong Country look, with cannons, underwater stages and set pieces such as a wheel-rolling level (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds). It came to the Wii U Virtual Console in July 2015 in North America and August 2015 in Europe, where DS multiplayer is unavailable and the touch-screen invincibility move uses the GamePad (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds; https://gameinformer.com/b/news/archive/2015/07/25/king-of-swing-sequel-dk-jungle-climber-for-ds-now-available-on-wii-u-virtual-console.aspx). Nintendo Life rated that release 6/10, finding the later stages samey (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds). The DS cartridge is the version to get: it keeps multiplayer and is still sold second-hand, while the Wii U eShop has closed.",
+    "pros": [
+     "Country-style visuals and stage themes long-time fans will recognise (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds).",
+     "Inventive one-off stages built on the peg-swinging controls (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds)."
+    ],
+    "cons": [
+     "Repetitive later stages and a generic soundtrack (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds).",
+     "Limited control in mid-air compared with a normal platformer (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds)."
+    ],
+    "versions": [
+     {
+      "name": "DK: Jungle Climber (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Keeps the local multiplayer."
+      ],
+      "cons": [],
+      "verdict": "The complete version.",
+      "avoid": null
+     },
+     {
+      "name": "DK: Jungle Climber (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Touch-screen move works on the GamePad (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds)."
+      ],
+      "cons": [
+       "No multiplayer (https://www.nintendolife.com/reviews/wiiu-eshop/dk_jungle_climber_ds).",
+       "No longer sold since the Wii U eShop closed in March 2023."
+      ],
+      "verdict": "Only if it is already installed.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 4817,
+    "best": {
+     "name": "Donkey Kong Barrel Blast (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "A 2007 Wii racer, shown at E3 2006 as the GameCube bongo game DK Bongo Blast and moved to Wii, where the drums were replaced by alternately shaking the Wii Remote and Nunchuk to accelerate and raising both to jump (https://en.wikipedia.org/wiki/Donkey_Kong:_Barrel_Blast). Bongo support was dropped even though the Wii could read the controller through its GameCube ports (https://www.nintendoworldreport.com/review/26129/donkey-kong-barrel-blast-wii). It is the lowest-rated Donkey Kong game on Metacritic at 46, with critics faulting the imprecise motion controls and dated visuals (https://en.wikipedia.org/wiki/Donkey_Kong:_Barrel_Blast); Nintendo World Report was kinder at 6.5 but noted few track locations and tiring controls (https://www.nintendoworldreport.com/review/26129/donkey-kong-barrel-blast-wii).",
+    "pros": [
+     "Plenty of nods to the Country games and a balanced roster of DK characters (https://www.nintendoworldreport.com/review/26129/donkey-kong-barrel-blast-wii)."
+    ],
+    "cons": [
+     "Waggle acceleration that critics found imprecise and tiring (https://en.wikipedia.org/wiki/Donkey_Kong:_Barrel_Blast; https://www.nintendoworldreport.com/review/26129/donkey-kong-barrel-blast-wii).",
+     "Only a handful of course locations, reused across cups (https://www.nintendoworldreport.com/review/26129/donkey-kong-barrel-blast-wii)."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Barrel Blast (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version released; the GameCube bongo version was cancelled.",
+      "avoid": null
+     }
+    ],
+    "skip": "Metacritic 46, the lowest of any Donkey Kong game, mostly for its shake-to-accelerate controls (https://en.wikipedia.org/wiki/Donkey_Kong:_Barrel_Blast).",
+    "tips": [],
+    "fun_facts": [
+     "Released in Japan as Donkey Kong Barrel Jet Race and in Europe as Donkey Kong Jet Race (https://en.wikipedia.org/wiki/Donkey_Kong:_Barrel_Blast)."
+    ],
+    "requires": "Wii Remote and Nunchuk; no bongo or GameCube controller support."
+   },
+   {
+    "game_id": 48032,
+    "best": {
+     "name": "Mario vs. Donkey Kong: Minis March Again! (DSiWare)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2009 DSiWare download that sets the formula for every later Minis game: once started, the Minis walk on their own and only turn at obstacles, so you guide them indirectly with girders, springs and other pieces, and every Mini must reach the door (https://www.nintendolife.com/reviews/2009/06/mario_vs_donkey_kong_minis_march_again_dsiware; https://en.wikipedia.org/wiki/Mario_vs._Donkey_Kong:_Minis_March_Again!). It has 100 new stages, including eight boss stages, and a level editor that stores up to 140 levels (https://www.nintendolife.com/reviews/2009/06/mario_vs_donkey_kong_minis_march_again_dsiware). Nintendo Life gave it 8/10 and called it one of the best DSiWare games (https://www.nintendolife.com/reviews/2009/06/mario_vs_donkey_kong_minis_march_again_dsiware). It was only ever sold as a download, its online level sharing ended in May 2014 (https://en.wikipedia.org/wiki/Mario_vs._Donkey_Kong:_Minis_March_Again!), and the DSi Shop has long been closed, so it survives only on systems that already have it.",
+    "pros": [
+     "All 100 stages are new rather than recycled from March of the Minis (https://www.nintendolife.com/reviews/2009/06/mario_vs_donkey_kong_minis_march_again_dsiware).",
+     "Critics rated it highly: 82 on Metacritic, with IGN at 8.6 and Nintendo World Report at 9 (https://en.wikipedia.org/wiki/Mario_vs._Donkey_Kong:_Minis_March_Again!)."
+    ],
+    "cons": [
+     "Online sharing and the level download service are gone (https://en.wikipedia.org/wiki/Mario_vs._Donkey_Kong:_Minis_March_Again!).",
+     "Download-only and no longer sold anywhere."
+    ],
+    "versions": [
+     {
+      "name": "Mario vs. Donkey Kong: Minis March Again! (DSiWare)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "A DSi or DSi XL (or a 3DS) that already has it installed; the shop that sold it is closed."
+   },
+   {
+    "game_id": 21093,
+    "best": {
+     "name": "Mario vs. Donkey Kong: Mini-Land Mayhem! (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2010 DS game, set in a theme park, is the largest of the stylus Minis games: 103 levels across eleven attractions, each introducing pieces such as red girders, springs, conveyors, magnets and cannons (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!). Minis start when tapped or bumped and then walk on their own, so the puzzle is placing pieces in time (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!). It reviewed well (79 on Metacritic, 9/10 from both IGN and Nintendo Life), though IGN wanted a speed-up option for the slow Minis (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!). Its Construction Zone editor is intact, but online sharing and the fortnightly contests ended with Nintendo Wi-Fi Connection on 20 May 2014 (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!).",
+    "pros": [
+     "Each attraction adds a new mechanic, so the ideas keep coming across all 103 levels (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!).",
+     "The best-reviewed of the stylus Minis games (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!)."
+    ],
+    "cons": [
+     "Minis walk slowly and there is no fast-forward (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!).",
+     "The level-sharing side of the editor is gone (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!)."
+    ],
+    "versions": [
+     {
+      "name": "Mario vs. Donkey Kong: Mini-Land Mayhem! (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It was the last Super Mario game released for the DS, and the Sound Test (137 tunes) unlocks only after the final boss (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!).",
+     "Area 5-2 recreates the 25m and 75m stages of the 1981 arcade Donkey Kong (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Mini-Land_Mayhem!)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1100,
+    "best": {
+     "name": "Donkey Kong Country Returns HD (Switch)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Retro Studios' 2010 revival brought the Country series back as a hard, physical 2D platformer: crumbling platforms, the silhouette sunset stages, one-hit mine cart and Rocket Barrel runs, and K-O-N-G letters and puzzle pieces hidden everywhere.\n\nThere are three versions. The Wii original runs at 60fps but forces Wii Remote shaking for rolls and ground-pounds. The 2013 3DS version by Monster Games drops the waggle, adds an easier New Mode and an eighth world of new levels, but runs at about 30fps (https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d). The 2025 Switch HD version by Forever Entertainment combines the 3DS content with 60fps at 1080p and button controls, making it the one to get, though it loads slower than the Wii disc, trims some effects and costs full price (https://www.nintendolife.com/news/2025/01/video-digital-foundrys-technical-analysis-of-donkey-kong-country-returns-hd, https://nintendolife.com/reviews/nintendo-switch/donkey-kong-country-returns-hd).",
+    "pros": [
+     "Levels are built around one idea each, and the silhouette stages are among the most memorable in the series.",
+     "The extra world from the 3DS version is included in HD (https://www.gameinformer.com/review/donkey-kong-country-returns-hd/decent-port-fantastic-game)."
+    ],
+    "cons": [
+     "Mine cart and Rocket Barrel stages kill in one hit.",
+     "Blowing on objects interrupts the pace (https://nintendolife.com/reviews/nintendo-switch/donkey-kong-country-returns-hd)."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Country Returns HD (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the 3DS version's eight extra levels and adds Modern mode with an extra heart and more shop items (https://nintendolife.com/reviews/nintendo-switch/donkey-kong-country-returns-hd).",
+       "Button controls by default, with motion controls optional (https://nintendolife.com/reviews/nintendo-switch/donkey-kong-country-returns-hd).",
+       "1080p docked, 720p handheld, at 60fps; the only version still sold (https://www.nintendolife.com/news/2025/01/video-digital-foundrys-technical-analysis-of-donkey-kong-country-returns-hd)."
+      ],
+      "cons": [
+       "Loads nearly twice as long as the Wii disc, some effects reduced, occasional frame drops (https://www.nintendolife.com/news/2025/01/video-digital-foundrys-technical-analysis-of-donkey-kong-country-returns-hd, https://nintendolife.com/reviews/nintendo-switch/donkey-kong-country-returns-hd).",
+       "Full price ($59.99, £49.99) for a port, by Forever Entertainment, with the original Retro staff not credited (https://nintendolife.com/reviews/nintendo-switch/donkey-kong-country-returns-hd)."
+      ],
+      "verdict": "The version to play: all content, easier option and modern controls.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country Returns (Wii)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The original by Retro Studios, at 60fps with shorter loads than the HD port (https://www.nintendolife.com/news/2025/01/video-digital-foundrys-technical-analysis-of-donkey-kong-country-returns-hd, https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d).",
+       "Two-player co-op."
+      ],
+      "cons": [
+       "Rolling, ground-pound and blowing are mapped to shaking the Wii Remote, which the later versions dropped (https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d).",
+       "No extra world or easier mode."
+      ],
+      "verdict": "For players with a Wii who prefer the original's speed and look.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country Returns 3D (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Adds New Mode (extra hearts and helper items) and eight new levels in the Cloud Gateway world; no waggle (https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d).",
+       "Nintendo Life gave it 9/10 (https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d)."
+      ],
+      "cons": [
+       "Runs at about 30fps instead of 60 (https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d).",
+       "Co-op needs two copies (https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d), and the 3DS eShop closed in March 2023."
+      ],
+      "verdict": "Fine on a 3DS, superseded by HD.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The extra eight-level world unlocks after collecting every K-O-N-G letter and clearing the Kong Temples (https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d).",
+     "Modern mode (HD) or New Mode (3DS) makes the one-hit vehicle stages more forgiving; the potion item adds two hits there (https://nintendolife.com/reviews/3ds/donkey_kong_country_returns_3d)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 18027,
+    "best": {
+     "name": "Mario and Donkey Kong: Minis on the Move (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2013 3DS eShop game from Nintendo Software Technology that drops the girders for Pipe Dream-style tile laying: you place path tiles on a grid to lead a Mini from a pipe to a star, collecting three coins on the way (https://en.wikipedia.org/wiki/Mario_and_Donkey_Kong:_Minis_on_the_Move). It has over 180 puzzles across four modes (Main Event, the untimed Puzzle Palace, Many Mini Mayhem and Giant Jungle), minigames and a level editor (https://www.nintendolife.com/reviews/eshop/mario_and_donkey_kong_minis_on_the_move; https://en.wikipedia.org/wiki/Mario_and_Donkey_Kong:_Minis_on_the_Move). Reviews were good (78 on Metacritic) (https://en.wikipedia.org/wiki/Mario_and_Donkey_Kong:_Minis_on_the_Move). It was sold only as a download, its online features were retired in April 2024 (https://en.wikipedia.org/wiki/Mario_and_Donkey_Kong:_Minis_on_the_Move), and the 3DS eShop closed in March 2023, so it can no longer be bought.",
+    "pros": [
+     "Puzzle Palace's fixed-tile, untimed stages are the most thoughtful puzzles in the series (https://www.nintendolife.com/reviews/eshop/mario_and_donkey_kong_minis_on_the_move).",
+     "A simple level editor that stores 100 stages (https://www.nintendolife.com/reviews/eshop/mario_and_donkey_kong_minis_on_the_move)."
+    ],
+    "cons": [
+     "The tile dispenser often withholds the piece you need, and a sixth tile in the queue ends the run (https://www.nintendolife.com/reviews/eshop/mario_and_donkey_kong_minis_on_the_move).",
+     "Difficulty climbs quickly and can feel unfair; the 3D effect adds nothing on the flat touch-screen grid (https://www.nintendolife.com/reviews/eshop/mario_and_donkey_kong_minis_on_the_move)."
+    ],
+    "versions": [
+     {
+      "name": "Mario and Donkey Kong: Minis on the Move (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Tapping the next tile drops it into play faster, and tapping a Mini speeds it up; use both in timed modes (https://www.nintendolife.com/reviews/eshop/mario_and_donkey_kong_minis_on_the_move; https://en.wikipedia.org/wiki/Mario_and_Donkey_Kong:_Minis_on_the_Move).",
+     "If Main Event's random tiles frustrate you, Puzzle Palace's 60 stages give fixed tiles and no time pressure (https://www.nintendolife.com/reviews/eshop/mario_and_donkey_kong_minis_on_the_move)."
+    ],
+    "fun_facts": [
+     "Its Japanese title is Mario & Donkey Kong: MiniMini Carnival (https://en.wikipedia.org/wiki/Mario_and_Donkey_Kong:_Minis_on_the_Move)."
+    ],
+    "requires": "A 3DS that already has it installed; it was eShop-only and can no longer be bought."
+   },
+   {
+    "game_id": 2923,
+    "best": {
+     "name": "Donkey Kong Country: Tropical Freeze (Switch)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Retro Studios' 2014 sequel is the high point of the 2D series: Dixie and Cranky join Diddy as partners, swimming returns, David Wise is back on the soundtrack, and each level is built around a new idea.\n\nThe 2018 Switch version is the one to get. It adds Funky Mode, where Funky Kong can double jump, hover on his surfboard, roll endlessly and land on spikes safely (https://www.nintendoworldreport.com/review/47138/donkey-kong-country-tropical-freeze-switch-review), runs at 1080p docked and 60fps against 720p on Wii U (https://www.nintendolife.com/news/2018/04/video_digital_foundry_explores_donkey_kong_country_tropical_freezes_resolution_and_frame_rate), and loads faster: 8 seconds from menu to map against 17 on Wii U in one test (https://www.nintendolife.com/news/2018/04/donkey_kong_country_tropical_freeze_on_switch_loads_twice_as_fast_as_on_wii_u).",
+    "pros": [
+     "Level design that keeps introducing new mechanics up to the final world.",
+     "David Wise's soundtrack, his first full Country score since the 1990s."
+    ],
+    "cons": [
+     "Hard by default with long levels.",
+     "Animal buddies are mostly limited to Rambi (https://www.nintendoworldreport.com/review/47138/donkey-kong-country-tropical-freeze-switch-review)."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Country: Tropical Freeze (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Funky Mode for an easier route (https://www.nintendoworldreport.com/review/47138/donkey-kong-country-tropical-freeze-switch-review).",
+       "1080p docked, about 648p portable, steady 60fps (https://www.nintendolife.com/news/2018/04/video_digital_foundry_explores_donkey_kong_country_tropical_freezes_resolution_and_frame_rate).",
+       "Faster loading than Wii U (https://www.nintendolife.com/news/2018/04/donkey_kong_country_tropical_freeze_on_switch_loads_twice_as_fast_as_on_wii_u) and online leaderboards with replays (https://www.nintendoworldreport.com/review/47138/donkey-kong-country-tropical-freeze-switch-review)."
+      ],
+      "cons": [
+       "Loading is improved but still noticeable (https://www.nintendoworldreport.com/review/47138/donkey-kong-country-tropical-freeze-switch-review)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Country: Tropical Freeze (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same levels at 60fps (https://www.nintendolife.com/news/2018/04/video_digital_foundry_explores_donkey_kong_country_tropical_freezes_resolution_and_frame_rate)."
+      ],
+      "cons": [
+       "720p, about twice as long to load the world map (https://www.nintendolife.com/news/2018/04/donkey_kong_country_tropical_freeze_on_switch_loads_twice_as_fast_as_on_wii_u), and no Funky Mode.",
+       "The Wii U eShop closed in March 2023."
+      ],
+      "verdict": "Only if it is the console you have.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Funky Mode's hover and double jump make hunting the puzzle pieces and K-O-N-G letters much easier, so it is worth using for a 100% run (https://www.nintendoworldreport.com/review/47138/donkey-kong-country-tropical-freeze-switch-review)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 8594,
+    "best": {
+     "name": "Mario vs. Donkey Kong: Tipping Stars (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "A 2015 Minis game for Wii U and 3DS where you drag girders, springs, conveyors and pipes onto the screen to steer the Minis, across 64 main levels and 24 bonus levels (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars). Buying one version on the eShop gave a free code for the other, and levels could be shared between them (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars). The game was built around sharing and \"tipping\" stars to other players' levels through Miiverse, which shut down on 7 November 2017; Nintendo Network play ended on 8 April 2024 and the game left sale when the eShops closed in March 2023 (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars). What remains is a competent but familiar campaign; the scores (the lowest of the main Minis games apart from the amiibo spin-off) reflect that.",
+    "pros": [
+     "Mini Luigi joins for the first time, and multi-door levels without a time limit between doors add variety (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars)."
+    ],
+    "cons": [
+     "Its central feature, trading and tipping custom levels online, is gone (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars).",
+     "The campaign repeats Mini-Land Mayhem's ideas with few new ones."
+    ],
+    "versions": [
+     {
+      "name": "Mario vs. Donkey Kong: Tipping Stars (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [
+       "Plays on the television with the GamePad for drawing pieces."
+      ],
+      "cons": [
+       "Delisted with the Wii U eShop and online features gone (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars)."
+      ],
+      "verdict": "Pick it if both are installed; the content is the same.",
+      "avoid": null
+     },
+     {
+      "name": "Mario vs. Donkey Kong: Tipping Stars (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Same levels, included free with the Wii U purchase through cross-buy (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars)."
+      ],
+      "cons": [
+       "Smaller screen for precise stylus placement.",
+       "Also delisted (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars)."
+      ],
+      "verdict": "Same game; fine if you only have a 3DS.",
+      "avoid": null
+     }
+    ],
+    "skip": "Its online sharing is dead and both eShops are closed; Mini-Land Mayhem does the same puzzles better.",
+    "tips": [],
+    "fun_facts": [
+     "Mario and Donkey Kong barely appear outside the title screen and cutscenes, and the ending reveals that Donkey Kong was throwing Mario a surprise party (https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 18195,
+    "best": {
+     "name": "Mini Mario & Friends: amiibo Challenge (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "A free 2016 download for Wii U and 3DS that will not start without an amiibo figure (https://www.nintendolife.com/reviews/wiiu-eshop/mini_mario_and_friends_amiibo_challenge; https://en.wikipedia.org/wiki/Mini_Mario_%26_Friends:_Amiibo_Challenge). Any non-Mario figure unlocks the plain Mini Spek and 12 core stages; Mario-series figures (Mario, Luigi, Peach, Bowser, Yoshi, Rosalina, Donkey Kong, Diddy Kong, Toad, Bowser Jr.) unlock characters with their own abilities, alternate exits and four special stages each, for over 50 levels (https://en.wikipedia.org/wiki/Mini_Mario_%26_Friends:_Amiibo_Challenge). Full completion needs ten Mario-universe characters (https://en.wikipedia.org/wiki/Mini_Mario_%26_Friends:_Amiibo_Challenge). Nintendo Life gave it 7/10 as a free extra for amiibo owners (https://www.nintendolife.com/reviews/wiiu-eshop/mini_mario_and_friends_amiibo_challenge). It left the eShops when they closed in March 2023.",
+    "pros": [
+     "Each Mini's ability (Mario's wall jump, Luigi's high jump, Peach's float, Bowser's ground pound) changes how its special stages play (https://en.wikipedia.org/wiki/Mini_Mario_%26_Friends:_Amiibo_Challenge)."
+    ],
+    "cons": [
+     "Amiibo cards do not work, only figures, and most content is locked behind Mario-series figures (https://www.nintendolife.com/reviews/wiiu-eshop/mini_mario_and_friends_amiibo_challenge).",
+     "Uneven level quality and stutter at the start of stages (https://www.nintendolife.com/reviews/wiiu-eshop/mini_mario_and_friends_amiibo_challenge)."
+    ],
+    "versions": [
+     {
+      "name": "Mini Mario & Friends: amiibo Challenge (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [
+       "The GamePad has a built-in amiibo reader."
+      ],
+      "cons": [
+       "No longer downloadable since the Wii U eShop closed in March 2023."
+      ],
+      "verdict": "The easier version to use, since every Wii U GamePad reads amiibo.",
+      "avoid": null
+     },
+     {
+      "name": "Mini Mario & Friends: amiibo Challenge (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Same free game and levels (https://en.wikipedia.org/wiki/Mini_Mario_%26_Friends:_Amiibo_Challenge)."
+      ],
+      "cons": [
+       "Older 3DS models need the separate NFC reader accessory to scan figures.",
+       "No longer downloadable since the 3DS eShop closed."
+      ],
+      "verdict": "Fine on a New 3DS; avoid on an original 3DS without the reader.",
+      "avoid": null
+     }
+    ],
+    "skip": "Needs a shelf of Mario-series amiibo to see most of it, and can no longer be downloaded.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "At least one amiibo figure (not cards); Mario-series figures for most content. On original 3DS models, the NFC reader accessory."
+   },
+   {
+    "game_id": 266674,
+    "best": {
+     "name": "Mario vs. Donkey Kong (Switch, 2024)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The February 2024 Switch remake of the 2004 GBA game. It redraws everything in 3D, adds Merry Mini-Land and Slippery Summit with Plus versions, four extra Expert levels, Casual Style, Time Attack and two-player co-op with Toad, and rearranges the music; it drops the score system, the e-Reader levels and the pre-level solution clips (https://www.mariowiki.com/MVDK_NS). Nintendo Life rated it 7/10: good co-op and presentation, but easy and about five hours to the credits (https://nintendolife.com/reviews/nintendo-switch/mario-vs-donkey-kong). It is the best way to play the game. See Mario vs. Donkey Kong for the full comparison.",
+    "pros": [
+     "Eight worlds plus Plus and Expert stages: the most content any version of the game has.",
+     "Casual Style and co-op make it the most approachable Mario vs. Donkey Kong game."
+    ],
+    "cons": [
+     "The new worlds play safe and add few new ideas (https://nintendolife.com/reviews/nintendo-switch/mario-vs-donkey-kong).",
+     "Little challenge until the post-game."
+    ],
+    "versions": [
+     {
+      "name": "Mario vs. Donkey Kong (Switch, 2024)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Rebuilt in HD with full 3D models in a Super Mario 3D World style instead of the GBA's pre-rendered sprites, and fully animated cutscenes (https://www.mariowiki.com/MVDK_NS).",
+       "Two new worlds, Merry Mini-Land and Slippery Summit, take it from six to eight worlds, each with a Plus version, and four new Expert levels bring those to 16 (https://www.mariowiki.com/MVDK_NS).",
+       "Casual Style removes the time limit, adds checkpoint flags, lets Mario take five hits and makes keys last 15 seconds instead of 12 (https://www.mariowiki.com/MVDK_NS).",
+       "Time Attack for every level and two-player co-op, with Toad as player two and a second key to fetch for each door (https://www.mariowiki.com/MVDK_NS); Nintendo Life called the co-op the highlight (https://nintendolife.com/reviews/nintendo-switch/mario-vs-donkey-kong).",
+       "A rearranged soundtrack with new world-themed boss tracks and Donkey Kong voiced by Takashi Nagasako (https://www.mariowiki.com/MVDK_NS); falls no longer kill and retrying a level no longer costs a life (https://www.mariowiki.com/MVDK_NS)."
+      ],
+      "cons": [
+       "The score system is gone, replaced by stars for collecting every present or beating a boss without damage (https://www.mariowiki.com/MVDK_NS).",
+       "The pre-level clips that showed how to solve each stage are removed, some replaced by static Help Boxes, and the bonus minigames became short key-catching levels (https://www.mariowiki.com/MVDK_NS).",
+       "The two new worlds follow the old formula closely, and the campaign is about five hours to the credits with little challenge before the post-game (https://nintendolife.com/reviews/nintendo-switch/mario-vs-donkey-kong)."
+      ],
+      "verdict": "The one to play: more content, an easy mode for newcomers and co-op, with the same level design as 2004.",
+      "avoid": null
+     },
+     {
+      "name": "Mario vs. Donkey Kong (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original six worlds plus six harder Plus worlds and twelve Expert levels (https://www.mariowiki.com/Mario_vs._Donkey_Kong).",
+       "A strict timer, score chase and lives make it tenser than the remake's default mode.",
+       "The Japanese release supported six e-Reader card levels, which the remake cuts (https://www.mariowiki.com/Mario_vs._Donkey_Kong; https://www.mariowiki.com/MVDK_NS)."
+      ],
+      "cons": [
+       "No co-op, Casual mode, Time Attack or the two 2024 worlds (https://www.mariowiki.com/MVDK_NS).",
+       "The e-Reader cards were never distributed in North America, so most players never had those levels anyway (https://www.mariowiki.com/Mario_vs._Donkey_Kong)."
+      ],
+      "verdict": "For players who want the original score-attack design or the pre-rendered sprite look.",
+      "avoid": null
+     },
+     {
+      "name": "Mario vs. Donkey Kong (Game Boy Advance, Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Added to the Game Boy Advance, Nintendo Classics app on 10 March 2026 (9 March in the US) (https://www.mariowiki.com/Mario_vs._Donkey_Kong); that app is part of the Expansion Pack tier and has rewind and suspend points.",
+       "The cheapest legal way to play the original today if you already subscribe."
+      ],
+      "cons": [
+       "Needs the Nintendo Switch Online + Expansion Pack tier, not the base tier.",
+       "Same content as the cartridge, so none of the remake's additions."
+      ],
+      "verdict": "The easy way to try the 2004 original on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Mario vs. Donkey Kong (Wii U Virtual Console, 3DS Ambassador)",
+      "platforms": [
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Wii U Virtual Console release from 2014 (Japan) to 2017 (US) (https://www.mariowiki.com/Mario_vs._Donkey_Kong).",
+       "3DS owners who bought the system before the August 2011 price cut got it free through the Ambassador Program (https://www.mariowiki.com/Mario_vs._Donkey_Kong)."
+      ],
+      "cons": [
+       "The Wii U eShop closed in March 2023 and the Ambassador copy was never sold, so neither can be bought now."
+      ],
+      "verdict": "Only relevant if it is already installed; Switch Online carries the same game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 338106,
+    "best": {
+     "name": "Donkey Kong Bananza with DK Island & Emerald Rush (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Nintendo's 2025 3D platformer for Switch 2, from the Super Mario Odyssey team: DK digs and punches through underground layers built almost entirely from destructible terrain, with a young Pauline whose singing unlocks Bananza transformations. It is a Switch 2 exclusive with no other release; the only choice is whether to add the paid DK Island & Emerald Rush expansion. Digital Foundry found it runs at roughly 1080p to 1200p docked with dynamic resolution and usually 60fps, but some boss fights drop to 30fps for their whole length, with frequent pop-in and poor shadows (https://www.nintendolife.com/news/2025/07/somewhat-mixed-digital-foundry-delivers-its-technical-analysis-of-donkey-kong-bananza). Later updates have fixed bugs and added options but no listed performance fixes (https://www.mariowiki.com/Donkey_Kong_Bananza_update_history).",
+    "pros": [
+     "Almost any wall, floor or ceiling can be smashed, and the layers are built around it.",
+     "The Bananza transformations change how DK moves and fights, not just how much damage he does."
+    ],
+    "cons": [
+     "Frame rate drops to 30fps in some boss fights and dips during big destruction (https://www.nintendolife.com/news/2025/07/somewhat-mixed-digital-foundry-delivers-its-technical-analysis-of-donkey-kong-bananza).",
+     "The camera struggles in tight tunnels; an option to turn off automatic camera tracking arrived only in December 2025."
+    ],
+    "versions": [
+     {
+      "name": "Donkey Kong Bananza with DK Island & Emerald Rush (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "DK Island is a new surface layer full of series references, bonus stages and eight Banandiumtone puzzles (https://www.nintendoworldreport.com/review/73358/donkey-kong-bananza-dk-island-n-emerald-rush-switch-2-review).",
+       "Emerald Rush is a roguelike score mode across up to 11 layers: collect emeralds for Void Kong, pick perks and skills, choose from seven difficulty levels; NWR scored the DLC 8/10 (https://www.nintendoworldreport.com/review/73358/donkey-kong-bananza-dk-island-n-emerald-rush-switch-2-review).",
+       "Released with update 2.0.0 on 12 September 2025, which also raised the Banandium Chip cap from 9,999 to 99,999 (https://www.mariowiki.com/Donkey_Kong_Bananza_update_history)."
+      ],
+      "cons": [
+       "DK Island itself has no Banandium Gems or fossils to find and little to do beyond Emerald Rush (https://www.nintendoworldreport.com/review/73358/donkey-kong-bananza-dk-island-n-emerald-rush-switch-2-review).",
+       "Paid, and TechRadar thought it should have been a free update (https://www.techradar.com/gaming/donkey-kong-bananza-dk-island-and-emerald-rush-dlc-review)."
+      ],
+      "verdict": "The full package, for anyone who finished the story and wants more to smash.",
+      "avoid": null
+     },
+     {
+      "name": "Donkey Kong Bananza (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The complete campaign; free updates since launch added GameShare co-op options, a toggle for the camera's automatic tracking (December 2025) and more languages (https://www.mariowiki.com/Donkey_Kong_Bananza_update_history)."
+      ],
+      "cons": [
+       "Lacks DK Island and Emerald Rush."
+      ],
+      "verdict": "Enough for the story, which is the core of the game; add the DLC later if you want more.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Mine as much gold as you can on Ingot Isle early, and stock Red Balloons at the Lagoon Layer's shop so falls don't send you back (https://www.gamesradar.com/games/platformer/donkey-kong-bananza-tips).",
+     "Build each layer's getaways: they heal, serve as fast-travel points and hold the wardrobe (https://www.gamesradar.com/games/platformer/donkey-kong-bananza-tips).",
+     "Skill points can be reset for free by talking to an Elder after unlocking that Elder's Bananza (https://www.gamesradar.com/games/platformer/donkey-kong-bananza-tips).",
+     "Red mounds drop healing apples, more often when your health is low (https://www.gamesradar.com/games/platformer/donkey-kong-bananza-tips)."
+    ],
+    "fun_facts": [
+     "Docked it renders around 1080p to 1200p, and photo mode drops to about 30fps (https://www.nintendolife.com/news/2025/07/somewhat-mixed-digital-foundry-delivers-its-technical-analysis-of-donkey-kong-bananza)."
+    ],
+    "requires": "Nintendo Switch 2 (Switch 2 exclusive). DK Island & Emerald Rush is paid DLC."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The main games as released, with the notable spin-offs.",
+    "games": [
+     {
+      "game_id": 1086,
+      "note": null
+     },
+     {
+      "game_id": 1087,
+      "note": null
+     },
+     {
+      "game_id": 1088,
+      "note": null
+     },
+     {
+      "game_id": 1089,
+      "note": null
+     },
+     {
+      "game_id": 1090,
+      "note": null
+     },
+     {
+      "game_id": 1091,
+      "note": null
+     },
+     {
+      "game_id": 1092,
+      "note": null
+     },
+     {
+      "game_id": 1093,
+      "note": null
+     },
+     {
+      "game_id": 1094,
+      "note": null
+     },
+     {
+      "game_id": 1095,
+      "note": null
+     },
+     {
+      "game_id": 2723,
+      "note": null
+     },
+     {
+      "game_id": 1096,
+      "note": null
+     },
+     {
+      "game_id": 6505,
+      "note": null
+     },
+     {
+      "game_id": 1097,
+      "note": null
+     },
+     {
+      "game_id": 6506,
+      "note": null
+     },
+     {
+      "game_id": 48032,
+      "note": null
+     },
+     {
+      "game_id": 21093,
+      "note": null
+     },
+     {
+      "game_id": 1100,
+      "note": null
+     },
+     {
+      "game_id": 18027,
+      "note": null
+     },
+     {
+      "game_id": 2923,
+      "note": null
+     },
+     {
+      "game_id": 8594,
+      "note": null
+     },
+     {
+      "game_id": 18195,
+      "note": null
+     },
+     {
+      "game_id": 266674,
+      "note": null
+     },
+     {
+      "game_id": 338106,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Best of each style",
+    "why": "The strongest game in each of the series' separate strands, best first.",
+    "preferred": true,
+    "preferred_why": "Donkey Kong is three unrelated strands (arcade and puzzle games, 2D platformers, 3D games) with no story to follow, and the older games are harder and rougher. Starting with the best game of each style shows what the series does well before going back to the classics.",
+    "games": [
+     {
+      "game_id": 2923,
+      "note": null
+     },
+     {
+      "game_id": 338106,
+      "note": "For 3D."
+     },
+     {
+      "game_id": 1092,
+      "note": "The classic peak."
+     },
+     {
+      "game_id": 1100,
+      "note": null
+     },
+     {
+      "game_id": 1089,
+      "note": "For puzzles."
+     },
+     {
+      "game_id": 266674,
+      "note": null
+     },
+     {
+      "game_id": 1090,
+      "note": null
+     },
+     {
+      "game_id": 1096,
+      "note": "For collect-a-thon fans."
+     }
+    ]
+   },
+   {
+    "kind": "country",
+    "label": "The Country line",
+    "why": "The 2D platformers on their own, which build on each other loosely.",
+    "games": [
+     {
+      "game_id": 1090,
+      "note": null
+     },
+     {
+      "game_id": 1092,
+      "note": null
+     },
+     {
+      "game_id": 1094,
+      "note": null
+     },
+     {
+      "game_id": 1100,
+      "note": null
+     },
+     {
+      "game_id": 2923,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "In the Country games, collecting the K-O-N-G letters and finding the bonus barrels in each level is what unlocks the true endings and extra worlds.",
+   "On Switch Online, the rewind and suspend features take most of the sting out of the SNES and Game Boy games' late levels."
+  ],
+  "fun_facts": [
+   "Donkey Kong (1981) is the first appearance of Mario, named Jumpman at the time.",
+   "Donkey Kong Country's graphics were rendered on Silicon Graphics workstations and turned into sprites.",
+   "Donkey Kong 64 needed the N64 Expansion Pak, which Nintendo included in the box.",
+   "Bananza's developers are the team behind Super Mario Odyssey."
+  ],
+  "uncertain": [
+   "That Switch Online's Game Boy app shows none of the Super Game Boy borders and colours of Donkey Kong '94 and the Land games is stated without a source.",
+   "How the NES ports of Donkey Kong Jr. and Donkey Kong 3 differ from the arcade games was not checked.",
+   "The date Donkey Kong Country joined Switch Online's SNES library was not found; Country 2 and 3 joined in 2020.",
+   "Whether Diddy Kong Racing has reached Switch Online after early 2024; the latest source found says it had not, and no source confirms why it has never been re-released.",
+   "How Tropical Freeze runs on Switch 2, and the emulation quality of Donkey Kong 64 on Switch Online; no technical analysis was found.",
+   "Whether Country Returns HD drops any co-op or motion-control options of the Wii game beyond what reviews mention.",
+   "Whether the GBA and GBC Country ports appear in Switch Online's Game Boy and GBA apps, and which Virtual Console releases of the trilogy were sold on New 3DS.",
+   "Whether Mario vs. Donkey Kong on Switch Online's GBA app has rewind, whether Mini-Land Mayhem was on the Wii U Virtual Console, and whether Minis March Again! was ever sold on the 3DS eShop.",
+   "Whether Jungle Beat or Donkey Konga is in the Switch 2 GameCube library, and whether the GameCube Jungle Beat can be played with a standard controller.",
+   "The price of Bananza's DK Island & Emerald Rush expansion, and whether any update improved Bananza's performance.",
+   "Tipping Stars review scores and the Japanese Donkey Konga song list are thinly sourced."
+  ]
+ }
 ]
