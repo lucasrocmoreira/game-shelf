@@ -1823,8 +1823,9 @@ function frGuideHtml(g, list){
   if(FR.gord < 0 || FR.gord >= orders.length) FR.gord = Math.max(0, pref);  // open on the recommended order
   const o = orders[FR.gord];
   const oGames = o ? (FR.gallO ? o.games : o.games.filter(x=>isMain(G(x.game_id)))) : [];
-  const vMain = (g.games||[]).filter(v=>isMain(G(v.game_id)));
-  const vers = FR.gallV ? (g.games||[]) : vMain;
+  const byYear = (g.games||[]).map((v,i)=>[v,i]).sort((a,b)=>(G(a[0].game_id).year||9999)-(G(b[0].game_id).year||9999) || a[1]-b[1]).map(x=>x[0]);  // release order
+  const vMain = byYear.filter(v=>isMain(G(v.game_id)));
+  const vers = FR.gallV ? byYear : vMain;
   const s = g.where_to_start && G(g.where_to_start.game_id);
   const ul = (arr, cls)=>`<ul${cls?` class="${cls}"`:""}>${arr.map(t=>`<li>${gdText(t)}</li>`).join("")}</ul>`;
   return `<div class="gd">
@@ -1840,7 +1841,8 @@ function frGuideHtml(g, list){
     <ol class="gd-list${o.preferred?" gd-pref-list":""}">${oGames.map((x,i)=>{ const e = G(x.game_id); return `<li><span class="n">${i+1}</span>${cv(e,"sm")}<span class="t">${name(e)}${st(e)}<small>${e.year||""}${x.note?" · "+gdText(x.note):""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></li>`; }).join("")}</ol>
     ${oGames.length!==o.games.length || FR.gallO ? `<button type="button" class="more" data-gdtog="o">${FR.gallO?"Main games only":`Show spin-offs too (${o.games.length})`}</button>` : ""}` : ""}
     <h2>Best version of each game</h2>
-    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}${v.skip?`<span class="gd-chip skip">Fine to skip</span>`:""}${(v._avoid||[]).length||gdVersions(v).some(x=>x.avoid)?`<span class="gd-chip avoid">Avoid a version</span>`:""}<small>Best: ${gdText(v.best.name)}${gdVersions(v).length>1?` · ${gdVersions(v).length} versions`:""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
+    <p class="fr-muted" style="margin:-4px 0 6px">In release order.</p>
+    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}${v.skip?`<span class="gd-chip skip">Fine to skip</span>`:""}${(v._avoid||[]).length||gdVersions(v).some(x=>x.avoid)?`<span class="gd-chip avoid">Avoid a version</span>`:""}<small>${e.year?e.year+" · ":""}Best: ${gdText(v.best.name)}${gdVersions(v).length>1?` · ${gdVersions(v).length} versions`:""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
       <div class="gd-vb">${gdFlags(v)}<p style="margin:0 0 6px">${gdText(v.why)}</p>
       ${v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
       ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
