@@ -1,0 +1,2599 @@
+[
+ {
+  "format": 2,
+  "id": 1291,
+  "franchise": "Harvest Moon / Story of Seasons",
+  "written_by": "Claude",
+  "written_on": "2026-12-03",
+  "summary": "Bokujo Monogatari, the farming life simulator Yasuhiro Wada created in 1996: inherit a farm, grow crops, raise animals, befriend a village and marry. Natsume published it in English as Harvest Moon and owns that name; in 2014 Marvelous, which had bought the developer Victor Interactive in 2003, moved to other publishers and renamed the series Story of Seasons, while Natsume kept making unrelated games called Harvest Moon (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer). So the real series is the Harvest Moon games up to 2012 plus every Story of Seasons, and the Harvest Moon games from 2014 on are a different company's work. Rune Factory began as a fantasy spin-off and is now its own series. Each game stands alone: there is no story to follow, only versions to choose, and recent remakes of Friends of Mineral Town, A Wonderful Life and Grand Bazaar are the best ways into the classics.",
+  "evolution": [
+   {
+    "period": "1996-2001",
+    "title": "SNES, Game Boy and the N64 breakthrough",
+    "text": "The SNES original sets the loop. Three Game Boy Color games shrink it for handhelds, and Harvest Moon 64 (1999) adds a living village with heart events, the series' real foundation. Back to Nature brings that town to the PlayStation (https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature), and Save the Homeland on PS2 tries a story-driven variant."
+   },
+   {
+    "period": "2003-2005",
+    "title": "Mineral Town and Forgotten Valley",
+    "text": "Friends of Mineral Town remakes Back to Nature for the GBA and becomes the most loved handheld entry, while A Wonderful Life on GameCube turns the series into a slow life story; each got a female-led version (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town, https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life). Marvelous bought the developer in 2003 (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer)."
+   },
+   {
+    "period": "2005-2011",
+    "title": "DS and Wii years, and Rune Factory",
+    "text": "A crowded era of uneven games: the buggy Harvest Moon DS (https://tcrf.net/Bugs:Harvest_Moon_DS), the stylus-heavy island games, two Wii games and the well-liked Grand Bazaar and Animal Parade. Neverland's Rune Factory adds dungeons and combat (https://www.nintendolife.com/games/ds/rune_factory_a_fantasy_harvest_moon)."
+   },
+   {
+    "period": "2012-2017",
+    "title": "3DS and the name split",
+    "text": "A New Beginning is the last game sold as Harvest Moon by the original makers. From 2014 the series is Story of Seasons in the West, starting with the 3DS Story of Seasons, while Natsume launches its own Harvest Moon games, beginning with The Lost Valley (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer, https://en.wikipedia.org/wiki/Story_of_Seasons_(video_game))."
+   },
+   {
+    "period": "2019 on",
+    "title": "The remake era",
+    "text": "Marvelous remakes Friends of Mineral Town (2019), A Wonderful Life (2023) and Grand Bazaar (2025) with gender-free marriage and modern conveniences, alongside Pioneers of Olive Town and two Doraemon spin-offs. A new Story of Seasons was teased in August 2026 without platforms or a date (https://www.rpgsite.net/news/21172-brief-teasers-rune-factory-6-new-story-seasons-game-shown-at-anniversary-stream). Natsume's Harvest Moon line continues with The Winds of Anthos and Echoes of Teradea (https://www.nintendolife.com/reviews/nintendo-switch/harvest-moon-the-winds-of-anthos, https://www.gematsu.com/2026/03/harvest-moon-echoes-of-teradea-announced-for-ps5-xbox-series-switch-2-switch-and-pc)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 337026,
+   "why": "Story of Seasons: Grand Bazaar (2025) is the most polished game in the series, on every current platform, with a clear weekly rhythm built around the bazaar and twelve candidates open to any farmer. If you prefer a classic village, start with the 2019 Friends of Mineral Town instead."
+  },
+  "games": [
+   {
+    "game_id": 3376,
+    "best": {
+     "name": "Harvest Moon (SNES, Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch"
+     ]
+    },
+    "why": "The first game, made by Yasuhiro Wada's team at Victor Interactive and localised by Natsume, which chose the English name Harvest Moon (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer). You inherit a run-down farm, grow crops, raise cows and chickens, and court one of five girls over a few years. It is small and slow by today's standards, but every later game grows from it. Since June 2023 the Western SNES version is in Nintendo Switch Online's standard SNES library (https://www.nintendolife.com/news/2023/06/nintendo-expands-switch-onlines-game-boy-color-snes-and-nes-library-with-four-more-titles), which is now the only place to buy it digitally.",
+    "pros": [
+     "The template for the whole series: farm, animals, festivals and a bride within a few in-game years."
+    ],
+    "cons": [
+     "Very little to do once the farm runs; only five marriage candidates and no town life to speak of."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon (SNES, Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to Switch Online's SNES app in June 2023 (https://www.nintendolife.com/news/2023/06/nintendo-expands-switch-onlines-game-boy-color-snes-and-nes-library-with-four-more-titles), with the app's rewind and suspend points, which take the sting out of a lost day.",
+       "Included in the basic Switch Online tier, so no Expansion Pack is needed."
+      ],
+      "cons": [],
+      "verdict": "The way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon (Super Famicom, Japanese Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The Japanese original joined Japan's Super Famicom app in March 2022 (https://www.nintendolife.com/news/2022/03/harvest-moon-added-to-japans-switch-online-super-famicom-library)."
+      ],
+      "cons": [
+       "Japanese text only, on a Japanese account."
+      ],
+      "verdict": "Only for Japanese readers; the Western app has the English version.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon (Wii and Wii U Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same English game, released on Wii in 2008 and on Wii U in 2013 (https://www.nintendolife.com/games/snes/harvest_moon)."
+      ],
+      "cons": [
+       "Both stores stopped selling games; the Wii U eShop closed to purchases in March 2023 (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "verdict": "Only for those who already downloaded it.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon (SNES cartridge)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original hardware."
+      ],
+      "cons": [
+       "A battery save and collector prices, for the same game Switch Online offers."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Historically important but thin next to Harvest Moon 64 or Friends of Mineral Town; play it to see where the series began.",
+    "requires": null
+   },
+   {
+    "game_id": 3377,
+    "best": {
+     "name": "Harvest Moon GBC (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A handheld cut-down of the SNES game, first released in monochrome in 1997 and re-released in colour for the Game Boy Color in 1999 (https://www.nintendolife.com/games/gbc/harvest_moon). There is no town to speak of and no marriage: the goal is to keep a farm running.",
+    "pros": [
+     "Farming that fits in short handheld sessions."
+    ],
+    "cons": [
+     "No marriage and almost no villagers; it is the series' farming loop and nothing else."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon GBC (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The colour re-release, also the version Nintendo sold on the 3DS Virtual Console from 2013 (https://www.nintendolife.com/games/gbc/harvest_moon)."
+      ],
+      "cons": [
+       "Cartridge only now; the 3DS eShop stopped sales in March 2023 (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "verdict": "The version to get if you want this game at all.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon GB (Game Boy, 1997)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The first release."
+      ],
+      "cons": [
+       "Monochrome; the GBC release is the same game in colour."
+      ],
+      "verdict": "No reason to choose it over the GBC version.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon GBC (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Cheap download with restore points, from 2013 (https://www.nintendolife.com/games/gbc/harvest_moon)."
+      ],
+      "cons": [
+       "No longer sold (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     }
+    ],
+    "skip": "A curiosity: Friends of Mineral Town replaced the handheld line with a full game in 2003.",
+    "requires": null
+   },
+   {
+    "game_id": 3378,
+    "best": {
+     "name": "Harvest Moon 64 (N64, Switch Online + Expansion Pack)",
+     "platforms": [
+      "N64",
+      "Switch"
+     ]
+    },
+    "why": "The game that made the series' name in the West. Flowerbud Village has a real cast, with heart events, festivals and five marriage candidates, and the farm, foraging and fishing feed a calendar packed with things to do. It came to North America in 1999 and never to Europe on N64; Europe first got it on the Wii U Virtual Console in 2017 (https://www.nintendolife.com/games/n64/harvest_moon_64). Since December 2023 it is in Switch Online's Expansion Pack N64 library (https://videogameschronicle.com/news/switch-online-adds-harvest-moon-64-jet-force-gemini-and-1080-snowboarding).",
+    "pros": [
+     "The first game with a town worth living in: villagers with schedules, rivals who marry, and events that change from year to year.",
+     "The weather and seasonal rhythm make each day feel planned rather than repeated."
+    ],
+    "cons": [
+     "Low-resolution 3D and slow menus show their age.",
+     "Tools never upgrade the way they do in later games."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon 64 (N64, Switch Online + Expansion Pack)",
+      "platforms": [
+       "N64",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the Expansion Pack's N64 app on 8 December 2023 (https://videogameschronicle.com/news/switch-online-adds-harvest-moon-64-jet-force-gemini-and-1080-snowboarding), with suspend points.",
+       "The only place it is sold today, in every region."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier of Switch Online, the more expensive one (https://videogameschronicle.com/news/switch-online-adds-harvest-moon-64-jet-force-gemini-and-1080-snowboarding)."
+      ],
+      "verdict": "The way to play it now.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon 64 (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Europe's first official release, in February 2017 (https://www.nintendolife.com/games/n64/harvest_moon_64)."
+      ],
+      "cons": [
+       "The Wii U eShop stopped sales in March 2023 (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon 64 (N64 cartridge)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "North America and Japan only, and expensive second-hand."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Foraging is the early money: StrategyWiki's walkthrough has you sell everything you pick up in the first days except flowers kept for gifts (https://strategywiki.org/wiki/Harvest_Moon_64/Spring_(Year_1)).",
+     "Check the TV each morning: on rainy days the crops water themselves, so spend the stamina elsewhere (https://strategywiki.org/wiki/Harvest_Moon_64/Spring_(Year_1))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3379,
+    "best": {
+     "name": "Harvest Moon 2 GBC (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "The second Game Boy Color game (Japan 1999, North America 2000, Europe 2001), which adds a small town and more animals to the handheld formula (https://nintendolife.com/games/gbc/harvest_moon_2). The 3DS Virtual Console sold it in North America from 2014 (https://nintendolife.com/games/gbc/harvest_moon_2).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Harvest Moon 2 GBC (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The original cartridge, the only way to buy it today."
+      ],
+      "cons": [
+       "Small and plain next to the console games."
+      ],
+      "verdict": "For handheld collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon 2 GBC (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "North American release in October 2014 (https://nintendolife.com/games/gbc/harvest_moon_2)."
+      ],
+      "cons": [
+       "No longer sold since the 3DS eShop closed (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Friends of Mineral Town, which does the handheld Harvest Moon far better.",
+    "requires": null
+   },
+   {
+    "game_id": 3381,
+    "best": {
+     "name": "Harvest Moon 3 GBC (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "The last Game Boy Color game (Japan 2000 as Boy Meets Girl, North America 2001) (https://www.nintendolife.com/games/gbc/harvest_moon_3). It was on the North American 3DS Virtual Console from December 2014 (https://www.nintendolife.com/games/gbc/harvest_moon_3).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Harvest Moon 3 GBC (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The cartridge, the only way to buy it now."
+      ],
+      "cons": [
+       "North America and Japan only."
+      ],
+      "verdict": "For handheld collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon 3 GBC (3DS Virtual Console)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Released December 2014 in North America (https://www.nintendolife.com/games/gbc/harvest_moon_3)."
+      ],
+      "cons": [
+       "No longer sold (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     }
+    ],
+    "skip": "Like Harvest Moon 2, made obsolete by Friends of Mineral Town.",
+    "requires": null
+   },
+   {
+    "game_id": 3380,
+    "best": {
+     "name": "Harvest Moon: Back to Nature (PS4 and PS5, PlayStation Classic)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Back to Nature (PS1, 1999 in Japan, 2000 in North America) moves the HM64 cast to Mineral Town with new personalities and relatives, and it was the first game on a non-Nintendo console (https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature). It is the base of Friends of Mineral Town and its 2019 remake. The PS1 game is sold today on PS4 and PS5 as a PlayStation Classic (https://store.playstation.com/en-us/concept/10005231), which is the cheapest legal way to play it. The PSP Harvest Moon: Boy & Girl also contains it, but in a poor port.",
+    "pros": [
+     "Mineral Town's cast and heart events became the series' best-loved setting.",
+     "Tight daily routine: forage, fish, ship, visit, sleep."
+    ],
+    "cons": [
+     "The PS1 visuals and slow text are dated.",
+     "Little to do in the late game once the farm runs."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon: Back to Nature (PS4 and PS5, PlayStation Classic)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the PS Plus Premium classics catalogue in February 2023 and sold on its own (https://www.rpgsite.net/news/13817-wild-arms-2-legend-of-dragoon-and-harvest-moon-back-to-nature-coming-to-ps5-and-ps4-on-february-21); the US store lists it for PS4 and PS5 at $5.99, also included in PS Plus Premium (https://store.playstation.com/en-us/concept/10005231).",
+       "The original PS1 game, with none of the PSP port's slowdown."
+      ],
+      "cons": [
+       "Emulated PS1 visuals at 4:3."
+      ],
+      "verdict": "The way to play the original today.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Back to Nature (PS3 and PSP, PSN)",
+      "platforms": [
+       "PS3",
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Released on PSN for PS3 and PSP in 2008 (https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature); owners of that version got the PS4 and PS5 release free (https://www.rpgsite.net/news/13817-wild-arms-2-legend-of-dragoon-and-harvest-moon-back-to-nature-coming-to-ps5-and-ps4-on-february-21)."
+      ],
+      "cons": [
+       "The PS3 and PSP stores are not the place to buy it any more; the PS4 and PS5 version replaces it."
+      ],
+      "verdict": "Only if already owned.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Back to Nature (PS1 disc)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original disc."
+      ],
+      "cons": [
+       "Collector prices for the same game the PlayStation Store sells cheaply."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Boy & Girl (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Combines Back to Nature with its female version, Harvest Moon for Girl (https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature)."
+      ],
+      "cons": [
+       "GameSpot found terrible load times even when opening menus, a choppy frame rate that slows to a slideshow in town, and 4:3 art stretched to widescreen (https://www.gamespot.com/reviews/harvest-moon-boy-and-girl-review/1900-6180095/)."
+      ],
+      "verdict": "Only for the female protagonist, and the 2019 remake of Friends of Mineral Town does that better.",
+      "avoid": "A bad port: long loads and slowdown that the PS1 original does not have (https://www.gamespot.com/reviews/harvest-moon-boy-and-girl-review/1900-6180095/)."
+     },
+     {
+      "name": "Story of Seasons: Friends of Mineral Town (Switch, PC, PS4, Xbox One)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Remakes Friends of Mineral Town, itself a remake of Back to Nature (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town), with every protagonist, new candidates and modern conveniences (https://gamerant.com/story-seasons-friends-mineral-towns-biggest-differences-original/)."
+      ],
+      "cons": [
+       "A different, GBA-based design: a remake of the remake, not of this game."
+      ],
+      "verdict": "For a modern version of Mineral Town; see its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On day one, buy turnip seeds and use your tools freely: a fan walkthrough notes you cannot collapse from exhaustion on the first day, so it is a free chance to level tools (https://ranchstory.miraheze.org/wiki/Walkthrough_(Harvest_Moon:_Back_to_Nature)).",
+     "Put foraged items in the shipping bin before 5 PM to be paid that day (https://ranchstory.miraheze.org/wiki/Walkthrough_(Harvest_Moon:_Back_to_Nature))."
+    ],
+    "fun_facts": [
+     "Its Indonesian localisation was one of the first games localised for that market, and Wikipedia links it to the series' lasting popularity in Indonesia (https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 73430,
+    "best": {
+     "name": "Harvest Moon: Boy & Girl (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Back to Nature with a female farmer, released in Japan only on PS1 in 2000. Apart from the protagonist the two games are the same game (https://www.gamespot.com/reviews/harvest-moon-boy-and-girl-review/1900-6180095/). It reached English only as half of the PSP Harvest Moon: Boy & Girl in 2007 (https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Harvest Moon: Boy & Girl (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "The only English version of the female game, together with Back to Nature on one UMD (https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature)."
+      ],
+      "cons": [
+       "Long load times, a frame rate that drops to a slideshow in town, and stretched 4:3 art (https://www.gamespot.com/reviews/harvest-moon-boy-and-girl-review/1900-6180095/); GameSpot gave it 5/10."
+      ],
+      "verdict": "Only if you specifically want this game in English; otherwise see the skip note.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon for Girl (PS1, Japan)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original PS1 code, without the PSP slowdown."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "For importers who read Japanese.",
+      "avoid": null
+     }
+    ],
+    "skip": "Story of Seasons: Friends of Mineral Town (2019) lets you play as either gender in the same town with a far better game around it (https://gamerant.com/story-seasons-friends-mineral-towns-biggest-differences-original/), and the PSP port is poor.",
+    "requires": null
+   },
+   {
+    "game_id": 3382,
+    "best": {
+     "name": "Harvest Moon: Save the Homeland (PS4, PS2 Classic)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "A short PS2 game (2001) with a story goal: save the village from being turned into a resort, with several endings (https://store.playstation.com/en-us/concept/202070). It plays more like an adventure than a life simulator. The PSP game Hero of Leaf Valley is an enhanced remake of it (https://handwiki.org/wiki/Software:Harvest_Moon:_Hero_of_Leaf_Valley). It is still sold on PS4 as a PS2 Classic, playable on PS5 (https://store.playstation.com/en-us/concept/202070).",
+    "pros": [
+     "Several endings tied to what you do for the village make it replayable."
+    ],
+    "cons": [
+     "No marriage and a short time limit: a side story rather than a farm life."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon: Save the Homeland (PS4, PS2 Classic)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Sold by Natsume on the PlayStation Store for PS4, playable on PS5 (https://store.playstation.com/en-us/concept/202070).",
+       "PS2 Classics on PS4 add trophies (https://www.pushsquare.com/news/2017/01/esrb_digs_up_a_couple_of_harvest_moon_ps4_ratings)."
+      ],
+      "cons": [
+       "A full-price-for-its-age emulation of a 2001 game."
+      ],
+      "verdict": "The way to play the PS2 original now.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Save the Homeland (PS2 disc)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original disc."
+      ],
+      "cons": [
+       "No trophies; same game."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Hero of Leaf Valley (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "An enhanced remake with many changes (https://handwiki.org/wiki/Software:Harvest_Moon:_Hero_of_Leaf_Valley)."
+      ],
+      "cons": [
+       "A separate game; see its own entry."
+      ],
+      "verdict": "For a fuller take on the same story.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: it is a departure from the series, and Hero of Leaf Valley tells the same story in a bigger game.",
+    "requires": null
+   },
+   {
+    "game_id": 3383,
+    "best": {
+     "name": "Story of Seasons: Friends of Mineral Town (Switch, PC, PS4, Xbox One)",
+     "platforms": [
+      "Switch",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "A GBA remake of Back to Nature (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town) and one of the series' best-loved games: Mineral Town's cast, a dense calendar and fast handheld play. In 2019 Marvelous remade it as Story of Seasons: Friends of Mineral Town, which is the version to play today: it adds new marriage candidates, lets any protagonist marry any candidate in the Western release, and adds conveniences such as saving anywhere (https://gamerant.com/story-seasons-friends-mineral-towns-biggest-differences-original/, https://gematsu.com/2020/05/story-of-seasons-friends-of-mineral-town-western-version-to-allow-same-sex-marriages).",
+    "pros": [
+     "Mineral Town's villagers, heart events and rivals are the series at its most charming.",
+     "Short days and a clear routine suit both handheld and long sessions."
+    ],
+    "cons": [
+     "The farm itself is small and the late game has little left to unlock."
+    ],
+    "versions": [
+     {
+      "name": "Story of Seasons: Friends of Mineral Town (Switch, PC, PS4, Xbox One)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Four protagonists (Pete, Claire and new Naomi and Yuuto), two new candidates (Brandon and Jennifer), new animals, festivals from Back to Nature, save anywhere with eight slots, and Simple or Normal difficulty (https://gamerant.com/story-seasons-friends-mineral-towns-biggest-differences-original/).",
+       "In the West, same-sex marriage is treated identically to opposite-sex marriage; Japan uses a separate Best Friends system (https://gematsu.com/2020/05/story-of-seasons-friends-of-mineral-town-western-version-to-allow-same-sex-marriages).",
+       "Out on Switch and PC in 2020, then Xbox One and PS4 in 2021 (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town)."
+      ],
+      "cons": [
+       "Some villagers were renamed closer to the Japanese, such as Ann becoming Ran (https://gamerant.com/story-seasons-friends-mineral-towns-biggest-differences-original/).",
+       "Some original events were removed while others were expanded (https://www.siliconera.com/story-of-seasons-friends-of-mineral-town-director-on-best-friends-new-looks-and-returning-bugs/)."
+      ],
+      "verdict": "The version for everyone; pick whichever platform is handy.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Friends of Mineral Town (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2003 game, which also links by cable to A Wonderful Life on GameCube (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town)."
+      ],
+      "cons": [
+       "Male protagonist only; female players needed the separate More Friends of Mineral Town."
+      ],
+      "verdict": "For purists who prefer the original sprites and events.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Friends of Mineral Town (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Wii U in 2015 (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town)."
+      ],
+      "cons": [
+       "No longer sold since March 2023 (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Back to Nature (PS1, PS4 and PS5)",
+      "platforms": [
+       "PS1",
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "The PS1 game it remakes, still sold on PS4 and PS5 (https://store.playstation.com/en-us/concept/10005231)."
+      ],
+      "cons": [
+       "Fewer features than either Friends of Mineral Town."
+      ],
+      "verdict": "See its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The remake's director kept some harmless GBA quirks on purpose, such as time standing still on the beach during Beach Day so you can fish without limit, while fixing broken ones like raising affection endlessly on birthdays (https://www.siliconera.com/story-of-seasons-friends-of-mineral-town-director-on-best-friends-new-looks-and-returning-bugs/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 49188,
+    "best": {
+     "name": "Story of Seasons: Friends of Mineral Town (Switch, PC, PS4, Xbox One)",
+     "platforms": [
+      "Switch",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Friends of Mineral Town with a female protagonist, Claire, who can marry one of the bachelors; otherwise mostly identical, with some fixes and changes (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town). The 2019 remake folds it in: Claire is one of its four protagonists (https://gamerant.com/story-seasons-friends-mineral-towns-biggest-differences-original/).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Story of Seasons: Friends of Mineral Town (Switch, PC, PS4, Xbox One)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Claire is playable, and any protagonist can marry any candidate in the Western release (https://gamerant.com/story-seasons-friends-mineral-towns-biggest-differences-original/, https://gematsu.com/2020/05/story-of-seasons-friends-of-mineral-town-western-version-to-allow-same-sex-marriages)."
+      ],
+      "cons": [],
+      "verdict": "The way to play as Claire today.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: More Friends of Mineral Town (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with its own fixes over the first GBA game (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town)."
+      ],
+      "cons": [
+       "Cartridge only."
+      ],
+      "verdict": "For purists and collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: More Friends of Mineral Town (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Wii U (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "cons": [
+       "No longer sold since March 2023 (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close)."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     }
+    ],
+    "skip": "Covered by the 2019 remake of Friends of Mineral Town.",
+    "requires": null
+   },
+   {
+    "game_id": 3384,
+    "best": {
+     "name": "Story of Seasons: A Wonderful Life (Switch, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The GameCube's slow, quiet life story (2003 in Japan, 2004 in the West): you farm in Forgotten Valley across six chapters, marry, raise a child and grow old (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life). It is less about daily chores than about watching years pass. The 2023 remake, Story of Seasons: A Wonderful Life, keeps the structure and adds modern conveniences, a female or non-binary farmer, an extra candidate and same-sex marriage (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life, https://nintendolife.com/reviews/nintendo-switch/story-of-seasons-a-wonderful-life).",
+    "pros": [
+     "A whole lifetime in one game: marriage, a child who grows up, and a farmer who ages.",
+     "Forgotten Valley's eccentric residents and the dig site give it a different flavour from the town games."
+    ],
+    "cons": [
+     "Slow by design: crops earn little in the first year.",
+     "Few daily goals compared with the Mineral Town games."
+    ],
+    "versions": [
+     {
+      "name": "Story of Seasons: A Wonderful Life (Switch, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "New visuals, tools in their own inventory slots, faster farming with multi-tile watering, and new events and festivals (https://nintendolife.com/reviews/nintendo-switch/story-of-seasons-a-wonderful-life).",
+       "Male, female or non-binary farmer, and no romance is gated by gender (https://kotaku.com/story-of-seasons-a-wonderful-life-gay-marriage-stardew-1850547545); Gordy joins the candidates (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life).",
+       "On Switch, PS5, Xbox Series and PC since June 2023 (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life)."
+      ],
+      "cons": [
+       "Nintendo Life found it has lost some of the original's bite and gave it 7/10 (https://nintendolife.com/reviews/nintendo-switch/story-of-seasons-a-wonderful-life).",
+       "Much higher prices, such as 30,000G to 150,000G for the Processing Room (https://nintendolife.com/reviews/nintendo-switch/story-of-seasons-a-wonderful-life)."
+      ],
+      "verdict": "The best way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: A Wonderful Life (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with its melancholy tone intact; GameSpot named it the best GameCube game of March 2004 (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life).",
+       "Links to Friends of Mineral Town on GBA (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town)."
+      ],
+      "cons": [
+       "Male farmer only; female players needed Another Wonderful Life."
+      ],
+      "verdict": "For those who want the original mood.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: A Wonderful Life Special Edition (PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "The PS2 Special Edition's extras (a daughter option and an extra romance) in a 2017 PS4 port (https://gameinformer.com/b/news/archive/2017/03/28/harvest-moon-a-wonderful-life-special-edition-now-available-on-ps4), still sold and playable on PS5 (https://store.playstation.com/en-us/concept/202065).",
+       "Wikipedia says the PS3 and PS4 re-releases improved the PS2 slowdown (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life)."
+      ],
+      "cons": [
+       "Still the PS2 game's visuals."
+      ],
+      "verdict": "The cheapest way to play the original design.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: A Wonderful Life Special Edition (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Adds a daughter option, marriage to Lumina, and play after the ending (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life)."
+      ],
+      "cons": [
+       "IGN found that a drastic drop in frame rate, longer loads and muddy graphics outweighed the additions (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life)."
+      ],
+      "verdict": "Avoid it.",
+      "avoid": "The PS2 disc runs and loads worse than the GameCube game (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the remake, buy the brush and fishing rod from Van as soon as he visits in early spring, and lean on milk, fishing and the dig site for money in the first year, since crops earn little (https://www.pcgamer.com/story-of-seasons-a-wonderful-life-tips)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 78872,
+    "best": {
+     "name": "Story of Seasons: A Wonderful Life (Switch, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A Wonderful Life with a female farmer, released in the West in 2005; she meets Takakura on the beach and marries one of the bachelors (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life). Metacritic averaged 70, against 79 for the original (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life). The 2023 remake covers it with its female and non-binary options (https://kotaku.com/story-of-seasons-a-wonderful-life-gay-marriage-stardew-1850547545).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Story of Seasons: A Wonderful Life (Switch, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Lets any farmer romance any candidate (https://kotaku.com/story-of-seasons-a-wonderful-life-gay-marriage-stardew-1850547545) on current platforms."
+      ],
+      "cons": [],
+      "verdict": "The way to play a female farmer in Forgotten Valley today.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Another Wonderful Life (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original female version."
+      ],
+      "cons": [
+       "Disc only; slightly weaker reviews than the first release (https://en.wikipedia.org/wiki/Harvest_Moon:_A_Wonderful_Life)."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Covered by the 2023 remake of A Wonderful Life.",
+    "requires": null
+   },
+   {
+    "game_id": 206848,
+    "best": {
+     "name": "Harvest Moon: Magical Melody (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "A GameCube game (Japan 2005, North America 2006) built around collecting 100 music notes by doing things around the valley; 50 are enough for the melody, and that does not end the game (https://en.wikipedia.org/wiki/Harvest_Moon:_Magical_Melody). A Wii port followed in Europe in 2008 and North America in 2009 after the European GameCube release was cancelled (https://en.wikipedia.org/wiki/Harvest_Moon:_Magical_Melody).",
+    "pros": [
+     "The note checklist gives every activity a reward.",
+     "The androgynous rival Jamie works for either protagonist (https://en.wikipedia.org/wiki/Harvest_Moon:_Magical_Melody)."
+    ],
+    "cons": [
+     "A simple, chunky look and a thin story."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon: Magical Melody (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Higher review scores (Metacritic 83 against 69 for Wii) (https://en.wikipedia.org/wiki/Harvest_Moon:_Magical_Melody).",
+       "Lets you play as a female farmer, which Wikipedia says the Wii port removed (https://en.wikipedia.org/wiki/Harvest_Moon:_Magical_Melody)."
+      ],
+      "cons": [
+       "North America and Japan only."
+      ],
+      "verdict": "The version to play where it was released.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Magical Melody (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The only official European release (https://en.wikipedia.org/wiki/Harvest_Moon:_Magical_Melody).",
+       "Adds motion controls for fishing, mining and foraging (https://en.wikipedia.org/wiki/Harvest_Moon:_Magical_Melody)."
+      ],
+      "cons": [
+       "Weaker reviews, and no female option according to Wikipedia (https://en.wikipedia.org/wiki/Harvest_Moon:_Magical_Melody)."
+      ],
+      "verdict": "For European players, or anyone with a Wii and no GameCube controller.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3385,
+    "best": {
+     "name": "Harvest Moon DS (DS, North American release)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The first DS game (Japan 2005, North America 2006, Europe 2007): rescue 101 Harvest Sprites in Forget-Me-Not Valley (https://en.wikipedia.org/wiki/Harvest_Moon_DS). It is a sprawling game held back by bugs: TCRF calls it the buggiest in the series, with several retail revisions (https://tcrf.net/Bugs:Harvest_Moon_DS). Reviews were poor (Metacritic 67, GameSpot 5.9) (https://en.wikipedia.org/wiki/Harvest_Moon_DS).",
+    "pros": [
+     "Huge amount of content: sprites to find, many candidates, Mineral Town crossovers."
+    ],
+    "cons": [
+     "Game-breaking bugs in some revisions (https://tcrf.net/Bugs:Harvest_Moon_DS).",
+     "Grindy and repetitive, with slow menus."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon DS (DS, North American release)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Keeps the link to Friends of Mineral Town in the GBA slot (original DS or DS Lite), which unlocks extra Records and Mineral Town visitors that the European release dropped (https://en.wikipedia.org/wiki/Harvest_Moon_DS, https://tcrf.net/Harvest_Moon_DS/Regional_Differences)."
+      ],
+      "cons": [
+       "Early North American copies can start a ghost-town bug with an empty valley and locked doors, and a New Year's bug can block marriage to the Harvest Goddess or the Witch Princess (https://tcrf.net/Bugs:Harvest_Moon_DS)."
+      ],
+      "verdict": "The more complete Western release, if you play it at all.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon DS (DS, European release)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Some text and the HUD were reworked (https://tcrf.net/Harvest_Moon_DS/Regional_Differences)."
+      ],
+      "cons": [
+       "Removes the GBA link, making the last five Records unobtainable without hacking, and swaps poker and blackjack for memory matching (https://tcrf.net/Harvest_Moon_DS/Regional_Differences, https://en.wikipedia.org/wiki/Harvest_Moon_DS).",
+       "Has an infinite-money glitch and a save-load freeze (https://tcrf.net/Bugs:Harvest_Moon_DS)."
+      ],
+      "verdict": "Avoid it if you have a choice.",
+      "avoid": "Cut content and a save-load freeze (https://tcrf.net/Bugs:Harvest_Moon_DS)."
+     }
+    ],
+    "skip": "Its bugs and grind make it a weak entry; the later Mineral Town and Grand Bazaar remakes are better DS-era experiences.",
+    "requires": null
+   },
+   {
+    "game_id": 47699,
+    "best": {
+     "name": "Harvest Moon DS Cute (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Harvest Moon DS with a female farmer (Claire or Pony) and a different plot, but otherwise the same game (https://en.wikipedia.org/wiki/Harvest_Moon_DS). The Japanese release has a Best Friend system that the North American release lacks (https://en.wikipedia.org/wiki/Harvest_Moon_DS).",
+    "pros": [],
+    "cons": [
+     "Shares Harvest Moon DS's grind and slow menus (https://en.wikipedia.org/wiki/Harvest_Moon_DS)."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon DS Cute (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only Western version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Same verdict as Harvest Moon DS: a long, grindy game with better alternatives.",
+    "requires": null
+   },
+   {
+    "game_id": 42852,
+    "best": {
+     "name": "Innocent Life: A Futuristic Harvest Moon Special Edition (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A science-fiction side story co-developed with Arte Piazza: you are a robot boy farming on a volcanic island, and there is no ordinary marriage; the main story ends after two years (https://fogu.com/hm/innocent_life/). It began on PSP in 2006 and was expanded for PS2 (https://www.siliconera.com/innocent-life-moves-from-the-psp-to-the-ps2/).",
+    "pros": [
+     "A genuinely different setting and tone for the series."
+    ],
+    "cons": [
+     "No marriage, and an abrupt end after two years."
+    ],
+    "versions": [
+     {
+      "name": "Innocent Life: A Futuristic Harvest Moon Special Edition (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "A new scenario, more RPG elements and tweaked graphics (https://www.siliconera.com/innocent-life-moves-from-the-psp-to-the-ps2/).",
+       "Higher resolution and better sound, a close-up conversation camera, a built-in dictionary, extra events and an unlockable cat (https://www.mobygames.com/game/innocent-life-a-futuristic-harvest-moon-special-edition?s=platform)."
+      ],
+      "cons": [
+       "A harder main goal: 5,000 in crop sales within one year instead of 1,000 in two (https://www.mobygames.com/game/innocent-life-a-futuristic-harvest-moon-special-edition?s=platform).",
+       "North America and Japan only (https://fogu.com/hm/innocent_life/)."
+      ],
+      "verdict": "The fuller version.",
+      "avoid": null
+     },
+     {
+      "name": "Innocent Life: A Futuristic Harvest Moon (PSP)",
+      "platforms": [
+       "PSP",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with an easier main goal (https://www.mobygames.com/game/innocent-life-a-futuristic-harvest-moon-special-edition?s=platform).",
+       "Was sold in Europe digitally in the Farming Classic Collection with Hero of Leaf Valley, for PSP and Vita (https://www.mobygames.com/game/106295/farming-classic-collection/?s=platform)."
+      ],
+      "cons": [
+       "Less content than the PS2 version (https://www.mobygames.com/game/innocent-life-a-futuristic-harvest-moon-special-edition?s=platform)."
+      ],
+      "verdict": "For handheld play or European players.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 20767,
+    "best": {
+     "name": "Rune Factory: A Fantasy Harvest Moon (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Neverland's spin-off (DS, 2006 in Japan, 2007 in North America, 2009 in Europe) that adds dungeons, swords and magic to the farm: monsters can be tamed to work the fields (https://www.nintendolife.com/games/ds/rune_factory_a_fantasy_harvest_moon). It started a separate series that now has its own mainline.",
+    "pros": [
+     "Combat and farming feed each other: crops pay for gear, dungeons give materials."
+    ],
+    "cons": [
+     "Rough and grindy next to Rune Factory 3."
+    ],
+    "versions": [
+     {
+      "name": "Rune Factory: A Fantasy Harvest Moon (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Rune Factory 3 Special (or later Rune Factory games) is the better introduction to this spin-off line.",
+    "requires": null
+   },
+   {
+    "game_id": 20768,
+    "best": {
+     "name": "Rune Factory 2: A Fantasy Harvest Moon (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A two-generation Rune Factory (DS, 2008 in North America, 2010 in Europe): Kyle marries, then his child takes over as the second playable character (https://www.nintendolife.com/games/ds/rune_factory_2_a_fantasy_harvest_moon, https://www.wikiwand.com/en/articles/Rune_Factory_2). IGN found it not very far removed from its predecessor (https://www.wikiwand.com/en/articles/Rune_Factory_2).",
+    "pros": [
+     "The generational switch is a bold idea."
+    ],
+    "cons": [
+     "The child can only hold a pretend wedding, and the second half recycles the first's areas (https://www.wikiwand.com/en/articles/Rune_Factory_2)."
+    ],
+    "versions": [
+     {
+      "name": "Rune Factory 2: A Fantasy Harvest Moon (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3387,
+    "best": {
+     "name": "Harvest Moon DS: Island of Happiness (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The first game without creator Yasuhiro Wada (DS, 2007), starting a new island storyline with Mark and Chelsea (https://en.wikipedia-on-ipfs.org/wiki/Harvest_Moon_DS%3A_Island_of_Happiness). Reviewers criticised its stylus-only controls (Metacritic 65) (https://en.wikipedia-on-ipfs.org/wiki/Harvest_Moon_DS%3A_Island_of_Happiness). Sunshine Islands reuses its island and adds button controls (https://wikiwand.com/en/Harvest_Moon_DS:_Sunshine_Islands).",
+    "pros": [],
+    "cons": [
+     "Clumsy stylus-based controls (https://en.wikipedia-on-ipfs.org/wiki/Harvest_Moon_DS%3A_Island_of_Happiness)."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon DS: Island of Happiness (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Sunshine Islands does the same thing with button controls and more to do (https://wikiwand.com/en/Harvest_Moon_DS:_Sunshine_Islands).",
+    "requires": null
+   },
+   {
+    "game_id": 3388,
+    "best": {
+     "name": "Harvest Moon: Tree of Tranquility (Wii, North American release)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The first Wii game (2008 in North America, 2009 in Europe): restore the Harvest Goddess's tree on Waffle Island. Nintendo Life gave the European release 5/10: catchy music and more crops and animals, but a very slow start without a farm for the first hours, loading between districts and a fixed camera (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii). Players can choose to be a boy or a girl and marry (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii).",
+    "pros": [
+     "Seeds sown across six squares and crops that survive being walked on (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii).",
+     "Part-time jobs ease the money problems of the first weeks (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii)."
+    ],
+    "cons": [
+     "Very slow opening hours (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii).",
+     "The Classic Controller works better than the motion controls (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii)."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon: Tree of Tranquility (Wii, North American release)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at full speed on 60Hz televisions."
+      ],
+      "cons": [
+       "Same slow start and loading screens (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii)."
+      ],
+      "verdict": "The version to choose.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Tree of Tranquility (Wii, European release)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The same content."
+      ],
+      "cons": [
+       "No 60Hz mode, so it runs about 20% slower than the NTSC release (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii)."
+      ],
+      "verdict": "Avoid it.",
+      "avoid": "Locked to 50Hz, about 20% slower than the American version (https://www.nintendolife.com/reviews/2009/10/harvest_moon_tree_of_tranquility_wii)."
+     }
+    ],
+    "skip": "Animal Parade is the stronger Wii game; Tree of Tranquility is for completists.",
+    "requires": null
+   },
+   {
+    "game_id": 3389,
+    "best": {
+     "name": "Harvest Moon DS: Sunshine Islands (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A DS follow-up to Island of Happiness (Japan 2008, North America 2009): part of the old island is one of its islands, and it adds button controls (A to talk, hold B to run), plus candidates Will and Lily (https://wikiwand.com/en/Harvest_Moon_DS:_Sunshine_Islands). Nintendo Life gave it 7/10 (https://www.nintendolife.com/games/ds/harvest_moon_ds_sunshine_islands).",
+    "pros": [
+     "Button controls fix the main complaint about Island of Happiness (https://wikiwand.com/en/Harvest_Moon_DS:_Sunshine_Islands)."
+    ],
+    "cons": [
+     "Much of the content repeats Island of Happiness (https://wikiwand.com/en/Harvest_Moon_DS:_Sunshine_Islands)."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon DS: Sunshine Islands (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3390,
+    "best": {
+     "name": "Harvest Moon: Animal Parade (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The second Wii game (Bokujou Monogatari: Waku Waku Animal March, 2008 in Japan) (https://strategywiki.org/wiki/Harvest_Moon:_Animal_Parade): ring five bells to restore the Harvest King, with animals, a parade and a large island to explore.",
+    "pros": [
+     "Clear bell-by-bell goals that unlock the island as you go (https://gameplay.tips/guides/11174-harvest-moon-animal-parade.html)."
+    ],
+    "cons": [
+     "Wii-era visuals and loading."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon: Animal Parade (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Early on, buy Decent Milk (not Hot Milk) at Horn Ranch for Bo and get a strawberry from Marimba Farm to fix the bridge (https://gameplay.tips/guides/11174-harvest-moon-animal-parade.html).",
+     "Grow ten lettuces above Decent quality early for the Yellow Bell quest; ringing the Red Bell later opens two Power Berries in Garmon Mine, on floors 30 and 45 (https://gameplay.tips/guides/11174-harvest-moon-animal-parade.html)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3391,
+    "best": {
+     "name": "Story of Seasons: Grand Bazaar (Switch 2 Edition)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Grand Bazaar (DS, 2008) replaces the shipping bin with a weekly market where you sell your goods face to face, and uses wind-powered windmills to process them (https://www.animenewsnetwork.com/feature/2025-07-30/story-of-seasons-grand-bazaar-revitalizes-a-ds-classic/.227043). The 2025 remake, Story of Seasons: Grand Bazaar, is one of the best games in the series: it keeps the bazaar, adds voiced story events, two new candidates and marriage regardless of gender, and runs smoothly on Switch 2 (https://game8.co/games/Story-of-Seasons-Grand-Bazaar/archives/543374, https://www.nintendolife.com/reviews/nintendo-switch-2/story-of-seasons-grand-bazaar-nintendo-switch-2-edition).",
+    "pros": [
+     "The bazaar turns selling into a weekly event you prepare for (https://www.animenewsnetwork.com/feature/2025-07-30/story-of-seasons-grand-bazaar-revitalizes-a-ds-classic/.227043).",
+     "Twelve marriage candidates in the remake, any of them open to any farmer (https://fogu.com/sos6, https://game8.co/games/Story-of-Seasons-Grand-Bazaar/archives/543374)."
+    ],
+    "cons": [
+     "Nintendo Life found stamina, slow fishing and a cramped inventory frustrating (https://www.nintendolife.com/reviews/nintendo-switch-2/story-of-seasons-grand-bazaar-nintendo-switch-2-edition)."
+    ],
+    "versions": [
+     {
+      "name": "Story of Seasons: Grand Bazaar (Switch 2 Edition)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Nintendo Life found a rock-solid frame rate and called it possibly the best-looking entry, scoring it 8/10 (https://www.nintendolife.com/reviews/nintendo-switch-2/story-of-seasons-grand-bazaar-nintendo-switch-2-edition).",
+       "The Switch 2 digital version includes the Cow Set DLC (https://www.gematsu.com/2025/04/story-of-seasons-grand-bazaar-adds-switch-2-version).",
+       "Shares the remake's additions: 3D models, voiced story events, recruiting shopkeepers, gliding on the wind, Nature Sprite perks, and timed tool upgrades (https://www.animenewsnetwork.com/feature/2025-07-30/story-of-seasons-grand-bazaar-revitalizes-a-ds-classic/.227043, https://www.nintendolife.com/reviews/nintendo-switch-2/story-of-seasons-grand-bazaar-nintendo-switch-2-edition)."
+      ],
+      "cons": [
+       "QuestDaily noticed occasional frame-pacing hiccups, heavy blur in cutscenes, no camera rotation and no minimap (https://questdaily.com.au/review/review-story-of-seasons-grand-bazaar-ns2/).",
+       "$10 more than the Switch version (https://www.gematsu.com/2025/04/story-of-seasons-grand-bazaar-adds-switch-2-version)."
+      ],
+      "verdict": "The version to get on a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Story of Seasons: Grand Bazaar (PC, PS5, Xbox Series)",
+      "platforms": [
+       "Steam",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Steam with the Switch versions in August 2025 (https://www.gematsu.com/2025/04/story-of-seasons-grand-bazaar-adds-switch-2-version), and on PS5 and Xbox Series in May 2026 (https://www.rpgsite.net/news/19754-story-seasons-grand-bazaar-set-to-launch-for-playstation-5-xbox-series-xs-on-may-2)."
+      ],
+      "cons": [
+       "No performance review of these versions was found."
+      ],
+      "verdict": "A good choice without a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Story of Seasons: Grand Bazaar (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content, at a lower price than the Switch 2 Edition (https://www.gematsu.com/2025/04/story-of-seasons-grand-bazaar-adds-switch-2-version)."
+      ],
+      "cons": [
+       "No review of the Switch 1 performance was found."
+      ],
+      "verdict": "For Switch 1 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon DS: Grand Bazaar (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with its 2D sprites."
+      ],
+      "cons": [
+       "Opposite-gender romance only, and none of the remake's new characters (https://game8.co/games/Story-of-Seasons-Grand-Bazaar/archives/543374)."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Hold goods for the Saturday bazaar and spread your stock over the morning and afternoon sessions (https://fogu.com/sos6)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 42887,
+    "best": {
+     "name": "Harvest Moon: Hero of Leaf Valley (PSP)",
+     "platforms": [
+      "PSP",
+      "PS Vita"
+     ]
+    },
+    "why": "An enhanced PSP remake of Save the Homeland with many major changes (2009 in Japan, 2010 in the West; Metacritic 74) (https://handwiki.org/wiki/Software:Harvest_Moon:_Hero_of_Leaf_Valley). It was sold as a PSN download in North America (https://www.giantbomb.com/harvest-moon-hero-of-leaf-valley/3030-30915/releases/) and in Europe in the Farming Classic Collection with Innocent Life (https://www.mobygames.com/game/106295/farming-classic-collection/?s=platform).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Harvest Moon: Hero of Leaf Valley (PSP)",
+      "platforms": [
+       "PSP",
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "The fuller version of Save the Homeland's story (https://handwiki.org/wiki/Software:Harvest_Moon:_Hero_of_Leaf_Valley)."
+      ],
+      "cons": [],
+      "verdict": "The version of this story to play.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Save the Homeland (PS2, PS4)",
+      "platforms": [
+       "PS2",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Still sold on PS4 (https://store.playstation.com/en-us/concept/202070)."
+      ],
+      "cons": [
+       "The smaller original (https://handwiki.org/wiki/Software:Harvest_Moon:_Hero_of_Leaf_Valley)."
+      ],
+      "verdict": "If you prefer the easier-to-buy PS4 release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 9640,
+    "best": {
+     "name": "Rune Factory 3 Special (Switch, PC)",
+     "platforms": [
+      "Switch",
+      "Steam"
+     ]
+    },
+    "why": "The best of the DS Rune Factory games: an amnesiac who turns into a Wooly, farming above dungeons and courting a large cast. Rune Factory 3 Special (Switch and PC, 2023) keeps about 90% of the DS game and adds new character models, Newlywed Mode and a Hell difficulty (https://ds.nintendolife.com/reviews/nintendo-switch/rune-factory-3-special, https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Rune-Factory-3-Special-2264974.html).",
+    "pros": [
+     "The strongest mix of farming, dungeon crawling and romance of the early Rune Factory games."
+    ],
+    "cons": [
+     "Male protagonist only (https://ds.nintendolife.com/reviews/nintendo-switch/rune-factory-3-special)."
+    ],
+    "versions": [
+     {
+      "name": "Rune Factory 3 Special (Switch, PC)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Newlywed Mode gives each of the 11 bachelorettes a story after marriage, plus a new Hell difficulty (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Rune-Factory-3-Special-2264974.html).",
+       "Upscaled visuals in a wider aspect ratio (https://www.siliconera.com/review-rune-factory-3-special-brings-a-great-game-to-more-people/), and Nintendo World Report found it ran flawlessly on Switch (https://www.nintendoworldreport.com/review/64708/rune-factory-3-special-switch-review).",
+       "Quality-of-life touches from Rune Factory 4, such as throwing items into the fridge and storage box (https://rpgsite.net/review/14846-rune-factory-3-special-review)."
+      ],
+      "cons": [
+       "Some low-resolution pre-rendered backgrounds remain (https://ds.nintendolife.com/reviews/nintendo-switch/rune-factory-3-special).",
+       "The PC version moves a couple of buttons from the DS layout (https://rpgsite.net/review/14846-rune-factory-3-special-review)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Rune Factory 3: A Fantasy Harvest Moon (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "None of Special's additions; cartridge only."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play on Normal first; Hell is for veterans (https://www.siliconera.com/review-rune-factory-3-special-brings-a-great-game-to-more-people/).",
+     "Micah's human form is generally stronger in dungeons (https://www.siliconera.com/review-rune-factory-3-special-brings-a-great-game-to-more-people/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3392,
+    "best": {
+     "name": "Harvest Moon 3D: The Tale of Two Towns (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Two rival towns, one Western and one Eastern, to bring together through cooking contests (DS 2010). GameSpot liked its message board of requests and irrigation trenches but found tools locked behind quests for a season or more (https://gamespot.com/reviews/harvest-moon-the-tale-of-two-towns-review/1900-6337140/). A 3DS version, Harvest Moon 3D: The Tale of Two Towns, followed in 2011, and a reworked Story of Seasons: The Tale of Two Towns+ came out in Japan only in 2017 (https://www.nintendolife.com/reviews/3ds/harvest_moon_3d_the_tale_of_two_towns, https://www.gematsu.com/2017/10/story-seasons-tale-two-towns-announced-3ds).",
+    "pros": [
+     "The rivalry and cooking contests give the year a shape (https://gamespot.com/reviews/harvest-moon-the-tale-of-two-towns-review/1900-6337140/)."
+    ],
+    "cons": [
+     "Tools and upgrades are locked behind requests, and you can only save at bedtime (https://gamespot.com/reviews/harvest-moon-the-tale-of-two-towns-review/1900-6337140/)."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon 3D: The Tale of Two Towns (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds StreetPass item swaps, an animal-petting minigame and a limited online mode to visit a friend's field (https://www.nintendolife.com/reviews/3ds/harvest_moon_3d_the_tale_of_two_towns).",
+       "The best English version."
+      ],
+      "cons": [
+       "Nintendo Life called it basically a 3D-enabled DS game with a poor 3D effect, scoring it 6/10 (https://www.nintendolife.com/reviews/3ds/harvest_moon_3d_the_tale_of_two_towns).",
+       "Glitches were widely reported in the North American release (https://www.nintendolife.com/reviews/3ds/harvest_moon_3d_the_tale_of_two_towns).",
+       "Cartridge only now."
+      ],
+      "verdict": "The version to choose in English.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon DS: The Tale of Two Towns (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "None of the 3DS additions (https://www.nintendolife.com/reviews/3ds/harvest_moon_3d_the_tale_of_two_towns)."
+      ],
+      "verdict": "Only if you have no 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "Story of Seasons: The Tale of Two Towns+ (3DS, Japan)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Adds a starting personality choice, improved controls and smoother play (https://www.gematsu.com/2017/10/story-seasons-tale-two-towns-announced-3ds, https://www.siliconera.com/story-seasons-tale-two-towns-3ds-gets-first-trailer-screenshots/)."
+      ],
+      "cons": [
+       "Released only in Japan, in Japanese."
+      ],
+      "verdict": "The definitive version for Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 72811,
+    "best": {
+     "name": "Story of Seasons: The Tale of Two Towns+ (3DS, Japan)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A Japan-only 3DS rework of The Tale of Two Towns (2017) with a starting personality choice and improved, smoother controls (https://www.gematsu.com/2017/10/story-seasons-tale-two-towns-announced-3ds, https://www.siliconera.com/story-seasons-tale-two-towns-3ds-gets-first-trailer-screenshots/). See The Tale of Two Towns for the full comparison.",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Story of Seasons: The Tale of Two Towns+ (3DS, Japan)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "The most refined version of the game (https://www.siliconera.com/story-seasons-tale-two-towns-3ds-gets-first-trailer-screenshots/)."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "For importers who read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon 3D: The Tale of Two Towns (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The English version, with StreetPass and online extras (https://www.nintendolife.com/reviews/3ds/harvest_moon_3d_the_tale_of_two_towns)."
+      ],
+      "cons": [
+       "Lacks the 2017 changes."
+      ],
+      "verdict": "For everyone else.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3393,
+    "best": {
+     "name": "Harvest Moon 3D: A New Beginning (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The last main game sold in the West under the Harvest Moon name before the 2014 split, published by Natsume on 3DS (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer). It came out in 2012.",
+    "pros": [],
+    "cons": [
+     "Overshadowed by the Story of Seasons games that followed it on the same system."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon 3D: A New Beginning (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; cartridge only since the 3DS eShop closed (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 8608,
+    "best": {
+     "name": "Story of Seasons (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The first game released in the West as Story of Seasons (3DS, Japan 2014, North America 2015), after Natsume kept the Harvest Moon name (https://en.wikipedia.org/wiki/Story_of_Seasons_(video_game), https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer). It adds a trade depot with visiting countries, a safari with a mine, and StreetPass farm visits, and was XSEED's fastest-selling game at the time (https://en.wikipedia.org/wiki/Story_of_Seasons_(video_game)).",
+    "pros": [
+     "Deep farm customisation and a trade system that rewards planning (https://en.wikipedia.org/wiki/Story_of_Seasons_(video_game))."
+    ],
+    "cons": [
+     "A slow first season while money is tight."
+    ],
+    "versions": [
+     {
+      "name": "Story of Seasons (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "The Western release had Seedling Mode, an easier mode that Japan only got in an update (https://harvestmoon.fandom.com/wiki/Story_of_Seasons)."
+      ],
+      "cons": [],
+      "verdict": "The only version; cartridge only now.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Check the trading post's recommended shipping list before selling (https://www.gameskinny.com/tips/story-of-seasons-beginners-guide-to-farming-livestock-trading-and-more/).",
+     "Dive at docks marked with an exclamation mark for iron and gems; early iron pays for the kitchen and the pitchfork (https://www.gameskinny.com/tips/story-of-seasons-beginners-guide-to-farming-livestock-trading-and-more/)."
+    ],
+    "fun_facts": [
+     "It has Mario-themed crops (Super Mushroom, Fire Flower, Super Star) made with Nintendo (https://harvestmoon.fandom.com/wiki/Story_of_Seasons)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 15910,
+    "best": {
+     "name": "Story of Seasons: Trio of Towns (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Three towns to befriend (western, tropical and Japanese), with letters from your father setting goals (3DS, 2016 in Japan, 2017 in the West) (https://www.nintendoworldreport.com/review/44185/story-of-seasons-trio-of-towns-3ds-review). Nintendo World Report gave it 6.5, finding the farming still addictive but the tutorials long and unskippable and the checklists tedious (https://www.nintendoworldreport.com/review/44185/story-of-seasons-trio-of-towns-3ds-review).",
+    "pros": [
+     "Three distinct towns and a more involved story (https://www.nintendoworldreport.com/review/44185/story-of-seasons-trio-of-towns-3ds-review)."
+    ],
+    "cons": [
+     "Long unskippable tutorials in the first year and fiddly customisation (https://www.nintendoworldreport.com/review/44185/story-of-seasons-trio-of-towns-3ds-review)."
+    ],
+    "versions": [
+     {
+      "name": "Story of Seasons: Trio of Towns (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; cartridge only now.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Pick the Tycoon personality at the start for an extra 50,000G on day one (https://www.gameskinny.com/tips/tips-for-getting-started-in-story-of-seasons-trio-of-towns-beginners-guide/).",
+     "Crops die at the change of season, so do big farm rearrangements at the end of a month (https://www.gameskinny.com/tips/tips-for-getting-started-in-story-of-seasons-trio-of-towns-beginners-guide/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 140500,
+    "best": {
+     "name": "Story of Seasons: Pioneers of Olive Town (PS4)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "The first Story of Seasons made for Switch (2021): clear wilderness around Olive Town and craft materials in Makers. It launched rough, and a long run of patches, led by version 1.0.5 in June 2021, fixed most complaints (https://www.nintendolife.com/news/2021/06/the_big_1_0_5_patch_for_story_of_seasons_is_out_this_weekend, https://www.destructoid.com/pioneers-of-olive-town-ps4-benefits-from-a-long-series-of-updates/). The later PC and PS4 releases include the patches, and the PS4 version runs far more smoothly than the Switch one (https://www.destructoid.com/pioneers-of-olive-town-ps4-benefits-from-a-long-series-of-updates/).",
+    "pros": [
+     "The patches added rewritten dialogue, a sidestep, post-game activities and Makers that hold ten items' worth of ingredients (https://www.destructoid.com/pioneers-of-olive-town-ps4-benefits-from-a-long-series-of-updates/)."
+    ],
+    "cons": [
+     "Busy crafting chains and a large map can make days feel like errands."
+    ],
+    "versions": [
+     {
+      "name": "Story of Seasons: Pioneers of Olive Town (PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Destructoid found its frame rate rarely dips, while the Switch version never held a steady 30fps, especially with many sprinklers (https://www.destructoid.com/pioneers-of-olive-town-ps4-benefits-from-a-long-series-of-updates/).",
+       "Launched in July 2022 with all updates; the Expansion Pass is sold separately or in a bundle (https://store.playstation.com/en-us/concept/10003254/)."
+      ],
+      "cons": [],
+      "verdict": "The version to choose; it also plays on PS5 (https://store.playstation.com/en-us/concept/10003254/).",
+      "avoid": null
+     },
+     {
+      "name": "Story of Seasons: Pioneers of Olive Town (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Launched in September 2021 after the big patches, with the Expansion Pass sold separately or bundled (https://www.rpgsite.net/news/11672-story-of-seasons-pioneers-of-olive-town-launches-for-pc-on-september-15)."
+      ],
+      "cons": [
+       "No performance analysis was found."
+      ],
+      "verdict": "A good alternative on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Story of Seasons: Pioneers of Olive Town (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Fully patched today (https://www.destructoid.com/pioneers-of-olive-town-ps4-benefits-from-a-long-series-of-updates/)."
+      ],
+      "cons": [
+       "Unsteady frame rate on a busy farm (https://www.destructoid.com/pioneers-of-olive-town-ps4-benefits-from-a-long-series-of-updates/)."
+      ],
+      "verdict": "Fine if Switch is the only option.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Collect titles early and claim their rewards from the green box at Olive Hall (https://gameinformer.com/2021/03/23/story-of-seasons-pioneers-of-olive-towns-director-shares-5-quick-tips-for-farming).",
+     "Most shops close by 6 PM, so do farm work in the morning and visit people in the evening (https://gameinformer.com/2021/03/23/story-of-seasons-pioneers-of-olive-towns-director-shares-5-quick-tips-for-farming)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 120300,
+    "best": {
+     "name": "Story of Seasons: Friends of Mineral Town (Switch, PC, PS4, Xbox One)",
+     "platforms": [
+      "Switch",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "The 2019 remake of Friends of Mineral Town. It is the best version of that game, and covered in full in the Friends of Mineral Town entry: four protagonists, two new candidates, gender-free marriage in the West, save anywhere and difficulty modes (https://gamerant.com/story-seasons-friends-mineral-towns-biggest-differences-original/, https://gematsu.com/2020/05/story-of-seasons-friends-of-mineral-town-western-version-to-allow-same-sex-marriages).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Story of Seasons: Friends of Mineral Town (Switch, PC, PS4, Xbox One)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "All the additions listed above, on four platforms (https://en.wikipedia.org/wiki/Harvest_Moon:_Friends_of_Mineral_Town)."
+      ],
+      "cons": [
+       "A few original events removed (https://www.siliconera.com/story-of-seasons-friends-of-mineral-town-director-on-best-friends-new-looks-and-returning-bugs/)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Friends of Mineral Town (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original sprites and events."
+      ],
+      "cons": [
+       "Male protagonist only."
+      ],
+      "verdict": "For purists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 217553,
+    "best": {
+     "name": "Story of Seasons: A Wonderful Life (Switch, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2023 remake of A Wonderful Life, covered in that game's entry. It is the version to play: new visuals, faster farming, gender-free romance and a non-binary option, at the cost of some of the original's melancholy (https://nintendolife.com/reviews/nintendo-switch/story-of-seasons-a-wonderful-life, https://kotaku.com/story-of-seasons-a-wonderful-life-gay-marriage-stardew-1850547545).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Story of Seasons: A Wonderful Life (Switch, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Modern conveniences and new events (https://nintendolife.com/reviews/nintendo-switch/story-of-seasons-a-wonderful-life)."
+      ],
+      "cons": [
+       "Softer in tone than the original (https://nintendolife.com/reviews/nintendo-switch/story-of-seasons-a-wonderful-life)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: A Wonderful Life (GameCube, PS4 Special Edition)",
+      "platforms": [
+       "GameCube",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The original mood; the PS4 Special Edition is still sold (https://store.playstation.com/en-us/concept/202065)."
+      ],
+      "cons": [
+       "Older, slower design."
+      ],
+      "verdict": "For the original experience.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 337026,
+    "best": {
+     "name": "Story of Seasons: Grand Bazaar (Switch 2 Edition)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The 2025 remake of Grand Bazaar, covered in that game's entry. On Switch, Switch 2 and PC from August 2025 and on PS5 and Xbox Series from May 2026 (https://www.gematsu.com/2025/04/story-of-seasons-grand-bazaar-adds-switch-2-version, https://www.rpgsite.net/news/19754-story-seasons-grand-bazaar-set-to-launch-for-playstation-5-xbox-series-xs-on-may-2); the Switch 2 Edition is the best-reviewed version (https://www.nintendolife.com/reviews/nintendo-switch-2/story-of-seasons-grand-bazaar-nintendo-switch-2-edition).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Story of Seasons: Grand Bazaar (Switch 2 Edition)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Rock-solid frame rate and the sharpest visuals (https://www.nintendolife.com/reviews/nintendo-switch-2/story-of-seasons-grand-bazaar-nintendo-switch-2-edition)."
+      ],
+      "cons": [
+       "Costs more than the Switch version (https://www.gematsu.com/2025/04/story-of-seasons-grand-bazaar-adds-switch-2-version)."
+      ],
+      "verdict": "The version to get.",
+      "avoid": null
+     },
+     {
+      "name": "Story of Seasons: Grand Bazaar (Switch, PC, PS5, Xbox Series)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "The same game (https://www.gematsu.com/2025/04/story-of-seasons-grand-bazaar-adds-switch-2-version, https://www.rpgsite.net/news/19754-story-seasons-grand-bazaar-set-to-launch-for-playstation-5-xbox-series-xs-on-may-2)."
+      ],
+      "cons": [
+       "No performance review found for these versions."
+      ],
+      "verdict": "Pick by platform.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon DS: Grand Bazaar (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Fewer candidates and opposite-gender romance only (https://game8.co/games/Story-of-Seasons-Grand-Bazaar/archives/543374)."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "It is the first game in the series with voiced story events (https://www.animenewsnetwork.com/feature/2025-07-30/story-of-seasons-grand-bazaar-revitalizes-a-ds-classic/.227043)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 11005,
+    "best": {
+     "name": "Return to PopoloCrois: A Story of Seasons Fairytale (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A crossover with Yohsuke Tamori's PopoloCrois manga: a turn-based RPG with simplified farming, no stamina meter, no day and night and no seasons (3DS, 2015 in Japan, 2016 in the West) (https://www.nintendolife.com/reviews/3ds/return_to_popolocrois_a_story_of_seasons_fairytale). Nintendo Life gave it 9/10 (https://www.nintendolife.com/reviews/3ds/return_to_popolocrois_a_story_of_seasons_fairytale).",
+    "pros": [
+     "Adjustable difficulty and encounter rate, and a choice of three voice tracks (https://www.nintendolife.com/reviews/3ds/return_to_popolocrois_a_story_of_seasons_fairytale)."
+    ],
+    "cons": [
+     "Grid-based movement makes farming fiddly, and it is very easy even on the hardest setting (https://www.nintendolife.com/reviews/3ds/return_to_popolocrois_a_story_of_seasons_fairytale)."
+    ],
+    "versions": [
+     {
+      "name": "Return to PopoloCrois: A Story of Seasons Fairytale (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 115286,
+    "best": {
+     "name": "Doraemon Story of Seasons (Switch, PC, PS4)",
+     "platforms": [
+      "Switch",
+      "Steam",
+      "PS4"
+     ]
+    },
+    "why": "A Story of Seasons game starring Doraemon and his friends, with a watercolour look (Switch and PC in 2019, PS4 in September 2020) (https://en.bandainamcoent.eu/doraemon/news/doraemon-story-of-seasons-available-now-playstationr4). A free update with new furniture and gadgets arrived for all platforms when the PS4 version launched (https://en.bandainamcoent.eu/doraemon/news/doraemon-story-of-seasons-available-now-playstationr4).",
+    "pros": [
+     "A gentle, kid-friendly entry point."
+    ],
+    "cons": [
+     "No marriage, given the cast."
+    ],
+    "versions": [
+     {
+      "name": "Doraemon Story of Seasons (Switch, PC, PS4)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "The same game and the same free update on every platform (https://en.bandainamcoent.eu/doraemon/news/doraemon-story-of-seasons-available-now-playstationr4)."
+      ],
+      "cons": [],
+      "verdict": "Pick by platform; no version difference was found.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 206815,
+    "best": {
+     "name": "Doraemon Story of Seasons: Friends of the Great Kingdom (Switch, PS5, PC)",
+     "platforms": [
+      "Switch",
+      "PS5",
+      "Steam"
+     ]
+    },
+    "why": "The second Doraemon farming game (Switch, PS5 and PC, November 2022), with Special and Deluxe editions and a season pass whose first DLC launched on day one (https://en.bandainamcoent.eu/doraemon/news/doraemon-story-of-seasons-friends-of-the-great-kingdom-releases-today, https://gematsu.com/2022/06/doraemon-story-of-seasons-friends-of-the-great-kingdom-announced-for-ps5-switch-and-pc).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Doraemon Story of Seasons: Friends of the Great Kingdom (Switch, PS5, PC)",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Same content on each platform; the Deluxe edition bundles the season pass (https://en.bandainamcoent.eu/doraemon/news/doraemon-story-of-seasons-friends-of-the-great-kingdom-releases-today)."
+      ],
+      "cons": [],
+      "verdict": "Pick by platform; no performance comparison was found.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 7419,
+    "best": {
+     "name": "Harvest Moon: The Lost Valley (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Natsume's first game of its own under the Harvest Moon name after the 2014 split, released on 3DS against Marvelous's Story of Seasons; it scored 46 on Metacritic against 76 for Story of Seasons (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Harvest Moon: The Lost Valley (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Not part of the original series, and poorly reviewed (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer).",
+    "requires": null
+   },
+   {
+    "game_id": 28843,
+    "best": {
+     "name": "Harvest Moon: Light of Hope Special Edition (Switch, PS4)",
+     "platforms": [
+      "Switch",
+      "PS4"
+     ]
+    },
+    "why": "Natsume's most widely released Harvest Moon: rebuild a lighthouse town after a storm. It first came out on PC, then as a Special Edition on Switch and PS4 in 2018 with all four DLC packs included; those packs add new marriage candidates, side stories and the option to marry the Harvest Goddess (https://www.imore.com/harvest-moon-light-hope-special-edition-everything-you-need-know).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Harvest Moon: Light of Hope Special Edition (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "All four DLC packs included (https://www.imore.com/harvest-moon-light-hope-special-edition-everything-you-need-know)."
+      ],
+      "cons": [],
+      "verdict": "The version to get.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Light of Hope Special Edition Complete (Xbox One, Windows 10)",
+      "platforms": [
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Base game and all DLC, released in 2020 (https://gematsu.com/2020/09/harvest-moon-light-of-hope-special-edition-complete-now-available-for-xbox-one-windows-10)."
+      ],
+      "cons": [],
+      "verdict": "The equivalent on Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Light of Hope (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "DLC sold separately (https://www.imore.com/harvest-moon-light-hope-special-edition-everything-you-need-know)."
+      ],
+      "verdict": "Only with the DLC bought.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Light of Hope (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Released on iOS in 2018 for $14.99 (https://gematsu.com/2018/09/harvest-moon-light-of-hope-now-available-for-ios)."
+      ],
+      "cons": [
+       "Touch controls."
+      ],
+      "verdict": "For phone play.",
+      "avoid": null
+     }
+    ],
+    "skip": "A modest Natsume game; the Story of Seasons remakes are better uses of time.",
+    "requires": null
+   },
+   {
+    "game_id": 135333,
+    "best": {
+     "name": "Harvest Moon: One World (Switch, PS4, Xbox)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "Natsume's 2021 open-world Harvest Moon (Switch and PS4, then Xbox) (https://www.gematsu.com/2021/01/harvest-moon-one-world-adds-xbox-one-version). Nintendo Life gave it 3/10: seeds come only from daily-respawning wisps, items are very expensive, glitches are common, and same-sex marriage, festivals and animal selling are missing (https://www.nintendolife.com/reviews/nintendo-switch/harvest_moon_one_world).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Harvest Moon: One World (Switch, PS4, Xbox)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "The Xbox store sells a bundle with the season pass and all packs (https://www.xbox.com/games/store/a/9NZMVQ772FX4)."
+      ],
+      "cons": [
+       "Glitches are worse in docked mode on Switch (https://www.nintendolife.com/reviews/nintendo-switch/harvest_moon_one_world)."
+      ],
+      "verdict": "Only for completists.",
+      "avoid": null
+     }
+    ],
+    "skip": "One of the weakest games under the name (https://www.nintendolife.com/reviews/nintendo-switch/harvest_moon_one_world).",
+    "requires": null
+   },
+   {
+    "game_id": 228855,
+    "best": {
+     "name": "Harvest Moon: The Winds of Anthos (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Natsume's 2023 open-world game, on Switch, PC, PS4, PS5 and Xbox Series, with Xbox One following (https://www.giantbomb.com/harvest-moon-the-winds-of-anthos/3030-88113/releases/). Nintendo Life called it Natsume's best Harvest Moon and gave it 7/10, while noting that farming takes a back seat and the Switch version's frame rate drops badly late in the game and on horseback (https://www.nintendolife.com/reviews/nintendo-switch/harvest-moon-the-winds-of-anthos).",
+    "pros": [
+     "A huge, varied map and helpful map markers for seed hunting (https://www.nintendolife.com/reviews/nintendo-switch/harvest-moon-the-winds-of-anthos)."
+    ],
+    "cons": [
+     "Crops sell poorly and the mines are dull (https://www.nintendolife.com/reviews/nintendo-switch/harvest-moon-the-winds-of-anthos)."
+    ],
+    "versions": [
+     {
+      "name": "Harvest Moon: The Winds of Anthos (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Avoids the Switch version's documented frame drops (https://www.nintendolife.com/reviews/nintendo-switch/harvest-moon-the-winds-of-anthos)."
+      ],
+      "cons": [
+       "No performance review of these versions was found."
+      ],
+      "verdict": "The safer choice.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: The Winds of Anthos (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Frame drops in the late game and on horseback (https://www.nintendolife.com/reviews/nintendo-switch/harvest-moon-the-winds-of-anthos)."
+      ],
+      "verdict": "Fine if Switch is the only option.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: The Winds of Anthos (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Available on older consoles (https://www.giantbomb.com/harvest-moon-the-winds-of-anthos/3030-88113/releases/)."
+      ],
+      "cons": [
+       "No performance review found."
+      ],
+      "verdict": "For last-generation consoles.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 400976,
+    "best": {
+     "name": "Harvest Moon: Echoes of Teradea (PC, PS5, Xbox Series)",
+     "platforms": [
+      "Steam",
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "Natsume's newest Harvest Moon (October 2026, after a delay from September) on PS5, Xbox Series, Switch 2, Switch and PC (https://www.gematsu.com/2026/03/harvest-moon-echoes-of-teradea-announced-for-ps5-xbox-series-switch-2-switch-and-pc, https://www.gematsu.com/2026/08/harvest-moon-echoes-of-teradea-delayed-to-october-15). Early reviews range from 52 to 85 out of 100 (https://opencritic.com/game/21433/harvest-moon-echoes-of-teradea), and The Outerhaven reported frame drops, stutter and shadow glitches on Switch 2, recommending PC or a stronger console until patches arrive (https://www.theouterhaven.net/harvest-moon-echoes-of-teradea-review-farming-in-disaster-zones/). Natsume plans nine DLC packs through 2027 (https://www.nintendolife.com/games/nintendo-switch-2/harvest-moon-echoes-of-teradea-nintendo-switch-2-edition).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Harvest Moon: Echoes of Teradea (PC, PS5, Xbox Series)",
+      "platforms": [
+       "Steam",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Recommended over Switch 2 by The Outerhaven while performance patches are pending (https://www.theouterhaven.net/harvest-moon-echoes-of-teradea-review-farming-in-disaster-zones/)."
+      ],
+      "cons": [
+       "No dedicated performance review of these versions was found."
+      ],
+      "verdict": "The safer choice for now.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Echoes of Teradea (Switch 2 Edition)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Switch owners can upgrade for $10 in the US (https://www.nintendolife.com/games/nintendo-switch-2/harvest-moon-echoes-of-teradea-nintendo-switch-2-edition)."
+      ],
+      "cons": [
+       "Frame drops and stutter, and storms slow the game (https://www.theouterhaven.net/harvest-moon-echoes-of-teradea-review-farming-in-disaster-zones/)."
+      ],
+      "verdict": "Wait for patches.",
+      "avoid": null
+     },
+     {
+      "name": "Harvest Moon: Echoes of Teradea (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Cheapest console version (https://www.gematsu.com/2026/03/harvest-moon-echoes-of-teradea-announced-for-ps5-xbox-series-switch-2-switch-and-pc)."
+      ],
+      "cons": [
+       "No review of this version was found."
+      ],
+      "verdict": "Unknown performance; check reviews first.",
+      "avoid": null
+     }
+    ],
+    "skip": "Too new and too mixed to recommend over the Story of Seasons games; wait for patches and the DLC to settle.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "preferred": true,
+    "why": "The strongest games, in their best versions, first; older and weaker games later.",
+    "preferred_why": "There is no story connecting the games, and the early ones are thin next to the remakes, so release order would start with the weakest experiences. This order puts the polished modern remakes first, then the classics that hold up, then the experiments.",
+    "games": [
+     {
+      "game_id": 337026,
+      "note": "The best modern entry; Switch 2 Edition if possible."
+     },
+     {
+      "game_id": 120300,
+      "note": "The classic village, remade."
+     },
+     {
+      "game_id": 217553,
+      "note": "A slower life story; play it when you want something calmer."
+     },
+     {
+      "game_id": 3378,
+      "note": "The N64 classic, on Switch Online's Expansion Pack."
+     },
+     {
+      "game_id": 9640,
+      "note": "If you want combat with your farming: Rune Factory 3 Special."
+     },
+     {
+      "game_id": 3390,
+      "note": null
+     },
+     {
+      "game_id": 8608,
+      "note": null
+     },
+     {
+      "game_id": 140500,
+      "note": "Play the patched PS4 or PC version."
+     },
+     {
+      "game_id": 15910,
+      "note": null
+     },
+     {
+      "game_id": 3380,
+      "note": "The PS1 original of Mineral Town, if the remake left you wanting more."
+     },
+     {
+      "game_id": 11005,
+      "note": "An RPG with light farming."
+     },
+     {
+      "game_id": 3376,
+      "note": "Where it began."
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games and notable spin-offs in release order, remakes in their own year.",
+    "games": [
+     {
+      "game_id": 3376,
+      "note": null
+     },
+     {
+      "game_id": 3377,
+      "note": null
+     },
+     {
+      "game_id": 3378,
+      "note": null
+     },
+     {
+      "game_id": 3379,
+      "note": null
+     },
+     {
+      "game_id": 3380,
+      "note": null
+     },
+     {
+      "game_id": 3381,
+      "note": null
+     },
+     {
+      "game_id": 73430,
+      "note": null
+     },
+     {
+      "game_id": 3382,
+      "note": null
+     },
+     {
+      "game_id": 3383,
+      "note": null
+     },
+     {
+      "game_id": 3384,
+      "note": null
+     },
+     {
+      "game_id": 49188,
+      "note": null
+     },
+     {
+      "game_id": 78872,
+      "note": null
+     },
+     {
+      "game_id": 206848,
+      "note": null
+     },
+     {
+      "game_id": 3385,
+      "note": null
+     },
+     {
+      "game_id": 47699,
+      "note": null
+     },
+     {
+      "game_id": 42852,
+      "note": null
+     },
+     {
+      "game_id": 20767,
+      "note": null
+     },
+     {
+      "game_id": 3387,
+      "note": null
+     },
+     {
+      "game_id": 3388,
+      "note": null
+     },
+     {
+      "game_id": 20768,
+      "note": null
+     },
+     {
+      "game_id": 3389,
+      "note": null
+     },
+     {
+      "game_id": 3390,
+      "note": null
+     },
+     {
+      "game_id": 3391,
+      "note": null
+     },
+     {
+      "game_id": 42887,
+      "note": null
+     },
+     {
+      "game_id": 9640,
+      "note": null
+     },
+     {
+      "game_id": 3392,
+      "note": null
+     },
+     {
+      "game_id": 3393,
+      "note": null
+     },
+     {
+      "game_id": 7419,
+      "note": null
+     },
+     {
+      "game_id": 8608,
+      "note": null
+     },
+     {
+      "game_id": 11005,
+      "note": null
+     },
+     {
+      "game_id": 15910,
+      "note": null
+     },
+     {
+      "game_id": 72811,
+      "note": null
+     },
+     {
+      "game_id": 28843,
+      "note": null
+     },
+     {
+      "game_id": 120300,
+      "note": null
+     },
+     {
+      "game_id": 115286,
+      "note": null
+     },
+     {
+      "game_id": 140500,
+      "note": null
+     },
+     {
+      "game_id": 135333,
+      "note": null
+     },
+     {
+      "game_id": 206815,
+      "note": null
+     },
+     {
+      "game_id": 217553,
+      "note": null
+     },
+     {
+      "game_id": 228855,
+      "note": null
+     },
+     {
+      "game_id": 337026,
+      "note": null
+     },
+     {
+      "game_id": 400976,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "natsume",
+    "label": "Natsume's Harvest Moon line",
+    "why": "The games Natsume made itself after 2014, unrelated to Story of Seasons except in genre.",
+    "games": [
+     {
+      "game_id": 7419,
+      "note": null
+     },
+     {
+      "game_id": 28843,
+      "note": null
+     },
+     {
+      "game_id": 135333,
+      "note": null
+     },
+     {
+      "game_id": 228855,
+      "note": null
+     },
+     {
+      "game_id": 400976,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Since March 2023 the 3DS and Wii U eShops no longer sell games; downloads can still be redownloaded, but every 3DS-era game in this guide is now a cartridge-only purchase (https://nintendolife.com/news/2022/02/psa-get-all-the-harvest-moon-games-before-the-3ds-and-wii-u-eshops-close).",
+   "Games released in the West as Harvest Moon from 2014 on are Natsume's own and not part of the Bokujo Monogatari series; look for the Story of Seasons name instead (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer)."
+  ],
+  "fun_facts": [
+   "The Japanese name, Bokujo Monogatari, never changed; only the English title did, because Natsume chose and owns Harvest Moon (https://www.nintendolife.com/features/what-is-the-difference-between-story-of-seasons-and-harvest-moon-a-handy-explainer).",
+   "In 2023 Marvelous announced two new Story of Seasons games, one traditional and one multiplayer (https://www.gematsu.com/games/story-of-seasons-multiplayer)."
+  ],
+  "uncertain": [
+   "Whether Harvest Moon GBC or any of the Game Boy Color games are in Switch Online's Game Boy library; none was found.",
+   "The differences between the 1997 monochrome Harvest Moon GB and the 1999 Color re-release beyond colour were not checked.",
+   "Wikipedia says the Wii port of Magical Melody removes the female protagonist; this was not cross-checked.",
+   "Which retail revisions of Harvest Moon DS fix which bugs, and whether DS Cute is less buggy, were not confirmed.",
+   "Whether the PSN versions of Back to Nature (PS3, PSP), Hero of Leaf Valley and the European Farming Classic Collection can still be bought in December 2026.",
+   "The PlayStation Store lists release dates for Back to Nature and Save the Homeland that conflict with the news coverage; the guide uses the news dates.",
+   "What, if anything, the 2023 A Wonderful Life remake drops from the PS2 Special Edition (Lumina, a daughter); no source named cut content.",
+   "Release dates and reception of A New Beginning, Hometown Story, Skytree Village and Mad Dash were not researched; the last three have no entries.",
+   "Animal Parade's and Tree of Tranquility's release dates and Animal Parade's reviews were not confirmed from a source read.",
+   "Performance of Grand Bazaar on Switch 1, PS5, Xbox Series and PC; of The Winds of Anthos and Echoes of Teradea outside Switch; and of the two Doraemon games on any platform: no comparison was found.",
+   "Whether Rune Factory 3 Special reached PlayStation or Xbox was not checked; only Switch and PC are listed.",
+   "Light of Hope's original PC release date and whether its mobile version includes the DLC were not confirmed.",
+   "Tips come from fan wikis, GameSkinny, PC Gamer, Game Informer and Siliconera; IGN guide pages were not checked for these games."
+  ]
+ }
+]
