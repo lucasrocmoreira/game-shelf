@@ -882,12 +882,12 @@
     },
     "why": "Black 2 and White 2 (2012) are the only direct sequels in the main series, set in Unova two years after Black and White, with a new protagonist, a reshaped region and a mix of old and new Pokémon throughout. They are the most content-heavy DS games: the Pokémon World Tournament brings back gym leaders and champions from every region, the Join Avenue is a shopping street to manage, and the Unova Link's Key System unlocks harder or easier difficulty and extra areas (https://www.serebii.net/black2white2/unovalink.shtml).\n\nThere is only one version to choose, the DS cartridges. Play Black or White first: the story leans on them, and the Memory Link can import a finished Black or White save for extra scenes (https://www.serebii.net/black2white2/unovalink.shtml).",
     "pros": [
-     "Challenge Mode raises opponents' levels and AI, and Easy Mode lowers them, both unlocked through the Key System (https://www.serebii.net/black2white2/unovalink.shtml).",
+     "Challenge Mode raises opponents' levels and AI and Easy Mode lowers them; beating the Champion unlocks Challenge Mode in Black 2 and Easy Mode in White 2 (https://serebii.net/black2white2/easychallengemode.shtml).",
      "The Memory Link changes dialogue and scenes based on a Black or White save (https://www.serebii.net/black2white2/unovalink.shtml).",
      "The Pokémon World Tournament pits the player against gym leaders and champions from all earlier regions."
     ],
     "cons": [
-     "Challenge Mode only unlocks after beating the Champion, so a first run cannot use it unless a key is received from another cartridge (https://www.serebii.net/black2white2/unovalink.shtml).",
+     "Neither mode is available from the start: each unlocks only after the Champion, so a first run cannot use Challenge Mode unless the key is sent from another Black 2 cartridge (https://serebii.net/black2white2/easychallengemode.shtml).",
      "The story assumes knowledge of Black and White and has less impact on its own."
     ],
     "versions": [
@@ -899,7 +899,7 @@
       "best": true,
       "pros": [],
       "cons": [],
-      "verdict": "The only release; the cartridges also play on a 3DS.",
+      "verdict": "The only release; the cartridges also play on a 3DS. Pick Black 2 for the post-game Challenge Mode, White 2 for Easy Mode (https://serebii.net/black2white2/easychallengemode.shtml).",
       "avoid": null
      }
     ],
@@ -1220,7 +1220,7 @@
      "Max Raid Battles reward items even on a failed catch, and raid Pokémon come with some perfect stats, which makes competitive training quicker (https://gamespot.com/reviews/pokemon-sword-and-shield-review-curry-favor/1900-6417363/)."
     ],
     "cons": [
-     "Routes outside the Wild Area are short and linear corridors between towns.",
+     "Outside the Wild Area the routes are the same rigid paths and grass patches as older games, and Nintendo Life called them restrictive and boring next to the Wild Area (https://www.nintendolife.com/reviews/nintendo-switch/pokemon_sword_and_shield).",
      "The starters' final forms were seen as among the weakest new designs (https://gamespot.com/reviews/pokemon-sword-and-shield-review-curry-favor/1900-6417363/)."
     ],
     "versions": [
@@ -1452,7 +1452,7 @@
     "skip": null,
     "tips": [
      "On Switch 2 more wild Pokémon spawn at once (over 30 in places), which Serebii notes can make shiny hunting in outbreaks harder (https://serebii.net/scarletviolet/preview/nintendoswitch2/).",
-     "The gyms have fixed levels even though the order is free: Cortondo, Artazon and Levincia are the lowest, so start in the south-west and work clockwise.",
+     "Gym levels are fixed whatever the order: Katy in Cortondo (level 14 to 15), Brassius in Artazon (16 to 17) and Iono in Levincia (23 to 24) are the lowest, then Kofu, Larry, Ryme, Tulip and Grusha (https://www.videogamer.com/guides/pokemon-scarlet-and-violet-gym-leaders).",
      "Mochi Mayhem is an epilogue to the DLC that brings back characters from both The Teal Mask and The Indigo Disk, so play it after both parts (https://kotaku.com/pokemon-scarlet-violet-epilogue-mochi-mayhem-area-zero-1851162559)."
     ],
     "requires": null
@@ -1471,7 +1471,7 @@
      "Night-time Battle Zones and the ranked tournament give the game a steady structure."
     ],
     "cons": [
-     "One city only: rooftops and plain building fronts get repetitive.",
+     "One city only: districts look alike and the buildings blur together, so the setting gets repetitive (https://www.gamepressure.com/editorials/reviews/pokemon-legends-z-a-review-evolution-without-exploration/zd7a5).",
      "Even with Mega Dimension, Lumiose lacks environmental variety (https://www.nintendoworldreport.com/review/73609/pokemon-legends-z-a-mega-dimension-switch-2-review)."
     ],
     "versions": [
@@ -2830,14 +2830,12 @@
   "uncertain": [
    "Whether Pokémon Colosseum has reached the Switch 2 GameCube library after October 2026; the latest source found still had it undated.",
    "Whether the Switch Online Pokémon Trading Card Game keeps the original's Card Pop! feature.",
-   "Which version of Black 2 / White 2 unlocks Challenge Mode and which Easy Mode at the start; the entry does not say.",
    "Whether the Wii U Virtual Console releases of the DS Mystery Dungeon games and Pokémon Ranger keep any local wireless features.",
    "Whether Pokémon Conquest ever had a re-release; it is treated as DS only.",
    "Whether Gold, Silver, Crystal or the Hoenn games will follow FireRed and LeafGreen to Switch; Nintendo said in February 2026 it had no current plans.",
    "Whether Poké Transporter can still be newly downloaded on a 3DS that never had it; Pokémon Bank itself is free and running.",
    "Sword / Shield, Let's Go and Brilliant Diamond / Shining Pearl have no Switch 2 update or Edition announced; how they run on Switch 2 through backward compatibility was not confirmed.",
    "Whether Pokémon Champions shares progress or plays across Switch and mobile, and whether it has a native Switch 2 version.",
-   "Some judgements carried over from the earlier draft are uncited: Sword / Shield's short, linear routes Legends: Z-A's repetitive rooftop sections, and the Scarlet / Violet gym order tip.",
    "Pokémon Champions changes with live updates, so its value may differ from what is described."
   ]
  }
