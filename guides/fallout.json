@@ -1,0 +1,868 @@
+[
+ {
+  "id": 1034,
+  "franchise": "Fallout",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Role-playing games set in a retro-futurist America after a nuclear war in 2077, where survivors from underground Vaults, raiders, mutants and the techno-religious Brotherhood of Steel fight over what is left. Interplay's isometric, turn-based Fallout (1997) and Fallout 2 (1998) defined the setting; Fallout Tactics and the console action game Brotherhood of Steel were side projects before Interplay lost the series. Bethesda relaunched it as first-person open-world games with Fallout 3 (2008), Obsidian's Fallout: New Vegas (2010) and Fallout 4 (2015), then added the mobile vault manager Fallout Shelter and the online Fallout 76. Each game tells its own story in a different region and century, with recurring factions and occasional returning characters, so any of the main games can be played first. As of December 2026, Fallout 3 and New Vegas remasters are confirmed without dates, Fallout 5 is in preproduction (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/), and Fallout 4 is the only one of the 3D single-player games sold natively on current PlayStation and Nintendo hardware (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now).",
+  "evolution": [
+   {
+    "period": "1997-1998",
+    "title": "Interplay and Black Isle",
+    "text": "Fallout and Fallout 2 are isometric, turn-based RPGs for PC built on the SPECIAL stat system, with dialogue and skill checks that let many quests be solved without fighting. The store versions on Steam and GOG include the official patches, while fan projects (Fallout Fixt for the first game, the Restoration Project for the second) add high-resolution support and fixes (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+   },
+   {
+    "period": "2001-2004",
+    "title": "Spin-offs at the end of Interplay",
+    "text": "Fallout Tactics (2001) turned the setting into a squad tactics game about a Brotherhood of Steel chapter. Fallout: Brotherhood of Steel (2004) brought the name to PS2 and Xbox as a linear action RPG with co-op; it was poorly received and its planned sequel was halted (https://www.gamepressure.com/newsroom/this-game-left-nearly-everything-whats-fallout-behind-meet-the-fo/z182e2)."
+   },
+   {
+    "period": "2008-2010",
+    "title": "Bethesda's first-person relaunch",
+    "text": "Fallout 3 moved the series to a first-person open world in the ruins of Washington, D.C., with the VATS targeting system as a nod to the old turn-based combat. Its PS3 DLC arrived late after a timed exclusivity deal and in a buggy state (https://www.cgmagonline.com/articles/features/no-dlc-is-better-than-broken-dlc/). Obsidian, with many former Black Isle staff, used the same engine for New Vegas, set in the Mojave and closer in tone to Fallout 2."
+   },
+   {
+    "period": "2015-2018",
+    "title": "Fallout 4, Shelter and 76",
+    "text": "Fallout 4 added settlement building and a voiced protagonist. Fallout Shelter, a free-to-play vault manager for phones, later reached PC, PS4 and Switch (https://pcgamer.com/fallout-shelter-pc-impressions; https://www.gamesradar.com/au/fallout-shelter-builds-new-vaults-on-ps4-and-nintendo-switch-available-now). Fallout 76 is an online prequel set in West Virginia, rough at launch and rebuilt over years of free updates, starting with the human NPCs of Wastelanders (https://mein-mmo.de/en/nearly-8-years-after-release-fallout-76-is-a-much-better-game-the-boss-talks-to-us-about-the-biggest-changes,1575739/)."
+   },
+   {
+    "period": "2024-2027",
+    "title": "Next-gen updates, remasters and the 30th anniversary",
+    "text": "Fallout 4 got a free PS5 and Xbox Series update in April 2024 that also broke mods on PC (https://kotaku.com/fallout-4-ps5-ps-plus-steam-mods-game-pass-bugs-1851438302), then an Anniversary Edition on 10 November 2025 (https://gameinformer.com/2025/10/23/fallout-4-anniversary-edition-announced-launches-next-month) and a Switch 2 version on 24 February 2026 (https://nintendolife.com/reviews/nintendo-switch-2/fallout-4-anniversary-edition). In July 2026 Bethesda confirmed Fallout 3 and New Vegas remasters, a new project with Obsidian, a Raven Rock expansion for Fallout 76 and a Fallout Day event for the series' 30th anniversary in 2027 (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 9630,
+   "why": "Fallout 4 has the most modern controls and shooting, is sold natively on every current platform, and its Anniversary Edition bundles all the DLC. It explains the setting from scratch, starting on the day the bombs fall. Players who care more about writing and choice than combat can start with New Vegas instead; nothing in either game requires the others."
+  },
+  "games": [
+   {
+    "game_id": 13,
+    "best": {
+     "name": "Fallout (PC, Steam or GOG, with Fallout Fixt)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The original: a Vault Dweller leaves Vault 13 to find a replacement water chip and uncovers a mutant army in southern California. It is an isometric, turn-based RPG where speech, sneaking and science can settle much of what combat would, and where the world reacts to choices in the ending slides. A main story of about 16 hours, with a timer on the water chip that adds pressure. The game is sold on Steam and GOG with the official patches applied; the fan compilation Fallout Fixt adds a high-resolution patch, bug fixes and optional restored content on top of either (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+    "pros": [
+     "Short and focused, with a clear goal and a deadline that keeps the story moving.",
+     "Many quests can be solved by talking, sneaking or using skills, and the ending reflects the choices made in each town."
+    ],
+    "cons": [
+     "No autosave, and party members with burst-fire weapons hit the player in combat (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+     "Inventory management and companion control are clumsy next to Fallout 2."
+    ],
+    "versions": [
+     {
+      "name": "Fallout (PC, Steam or GOG, with Fallout Fixt)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The digital releases include the official patches and small changes for modern PCs, and Fallout Fixt's Fixes Only or Full Custom install adds a high-resolution patch and bug fixes (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+       "Steam and GOG copies play the same game; the Steam Fallout Classic Collection bundles it with Fallout 2 and Tactics (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "cons": [
+       "Fallout Fixt has to be launched from its own shortcut, not from Steam or GOG Galaxy (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "verdict": "The pick: cheap, patched, and easy to improve with one fan installer.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout et tu (Fallout 1 in the Fallout 2 engine, PC mod)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Runs the first game on Fallout 2's engine, gaining conveniences such as pushing companions out of doorways; PC Gamer's top recommendation for veterans (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "cons": [
+       "Needs copies of both games and a config file edit (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "verdict": "For players who already have Fallout 2 and want the first game with its better interface.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout (original 1997 CD release)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "The game as shipped, for collectors."
+      ],
+      "cons": [
+       "Retail discs are unpatched (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "verdict": "Only for collectors; the digital versions are cheaper and patched.",
+      "avoid": "Unpatched retail copies keep bugs the store versions fix."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Save manually and often in several slots: there are no autosaves (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+     "Do not hand burst-fire weapons to companions, since friendly fire is on; and First Aid will not mend crippled limbs, Doctor does (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+     "Turn off 'Running Always' in the options to sneak properly (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+    ],
+    "fun_facts": [],
+    "requires": "Mouse and keyboard; the interface was not designed for a controller."
+   },
+   {
+    "game_id": 14,
+    "best": {
+     "name": "Fallout 2 (PC, Steam or GOG, with the Restoration Project)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Eighty years after the first game, a descendant of the Vault Dweller leaves the tribal village of Arroyo to find a Garden of Eden Creation Kit. Fallout 2 is bigger, funnier and more reactive than the original, with towns like New Reno and Vault City, many companions, and no main-quest deadline (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today). It is often ranked as the high point of the isometric games. As with Fallout 1, the digital releases on Steam and GOG include the official patches, and the Fallout 2 Restoration Project is the one modpack PC Gamer recommends: it adds a high-resolution patch, party hotkeys, better-quality music, an unofficial patch and restored cut content (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+    "pros": [
+     "A much larger map than Fallout 1, with towns that change depending on which factions are helped.",
+     "No time limit on the main quest, so side content can be explored freely."
+    ],
+    "cons": [
+     "The tribal start in Arroyo and its Temple of Trials are a slow, combat-heavy opening.",
+     "More pop-culture jokes and silliness than the first game, which not every player likes."
+    ],
+    "versions": [
+     {
+      "name": "Fallout 2 (PC, Steam or GOG, with the Restoration Project)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Restoration Project bundles a high-resolution patch, party hotkeys, higher-quality music, extra player models and an unofficial patch (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+       "Its Missing Children option restores the child NPCs removed from European releases (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "cons": [
+       "Restored content changes the game slightly from the 1998 release, which purists may not want."
+      ],
+      "verdict": "The pick: the most complete and stable way to play.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 2 (PC, Steam or GOG, unmodded)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the official patches and tweaks for modern Windows (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+       "The game exactly as designed, with no restored content."
+      ],
+      "cons": [
+       "Runs at the original low resolution and keeps bugs the Restoration Project's unofficial patch fixes (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "verdict": "For purists who want the original release, ideally with only a high-resolution patch added.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 2 (original European CD release)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "Collectible boxed copy."
+      ],
+      "cons": [
+       "Unpatched, and European copies have no child NPCs in towns (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "verdict": "Not worth using to play; the digital release costs less and is patched.",
+      "avoid": "Censored (no children) and unpatched."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Charisma caps how many companions can follow at once, so do not dump it if a full party matters (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today).",
+     "Melee Weapons is a sound tag skill for the Arroyo start, where guns are scarce (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+    ],
+    "fun_facts": [],
+    "requires": "Mouse and keyboard."
+   },
+   {
+    "game_id": 17,
+    "best": {
+     "name": "Fallout Tactics: Brotherhood of Steel (PC, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A squad tactics spin-off from Micro Forte: a recruit in a breakaway Brotherhood of Steel chapter leads a team through mission-based battles across the Midwest, with a choice of turn-based or real-time combat. It keeps the SPECIAL system and the setting's look but drops towns and dialogue-driven quests for missions. PC Gamer calls it the one classic not really worth bothering with today, but lists fixes for those who want it: Fallout Tactics Redux restores content and rebalances, and the store versions already include a high-resolution executable (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today). It is PC only, and the one Fallout game not on PC Game Pass (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now).",
+    "pros": [
+     "Detailed squad combat with stances, vehicles and a large weapon list built on Fallout's rules.",
+     "A recruitable squad including non-human members as the campaign goes on."
+    ],
+    "cons": [
+     "Real-time mode breaks the balance, and turn-based mode is slow on large maps.",
+     "Little of the dialogue and choice that defines the main games."
+    ],
+    "versions": [
+     {
+      "name": "Fallout Tactics: Brotherhood of Steel (PC, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "GOG Galaxy launches the high-resolution executable automatically; only a -g launch flag and an options reset are needed (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "cons": [
+       "Not part of PC Game Pass (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now)."
+      ],
+      "verdict": "The pick: the least setup to get the high-resolution version running.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout Tactics: Brotherhood of Steel (PC, Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Same game and the same bundled high-resolution executable; part of the Fallout Classic Collection bundle (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "cons": [
+       "Steam will not start the high-resolution BOS_HR.exe, so a manual shortcut is needed after running once in windowed mode (https://www.pcgamer.com/how-to-get-the-most-out-of-the-classic-fallout-games-today)."
+      ],
+      "verdict": "Fine if it is cheaper or already bundled; expect a few minutes of setup.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a tactics spin-off whose story is not needed for any other game, and the weakest of the classic PC games.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 7412,
+    "best": {
+     "name": "Fallout: Brotherhood of Steel (Xbox)",
+     "platforms": [
+      "Xbox"
+     ]
+    },
+    "why": "The first Fallout on consoles, released in January 2004 for PS2 and Xbox: a linear top-down action RPG with three starting characters, three unlockables and same-screen co-op. It dropped most of what made Fallout itself, with a soundtrack and tone far from the PC games; reception was mostly poor, with complaints about repetitive combat and the camera, and a planned sequel was halted well into development (https://www.gamepressure.com/newsroom/this-game-left-nearly-everything-whats-fallout-behind-meet-the-fo/z182e2). It has never been re-released, so used discs are the only way to play (https://www.gamepressure.com/newsroom/this-game-left-nearly-everything-whats-fallout-behind-meet-the-fo/z182e2).",
+    "pros": [
+     "Local co-op, which no other single-player Fallout has.",
+     "A curiosity for fans of the Interplay era."
+    ],
+    "cons": [
+     "Repetitive dungeon-crawling combat and an awkward camera (https://www.gamepressure.com/newsroom/this-game-left-nearly-everything-whats-fallout-behind-meet-the-fo/z182e2).",
+     "Very little of Fallout's role-playing, dialogue or choice."
+    ],
+    "versions": [
+     {
+      "name": "Fallout: Brotherhood of Steel (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": true,
+      "pros": [
+       "The same co-op action game as on PS2, with no later re-release on any Xbox store (https://www.gamepressure.com/newsroom/this-game-left-nearly-everything-whats-fallout-behind-meet-the-fo/z182e2)."
+      ],
+      "cons": [
+       "Only original discs exist, so it needs an original Xbox or compatible hardware."
+      ],
+      "verdict": "Either console version will do; pick whichever disc is cheaper, mainly as a collectible.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout: Brotherhood of Steel (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Same content and co-op mode; PS2 copies are common second hand."
+      ],
+      "cons": [
+       "No re-release on any later PlayStation."
+      ],
+      "verdict": "Equal choice for anyone with a PS2.",
+      "avoid": null
+     }
+    ],
+    "skip": "Safe to skip: a poorly received action game that shares little with the rest of the series, and none of its story is referenced elsewhere in a way that matters.",
+    "tips": [],
+    "fun_facts": [
+     "Players nicknamed it 'Fallout: PoS' (https://www.gamepressure.com/newsroom/this-game-left-nearly-everything-whats-fallout-behind-meet-the-fo/z182e2)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 15,
+    "best": {
+     "name": "Fallout 3: Game of the Year Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Bethesda's relaunch: in 2277 a Vault 101 resident leaves to find a missing father in the Capital Wasteland around Washington, D.C. It is a first-person open-world RPG where the VATS system pauses combat to target body parts, and its exploration of ruined landmarks and the metro tunnels is still its strongest feature. The Game of the Year Edition adds its five DLC packs, including Broken Steel, which continues the game past the ending. On PC the Steam version dropped its Games for Windows Live dependency in 2021, removing the main old installation hurdle (https://gamespot.com/articles/fallout-3-on-steam-ditches-games-for-windows-live-over-10-years-after-launch/1100-6497033/). On consoles, Fallout 3 is not on PS4 or PS5 and has left the PS Plus streaming catalogue, while the Xbox 360 version plays on Xbox One and Series with a frame rate boost (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now). A remaster was confirmed in July 2026 with no date or platforms (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/).",
+    "pros": [
+     "The Capital Wasteland rewards wandering off the main path, with many hand-built ruins and side stories.",
+     "VATS makes the shooting playable for RPG players and is a direct link to the old turn-based games."
+    ],
+    "cons": [
+     "Gunplay and animation feel stiff next to Fallout 4.",
+     "The main story and its karma system are blunter than New Vegas's factions."
+    ],
+    "versions": [
+     {
+      "name": "Fallout 3: Game of the Year Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Since the 2021 patch it no longer installs Games for Windows Live; previous installs should be removed and reinstalled (https://gamespot.com/articles/fallout-3-on-steam-ditches-games-for-windows-live-over-10-years-after-launch/1100-6497033/).",
+       "Full mod support and higher frame rates and resolutions than any console version.",
+       "Includes all DLC."
+      ],
+      "cons": [
+       "The GFWL removal update broke some older mods at first (https://www.destructoid.com/fallout-3-games-for-windows-live-removed-steam-update-sale/).",
+       "The 2008 PC port is known for crashes on modern Windows without community fixes."
+      ],
+      "verdict": "The pick: complete, moddable, and no longer tied to Games for Windows Live.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 3 (Xbox 360, on Xbox One and Xbox Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Backward compatible with a frame rate boost on current Xbox consoles, and included in Game Pass (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now).",
+       "The DLC launched on Xbox 360 first, so this version had the fewest DLC problems at the time (https://www.cgmagonline.com/articles/features/no-dlc-is-better-than-broken-dlc/)."
+      ],
+      "cons": [
+       "No mods, and Xbox 360-era resolution."
+      ],
+      "verdict": "The best console way to play, and the easiest one with a controller.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 3 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Game of the Year Edition discs include the DLC."
+      ],
+      "cons": [
+       "The DLC came late because of a timed exclusivity deal and was badly bugged at release, with Broken Steel freezing the console after minutes of play (https://www.cgmagonline.com/articles/features/no-dlc-is-better-than-broken-dlc/).",
+       "Not playable on PS4 or PS5 and no longer streamable through PS Plus (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now)."
+      ],
+      "verdict": "Only for those with nothing but a PS3.",
+      "avoid": "The weakest version, with a history of DLC crashes and no path to newer PlayStations."
+     },
+     {
+      "name": "Fallout 3 remaster (announced 2026)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Officially confirmed by Bethesda in July 2026 (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/)."
+      ],
+      "cons": [
+       "No release date, platforms or feature details announced (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/)."
+      ],
+      "verdict": "Not a reason to wait: no date has been given.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 16,
+    "best": {
+     "name": "Fallout: New Vegas Ultimate Edition (Steam, with Viva New Vegas)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Obsidian's game on Fallout 3's engine: a courier shot in the head and left for dead in the Mojave tracks down the shooter and is drawn into a war over Hoover Dam between the New California Republic, Caesar's Legion, Mr. House and independents. It is widely considered the best-written Fallout, with factions, reputation, skill checks and companions that make each playthrough differ, and follows on from Fallout 2's setting more than Fallout 3's. The Ultimate Edition includes all four story DLCs. Kotaku's 2026 guide names PC with mods the best way to play, using the Viva New Vegas guide to fix the PC port's crashes and performance problems, which also works on Steam Deck (https://kotaku.com/the-best-way-to-play-fallout-new-vegas-in-2026-pc-mods-steam-deck-xbox-ps5-2000664195). A remaster was confirmed in July 2026 without a date (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/).",
+    "pros": [
+     "Four major factions with quests that branch and conflict, leading to very different endings.",
+     "Speech and skill checks open alternatives in most quests, closer to Fallout 1 and 2 than Fallout 3 is."
+    ],
+    "cons": [
+     "Rushed for release and buggy in all versions, so fixes or mods are almost required on PC.",
+     "Reuses Fallout 3's dated engine, animations and gunplay."
+    ],
+    "versions": [
+     {
+      "name": "Fallout: New Vegas Ultimate Edition (Steam, with Viva New Vegas)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Viva New Vegas guide stabilises the port and offers optional extras such as a sprint button and sharper textures (https://kotaku.com/the-best-way-to-play-fallout-new-vegas-in-2026-pc-mods-steam-deck-xbox-ps5-2000664195).",
+       "Includes all DLC, and runs on Steam Deck with the same mod setup (https://kotaku.com/the-best-way-to-play-fallout-new-vegas-in-2026-pc-mods-steam-deck-xbox-ps5-2000664195)."
+      ],
+      "cons": [
+       "Following the guide takes an hour or so of setup before playing."
+      ],
+      "verdict": "The pick: the most stable and best-looking version.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout: New Vegas (Xbox 360, on Xbox One and Xbox Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Backward compatible on Xbox One since June 2016 (https://www.gamesradar.com/attention-vault-dwellers-fallout-new-vegas-is-now-backwards-compatible-on-xbox-one/), and FPS Boost on Xbox Series runs it at 60fps (https://kotaku.com/the-best-way-to-play-fallout-new-vegas-in-2026-pc-mods-steam-deck-xbox-ps5-2000664195).",
+       "The Ultimate Edition is sold on the Xbox store (https://www.xbox.com/en-US/games/store/x/9MZR11JRF7BX)."
+      ],
+      "cons": [
+       "Still 720p, and no mods (https://kotaku.com/the-best-way-to-play-fallout-new-vegas-in-2026-pc-mods-steam-deck-xbox-ps5-2000664195)."
+      ],
+      "verdict": "The best console version and the simplest way in without a PC.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout: New Vegas (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Ultimate Edition discs include all DLC."
+      ],
+      "cons": [
+       "Kotaku finds the 2010 console versions hard to recommend on original hardware, and the PS3 version runs worse than cloud options (https://kotaku.com/the-best-way-to-play-fallout-new-vegas-in-2026-pc-mods-steam-deck-xbox-ps5-2000664195).",
+       "On PS5 it was only available by cloud streaming, without the 60fps boost, and it has since left the PS Plus catalogue (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now)."
+      ],
+      "verdict": "Only for PS3 owners with no other option.",
+      "avoid": "The weakest version for performance, and stuck on PS3 hardware."
+     },
+     {
+      "name": "Fallout: New Vegas remaster (announced 2026)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Confirmed by Bethesda alongside the Fallout 3 remaster (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/)."
+      ],
+      "cons": [
+       "No date, platforms or developer details announced (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/)."
+      ],
+      "verdict": "Keep an eye on it, but do not wait for it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On PC, follow a stability guide such as Viva New Vegas before the first launch; the unmodified port crashes often (https://kotaku.com/the-best-way-to-play-fallout-new-vegas-in-2026-pc-mods-steam-deck-xbox-ps5-2000664195)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 11119,
+    "best": {
+     "name": "Fallout Shelter (Mobile)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "A free-to-play vault management game released for phones in 2015: build rooms, assign dwellers by SPECIAL stats, breed new residents and send explorers into the wasteland. Loot boxes for outfits and weapons can be earned or bought (https://www.pocketgamer.com/articles/077752/fallout-shelter-switch-review-the-same-base-builder-youve-played-before/). It came to PC in 2016 (https://pcgamer.com/fallout-shelter-pc-impressions) and to PS4 and Switch in June 2018 (https://www.gamesradar.com/au/fallout-shelter-builds-new-vaults-on-ps4-and-nintendo-switch-available-now), and is also on Xbox (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now). New seasons of content were announced in July 2026 (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/).",
+    "pros": [
+     "Short sessions and steady goals suit a phone well.",
+     "Generous enough that paying is never required."
+    ],
+    "cons": [
+     "Becomes repetitive once the vault is large; the late game is mostly upkeep.",
+     "No real story; it is a side activity rather than a Fallout RPG."
+    ],
+    "versions": [
+     {
+      "name": "Fallout Shelter (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Touch controls with pinch-to-zoom, which the game was designed around (https://pcgamer.com/fallout-shelter-pc-impressions).",
+       "Small download (https://pcgamer.com/fallout-shelter-pc-impressions)."
+      ],
+      "cons": [
+       "Slower loading than the PC version when sending dwellers on quests (https://pcgamer.com/fallout-shelter-pc-impressions)."
+      ],
+      "verdict": "The pick: the platform it was made for and the one that fits its check-in rhythm.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout Shelter (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Mouse and hotkey controls, and quest areas load in seconds instead of tens of seconds (https://pcgamer.com/fallout-shelter-pc-impressions)."
+      ],
+      "cons": [
+       "No pinch-to-zoom on touchscreens, and progress does not officially carry over from phones (https://pcgamer.com/fallout-shelter-pc-impressions)."
+      ],
+      "verdict": "For those who would rather play at a desk.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout Shelter (Switch, PS4, Xbox One)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The same game as mobile; Pocket Gamer recommends it for newcomers without a capable phone (https://www.pocketgamer.com/articles/077752/fallout-shelter-switch-review-the-same-base-builder-youve-played-before/)."
+      ],
+      "cons": [
+       "No new features over mobile, so little reason to switch (https://www.pocketgamer.com/articles/077752/fallout-shelter-switch-review-the-same-base-builder-youve-played-before/)."
+      ],
+      "verdict": "Fine on a console, but the phone version is the more natural fit.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a free management game with no story ties; worth a try only as a light side game.",
+    "tips": [],
+    "fun_facts": [
+     "An unscripted Fallout Shelter TV project is in development with Amazon Studios and Kilter Films (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 9630,
+    "best": {
+     "name": "Fallout 4: Anniversary Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "In 2287, the Sole Survivor of Vault 111 wakes up 210 years after the bombs and searches the Commonwealth around Boston for a kidnapped son. Fallout 4 has the series' best shooting, a voiced protagonist, power armor as a vehicle-like system, and settlement building that can take over the whole game. The dialogue system is more limited than in earlier games, but Far Harbor is one of the strongest expansions in the series. The Anniversary Edition (10 November 2025) bundles the base game, all six add-ons and over 150 Creation Club items, and adds a Creations menu for community content; it is sold for $59.99, or as a $39.99 upgrade for existing owners (https://gameinformer.com/2025/10/23/fallout-4-anniversary-edition-announced-launches-next-month; https://www.purexbox.com/news/2025/11/fallout-4-anniversary-upgrade-launches-for-usd40-creations-bundle-also-available-for-usd20). It runs natively on PS5 and Xbox Series since the April 2024 update and on Switch 2 since February 2026 (https://nintendolife.com/reviews/nintendo-switch-2/fallout-4-anniversary-edition). PC wins for mods and performance; PS5 and Xbox Series are the console picks.",
+    "pros": [
+     "The most fluid combat in the series, with VATS as an option rather than a necessity.",
+     "Far Harbor and Nuka-World add large new regions; settlement building gives a reason to keep salvaging."
+    ],
+    "cons": [
+     "Dialogue choices are reduced to four short options, and role-playing is thinner than in New Vegas.",
+     "The Minutemen's endless settlement-defence requests repeat throughout the game."
+    ],
+    "versions": [
+     {
+      "name": "Fallout 4: Anniversary Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Unrestricted mods, the highest frame rates and resolutions, and all DLC plus the Creation Club items (https://gameinformer.com/2025/10/23/fallout-4-anniversary-edition-announced-launches-next-month).",
+       "Included in PC Game Pass (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now)."
+      ],
+      "cons": [
+       "The April 2024 next-gen update broke modded saves and the script extender many mods rely on, with crashes and a distorted ultrawide UI (https://www.pcgamer.com/games/fallout/fallout-4s-next-gen-update-is-nearly-16-gigs-breaks-modded-saves-and-doesnt-seem-to-change-much-at-all; https://kotaku.com/fallout-4-ps5-ps-plus-steam-mods-game-pass-bugs-1851438302).",
+       "Large mod setups have to be kept in step with Bethesda's updates."
+      ],
+      "verdict": "The pick, especially for modding; check that key mods support the current game version before updating.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 4: Anniversary Edition (PS5, Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Native versions since the free April 2024 update, with a quality mode and a 60fps performance mode (https://kotaku.com/fallout-4-ps5-ps-plus-steam-mods-game-pass-bugs-1851438302).",
+       "The base game is in PS Plus Extra and Game Pass (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now)."
+      ],
+      "cons": [
+       "The update launched with problems: PS Plus Extra players were initially blocked from it, PS5 DLC had to be downloaded separately after removing the PS4 versions, and Xbox Series was reported to be stuck in performance mode (https://kotaku.com/fallout-4-ps5-ps-plus-steam-mods-game-pass-bugs-1851438302).",
+       "Console mods are limited compared with PC."
+      ],
+      "verdict": "The best console version: 60fps and simple to set up.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 4: Anniversary Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with all add-ons, released 24 February 2026 (https://nintendolife.com/reviews/nintendo-switch-2/fallout-4-anniversary-edition).",
+       "Three modes: docked 30fps runs at a native 1440p, and handheld 30fps at a native 1080p (https://www.notebookcheck.net/Fallout-4-Anniversary-Edition-on-Nintendo-Switch-2-hits-native-1440p-and-a-consistent-30FPS-in-docked-mode.1241180.0.html)."
+      ],
+      "cons": [
+       "The 40 and 60fps modes soften the image heavily (down to about 504p handheld at 60fps), and all modes dip in busy fights (https://www.notebookcheck.net/Fallout-4-Anniversary-Edition-on-Nintendo-Switch-2-hits-native-1440p-and-a-consistent-30FPS-in-docked-mode.1241180.0.html).",
+       "Nintendo Life scored it 7/10 and hit a sprint-disabling bug, audio problems, scripting glitches and crashes; no gyro or mouse aiming (https://nintendolife.com/reviews/nintendo-switch-2/fallout-4-anniversary-edition)."
+      ],
+      "verdict": "A solid way to play it portably; use the 40fps mode as the best balance.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 4 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Disc copies of the base game and Game of the Year Edition are cheap."
+      ],
+      "cons": [
+       "Limited to the last-gen versions' frame rate and loading; the native PS5 and Series versions supersede them on newer consoles (https://kotaku.com/fallout-4-ps5-ps-plus-steam-mods-game-pass-bugs-1851438302)."
+      ],
+      "verdict": "Only for PS4 or Xbox One owners; on newer consoles use the native version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On Switch 2, Nintendo Life found the 40fps mode the best compromise, avoiding the texture softening of 60fps mode (https://nintendolife.com/reviews/nintendo-switch-2/fallout-4-anniversary-edition).",
+     "On PS5, the next-gen DLC versions may need to be found in the download queue and the PS4 DLC removed first (https://kotaku.com/fallout-4-ps5-ps-plus-steam-mods-game-pass-bugs-1851438302)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 103020,
+    "best": {
+     "name": "Fallout 76 (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "An online prequel set in West Virginia in 2102, 25 years after the war, as Vault 76 opens. It launched in 2018 without human NPCs and to poor reviews, the lowest score in the data, but has since had 67 free updates, around 25 of them major: Wastelanders added human NPCs and is called the most important by the creative director, followed by Steel Dawn, the Skyline Valley and Burning Springs map expansions, fishing, a playable ghoul option and the Gleaming Depths raid. Steam reviews moved from mostly negative to mostly positive (https://mein-mmo.de/en/nearly-8-years-after-release-fallout-76-is-a-much-better-game-the-boss-talks-to-us-about-the-biggest-changes,1575739/). A Raven Rock expansion, a prequel to Fallout 3, is due in 2027 (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/). It is on PC, PlayStation and Xbox and included in Game Pass (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now).",
+    "pros": [
+     "Appalachia is the largest Fallout map, with several distinct regions and a lot of environmental storytelling.",
+     "Can be played solo for the story quests, or with friends."
+    ],
+    "cons": [
+     "Live-service systems (seasons, daily challenges, a cash shop) shape much of the play.",
+     "GameStar's 2026 re-review raised it to 74 but found it increasingly short of new ideas (https://www.gamestar.de/artikel/fallout-76-nachtest-2026,3449800.html)."
+    ],
+    "versions": [
+     {
+      "name": "Fallout 76 (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Highest frame rates and settings, and part of PC Game Pass (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now)."
+      ],
+      "cons": [
+       "No cross-progression with console accounts, and none is planned on a timeline (https://mein-mmo.de/en/nearly-8-years-after-release-fallout-76-is-a-much-better-game-the-boss-talks-to-us-about-the-biggest-changes,1575739/)."
+      ],
+      "verdict": "The pick for anyone with a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 76 (PS4, played on PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "The PS4 version plays on PS5 (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now)."
+      ],
+      "cons": [
+       "Characters stay on PlayStation, with no cross-progression (https://mein-mmo.de/en/nearly-8-years-after-release-fallout-76-is-a-much-better-game-the-boss-talks-to-us-about-the-biggest-changes,1575739/)."
+      ],
+      "verdict": "For PlayStation players whose friends are on PlayStation.",
+      "avoid": null
+     },
+     {
+      "name": "Fallout 76 (Xbox One, played on Xbox Series)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "In Game Pass, which the creative director credits for part of the player growth (https://mein-mmo.de/en/nearly-8-years-after-release-fallout-76-is-a-much-better-game-the-boss-talks-to-us-about-the-biggest-changes,1575739/)."
+      ],
+      "cons": [
+       "Characters stay on Xbox, with no cross-progression."
+      ],
+      "verdict": "For Xbox and Game Pass players.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: an online game whose story is a side chapter, and its live-service structure will not suit players who want a single-player RPG; the post-Wastelanders version is much better than its launch score suggests.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Online connection at all times."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Newcomer order",
+    "why": "From the most approachable game back to the classics, then the optional spin-offs.",
+    "games": [
+     {
+      "game_id": 9630,
+      "note": "Most modern controls; explains the setting from the start."
+     },
+     {
+      "game_id": 16,
+      "note": "The series' best writing and choices."
+     },
+     {
+      "game_id": 15,
+      "note": null
+     },
+     {
+      "game_id": 13,
+      "note": "Turn-based; play with Fallout Fixt."
+     },
+     {
+      "game_id": 14,
+      "note": "Sets up much of New Vegas's world."
+     },
+     {
+      "game_id": 103020,
+      "note": "Optional, online."
+     },
+     {
+      "game_id": 17,
+      "note": "Optional tactics spin-off."
+     },
+     {
+      "game_id": 11119,
+      "note": "Optional, free on phones."
+     },
+     {
+      "game_id": 7412,
+      "note": "Skippable."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Fallout's games are separate stories, so there is no saga to protect, but the gap in mechanics between the 1997 isometric games and the 3D ones is large. Starting with Fallout 4 makes the setting easy to get into, New Vegas then shows how deep the role-playing can go, and by the time Fallout 1 and 2 come up the factions and history they founded are familiar, which makes their dated interface easier to accept. Release order puts the hardest-to-approach games first."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "How the series was made, from Interplay's PC games to Bethesda's open worlds.",
+    "games": [
+     {
+      "game_id": 13,
+      "note": null
+     },
+     {
+      "game_id": 14,
+      "note": null
+     },
+     {
+      "game_id": 17,
+      "note": null
+     },
+     {
+      "game_id": 7412,
+      "note": null
+     },
+     {
+      "game_id": 15,
+      "note": null
+     },
+     {
+      "game_id": 16,
+      "note": null
+     },
+     {
+      "game_id": 11119,
+      "note": "June 2015."
+     },
+     {
+      "game_id": 9630,
+      "note": "November 2015."
+     },
+     {
+      "game_id": 103020,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Timeline order",
+    "why": "The in-world chronology, for those who want the history of the wasteland in sequence.",
+    "games": [
+     {
+      "game_id": 103020,
+      "note": "2102."
+     },
+     {
+      "game_id": 13,
+      "note": "2161."
+     },
+     {
+      "game_id": 17,
+      "note": "2197."
+     },
+     {
+      "game_id": 7412,
+      "note": "2208."
+     },
+     {
+      "game_id": 14,
+      "note": "2241."
+     },
+     {
+      "game_id": 15,
+      "note": "2277."
+     },
+     {
+      "game_id": 16,
+      "note": "2281."
+     },
+     {
+      "game_id": 9630,
+      "note": "2287 (with a prologue in 2077)."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Every game except Fallout Tactics is in PC Game Pass, and every one is in Xbox Game Pass, which makes trying the series cheap (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now).",
+   "On PlayStation, only Fallout 4, Fallout 76 and Fallout Shelter can be played on current consoles; Fallout 3 and New Vegas need a PS3 (https://www.tomsguide.com/gaming/every-fallout-game-you-can-play-on-ps5-nintendo-switch-2-pc-and-xbox-series-x-right-now)."
+  ],
+  "fun_facts": [
+   "The series turns 30 in 2027, and Bethesda has planned a live Fallout Day event in Washington, D.C., the setting of Fallout 3 (https://www.thesixthaxis.com/2026/07/17/fallout-3-fallout-new-vegas-remasters-confirmed-new-fallout-game/)."
+  ],
+  "uncertain": [
+   "Epic Games Store and GOG versions of Fallout 3 and New Vegas, and whether Fallout 1 and 2 are sold on Epic, were not checked; PCGamingWiki could not be fetched.",
+   "Whether the November 2025 Anniversary update broke PC mods again was not confirmed.",
+   "Whether Fallout 76 has native PS5 and Xbox Series versions or runs through backward compatibility.",
+   "Exact date of the Fallout 3 Games for Windows Live removal patch (reported in 2021).",
+   "Whether Fallout Shelter on PC is now sold through Steam after the Bethesda.net launcher closed (the 2016 PC version required that launcher).",
+   "Platforms and release windows for the Fallout 3 and New Vegas remasters (none announced as of July 2026).",
+   "Whether Fallout: Brotherhood of Steel runs on Xbox 360 or later backward compatibility."
+  ]
+ }
+]
