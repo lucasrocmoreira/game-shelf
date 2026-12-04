@@ -1,0 +1,605 @@
+[
+ {
+  "format": 2,
+  "id": -223,
+  "franchise": "Oddworld",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "summary": "Lorne Lanning and Sherry McKenna's Oddworld Inhabitants made a satirical sci-fi world about corporate exploitation, with Abe, a Mudokon slave, as its hero. The core is two PS1 puzzle-platformers (Abe's Oddysee and Abe's Exoddus), followed by two Xbox games that went in other directions (Munch's Oddysee in 3D, Stranger's Wrath as a western shooter). The studio later remade the first game as New 'n' Tasty (2014) and reimagined the second as Soulstorm (2021), so the two Abe stories each exist in an original and a modern version.",
+  "evolution": [
+   {
+    "period": "1997-1998",
+    "title": "The PS1 Abe games",
+    "text": "Abe's Oddysee and Abe's Exoddus set the formula of GameSpeak, possession and rescuing Mudokons; Exoddus added saving anywhere (GameSpot, https://www.gamespot.com/reviews/oddworld-abes-exoddus-review/1900-2537808/)."
+   },
+   {
+    "period": "2001-2005",
+    "title": "The Xbox years",
+    "text": "Munch's Oddysee moved to 3D as an Xbox launch game, and Stranger's Wrath (2005) became a first- and third-person western, which later found a larger audience in HD (Engadget, https://www.engadget.com/2012/12/27/deja-review-oddworld-strangers-wrath-hd/)."
+   },
+   {
+    "period": "2011-2026",
+    "title": "HD versions, remake and reimagining",
+    "text": "Just Add Water brought Stranger's Wrath and Munch to HD (Push Square, https://www.pushsquare.com/reviews/psn/oddworld_strangers_wrath_hd), then remade Abe's Oddysee as New 'n' Tasty (Destructoid, https://www.destructoid.com/pc-port-report-oddworld-new-n-tasty/). Soulstorm (2021) retold Exoddus and got a free Enhanced Edition that November (Push Square, https://www.pushsquare.com/news/2021/11/oddworld-soulstorm-enhanced-edition-is-a-free-upgrade-for-owners-of-ps5-ps4-original). Both PS1 originals came to PS4 and PS5 as PS1 Emulation releases in June 2024 (https://store.playstation.com/en-us/concept/10005197/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 5552,
+   "why": "New 'n' Tasty tells the first Abe story with scrolling levels, quicksave and difficulty options, so it teaches GameSpeak and possession without the original's punishing checkpoints."
+  },
+  "games": [
+   {
+    "game_id": 999,
+    "best": {
+     "name": "Oddworld: Abe's Oddysee (PS1 Emulation, PS4 and PS5)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "GT Interactive's 1997 puzzle-platformer from Oddworld Inhabitants: Abe, a slave at RuptureFarms, escapes and frees his fellow Mudokons by talking to them with GameSpeak and possessing the guards. It is slow, deliberate and punishing. The original has a strong pull for fans of its exact design, and the PS1 Emulation release on PS4 and PS5 fixes its saving with rewind and quick save. Newcomers who want modern controls should play the remake, New 'n' Tasty, instead.",
+    "pros": [
+     "GameSpeak and possession make puzzles out of talking to and controlling other characters.",
+     "Pre-rendered flip-screen art with a dark, satirical setting."
+    ],
+    "cons": [
+     "Checkpoint saving and one-hit deaths make it very trial-and-error on original hardware."
+    ],
+    "versions": [
+     {
+      "name": "Oddworld: Abe's Oddysee (PS1 Emulation, PS4 and PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Adds up-rendering, rewind, quick save and video filters to the 1997 game (PlayStation Store, released 14 June 2024, https://store.playstation.com/en-us/concept/10005197/).",
+       "Rewind and quick save remove the original's worst frustration, replaying screens after every death."
+      ],
+      "cons": [
+       "Part of PS Plus Premium; the store notes it may play differently from the PS1 original (https://store.playstation.com/en-us/concept/10005197/)."
+      ],
+      "verdict": "The pick for the original game: the PS1 version with modern conveniences.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Abe's Oddysee (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original disc."
+      ],
+      "cons": [
+       "Checkpoint saving only, with no rewind."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Abe's Oddysee (PC: Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Players report slightly more detailed art and faster loading than on PS1 (GOG forum, user reports, https://gog.com/forum/oddworld_series/playstation_vs_pc_differences)."
+      ],
+      "cons": [
+       "Players report a death-sound bug and swapped stereo channels (GOG forum, user reports, https://gog.com/forum/oddworld_series/playstation_vs_pc_differences)."
+      ],
+      "verdict": "Fine on PC, with a controller.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: New 'n' Tasty (remake, 2014)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Full scrolling levels, quicksave, difficulty levels and the 'All o' ya' command from Exoddus (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/oddworld_new_n_tasty)."
+      ],
+      "cons": [
+       "Altered level design and lighter, faster movement change the original's feel; Nintendo Life called it a so-so remake (https://www.nintendolife.com/reviews/nintendo-switch/oddworld_new_n_tasty)."
+      ],
+      "verdict": "The friendlier way to play this story; see its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1000,
+    "best": {
+     "name": "Oddworld: Abe's Exoddus (PS1 Emulation, PS4 and PS5)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "The 1998 sequel is bigger and harder than Abe's Oddysee and fixes its biggest problem: you can save anywhere, and you restart at that save after a death (GameSpot, https://www.gamespot.com/reviews/oddworld-abes-exoddus-review/1900-2537808/). GameSpeak grows to commands for several Mudokons at once, and new enemies include flying Sligs and Fleeches. Soulstorm (2021) reimagines its story. The PS1 Emulation release on PS4 and PS5 is the version to play.",
+    "pros": [
+     "Save anywhere makes the hard puzzles less frustrating than in the first game (https://www.gamespot.com/reviews/oddworld-abes-exoddus-review/1900-2537808/)."
+    ],
+    "cons": [
+     "Characters look pixelated against the detailed backgrounds (https://www.gamespot.com/reviews/oddworld-abes-exoddus-review/1900-2537808/)."
+    ],
+    "versions": [
+     {
+      "name": "Oddworld: Abe's Exoddus (PS1 Emulation, PS4 and PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Up-rendering, rewind, quick save and video filters on top of the PS1 game, released 14 June 2024 at $9.99 and also in PS Plus Premium (https://store.playstation.com/concept/10005198)."
+      ],
+      "cons": [
+       "Does not support PS1 peripherals and may play differently from the original, per the store page (https://store.playstation.com/concept/10005198)."
+      ],
+      "verdict": "The pick: the original game on current hardware with rewind.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Abe's Exoddus (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Already lets you save anywhere, unlike Abe's Oddysee (GameSpot, https://www.gamespot.com/reviews/oddworld-abes-exoddus-review/1900-2537808/)."
+      ],
+      "cons": [
+       "No rewind or video options."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Abe's Exoddus (PC: Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Keyboard input is easier for the larger GameSpeak set, players report (GOG forum, https://gog.com/forum/oddworld_series/playstation_vs_pc_differences)."
+      ],
+      "cons": [
+       "Player reports of small audio bugs in the PC versions (GOG forum, https://gog.com/forum/oddworld_series/playstation_vs_pc_differences)."
+      ],
+      "verdict": "The PC option.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1001,
+    "best": {
+     "name": "Oddworld: Munch's Oddysee (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2001 move to 3D, an original Xbox launch game: Abe and the frog-like Munch swap control to rescue Mudokons and Munch's kind. It never matched the PS1 games, and its remasters kept its clumsy controls.",
+    "pros": [
+     "The two-character design gives Munch his own abilities, such as working machines and swimming."
+    ],
+    "cons": [
+     "Clumsy controls and a camera that misbehaves in tight spaces (https://www.nintendolife.com/reviews/switch-eshop/oddworld_munchs_oddysee).",
+     "Puzzles are easier than in the PS1 games (https://www.pushsquare.com/reviews/psnvita/oddworld_munchs_oddysee_hd)."
+    ],
+    "versions": [
+     {
+      "name": "Oddworld: Munch's Oddysee (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at a smooth 60 frames per second docked and handheld, with sharper visuals than the Xbox original (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/oddworld_munchs_oddysee).",
+       "Still listed on the Nintendo eShop, with Switch 2 compatibility marked as supported (https://www.nintendo.com/us/store/products/oddworld-munchs-oddysee-switch)."
+      ],
+      "cons": [
+       "No fixes for the poor controls or camera, and $29.99 for a game Nintendo Life scored 3/10 (https://www.nintendolife.com/reviews/switch-eshop/oddworld_munchs_oddysee; https://www.nintendo.com/us/store/products/oddworld-munchs-oddysee-switch)."
+      ],
+      "verdict": "The best-running version, but only at a discount.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Munch's Oddysee HD (PS3, PS Vita, PC)",
+      "platforms": [
+       "PS3",
+       "PS Vita",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Looks better than the Xbox original, adds Trophies and, on Vita, touch controls for doors and info points (Push Square, https://www.pushsquare.com/reviews/psnvita/oddworld_munchs_oddysee_hd).",
+       "Much cheaper: Nintendo Life notes the Switch version costs about six times the Steam price (https://www.nintendolife.com/reviews/switch-eshop/oddworld_munchs_oddysee)."
+      ],
+      "cons": [
+       "On Vita, some bugs crash the system and lose progress (https://www.pushsquare.com/reviews/psnvita/oddworld_munchs_oddysee_hd)."
+      ],
+      "verdict": "The cheap way in on PC; avoid the Vita version.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Munch's Oddysee (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The 2001 original, a launch game for the first Xbox."
+      ],
+      "cons": [
+       "Lower-resolution visuals than every later version (https://www.nintendolife.com/reviews/switch-eshop/oddworld_munchs_oddysee; https://www.pushsquare.com/reviews/psnvita/oddworld_munchs_oddysee_hd)."
+      ],
+      "verdict": "Only for Xbox collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest main game: reviews range from 3/10 to 6/10 for its remasters (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/oddworld_munchs_oddysee; Push Square, https://www.pushsquare.com/reviews/psnvita/oddworld_munchs_oddysee_hd), and the story stands apart from Abe's. Play it only after the others.",
+    "requires": null
+   },
+   {
+    "game_id": 1002,
+    "best": {
+     "name": "Oddworld: Stranger's Wrath HD (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2005 Xbox game turned the series into a western: Stranger, a bounty hunter, captures outlaws alive or dead with living ammunition fired from a crossbow, switching between third-person brawling and first-person shooting. Its HD version (2011 onward) is the one to play, and the Switch release is the best documented on current hardware.",
+    "pros": [
+     "Live ammunition (stunning bats, Chippunks that lure enemies) makes every bounty a small puzzle.",
+     "Capturing bounties alive pays more, which rewards careful play."
+    ],
+    "cons": [
+     "Repetitive missions and rigid platforming (https://nintendoworldreport.com/review/52668/oddworld-strangers-wrath-hd-switch-review).",
+     "Boss difficulty spikes (https://www.pushsquare.com/reviews/psn/oddworld_strangers_wrath_hd)."
+    ],
+    "versions": [
+     {
+      "name": "Oddworld: Stranger's Wrath HD (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "1080p docked and 720p handheld, short loading, and anti-aliasing options (Nintendo World Report, https://nintendoworldreport.com/review/52668/oddworld-strangers-wrath-hd-switch-review)."
+      ],
+      "cons": [
+       "Occasional frame-rate dips; the awkward platforming of the original remains (https://nintendoworldreport.com/review/52668/oddworld-strangers-wrath-hd-switch-review)."
+      ],
+      "verdict": "The pick: the HD version on current hardware, at home or portable.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Stranger's Wrath HD (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Got the HD treatment alongside PS3 in 2011, after a 2010 PC release (Engadget, https://www.engadget.com/2012/12/27/deja-review-oddworld-strangers-wrath-hd/)."
+      ],
+      "cons": [
+       "No PC-specific review was checked."
+      ],
+      "verdict": "A sound option on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Stranger's Wrath HD (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Improved textures, rebuilt character models, a higher frame rate, 720p and a quick-save button (Push Square, 8/10, https://www.pushsquare.com/reviews/psn/oddworld_strangers_wrath_hd)."
+      ],
+      "cons": [
+       "The boosted frame rate stutters at times (https://www.pushsquare.com/reviews/psn/oddworld_strangers_wrath_hd)."
+      ],
+      "verdict": "Good if the PS3 is the console at hand.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Stranger's Wrath HD (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Engadget called it the best version, thanks to suspend and resume suiting handheld play (https://www.engadget.com/2012/12/27/deja-review-oddworld-strangers-wrath-hd/)."
+      ],
+      "cons": [
+       "The rear touchpad punches by accident, and the HD assets are lost on the small screen (https://www.engadget.com/2012/12/27/deja-review-oddworld-strangers-wrath-hd/)."
+      ],
+      "verdict": "Superseded by the Switch version for portable play.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Stranger's Wrath (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The 2005 original."
+      ],
+      "cons": [
+       "Lower-resolution assets and frame rate than the HD versions (https://www.pushsquare.com/reviews/psn/oddworld_strangers_wrath_hd)."
+      ],
+      "verdict": "Only for Xbox collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5552,
+    "best": {
+     "name": "Oddworld: New 'n' Tasty (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Just Add Water's 2014 remake of Abe's Oddysee rebuilds the 1997 game in 3D with scrolling levels, faster movement, multiple difficulty levels, quicksave and Exoddus's group GameSpeak (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/oddworld_new_n_tasty). It is easier to get into than the original, though Nintendo Life found it a so-so take on a classic and some fans prefer the original's tighter design. The PC version is the pick, with the Alf's Escape DLC and the shortest loading.",
+    "pros": [
+     "Scrolling levels and quicksave make the hardest stretches far less punishing.",
+     "The 'All o' ya' command makes rescuing groups of Mudokons quicker."
+    ],
+    "cons": [
+     "Death reloads the last checkpoint rather than the last quicksave (https://www.nintendolife.com/reviews/nintendo-switch/oddworld_new_n_tasty).",
+     "Movement feels lighter than the original's."
+    ],
+    "versions": [
+     {
+      "name": "Oddworld: New 'n' Tasty (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Comparable to the PS4 version, with much shorter loading and full controller support (Destructoid's PC port report, https://www.destructoid.com/pc-port-report-oddworld-new-n-tasty/).",
+       "The Alf's Escape DLC is available on PC (https://www.destructoid.com/pc-port-report-oddworld-new-n-tasty/)."
+      ],
+      "cons": [
+       "Keyboard controls feel a little strange; use a controller (https://www.destructoid.com/pc-port-report-oddworld-new-n-tasty/)."
+      ],
+      "verdict": "The pick: the remake at its best, with its extra episode.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: New 'n' Tasty (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The 2014 PS4 release the PC port is measured against (https://www.destructoid.com/pc-port-report-oddworld-new-n-tasty/)."
+      ],
+      "cons": [
+       "Loading is longer than on PC (https://www.destructoid.com/pc-port-report-oddworld-new-n-tasty/)."
+      ],
+      "verdict": "An equal choice on a TV console.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: New 'n' Tasty (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Looks and runs well, even in handheld mode (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/oddworld_new_n_tasty; The Sixth Axis, https://www.thesixthaxis.com/2020/10/27/oddworld-new-n-tasty-nintendo-switch-review/)."
+      ],
+      "cons": [
+       "The controls are described as sticky (The Sixth Axis, https://www.thesixthaxis.com/2020/10/27/oddworld-new-n-tasty-nintendo-switch-review/); Nintendo Life gave it 6/10 and found the remake so-so (https://www.nintendolife.com/reviews/nintendo-switch/oddworld_new_n_tasty)."
+      ],
+      "verdict": "The portable option.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: New 'n' Tasty (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Cross-save and cross-buy with PS4 (Push Square, https://www.pushsquare.com/reviews/psvita/oddworld_abes_oddysee_new_n_tasty)."
+      ],
+      "cons": [
+       "Much longer loading than on PS4, frequent frame-rate dips and a lock-up bug in Push Square's review, plus slightly scaled-down content (https://www.pushsquare.com/reviews/psvita/oddworld_abes_oddysee_new_n_tasty)."
+      ],
+      "verdict": "Only if no other version is an option.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Abe's Oddysee (original, 1997)",
+      "platforms": [
+       "PS1",
+       "PS4",
+       "PS5",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original flip-screen design, available on PS4 and PS5 as PS1 Emulation with rewind and quick save (https://store.playstation.com/en-us/concept/10005197/)."
+      ],
+      "cons": [
+       "No scrolling, no difficulty options and none of Exoddus's group commands that the remake adds (https://www.nintendolife.com/reviews/nintendo-switch/oddworld_new_n_tasty)."
+      ],
+      "verdict": "For the original's exact design; see its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 18357,
+    "best": {
+     "name": "Oddworld: Soulstorm Enhanced Edition (PS5, PS4, Xbox Series, Xbox One, PC)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Oddworld Inhabitants' 2021 reimagining of Abe's Exoddus, in the 2.5D style of New 'n' Tasty, with a more serious script, crafting of throwables and potions, a double jump, and over 1,400 Mudokons to save (Cubed3, https://www.cubed3.com/games/reviews/xbox-series-x-s/oddworld-soulstorm-enhanced-edition). Reviews were mixed. The Enhanced Edition, a free update from November 2021, is the version to play.",
+    "pros": [
+     "Crowd escapes with hundreds of followers are bigger than anything in the PS1 games (https://www.cubed3.com/games/reviews/xbox-series-x-s/oddworld-soulstorm-enhanced-edition).",
+     "Crafting adds a layer of improvisation to the stealth (https://www.nintendoworldreport.com/review/62237/oddworld-soulstorm-switch-eshop-review)."
+    ],
+    "cons": [
+     "The darker, rewritten tone loses much of the series' humour (https://www.cubed3.com/games/reviews/xbox-series-x-s/oddworld-soulstorm-enhanced-edition).",
+     "Losing too many followers can end a level early (https://www.nintendoworldreport.com/review/62237/oddworld-soulstorm-switch-eshop-review)."
+    ],
+    "versions": [
+     {
+      "name": "Oddworld: Soulstorm Enhanced Edition (PS5, PS4, Xbox Series, Xbox One, PC)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Improved mechanics, motion and follower AI, audio balancing, a challenge mode and all earlier updates (Gematsu, https://www.gematsu.com/2021/11/oddworld-soulstorm-enhanced-edition-launches-november-30).",
+       "Stable 60 frames per second and fast loading on Xbox Series S, with launch bugs largely fixed (Cubed3, https://www.cubed3.com/games/reviews/xbox-series-x-s/oddworld-soulstorm-enhanced-edition)."
+      ],
+      "cons": [
+       "Extra content differs by platform: Toby's Escape on PlayStation and PC, Vykkers Labs on Xbox (https://www.gematsu.com/2021/11/oddworld-soulstorm-enhanced-edition-launches-november-30)."
+      ],
+      "verdict": "The pick: the fixed version of the game on any current system.",
+      "avoid": null
+     },
+     {
+      "name": "Oddworld: Soulstorm Enhanced Edition (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Released in November 2022; the same Enhanced content portable (Nintendo World Report, https://www.nintendoworldreport.com/review/62237/oddworld-soulstorm-switch-eshop-review)."
+      ],
+      "cons": [
+       "Looks worse than on PS5 and drops frames as more Mudokons follow Abe; some button presses fail to register (https://www.nintendoworldreport.com/review/62237/oddworld-soulstorm-switch-eshop-review)."
+      ],
+      "verdict": "Only if handheld play matters more than performance.",
+      "avoid": "Performance suffers in exactly the big-crowd moments the game is built around (https://www.nintendoworldreport.com/review/62237/oddworld-soulstorm-switch-eshop-review)."
+     },
+     {
+      "name": "Oddworld: Soulstorm (2021 launch version)",
+      "platforms": [
+       "PS5",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Existing PS4, PS5 and Epic owners, including PS Plus claimers from April 2021, got the Enhanced Edition as a free update (Push Square, https://www.pushsquare.com/news/2021/11/oddworld-soulstorm-enhanced-edition-is-a-free-upgrade-for-owners-of-ps5-ps4-original)."
+      ],
+      "cons": [
+       "Launched with the bugs and AI problems the Enhanced Edition fixed (https://www.pushsquare.com/news/2021/11/oddworld-soulstorm-enhanced-edition-is-a-free-upgrade-for-owners-of-ps5-ps4-original)."
+      ],
+      "verdict": "Superseded; it updates to the Enhanced Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "story",
+    "label": "Modern story order",
+    "why": "The two Abe stories, then the Xbox games, with one recommended version of each Abe story.",
+    "games": [
+     {
+      "game_id": 5552,
+      "note": "Or the original Abe's Oddysee (PS1 Emulation)."
+     },
+     {
+      "game_id": 1000,
+      "note": "Or Soulstorm, its 2021 retelling."
+     },
+     {
+      "game_id": 18357,
+      "note": "Optional if you played Exoddus."
+     },
+     {
+      "game_id": 1002,
+      "note": "A standalone story set elsewhere on Oddworld."
+     },
+     {
+      "game_id": 1001,
+      "note": "Optional."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "The Abe games form one story told twice (original and modern versions), so the useful choice is which version of each to play; the Xbox games stand apart and can follow in any order."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "As released.",
+    "games": [
+     {
+      "game_id": 999,
+      "note": null
+     },
+     {
+      "game_id": 1000,
+      "note": null
+     },
+     {
+      "game_id": 1001,
+      "note": null
+     },
+     {
+      "game_id": 1002,
+      "note": null
+     },
+     {
+      "game_id": 5552,
+      "note": null
+     },
+     {
+      "game_id": 18357,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "The Game Boy and GBA spin-offs (Oddworld Adventures, Adventures 2 and the GBA Munch's Oddysee) were not researched and are left out.",
+   "Whether the Switch version of New 'n' Tasty lacks the Alf's Escape DLC is only claimed in reader comments.",
+   "PC differences for the PS1 games come from player posts on GOG's forum, not a review.",
+   "Whether Stranger's Wrath HD and Munch's Oddysee HD are still sold on the PS3 and Vita stores was not checked, and no PC-specific review of Stranger's Wrath HD was read.",
+   "Whether Xbox owners of the 2021 Soulstorm got the Enhanced Edition free is not stated by Gematsu."
+  ]
+ }
+]
