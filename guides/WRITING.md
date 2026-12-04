@@ -71,7 +71,7 @@ entry repeats the same comparison or summarises it.
 { "id": <franchise id>, "franchise": "<name>", "written_by": "Claude", "written_on": "YYYY-MM-DD",
   "summary": "what the franchise is and how its parts relate",
   "evolution": [ {"period": "1987–1994", "title": "...", "text": "..."} ],   // as many eras as the history needs
-  "where_to_start": {"game_id": N, "why": "the best first game for someone who has played nothing"},
+  "where_to_start": {"game_id": N, "why": "..."},   // the first main game of the preferred order
   "format": 2,
   "games": [ { "game_id": N,
       "best": {"name": "Title (Platform)", "platforms": ["SNES"]},      // same name as the best version

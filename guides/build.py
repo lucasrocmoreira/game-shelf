@@ -95,6 +95,11 @@ def check(g, name):
             if x.get("game_id") not in ids:
                 errs.append(f"{sec}: unknown game_id {x.get('game_id')}")
     prefs = [o for o in g.get("orders", []) if o.get("preferred")]
+    if len(prefs) == 1 and prefs[0].get("games"):
+        pg = [x.get("game_id") for x in prefs[0]["games"]]
+        first = next((i for i in pg if (info.get(i) or {}).get("type") == "main"), pg[0])
+        if ws.get("game_id") != first:
+            errs.append("where_to_start must be the first main game of the preferred order")
     if len(prefs) != 1:
         errs.append("exactly one order must have preferred: true")
     elif not prefs[0].get("preferred_why"):

@@ -49,7 +49,7 @@ Each file is a JSON array holding one guide object. Keep every key, keep the str
   "written_by": "Claude", "written_on": "YYYY-MM-DD",
   "summary": "what the franchise is and how its parts relate",
   "evolution": [ {"period": "1987–1994", "title": "...", "text": "..."} ],
-  "where_to_start": {"game_id": N, "why": "best first game for someone who has played nothing"},
+  "where_to_start": {"game_id": N, "why": "..."},   // must be the first main game of the preferred order
   "games": [
     { "game_id": N,
       "best": {"name": "Title (Platform)", "platforms": ["SNES"]},   // same name as the version marked best
@@ -78,6 +78,7 @@ Rules the automatic check enforces (a guide that breaks one is rejected and not 
 - Every game has `versions`, exactly one with `"best": true`, whose `name` matches `best.name`.
   When there's more than one version, each one has pros or cons and a `verdict`. The best version
   can't be marked `avoid`.
+- `where_to_start` is the first main game of the preferred order.
 - Exactly one order has `"preferred": true` with a `preferred_why` (normally the release order; see below).
 - No top-level `skip` or `avoid` lists; those live inside each game.
 - Platform names come from this list: NES, SNES, Game Boy (includes Game Boy Color), GBA, N64,
