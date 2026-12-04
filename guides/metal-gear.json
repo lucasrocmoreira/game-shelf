@@ -1,0 +1,1493 @@
+[
+ {
+  "format": 2,
+  "id": 463,
+  "franchise": "Metal Gear",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "summary": "Hideo Kojima's stealth series for Konami, about soldiers who avoid fights rather than win them, and about the cost of war, genetic engineering and information control. It splits into two halves that meet in the middle: the Solid Snake story (Metal Gear, Metal Gear 2, Metal Gear Solid 1, 2 and 4) and the Big Boss story told afterwards as prequels (MGS3, Portable Ops, Peace Walker and Metal Gear Solid V). Around them sit spin-offs: the Game Boy Color Ghost Babel, the card-based Acid games, PlatinumGames' action game Rising, and Konami's post-Kojima Survive. Konami's Master Collection Vol. 1 (2023) and Vol. 2 (2026) now cover everything from Metal Gear to MGS4 and Peace Walker on current systems, and MGS3 was remade as Delta in 2025.",
+  "evolution": [
+   {
+    "period": "1987-1990",
+    "title": "MSX2 origins",
+    "text": "Metal Gear (1987) and Metal Gear 2 (1990) were Japanese MSX2 games; the West got an altered NES port and an NES sequel made without Kojima, Snake's Revenge, which prompted him to make Metal Gear 2 (Wikipedia, https://en.wikipedia.org/wiki/Snake%27s_Revenge). The MSX2 originals only reached the West with MGS3: Subsistence in 2006 (TechRadar, https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series)."
+   },
+   {
+    "period": "1998-2008",
+    "title": "Metal Gear Solid",
+    "text": "MGS (1998) moved to 3D on PS1 and was followed by MGS2 (2001), MGS3 (2004) and MGS4 (2008), each with an expanded re-release (Integral, Substance, Subsistence). Side games included Ghost Babel on Game Boy Color, the Acid card games and Portable Ops on PSP, and the GameCube remake The Twin Snakes."
+   },
+   {
+    "period": "2010-2015",
+    "title": "Big Boss and the open world",
+    "text": "Peace Walker (2010) introduced base building on PSP, Rising (2013) was handed to PlatinumGames, and Metal Gear Solid V (Ground Zeroes 2014, The Phantom Pain 2015) moved to open maps in the Fox Engine. The HD Collection (2011) brought MGS2, MGS3 and Peace Walker to PS3, 360 and Vita (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection)."
+   },
+   {
+    "period": "2018-2026",
+    "title": "After Kojima: remakes and collections",
+    "text": "Konami released Survive (2018), then Master Collection Vol. 1 in 2023, patched heavily through 2024 to 2026 (https://www.pcgamer.com/games/action/konami-just-put-out-metal-gear-solid-2-and-3-patches-that-finally-make-them-into-the-ports-we-should-have-got-a-year-ago; https://kotaku.com/the-metal-gear-solid-master-collection-finally-runs-at-60fps-on-switch-2-2000668726), the Unreal Engine 5 remake MGS Delta in August 2025 (https://wccftech.com/metal-gear-solid-delta-snake-eater-releases-august-28-on-playstation-5-xbox-series-xs-and-pc/), and Master Collection Vol. 2 with MGS4, Peace Walker and Ghost Babel on 27 August 2026 (https://blog.playstation.com/2026/02/12/metal-gear-solid-master-collection-vol-2-launches-aug-27-2026-on-ps5/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 375,
+   "why": "Metal Gear Solid is the game the rest of the series builds on, and Master Collection Vol. 1 includes the two short MSX2 games before it, so you can play those first or read up on them and start here. It is short, its bosses are memorable, and it introduces the cast that MGS2 and MGS4 continue."
+  },
+  "games": [
+   {
+    "game_id": 374,
+    "best": {
+     "name": "Metal Gear (MSX2 version, Master Collection Vol. 1)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Steam",
+      "Switch 2",
+      "Switch"
+     ]
+    },
+    "why": "Kojima's 1987 MSX2 game is where the series and its stealth design begin: Solid Snake infiltrates Outer Heaven, avoids guards rather than fighting them, and collects key cards and equipment in a top-down base that plays a little like a Zelda map (TechRadar, https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series). The original MSX2 version is the one to play, and the Master Collection Vol. 1 is the easy way to get it. The NES port that most Western players knew was made without Kojima and rearranges the base.",
+    "pros": [
+     "Avoiding guards and cameras rather than fighting them was a new idea in 1987, and it still works on a small scale.",
+     "Short: a few hours, which makes it a reasonable history lesson before Metal Gear 2."
+    ],
+    "cons": [
+     "TechRadar notes it has aged less well than Metal Gear 2, and the final Metal Gear fight is a stationary target you bomb while cameras shoot at you (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series).",
+     "Equipment and key cards are found by searching rooms with little guidance, so expect to backtrack."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear (MSX2 version, Master Collection Vol. 1)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The MSX2 original that Hideo Kojima directed, sold on every current platform; the collection also carries the NES port as a bonus, so both versions are in one purchase (https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1).",
+       "On Switch the MSX2 and NES games are the part of the collection that is actually on the cartridge; the 3D games are separate downloads (https://www.nintendolife.com/reviews/nintendo-switch/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "cons": [
+       "Reviews describe no additions to the 8-bit games themselves; it is the 1987 game as it was (https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "verdict": "The version to play: the real game, cheaply, with the NES port alongside for comparison.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The version most Americans and Europeans played in 1988; it is also in Master Collection Vol. 1 as a bonus (https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "cons": [
+       "Kojima had no involvement and later disowned it (The Cutting Room Floor, https://tcrf.net/Metal_Gear_(NES)).",
+       "Buildings and rooms were rearranged (Building 2's basement became a separate Building 5, for example), the MSX2's higher alert phases where guards chase you across screens are gone, and some radio calls now play in places where they make no sense (https://tcrf.net/Metal_Gear_(NES))."
+      ],
+      "verdict": "A curiosity; play it after the MSX2 original if you want to see what changed.",
+      "avoid": "Not the game Kojima designed: a rearranged port with a weaker alert system."
+     },
+     {
+      "name": "Metal Gear (MGS3: Subsistence and HD Collection extra)",
+      "platforms": [
+       "PS2",
+       "PS3",
+       "Xbox 360",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Subsistence (2006) was the first time the MSX2 original reached players outside Japan (TechRadar, https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series); the HD Collection kept it on MGS3's menu (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection)."
+      ],
+      "cons": [
+       "Only reachable from MGS3's menu, and TechRadar describes the HD Collection as delisted (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series)."
+      ],
+      "verdict": "Fine on that hardware, but superseded by the Master Collection.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear (PC, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "TechRadar calls the GOG release an excellent port of the MSX2 game (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series)."
+      ],
+      "cons": [
+       "Sold alone, without Metal Gear 2 or the NES version."
+      ],
+      "verdict": "A fine PC alternative if you only want the first game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Snake's Revenge, the NES sequel made without Kojima, is what pushed him to make a real sequel, Metal Gear 2 (Wikipedia, https://en.wikipedia.org/wiki/Snake%27s_Revenge)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 7848,
+    "best": {
+     "name": "Snake's Revenge (NES, also in Master Collection Vol. 1)",
+     "platforms": [
+      "NES",
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Steam",
+      "Switch"
+     ]
+    },
+    "why": "A 1990 NES sequel made by Konami's Kobe team for the West, without Kojima. Kojima has called it faithful to the Metal Gear concept, but it is not part of the story, and Japan got Metal Gear 2 instead (Wikipedia, https://en.wikipedia.org/wiki/Snake%27s_Revenge). It is included as a bonus in Master Collection Vol. 1 (https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1).",
+    "pros": [
+     "Historically interesting as the game that prompted Kojima to make Metal Gear 2."
+    ],
+    "cons": [
+     "Non-canon, and its reviews ranged from 33% to 93% at the time (https://en.wikipedia.org/wiki/Snake%27s_Revenge)."
+    ],
+    "versions": [
+     {
+      "name": "Snake's Revenge (NES, also in Master Collection Vol. 1)",
+      "platforms": [
+       "NES",
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version of the game; the Master Collection is the easy way to try it.",
+      "avoid": null
+     }
+    ],
+    "skip": "Not part of the story and replaced by Metal Gear 2; worth a look only for curiosity, since it comes free with Master Collection Vol. 1.",
+    "requires": null
+   },
+   {
+    "game_id": 377,
+    "best": {
+     "name": "Metal Gear 2: Solid Snake (Master Collection Vol. 1)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Steam",
+      "Switch 2",
+      "Switch"
+     ]
+    },
+    "why": "The real sequel, released for MSX2 in Japan in 1990. TechRadar calls it on another level from the first game: it added crawling, a radar, guards who search for you during alerts, better bosses and an unarmed final fight with Big Boss, and it already has ideas such as a codec frequency hidden on the box that Metal Gear Solid reused (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series). Its story leads directly into Metal Gear Solid, so playing it first makes several MGS reveals land properly.",
+    "pros": [
+     "Introduces most of the stealth vocabulary of Metal Gear Solid in 2D.",
+     "Direct setup for the characters and history of Metal Gear Solid."
+    ],
+    "cons": [
+     "Still an 8-bit game: the map is large and guidance is thin."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear 2: Solid Snake (Master Collection Vol. 1)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Packaged with Metal Gear in one app, on every current platform (https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "cons": [
+       "No new options or translation changes reported by reviewers."
+      ],
+      "verdict": "The version to play: the MSX2 game in English, with Metal Gear in the same app.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear 2: Solid Snake (MSX2)",
+      "platforms": [
+       "MSX"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Japan only; it did not reach the West until Subsistence in 2006 (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series)."
+      ],
+      "verdict": "For collectors with a Japanese MSX2.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear 2: Solid Snake (MGS3: Subsistence and HD Collection extra)",
+      "platforms": [
+       "PS2",
+       "PS3",
+       "Xbox 360",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The first English release came with MGS3: Subsistence (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series); the HD Collection kept it on MGS3's main menu (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection)."
+      ],
+      "cons": [
+       "TechRadar described the HD Collection as delisted (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series)."
+      ],
+      "verdict": "Fine on that hardware, but superseded by the Master Collection.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 375,
+    "best": {
+     "name": "Metal Gear Solid (Master Collection Vol. 1)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Steam",
+      "Switch 2",
+      "Switch"
+     ]
+    },
+    "why": "The 1998 PS1 game that moved the series to 3D and made it famous: Snake returns to the Shadow Moses base to stop a Metal Gear, with long codec conversations, film-like cutscenes and bosses such as Psycho Mantis that play with the console itself. It still has some of the best boss design in the series. The original PS1 version is the one to play, and the Master Collection is the simplest current way to get it; the GameCube remake, The Twin Snakes, is a looser alternative.",
+    "pros": [
+     "Boss fights that each ask for a different trick, several of which use the hardware itself.",
+     "Tight, compact base that you learn by heart, with constant radio support from the team.",
+     "Its story is the base the rest of the series builds on."
+    ],
+    "cons": [
+     "Fixed, top-down camera means you often cannot see far ahead; there is no first-person aiming in the original PS1 release.",
+     "Lots of backtracking for key cards late in the game."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid (Master Collection Vol. 1)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Includes VR Missions, Special Missions and the Japan-only Integral version as extras, plus several regional releases of the game (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/metal-gear-solid-master-collection-vol-1).",
+       "Gives the PS1 game its first trophy list, with a Platinum, on PlayStation (https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1).",
+       "Sold on every current platform, alongside MG1, MG2, MGS2 and MGS3."
+      ],
+      "cons": [
+       "Emulated PS1 at the original resolution, in 4:3 at 30fps, with borders but no widescreen or control updates (https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1; Digital Foundry via Pure Xbox, https://purexbox.com/news/2023/11/metal-gear-solid-master-collection-vol-1-is-anything-but-masterful-says-digital-foundry).",
+       "It did not get the 2024 2.0 update that improved MGS2 and MGS3; PC Gamer calls it a basic emulator (https://www.pcgamer.com/games/action/konami-just-put-out-metal-gear-solid-2-and-3-patches-that-finally-make-them-into-the-ports-we-should-have-got-a-year-ago).",
+       "One small censorship change: a guard who was pixelated in the original now wears boxers (https://kotaku.com/metal-gear-solid-master-collection-censored-1851454927)."
+      ],
+      "verdict": "The pick: the original PS1 game, with the Integral content and VR Missions included, on any current system.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, and the version every later one is measured against."
+      ],
+      "cons": [
+       "No first-person view; the Integral additions are not on this disc."
+      ],
+      "verdict": "For PS1 collectors; otherwise the Master Collection has the same game plus the extras.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid: Integral (PS1, Japan)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The expanded Japanese edition; its content is now included in Master Collection Vol. 1 (https://www.nintendolife.com/reviews/nintendo-switch/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "cons": [
+       "Japan only as a standalone release."
+      ],
+      "verdict": "Play it through the Master Collection rather than importing.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid (PC, 2000, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "GOG's store page lists VR Missions, an optional first-person mode and improved quick-save (https://gog.com/game/metal_gear_solid).",
+       "Players report a Very Easy mode and resolutions up to 1024x768 (https://gog.com/game/metal_gear_solid)."
+      ],
+      "cons": [
+       "Players report a 30fps lock, no widescreen and cuts to parts of the Psycho Mantis fight because of PC limitations (GOG user reviews, https://gog.com/game/metal_gear_solid)."
+      ],
+      "verdict": "Only for PC players who want the first-person mode; the Master Collection is the more faithful PC choice.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid: The Twin Snakes (GameCube, 2004 remake)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Much better graphics and smoother, more responsive movement; the original voice cast returns (GamingBolt, https://gamingbolt.com/20-years-later-a-look-back-at-metal-gear-solid-the-twin-snakes/amp).",
+       "See the Twin Snakes entry for the full comparison."
+      ],
+      "cons": [
+       "MGS2's first-person aiming and tranquilizer gun make it much easier and clash with levels built without them; cutscenes add over-the-top slow-motion action; GamingBolt finds the re-recorded voices blander (https://gamingbolt.com/20-years-later-a-look-back-at-metal-gear-solid-the-twin-snakes/amp).",
+       "GameCube only and never re-released."
+      ],
+      "verdict": "For players who already know the original and want a different take.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 4006,
+    "best": {
+     "name": "Metal Gear Solid: The Twin Snakes (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "Silicon Knights' 2004 GameCube remake of Metal Gear Solid, rebuilt in MGS2's engine with re-recorded dialogue and new cutscenes. GamingBolt finds it crisp and recommends it to players without nostalgia for the original, but the MGS2 tools upset the balance and the new cutscene direction changes the tone (https://gamingbolt.com/20-years-later-a-look-back-at-metal-gear-solid-the-twin-snakes/amp). For a first playthrough the original Metal Gear Solid (Master Collection Vol. 1) is the better choice; see that entry for the full comparison.",
+    "pros": [
+     "Same story and bosses as the original with a far better-looking presentation."
+    ],
+    "cons": [
+     "First-person aiming makes most fights easy.",
+     "The only way to play it is GameCube (or a Wii that plays GameCube discs) hardware."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid: The Twin Snakes (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Updated engine: smoother, more responsive movement and much better visuals with a clean art direction (GamingBolt, https://gamingbolt.com/20-years-later-a-look-back-at-metal-gear-solid-the-twin-snakes/amp)."
+      ],
+      "cons": [
+       "Adds MGS2's first-person aiming and tranquilizer gun to levels not built for them, which makes it far easier; slow-motion action cutscenes and blander re-recorded voices (GamingBolt, https://gamingbolt.com/20-years-later-a-look-back-at-metal-gear-solid-the-twin-snakes/amp).",
+       "GameCube only, never re-released."
+      ],
+      "verdict": "For people who have played the original and want a second, more action-heavy pass at the same story.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid (Master Collection Vol. 1)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The original design, with Integral and VR Missions included (https://www.nintendolife.com/reviews/nintendo-switch/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "cons": [
+       "PS1 visuals in 4:3 at 30fps (https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "verdict": "The better first playthrough of this story.",
+      "avoid": null
+     }
+    ],
+    "skip": "A remake of Metal Gear Solid; the original is the better first playthrough, and this one is optional.",
+    "requires": null
+   },
+   {
+    "game_id": 18683,
+    "best": {
+     "name": "Metal Gear Solid: VR Missions (in Master Collection Vol. 1)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Steam",
+      "Switch 2",
+      "Switch"
+     ]
+    },
+    "why": "A 1999 add-on of short training challenges in a virtual-reality grid: sneaking, weapon and puzzle stages built on Metal Gear Solid's engine, known as Special Missions in Europe. It is a skill test for people who finished MGS, not a story game. The Master Collection includes it, and so does the 2000 PC port of MGS on GOG.",
+    "pros": [
+     "Hundreds of short, replayable stages that sharpen MGS's controls."
+    ],
+    "cons": [
+     "No story to speak of."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid: VR Missions (in Master Collection Vol. 1)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Included with Metal Gear Solid in the collection, alongside Special Missions (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "cons": [
+       "Bundled as an extra rather than sold alone."
+      ],
+      "verdict": "The easy way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid: VR Missions / Special Missions (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The standalone disc."
+      ],
+      "cons": [
+       "A separate disc, while the collections now include it with MGS."
+      ],
+      "verdict": "For PS1 collectors.",
+      "avoid": null
+     },
+     {
+      "name": "VR Missions in Metal Gear Solid (PC, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Included with the 2000 PC port of MGS (https://gog.com/game/metal_gear_solid)."
+      ],
+      "cons": [
+       "Tied to that older PC port with its 30fps lock and limited options."
+      ],
+      "verdict": "Fine for players using the GOG port.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5600,
+    "best": {
+     "name": "Metal Gear: Ghost Babel (Master Collection Vol. 2 bonus)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "Switch 2",
+      "Switch"
+     ]
+    },
+    "why": "A 2000 Game Boy Color game, sold in the West as simply Metal Gear Solid, directed by Shinta Nojiri with Kojima as producer. It is a non-canon alternate story that uses the top-down view of the MSX games with ideas from MGS, and Nintendo Life calls it one of the best games on the system (https://www.nintendolife.com/news/2026/02/psa-metal-gear-solid-4-is-the-headliner-but-master-collection-vol-2s-bonus-is-one-of-gbcs-best). Push Square was cooler on it, calling it a curio (https://pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-2). It finally returned in 2026 as a bonus in Master Collection Vol. 2.",
+    "pros": [
+     "A full Metal Gear on a handheld, with MGS-style bosses and codec calls in 2D.",
+     "Many short stages, which suit a handheld and the bonus VR-style training levels."
+    ],
+    "cons": [
+     "Not part of the main story."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear: Ghost Babel (Master Collection Vol. 2 bonus)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Adds screen filters, pixel-perfect display, rewind and remappable buttons (PlayStation Blog, https://blog.playstation.com/2026/02/12/metal-gear-solid-master-collection-vol-2-launches-aug-27-2026-on-ps5/).",
+       "Runs at 60fps on every platform (MP1st, https://mp1st.com/news/metal-gear-solid-master-collection-vol-2-resolution-frame-rates-all-platforms)."
+      ],
+      "cons": [
+       "Only included with the full Vol. 2 bundle, not with MGS4 or Peace Walker bought separately (Nintendo Life, https://www.nintendolife.com/news/2026/02/psa-metal-gear-solid-4-is-the-headliner-but-master-collection-vol-2s-bonus-is-one-of-gbcs-best).",
+       "Lives in a separate Bonus Content app (Nintendo Life review, https://www.nintendolife.com/reviews/nintendo-switch-2/metal-gear-solid-master-collection-vol-2)."
+      ],
+      "verdict": "The pick: the first re-release since 2000, with rewind.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "Never re-released on 3DS Virtual Console (https://www.nintendolife.com/news/2026/02/psa-metal-gear-solid-4-is-the-headliner-but-master-collection-vol-2s-bonus-is-one-of-gbcs-best); no rewind or save states."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Kojima says Konami's European branch asked for a Game Boy version, which led to this game (Nintendo Life, https://www.nintendolife.com/news/2026/02/psa-metal-gear-solid-4-is-the-headliner-but-master-collection-vol-2s-bonus-is-one-of-gbcs-best)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 376,
+    "best": {
+     "name": "Metal Gear Solid 2: Sons of Liberty (Master Collection Vol. 1, after the 2.0 update)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Steam",
+      "Switch 2"
+     ]
+    },
+    "why": "The 2001 PS2 sequel. A short tanker prologue with Snake is followed by the Big Shell, where a new hero, Raiden, faces terrorists and a story about information control that grows stranger toward the end. It added hanging from rails, first-person aiming, hiding bodies in lockers and guards who call for backup in squads. Substance (2002) added hundreds of VR missions and the Snake Tales side stories. Today the Master Collection version is the one to play, as long as it is not the original Switch release.",
+    "pros": [
+     "Guard AI that reacts to noise, footprints and missing comrades, with squads that search as a team.",
+     "Dense interactive detail in a small space: ice melting, shot items reacting, guards who can be held up.",
+     "Its themes about information and control read better now than in 2001."
+    ],
+    "cons": [
+     "Most of the game is Raiden at the Big Shell, a single location, which some players find a letdown after the tanker.",
+     "The final hours are mostly codec conversations and cutscenes."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid 2: Sons of Liberty (Master Collection Vol. 1, after the 2.0 update)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Based on Bluepoint's HD Collection version, with the Substance extras such as VR and Alternative Missions and Snake Tales (Digital Foundry via Pure Xbox, https://purexbox.com/news/2023/11/metal-gear-solid-master-collection-vol-1-is-anything-but-masterful-says-digital-foundry; https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection).",
+       "The 2024 2.0 update added an Adjusted mode that renders at 1080p and upscales to 4K, button remapping and, on PC, mouse aiming (PC Gamer, https://www.pcgamer.com/games/action/konami-just-put-out-metal-gear-solid-2-and-3-patches-that-finally-make-them-into-the-ports-we-should-have-got-a-year-ago).",
+       "On Switch 2, a February 2026 update raised MGS2 from 30fps to about 60fps and added resolution options (Kotaku, https://kotaku.com/the-metal-gear-solid-master-collection-finally-runs-at-60fps-on-switch-2-2000668726)."
+      ],
+      "cons": [
+       "At launch nothing ran above native 720p, even on Xbox Series X (Digital Foundry, https://purexbox.com/news/2023/11/metal-gear-solid-master-collection-vol-1-is-anything-but-masterful-says-digital-foundry); the 2.0 update fixed this on most platforms.",
+       "Split across several apps with extras scattered between them (Push Square, https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "verdict": "The pick on PS5, Xbox Series, PC and Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 2 (Master Collection Vol. 1, Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Playable portably on Switch 1 (https://www.nintendolife.com/reviews/nintendo-switch/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "cons": [
+       "Capped at 30fps (the PS2 original ran at 60fps), and Digital Foundry still saw drops below 30fps after the 2.0 update, at a native 720p with no anti-aliasing (Nintendo Life, https://www.nintendolife.com/news/2025/03/video-digital-foundrys-technical-analysis-of-metal-gear-solid-master-collection-2-0-update).",
+       "The 3D games are downloads, not on the cartridge (https://www.nintendolife.com/reviews/nintendo-switch/metal-gear-solid-master-collection-vol-1)."
+      ],
+      "verdict": "Avoid on Switch 1; on Switch 2 the same purchase runs at 60fps after the 2026 update.",
+      "avoid": "Runs at half the PS2's frame rate and dips under it (https://www.nintendolife.com/news/2025/03/video-digital-foundrys-technical-analysis-of-metal-gear-solid-master-collection-2-0-update)."
+     },
+     {
+      "name": "Metal Gear Solid 2: Sons of Liberty (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Runs at 60fps on original hardware (https://www.nintendolife.com/news/2025/03/video-digital-foundrys-technical-analysis-of-metal-gear-solid-master-collection-2-0-update)."
+      ],
+      "cons": [
+       "Lacks the Substance extras."
+      ],
+      "verdict": "For PS2 owners; Substance has more content.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 2: Substance (PS2, Xbox, PC)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Adds VR and Alternative Missions, Snake Tales and Casting Theater (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection)."
+      ],
+      "cons": [
+       "Old hardware or an old PC port."
+      ],
+      "verdict": "The best of the original-hardware releases.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid HD Collection (PS3, Xbox 360, PS Vita)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Bluepoint's remaster at 720p and 60fps with the Substance content included (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection).",
+       "The Vita version uses the touch screen for items and peeking, and can share saves with PS3 (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection)."
+      ],
+      "cons": [
+       "TechRadar describes it as delisted (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series).",
+       "The Vita lacks pressure-sensitive buttons, so aiming without firing moves to the d-pad (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection)."
+      ],
+      "verdict": "Fine on that hardware; the Master Collection is the same base with higher resolution options.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 379,
+    "best": {
+     "name": "Metal Gear Solid Delta: Snake Eater (2025 remake)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2004 prequel: in 1964, Naked Snake, the man who will become Big Boss, is sent into a Soviet jungle to rescue a scientist and face his mentor, The Boss. Food, camouflage, wound treatment and a jungle full of wildlife replace the indoor bases of earlier games, and The End and The Boss are among the series' best bosses. Subsistence (2005) added a free camera, and Delta (2025) remade it in Unreal Engine 5 almost scene for scene. Delta is the best way to play it now; the Master Collection version is the faithful, cheaper choice and includes the MSX games.",
+    "pros": [
+     "The Boss and her story give the series its emotional centre.",
+     "Open jungle areas where camouflage, food and the wildlife become tools.",
+     "Bosses that each test a different stealth skill, such as the sniper duel with The End."
+    ],
+    "cons": [
+     "Survival chores (eating, curing wounds item by item) interrupt the pace.",
+     "Without the Subsistence-style camera, the original's top-down view makes the jungle hard to read."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid Delta: Snake Eater (2025 remake)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A faithful rebuild in Unreal Engine 5: the same story, maps and bosses with far better grass, lighting and wound detail; camouflage moves from the pause menu to a d-pad shortcut (PC Gamer, https://www.pcgamer.com/games/action/metal-gear-solid-delta-snake-eater-review).",
+       "Lets you mix the new and Legacy styles of camera and interface (GamingBolt, https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks).",
+       "Adds a Secret Theater of in-engine cutscenes, brings back the Guy Savage minigame, and keeps Snake vs. Monkey (with Bomberman in place of the Ape Escape monkeys on Xbox) (PCGamesN, https://www.pcgamesn.com/metal-gear-solid-delta/release-date)."
+      ],
+      "cons": [
+       "No version holds 60fps in Performance mode; Digital Foundry found Xbox Series X smoothest, PS5 Pro worse than the base PS5 at launch, and Series S hard to recommend (VGC, https://www.videogameschronicle.com/news/metal-gear-solid-delta-runs-smoother-on-xbox-series-x-than-ps5-and-pro-but-series-s-is-hard-to-recommend-analysis-finds; VideoGamer, https://www.videogamer.com/news/metal-gear-solid-delta-performance-is-rough-on-ps5-but-ps5-pro-users-suffer-even-worse).",
+       "PC Gamer's review build hard-crashed five times in 22 hours and dropped frames in busy areas (https://www.pcgamer.com/games/action/metal-gear-solid-delta-snake-eater-review).",
+       "Systems are unchanged, including the tedious wound treatment (https://www.pcgamer.com/games/action/metal-gear-solid-delta-snake-eater-review); the online mode Fox Hunt arrived on 30 October 2025 (https://www.gematsu.com/2025/09/metal-gear-solid-delta-snake-eater-online-battle-mode-fox-hunt-launches-october-30) and had trouble finding matches by January 2026 (Gfinity, https://www.gfinityesports.com/article/metal-gear-solid-deltas-fox-hunt-multiplayer-is-already-practically-dead)."
+      ],
+      "verdict": "The pick for a first playthrough: the same game with a modern camera and controls, best on Xbox Series X or PC.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 3: Snake Eater (Master Collection Vol. 1, after the 2.0 update)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Bluepoint's HD version with the Subsistence camera, the Demo Theater and the MSX games (https://purexbox.com/news/2023/11/metal-gear-solid-master-collection-vol-1-is-anything-but-masterful-says-digital-foundry; https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection).",
+       "The 2.0 update added 1080p rendering with 4K upscaling and control remapping (PC Gamer, https://www.pcgamer.com/games/action/konami-just-put-out-metal-gear-solid-2-and-3-patches-that-finally-make-them-into-the-ports-we-should-have-got-a-year-ago); on Switch 2 the 2026 update brings it to about 60fps and adds an optional upscaled texture pack of about 60GB (Kotaku, https://kotaku.com/the-metal-gear-solid-master-collection-finally-runs-at-60fps-on-switch-2-2000668726)."
+      ],
+      "cons": [
+       "The HD Collection it is based on cut the Snake vs. Monkey minigame (https://www.siliconera.com/metal-gear-solid-hd-collection-has-monster-hunter-missions-but-no-snake-vs-monkey/).",
+       "The original's survival-menu interface and older camera."
+      ],
+      "verdict": "The faithful choice, and cheaper; pick it if you want the 2004 look or the full Vol. 1 set.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 3 (Master Collection Vol. 1, Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "30fps like the PS2 original, with fewer drops than MGS2 (Digital Foundry via Nintendo Life, https://www.nintendolife.com/news/2025/03/video-digital-foundrys-technical-analysis-of-metal-gear-solid-master-collection-2-0-update)."
+      ],
+      "cons": [
+       "Native 720p with no anti-aliasing, so the jungle flickers when docked (https://www.nintendolife.com/news/2025/03/video-digital-foundrys-technical-analysis-of-metal-gear-solid-master-collection-2-0-update)."
+      ],
+      "verdict": "Acceptable on Switch 1, but other platforms look much cleaner.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 3: Subsistence (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Adds the free third-person camera and the MSX2 Metal Gear games (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection; TechRadar, https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series)."
+      ],
+      "cons": [
+       "PS2 hardware only; its online mode is long gone."
+      ],
+      "verdict": "The best original-hardware release.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 3: Snake Eater (PS2, 2004)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Fixed top-down camera only; Subsistence replaced it."
+      ],
+      "verdict": "Superseded by Subsistence.",
+      "avoid": "Subsistence has the same game with a far better camera."
+     },
+     {
+      "name": "Metal Gear Solid HD Collection (PS3, Xbox 360, PS Vita)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "720p and 60fps on PS3 and 360 with the Subsistence camera (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection)."
+      ],
+      "cons": [
+       "No Snake vs. Monkey (https://www.siliconera.com/metal-gear-solid-hd-collection-has-monster-hunter-missions-but-no-snake-vs-monkey/); described as delisted by TechRadar (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series)."
+      ],
+      "verdict": "Fine on that hardware, but superseded by the Master Collection.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid: Snake Eater 3D (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Visuals on par with or better than the PS2, stereoscopic 3D, touch-screen menus and camouflage made from your own photos (Nintendo Life, 9/10, https://www.nintendolife.com/reviews/3ds/metal_gear_solid_snake_eater_3d)."
+      ],
+      "cons": [
+       "The frame rate stutters, more so in busy scenes, and camera control is awkward without the Circle Pad Pro add-on (https://www.nintendolife.com/reviews/3ds/metal_gear_solid_snake_eater_3d)."
+      ],
+      "verdict": "A good handheld version, but not the definitive one.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Defeat bosses by draining their stamina instead of their health to earn extra camouflage and weapons (GamingBolt, https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks).",
+     "In the mountains, avoid tranquilizing guards: vultures can kill them, which counts as a kill (https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks).",
+     "Eat captured food before it spoils, and throw rotten food at hungry guards to poison them (https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks).",
+     "Interrogate guards: some reveal codec frequencies, including one that heals (https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 250634,
+    "best": {
+     "name": "Metal Gear Solid Delta: Snake Eater (2025 remake)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Konami's 2025 remake of Metal Gear Solid 3, released on 28 August 2025 on PS5, Xbox Series and PC (https://wccftech.com/metal-gear-solid-delta-snake-eater-releases-august-28-on-playstation-5-xbox-series-xs-and-pc/). It keeps the original script, voice performances, maps and bosses and modernises the controls, camera and visuals; PC Gamer gave it 87 and called it devoted to the original, perhaps too much so (https://www.pcgamer.com/games/action/metal-gear-solid-delta-snake-eater-review). It is the recommended way to play MGS3; see the MGS3 entry for the full comparison with the original, Subsistence, the HD and Master Collection versions and Snake Eater 3D.",
+    "pros": [
+     "Modern third-person controls and camera make the jungle easier to read than the PS2 original.",
+     "Faithful down to the story beats, so nothing of the original's content is lost."
+    ],
+    "cons": [
+     "Performance is uneven on every console, and Series S has no 60fps mode (https://www.videogameschronicle.com/news/metal-gear-solid-delta-runs-smoother-on-xbox-series-x-than-ps5-and-pro-but-series-s-is-hard-to-recommend-analysis-finds).",
+     "Adds very little beyond presentation; the survival systems are unchanged (https://www.pcgamer.com/games/action/metal-gear-solid-delta-snake-eater-review)."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid Delta: Snake Eater (2025 remake)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A faithful rebuild in Unreal Engine 5: the same story, maps and bosses with far better grass, lighting and wound detail; camouflage moves from the pause menu to a d-pad shortcut (PC Gamer, https://www.pcgamer.com/games/action/metal-gear-solid-delta-snake-eater-review).",
+       "Lets you mix the new and Legacy styles of camera and interface (GamingBolt, https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks).",
+       "Adds a Secret Theater of in-engine cutscenes, brings back the Guy Savage minigame, and keeps Snake vs. Monkey (with Bomberman in place of the Ape Escape monkeys on Xbox) (PCGamesN, https://www.pcgamesn.com/metal-gear-solid-delta/release-date)."
+      ],
+      "cons": [
+       "No version holds 60fps in Performance mode; Digital Foundry found Xbox Series X smoothest, PS5 Pro worse than the base PS5 at launch, and Series S hard to recommend (VGC, https://www.videogameschronicle.com/news/metal-gear-solid-delta-runs-smoother-on-xbox-series-x-than-ps5-and-pro-but-series-s-is-hard-to-recommend-analysis-finds; VideoGamer, https://www.videogamer.com/news/metal-gear-solid-delta-performance-is-rough-on-ps5-but-ps5-pro-users-suffer-even-worse).",
+       "PC Gamer's review build hard-crashed five times in 22 hours and dropped frames in busy areas (https://www.pcgamer.com/games/action/metal-gear-solid-delta-snake-eater-review).",
+       "Systems are unchanged, including the tedious wound treatment (https://www.pcgamer.com/games/action/metal-gear-solid-delta-snake-eater-review); the online mode Fox Hunt arrived on 30 October 2025 (https://www.gematsu.com/2025/09/metal-gear-solid-delta-snake-eater-online-battle-mode-fox-hunt-launches-october-30) and had trouble finding matches by January 2026 (Gfinity, https://www.gfinityesports.com/article/metal-gear-solid-deltas-fox-hunt-multiplayer-is-already-practically-dead)."
+      ],
+      "verdict": "The pick for a first playthrough: the same game with a modern camera and controls, best on Xbox Series X or PC.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 3: Snake Eater (Master Collection Vol. 1)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Steam",
+       "Switch 2",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The original game with the Subsistence camera, on every current platform (https://purexbox.com/news/2023/11/metal-gear-solid-master-collection-vol-1-is-anything-but-masterful-says-digital-foundry)."
+      ],
+      "cons": [
+       "No Snake vs. Monkey, as in the HD Collection it is based on (https://www.siliconera.com/metal-gear-solid-hd-collection-has-monster-hunter-missions-but-no-snake-vs-monkey/)."
+      ],
+      "verdict": "The faithful alternative; see the MGS3 entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Your answer to the question about your favourite game at the start unlocks bonus camouflage (GamingBolt, https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks).",
+     "Shoot guards' radios to stop them calling for backup (https://gamingbolt.com/metal-gear-solid-delta-snake-eater-guide-15-useful-tips-and-tricks)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 12211,
+    "best": {
+     "name": "Metal Gear Acid (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A 2004 PSP spin-off that turns Metal Gear into a turn-based, grid-based card tactics game while keeping stealth at its centre. GameSpot liked the depth of its card system and its twisty story but warned of a steep learning curve, unclear tutorials, unforgiving difficulty and frame rate drops (https://gamespot.com/reviews/metal-gear-acid-review/1900-6120999/). It has not been re-released on modern systems; PC Gamer wanted it in Master Collection Vol. 2 and it was left out (https://www.pcgamer.com/games/action/konami-got-the-main-thing-right-with-metal-gear-solid-master-collection-vol-2-but-it-could-and-should-have-offered-so-much-more).",
+    "pros": [
+     "Deep card system with classic series weapons and characters as cards.",
+     "High replay value from ranks and card collecting."
+    ],
+    "cons": [
+     "Steep learning curve and unforgiving difficulty.",
+     "Not part of the main story."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Acid (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version worth considering.",
+      "avoid": null
+     }
+    ],
+    "skip": "A non-canon tactics spin-off; worth it only if you like card-based strategy.",
+    "requires": null
+   },
+   {
+    "game_id": 381,
+    "best": {
+     "name": "Metal Gear Solid: Portable Ops (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A 2006 PSP game set in 1970, after MGS3: Naked Snake escapes a South American base and builds a unit by knocking out enemy soldiers and recruiting them, an idea Peace Walker and The Phantom Pain later expanded. GameSpot called it one of the most ambitious PSP games, but found missions simple, recruits too alike and the controls complicated (https://gamespot.com/reviews/metal-gear-solid-portable-ops-review/1900-6162832/). It is not in either Master Collection (https://www.pcgamer.com/games/action/konami-got-the-main-thing-right-with-metal-gear-solid-master-collection-vol-2-but-it-could-and-should-have-offered-so-much-more).",
+    "pros": [
+     "The first version of the recruit-and-manage design behind Peace Walker and MGSV.",
+     "Ambitious multiplayer for its time (https://gamespot.com/reviews/metal-gear-solid-portable-ops-review/1900-6162832/)."
+    ],
+    "cons": [
+     "Plain environments and short, repetitive missions.",
+     "Its story is largely retold or superseded by Peace Walker."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid: Portable Ops (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: Peace Walker does the same ideas better and is the canonical follow-up to MGS3; only for completists with a PSP.",
+    "requires": null
+   },
+   {
+    "game_id": 7367,
+    "best": {
+     "name": "Metal Gear Online (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "MGS4's online multiplayer mode. Its servers closed on 12 June 2012 (MP1st, https://mp1st.com/2012/02/14/metal-gear-online-coming-to-an-end-on-june-12th/), and it is not part of the MGS4 Master Collection version (GamingBible, citing Konami, https://www.gamingbible.com/news/metal-gear-solid-4-multiplayer-removed-444063-20260215).",
+    "pros": [
+     "Stealth-focused team play that was unusual for an online shooter."
+    ],
+    "cons": [
+     "Servers closed in 2012."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Online (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "No longer playable.",
+      "avoid": null
+     }
+    ],
+    "skip": "The servers closed in 2012, so it can no longer be played.",
+    "requires": null
+   },
+   {
+    "game_id": 380,
+    "best": {
+     "name": "Metal Gear Solid 4: Guns of the Patriots (Master Collection Vol. 2)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "Switch 2"
+     ]
+    },
+    "why": "The 2008 PS3 game that closes Solid Snake's story: an aged Snake travels through war zones run by private military companies to stop Liquid Ocelot, and the game ties up threads from every earlier game. It has the series' most flexible gunplay and camouflage, very long cutscenes, and a finale that pays off decades of setup. For 18 years it was stuck on PS3; Master Collection Vol. 2 (27 August 2026) brought it to PS5, Xbox Series, Switch, Switch 2 and PC.",
+    "pros": [
+     "The OctoCamo suit and customisable weapons make it the most flexible of the classic games.",
+     "Returns to locations and characters from MGS1 to MGS3 to close the story."
+    ],
+    "cons": [
+     "Very long cutscenes, some over 30 minutes.",
+     "The war-zone acts leave less room for pure stealth than earlier games."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid 4: Guns of the Patriots (Master Collection Vol. 2)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Stable 60fps with a 4K output on PS5, Xbox Series X and PC, 1440p on Series S, and up to 1440p internal and 4K output at 60fps on Switch 2 (MP1st, https://mp1st.com/news/metal-gear-solid-master-collection-vol-2-resolution-frame-rates-all-platforms; Push Square, https://pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-2; Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch-2/metal-gear-solid-master-collection-vol-2).",
+       "Much shorter loading, with no mid-game installs; the smoke-break loading screens stay as an option; remappable controls with aiming on the triggers (Tom's Guide, https://www.tomsguide.com/au/gaming/metal-gear-solid-4-on-ps5-is-an-almost-perfect-port-of-my-favorite-ps3-exclusive; https://pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-2).",
+       "Includes the MGS4 Database and digital books (Gematsu, https://www.gematsu.com/2026/02/metal-gear-solid-master-collection-vol-2-announced-for-ps5-xbox-series-switch-2-switch-and-pc)."
+      ],
+      "cons": [
+       "No Metal Gear Online (https://www.gamingbible.com/news/metal-gear-solid-4-multiplayer-removed-444063-20260215).",
+       "Two cutscenes, including the Ocelot finger-gun scene, drop in resolution (https://pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-2)."
+      ],
+      "verdict": "The pick: the first port in 18 years, and better than the PS3 original in every way that matters.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 4 (Master Collection Vol. 2, Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Playable on Switch 1 (https://www.gematsu.com/2026/02/metal-gear-solid-master-collection-vol-2-announced-for-ps5-xbox-series-switch-2-switch-and-pc)."
+      ],
+      "cons": [
+       "30fps at 1080p docked and 720p handheld (MP1st, https://mp1st.com/news/metal-gear-solid-master-collection-vol-2-resolution-frame-rates-all-platforms)."
+      ],
+      "verdict": "Only if Switch 1 is your only option.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid 4: Guns of the Patriots (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original, and the only version that had Metal Gear Online, whose servers closed in 2012 (https://mp1st.com/2012/02/14/metal-gear-online-coming-to-an-end-on-june-12th/)."
+      ],
+      "cons": [
+       "Often struggled to hold 30fps (Push Square, https://pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-2); mandatory installs between acts and long loading (https://www.tomsguide.com/au/gaming/metal-gear-solid-4-on-ps5-is-an-almost-perfect-port-of-my-favorite-ps3-exclusive)."
+      ],
+      "verdict": "Superseded by the Master Collection.",
+      "avoid": "The Master Collection version runs twice as fast with far shorter loading."
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "A speedrunner found that the higher frame rate in the Master Collection makes one of the big boss fights much easier (GamesRadar, https://www.gamesradar.com/games/metal-gear/speedrunner-turns-one-of-metal-gear-solid-4s-biggest-bosses-into-a-total-pushover-using-the-power-of-master-collection-vol-2s-enhanced-framerate/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 382,
+    "best": {
+     "name": "Metal Gear Solid: Peace Walker (Master Collection Vol. 2)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "Switch 2"
+     ]
+    },
+    "why": "A 2010 PSP game that is a main-series entry in all but name (PC Gamer, https://www.pcgamer.com/games/action/konami-got-the-main-thing-right-with-metal-gear-solid-master-collection-vol-2-but-it-could-and-should-have-offered-so-much-more): in 1974 Big Boss builds a private army, Militaires Sans Frontieres, in Costa Rica, recruiting soldiers with the Fulton balloon and managing Mother Base between short missions. It is the direct ancestor of The Phantom Pain. Its bosses are vehicles with large health bars built for co-op, which can be a grind alone. Today the Master Collection version is the one to play.",
+    "pros": [
+     "Mother Base management and recruitment loop that MGSV later built on.",
+     "Short missions that suit both handheld play and co-op."
+    ],
+    "cons": [
+     "Repetitive missions, easy stealth thanks to the Fulton, and bosses with inflated health that seem made for co-op (Push Square, https://pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-2)."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid: Peace Walker (Master Collection Vol. 2)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "The HD Collection version with remappable buttons, at 4K and 60fps on PS5, Xbox Series X and PC and 60fps on Switch 2 (PlayStation Blog, https://blog.playstation.com/2026/02/12/metal-gear-solid-master-collection-vol-2-launches-aug-27-2026-on-ps5/; MP1st, https://mp1st.com/news/metal-gear-solid-master-collection-vol-2-resolution-frame-rates-all-platforms).",
+       "Keeps online co-op for 2 to 4 players and versus for up to 6 (https://blog.playstation.com/2026/02/12/metal-gear-solid-master-collection-vol-2-launches-aug-27-2026-on-ps5/).",
+       "Sold separately or with MGS4 and Ghost Babel (Nintendo Life, https://www.nintendolife.com/news/2026/02/psa-metal-gear-solid-4-is-the-headliner-but-master-collection-vol-2s-bonus-is-one-of-gbcs-best)."
+      ],
+      "cons": [
+       "Capped at 1080p on Switch 2; Nintendo Life wanted more from the hardware (https://www.nintendolife.com/reviews/nintendo-switch-2/metal-gear-solid-master-collection-vol-2).",
+       "Online play did not work during Push Square's review period (https://pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-2)."
+      ],
+      "verdict": "The pick: the console version's dual-stick controls at a high frame rate, on any current system.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid: Peace Walker (Master Collection Vol. 2, Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Playable on Switch 1."
+      ],
+      "cons": [
+       "30fps at 720p, docked and handheld (MP1st, https://mp1st.com/news/metal-gear-solid-master-collection-vol-2-resolution-frame-rates-all-platforms)."
+      ],
+      "verdict": "Fine for portable play on Switch 1.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid: Peace Walker HD Edition (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Adds dual-analog control of the camera and aiming, and the PS3 version can import PSP saves (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection).",
+       "Keeps the Monster Hunter bonus missions (https://www.siliconera.com/metal-gear-solid-hd-collection-has-monster-hunter-missions-but-no-snake-vs-monkey/)."
+      ],
+      "cons": [
+       "Not on the Vita version of the HD Collection (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection); TechRadar describes the collection as delisted (https://techradar.com/features/metal-gear-solid-wasnt-the-first-great-game-in-the-series)."
+      ],
+      "verdict": "Fine on that hardware, but superseded by the Master Collection.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid: Peace Walker (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The original handheld version with local co-op."
+      ],
+      "cons": [
+       "No second analog stick, so camera and aiming share awkward controls."
+      ],
+      "verdict": "For PSP owners only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 378,
+    "best": {
+     "name": "Metal Gear Rising: Revengeance (PC, Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "PlatinumGames' 2013 action game stars Raiden, now a cyborg, a few years after MGS4. It is a fast hack-and-slash built around Blade Mode, where you slice enemies along any angle you choose, and parrying, with some of the most memorable boss fights and music in the series. No stealth is required. The PC version is the most accessible way to play it today, since it is not in either Master Collection.",
+    "pros": [
+     "Blade Mode and parrying make combat precise and fast.",
+     "Boss fights with vocal rock themes that build to the finale."
+    ],
+    "cons": [
+     "Short campaign.",
+     "The parry has no dedicated button, which takes time to learn."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Rising: Revengeance (PC, Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Steady 60fps in gameplay with a full graphics menu; PCGamingWiki found it well optimised (https://community.pcgamingwiki.com/blog/features/port-reports/pc-report-metal-gear-rising-revengeance-r129/)."
+      ],
+      "cons": [
+       "Capped at 1080p, cutscenes are heavily compressed and run at 30fps, mouse control is weak, and some HDMI setups lock it to 24Hz unless run borderless (PCGamingWiki, https://community.pcgamingwiki.com/blog/features/port-reports/pc-report-metal-gear-rising-revengeance-r129/)."
+      ],
+      "verdict": "The pick, played with a controller.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Rising: Revengeance (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original console release."
+      ],
+      "cons": [
+       "Older hardware; not available natively on current consoles."
+      ],
+      "verdict": "Fine on a PS3 or 360; otherwise play on PC.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5328,
+    "best": {
+     "name": "Metal Gear Solid V: Ground Zeroes (PS4)",
+     "platforms": [
+      "PS4"
+     ]
+    },
+    "why": "A 2014 prologue to The Phantom Pain, set in 1975: Big Boss infiltrates a Cuban prison camp to rescue two prisoners. The main mission takes about an hour or two, and the rest is side missions in the same base. It introduced the Fox Engine's open stealth play and leads directly into The Phantom Pain's opening.",
+    "pros": [
+     "A dense, well-built base that rewards replaying with different approaches.",
+     "Sets up the events of The Phantom Pain."
+    ],
+    "cons": [
+     "Very short for a standalone game.",
+     "One of its tapes contains disturbing content."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid V: Ground Zeroes (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "1080p at 60fps, the best console specs at launch (Gematsu, https://gematsu.com/2014/02/metal-gear-solid-v-ground-zeroes-runs-1080p-playstation-4-720p-xbox-one-60-fps).",
+       "Includes the Deja Vu bonus mission, a tribute to MGS1 (Destructoid, https://www.destructoid.com/so-how-do-the-two-platform-exclusive-ground-zeroes-missions-compare/)."
+      ],
+      "cons": [
+       "Jamais Vu, the other bonus mission, was an Xbox exclusive at launch (https://www.destructoid.com/so-how-do-the-two-platform-exclusive-ground-zeroes-missions-compare/)."
+      ],
+      "verdict": "The pick on console.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid V: Ground Zeroes (Xbox One)",
+      "platforms": [
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "60fps, with the Jamais Vu bonus mission (https://gematsu.com/2014/02/metal-gear-solid-v-ground-zeroes-runs-1080p-playstation-4-720p-xbox-one-60-fps; https://www.destructoid.com/so-how-do-the-two-platform-exclusive-ground-zeroes-missions-compare/)."
+      ],
+      "cons": [
+       "720p at launch (https://gematsu.com/2014/02/metal-gear-solid-v-ground-zeroes-runs-1080p-playstation-4-720p-xbox-one-60-fps)."
+      ],
+      "verdict": "Fine on Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid V: Ground Zeroes (PC, Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on the same Fox Engine with PC settings."
+      ],
+      "cons": [
+       "No PC-specific review was checked for this guide."
+      ],
+      "verdict": "A reasonable alternative on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid V: Ground Zeroes (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the newer consoles' versions on each platform."
+      ],
+      "cons": [
+       "720p at 30fps (https://gematsu.com/2014/02/metal-gear-solid-v-ground-zeroes-runs-1080p-playstation-4-720p-xbox-one-60-fps)."
+      ],
+      "verdict": "Only on that older hardware.",
+      "avoid": "Half the frame rate of the PS4 and Xbox One versions."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1985,
+    "best": {
+     "name": "Metal Gear Solid V: The Phantom Pain (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 2015 finale of Kojima's Konami era: in 1984 Big Boss wakes from a coma and rebuilds his army in Afghanistan and Africa. It has the series' best stealth sandbox, with open maps, a buddy system, day and night cycles and a Mother Base that grows with every soldier you extract. Its story is fragmented and visibly unfinished in its last chapter, but the play is the high point of the series.",
+    "pros": [
+     "The most freedom in any Metal Gear: every outpost can be approached in many ways.",
+     "Buddies, weather and Mother Base upgrades keep the play varied for dozens of hours."
+    ],
+    "cons": [
+     "Chapter 2 repeats earlier missions on harder settings, and the story ends without some of its planned content.",
+     "Long silences between story beats; the plot is mostly told through cassette tapes."
+    ],
+    "versions": [
+     {
+      "name": "Metal Gear Solid V: The Phantom Pain (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "60fps on PS4 with denser detail than PS3 (Push Square, https://pushsquare.com/news/2015/08/how_does_metal_gear_solid_v_compare_between_ps4_and_ps3).",
+       "Online services, including the Forward Operating Base mode, are still running on PS4 and Xbox One (GameSpot, https://gamespot.com/articles/metal-gear-solid-v-servers-are-shutting-down-for-older-systems-in-may-2022/1100-6495790/)."
+      ],
+      "cons": [
+       "The online base-invasion layer pushes microtransactions and can be ignored, but some resources depend on it."
+      ],
+      "verdict": "The pick: the full game with online features still working.",
+      "avoid": null
+     },
+     {
+      "name": "Metal Gear Solid V: The Phantom Pain (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Push Square found the PS3 version still detailed, without a gigantic gap to PS4 (https://pushsquare.com/news/2015/08/how_does_metal_gear_solid_v_compare_between_ps4_and_ps3)."
+      ],
+      "cons": [
+       "Online servers, including Metal Gear Online, closed on 31 May 2022 (GameSpot, https://gamespot.com/articles/metal-gear-solid-v-servers-are-shutting-down-for-older-systems-in-may-2022/1100-6495790/).",
+       "Blurrier image than PS4 (https://pushsquare.com/news/2015/08/how_does_metal_gear_solid_v_compare_between_ps4_and_ps3)."
+      ],
+      "verdict": "Only on that older hardware.",
+      "avoid": "Online features are gone since 2022 (https://gamespot.com/articles/metal-gear-solid-v-servers-are-shutting-down-for-older-systems-in-may-2022/1100-6495790/)."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first, each in its recommended version. Delta takes MGS3's place, The Twin Snakes is left out in favour of the original, and the minor spin-offs are left out.",
+    "games": [
+     {
+      "game_id": 374,
+      "note": "Master Collection Vol. 1 (MSX2 version)."
+     },
+     {
+      "game_id": 377,
+      "note": "In the same app as Metal Gear."
+     },
+     {
+      "game_id": 375,
+      "note": "Master Collection Vol. 1; VR Missions are included if you want more."
+     },
+     {
+      "game_id": 5600,
+      "note": "Optional non-canon handheld game, a bonus in Vol. 2."
+     },
+     {
+      "game_id": 376,
+      "note": null
+     },
+     {
+      "game_id": 250634,
+      "note": "Delta, the 2025 remake, in MGS3's place; the Master Collection version is the faithful alternative."
+     },
+     {
+      "game_id": 380,
+      "note": null
+     },
+     {
+      "game_id": 382,
+      "note": null
+     },
+     {
+      "game_id": 378,
+      "note": "Optional action spin-off."
+     },
+     {
+      "game_id": 5328,
+      "note": "Play right before The Phantom Pain."
+     },
+     {
+      "game_id": 1985,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Metal Gear's story was written in release order, and each game assumes you know the earlier ones: Metal Gear 2's events are the backstory of MGS1, MGS2 rewrites what MGS1 seemed to be about, MGS3's prequel twists only matter once you know who Big Boss becomes, and MGS4 closes threads from all three. The 8-bit games are short and come in the same collection as MGS1, and the play improves at each step: MGS2's first-person aiming and smarter guards, MGS3's camouflage and survival, MGS4's flexible gunplay, then Peace Walker's base building leading to MGSV's open maps. Playing MGSV's sandbox first would make MGS1 to MGS3 feel cramped."
+   },
+   {
+    "kind": "story",
+    "label": "Story order (chronological)",
+    "why": "The events in the order they happen, from 1964 onward. It suits a second playthrough; on a first, MGS3 and the Big Boss games spoil reveals that the Solid Snake games set up.",
+    "games": [
+     {
+      "game_id": 250634,
+      "note": "Or MGS3 in the Master Collection."
+     },
+     {
+      "game_id": 381,
+      "note": "Optional, PSP only."
+     },
+     {
+      "game_id": 382,
+      "note": null
+     },
+     {
+      "game_id": 5328,
+      "note": null
+     },
+     {
+      "game_id": 1985,
+      "note": null
+     },
+     {
+      "game_id": 374,
+      "note": null
+     },
+     {
+      "game_id": 377,
+      "note": null
+     },
+     {
+      "game_id": 375,
+      "note": null
+     },
+     {
+      "game_id": 376,
+      "note": null
+     },
+     {
+      "game_id": 380,
+      "note": null
+     },
+     {
+      "game_id": 378,
+      "note": "Set after MGS4."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Master Collection Vol. 1 is split into several apps (Metal Gear 1 and 2 together, MGS, MGS2, MGS3 and a bonus app), and extras such as the NES games and graphic novels are spread between them (Push Square, https://www.pushsquare.com/reviews/ps5/metal-gear-solid-master-collection-vol-1).",
+   "On Switch, the physical Vol. 1 cartridge holds only the 8-bit games; MGS1 to 3 are downloads (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/metal-gear-solid-master-collection-vol-1). The Switch 1 versions of MGS2, MGS3, MGS4 and Peace Walker run at 30fps; Switch 2 runs all of them at 60fps after updates (https://kotaku.com/the-metal-gear-solid-master-collection-finally-runs-at-60fps-on-switch-2-2000668726; https://mp1st.com/news/metal-gear-solid-master-collection-vol-2-resolution-frame-rates-all-platforms).",
+   "Ghost Babel is only included when you buy the full Vol. 2 bundle (Nintendo Life, https://www.nintendolife.com/news/2026/02/psa-metal-gear-solid-4-is-the-headliner-but-master-collection-vol-2s-bonus-is-one-of-gbcs-best)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "The 2025 game listed as 'Metal Gear' (id 344546) could not be identified; it is left out.",
+   "Metal Gear Acid 2, Portable Ops Plus, Metal Gear Solid Mobile and Metal Gear Survive were not researched and are left out (Survive and Portable Ops Plus are weak by score).",
+   "Whether the Master Collection's MGS3 includes Snake vs. Monkey is not confirmed; the HD Collection it is based on cut it.",
+   "Whether the PS4 version of Master Collection Vol. 1 matches PS5 in resolution and frame rate after the 2.0 update was not checked.",
+   "Peace Walker's handheld resolution on Switch 2 differs between sources (MP1st lists 1080p, Nintendo Life says 720p).",
+   "Delta's Xbox Snake vs. Monkey swap to Bomberman comes from a single PCGamesN article.",
+   "Delta's PC performance was not checked in a dedicated analysis; only PC Gamer's review build notes are used.",
+   "Whether the PC versions of Ground Zeroes include both Deja Vu and Jamais Vu, and whether MGSV's FOB servers are still up on PC in December 2026, was not confirmed.",
+   "Rising's console frame rate and resolution were not compared directly with PC.",
+   "The PS1 VR Missions disc's European name and requirements (Special Missions) were not confirmed.",
+   "Whether the HD Collection is still sold on any store in December 2026 relies on TechRadar describing it as delisted."
+  ]
+ }
+]
