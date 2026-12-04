@@ -1,0 +1,1382 @@
+[
+ {
+  "id": 552,
+  "franchise": "Persona",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Atlus's spin-off of Shin Megami Tensei about teenagers who summon Personas, manifestations of their inner selves. Persona 1 and the two-part Persona 2 are traditional dungeon crawlers with demon negotiation; Persona 3 (2006) introduced the school calendar and social links that made the series famous, and Persona 4 and 5 refined it. Every numbered game from 3 on is a separate story, so they can be played in any order, while Persona 2's two halves belong together. Around the main games are fighting, rhythm, dungeon-crawling, action and tactics spin-offs, mostly starring the Persona 3, 4 and 5 casts.",
+  "evolution": [
+   {
+    "period": "1996-2000",
+    "title": "Dungeon crawlers",
+    "text": "Revelations: Persona grew out of Shin Megami Tensei if... and was heavily altered for its 1996 English release (https://megatenwiki.com/wiki/Persona_1). Persona 2 came in two halves; only Eternal Punishment reached the West on PS1 (https://blog.playstation.com/2013/02/25/persona-2-eternal-punishment-hits-psn-tomorrow/comment-page-1/)."
+   },
+   {
+    "period": "2006-2012",
+    "title": "School calendar and social links",
+    "text": "Persona 3 and 4 turned the series into a mix of school life and dungeon crawling, then were expanded as FES, Portable and Golden (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/; https://megamitensei.fandom.com/wiki/Persona_4_Golden). The PSP remakes of 1 and 2 followed."
+   },
+   {
+    "period": "2012-2020",
+    "title": "Persona 5 and the spin-off boom",
+    "text": "Arena fighters, Persona Q dungeon crawlers, dancing games and Persona 5 (2016) with its Royal version (https://www.pushsquare.com/guides/persona-5-royal-changes-all-differences-compared-to-persona-5)."
+   },
+   {
+    "period": "2020-2026",
+    "title": "Every platform, and remakes",
+    "text": "Persona 4 Golden reached Steam in 2020 and every console in 2023 (https://megamitensei.fandom.com/wiki/Persona_4_Golden), Persona 3 Reload remade the third game in 2024 (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared), and Persona 4 Revival is due in February 2027 (https://www.gematsu.com/2026/06/persona-4-revival-launches-february-18-2027). Persona 6 was announced in June 2026 for Xbox Series and PC with no date (https://videogameschronicle.com/news/persona-6-announced-xbox-games-showcase-2026/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 9927,
+   "why": "Persona 5 Royal is the most polished game in the series, sold on every current system, and needs no knowledge of the others. Persona 4 Golden is the shorter, warmer alternative."
+  },
+  "games": [
+   {
+    "game_id": 240506,
+    "best": {
+     "name": "Shin Megami Tensei: Persona (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Students in the town of Mikage-cho are given Personas, alter egos that fight for them, after playing a fortune-telling game, and must stop a corporation's experiment that warps the town. A first-person dungeon crawler with demon negotiation that grew out of Shin Megami Tensei if.... The PSP remake is the version to play.",
+    "pros": [
+     "The origin of the Persona idea and of Philemon and the Velvet Room.",
+     "The PSP translation and Snow Queen Quest make it a full game."
+    ],
+    "cons": [
+     "Slow, maze-heavy dungeons and dated grind, even on PSP."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Persona (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "Undoes the Western changes of the PS1 release with a new script closer to the Japanese, and translates the Snow Queen Quest that the PS1 version cut (https://megatenwiki.com/wiki/Persona_1).",
+       "Adds running in dungeons, rebalanced demons and Personas, a 16:9 interface, a difficulty choice and a tweaked encounter rate (https://megatenwiki.com/wiki/Persona_1; https://www.siliconera.com/whats-new-in-persona-for-psp/).",
+       "Atlus said its PSP Persona games stay on sale on the PS3 and Vita stores after the PSP store closed (https://www.siliconera.com/atlus-confirms-its-psp-games-still-available-on-ps3-and-vita-stores/)."
+      ],
+      "cons": [
+       "Shoji Meguro's new soundtrack has fewer songs than the original, and some players prefer the PS1 music (https://megatenwiki.com/wiki/Persona_1).",
+       "No version on modern hardware (https://www.escapistmagazine.com/where-to-play-all-persona-games-legally/)."
+      ],
+      "verdict": "The version to play: complete, faithful and easier on the player.",
+      "avoid": null
+     },
+     {
+      "name": "Revelations: Persona (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original soundtrack.",
+       "Included on the PlayStation Classic mini console in 2018, the game's first European release (https://megatenwiki.com/wiki/Persona_1)."
+      ],
+      "cons": [
+       "The North American release renamed the town, gave most of the cast Western names and new looks, and cut the Snow Queen Quest (https://megatenwiki.com/wiki/Persona_1).",
+       "Slower and more punishing than the PSP version."
+      ],
+      "verdict": "For the original music and as a curiosity.",
+      "avoid": "Cut and heavily altered in English; the PSP version restores everything."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 21842,
+    "best": {
+     "name": "Shin Megami Tensei: Persona (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "The 2009 PSP remake of Revelations: Persona, with a faithful new translation, the Snow Queen Quest restored and many comfort changes (https://megatenwiki.com/wiki/Persona_1). See the Revelations: Persona entry for the comparison.",
+    "pros": [
+     "The only complete English version of the first Persona."
+    ],
+    "cons": [
+     "Still the oldest-feeling game in the series."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Persona (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "Undoes the Western changes of the PS1 release with a new script closer to the Japanese, and translates the Snow Queen Quest that the PS1 version cut (https://megatenwiki.com/wiki/Persona_1).",
+       "Adds running in dungeons, rebalanced demons and Personas, a 16:9 interface, a difficulty choice and a tweaked encounter rate (https://megatenwiki.com/wiki/Persona_1; https://www.siliconera.com/whats-new-in-persona-for-psp/).",
+       "Atlus said its PSP Persona games stay on sale on the PS3 and Vita stores after the PSP store closed (https://www.siliconera.com/atlus-confirms-its-psp-games-still-available-on-ps3-and-vita-stores/)."
+      ],
+      "cons": [
+       "Shoji Meguro's new soundtrack has fewer songs than the original, and some players prefer the PS1 music (https://megatenwiki.com/wiki/Persona_1).",
+       "No version on modern hardware (https://www.escapistmagazine.com/where-to-play-all-persona-games-legally/)."
+      ],
+      "verdict": "The version to play: complete, faithful and easier on the player.",
+      "avoid": null
+     },
+     {
+      "name": "Revelations: Persona (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original soundtrack.",
+       "Included on the PlayStation Classic mini console in 2018, the game's first European release (https://megatenwiki.com/wiki/Persona_1)."
+      ],
+      "cons": [
+       "The North American release renamed the town, gave most of the cast Western names and new looks, and cut the Snow Queen Quest (https://megatenwiki.com/wiki/Persona_1).",
+       "Slower and more punishing than the PSP version."
+      ],
+      "verdict": "For the original music and as a curiosity.",
+      "avoid": "Cut and heavily altered in English; the PSP version restores everything."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 11453,
+    "best": {
+     "name": "Shin Megami Tensei: Persona 2: Innocent Sin (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Tatsuya Suou and his friends at Seven Sisters High face a figure called the Joker while rumours in Sumaru City start coming true. A turn-based RPG with a much better story than the first game. It ends on a cliffhanger that Eternal Punishment resolves.",
+    "pros": [
+     "Rumour system: spreading gossip changes shops, weapons and events.",
+     "A strong cast and a story that sets up its sequel."
+    ],
+    "cons": [
+     "High encounter rate and slow battles (https://www.rpgsite.net/review/3041-shin-megami-tensei-persona-2-innocent-sin-review)."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Persona 2: Innocent Sin (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "The first Western release, with a new translation (https://www.rpgfan.com/review/shin-megami-tensei-persona-2-innocent-sin-psp/).",
+       "Adds Climax Theater episodes, a new Charisma Classroom quest, a new world map and cut-in animations (https://www.rpgsite.net/review/3041-shin-megami-tensei-persona-2-innocent-sin-review; https://www.siliconera.com/all-of-the-new-features-in-persona-2-innocent-sin-summarized-in-one-video/)."
+      ],
+      "cons": [
+       "The scenario editor for Climax Theater was removed from the Western release (https://www.rpgsite.net/review/3041-shin-megami-tensei-persona-2-innocent-sin-review).",
+       "Only minor visual touch-ups over the PS1 game."
+      ],
+      "verdict": "The only English version and the one to play.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 2: Innocent Sin (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The 1999 original."
+      ],
+      "cons": [
+       "Japanese only (https://www.rpgsite.net/review/3041-shin-megami-tensei-persona-2-innocent-sin-review)."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 11454,
+    "best": {
+     "name": "Persona 2: Eternal Punishment (PS1, PSone Classic)",
+     "platforms": [
+      "PS1",
+      "PS3"
+     ]
+    },
+    "why": "The direct sequel to Innocent Sin, told from Maya Amano's side in a changed world. It came to the West on PS1 in 2000 while Innocent Sin did not, and in the 2010s the reverse happened on PSP.",
+    "pros": [
+     "Concludes the Persona 2 story; play it right after Innocent Sin.",
+     "Rumour system returns with a more grown-up cast."
+    ],
+    "cons": [
+     "Same slow battles as Innocent Sin.",
+     "The best version, the PSP remake, never got an official English release."
+    ],
+    "versions": [
+     {
+      "name": "Persona 2: Eternal Punishment (PS1, PSone Classic)",
+      "platforms": [
+       "PS1",
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "The only official English version; it came to PSN as a PSone Classic in 2013 (https://blog.playstation.com/2013/02/25/persona-2-eternal-punishment-hits-psn-tomorrow/comment-page-1/)."
+      ],
+      "cons": [
+       "Lacks the PSP remake's improvements.",
+       "Was not Vita-compatible at launch on PSN (https://www.rpgsite.net/news/2207-persona-2-ps1-classic-missing-vita-compatibility)."
+      ],
+      "verdict": "The way to play it in English with an official translation.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 2: Eternal Punishment (PSP, 2012)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The remake matching the PSP Innocent Sin, with an English fan translation (https://gamebrew.org/wiki/Persona_2:_Eternal_Punishment_PSP_-_English_Translation)."
+      ],
+      "cons": [
+       "Japanese only officially; Atlus did not localise it, which is why the PS1 version went to PSN (https://blog.playstation.com/2013/02/25/persona-2-eternal-punishment-hits-psn-tomorrow/comment-page-1/)."
+      ],
+      "verdict": "For players comfortable with a fan translation who want the matching remake.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 230226,
+    "best": {
+     "name": "Persona 2: Eternal Punishment (PS1, PSone Classic)",
+     "platforms": [
+      "PS1",
+      "PS3"
+     ]
+    },
+    "why": "The 2012 PSP remake of Eternal Punishment, released only in Japan. A fan translation exists (https://github.com/sayucchin/P2-EP-PSP). See the Eternal Punishment entry for the comparison.",
+    "pros": [
+     "Matches the PSP Innocent Sin's presentation."
+    ],
+    "cons": [
+     "No official English release."
+    ],
+    "versions": [
+     {
+      "name": "Persona 2: Eternal Punishment (PS1, PSone Classic)",
+      "platforms": [
+       "PS1",
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "The only official English version; it came to PSN as a PSone Classic in 2013 (https://blog.playstation.com/2013/02/25/persona-2-eternal-punishment-hits-psn-tomorrow/comment-page-1/)."
+      ],
+      "cons": [
+       "Lacks the PSP remake's improvements.",
+       "Was not Vita-compatible at launch on PSN (https://www.rpgsite.net/news/2207-persona-2-ps1-classic-missing-vita-compatibility)."
+      ],
+      "verdict": "The way to play it in English with an official translation.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 2: Eternal Punishment (PSP, 2012)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The remake matching the PSP Innocent Sin, with an English fan translation (https://gamebrew.org/wiki/Persona_2:_Eternal_Punishment_PSP_-_English_Translation)."
+      ],
+      "cons": [
+       "Japanese only officially; Atlus did not localise it, which is why the PS1 version went to PSN (https://blog.playstation.com/2013/02/25/persona-2-eternal-punishment-hits-psn-tomorrow/comment-page-1/)."
+      ],
+      "verdict": "For players comfortable with a fan translation who want the matching remake.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 9577,
+    "best": {
+     "name": "Persona 3 Reload (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A transfer student in Iwatodai learns about the Dark Hour, a hidden hour each night, and joins a school club that climbs the tower Tartarus. Persona 3 split the series into school days with social links and nights in randomly generated dungeons. No single version has everything: Reload is the best way in, Portable alone has the female protagonist and FES or Reload's DLC has The Answer (https://www.escapistmagazine.com/persona-3-reload-never-have-a-definitive-version-and-that-sucks/).",
+    "pros": [
+     "A strong theme about death and a memorable final month.",
+     "The calendar and social links that Persona 4 and 5 built on."
+    ],
+    "cons": [
+     "Tartarus is one long tower and gets repetitive.",
+     "Content split across versions."
+    ],
+    "versions": [
+     {
+      "name": "Persona 3 Reload (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A full Persona 5-style remake; on PS5 it runs at 4K and 60fps with ray-traced reflections, with Xbox Series X close behind (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared).",
+       "Adds Linked Episodes and party hangouts that unlock passive bonuses (https://www.windowscentral.com/gaming/7-tips-and-tricks-for-persona-3-reload-i-wish-i-knew-before-playing)."
+      ],
+      "cons": [
+       "No female protagonist and some social links missing (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/).",
+       "The Answer is only available as Episode Aigis in a $35 Expansion Pass (https://www.gameinformer.com/xbox-partner-preview/2024/03/06/persona-3-reload-expansion-pass-adds-episode-aegis-the-answer-fes)."
+      ],
+      "verdict": "The best first way to play Persona 3.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 Reload (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Since a December 2025 patch, docked play has a 60fps mode with fixed frame pacing (https://www.nintendolife.com/news/2025/12/persona-3-reload-switch-2-performance-update-now-live-targets-60fps-in-docked-mode)."
+      ],
+      "cons": [
+       "30fps in handheld, no ray tracing, and the physical edition is a Game-Key Card (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared; https://www.gamesradar.com/games/persona/persona-3-reload-switch-2-excitement-has-been-immediately-dampened-by-game-key-cards-and-the-usd35-expansion-not-being-included-in-the-usd90-premium-edition-thanks-for-saving-my-money-atlus)."
+      ],
+      "verdict": "Fine for Nintendo players now; RPG Site recommends it without major caveats after the patch (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared).",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 Reload (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The PS4 version includes a free PS5 upgrade (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared)."
+      ],
+      "cons": [
+       "30fps with slow loading (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared)."
+      ],
+      "verdict": "Only if you have no newer system.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 Portable (Switch, PS4, Xbox, Steam)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The only version with the female protagonist's route, which has its own social links (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/).",
+       "Cheap and a rock-solid 60fps on Switch (https://www.nintendolife.com/reviews/switch-eshop/persona-3-portable)."
+      ],
+      "cons": [
+       "Explores town through a visual-novel style cursor instead of walking around, has no The Answer and no manual skill inheritance; Nintendo Life gave it 7/10 (https://www.nintendolife.com/reviews/switch-eshop/persona-3-portable)."
+      ],
+      "verdict": "Play it after Reload for the female protagonist's route.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 FES (PS2, PS2 Classic on PS3)",
+      "platforms": [
+       "PS2",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Includes The Answer, a playable epilogue with Aigis, plus quality-of-life fixes over the original (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/).",
+       "Playable on PS3 (https://www.escapistmagazine.com/where-to-play-all-persona-games-legally/)."
+      ],
+      "cons": [
+       "You cannot directly control party members, and it is old and slow next to Reload."
+      ],
+      "verdict": "For players who want The Answer without buying the Reload expansion.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 (PS2, 2006)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "No The Answer and no party control; Siliconera says to skip it (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/)."
+      ],
+      "verdict": "No reason to pick it.",
+      "avoid": "FES contains everything in it and more."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Register Personas in the compendium before fusing so you can buy them back with their skills later (https://www.windowscentral.com/gaming/7-tips-and-tricks-for-persona-3-reload-i-wish-i-knew-before-playing).",
+     "In Reload, Twilight Fragments are limited; save them for locked chests (same source)."
+    ]
+   },
+   {
+    "game_id": 252647,
+    "best": {
+     "name": "Persona 3 Reload (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2024 remake of Persona 3 in Persona 5's style, on every current system including a Switch 2 version from October 2025 (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared). It is the best first version but lacks the female protagonist, and The Answer is paid DLC. See the Persona 3 entry for the full comparison.",
+    "pros": [
+     "Modern combat, voice acting for the social links and new party hangouts."
+    ],
+    "cons": [
+     "Some social links and Portable's female protagonist are gone (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/)."
+    ],
+    "versions": [
+     {
+      "name": "Persona 3 Reload (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A full Persona 5-style remake; on PS5 it runs at 4K and 60fps with ray-traced reflections, with Xbox Series X close behind (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared).",
+       "Adds Linked Episodes and party hangouts that unlock passive bonuses (https://www.windowscentral.com/gaming/7-tips-and-tricks-for-persona-3-reload-i-wish-i-knew-before-playing)."
+      ],
+      "cons": [
+       "No female protagonist and some social links missing (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/).",
+       "The Answer is only available as Episode Aigis in a $35 Expansion Pass (https://www.gameinformer.com/xbox-partner-preview/2024/03/06/persona-3-reload-expansion-pass-adds-episode-aegis-the-answer-fes)."
+      ],
+      "verdict": "The best first way to play Persona 3.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 Reload (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Since a December 2025 patch, docked play has a 60fps mode with fixed frame pacing (https://www.nintendolife.com/news/2025/12/persona-3-reload-switch-2-performance-update-now-live-targets-60fps-in-docked-mode)."
+      ],
+      "cons": [
+       "30fps in handheld, no ray tracing, and the physical edition is a Game-Key Card (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared; https://www.gamesradar.com/games/persona/persona-3-reload-switch-2-excitement-has-been-immediately-dampened-by-game-key-cards-and-the-usd35-expansion-not-being-included-in-the-usd90-premium-edition-thanks-for-saving-my-money-atlus)."
+      ],
+      "verdict": "Fine for Nintendo players now; RPG Site recommends it without major caveats after the patch (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared).",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 Reload (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The PS4 version includes a free PS5 upgrade (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared)."
+      ],
+      "cons": [
+       "30fps with slow loading (https://www.rpgsite.net/feature/19330-which-is-the-best-version-of-the-persona-3-reload-switch-2-ps5-xbox-pc-ps4-and-more-compared)."
+      ],
+      "verdict": "Only if you have no newer system.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 Portable (Switch, PS4, Xbox, Steam)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The only version with the female protagonist's route, which has its own social links (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/).",
+       "Cheap and a rock-solid 60fps on Switch (https://www.nintendolife.com/reviews/switch-eshop/persona-3-portable)."
+      ],
+      "cons": [
+       "Explores town through a visual-novel style cursor instead of walking around, has no The Answer and no manual skill inheritance; Nintendo Life gave it 7/10 (https://www.nintendolife.com/reviews/switch-eshop/persona-3-portable)."
+      ],
+      "verdict": "Play it after Reload for the female protagonist's route.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 FES (PS2, PS2 Classic on PS3)",
+      "platforms": [
+       "PS2",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Includes The Answer, a playable epilogue with Aigis, plus quality-of-life fixes over the original (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/).",
+       "Playable on PS3 (https://www.escapistmagazine.com/where-to-play-all-persona-games-legally/)."
+      ],
+      "cons": [
+       "You cannot directly control party members, and it is old and slow next to Reload."
+      ],
+      "verdict": "For players who want The Answer without buying the Reload expansion.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3 (PS2, 2006)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "No The Answer and no party control; Siliconera says to skip it (https://www.siliconera.com/what-are-the-differences-between-the-persona-3-games/)."
+      ],
+      "verdict": "No reason to pick it.",
+      "avoid": "FES contains everything in it and more."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Spend time with party members: Linked Episodes unlock passive bonuses, and Fuuka's are especially useful (https://www.windowscentral.com/gaming/7-tips-and-tricks-for-persona-3-reload-i-wish-i-knew-before-playing)."
+    ]
+   },
+   {
+    "game_id": 9600,
+    "best": {
+     "name": "Persona 4 Golden (PS4, Xbox, Steam)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "A city teenager spends a year in the country town of Inaba, where people die after appearing on a TV channel at midnight, and investigates with friends by jumping into the TV. The warmest Persona: a murder mystery with a close cast. Golden is the complete version, sold on most systems. A full remake, Persona 4 Revival, is due on PS5, Xbox Series and PC on 18 February 2027 and on Switch 2 on 20 May 2027 (https://www.gematsu.com/2026/06/persona-4-revival-launches-february-18-2027; https://gematsu.com/2026/09/persona-4-revival-coming-to-switch-2-on-may-20-2027).",
+    "pros": [
+     "A likeable cast and small-town year that many fans rate the best in the series.",
+     "Clear, quick dungeons with a mystery to solve."
+    ],
+    "cons": [
+     "Dungeons are simple, randomly generated corridors.",
+     "Slow start before the first dungeon."
+    ],
+    "versions": [
+     {
+      "name": "Persona 4 Golden (PS4, Xbox, Steam)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Golden adds Marie and Adachi social links, a winter epilogue, a new bad ending, scooter trips, Ultimate Personas, difficulty presets and many events (https://megamitensei.fandom.com/wiki/Persona_4_Golden).",
+       "On Steam the frame rate is unlocked and the render scale goes up to 200% (https://www.pcgamer.com/persona-4-golden-pc-requirements-performance)."
+      ],
+      "cons": [
+       "The Steam port had crashes, motion blur that cannot be turned off and Denuvo (https://www.pcgamer.com/persona-4-golden-pc-requirements-performance).",
+       "Golden removed a few original items and the riverbed trading (https://megamitensei.fandom.com/wiki/Persona_4_Golden)."
+      ],
+      "verdict": "The complete version of Persona 4, on most current systems.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 4 Golden (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Runs without noticeable frame-rate or resolution drops; Nintendo Life gave it 9/10 (https://www.nintendolife.com/reviews/switch-eshop/persona-4-golden).",
+       "Runs well on Switch 2 too, slightly soft in handheld (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "cons": [
+       "Visuals are dated, and there is no Switch 2 upgrade."
+      ],
+      "verdict": "Just as good for handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 4 Golden (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The 2012 original Golden release."
+      ],
+      "cons": [
+       "Lower resolution than the later ports and on a dead handheld."
+      ],
+      "verdict": "Only for Vita owners.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 4 (PS2, PS2 Classic on PS3)",
+      "platforms": [
+       "PS2",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The 2008 original, reissued on PS3 in 2014 for $10 (https://www.gematsu.com/2014/04/persona-4-hits-psn-via-ps2-classics-next-week).",
+       "Keeps Chie's and Teddie's original English voice actors, who were recast in Golden (https://megamitensei.fandom.com/wiki/Persona_4_Golden)."
+      ],
+      "cons": [
+       "Missing all of Golden's content and fixes."
+      ],
+      "verdict": "Only for the original voices.",
+      "avoid": "Golden is better in almost every way."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Max Marie's social link by December to unlock Golden's bonus dungeon (https://www.pcgamer.com/persona-4-golden-tips/).",
+     "Finish each dungeon early to free up days, and clear December's dungeon by the 22nd to get the Christmas Eve event (same source).",
+     "Cover Light and Dark weaknesses: Hama and Mudo spells can kill a party member instantly (same source)."
+    ]
+   },
+   {
+    "game_id": 9927,
+    "best": {
+     "name": "Persona 5 Royal (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A transferred student in Tokyo forms the Phantom Thieves, who enter the twisted inner worlds of corrupt adults to steal their hearts. The series' most stylish game, with designed dungeons instead of random ones. Royal is the definitive version on every current system.",
+    "pros": [
+     "Hand-built Palaces with real puzzles and stealth.",
+     "Superb style, interface and soundtrack."
+    ],
+    "cons": [
+     "Very long (Royal adds a whole extra act).",
+     "The middle of the story drags."
+    ],
+    "versions": [
+     {
+      "name": "Persona 5 Royal (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Royal adds Kasumi, a third semester with a new Palace, new confidants and endings, Kichijoji, the Thieves Den, a grappling hook, reworked Palaces and about 30 new songs (https://www.pushsquare.com/guides/persona-5-royal-changes-all-differences-compared-to-persona-5).",
+       "On PS5 it runs at native 4K and 60fps with all DLC included (https://www.pushsquare.com/guides/persona-5-royal-changes-all-differences-compared-to-persona-5; https://pushsquare.com/news/2022/11/see-how-persona-5-royal-on-ps5-compares-in-latest-digital-foundry-tech-test)."
+      ],
+      "cons": [
+       "Barely looks better than the PS4 version, and PS4 saves do not transfer (https://www.destructoid.com/impressions-persona-5-royal-ps5-xbox-pc-switch/)."
+      ],
+      "verdict": "The best version: everything in Persona 5 plus a large final act.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 5 Royal (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The complete game, portable, locked at 30fps with quick loading (https://nintendolife.com/news/2022/11/video-digital-foundrys-technical-analysis-of-persona-5-royal-on-switch)."
+      ],
+      "cons": [
+       "1440x810 docked and 960x540 handheld, with clearly worse textures and shadows than PS4 (same source).",
+       "No Switch 2 upgrade; still blurry on Switch 2 (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "verdict": "Fine if you want to play handheld.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 5 Royal (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The 2019/2020 original Royal release, complete."
+      ],
+      "cons": [
+       "Lower resolution and 30fps next to PS5."
+      ],
+      "verdict": "Fine on a PS4.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 5 (PS4, PS3)",
+      "platforms": [
+       "PS4",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The 2016 original."
+      ],
+      "cons": [
+       "Missing all of Royal's content; its saves do not carry over, and its DLC is not compatible, though Royal includes it free (https://www.pushsquare.com/guides/persona-5-royal-save-data-does-your-persona-5-save-carry-over-to-persona-5-royal; https://support.sega.com/hc/en-us/articles/360007014337-Can-I-use-Persona-5-DLC-in-Persona-5-Royal)."
+      ],
+      "verdict": "No reason to pick it today.",
+      "avoid": "Royal contains the whole game and more."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Plan each day: every time slot fits one activity, and opening confidants early boosts the Personas you fuse (https://www.pushsquare.com/guides/persona-5-royal-guide-everything-you-need-to-know-plus-tips-and-tricks).",
+     "Raise all five social stats, since several confidants need them (same source).",
+     "Use cover in Palaces to ambush enemies (same source)."
+    ]
+   },
+   {
+    "game_id": 5650,
+    "best": {
+     "name": "Persona 4 Arena Ultimax (PS4, Steam, 2022)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "A 2D fighting game by Arc System Works set after Persona 4, with a story mode starring the Persona 3 and 4 casts. Its story continues in Ultimax, and the 2022 Ultimax remaster includes both (https://www.nintendolife.com/reviews/nintendo-switch/persona-4-arena-ultimax).",
+    "pros": [
+     "A canon story mode for fans of both games."
+    ],
+    "cons": [
+     "Its own release is superseded by Ultimax."
+    ],
+    "versions": [
+     {
+      "name": "Persona 4 Arena Ultimax (PS4, Steam, 2022)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The 2022 remaster includes the story of both Persona 4 Arena and Ultimax and all DLC from both (https://www.nintendolife.com/reviews/nintendo-switch/persona-4-arena-ultimax).",
+       "Rollback netcode on PS4 and Steam since August 2022 (https://gematsu.com/2022/08/persona-4-arena-ultimax-for-ps4-pc-rollback-netcode-update-now-available)."
+      ],
+      "cons": [
+       "The Steam version has scaling problems above 1080p (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "verdict": "The version to buy for both games.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 4 Arena Ultimax (Switch, 2022)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content; looks fine and loads faster on Switch 2 (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "cons": [
+       "No rollback netcode for technical reasons (https://www.nintendolife.com/reviews/nintendo-switch/persona-4-arena-ultimax)."
+      ],
+      "verdict": "For offline and story play.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 4 Arena / Ultimax (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The originals; Persona 4 Arena is backward compatible on Xbox One (https://gematsu.com/2017/11/persona-4-arena-added-xbox-one-backward-compatibility)."
+      ],
+      "cons": [
+       "The Xbox 360 versions were delisted digitally in 2023 and the European PS3 Arena in 2014 (https://delistedgames.com/?p=9107).",
+       "Old delay-based netcode."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "The 2022 remaster contains both games."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 11445,
+    "best": {
+     "name": "Persona 4 Arena Ultimax (PS4, Steam, 2022)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "The 2013 sequel to Persona 4 Arena, with more fighters and a second story. The 2022 remaster on PS4, Steam and Switch includes both games' stories and all DLC (https://www.nintendolife.com/reviews/nintendo-switch/persona-4-arena-ultimax); PS4 and Steam have rollback netcode.",
+    "pros": [
+     "A deep, approachable Arc System Works fighter.",
+     "Two story modes in one package."
+    ],
+    "cons": [
+     "The Switch version has no rollback netcode."
+    ],
+    "versions": [
+     {
+      "name": "Persona 4 Arena Ultimax (PS4, Steam, 2022)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The 2022 remaster includes the story of both Persona 4 Arena and Ultimax and all DLC from both (https://www.nintendolife.com/reviews/nintendo-switch/persona-4-arena-ultimax).",
+       "Rollback netcode on PS4 and Steam since August 2022 (https://gematsu.com/2022/08/persona-4-arena-ultimax-for-ps4-pc-rollback-netcode-update-now-available)."
+      ],
+      "cons": [
+       "The Steam version has scaling problems above 1080p (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "verdict": "The version to buy for both games.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 4 Arena Ultimax (Switch, 2022)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content; looks fine and loads faster on Switch 2 (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "cons": [
+       "No rollback netcode for technical reasons (https://www.nintendolife.com/reviews/nintendo-switch/persona-4-arena-ultimax)."
+      ],
+      "verdict": "For offline and story play.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 4 Arena / Ultimax (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The originals; Persona 4 Arena is backward compatible on Xbox One (https://gematsu.com/2017/11/persona-4-arena-added-xbox-one-backward-compatibility)."
+      ],
+      "cons": [
+       "The Xbox 360 versions were delisted digitally in 2023 and the European PS3 Arena in 2014 (https://delistedgames.com/?p=9107).",
+       "Old delay-based netcode."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "The 2022 remaster contains both games."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6887,
+    "best": {
+     "name": "Persona Q: Shadow of the Labyrinth (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "An Etrian Odyssey-style dungeon crawler crossing over the Persona 3 and 4 casts, where you draw the maps on the touchscreen (https://nintendo.co.uk/Games/Nintendo-3DS/Persona-Q-Shadow-of-the-Labyrinth-936912.html).",
+    "pros": [
+     "Map drawing and chibi crossover banter."
+    ],
+    "cons": [
+     "Stuck on 3DS."
+    ],
+    "versions": [
+     {
+      "name": "Persona Q: Shadow of the Labyrinth (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; physical only since the 3DS eShop closed in 2023 (https://www.nintendolife.com/news/2023/03/atlus-cancels-final-3ds-game-sale-ahead-of-eshop-closure).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 54220,
+    "best": {
+     "name": "Persona Q2: New Cinema Labyrinth (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The sequel adds the Persona 5 cast and Persona 3 Portable's female protagonist to the same map-drawing dungeon crawler. Game Informer called it a worthy send-off for the 3DS (https://gameinformer.com/column/rpg-grind-time/2019/02/10/persona-q2-is-a-worthy-send-off-for-3ds).",
+    "pros": [
+     "The biggest Persona crossover cast."
+    ],
+    "cons": [
+     "3DS only."
+    ],
+    "versions": [
+     {
+      "name": "Persona Q2: New Cinema Labyrinth (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; physical only since the 3DS eShop closed (https://www.nintendolife.com/news/2023/03/atlus-cancels-final-3ds-game-sale-ahead-of-eshop-closure).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 11056,
+    "best": {
+     "name": "Persona Dancing: Endless Night Collection (PS4)",
+     "platforms": [
+      "PS4"
+     ]
+    },
+    "why": "A rhythm game with a full story mode about the Persona 4 cast and a cursed idol performance. Its story mode is the strongest of the three dancing games (https://techraptor.net/content/persona-dancing-endless-night-collection-review).",
+    "pros": [
+     "A real story mode, unlike the later dancing games.",
+     "Remixes of Persona 4's soundtrack."
+    ],
+    "cons": [
+     "Simple rhythm gameplay."
+    ],
+    "versions": [
+     {
+      "name": "Persona Dancing: Endless Night Collection (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "The only home console version of Persona 4: Dancing All Night, bundled with the two later dancing games (https://store.playstation.com/en-us/product/UP2611-CUSA12380_00-PDANENDLESSNIGHT; https://techraptor.net/content/persona-dancing-endless-night-collection-review)."
+      ],
+      "cons": [
+       "The Dancing All Night port looks noticeably worse than the PS4-built games in the collection (https://techraptor.net/content/persona-dancing-endless-night-collection-review)."
+      ],
+      "verdict": "The version to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 4: Dancing All Night (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The 2015 original."
+      ],
+      "cons": [
+       "Vita only."
+      ],
+      "verdict": "Only for Vita owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 54217,
+    "best": {
+     "name": "Persona 3: Dancing in Moonlight / Persona 5: Dancing in Starlight (PS4)",
+     "platforms": [
+      "PS4"
+     ]
+    },
+    "why": "Two 2018 rhythm games with the Persona 3 and 5 casts dancing to remixes, with light story scenes.",
+    "pros": [
+     "Great remixes of two of the best game soundtracks."
+    ],
+    "cons": [
+     "Very little to do besides the songs."
+    ],
+    "versions": [
+     {
+      "name": "Persona 3: Dancing in Moonlight / Persona 5: Dancing in Starlight (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Built for PS4, with PS VR support, and sold separately or in the Endless Night Collection (https://store.playstation.com/en-us/product/UP2611-CUSA12380_00-PDANENDLESSNIGHT)."
+      ],
+      "cons": [
+       "Thin story content: social scenes and cosmetic unlocks only (https://techraptor.net/content/persona-dancing-endless-night-collection-review)."
+      ],
+      "verdict": "The version to pick, ideally in the collection.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 3: Dancing in Moonlight / Persona 5: Dancing in Starlight (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "No PS VR and a dead platform."
+      ],
+      "verdict": "Only for Vita owners.",
+      "avoid": null
+     }
+    ],
+    "skip": "Fan service for soundtrack lovers; nothing in them matters to the main story.",
+    "requires": null
+   },
+   {
+    "game_id": 117731,
+    "best": {
+     "name": "Persona 5 Strikers (PS4, PS5, Steam)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "A musou-style action RPG made with Omega Force, set the summer after Persona 5, with the Phantom Thieves on a road trip across Japan. A real sequel to Persona 5, not a side story.",
+    "pros": [
+     "A genuine Persona 5 sequel with a good story.",
+     "Combat keeps weaknesses and Persona skills."
+    ],
+    "cons": [
+     "Assumes you finished Persona 5."
+    ],
+    "versions": [
+     {
+      "name": "Persona 5 Strikers (PS4, PS5, Steam)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Targets 60fps on PS4 with resolution and frame-rate modes, and up to 60fps on PC with a render-scale option (https://www.dualshockers.com/what-should-you-buy-persona-5-strikers-switch-vs-ps4/; https://primagames.com/gaming/persona-5-strikers-tech-review)."
+      ],
+      "cons": [
+       "The PC version has occasional crashes and Denuvo (https://primagames.com/gaming/persona-5-strikers-tech-review)."
+      ],
+      "verdict": "The version to pick.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 5 Strikers (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable; on Switch 2 it holds a stable 30fps with faster loads (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "cons": [
+       "On the original Switch it targets 30fps but rarely holds it, with shorter draw distance (https://www.dualshockers.com/what-should-you-buy-persona-5-strikers-switch-vs-ps4/)."
+      ],
+      "verdict": "Acceptable on Switch 2, weak on the original Switch.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 252729,
+    "best": {
+     "name": "Persona 5 Tactica (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A grid tactics game with the Phantom Thieves in strange kingdoms. Critics liked its tactics and writing but found it smaller and easier than the main games (https://www.purexbox.com/news/2023/11/roundup-heres-what-the-critics-think-of-xbox-game-pass-rpg-persona-5-tactica).",
+    "pros": [
+     "Quick, stylish tactics battles."
+    ],
+    "cons": [
+     "Little to do outside battles."
+    ],
+    "versions": [
+     {
+      "name": "Persona 5 Tactica (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Sharper than the Switch version; it launched on Xbox Game Pass on day one (https://www.purexbox.com/news/2023/11/roundup-heres-what-the-critics-think-of-xbox-game-pass-rpg-persona-5-tactica)."
+      ],
+      "cons": [],
+      "verdict": "The version to pick.",
+      "avoid": null
+     },
+     {
+      "name": "Persona 5 Tactica (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable; loads much faster on Switch 2 (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "cons": [
+       "30fps target and soft visuals, still soft on Switch 2 (https://www.rpgsite.net/feature/18079-heres-how-every-persona-game-runs-on-switch-2-persona-5-royal-strikers-tactica-p4g-p3p-and-p4au)."
+      ],
+      "verdict": "For handheld play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 242315,
+    "best": {
+     "name": "Persona5: The Phantom X (iOS, Android, Steam)",
+     "platforms": [
+      "Mobile",
+      "Steam"
+     ]
+    },
+    "why": "A free-to-play gacha RPG with a new cast in Persona 5's world, released worldwide on 26 June 2025 (https://www.rpgsite.net/news/17433-persona-5-the-phantom-x-launches-on-june-26-in-the-west-for-ios-android-and-pc-steam). Later updates added characters from other games, such as Persona 3 Reload's protagonist (https://www.animenewsnetwork.com/press-release/2026-05-20/persona5-the-phantom-x-makoto-yuki-from-persona-3-reload-makes-his-debut-ver-4.1-update-now-live/.237549).",
+    "pros": [
+     "Persona 5-style school life and Palaces, free to start."
+    ],
+    "cons": [
+     "Gacha monetisation (https://www.gamesradar.com/games/persona/after-a-year-of-living-vicariously-through-translated-screenshots-persona-5-fans-are-going-feral-as-the-phantom-x-finally-has-a-global-release-date-but-there-are-already-gacha-concerns)."
+    ],
+    "versions": [
+     {
+      "name": "Persona5: The Phantom X (iOS, Android, Steam)",
+      "platforms": [
+       "Mobile",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "One free-to-play game on all three; still updated in 2026 (https://www.notebookcheck.net/Persona-5-The-Phantom-X-welcomes-Version-4-8-update.1391686.0.html).",
+      "avoid": null
+     }
+    ],
+    "skip": "A free gacha side game; optional for anyone following the main series.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Modern trilogy first",
+    "preferred": true,
+    "preferred_why": "Persona 3, 4 and 5 are separate stories and are the games people mean by Persona; the older dungeon crawlers are best saved until you know you love the series. Play 5 or 4 first, since going back from Reload's modern design to 4's is easier than the reverse.",
+    "why": "From the most approachable to the oldest, with Persona 2's two halves together.",
+    "games": [
+     {
+      "game_id": 9927,
+      "note": "Royal."
+     },
+     {
+      "game_id": 117731,
+      "note": "Straight after Persona 5."
+     },
+     {
+      "game_id": 9600,
+      "note": "Golden, or Revival from 2027."
+     },
+     {
+      "game_id": 252647,
+      "note": null
+     },
+     {
+      "game_id": 9577,
+      "note": "Portable for the female route, optional."
+     },
+     {
+      "game_id": 11445,
+      "note": "If you like fighting games."
+     },
+     {
+      "game_id": 240506,
+      "note": "PSP version."
+     },
+     {
+      "game_id": 11453,
+      "note": null
+     },
+     {
+      "game_id": 11454,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "First releases in order, remakes at their own year.",
+    "games": [
+     {
+      "game_id": 240506,
+      "note": "1996."
+     },
+     {
+      "game_id": 11453,
+      "note": "1999."
+     },
+     {
+      "game_id": 11454,
+      "note": "2000."
+     },
+     {
+      "game_id": 9577,
+      "note": "2006."
+     },
+     {
+      "game_id": 9600,
+      "note": "2008."
+     },
+     {
+      "game_id": 21842,
+      "note": "2009, PSP remake of Persona."
+     },
+     {
+      "game_id": 5650,
+      "note": "2012."
+     },
+     {
+      "game_id": 230226,
+      "note": "2012, PSP remake."
+     },
+     {
+      "game_id": 11445,
+      "note": "2013."
+     },
+     {
+      "game_id": 6887,
+      "note": "2014."
+     },
+     {
+      "game_id": 11056,
+      "note": "2015."
+     },
+     {
+      "game_id": 9927,
+      "note": "2016."
+     },
+     {
+      "game_id": 54217,
+      "note": "2018."
+     },
+     {
+      "game_id": 54220,
+      "note": "2018."
+     },
+     {
+      "game_id": 117731,
+      "note": "2020."
+     },
+     {
+      "game_id": 252729,
+      "note": "2023."
+     },
+     {
+      "game_id": 252647,
+      "note": "2024, remake of Persona 3."
+     },
+     {
+      "game_id": 242315,
+      "note": "2024 in Asia, 2025 worldwide."
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "In-world chronology: Persona 1, the two Persona 2 halves, then 3 (2009), 4 (2011 to 2012) and the Arena games set after it, then 5 (2016) and Strikers.",
+    "games": [
+     {
+      "game_id": 240506,
+      "note": null
+     },
+     {
+      "game_id": 11453,
+      "note": null
+     },
+     {
+      "game_id": 11454,
+      "note": null
+     },
+     {
+      "game_id": 9577,
+      "note": null
+     },
+     {
+      "game_id": 9600,
+      "note": null
+     },
+     {
+      "game_id": 5650,
+      "note": null
+     },
+     {
+      "game_id": 11445,
+      "note": null
+     },
+     {
+      "game_id": 9927,
+      "note": null
+     },
+     {
+      "game_id": 117731,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Persona 3, 4 and 5 run on a calendar: days are limited, so don't try to see everything in one playthrough; New Game+ carries over social stats and the compendium in each."
+  ],
+  "fun_facts": [
+   "The original North American Revelations: Persona renamed the Japanese town Lunarvale and moved it to the United States (https://megatenwiki.com/wiki/Persona_1)."
+  ],
+  "uncertain": [
+   "Whether the PSP Persona games are still sold on the PS3 and Vita stores in December 2026; Atlus confirmed it only around the PSP store closure in 2021.",
+   "Persona 6's platforms beyond Xbox Series and PC: Game Informer reported a Switch 2 version in a September 2026 Nintendo Direct (https://gameinformer.com/nintendo-direct/2026/09/09/persona-6-and-persona-4-revival-coming-to-switch-2), while other sources list only Xbox and PC.",
+   "What Persona 4 Revival adds or cuts compared with Golden has not been detailed.",
+   "Whether the original Persona 4 Arena is still sold digitally on the US PS3 store; the Xbox 360 delisting source relies partly on a forum post.",
+   "Whether Persona 5 Tactica is still on Game Pass in December 2026; its Steam page was not checked.",
+   "The quality of the Eternal Punishment PSP fan translation was not checked.",
+   "No IGN guide pages were reachable; tips come from PC Gamer, Push Square and Windows Central.",
+   "Persona5: The Phantom X - Flawless Hacker (2024) was not researched and has no entry."
+  ]
+ }
+]
