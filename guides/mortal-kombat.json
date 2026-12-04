@@ -1,0 +1,1647 @@
+[
+ {
+  "id": 750,
+  "franchise": "Mortal Kombat",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Midway's 1992 arcade fighting game, famous for digitised actors, blood and Fatalities, grew into the longest-running Western fighting series. It splits into three eras: the 2D arcade games (Mortal Kombat, II, 3 and its revisions Ultimate MK3 and Trilogy), Midway's 3D console games (MK4, Deadly Alliance, Deception, Armageddon, plus the crossover MK vs. DC Universe and spin-offs such as Shaolin Monks), and NetherRealm Studios' games under Warner Bros. (the 2011 reboot, MKX, MK11 and Mortal Kombat 1). The stories run as one long saga across timelines, but every game plays on its own. The 2025 Mortal Kombat: Legacy Kollection by Digital Eclipse collects 23 versions of the classic games, from arcade originals to SNES, Genesis, Game Boy, 32X, PS1 and GBA releases (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/), while MK4's PC port, Trilogy's PC port and the DOS versions of 1 to 3 are sold on GOG (https://www.gog.com/en/game/mortal_kombat_123; https://www.gog.com/pl/game/mortal_kombat_trilogy?page=8; https://mixed-news.com/en/gog-mortal-kombat-4-controller-gabriel-knight-preservation-update/).",
+  "evolution": [
+   {
+    "period": "1992-1996",
+    "title": "Arcade blood and the 2D era",
+    "text": "The first game's Fatalities helped lead to the creation of the ESRB, and its SNES port's sweat-for-blood censorship against the Genesis blood code became a schoolyard legend (https://nintendoworldreport.com/feature/38438/how-mortal-kombat-changed-nintendo). Mortal Kombat II and 3 followed yearly, MK3 was revised into Ultimate Mortal Kombat 3, and Trilogy combined the three rosters on home consoles (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3; https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy)."
+   },
+   {
+    "period": "1997-2001",
+    "title": "The awkward move to 3D",
+    "text": "MK4 brought polygons and weapons, with Eurocom's home ports and the Dreamcast's buggy Mortal Kombat Gold (https://en.wikipedia.org/wiki/Mortal_Kombat_4; https://en.wikipedia.org/wiki/Mortal_Kombat_Gold). Two action spin-offs, Mythologies: Sub-Zero and Special Forces, were poorly received (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+   },
+   {
+    "period": "2002-2008",
+    "title": "Midway's console trilogy",
+    "text": "Deadly Alliance rebuilt the series with fighting styles and the Krypt (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance); Deception added Death Traps, Puzzle and Chess Kombat (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deception); Shaolin Monks turned it into a co-op brawler (https://www.gamespot.com/reviews/mortal-kombat-shaolin-monks-review/1900-6133891/); Armageddon gathered every fighter for the end of the timeline (https://www.nintendoworldreport.com/review/13695). MK vs. DC Universe closed the era with a crossover that is now playable on Xbox Series through backward compatibility (https://screenrant.com/mk9-mortal-kombat-dc-xbox-backward-compatibility/)."
+   },
+   {
+    "period": "2011-2019",
+    "title": "NetherRealm's reboot",
+    "text": "Warner Bros. bought the series and Ed Boon's team became NetherRealm Studios. Mortal Kombat (2011) retold the first three games with a cinematic story mode, MKX moved the story 25 years forward without last-generation versions (https://gematsu.com/2015/08/mortal-kombat-x-ps3-xbox-360-cancelled), and MK11 tied the timelines together with Kronika (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/360055513674)."
+   },
+   {
+    "period": "2023-2026",
+    "title": "A new era and the classics collected",
+    "text": "Mortal Kombat 1 reset the universe; its support ended in May 2025 with the Definitive Edition (https://press.wbd.com/us/media-release/warner-bros-games-launches-mortal-kombat-1-definitive-edition; https://wccftech.com/wb-and-netherrealm-end-support-for-mortal-kombat-1-no-new-dlc-characters-or-story-chapters-coming/). Digital Eclipse's Legacy Kollection arrived in October 2025 and gained online lobbies in December 2025 and cross-platform play in April 2026 (https://www.pushsquare.com/reviews/ps5/mortal-kombat-legacy-kollection; https://www.digitaleclipse.com/media/mortal-kombat-legacy-kollection-online-arcade; https://gamingbolt.com/mortal-kombat-legacy-kollection-gets-krossplay-vrr-support-in-latest-update), and GOG updated its MK4 port in October 2026 (https://mixed-news.com/en/gog-mortal-kombat-4-controller-gabriel-knight-preservation-update/). As of this writing, no new NetherRealm Mortal Kombat has been formally announced."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 119,
+   "why": "Mortal Kombat (2011) retells the first three games in one story mode, plays well in 2D and leads straight into MKX, MK11 and Mortal Kombat 1. The PS Vita version has all its DLC and an extra challenge tower (https://www.pushsquare.com/reviews/psvita/mortal_kombat); without a Vita, a used Xbox 360 disc runs on current Xbox consoles (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/39903219684115-Mortal-Kombat-2011-Xbox-Backwards-Compatibility). Anyone who cannot get it can start with Mortal Kombat 11 Ultimate, which has the series' best tutorial and is easy to buy on current platforms (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/360055513674)."
+  },
+  "games": [
+   {
+    "game_id": 1618,
+    "best": {
+     "name": "Mortal Kombat (Arcade, in Mortal Kombat: Legacy Kollection)",
+     "platforms": [
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Switch",
+      "Switch 2",
+      "Steam"
+     ]
+    },
+    "why": "The 1992 arcade game that started the series: seven fighters, digitised actors, a hidden Reptile fight and the Fatalities that caused a moral panic. The home ports split famously: Nintendo's SNES version renamed Fatalities 'finishing moves', toned them down and replaced blood with grey sweat, while the Genesis version was also censored by default but a code (ABACABB) restored the arcade blood and Fatalities, and it outsold the SNES version 1.78 million to 1.51 million (https://nintendoworldreport.com/feature/38438/how-mortal-kombat-changed-nintendo; https://segaretro.org/Mortal_Kombat/Hidden_content). Today the Mortal Kombat: Legacy Kollection by Digital Eclipse (October 2025) holds the arcade, SNES, Genesis, Game Boy and Game Gear versions with rewind, save states, move lists and toggles for hidden characters (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/; https://www.pushsquare.com/reviews/ps5/mortal-kombat-legacy-kollection), so the arcade original is the clear pick.",
+    "pros": [
+     "Simple, readable fights where every special move and Fatality can be learned in an afternoon.",
+     "The digitised look and Goro's sub-boss fight are a strong piece of arcade history."
+    ],
+    "cons": [
+     "Only seven playable fighters, with very similar normal moves.",
+     "The CPU reads inputs and becomes cheap on later rungs of the ladder; VGC calls the AI unfairly cheap by modern standards (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat (Arcade, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The original arcade game with rewind, save states, a context-sensitive move list beside the 4:3 image and an optional longer 'Finish Him' timer (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/).",
+       "Online play with rollback netcode, lobbies for up to 16 players since December 2025 and cross-platform play since April 2026 (https://www.digitaleclipse.com/media/mortal-kombat-legacy-kollection-online-arcade; https://gamingbolt.com/mortal-kombat-legacy-kollection-gets-krossplay-vrr-support-in-latest-update)."
+      ],
+      "cons": [
+       "Online was limited to Quick Match at launch, with no lobbies (https://www.pushsquare.com/reviews/ps5/mortal-kombat-legacy-kollection; https://www.siliconera.com/review-mortal-kombat-legacy-kollection/)."
+      ],
+      "verdict": "The version to play: the real arcade game with modern conveniences, on every current platform.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat (Genesis)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "The blood code restores the arcade blood and Fatalities (https://nintendoworldreport.com/feature/38438/how-mortal-kombat-changed-nintendo).",
+       "Also included in the Legacy Kollection (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "cons": [
+       "Weaker sound and a smaller colour palette than the arcade original.",
+       "The blood code has to be entered every time on the original cartridge."
+      ],
+      "verdict": "The best of the 1993 home versions, worth a look for history.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Its graphics and sound are closer to the arcade than the Genesis version; included in the Legacy Kollection (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "cons": [
+       "Blood is replaced by sweat and the Fatalities are renamed and toned down, with no code to restore them (https://nintendoworldreport.com/feature/38438/how-mortal-kombat-changed-nintendo; https://www.tcrf.net/Mortal_Kombat_(SNES))."
+      ],
+      "verdict": "Only for those curious about the censorship episode.",
+      "avoid": "Censored with no way to restore the blood or the original Fatalities; the arcade version in the Kollection is the same game uncut."
+     },
+     {
+      "name": "Mortal Kombat (DOS, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original PC port, sold DRM-free on GOG in a $5.99 pack with II and 3, running through DOSBox with cloud saves since a June 2025 update (https://www.gog.com/en/game/mortal_kombat_123)."
+      ],
+      "cons": [
+       "A home port of its time rather than the arcade original, and no online play."
+      ],
+      "verdict": "A cheap PC alternative, but the Kollection on Steam is better.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Arcade Kollection (PS3 / Xbox 360 / PC)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Bundled the arcade original with Mortal Kombat II and Ultimate Mortal Kombat 3 in 2011 (https://delistedgames.com/mortal-kombat-arcade-kollection/)."
+      ],
+      "cons": [
+       "Delisted: removed from Steam in October 2015 after Games for Windows Live broke the PC version, and gone from the North American PS3 store by October 2020 (https://delistedgames.com/mortal-kombat-arcade-kollection/)."
+      ],
+      "verdict": "Superseded by the Legacy Kollection; only worth it if already installed on a PS3 or Xbox 360.",
+      "avoid": "No longer sold digitally, and the PC version depended on the dead Games for Windows Live service."
+     },
+     {
+      "name": "Mortal Kombat (Game Boy / Game Gear)",
+      "platforms": [
+       "Game Boy",
+       "Game Gear"
+      ],
+      "best": false,
+      "pros": [
+       "Both are in the Legacy Kollection as curiosities (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "cons": [
+       "VGC calls the Game Boy version 'abysmal' and also counts the Game Gear one among the poor games in the Kollection (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "verdict": "Curiosities only.",
+      "avoid": "Cut-down handheld conversions that play badly."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the Legacy Kollection, hidden fighters and old cheat codes are menu toggles, so there is no need to memorise the Genesis code (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+    ],
+    "fun_facts": [
+     "The Genesis code ABACABB and the SNES sweat became so well known that Nintendo changed its content rules: Mortal Kombat II shipped on SNES in the US largely unaltered a year later (https://nintendoworldreport.com/feature/38438/how-mortal-kombat-changed-nintendo)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1619,
+    "best": {
+     "name": "Mortal Kombat II (Arcade, in Mortal Kombat: Legacy Kollection)",
+     "platforms": [
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Switch",
+      "Switch 2",
+      "Steam"
+     ]
+    },
+    "why": "The 1993 arcade sequel is widely seen as the peak of the 2D era: twelve fighters, Shao Kahn as the boss, multiple Fatalities per character plus Babalities and Friendships, and faster, smoother play than the first game. Nintendo dropped its censorship rules before the home ports, so the SNES version shipped in the US largely unaltered (https://nintendoworldreport.com/feature/38438/how-mortal-kombat-changed-nintendo). Among the original home ports, Hugues Johnson's comparison ranks the 32X first for controls closest to the arcade, then the SNES, Midway Arcade Treasures 2, the Genesis (duller palette) and the Saturn (loading pauses) (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html). The Legacy Kollection contains the arcade, SNES, Genesis, Game Boy and 32X versions (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/), and the arcade version there is the best way to play it.",
+    "pros": [
+     "Twelve distinct fighters and a large set of secret finishers that rewards experimenting.",
+     "Better hit detection and speed than the first game; this is the 2D game most fans return to."
+    ],
+    "cons": [
+     "The CPU on the later rungs reacts to inputs instantly and is frustrating without rewind.",
+     "Fatalities need exact inputs and distances that the game never explains."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat II (Arcade, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade-accurate game with rewind, save states, move and Fatality lists shown on screen after 'Finish Him' (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/).",
+       "Online lobbies and cross-platform play added by updates in December 2025 and April 2026 (https://www.digitaleclipse.com/media/mortal-kombat-legacy-kollection-online-arcade; https://gamingbolt.com/mortal-kombat-legacy-kollection-gets-krossplay-vrr-support-in-latest-update)."
+      ],
+      "cons": [
+       "The Kollection's launch build had bugs, and Siliconera noted the 32X version of this game lacked sound effects (https://www.siliconera.com/review-mortal-kombat-legacy-kollection/)."
+      ],
+      "verdict": "The pick: the arcade game with every convenience and online play.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat II (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Plays very close to the arcade, looks great and adds an eight-player tournament mode (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html).",
+       "Shipped in the US with blood and Fatalities intact (https://nintendoworldreport.com/feature/38438/how-mortal-kombat-changed-nintendo)."
+      ],
+      "cons": [
+       "Smaller sprites and compressed voice samples compared with the arcade."
+      ],
+      "verdict": "The best 16-bit version and a fine choice on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat II (32X)",
+      "platforms": [
+       "32X"
+      ],
+      "best": false,
+      "pros": [
+       "Ranked the best home version by Hugues Johnson for controls closest to the arcade and extra colours (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "cons": [
+       "Rare hardware, and its Legacy Kollection version launched without sound effects (https://www.siliconera.com/review-mortal-kombat-legacy-kollection/)."
+      ],
+      "verdict": "For collectors with a 32X.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat II (Genesis)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Good controls (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "cons": [
+       "A washed-out palette that looks dull next to the SNES version (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "verdict": "Superseded by the SNES and arcade versions.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat II (Saturn)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "Strong graphics on Saturn (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "cons": [
+       "Loading pauses for special moves, finishers and morphs badly break the flow on Saturn (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "verdict": "Avoid in favour of the arcade version.",
+      "avoid": "Mid-fight loading interrupts the game."
+     },
+     {
+      "name": "Mortal Kombat II (Midway Arcade Treasures 2, PS2 / Xbox / GameCube)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Emulation of the arcade with an accurate soundtrack, DIP switch settings and saved high scores (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "cons": [
+       "Jumpy animation, and on GameCube the controller makes combos and Fatalities nearly impossible (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "verdict": "Superseded by the Kollection.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Arcade Kollection (PS3 / Xbox 360 / PC)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Bundled Mortal Kombat II's arcade version with Mortal Kombat II and Ultimate Mortal Kombat 3 in 2011 (https://delistedgames.com/mortal-kombat-arcade-kollection/)."
+      ],
+      "cons": [
+       "Delisted: removed from Steam in October 2015 after Games for Windows Live broke the PC version, and gone from the North American PS3 store by October 2020 (https://delistedgames.com/mortal-kombat-arcade-kollection/)."
+      ],
+      "verdict": "Superseded by the Legacy Kollection; only worth it if already installed on a PS3 or Xbox 360.",
+      "avoid": "No longer sold digitally, and the PC version depended on the dead Games for Windows Live service."
+     },
+     {
+      "name": "Mortal Kombat II (Game Boy / Game Gear / Master System)",
+      "platforms": [
+       "Game Boy",
+       "Game Gear",
+       "Master System"
+      ],
+      "best": false,
+      "pros": [
+       "The Game Gear version has bright visuals and near-arcade character heights (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "cons": [
+       "Two attack buttons make moves awkward on Game Gear and Master System, and the Game Boy version makes no real attempt at the arcade feel (https://www.huguesjohnson.com/features/mk2_rankings/home_versions.html)."
+      ],
+      "verdict": "Curiosities only.",
+      "avoid": "Handheld conversions that do not play like Mortal Kombat II."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Mortal Kombat: Shaolin Monks contains an arcade port of Mortal Kombat II, unlocked through hidden missions (https://www.gamespot.com/reviews/mortal-kombat-shaolin-monks-review/1900-6133891/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1620,
+    "best": {
+     "name": "Ultimate Mortal Kombat 3 (Arcade, in Mortal Kombat: Legacy Kollection)",
+     "platforms": [
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Switch",
+      "Switch 2",
+      "Steam"
+     ]
+    },
+    "why": "Mortal Kombat 3 (1995) added a Run button, preset dial-a-combos, Animalities and Kahn's invasion of Earth as the story, but left out fan favourites such as Scorpion and Kitana. Midway revised it twice: Ultimate Mortal Kombat 3 (arcade, 1995) brought back Kitana, Jade, Reptile and Scorpion, added hidden fighters, 2-on-2 and eight-player tournament modes and rebalanced combos, while dropping the bios and two stages (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3); Mortal Kombat Trilogy (1996, consoles and PC only) piled almost every character from the first three games into one roster with a new Aggressor bar and Brutalities (https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy). This entry covers all three. The best pick today is Ultimate Mortal Kombat 3's arcade version in the Legacy Kollection, which also holds MK3 arcade, SNES and Genesis, UMK3 SNES, the WaveNet online test version of UMK3, and Trilogy on PS1 (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/).",
+    "pros": [
+     "Running and dial-a-combos make it the fastest and most aggressive of the 2D games.",
+     "UMK3 and Trilogy have the largest rosters of the 2D era."
+    ],
+    "cons": [
+     "MK3's original roster misses Scorpion, Kitana and Reptile.",
+     "Preset combo strings reward memorisation over reading the opponent."
+    ],
+    "versions": [
+     {
+      "name": "Ultimate Mortal Kombat 3 (Arcade, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The revised arcade game with the returning ninjas and Kitana, 2-on-2 and tournament modes (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3).",
+       "Online 2-on-2 added in April 2026, plus online lobbies and cross-play (https://gamingbolt.com/mortal-kombat-legacy-kollection-gets-krossplay-vrr-support-in-latest-update); the Kollection also includes the WaveNet version, which got a Training mode in December 2025 (https://www.digitaleclipse.com/media/mortal-kombat-legacy-kollection-online-arcade)."
+      ],
+      "cons": [
+       "Siliconera felt occasional input delay in UMK3 on Switch 2 at launch (https://www.siliconera.com/review-mortal-kombat-legacy-kollection/)."
+      ],
+      "verdict": "The pick: the definitive version of the MK3 design, with online play.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Trilogy (PS1, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The largest roster, with 37 characters including Goro, Kintaro and alternate versions of Jax, Kung Lao, Kano and Raiden (https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy).",
+       "The Kollection removes the load screens and the freezes during Shang Tsung's transformations (https://www.pushsquare.com/reviews/ps5/mortal-kombat-legacy-kollection; https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "cons": [
+       "Less balanced than UMK3; on original Switch it is excluded from cross-platform online play (https://www.nintendolife.com/news/2026/04/mortal-kombat-legacy-kollection-update-out-now-here-are-the-full-patch-notes)."
+      ],
+      "verdict": "The pick for anyone who wants every character in one game.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat 3 (Arcade, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the bios, story screens and the Bank and Hidden Portal stages that UMK3 removed (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3); included in the Kollection (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "cons": [
+       "Missing the returning characters and modes that UMK3 added."
+      ],
+      "verdict": "For history; UMK3 supersedes it.",
+      "avoid": null
+     },
+     {
+      "name": "Ultimate Mortal Kombat 3 (SNES / Genesis)",
+      "platforms": [
+       "SNES",
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Both add Brutalities, and the SNES version has Rain, Noob Saibot and cheat menus (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3)."
+      ],
+      "cons": [
+       "The SNES version cuts Sheeva, Animalities and most backgrounds; the Genesis version has weaker graphics and sound and loses Animalities and Mercy (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3)."
+      ],
+      "verdict": "Good 16-bit versions; the SNES one is in the Kollection.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Trilogy (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "No loading, plus exclusive 3-on-3 battles and the Star Bridge stage (https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy)."
+      ],
+      "cons": [
+       "Only 30 characters, losing Goro, Kintaro, classic Jax, Kung Lao, Kano, Raiden and unmasked Sub-Zero, with lower-quality music (https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy)."
+      ],
+      "verdict": "Only for the 3-on-3 mode.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Trilogy (PC, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The Windows port of the PS1 version, sold on GOG since 2022 with a new DirectX renderer and Windows 10/11 support (https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy; https://www.gog.com/pl/game/mortal_kombat_trilogy?page=8)."
+      ],
+      "cons": [
+       "No online play, and not identical to the PS1 game according to GOG user reviews (https://www.gog.com/pl/game/mortal_kombat_trilogy?page=8)."
+      ],
+      "verdict": "A cheap DRM-free option on PC; the Kollection is the better buy.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Trilogy (Saturn)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "Same roster as PS1 (https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy)."
+      ],
+      "cons": [
+       "Most transparency effects become mesh patterns and some voice samples are lost; it arrived about a year late (https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy)."
+      ],
+      "verdict": "Superseded by the PS1 version.",
+      "avoid": null
+     },
+     {
+      "name": "Ultimate Mortal Kombat 3 (DS / Xbox 360 Live Arcade)",
+      "platforms": [
+       "DS",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The DS version is arcade-perfect with Wi-Fi play and Puzzle Kombat; the Xbox Live Arcade version is very close to the arcade (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3)."
+      ],
+      "cons": [
+       "The Xbox Live Arcade version was pulled in 2010 and cannot be bought (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3)."
+      ],
+      "verdict": "The DS version is a decent portable option on old hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Arcade Kollection (PS3 / Xbox 360 / PC)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Bundled a remastered Ultimate Mortal Kombat 3 with Mortal Kombat II and Ultimate Mortal Kombat 3 in 2011 (https://delistedgames.com/mortal-kombat-arcade-kollection/)."
+      ],
+      "cons": [
+       "Delisted: removed from Steam in October 2015 after Games for Windows Live broke the PC version, and gone from the North American PS3 store by October 2020 (https://delistedgames.com/mortal-kombat-arcade-kollection/)."
+      ],
+      "verdict": "Superseded by the Legacy Kollection; only worth it if already installed on a PS3 or Xbox 360.",
+      "avoid": "No longer sold digitally, and the PC version depended on the dead Games for Windows Live service."
+     },
+     {
+      "name": "Mortal Kombat 3 (DOS, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Part of GOG's $5.99 Mortal Kombat 1, 2 and 3 pack running through DOSBox (https://www.gog.com/en/game/mortal_kombat_123)."
+      ],
+      "cons": [
+       "The original MK3, not UMK3, and no online play."
+      ],
+      "verdict": "Only as part of the cheap GOG pack.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the Kollection the UMK3 hidden characters (Mileena, Ermac, Classic Sub-Zero and others) can be unlocked instantly from the menu instead of through the Ultimate Kombat Kode (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/; https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1622,
+    "best": {
+     "name": "Mortal Kombat 4 (Arcade, in Mortal Kombat: Legacy Kollection)",
+     "platforms": [
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Switch",
+      "Switch 2",
+      "Steam"
+     ]
+    },
+    "why": "The series' first 3D game (1997) kept the 2D-style controls but added a sidestep, weapons each fighter can draw, and new characters such as Quan Chi and Shinnok. Arcade revision 2.0 fixed the controls and added true 3D movement (https://en.wikipedia.org/wiki/Mortal_Kombat_4). Eurocom ported it to PS1, N64 and Windows, adding the Ice Pit stage, extra costumes, Goro as a sub-boss and Noob Saibot as a hidden character; PS1 and PC have full-motion video endings while the N64 uses in-engine scenes (https://en.wikipedia.org/wiki/Mortal_Kombat_4). Mortal Kombat Gold (Dreamcast, 1999) adds Kitana, Mileena, Cyrax, Kung Lao, Baraka and Sektor and four stages, but the first pressing had game-breaking bugs and broken saves, fixed on a revised disc a month later (https://en.wikipedia.org/wiki/Mortal_Kombat_Gold). The Legacy Kollection includes only the arcade version, with no home port and no Gold (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/); GOG sells the PC port, re-released in 2020 and updated in October 2026 with modern controller support and display options (https://gematsu.com/2020/03/mortal-kombat-4-for-pc-now-available-via-gog; https://mixed-news.com/en/gog-mortal-kombat-4-controller-gabriel-knight-preservation-update/).",
+    "pros": [
+     "Weapons and the sidestep made it the bridge between the 2D games and the 3D era.",
+     "Short and simple enough to finish in an evening."
+    ],
+    "cons": [
+     "The early polygon models look stiff, and the roster is much weaker than UMK3's.",
+     "Weapons are easy to lose and rarely change a fight."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat 4 (Arcade, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The arcade original with rewind, save states and online play, including online 2-on-2 since April 2026 (https://gamingbolt.com/mortal-kombat-legacy-kollection-gets-krossplay-vrr-support-in-latest-update)."
+      ],
+      "cons": [
+       "Lacks the home ports' Ice Pit stage, Goro and extra costumes (https://en.wikipedia.org/wiki/Mortal_Kombat_4); Siliconera felt occasional input delay on Switch 2 at launch (https://www.siliconera.com/review-mortal-kombat-legacy-kollection/)."
+      ],
+      "verdict": "The pick: easy to get, online-enabled and close to the arcade.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat 4 (PC, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Eurocom's port with FMV endings, the Ice Pit, Goro and Noob Saibot (https://en.wikipedia.org/wiki/Mortal_Kombat_4); since 29 October 2026 it supports modern PlayStation, Xbox and Switch controllers, custom resolutions and anti-aliasing (https://mixed-news.com/en/gog-mortal-kombat-4-controller-gabriel-knight-preservation-update/)."
+      ],
+      "cons": [
+       "No online play."
+      ],
+      "verdict": "The best way to play the home version with its extra content.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Gold (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "The biggest roster of any MK4 version, with six returning fighters and four new stages (https://en.wikipedia.org/wiki/Mortal_Kombat_Gold)."
+      ],
+      "cons": [
+       "The original gold-tinted disc has severe bugs and broken saves; only the later red-tinted disc, marked 'Hot! New!' on the manual, fixes them (https://en.wikipedia.org/wiki/Mortal_Kombat_Gold). Reviews averaged 55% and criticised graphics below the arcade's (https://en.wikipedia.org/wiki/Mortal_Kombat_Gold)."
+      ],
+      "verdict": "For Dreamcast owners, and only the revised disc.",
+      "avoid": "The original pressing has game-breaking bugs; check the disc tint before buying."
+     },
+     {
+      "name": "Mortal Kombat 4 (PS1 / N64)",
+      "platforms": [
+       "PS1",
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Same additions as the PC port; the N64 targets a steady 60fps (https://en.wikipedia.org/wiki/Mortal_Kombat_4)."
+      ],
+      "cons": [
+       "The N64 has no FMV endings or Reiko throne ending; PS1 and N64 averaged about 76% (https://en.wikipedia.org/wiki/Mortal_Kombat_4)."
+      ],
+      "verdict": "Fine on original hardware; the GOG PC port is the same content today.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat 4 (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "A 2D game with nine characters, no combos or weapons, scored 3.5 by GameSpot (https://en.wikipedia.org/wiki/Mortal_Kombat_4)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "A different, very poor game in name only."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1610,
+    "best": {
+     "name": "Mortal Kombat Mythologies: Sub-Zero (PS1, in Mortal Kombat: Legacy Kollection)",
+     "platforms": [
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Switch",
+      "Switch 2",
+      "Steam"
+     ]
+    },
+    "why": "A 1997 side-scrolling action game set before the first tournament, starring the original Sub-Zero on a quest for an amulet stolen by Quan Chi. It is notorious for its stiff, fighting-game-style controls in a platformer and its lives system. The PS1 version is in the Legacy Kollection, where rewind, an option for 1,000 lives and a Modern Controls setting that lets Sub-Zero turn at any time make it far more forgiving (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/). VGC still counts it among the Kollection's weak games (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/).",
+    "pros": [
+     "Introduces Quan Chi and Shinnok, who drive the plot of Mortal Kombat 4.",
+     "Full-motion video cutscenes give it a cheesy late-1990s charm."
+    ],
+    "cons": [
+     "Turning around requires a button press, which makes platforming awkward without the Kollection's modern controls.",
+     "Instant-death traps and limited lives make it punishing."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat Mythologies: Sub-Zero (PS1, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, a 1,000-lives option and Modern Controls (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "cons": [
+       "Still the same clumsy game underneath."
+      ],
+      "verdict": "The only sensible way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Mythologies: Sub-Zero (PS1 / N64, original)",
+      "platforms": [
+       "PS1",
+       "N64"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "No rewind, limited lives and the original turning controls."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": "The original releases are much harder for no benefit."
+     }
+    ],
+    "skip": "Fine to skip: a clumsy platformer that matters only for MK4's backstory.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1623,
+    "best": {
+     "name": "Mortal Kombat: Special Forces (PS1, in Mortal Kombat: Legacy Kollection)",
+     "platforms": [
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Switch",
+      "Switch 2",
+      "Steam"
+     ]
+    },
+    "why": "A 2000 PS1 action game starring Jax hunting Kano and the Black Dragon, set before the first tournament. It is the lowest-rated game in the series data (39), and VGC calls it one of the poor games in the Legacy Kollection, which is now the easiest place to find it (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/).",
+    "pros": [
+     "A short look at Jax and Kano before the first tournament."
+    ],
+    "cons": [
+     "Weak 3D action with little of what makes Mortal Kombat appealing.",
+     "The lowest-rated game in the series."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat: Special Forces (PS1, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Included with rewind and save states (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "cons": [
+       "The same weak game."
+      ],
+      "verdict": "Only as a curiosity inside the Kollection.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Special Forces (PS1, original)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "No rewind or save states."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Skip it: the series' worst-reviewed game, with no bearing on later stories.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1612,
+    "best": {
+     "name": "Mortal Kombat: Deadly Alliance (Xbox)",
+     "platforms": [
+      "Xbox"
+     ]
+    },
+    "why": "The 2002 reboot of the 3D games: Shang Tsung and Quan Chi kill Liu Kang and team up, and every fighter gets three fighting styles (two unarmed, one weapon), switched on the fly. It also introduced the Krypt, where coins unlock costumes, art and characters, and Konquest, a long tutorial mode. It sold 3.5 million copies by 2011 and scored around 80 on every console (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance). The PS2, Xbox and GameCube versions share the same 21-character roster and content as far as sources show (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance), so the choice comes down to hardware; the Xbox version averaged marginally highest (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance). The two GBA games are separate 2D games, and one of them is in the Legacy Kollection (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/).",
+    "pros": [
+     "Three styles per character give real depth for the time.",
+     "The Krypt made unlocking things part of the series from here on."
+    ],
+    "cons": [
+     "Only one Fatality per character.",
+     "The roster leans on new characters, with few classic fighters."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat: Deadly Alliance (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": true,
+      "pros": [
+       "Highest review average of the three console versions (82.6% on GameRankings) (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance)."
+      ],
+      "cons": [
+       "Needs original Xbox hardware; no modern re-release of the console game is known."
+      ],
+      "verdict": "The pick by a small margin; any console version is fine.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Deadly Alliance (PS2 / GameCube)",
+      "platforms": [
+       "PS2",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Same roster and modes; scored 79 (PS2) and 81 (GameCube) on Metacritic (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance)."
+      ],
+      "cons": [
+       "No meaningful advantage over the Xbox version found."
+      ],
+      "verdict": "Equally good if this is the hardware at hand.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Deadly Alliance (GBA, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam",
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Easy to get in the Kollection (https://www.pushsquare.com/reviews/ps5/mortal-kombat-legacy-kollection); a well-reviewed handheld game in its day (IGN 8.8) (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance)."
+      ],
+      "cons": [
+       "A 2D game with 12 characters, not the console game (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance)."
+      ],
+      "verdict": "A curiosity; not a substitute for the console game.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Tournament Edition (GBA, in Mortal Kombat: Legacy Kollection)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Switch",
+       "Switch 2",
+       "Steam",
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Adds exclusive Sektor, Noob Saibot and Sareena, plus Survival, Tag and Practice modes (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance); included in the Kollection (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/)."
+      ],
+      "cons": [
+       "Also a 2D game, and the only fighting MK without Sub-Zero (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deadly_Alliance)."
+      ],
+      "verdict": "The better of the two GBA games.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1613,
+    "best": {
+     "name": "Mortal Kombat: Deception (Xbox)",
+     "platforms": [
+      "Xbox"
+     ]
+    },
+    "why": "The 2004 sequel brought back interactive stage hazards and Death Traps, added two Fatalities per character plus Hara-Kiri self-finishers, and packed in Chess Kombat, Puzzle Kombat and a much bigger Konquest adventure. It is the highest-rated game of the 3D era in the data. The PS2 and Xbox versions were the lead versions with online play, and both scored 81 on Metacritic; the Xbox version is playable online again through the fan-run Insignia service (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deception). The GameCube version (North America only, 2005) adds Goro and Shao Kahn as playable characters but has no online mode and cuts the Krypt's bonus characters from twelve to six (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deception; https://gamespot.com/articles/mortal-kombat-deception-hands-on/1100-6117091/). Mortal Kombat: Unchained on PSP (2006) adds Goro, Shao Kahn, Blaze, Frost, Jax and Kitana and an Endurance mode, but drops online play and has long load times (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deception; https://www.gamespot.com/reviews/mortal-kombat-unchained-review/1900-6162397/).",
+    "pros": [
+     "Death Traps and multi-level stages make each arena play differently.",
+     "Konquest, Chess Kombat and Puzzle Kombat make it the most content-rich of the 3D games."
+    ],
+    "cons": [
+     "The combat still uses Deadly Alliance's stiff stance system.",
+     "Konquest is slow, with weak voice acting ({UNCH})."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat: Deception (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": true,
+      "pros": [
+       "Full content with online play that still works through the Insignia revival service (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deception)."
+      ],
+      "cons": [
+       "No Goro or Shao Kahn, who are GameCube and PSP extras."
+      ],
+      "verdict": "The pick: the full lead version, and the only one where online play still exists.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Deception (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as Xbox and the same 81 Metacritic score (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deception)."
+      ],
+      "cons": [
+       "No online revival like Xbox's Insignia was found in sources."
+      ],
+      "verdict": "Equally good offline.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Unchained (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The largest roster, with six extra fighters, Endurance mode and ad hoc play (https://www.gamespot.com/reviews/mortal-kombat-unchained-review/1900-6162397/; https://en.wikipedia.org/wiki/Mortal_Kombat:_Deception)."
+      ],
+      "cons": [
+       "About 20 seconds of loading between bouts, less detailed visuals and no online play (https://www.gamespot.com/reviews/mortal-kombat-unchained-review/1900-6162397/)."
+      ],
+      "verdict": "The pick for a handheld or for the biggest roster.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Deception (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Goro and Shao Kahn are playable (https://gamespot.com/articles/mortal-kombat-deception-hands-on/1100-6117091/)."
+      ],
+      "cons": [
+       "No online, half the Krypt bonus characters and pixelated unlockable videos; it scored 77 (https://en.wikipedia.org/wiki/Mortal_Kombat:_Deception)."
+      ],
+      "verdict": "Only for GameCube owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1614,
+    "best": {
+     "name": "Mortal Kombat: Shaolin Monks (PS2 / Xbox)",
+     "platforms": [
+      "PS2",
+      "Xbox"
+     ]
+    },
+    "why": "A 2005 co-op beat-'em-up for PS2 and Xbox in which Liu Kang and Kung Lao fight through Outworld between the first two tournaments, with combo juggling, environmental kills and Fatalities on regular enemies. GameSpot found it built on fan service, with heavy backtracking, cheap late bosses and a lot of content locked behind co-op (https://www.gamespot.com/reviews/mortal-kombat-shaolin-monks-review/1900-6133891/). Its hidden missions unlock an arcade port of Mortal Kombat II (https://www.gamespot.com/reviews/mortal-kombat-shaolin-monks-review/1900-6133891/). It was never re-released and is not in the Legacy Kollection (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/).",
+    "pros": [
+     "Local co-op brawling with real Mortal Kombat moves and Fatalities.",
+     "A full arcade Mortal Kombat II is hidden inside."
+    ],
+    "cons": [
+     "Repetitive backtracking through the same hubs (https://www.gamespot.com/reviews/mortal-kombat-shaolin-monks-review/1900-6133891/).",
+     "Much of the hidden content requires a second player (https://www.gamespot.com/reviews/mortal-kombat-shaolin-monks-review/1900-6133891/)."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat: Shaolin Monks (PS2 / Xbox)",
+      "platforms": [
+       "PS2",
+       "Xbox"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; either console works.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play it in co-op: the game is better with two players and some hidden content needs both."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1616,
+    "best": {
+     "name": "Mortal Kombat: Armageddon (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The 2006 finale of the original timeline puts more than 60 fighters from every earlier game into one roster, adds Kreate-a-Fighter, a Kreate-a-Fatality system that strings together moves, and the kart racer Motor Kombat. The PS2 and Xbox versions had online play; a PS2 Premium Edition added Ultimate Mortal Kombat 3 on a second disc (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3). The Wii version (2007) adds the female Khameleon as an exclusive fighter and motion-gesture special moves, but has no online play; Nintendo World Report found the Wii Remote setup weak and recommended the GameCube or Classic Controller instead (https://www.nintendoworldreport.com/review/13695).",
+    "pros": [
+     "The biggest roster in the series.",
+     "Kreate-a-Fighter lets players build their own ninja."
+    ],
+    "cons": [
+     "Every fighter shares one generic Kreate-a-Fatality system instead of their own finishers.",
+     "Balancing over 60 characters left many of them feeling alike."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat: Armageddon (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "The only version with Khameleon, and it supports GameCube and Classic controllers (https://www.nintendoworldreport.com/review/13695)."
+      ],
+      "cons": [
+       "No online play, and the default motion controls are poor (https://www.nintendoworldreport.com/review/13695)."
+      ],
+      "verdict": "The pick today, now that online play no longer matters: the most complete roster, played with a Classic or GameCube controller.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Armageddon (PS2 Premium Edition)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Includes Ultimate Mortal Kombat 3 on a bonus disc (https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3)."
+      ],
+      "cons": [
+       "No Khameleon; its online play is no longer a selling point."
+      ],
+      "verdict": "A good second choice, mainly for the bonus UMK3 disc.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat: Armageddon (PS2 / Xbox)",
+      "platforms": [
+       "PS2",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as Wii minus Khameleon, with online play at launch (https://www.nintendoworldreport.com/review/13695)."
+      ],
+      "cons": [
+       "Missing the Wii's extra fighter."
+      ],
+      "verdict": "Fine on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1617,
+    "best": {
+     "name": "Mortal Kombat vs. DC Universe (Xbox 360, on Xbox Series X|S)",
+     "platforms": [
+      "Xbox 360",
+      "Xbox Series"
+     ]
+    },
+    "why": "A 2008 crossover for PS3 and Xbox 360 in which Mortal Kombat fighters meet Superman, Batman, the Joker and others. It was rated Teen, so Fatalities are tamer and heroes get 'Heroic Brutalities'. It added Klose Kombat and Freefall Kombat sequences and a cinematic story mode, the template for NetherRealm's later story modes and for Injustice. The Xbox 360 version became backward compatible on Xbox Series X|S in November 2021 (https://screenrant.com/mk9-mortal-kombat-dc-xbox-backward-compatibility/).",
+    "pros": [
+     "A cinematic two-sided story mode that pointed the way to MK 2011.",
+     "Freefall and Klose Kombat add variety to fights."
+    ],
+    "cons": [
+     "Toned-down violence for a Teen rating.",
+     "A small roster and stiff combat compared with what came next."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat vs. DC Universe (Xbox 360, on Xbox Series X|S)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Playable on current Xbox hardware through backward compatibility (https://screenrant.com/mk9-mortal-kombat-dc-xbox-backward-compatibility/)."
+      ],
+      "cons": [
+       "Still the 2008 game, without enhancements."
+      ],
+      "verdict": "The pick: the only version that runs on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat vs. DC Universe (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "Only playable on PS3 hardware."
+      ],
+      "verdict": "Only for PS3 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a historical curiosity that MK 2011 and the Injustice games improved on in every way.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 119,
+    "best": {
+     "name": "Mortal Kombat (PS Vita)",
+     "platforms": [
+      "PS Vita"
+     ]
+    },
+    "why": "NetherRealm's 2011 reboot sends Raiden's message back in time, so the story mode retells the first three games with a new outcome. It returned to a 2D plane, added the super meter with X-Ray moves, tag team fights and a 300-mission Challenge Tower, and its story mode became the series standard. The Komplete Edition adds the DLC fighters, including Freddy Krueger and Kratos (https://pcgamer.com/mortal-kombat-komplete-edition-removed-from-steam). It is hard to buy today: Steam removed the Komplete Edition in March 2020 and PS3 and Xbox 360 listings went at the same time, when online play on PS3 ended (https://delistedgames.com/?p=10097). The PS Vita version (2012) still holds up best: it includes the DLC, runs at 60fps and adds a new Bonus Challenge Tower of about 150 missions with touch and motion tasks (https://www.pushsquare.com/reviews/psvita/mortal_kombat; https://destructoid.com/reviews/review-mortal-kombat-vita). The Xbox 360 version runs on Xbox One and Series X|S for anyone with a disc or past purchase (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/39903219684115-Mortal-Kombat-2011-Xbox-Backwards-Compatibility; https://screenrant.com/mk9-mortal-kombat-dc-xbox-backward-compatibility/).",
+    "pros": [
+     "The story mode is the best introduction to the classic characters and plot.",
+     "Tight 2D combat with X-Ray moves and the full classic roster."
+    ],
+    "cons": [
+     "Some fighters are clearly stronger than others.",
+     "The Krypt and Challenge Tower grind for coins can feel padded."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "All DLC fighters plus Skarlet, Kenshi, Rain and Freddy available from the start, and a new Bonus Challenge Tower with touch and motion tasks (https://www.pushsquare.com/reviews/psvita/mortal_kombat).",
+       "Locked 60fps in fights; Destructoid called it the definitive Mortal Kombat experience (https://destructoid.com/reviews/review-mortal-kombat-vita)."
+      ],
+      "cons": [
+       "Lower-detail character models in close-up shots, and no King of the Hill or chat lobbies (https://destructoid.com/reviews/review-mortal-kombat-vita)."
+      ],
+      "verdict": "The pick: the most content in one package, and the version that stayed on sale longest.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Komplete Edition (Xbox 360, on Xbox One / Xbox Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Plays on current Xbox hardware with a disc or a previous purchase (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/39903219684115-Mortal-Kombat-2011-Xbox-Backwards-Compatibility)."
+      ],
+      "cons": [
+       "The Xbox 360 store closed in July 2024, so it cannot be bought digitally (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/39903219684115-Mortal-Kombat-2011-Xbox-Backwards-Compatibility); no Vita bonus tower."
+      ],
+      "verdict": "The best home console option, using a cheap used disc.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Komplete Edition (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Sharper visuals than the Vita on a TV, with King of the Hill mode."
+      ],
+      "cons": [
+       "Online play ended in 2020 and it was delisted (https://delistedgames.com/?p=10097)."
+      ],
+      "verdict": "Only for PS3 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat Komplete Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the DLC (https://pcgamer.com/mortal-kombat-komplete-edition-removed-from-steam)."
+      ],
+      "cons": [
+       "Removed from Steam in March 2020 at the publisher's request (https://delistedgames.com/?p=10097)."
+      ],
+      "verdict": "Only for those who already own it.",
+      "avoid": "No longer sold."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play Story mode first: it introduces the cast and sets up MKX and MK11."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 7292,
+    "best": {
+     "name": "Mortal Kombat XL (PS4 / Xbox One / PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 2015 sequel jumps 25 years forward, introducing the children of the classic heroes (Cassie Cage, Jacqui Briggs, Takeda, Kung Jin) and giving each fighter three variations with different moves. It came out on PS4, Xbox One and PC; the PS3 and Xbox 360 versions were cancelled in August 2015 because Warner could not get them to the expected quality (https://gematsu.com/2015/08/mortal-kombat-x-ps3-xbox-360-cancelled). Mortal Kombat XL (2016) bundles the base game with both Kombat Packs, which add Predator, Jason, Alien, Leatherface, Triborg and Bo' Rai Cho among others; it reached PC in October 2016 (https://www.pcgamer.com/au/mortal-kombat-xl-hits-pc-adds-leatherface-and-xenomorph).",
+    "pros": [
+     "Three variations per fighter give every character several play styles.",
+     "Fast, aggressive combat that many players still rate as the series' best."
+    ],
+    "cons": [
+     "The story mode is shorter and weaker than MK 2011's.",
+     "Variations split each fighter's moves, so no single version of a character has the full kit."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat XL (PS4 / Xbox One / PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All DLC fighters in one package (https://www.pcgamer.com/au/mortal-kombat-xl-hits-pc-adds-leatherface-and-xenomorph)."
+      ],
+      "cons": [
+       "No native PS5 or Xbox Series version."
+      ],
+      "verdict": "The pick: buy XL rather than the base game.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat X (PS4 / Xbox One / PC, base game)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Kombat Pack 2 and the bundle can be added separately (https://www.pcgamer.com/au/mortal-kombat-xl-hits-pc-adds-leatherface-and-xenomorph)."
+      ],
+      "cons": [
+       "Usually costs as much as XL without the extra fighters."
+      ],
+      "verdict": "Only if found far cheaper than XL.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 112916,
+    "best": {
+     "name": "Mortal Kombat 11 Ultimate (PS5 / Xbox Series / PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2019 game pits the cast against Kronika, keeper of time, who mixes past and present versions of the characters. It added Fatal Blows, Krushing Blows and a gear-based custom variation system, and has the best tutorial in the series. Mortal Kombat 11 Ultimate (November 2020) contains the game, Shao Kahn, Kombat Pack 1, the Aftermath story expansion with Fujin, Sheeva and RoboCop, and Kombat Pack 2; PS4 and Xbox One owners got free upgrades to the PS5 and Xbox Series versions, with cross-play across PlayStation and Xbox (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/360055513674). The Switch version keeps the gameplay at 60fps but drops to roughly 720p docked and 480p or lower handheld, with cutscenes below 30fps (https://www.nintendolife.com/news/2019/04/video_digital_foundry_takes_a_look_at_mortal_kombat_11).",
+    "pros": [
+     "The tutorial explains frame data and fundamentals better than any other fighting game of its time.",
+     "Aftermath gives the story a proper extra chapter."
+    ],
+    "cons": [
+     "The Krypt and Towers of Time are built around a grind for gear.",
+     "Fatal Blows and Krushing Blows make comebacks feel automatic compared with MKX."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat 11 Ultimate (PS5 / Xbox Series / PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Everything released for the game, with the free current-generation upgrade and cross-play between PlayStation and Xbox (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/360055513674)."
+      ],
+      "cons": [
+       "PC and Switch are digital-only in some regions (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/360055513674)."
+      ],
+      "verdict": "The pick: the complete game at its best.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat 11 Ultimate (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same content, with a free upgrade to the PS5 or Xbox Series version (https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/360055513674)."
+      ],
+      "cons": [
+       "Older hardware runs it at lower settings."
+      ],
+      "verdict": "Fine, and upgradeable.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat 11 Ultimate (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Full gameplay at 60fps and portable play; Digital Foundry called it remarkable (https://www.nintendolife.com/news/2019/04/video_digital_foundry_takes_a_look_at_mortal_kombat_11)."
+      ],
+      "cons": [
+       "Around 720p docked and 480p or lower in handheld, with cutscenes under 30fps (https://www.nintendolife.com/news/2019/04/video_digital_foundry_takes_a_look_at_mortal_kombat_11)."
+      ],
+      "verdict": "The pick for portable play; image quality is the price.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 239392,
+    "best": {
+     "name": "Mortal Kombat 1: Definitive Edition (PS5 / Xbox Series / PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Mortal Kombat 1 (2023) restarts the universe after MK11's ending: Liu Kang, now a fire god, has created a new timeline with reimagined versions of the cast. It adds Kameo fighters, assist characters picked alongside the main fighter, and the Invasions board-game mode. The Definitive Edition (May 2025) collects the game, the Khaos Reigns story expansion, both Kombat Packs, Shang Tsung, Animalities and a set of skins for PS5, Xbox Series, Switch and PC (https://press.wbd.com/us/media-release/warner-bros-games-launches-mortal-kombat-1-definitive-edition). Warner then confirmed no more DLC characters or story chapters, with only balance and bug fixes to follow (https://wccftech.com/wb-and-netherrealm-end-support-for-mortal-kombat-1-no-new-dlc-characters-or-story-chapters-coming/). The Switch version launched in poor shape, with heavy resolution drops, input lag, near-minute loads and missing Invasions content (https://www.nintendolife.com/reviews/nintendo-switch/mortal-kombat-1); an October 2023 patch improved visuals and performance and added Invasions (https://www.techradar.com/gaming/consoles-pc/mortal-kombat-1-patch-for-switch-aims-to-improve-visuals-and-performance-following-backlash).",
+    "pros": [
+     "Kameo fighters add assist decisions without the complexity of a tag game.",
+     "Detailed animation and the most polished presentation in the series."
+    ],
+    "cons": [
+     "Invasions is a long grind for cosmetics.",
+     "Content support ended after about 19 months (https://gamesradar.com/games/mortal-kombat/after-19-months-and-usd162-worth-of-dlc-mortal-kombat-1-is-finally-komplete-and-all-included-in-a-single-usd70-package-but-fans-are-lamenting-that-its-over-so-soon)."
+    ],
+    "versions": [
+     {
+      "name": "Mortal Kombat 1: Definitive Edition (PS5 / Xbox Series / PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All DLC, Khaos Reigns and Animalities in one $70 package (https://press.wbd.com/us/media-release/warner-bros-games-launches-mortal-kombat-1-definitive-edition)."
+      ],
+      "cons": [
+       "No further content is coming (https://wccftech.com/wb-and-netherrealm-end-support-for-mortal-kombat-1-no-new-dlc-characters-or-story-chapters-coming/)."
+      ],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat 1 (Switch 2, running the Switch version)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Nintendo Life found much faster loading, higher resolution and less blur on Switch 2 (https://comicbook.com/gaming/news/mortal-kombat-1-mk1-nintendo-switch-2-improvements-big-catch); Nintendo now lists it as supported after a fix (https://switch-software-compatibility.nintendo.com/en-US/details/01006560184e6000)."
+      ],
+      "cons": [
+       "Still the Switch version, with no native Switch 2 edition."
+      ],
+      "verdict": "Acceptable for portable play on Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Mortal Kombat 1 (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Patched since launch with better visuals and the Invasions mode (https://www.techradar.com/gaming/consoles-pc/mortal-kombat-1-patch-for-switch-aims-to-improve-visuals-and-performance-following-backlash)."
+      ],
+      "cons": [
+       "Launched with low resolution, stutter, input lag and long loading (https://www.nintendolife.com/reviews/nintendo-switch/mortal-kombat-1)."
+      ],
+      "verdict": "Avoid on original Switch hardware.",
+      "avoid": "The weakest version of the game by a long way; input lag in a fighting game is hard to forgive."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "Starts with the modern games, which have story modes and tutorials, then goes back to the classics through the Legacy Kollection.",
+    "preferred": true,
+    "preferred_why": "Mortal Kombat is a fighting series first: no game needs the previous one to be enjoyable, and the 1990s games are short arcade ladders with cheap CPU opponents that make a hard first impression. The NetherRealm games have long cinematic story modes, and MK 2011 retells the classic plot, so starting there gives the story context that makes the older games more interesting afterwards. MK vs. DC, Mythologies and Special Forces are left out as optional.",
+    "games": [
+     {
+      "game_id": 119,
+      "note": "Retells MK1 to MK3."
+     },
+     {
+      "game_id": 7292,
+      "note": "Buy XL."
+     },
+     {
+      "game_id": 112916,
+      "note": "Ultimate includes Aftermath."
+     },
+     {
+      "game_id": 239392,
+      "note": "Definitive Edition includes Khaos Reigns."
+     },
+     {
+      "game_id": 1619,
+      "note": "The best of the 2D games; arcade version in the Legacy Kollection."
+     },
+     {
+      "game_id": 1620,
+      "note": "Play Ultimate MK3 or Trilogy."
+     },
+     {
+      "game_id": 1618,
+      "note": "For history."
+     },
+     {
+      "game_id": 1613,
+      "note": "The best of the 3D era."
+     },
+     {
+      "game_id": 1614,
+      "note": "Co-op brawler."
+     },
+     {
+      "game_id": 1612,
+      "note": null
+     },
+     {
+      "game_id": 1616,
+      "note": null
+     },
+     {
+      "game_id": 1622,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Shows the arc from arcade digitised sprites to 3D and the NetherRealm reboot.",
+    "games": [
+     {
+      "game_id": 1618,
+      "note": null
+     },
+     {
+      "game_id": 1619,
+      "note": null
+     },
+     {
+      "game_id": 1620,
+      "note": null
+     },
+     {
+      "game_id": 1622,
+      "note": null
+     },
+     {
+      "game_id": 1610,
+      "note": null
+     },
+     {
+      "game_id": 1623,
+      "note": null
+     },
+     {
+      "game_id": 1612,
+      "note": null
+     },
+     {
+      "game_id": 1613,
+      "note": null
+     },
+     {
+      "game_id": 1614,
+      "note": null
+     },
+     {
+      "game_id": 1616,
+      "note": null
+     },
+     {
+      "game_id": 1617,
+      "note": null
+     },
+     {
+      "game_id": 119,
+      "note": null
+     },
+     {
+      "game_id": 7292,
+      "note": null
+     },
+     {
+      "game_id": 112916,
+      "note": null
+     },
+     {
+      "game_id": 239392,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Follows the original timeline from its prequels to Armageddon, then the rebooted timeline from MK 2011 to Mortal Kombat 1.",
+    "games": [
+     {
+      "game_id": 1610,
+      "note": "Prequel: the original Sub-Zero, years before the first tournament."
+     },
+     {
+      "game_id": 1623,
+      "note": "Prequel: Jax and Kano before the first tournament."
+     },
+     {
+      "game_id": 1618,
+      "note": null
+     },
+     {
+      "game_id": 1614,
+      "note": "Set between the first and second tournaments."
+     },
+     {
+      "game_id": 1619,
+      "note": null
+     },
+     {
+      "game_id": 1620,
+      "note": null
+     },
+     {
+      "game_id": 1622,
+      "note": null
+     },
+     {
+      "game_id": 1612,
+      "note": null
+     },
+     {
+      "game_id": 1613,
+      "note": null
+     },
+     {
+      "game_id": 1616,
+      "note": "End of the original timeline."
+     },
+     {
+      "game_id": 119,
+      "note": "Raiden's vision rewrites history, retelling MK1 to MK3."
+     },
+     {
+      "game_id": 7292,
+      "note": null
+     },
+     {
+      "game_id": 112916,
+      "note": null
+     },
+     {
+      "game_id": 239392,
+      "note": "A new timeline created by Liu Kang."
+     },
+     {
+      "game_id": 1617,
+      "note": "Non-canon crossover; fits anywhere."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "For the 2D games and MK4, buy the Legacy Kollection on the platform of choice: it has rewind, menu toggles for hidden characters and Fatality lists, and since 2026 online lobbies, 2-on-2 and cross-play (https://www.videogameschronicle.com/review/mortal-kombat-legacy-kollection/; https://www.digitaleclipse.com/media/mortal-kombat-legacy-kollection-online-arcade; https://gamingbolt.com/mortal-kombat-legacy-kollection-gets-krossplay-vrr-support-in-latest-update). Cross-play is off by default (https://gamingbolt.com/mortal-kombat-legacy-kollection-gets-krossplay-vrr-support-in-latest-update)."
+  ],
+  "fun_facts": [
+   "The Genesis version of the first game outsold the censored SNES version 1.78 million to 1.51 million (https://nintendoworldreport.com/feature/38438/how-mortal-kombat-changed-nintendo).",
+   "Mortal Kombat Gold's bug-fixed reprint is identified by a red-tinted disc and a green 'Hot! New!' logo on the manual (https://en.wikipedia.org/wiki/Mortal_Kombat_Gold)."
+  ],
+  "uncertain": [
+   "Whether the PS Vita version of Mortal Kombat (2011) is still sold on the PlayStation Store today; Delisted Games confirmed it only as of August 2020, and whether it includes Kratos (a PS3 exclusive) was not confirmed.",
+   "Whether a native PS5/Xbox Series version or 60fps update exists for MKX; none was found, and the PC port's quality was not checked on PCGamingWiki.",
+   "No source compared the PS2, Xbox and GameCube versions of Deadly Alliance in detail; the Xbox pick rests on its marginally higher review average only.",
+   "Whether Deception's PS2 or Armageddon's PS2/Xbox online modes are playable through any revival service; only Deception on Xbox via Insignia is confirmed.",
+   "Mortal Kombat 1 on Switch 2: Nintendo Life reported higher resolution and faster loading, but Nintendo's compatibility page says it behaves as on Switch; the extent of the improvement is unclear.",
+   "Mortal Kombat Trilogy's GOG release date (Wikipedia says 15 August 2022) and how its PC port differs from the PS1 game were not checked beyond GOG reviews.",
+   "Mythologies: Sub-Zero N64 differences and Special Forces details were not researched; both entries rely on VGC's Legacy Kollection review.",
+   "MK vs. DC Universe facts beyond Xbox Series backward compatibility (Teen rating, Heroic Brutalities, Klose and Freefall Kombat) come from general knowledge, not a checked source.",
+   "Whether the Legacy Kollection's launch bugs (missing 32X sound effects, occasional input delay in UMK3 and MK4 on Switch 2) were fixed in later patches; patch notes found did not mention them.",
+   "Exact contents of the 2011 Arcade Kollection's UMK3 'remaster' and whether Xbox 360 owners can still redownload it were not checked.",
+   "Pages blocked during research: Wikipedia articles for Mortal Kombat (1992), Mortal Kombat II and Mortal Kombat: Armageddon could not be fetched; claims about them come from other sources listed.",
+   "No new NetherRealm Mortal Kombat game was checked for in search; 'not formally announced' reflects only the absence of results in this research."
+  ]
+ }
+]
