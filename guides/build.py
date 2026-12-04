@@ -17,6 +17,7 @@ PLATFORMS = {"NES", "SNES", "Game Boy", "GBA", "N64", "GameCube", "Wii", "Wii U"
 FORMAT = 2  # guides in an older format are listed by --todo again (to be rewritten)
 TOP = ["format", "id", "franchise", "written_by", "written_on", "summary", "evolution", "where_to_start",
        "games", "orders", "tips", "fun_facts", "uncertain"]
+WARN = []  # printed, but not fatal
 PERSONAL = re.compile(r"\byou own\b|\byour (copy|copies|library|collection|wii|switch|3ds|ps\d|steam deck|emudeck)\b"
                       r"|\byou'?re (playing|already)\b|\byou'?ve (played|finished)\b|\balready played\b", re.I)
 
@@ -98,10 +99,20 @@ def check(g, name):
         errs.append("exactly one order must have preferred: true")
     elif not prefs[0].get("preferred_why"):
         errs.append("the preferred order needs a preferred_why")
+    entries = {e.get("game_id"): e for e in g.get("games", [])}
+    norm = lambda t: re.sub(r"[^a-z0-9]", "", (t or "").lower())
     for o in g.get("orders", []):
-        for x in o.get("games", []):
-            if x.get("game_id") not in ids:
-                errs.append(f"order {o.get('label')}: unknown game_id {x.get('game_id')}")
+        listed = [x.get("game_id") for x in o.get("games", [])]
+        for gid in listed:
+            if gid not in ids:
+                errs.append(f"order {o.get('label')}: unknown game_id {gid}")
+            elif gid not in entries:
+                errs.append(f"order {o.get('label')}: game {gid} has no entry in games")
+        titles = {norm(info[i]["title"]): i for i in listed if i in info}
+        for i in listed:
+            r = (info.get(i) or {}).get("remake_of")
+            if r and norm(r) in titles and titles[norm(r)] != i:
+                WARN.append(f"{name}: order {o.get('label')}: lists both {info[i]['title']} ({info[i]['year']}) and the game it remakes (fine only if both are worth playing)")
     text = json.dumps(g, ensure_ascii=False)
     links = len(set(re.findall(r"https?://[^\s)\"]+", text)))
     need = 3 if len(f["games"]) < 20 else 8 if len(f["games"]) < 60 else 12
@@ -136,6 +147,8 @@ def main():
             print(f'{f["id"]}\t{f["franchise"]}\t{len(f["games"])} games')
         print(f"{len(todo)} to go, {len(done)} done", file=sys.stderr)
         return
+    if WARN:
+        print("warnings:\n  " + "\n  ".join(WARN))
     if errs:
         print("\n".join(errs))
         sys.exit(1)
