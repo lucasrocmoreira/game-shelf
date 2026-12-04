@@ -5543,7 +5543,9 @@
       "game_id": 76723,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "Each line (Classic, X, Legends, Battle Network, Zero, ZX) grows out of the one before, and the Classic games add slide and charge shot one at a time. Starting at Mega Man 1 makes every new tool feel earned."
    },
    {
     "kind": "story",
@@ -5712,8 +5714,6 @@
     "kind": "newcomer",
     "label": "Best of each line",
     "why": "The strongest game of each line, so a newcomer can find which style suits them before committing to a whole series.",
-    "preferred": true,
-    "preferred_why": "Mega Man is a family of separate lines that play very differently (8-bit platforming, faster X action, mission-ranked Zero, two card-battle RPGs, 3D adventure), and several early or late entries in each line have aged badly. Sampling the best of each first shows which lines are worth playing in full; the Timeline order is the follow-up for the lines that click.",
     "games": [
      {
       "game_id": 170742,

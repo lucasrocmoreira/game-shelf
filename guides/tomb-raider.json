@@ -1804,7 +1804,9 @@
       "game_id": 37777,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "Core Design's tank-control originals come first; the reboots assume nothing but are far easier to love after them than the other way around."
    },
    {
     "kind": "story",
@@ -1865,8 +1867,6 @@
     "kind": "newcomer",
     "label": "Best first, by era",
     "why": "A curated route that starts with the most approachable trilogy and then goes back to the classics in their remastered form.",
-    "preferred": true,
-    "preferred_why": "The three eras play so differently that strict release order makes a newcomer start with the oldest controls. Starting with the Survivor trilogy, then the Legend trilogy, then the classic games in the Remastered collections with modern controls, means each step back is a choice rather than a hurdle, and each continuity is still played in its own story order.",
     "games": [
      {
       "game_id": 1164,

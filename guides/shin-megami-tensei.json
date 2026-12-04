@@ -1738,8 +1738,6 @@
    {
     "kind": "newcomer",
     "label": "Best first, then backwards",
-    "preferred": true,
-    "preferred_why": "The main games share themes but not stories, and the pre-2003 games are Japanese only and have aged hard. Starting with the most modern, most comfortable games and working back means the difficulty and old design come once you already love the series.",
     "why": "From the most approachable English releases to the older and harder ones, ending with the Japan-only classics.",
     "games": [
      {
@@ -1933,7 +1931,9 @@
       "game_id": 287850,
       "note": "2024, expanded V."
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The numbered games are separate stories, but each refines demon negotiation and the Press Turn system. The early games are punishing after V, so start with them in the guide's recommended versions."
    },
    {
     "kind": "english",

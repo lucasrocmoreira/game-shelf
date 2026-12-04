@@ -988,8 +988,6 @@
    {
     "kind": "release",
     "label": "Release order",
-    "preferred": true,
-    "preferred_why": "The handheld games were written to be read after the game before them, and their reveals assume what came out earlier. The HD collections follow this order too, so it is easy to follow.",
     "why": "Each game in release order, which is also how the collections present them.",
     "games": [
      {
@@ -1032,7 +1030,9 @@
       "game_id": 135108,
       "note": "For the epilogue."
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "Release order is the order the story was written to be revealed in, and the collections present it that way. The early games' combat and camera are also much harder to go back to after Kingdom Hearts III."
    },
    {
     "kind": "story",

@@ -761,9 +761,7 @@
       "game_id": 7412,
       "note": "Skippable."
      }
-    ],
-    "preferred": true,
-    "preferred_why": "Fallout's games are separate stories, so there is no saga to protect, but the gap in mechanics between the 1997 isometric games and the 3D ones is large. Starting with Fallout 4 makes the setting easy to get into, New Vegas then shows how deep the role-playing can go, and by the time Fallout 1 and 2 come up the factions and history they founded are familiar, which makes their dated interface easier to accept. Release order puts the hardest-to-approach games first."
+    ]
    },
    {
     "kind": "release",
@@ -806,7 +804,9 @@
       "game_id": 103020,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The Interplay games set the world and tone that Bethesda's games build on, and their turn-based, isometric design is much harder to go back to after the 3D open worlds."
    },
    {
     "kind": "story",

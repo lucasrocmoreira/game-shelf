@@ -1379,8 +1379,6 @@
     "kind": "newcomer",
     "label": "Best first",
     "why": "The Reignited Trilogy, then the best of the rest, leaving weak and separate-continuity games for last.",
-    "preferred": true,
-    "preferred_why": "The Insomniac trilogy is the heart of the series and each game builds on the last, so it is played in order, in the remake. After it, the GBA games and A Hero's Tail are the only later classic-continuity games worth the time; Enter the Dragonfly and Shadow Legacy can be left out, and the Legend trilogy is a separate reboot best treated as its own short series.",
     "games": [
      {
       "game_id": 142213,
@@ -1497,7 +1495,9 @@
       "game_id": 142243,
       "note": "Reignited Trilogy, 2018."
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The trilogy builds on itself in story and abilities; the Reignited remakes are the guide's recommended versions. The later reboots and Skylanders make sense after the originals."
    },
    {
     "kind": "story",

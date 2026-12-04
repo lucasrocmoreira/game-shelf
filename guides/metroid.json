@@ -1008,63 +1008,186 @@
     "label": "Release order",
     "why": "Main games and notable spin-offs as they came out, remakes at their own year.",
     "games": [
-     {"game_id": 342602, "note": null},
-     {"game_id": 1102, "note": null},
-     {"game_id": 1103, "note": null},
-     {"game_id": 1104, "note": "Same day as Prime in North America."},
-     {"game_id": 1105, "note": null},
-     {"game_id": 1107, "note": "Remake of Metroid."},
-     {"game_id": 1108, "note": null},
-     {"game_id": 1109, "note": null},
-     {"game_id": 1110, "note": null},
-     {"game_id": 1111, "note": null},
-     {"game_id": 1113, "note": null},
-     {"game_id": 11217, "note": null},
-     {"game_id": 37140, "note": "Remake of Metroid II."},
-     {"game_id": 15698, "note": null},
-     {"game_id": 37136, "note": null}
-    ]
+     {
+      "game_id": 342602,
+      "note": null
+     },
+     {
+      "game_id": 1102,
+      "note": null
+     },
+     {
+      "game_id": 1103,
+      "note": null
+     },
+     {
+      "game_id": 1104,
+      "note": "Same day as Prime in North America."
+     },
+     {
+      "game_id": 1105,
+      "note": null
+     },
+     {
+      "game_id": 1107,
+      "note": "Remake of Metroid."
+     },
+     {
+      "game_id": 1108,
+      "note": null
+     },
+     {
+      "game_id": 1109,
+      "note": null
+     },
+     {
+      "game_id": 1110,
+      "note": null
+     },
+     {
+      "game_id": 1111,
+      "note": null
+     },
+     {
+      "game_id": 1113,
+      "note": null
+     },
+     {
+      "game_id": 11217,
+      "note": null
+     },
+     {
+      "game_id": 37140,
+      "note": "Remake of Metroid II."
+     },
+     {
+      "game_id": 15698,
+      "note": null
+     },
+     {
+      "game_id": 37136,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Every game builds on the previous one's story and on Samus's abilities. The original is rough after Dread, so play the guide's recommended versions in order (Zero Mission in the original's slot is a reasonable concession)."
    },
    {
     "kind": "story",
     "label": "Story order",
     "why": "The in-universe timeline. The Prime games sit between the first Metroid and Metroid II; Other M sits between Super Metroid and Fusion.",
     "games": [
-     {"game_id": 1107, "note": "Or the NES Metroid; same events."},
-     {"game_id": 1105, "note": null},
-     {"game_id": 1110, "note": "Set between Prime and Echoes."},
-     {"game_id": 1108, "note": null},
-     {"game_id": 1111, "note": null},
-     {"game_id": 11217, "note": "After Corruption; its ending leads into Prime 4."},
-     {"game_id": 37136, "note": "Placed after the other Prime games."},
-     {"game_id": 37140, "note": "Or Metroid II; same events."},
-     {"game_id": 1103, "note": null},
-     {"game_id": 1113, "note": null},
-     {"game_id": 1104, "note": null},
-     {"game_id": 15698, "note": null}
+     {
+      "game_id": 1107,
+      "note": "Or the NES Metroid; same events."
+     },
+     {
+      "game_id": 1105,
+      "note": null
+     },
+     {
+      "game_id": 1110,
+      "note": "Set between Prime and Echoes."
+     },
+     {
+      "game_id": 1108,
+      "note": null
+     },
+     {
+      "game_id": 1111,
+      "note": null
+     },
+     {
+      "game_id": 11217,
+      "note": "After Corruption; its ending leads into Prime 4."
+     },
+     {
+      "game_id": 37136,
+      "note": "Placed after the other Prime games."
+     },
+     {
+      "game_id": 37140,
+      "note": "Or Metroid II; same events."
+     },
+     {
+      "game_id": 1103,
+      "note": null
+     },
+     {
+      "game_id": 1113,
+      "note": null
+     },
+     {
+      "game_id": 1104,
+      "note": null
+     },
+     {
+      "game_id": 15698,
+      "note": null
+     }
     ]
    },
    {
     "kind": "newcomer",
     "label": "Best first",
     "why": "The best games in their best versions first, 2D and Prime alternating, the older and weaker games last.",
-    "preferred": true,
-    "preferred_why": "Metroid's story is loose and each game recaps what matters, so story order is not needed, and release order starts with the hardest game to return to, the 1986 NES original. Its two lines (2D and Prime) also play very differently, so this order gives a taste of both early, starting with the games that are easiest to get today.",
     "games": [
-     {"game_id": 15698, "note": "The modern 2D starting point."},
-     {"game_id": 1105, "note": "Metroid Prime Remastered on Switch."},
-     {"game_id": 1103, "note": "The 2D classic, on Switch Online."},
-     {"game_id": 1107, "note": "Short and fast; the first Metroid done right."},
-     {"game_id": 1104, "note": "Sets up Dread's story; also fine before it."},
-     {"game_id": 1108, "note": "Prime Trilogy on Wii or Wii U."},
-     {"game_id": 1111, "note": "Prime Trilogy on Wii or Wii U."},
-     {"game_id": 37136, "note": "Switch 2 Edition."},
-     {"game_id": 37140, "note": "If a 3DS is at hand; otherwise Metroid II on Switch Online."},
-     {"game_id": 1113, "note": "Optional, for the story between Super Metroid and Fusion."},
-     {"game_id": 342602, "note": "Only for history."},
-     {"game_id": 1110, "note": "Spin-off."},
-     {"game_id": 1109, "note": "Spin-off."},
-     {"game_id": 11217, "note": "Spin-off, best in co-op."}
+     {
+      "game_id": 15698,
+      "note": "The modern 2D starting point."
+     },
+     {
+      "game_id": 1105,
+      "note": "Metroid Prime Remastered on Switch."
+     },
+     {
+      "game_id": 1103,
+      "note": "The 2D classic, on Switch Online."
+     },
+     {
+      "game_id": 1107,
+      "note": "Short and fast; the first Metroid done right."
+     },
+     {
+      "game_id": 1104,
+      "note": "Sets up Dread's story; also fine before it."
+     },
+     {
+      "game_id": 1108,
+      "note": "Prime Trilogy on Wii or Wii U."
+     },
+     {
+      "game_id": 1111,
+      "note": "Prime Trilogy on Wii or Wii U."
+     },
+     {
+      "game_id": 37136,
+      "note": "Switch 2 Edition."
+     },
+     {
+      "game_id": 37140,
+      "note": "If a 3DS is at hand; otherwise Metroid II on Switch Online."
+     },
+     {
+      "game_id": 1113,
+      "note": "Optional, for the story between Super Metroid and Fusion."
+     },
+     {
+      "game_id": 342602,
+      "note": "Only for history."
+     },
+     {
+      "game_id": 1110,
+      "note": "Spin-off."
+     },
+     {
+      "game_id": 1109,
+      "note": "Spin-off."
+     },
+     {
+      "game_id": 11217,
+      "note": "Spin-off, best in co-op."
+     }
     ]
    }
   ],

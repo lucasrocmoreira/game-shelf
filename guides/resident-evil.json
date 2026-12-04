@@ -2315,7 +2315,9 @@
       "game_id": 347668,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The story runs through the main games, and the remakes sit alongside them. Playing in release order lets you see survival horror grow from tank controls to over-the-shoulder action and back to first person; the older controls are easiest to accept before you know the newer ones."
    },
    {
     "kind": "story",
@@ -2388,8 +2390,6 @@
     "kind": "newcomer",
     "label": "Best first",
     "why": "A curated route through the strongest version of each part of the story, leaving the optional and dated games for later.",
-    "preferred": true,
-    "preferred_why": "Release order starts with games whose controls and saves put many newcomers off, and strict story order starts with the weakest classic (Zero). This route starts with the remakes, which cover the Raccoon City story in modern form, then follows the main line in order and leaves Zero, the Revelations games and the originals as optional extras once the series has hooked you.",
     "games": [
      {
       "game_id": 19686,

@@ -2304,9 +2304,7 @@
    {
     "kind": "newcomer",
     "label": "Best first",
-    "preferred": true,
     "why": "The strongest games in their easiest versions first, then the classics, then the 3D and spin-off games.",
-    "preferred_why": "The games share a loose timeline but little story, and the 1986 to 1991 games are hard enough to put newcomers off. Starting with the exploration games, which are more forgiving, and moving to the classics with the collections' save states, gives the best introduction; the 3D games and Lords of Shadow are a different style and can come last.",
     "games": [
      {
       "game_id": 1134,
@@ -2535,7 +2533,9 @@
       "game_id": 389434,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The series reinvents itself twice, from stiff whip-and-stairs action to Symphony's exploration and then 3D and Lords of Shadow. Playing in order lets the classic games' strict design stand on its own before the more forgiving Metroidvanias spoil you."
    },
    {
     "kind": "metroidvania",

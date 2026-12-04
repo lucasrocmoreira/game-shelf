@@ -626,7 +626,9 @@
       "game_id": 176043,
       "note": "Made in 1996, released in 2026; needs the Virtual Boy accessory."
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "Each game pushes speed and field size further, from SNES Mode 7 to GX. After GX, the earlier games feel slow and sparse, so start at the beginning."
    },
    {
     "kind": "newcomer",
@@ -665,9 +667,7 @@
       "game_id": 176043,
       "note": "Only with the Virtual Boy accessory."
      }
-    ],
-    "preferred": true,
-    "preferred_why": "There is no story, and every game is self-contained, so the order only matters for how the series grips. F-Zero X teaches the 3D racing and energy-for-boost rule at a fair difficulty, which is the best preparation for GX, the series peak but also its hardest game. The SNES original feels slow and lonely after them, but makes sense as a lead-in to F-Zero 99, which uses its tracks. The GBA games play like the SNES game with more tracks, so they come last."
+    ]
    }
   ],
   "tips": [

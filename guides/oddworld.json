@@ -556,9 +556,7 @@
       "game_id": 1001,
       "note": "Optional."
      }
-    ],
-    "preferred": true,
-    "preferred_why": "The Abe games form one story told twice (original and modern versions), so the useful choice is which version of each to play; the Xbox games stand apart and can follow in any order."
+    ]
    },
    {
     "kind": "release",
@@ -589,7 +587,9 @@
       "game_id": 18357,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The story runs through the games in order, and the remakes (New 'n' Tasty, Soulstorm) sit where the originals did. Playing in release order keeps the puzzles' learning curve intact."
    }
   ],
   "tips": [],

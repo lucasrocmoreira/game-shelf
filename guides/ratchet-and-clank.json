@@ -1093,7 +1093,9 @@
       "game_id": 134582,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The PS2 games build on each other in story and weapons, and Rift Apart assumes you know the Future trilogy. Start with the originals; the 2016 remake is a reimagining, not a replacement."
    },
    {
     "kind": "story",
@@ -1161,9 +1163,7 @@
    {
     "kind": "curated",
     "label": "Main games, best versions first",
-    "preferred": true,
     "why": "The main line without the spin-offs, starting where the series is easiest to love.",
-    "preferred_why": "The PS2 games are best played in release order because their mechanics build on each other, and the Future saga is a tight story arc, but none of the spin-offs are needed. This order skips them and keeps Quest for Booty for the story.",
     "games": [
      {
       "game_id": 1289,

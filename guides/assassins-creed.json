@@ -1622,8 +1622,6 @@
    {
     "kind": "release",
     "label": "Release order",
-    "preferred": true,
-    "preferred_why": "The modern-day story (Desmond, then Abstergo Entertainment, then Layla Hassan) only makes sense in release order, and each era builds on the systems of the last: following the historical chronology jumps between 2007 and 2025 game design every few hours.",
     "why": "Every game in this guide by original release.",
     "games": [
      {
@@ -1722,7 +1720,9 @@
       "game_id": 337738,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "Each era builds on the last: Altaïr's stiff structure grows into Ezio's cities, then naval play, then the RPG games. Starting at the beginning makes every new system feel like progress instead of a step back."
    },
    {
     "kind": "story",

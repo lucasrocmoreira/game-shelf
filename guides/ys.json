@@ -1657,7 +1657,9 @@
       "game_id": 229176,
       "note": "2023; Proud Nordics 2025/2026."
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The games are standalone adventures, and the action grows from the bump combat of I and II to the party combat of VIII and IX. Play the old ones first in the guide's recommended versions."
    },
    {
     "kind": "story",
@@ -1714,8 +1716,6 @@
     "kind": "newcomer",
     "label": "Best first",
     "why": "The strongest modern games in their best versions first, then the prequel and the classics, the weakest and Japan-only games last.",
-    "preferred": true,
-    "preferred_why": "Each Ys game is a self-contained adventure that recaps what matters, so story order is not needed, and both release and story order start with Ys I, whose grindy bosses are a hard first impression. Starting with VIII and Oath in Felghana shows the two sides of the series (big party adventure and short boss-focused action) and makes the older games easier to appreciate afterwards.",
     "games": [
      {
       "game_id": 27304,

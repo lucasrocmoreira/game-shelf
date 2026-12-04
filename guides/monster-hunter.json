@@ -1275,8 +1275,6 @@
    {
     "kind": "newcomer",
     "label": "Modern first",
-    "preferred": true,
-    "preferred_why": "There is no story to follow, and older games are much harder to learn; starting with the modern games builds the skills that make the classics enjoyable.",
     "why": "From the friendliest modern games to the older handheld ones.",
     "games": [
      {
@@ -1414,7 +1412,9 @@
       "game_id": 358525,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "Older generations lack the quality-of-life changes World and Rise added (seamless maps, wirebugs, tracking). They're hard to go back to afterwards, so play them first if you want them at all."
    }
   ],
   "tips": [

@@ -4242,7 +4242,9 @@
       "game_id": 254332,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The numbered games share a world in trilogies (Erdrick: III, I, II), and each generation adds systems like party members, classes and monster recruiting. Playing in release order lets those additions feel earned; use the remakes the guide recommends, which modernise the early games' worst rough edges."
    },
    {
     "kind": "story",
@@ -4295,8 +4297,6 @@
     "kind": "newcomer",
     "label": "Best first",
     "why": "The strongest games in an order that starts modern and works back to the older designs.",
-    "preferred": true,
-    "preferred_why": "Each numbered game is self-contained, and the oldest ones are the least welcoming even remade, so it pays to start with the most polished games and go back once the series has hooked you. Story order only matters inside the Erdrick trilogy, which this order keeps.",
     "games": [
      {
       "game_id": 11667,

@@ -2315,9 +2315,7 @@
    {
     "kind": "newcomer",
     "label": "Best first",
-    "preferred": true,
     "why": "The strongest games, in their best versions, first; older and weaker games later.",
-    "preferred_why": "There is no story connecting the games, and the early ones are thin next to the remakes, so release order would start with the weakest experiences. This order puts the polished modern remakes first, then the classics that hold up, then the experiments.",
     "games": [
      {
       "game_id": 337026,
@@ -2542,7 +2540,9 @@
       "game_id": 400976,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "Each farming generation adds systems (marriage, festivals, bigger towns, automation). The early games are slow and spare after the modern ones, so start there and let the comforts arrive gradually."
    },
    {
     "kind": "natsume",

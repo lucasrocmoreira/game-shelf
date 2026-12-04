@@ -599,8 +599,6 @@
     "kind": "story",
     "label": "Story order",
     "why": "Follows the events in sequence, with Daxter in the gap between the first two games.",
-    "preferred": true,
-    "preferred_why": "The trilogy is one continuous story, and Jak II opens straight after the first game's ending. Daxter fits neatly in the two-year gap it fills, and both spin-offs that come after Jak 3 are optional epilogues. Release order only differs in where Daxter goes.",
     "games": [
      {
       "game_id": 1528,
@@ -657,7 +655,9 @@
       "game_id": 1531,
       "note": "2009, PSP and PS2"
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The story runs from the first game through Jak 3, and the series' shift from collect-a-thon platformer to open-city action makes most sense in order."
    }
   ],
   "tips": [

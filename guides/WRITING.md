@@ -88,8 +88,8 @@ entry repeats the same comparison or summarises it.
       "requires": null or "accessory / language / control requirement" } ],
   "orders": [ {"kind": "release|story|newcomer|mechanics|<other>", "label": "...", "why": "...",
                "games": [ {"game_id": N, "note": null or "..."} ] } ],    // release always, story when there is one, others if useful
-                                                // exactly one order also has "preferred": true and
-                                                // "preferred_why": "why this is the order to follow"
+                                                // the release order also has "preferred": true and
+                                                // "preferred_why": "what each game adds, for this series"
   "tips": ["optional: only series-wide tips"], "fun_facts": ["optional: only series-wide trivia"],
   "uncertain": ["what you couldn't confirm"] }
 ```
@@ -100,10 +100,13 @@ Platform names: NES, SNES, Game Boy (includes Game Boy Color), GBA, N64, GameCub
 Xbox One, Xbox Series, TurboGrafx-16, Neo Geo, MSX, DOS, Amiga, Other.
 
 Include a `story` order when the franchise has a story to follow, and a `release` order always.
-Mark the one order you'd recommend for this particular series as `preferred` and explain why in
-`preferred_why`. It should depend on the franchise: story order for a tight saga, release order
-when mechanics build on each other, a curated "best first" order for sprawling series where the
-early games have aged badly, and so on. Don't default to the same choice everywhere.
+The recommended order is always the **release order**: mark it `preferred` and explain in
+`preferred_why`, specifically for this series, what each game adds over the previous ones. The
+reasoning: once you know a series' modern quality-of-life improvements, its older games become
+much harder to enjoy, so playing oldest first lets each improvement feel like progress. The
+release order should use each game's recommended version (a remake that's the best version is
+played in its original's place), and games marked `skip` can be passed over. Story, newcomer or
+other orders can still be included as alternatives, but never marked preferred.
 
 ## Skip and avoid
 

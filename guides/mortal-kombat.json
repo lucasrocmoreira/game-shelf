@@ -1434,8 +1434,6 @@
     "kind": "newcomer",
     "label": "Best first",
     "why": "Starts with the modern games, which have story modes and tutorials, then goes back to the classics through the Legacy Kollection.",
-    "preferred": true,
-    "preferred_why": "Mortal Kombat is a fighting series first: no game needs the previous one to be enjoyable, and the 1990s games are short arcade ladders with cheap CPU opponents that make a hard first impression. The NetherRealm games have long cinematic story modes, and MK 2011 retells the classic plot, so starting there gives the story context that makes the older games more interesting afterwards. MK vs. DC, Mythologies and Special Forces are left out as optional.",
     "games": [
      {
       "game_id": 119,
@@ -1552,7 +1550,9 @@
       "game_id": 239392,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The fighting system evolves from the arcade originals' digitised sprites through 3D to NetherRealm's story modes, and the reboot's story retells the first three games. Playing in order makes the 2011 reboot's callbacks land."
    },
    {
     "kind": "story",

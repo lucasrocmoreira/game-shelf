@@ -1925,7 +1925,9 @@
       "game_id": 119270,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The games are standalone, but the Linear Motion Battle System evolves with each entry. The early ones play stiffly after the modern games, so start there in the guide's recommended versions."
    },
    {
     "kind": "story",
@@ -1970,8 +1972,6 @@
     "kind": "newcomer",
     "label": "Best first, English releases",
     "why": "The strongest games with official English versions, starting with the most modern, then the Japan-only ones for those willing to use fan translations.",
-    "preferred": true,
-    "preferred_why": "Each game stands alone and early entries are Japan-only or dated, so release order sends a newcomer to fan patches first. This order starts with the games reviewers rate most highly and that are easiest to buy today, keeps the sequels right after the games they continue, and leaves the Japan-only games to the end.",
     "games": [
      {
       "game_id": 119270,

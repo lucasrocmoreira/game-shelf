@@ -1197,8 +1197,6 @@
    {
     "kind": "newcomer",
     "label": "Modern trilogy first",
-    "preferred": true,
-    "preferred_why": "Persona 3, 4 and 5 are separate stories and are the games people mean by Persona; the older dungeon crawlers are best saved until you know you love the series. Play 5 or 4 first, since going back from Reload's modern design to 4's is easier than the reverse.",
     "why": "From the most approachable to the oldest, with Persona 2's two halves together.",
     "games": [
      {
@@ -1316,7 +1314,9 @@
       "game_id": 242315,
       "note": "2024 in Asia, 2025 worldwide."
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "The games are loosely connected, but each adds systems (social links in 3, a calendar in 4, the full life sim in 5). Earlier ones are rough after Persona 5, so play them first; use the remakes the guide recommends."
    },
    {
     "kind": "story",

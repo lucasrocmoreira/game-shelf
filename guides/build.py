@@ -96,6 +96,8 @@ def check(g, name):
     prefs = [o for o in g.get("orders", []) if o.get("preferred")]
     if len(prefs) != 1:
         errs.append("exactly one order must have preferred: true")
+    elif prefs[0].get("kind") != "release":
+        errs.append("the preferred order must be the release order (kind 'release')")
     elif not prefs[0].get("preferred_why"):
         errs.append("the preferred order needs a preferred_why")
     for o in g.get("orders", []):

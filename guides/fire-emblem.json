@@ -1364,8 +1364,6 @@
    {
     "kind": "newcomer",
     "label": "Best first, then backwards",
-    "preferred": true,
-    "preferred_why": "The games are almost all self-contained, the early ones have aged badly and several are Japan-only, so release order starts with the weakest experience. This order starts with the most approachable modern games, then goes back to the GBA and Tellius games once the rules are familiar, and leaves the Japan-only games for last.",
     "why": "A curated path from the most approachable games to the hardest and least accessible.",
     "games": [
      {
@@ -1523,7 +1521,9 @@
       "game_id": 366896,
       "note": null
      }
-    ]
+    ],
+    "preferred": true,
+    "preferred_why": "Each game adds systems (supports, the weapon triangle, skills, the life sim of Three Houses), and the newer ones remove permadeath pressure with options like Casual mode and rewind. Play the older, stricter games first while they still feel fresh."
    },
    {
     "kind": "story",
