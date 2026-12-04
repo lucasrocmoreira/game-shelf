@@ -1,0 +1,1792 @@
+[
+ {
+  "id": 1287,
+  "franchise": "Mystery Dungeon",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Chunsoft's (now Spike Chunsoft's) family of turn-based roguelikes: each dungeon floor is random, every step is a turn, and dying usually loses what you carried. It runs through several lines that share rules but not stories: Torneko (Dragon Quest), Shiren the Wanderer (the core, hardest line), Chocobo (Final Fantasy), Pokemon Mystery Dungeon (the gentle, story-led line) and Etrian Mystery Dungeon. Many games, especially Shiren and Torneko, stayed in Japan, and fan translations cover several of them.",
+  "evolution": [
+   {
+    "period": "1993-2002",
+    "title": "Torneko and Shiren",
+    "text": "Torneko's Great Adventure started the series, and Shiren the Wanderer made it deeper and harder. Most of this era stayed in Japan (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games), though fan patches now cover Torneko, Shiren 2 and more."
+   },
+   {
+    "period": "2005-2015",
+    "title": "Pokemon and the West",
+    "text": "Pokemon Mystery Dungeon brought the formula to a huge audience, Explorers of Sky became the fan favourite, and Shiren DS, Shiren 3 and the Vita Shiren 5 finally reached English."
+   },
+   {
+    "period": "2019-2026",
+    "title": "Remakes and revival",
+    "text": "Every Buddy!, Rescue Team DX and the 2020 Shiren 5 port modernised older games; Shiren 6 (2024) reached Switch, PC and phones, and the 2026 Torneko Classic HD brought the first game to English (https://www.gematsu.com/2026/09/dragon-quest-heroes-tornekos-mystery-dungeon-classic-hd-announced-for-ps5-xbox-series-switch-2-switch-pc-ios-and-android-now-available)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 128069,
+   "why": "Rescue Team DX is the most forgiving Mystery Dungeon game, with auto-movement and a gentle story. Players who want the real challenge should start with Shiren 5 on Switch or Steam."
+  },
+  "games": [
+   {
+    "game_id": 42439,
+    "best": {
+     "name": "Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD- (Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 1993 Super Famicom game that started Mystery Dungeon: the merchant Torneko from Dragon Quest IV dives into a randomly generated dungeon where every step is a turn and death sends you back with nothing. It was Japan only for 33 years; the 2026 Classic HD remaster is the version to play.",
+    "pros": [
+     "Dragon Quest monsters and items make the rules easy to read.",
+     "A short, approachable first roguelike."
+    ],
+    "cons": [
+     "Far simpler than later Shiren games, with one main dungeon."
+    ],
+    "versions": [
+     {
+      "name": "Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD- (Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The first official English release, with lightly upgraded visuals and gameplay close to the original (https://www.gamesradar.com/games/roguelike/after-33-years-japans-most-beloved-dragon-quest-spin-off-and-the-progenitor-of-the-entire-roguelike-mystery-dungeon-series-is-out-in-english-for-the-first-time/; https://www.gematsu.com/2026/09/dragon-quest-heroes-tornekos-mystery-dungeon-classic-hd-announced-for-ps5-xbox-series-switch-2-switch-pc-ios-and-android-now-available).",
+       "Adjustable difficulty, and on Steam a free streamer add-on (https://www.rpgsite.net/news/21336-dragon-quest-heroes-tornekos-mystery-dungeon-classic-hd-shadow-drops-on-switch-1-2-ps5-xbox-pc-stea)."
+      ],
+      "cons": [
+       "The iOS and Android versions are Japan only (https://www.gematsu.com/2026/09/dragon-quest-heroes-tornekos-mystery-dungeon-classic-hd-announced-for-ps5-xbox-series-switch-2-switch-pc-ios-and-android-now-available)."
+      ],
+      "verdict": "The pick for everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Torneko no Daibouken (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original, playable in English through Dynamic Designs' near-complete fan translation (https://www.dynamic-designs.us/taloon.shtml)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Only for collectors and purists now that the remaster exists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 417182,
+    "best": {
+     "name": "Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD- (Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2026 remaster of the original 1993 Torneko game, released by surprise in September 2026 on every current console and PC. See Torneko's Great Adventure for the comparison with the Super Famicom original.",
+    "pros": [
+     "Finally makes the first Mystery Dungeon game available in English (https://www.gamesradar.com/games/roguelike/after-33-years-japans-most-beloved-dragon-quest-spin-off-and-the-progenitor-of-the-entire-roguelike-mystery-dungeon-series-is-out-in-english-for-the-first-time/)."
+    ],
+    "cons": [
+     "A remaster of a very simple 1993 design."
+    ],
+    "versions": [
+     {
+      "name": "Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD- (Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Same release on every platform, at $24.99 (https://www.gematsu.com/2026/09/dragon-quest-heroes-tornekos-mystery-dungeon-classic-hd-announced-for-ps5-xbox-series-switch-2-switch-pc-ios-and-android-now-available)."
+      ],
+      "cons": [],
+      "verdict": "Pick the platform you prefer.",
+      "avoid": null
+     },
+     {
+      "name": "Torneko no Daibouken (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 103496,
+    "best": {
+     "name": "Mystery Dungeon: Shiren the Wanderer (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 1995 Super Famicom game that defined the Shiren line: a lone wanderer and his talking weasel Koppa climb to the Golden Condor's waterfall through 30 floors, with deep item synergies and brutal difficulty. The DS remake is the official English version.",
+    "pros": [
+     "The template every later Shiren game follows.",
+     "Item combinations, such as fusing shields and swords in Melding Jars, reward experiments."
+    ],
+    "cons": [
+     "Very punishing: dying loses everything you carried."
+    ],
+    "versions": [
+     {
+      "name": "Mystery Dungeon: Shiren the Wanderer (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Released in English in 2008; adds new dungeons and monsters, restores the unused Parthenos and gives most monsters four levels (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games; https://mobile.mysterydungeonwiki.com/wiki/Shiren_1_DS:Differences_from_the_Super_Famicom_release).",
+       "Rebalanced stats and a smoother damage formula (https://zoiteki.github.io/shiren-1/other/differences)."
+      ],
+      "cons": [
+       "Reshuffled monster and item tables, so it is not the same balance as the original (https://mobile.mysterydungeonwiki.com/wiki/Shiren_1_DS:Differences_from_the_Super_Famicom_release).",
+       "Nintendo Life found the presentation dated (https://www.nintendolife.com/reviews/2008/03/mystery_dungeon_shiren_the_wanderer_ds)."
+      ],
+      "verdict": "The pick for English players.",
+      "avoid": null
+     },
+     {
+      "name": "Fushigi no Dungeon 2: Furai no Shiren (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original balance that many fans prefer; a community fan translation exists (https://mobile.mysterydungeonwiki.com/wiki/Community:Shiren_1_SFC_English_Unofficial_Translation)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "For purists who read up on the fan patch.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren the Wanderer (Mobile, 2019)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "A smartphone port (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "English support not confirmed."
+      ],
+      "verdict": "Only if you want it on a phone in Japanese.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 78341,
+    "best": {
+     "name": "Mystery Dungeon: Shiren the Wanderer (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2006 DS remake of the first Shiren, released in English in 2008. See Shiren the Wanderer (1995) for the full comparison.",
+    "pros": [
+     "The only official English way to play the first Shiren."
+    ],
+    "cons": [
+     "Dated DS presentation."
+    ],
+    "versions": [
+     {
+      "name": "Mystery Dungeon: Shiren the Wanderer (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "More dungeons and monsters than the original (https://mobile.mysterydungeonwiki.com/wiki/Shiren_1_DS:Differences_from_the_Super_Famicom_release)."
+      ],
+      "cons": [],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Fushigi no Dungeon 2: Furai no Shiren (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original balance (https://zoiteki.github.io/shiren-1/other/differences)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Purists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 130810,
+    "best": {
+     "name": "Shiren GB: Tsukikage Mura no Kaibutsu (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A 1996 Game Boy Shiren set in Moonlight Village, never released outside Japan. It was later ported to Windows and Android, all Japan only.",
+    "pros": [],
+    "cons": [
+     "Japan only; no English fan translation was confirmed."
+    ],
+    "versions": [
+     {
+      "name": "Shiren GB: Tsukikage Mura no Kaibutsu (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The original handheld release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "The usual way to find it.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren the Wanderer: Monster of Moonlight Village (PC, Android)",
+      "platforms": [
+       "Steam",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Windows ports in 1999 and 2002 and an Android version in 2011 (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only and long out of print."
+      ],
+      "verdict": "Only for Japanese-reading collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only with no English option confirmed.",
+    "requires": null
+   },
+   {
+    "game_id": 191328,
+    "best": {
+     "name": "Shiren the Wanderer: Monster of Moonlight Village (PC, Android)",
+     "platforms": [
+      "Steam",
+      "Mobile"
+     ]
+    },
+    "why": "The 1999 Windows port of Shiren GB: Monster of Moonlight Village. See that entry.",
+    "pros": [],
+    "cons": [
+     "Japan only."
+    ],
+    "versions": [
+     {
+      "name": "Shiren the Wanderer: Monster of Moonlight Village (PC, Android)",
+      "platforms": [
+       "Steam",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Larger screen than the Game Boy (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only."
+      ],
+      "verdict": "Only for Japanese-reading collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren GB: Tsukikage Mura no Kaibutsu (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "The original release.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only.",
+    "requires": null
+   },
+   {
+    "game_id": 18070,
+    "best": {
+     "name": "Chocobo no Fushigi na Dungeon (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "Square's 1997 PlayStation take on the formula, starring Chocobo, with a single dungeon and an item system based on Final Fantasy. Japan only; it was later ported to WonderSwan and re-released on PSN in Japan.",
+    "pros": [],
+    "cons": [
+     "Japan only."
+    ],
+    "versions": [
+     {
+      "name": "Chocobo no Fushigi na Dungeon (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Also on Japanese PSN since 2010 (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Only for Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only; Chocobo's Dungeon 2 is the English entry.",
+    "requires": null
+   },
+   {
+    "game_id": 22894,
+    "best": {
+     "name": "Chocobo's Dungeon 2 (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "The 1998 sequel, released in English in 1999, adds a partner character and a story in which Chocobo and Mog explore a mysterious tower. A gentle introduction to the genre.",
+    "pros": [
+     "Friendly difficulty for a Mystery Dungeon game.",
+     "Final Fantasy music and monsters."
+    ],
+    "cons": [
+     "Shallow next to Shiren."
+    ],
+    "versions": [
+     {
+      "name": "Chocobo's Dungeon 2 (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "The English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Only on the original PS1 disc outside Japan."
+      ],
+      "verdict": "The only English version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 44922,
+    "best": {
+     "name": "Torneko: The Last Hope (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "Torneko's 1999 PlayStation sequel, released in English in 2000, adds a larger town and more dungeons. One of the few early Mystery Dungeon games in English.",
+    "pros": [
+     "A full English localisation with Dragon Quest flavour.",
+     "Deeper than the first Torneko."
+    ],
+    "cons": [
+     "A very slow tutorial and a hard difficulty spike in the bonus dungeons."
+    ],
+    "versions": [
+     {
+      "name": "Torneko: The Last Hope (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "The English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [],
+      "verdict": "The pick for English players.",
+      "avoid": null
+     },
+     {
+      "name": "Torneko no Daibouken 2 Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A 2001 handheld port (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Only for Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 67376,
+    "best": {
+     "name": "Fushigi no Dungeon: Furai no Shiren 2 (N64) with fan translation",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "The 2000 Nintendo 64 Shiren, built around rebuilding a castle to fight off an oni invasion. It stayed in Japan, but a complete fan translation arrived in 2021 and it is now considered one of the series' best.",
+    "pros": [
+     "Castle-building adds a long-term goal between runs.",
+     "A huge item and monster list."
+    ],
+    "cons": [
+     "No official English release."
+    ],
+    "versions": [
+     {
+      "name": "Fushigi no Dungeon: Furai no Shiren 2 (N64) with fan translation",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "SharkSnack and Ozidual's fully playable English patch came out in 2021 (https://nintendowire.com/news/2021/09/27/classic-nintendo-64-dungeon-crawler-shiren-2-gets-a-fan-translation-after-21-years/; https://sharksnack.github.io/shiren-2/guides/faq)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "The only version, best with the fan patch.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 85949,
+    "best": {
+     "name": "Shiren GB2: Sabaku no Majou (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A 2001 Game Boy Color Shiren set around a desert magic castle, remade on DS in 2008. Both are Japan only.",
+    "pros": [],
+    "cons": [
+     "Japan only; no finished English patch confirmed."
+    ],
+    "versions": [
+     {
+      "name": "Shiren GB2: Sabaku no Majou (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The original; a fan translation project exists but its completion was not confirmed (https://www.timeextension.com/news/2024/01/shiren-the-wanderer-4-plus-for-psp-gets-english-fan-translation)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "The likelier of the two to be playable in English.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren DS2: Sabaku no Majou (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "A DS remake with updated presentation (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, and its English fan translation is unfinished (https://mysterydungeonwiki.com/wiki/Community:Magic_Castle_DS_Unfinished_English_Unofficial_Translation)."
+      ],
+      "verdict": "Only for Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only, without a confirmed English patch.",
+    "requires": null
+   },
+   {
+    "game_id": 103508,
+    "best": {
+     "name": "Shiren DS2: Sabaku no Majou (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2008 DS remake of Shiren GB2. See that entry.",
+    "pros": [],
+    "cons": [
+     "Japan only."
+    ],
+    "versions": [
+     {
+      "name": "Shiren DS2: Sabaku no Majou (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Updated presentation (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Unfinished fan translation (https://mysterydungeonwiki.com/wiki/Community:Magic_Castle_DS_Unfinished_English_Unofficial_Translation)."
+      ],
+      "verdict": "Japanese readers.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren GB2: Sabaku no Majou (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "The original.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only.",
+    "requires": null
+   },
+   {
+    "game_id": 80485,
+    "best": {
+     "name": "Shiren Gaiden: Onna Kenshi Asuka Kenzan! (Dreamcast, PC)",
+     "platforms": [
+      "Dreamcast",
+      "Steam"
+     ]
+    },
+    "why": "A 2002 Dreamcast and Windows spin-off starring Asuka, a swordswoman from Shiren 2. Japan only; a fan translation covers only its opening region so far. Asuka is also playable in Shiren 6's Plus Pack.",
+    "pros": [],
+    "cons": [
+     "Japan only, and the English patch is a demo."
+    ],
+    "versions": [
+     {
+      "name": "Shiren Gaiden: Onna Kenshi Asuka Kenzan! (Dreamcast, PC)",
+      "platforms": [
+       "Dreamcast",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "SharkSnack released an English demo patch for the Dreamcast version in 2023 covering the first region (https://sharksnack.github.io/asuka/patches/dreamcast-english-demo-patch)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Japanese readers, or the demo patch.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only; play Asuka in Shiren 6's Plus Pack instead (https://www.gematsu.com/2024/09/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-dlc-plus-pack-part-1-launches-september-10-in-the-west).",
+    "requires": null
+   },
+   {
+    "game_id": 49173,
+    "best": {
+     "name": "Torneko no Daibouken 3 (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Torneko's 2002 PS2 game, with Dragon Quest V characters as companions. Japan only, with a 2004 GBA port.",
+    "pros": [],
+    "cons": [
+     "Japan only, with no fan translation found."
+    ],
+    "versions": [
+     {
+      "name": "Torneko no Daibouken 3 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The original (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Japanese readers.",
+      "avoid": null
+     },
+     {
+      "name": "Torneko no Daibouken 3 Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A handheld port (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Japanese readers who want it portable.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only.",
+    "requires": null
+   },
+   {
+    "game_id": 2319,
+    "best": {
+     "name": "Pokemon Mystery Dungeon: Rescue Team DX (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2005 game that made Mystery Dungeon a hit in the West: you wake as a Pokemon after a personality quiz and form a rescue team. Red (GBA) and Blue (DS) are versions of one game. The 2020 Switch remake, Rescue Team DX, is the best way to play.",
+    "pros": [
+     "A personality quiz picks your starter.",
+     "A touching story in a gentle roguelike."
+    ],
+    "cons": [
+     "Repetitive rescue missions between story chapters."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Mystery Dungeon: Rescue Team DX (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Adds auto-movement, Mega Evolution, the Fairy type, camps instead of Friend Areas, a team of up to eight and auto-save (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game; https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Rescue_Team_DX).",
+       "Opens dungeons that once needed Nintendo events, HMs or Wonder Mail codes (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game)."
+      ],
+      "cons": [
+       "Replaces the IQ system with Rare Qualities and removes body-size limits, so the old team building is gone (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game)."
+      ],
+      "verdict": "The pick for nearly everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Pokemon Mystery Dungeon: Red Rescue Team (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original systems (IQ, Friend Areas); also sold on Wii U Virtual Console in 2016 (https://www.siliconera.com/?p=569904)."
+      ],
+      "cons": [
+       "Dated presentation, and the Wii U eShop no longer sells games."
+      ],
+      "verdict": "For players who want the original systems.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "In Rescue Team DX, hold the auto-move button to cross explored floors quickly, but move manually near bosses and traps."
+    ]
+   },
+   {
+    "game_id": 2320,
+    "best": {
+     "name": "Pokemon Mystery Dungeon: Rescue Team DX (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The DS twin of Red Rescue Team, with the same story. See Red Rescue Team; Rescue Team DX replaces both.",
+    "pros": [
+     "Same story as Red."
+    ],
+    "cons": [
+     "Superseded by Rescue Team DX."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Mystery Dungeon: Rescue Team DX (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Adds auto-movement, Mega Evolution, the Fairy type, camps instead of Friend Areas, a team of up to eight and auto-save (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game; https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Rescue_Team_DX).",
+       "Opens dungeons that once needed Nintendo events, HMs or Wonder Mail codes (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game)."
+      ],
+      "cons": [
+       "Replaces the IQ system with Rare Qualities and removes body-size limits, so the old team building is gone (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game)."
+      ],
+      "verdict": "The pick for nearly everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Pokemon Mystery Dungeon: Blue Rescue Team (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original systems (IQ, Friend Areas); also sold on Wii U Virtual Console in 2016 (https://www.siliconera.com/?p=569904)."
+      ],
+      "cons": [
+       "Dated presentation, and the Wii U eShop no longer sells games."
+      ],
+      "verdict": "For players who want the original systems.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 128069,
+    "best": {
+     "name": "Pokemon Mystery Dungeon: Rescue Team DX (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2020 Switch remake of Red and Blue Rescue Team, with a painterly look and many quality-of-life changes. See Red Rescue Team for the comparison.",
+    "pros": [
+     "The friendliest Mystery Dungeon game for newcomers."
+    ],
+    "cons": [
+     "Rare Qualities are less interesting than the old IQ skills (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game)."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Mystery Dungeon: Rescue Team DX (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Adds auto-movement, Mega Evolution, the Fairy type, camps instead of Friend Areas, a team of up to eight and auto-save (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game; https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Rescue_Team_DX).",
+       "Opens dungeons that once needed Nintendo events, HMs or Wonder Mail codes (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game)."
+      ],
+      "cons": [
+       "Replaces the IQ system with Rare Qualities and removes body-size limits, so the old team building is gone (https://mobile.mysterydungeonwiki.com/wiki/Rescue_Team_DX:Differences_From_the_Original_Game)."
+      ],
+      "verdict": "The pick for nearly everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Pokemon Mystery Dungeon: Red Rescue Team (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original systems (IQ, Friend Areas); also sold on Wii U Virtual Console in 2016 (https://www.siliconera.com/?p=569904)."
+      ],
+      "cons": [
+       "Dated presentation, and the Wii U eShop no longer sells games."
+      ],
+      "verdict": "For players who want the original systems.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 75986,
+    "best": {
+     "name": "Dragon Quest: Shounen Yangus to Fushigi no Dungeon (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A 2006 PS2 game starring a young Yangus from Dragon Quest VIII, where you recruit monsters. Japan only.",
+    "pros": [],
+    "cons": [
+     "Japan only, with no fan translation found."
+    ],
+    "versions": [
+     {
+      "name": "Dragon Quest: Shounen Yangus to Fushigi no Dungeon (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The only release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only.",
+    "requires": null
+   },
+   {
+    "game_id": 2322,
+    "best": {
+     "name": "Pokemon Mystery Dungeon: Explorers of Sky (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2007 DS Pokemon game whose time-travel story about Grovyle and Dialga is the best in the sub-series. Time and Darkness are two versions of one game; Explorers of Sky (2009) expands it and replaces both.",
+    "pros": [
+     "The strongest story in Pokemon Mystery Dungeon."
+    ],
+    "cons": [
+     "Superseded by Sky."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Mystery Dungeon: Explorers of Sky (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds five Special Episodes, Spinda's Cafe, new starters, a Shaymin post-game and merges both versions' Pokemon (https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Explorers_of_Sky).",
+       "Also sold on Wii U Virtual Console from 2016 (https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Explorers_of_Sky)."
+      ],
+      "cons": [
+       "Wonder Mail S codes do not work with Time or Darkness (https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Explorers_of_Sky)."
+      ],
+      "verdict": "The pick: a strict superset.",
+      "avoid": null
+     },
+     {
+      "name": "Pokemon Mystery Dungeon: Explorers of Time / Darkness (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Missing everything Sky added, and split across two versions."
+      ],
+      "verdict": "No reason to pick it over Sky.",
+      "avoid": null
+     }
+    ],
+    "skip": "Play Explorers of Sky instead.",
+    "requires": null
+   },
+   {
+    "game_id": 2323,
+    "best": {
+     "name": "Pokemon Mystery Dungeon: Explorers of Sky (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2009 enhanced version of Explorers of Time and Darkness, and the best-loved Pokemon Mystery Dungeon. See Explorers of Time / Darkness for what it adds.",
+    "pros": [
+     "The fullest version of the sub-series' best story, with Special Episodes (https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Explorers_of_Sky)."
+    ],
+    "cons": [
+     "Slow start and repetitive missions."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Mystery Dungeon: Explorers of Sky (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Everything from Time and Darkness plus new content (https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Explorers_of_Sky)."
+      ],
+      "cons": [],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Pokemon Mystery Dungeon: Explorers of Sky (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released in 2016 in all regions (https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Explorers_of_Sky)."
+      ],
+      "cons": [
+       "One screen on the TV, and the Wii U eShop no longer sells games."
+      ],
+      "verdict": "Only if already bought on Wii U.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "After the credits, keep playing: Sky's Special Episodes and post-game story are a big part of the game (https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Explorers_of_Sky)."
+    ]
+   },
+   {
+    "game_id": 18069,
+    "best": {
+     "name": "Chocobo's Mystery Dungeon Every Buddy! (Switch, PS4)",
+     "platforms": [
+      "Switch",
+      "PS4"
+     ]
+    },
+    "why": "Square Enix's 2007 Wii Chocobo game, released in English in 2008, with a story about a town that loses its memories and a job system. The 2019 remake, Every Buddy!, is the version to play.",
+    "pros": [
+     "Gentle and charming, with Final Fantasy jobs.",
+     "A good first roguelike."
+    ],
+    "cons": [
+     "Easy for genre veterans."
+    ],
+    "versions": [
+     {
+      "name": "Chocobo's Mystery Dungeon Every Buddy! (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Adds Buddies (over 100 monsters and characters to fight alongside), local co-op, Hard Mode and extra post-game dungeons (https://www.rpgsite.net/review/8387-chocobo-s-mystery-dungeon-every-buddy-review; https://nintendolife.com/reviews/switch-eshop/chocobos_mystery_dungeon_every_buddy)."
+      ],
+      "cons": [
+       "Cuts the Pop-up Duels card game and Romantic Phrases (https://www.siliconera.com/chocobos-mystery-dungeon-every-buddy-removes-pop-up-duels-romantic-phrases/)."
+      ],
+      "verdict": "The pick for everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Fables: Chocobo's Dungeon (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with Pop-up Duels and Wii Remote minigames."
+      ],
+      "cons": [
+       "No Buddy system or co-op."
+      ],
+      "verdict": "Only for the card game.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Fables: Chocobo's Dungeon DS+ (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "An enhanced 2008 port (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Japanese readers only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 109465,
+    "best": {
+     "name": "Chocobo's Mystery Dungeon Every Buddy! (Switch, PS4)",
+     "platforms": [
+      "Switch",
+      "PS4"
+     ]
+    },
+    "why": "The 2019 remake of Final Fantasy Fables: Chocobo's Dungeon. See that entry for the comparison.",
+    "pros": [
+     "The Buddy system and co-op (https://www.rpgsite.net/review/8387-chocobo-s-mystery-dungeon-every-buddy-review)."
+    ],
+    "cons": [
+     "Cut minigames (https://www.siliconera.com/chocobos-mystery-dungeon-every-buddy-removes-pop-up-duels-romantic-phrases/)."
+    ],
+    "versions": [
+     {
+      "name": "Chocobo's Mystery Dungeon Every Buddy! (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Most content (https://www.rpgsite.net/review/8387-chocobo-s-mystery-dungeon-every-buddy-review)."
+      ],
+      "cons": [],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Final Fantasy Fables: Chocobo's Dungeon (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Original extras."
+      ],
+      "cons": [
+       "No Buddies."
+      ],
+      "verdict": "Card game fans.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5154,
+    "best": {
+     "name": "Shiren the Wanderer (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The 2008 Wii game, often called Shiren 3, released in English in 2010, with a story set in a feudal Japanese setting and a series of linked dungeons.",
+    "pros": [
+     "An English Shiren on a home console."
+    ],
+    "cons": [
+     "Generally rated below the other main Shiren games."
+    ],
+    "versions": [
+     {
+      "name": "Shiren the Wanderer (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "The English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [],
+      "verdict": "The only English version.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren 3 Portable (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "A 2010 handheld port (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest Shiren; 5 and 6 are better places to start.",
+    "requires": null
+   },
+   {
+    "game_id": 103513,
+    "best": {
+     "name": "Pokemon Fushigi no Dungeon: Aim for the Top! Light Adventure Squad! (WiiWare)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "One of three 2009 WiiWare versions of the same small Pokemon Mystery Dungeon game. Japan only, and WiiWare is closed.",
+    "pros": [],
+    "cons": [
+     "Japan only and no longer sold."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Fushigi no Dungeon: Aim for the Top! Light Adventure Squad! (WiiWare)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "One of three versions (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Only for Japanese collectors with it already downloaded.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only and unavailable.",
+    "requires": null
+   },
+   {
+    "game_id": 103511,
+    "best": {
+     "name": "Pokemon Fushigi no Dungeon: Keep Going! Blazing Adventure Squad! (WiiWare)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "One of three 2009 WiiWare versions of the same small Pokemon Mystery Dungeon game. Japan only, and WiiWare is closed.",
+    "pros": [],
+    "cons": [
+     "Japan only and no longer sold."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Fushigi no Dungeon: Keep Going! Blazing Adventure Squad! (WiiWare)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "One of three versions (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Only for Japanese collectors with it already downloaded.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only and unavailable.",
+    "requires": null
+   },
+   {
+    "game_id": 103512,
+    "best": {
+     "name": "Pokemon Fushigi no Dungeon: Let's Go! Stormy Adventure Squad! (WiiWare)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "One of three 2009 WiiWare versions of the same small Pokemon Mystery Dungeon game. Japan only, and WiiWare is closed.",
+    "pros": [],
+    "cons": [
+     "Japan only and no longer sold."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Fushigi no Dungeon: Let's Go! Stormy Adventure Squad! (WiiWare)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "One of three versions (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Only for Japanese collectors with it already downloaded.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only and unavailable.",
+    "requires": null
+   },
+   {
+    "game_id": 136590,
+    "best": {
+     "name": "Shiren 4 Plus (PSP) with fan translation",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A 2010 DS Shiren set on a mysterious island, with a day and night cycle; remade on PSP as Shiren 4 Plus in 2012. Both Japan only, but a full English fan translation of the PSP version came out in 2024.",
+    "pros": [
+     "Night turns change how every floor plays."
+    ],
+    "cons": [
+     "No official English release."
+    ],
+    "versions": [
+     {
+      "name": "Shiren 4 Plus (PSP) with fan translation",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "The expanded version, fully translated in a 2024 fan patch (https://www.timeextension.com/news/2024/01/shiren-the-wanderer-4-plus-for-psp-gets-english-fan-translation)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Fushigi no Dungeon: Furai no Shiren 4 (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "cons": [
+       "Japan only, and missing the Plus content."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 19460,
+    "best": {
+     "name": "Shiren the Wanderer: The Tower of Fortune and the Dice of Fate (Switch, Steam)",
+     "platforms": [
+      "Switch",
+      "Steam"
+     ]
+    },
+    "why": "The 2010 Shiren where you climb the Tower of Fortune to change the fate of a woman you love, with a day and night cycle. It reached English through the 2015 Vita Plus version and then everywhere in 2020. The best introduction to Shiren.",
+    "pros": [
+     "Nights make floors far more dangerous and tense.",
+     "A huge amount of post-game content."
+    ],
+    "cons": [
+     "Very hard for newcomers; losing gear stings."
+    ],
+    "versions": [
+     {
+      "name": "Shiren the Wanderer: The Tower of Fortune and the Dice of Fate (Switch, Steam)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All the Plus dungeons and Japanese downloadable dungeons, plus a modern HUD option, text size, a music collection and a recruitable Jirokichi (https://mysterydungeonwiki.com/wiki/Shiren_5_2020:Differences_from_past_releases; https://gematsu.com/2020/09/shiren-the-wanderer-the-tower-of-fortune-and-the-dice-of-fate-for-switch-and-pc-details-new-dungeons-features).",
+       "Released worldwide in 2020 (https://en.wikipedia.org/wiki/Shiren_the_Wanderer:_The_Tower_of_Fortune_and_the_Dice_of_Fate)."
+      ],
+      "cons": [
+       "Removes the Vita version's co-op and versus dungeons (https://mysterydungeonwiki.com/wiki/Shiren_5_2020:Differences_from_past_releases)."
+      ],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren the Wanderer: The Tower of Fortune and the Dice of Fate (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The first English release, from 2016, with co-op and versus dungeons (https://en.wikipedia.org/wiki/Shiren_the_Wanderer:_The_Tower_of_Fortune_and_the_Dice_of_Fate; https://mysterydungeonwiki.com/wiki/Shiren_5_2020:Differences_from_past_releases)."
+      ],
+      "cons": [
+       "Fewer options and harder to buy."
+      ],
+      "verdict": "Vita owners.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren the Wanderer: The Tower of Fortune and the Dice of Fate (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "2022 phone release that joined cross-platform rescues (https://en.wikipedia.org/wiki/Shiren_the_Wanderer:_The_Tower_of_Fortune_and_the_Dice_of_Fate; https://mysterydungeonwiki.com/wiki/Shiren_5_2020:Differences_from_past_releases)."
+      ],
+      "cons": [
+       "Touch controls."
+      ],
+      "verdict": "For phone play.",
+      "avoid": null
+     },
+     {
+      "name": "Fushigi no Dungeon: Furai no Shiren 5 (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Japan only and missing the Plus dungeons (https://en.wikipedia.org/wiki/Shiren_the_Wanderer:_The_Tower_of_Fortune_and_the_Dice_of_Fate)."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Spend nights with escape items and staves ready; enemies at night hit far harder."
+    ]
+   },
+   {
+    "game_id": 4566,
+    "best": {
+     "name": "Pokemon Mystery Dungeon: Gates to Infinity (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2012 3DS Pokemon game, with Unova Pokemon and a Paradise base to build. The weakest of the series, with only a few playable species.",
+    "pros": [
+     "Pretty 3D visuals for the time."
+    ],
+    "cons": [
+     "Far fewer playable Pokemon and a long, slow opening."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Mystery Dungeon: Gates to Infinity (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest Pokemon Mystery Dungeon.",
+    "requires": null
+   },
+   {
+    "game_id": 10906,
+    "best": {
+     "name": "Pokemon Super Mystery Dungeon (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2015 3DS game with all 720 Pokemon of its day and a Connection Orb that links them. The biggest Pokemon Mystery Dungeon.",
+    "pros": [
+     "Every Pokemon of its time is recruitable.",
+     "A long, warm story."
+    ],
+    "cons": [
+     "A very slow first half."
+    ],
+    "versions": [
+     {
+      "name": "Pokemon Super Mystery Dungeon (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 8607,
+    "best": {
+     "name": "Etrian Mystery Dungeon (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2015 3DS crossover with Atlus's Etrian Odyssey: you build a party of classes and explore dungeons with Mystery Dungeon rules. Released in English.",
+    "pros": [
+     "Party building with Etrian classes."
+    ],
+    "cons": [
+     "Party control can feel fiddly in tight corridors."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Mystery Dungeon (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "English release (https://nintendolife.com/reviews/3ds/etrian_mystery_dungeon)."
+      ],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 27960,
+    "best": {
+     "name": "Shin Sekaiju to Fushigi no Dungeon 2 (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2017 3DS sequel, never released in English.",
+    "pros": [],
+    "cons": [
+     "Japan and Asia only (https://www.nintendolife.com/games/3ds/etrian_mystery_dungeon_2)."
+    ],
+    "versions": [
+     {
+      "name": "Shin Sekaiju to Fushigi no Dungeon 2 (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "The only release (https://www.nintendolife.com/games/3ds/etrian_mystery_dungeon_2)."
+      ],
+      "cons": [
+       "Japan only, with no official English release (https://en.wikipedia.org/wiki/List_of_Mystery_Dungeon_video_games)."
+      ],
+      "verdict": "Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": "No English release or fan patch.",
+    "requires": null
+   },
+   {
+    "game_id": 268079,
+    "best": {
+     "name": "Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island Plus Bundle (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2024 Shiren for Switch, set on a serpent-shaped island with a giant dungeon, and one of the best-received games in the series. Later on Steam and phones, with a Plus Pack adding ten dungeons and two playable characters.",
+    "pros": [
+     "A wide range of dungeons, from beginner runs to brutal tests.",
+     "Asuka and Koppa playable in the Plus Pack (https://www.gematsu.com/2024/09/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-dlc-plus-pack-part-1-launches-september-10-in-the-west)."
+    ],
+    "cons": [
+     "Hard for newcomers; the story is light."
+    ],
+    "versions": [
+     {
+      "name": "Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island Plus Bundle (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Base game plus the Plus Pack in one purchase (https://www.animenewsnetwork.com/press-release/2025-05-16/roguelike-rpg-shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-plus-bundle-for-/.224507; https://m.animenewsnetwork.com/press-release/2024-02-27/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-available-now-on-nintendo-switch/.208072)."
+      ],
+      "cons": [
+       "Digital bundle only."
+      ],
+      "verdict": "The pick on console.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Released December 2024 with all free updates (https://www.gematsu.com/2024/11/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-for-pc-launches-december-11)."
+      ],
+      "cons": [
+       "The Plus Pack is a separate purchase."
+      ],
+      "verdict": "The pick on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island Plus (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Includes every paid add-on, all five characters and all 34 dungeons, with cross-play (https://www.spike-chunsoft.com/?p=9566)."
+      ],
+      "cons": [
+       "Touch controls."
+      ],
+      "verdict": "The cheapest way to get everything.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Do not take your best weapon and shield into a dungeon you are learning: a death loses everything you carry."
+    ]
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Easiest first",
+    "why": "From the gentlest games to the hardest Shiren.",
+    "games": [
+     {
+      "game_id": 128069,
+      "note": null
+     },
+     {
+      "game_id": 2323,
+      "note": null
+     },
+     {
+      "game_id": 109465,
+      "note": null
+     },
+     {
+      "game_id": 10906,
+      "note": null
+     },
+     {
+      "game_id": 417182,
+      "note": null
+     },
+     {
+      "game_id": 19460,
+      "note": null
+     },
+     {
+      "game_id": 268079,
+      "note": null
+     },
+     {
+      "game_id": 103496,
+      "note": null
+     },
+     {
+      "game_id": 67376,
+      "note": null
+     },
+     {
+      "game_id": 136590,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "The lines share no story, and the difficulty gap between Pokemon and Shiren is huge; learning the rules on the gentle games first makes the Shiren games enjoyable rather than crushing."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every game in the data by first release.",
+    "games": [
+     {
+      "game_id": 42439,
+      "note": null
+     },
+     {
+      "game_id": 103496,
+      "note": null
+     },
+     {
+      "game_id": 130810,
+      "note": null
+     },
+     {
+      "game_id": 18070,
+      "note": null
+     },
+     {
+      "game_id": 22894,
+      "note": null
+     },
+     {
+      "game_id": 44922,
+      "note": null
+     },
+     {
+      "game_id": 191328,
+      "note": null
+     },
+     {
+      "game_id": 67376,
+      "note": null
+     },
+     {
+      "game_id": 85949,
+      "note": null
+     },
+     {
+      "game_id": 80485,
+      "note": null
+     },
+     {
+      "game_id": 49173,
+      "note": null
+     },
+     {
+      "game_id": 2320,
+      "note": null
+     },
+     {
+      "game_id": 2319,
+      "note": null
+     },
+     {
+      "game_id": 75986,
+      "note": null
+     },
+     {
+      "game_id": 78341,
+      "note": null
+     },
+     {
+      "game_id": 2322,
+      "note": null
+     },
+     {
+      "game_id": 18069,
+      "note": null
+     },
+     {
+      "game_id": 5154,
+      "note": null
+     },
+     {
+      "game_id": 103508,
+      "note": null
+     },
+     {
+      "game_id": 2323,
+      "note": null
+     },
+     {
+      "game_id": 103513,
+      "note": null
+     },
+     {
+      "game_id": 103511,
+      "note": null
+     },
+     {
+      "game_id": 103512,
+      "note": null
+     },
+     {
+      "game_id": 136590,
+      "note": null
+     },
+     {
+      "game_id": 19460,
+      "note": null
+     },
+     {
+      "game_id": 4566,
+      "note": null
+     },
+     {
+      "game_id": 8607,
+      "note": null
+     },
+     {
+      "game_id": 10906,
+      "note": null
+     },
+     {
+      "game_id": 27960,
+      "note": null
+     },
+     {
+      "game_id": 109465,
+      "note": null
+     },
+     {
+      "game_id": 128069,
+      "note": null
+     },
+     {
+      "game_id": 268079,
+      "note": null
+     },
+     {
+      "game_id": 417182,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Use unknown items in safe moments to identify them, rather than saving them for emergencies; most items in the series are safe to test."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the Shiren GB2 and Asuka fan translations were finished after the sources read was not confirmed.",
+   "No English fan translations were confirmed for Shiren GB, Chocobo's Mysterious Dungeon, Torneko 3, Young Yangus, the WiiWare Pokemon games or Etrian Mystery Dungeon 2.",
+   "What the GBA Torneko ports, Shiren 3 Portable and the Shiren DS2 remake change was not researched.",
+   "Whether the 2019 Shiren mobile version and the Shiren 5 mobile version have English was not settled (sources disagree).",
+   "Which Classic HD features are new and which come from the original was not confirmed.",
+   "Shiren 6 on PlayStation, Xbox or Switch 2 was not found and is assumed not to exist.",
+   "Red and Blue Rescue Team differences (dual screen, a few exclusive Pokemon) are from general knowledge."
+  ]
+ }
+]
