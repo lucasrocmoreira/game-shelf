@@ -1,0 +1,2206 @@
+[
+ {
+  "id": 792,
+  "franchise": "Street Fighter",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Capcom's one-on-one fighting series, the template for the genre since Street Fighter II in 1991. The core runs from the 1987 original through II and its many revisions, Alpha, III, IV, V and 6, with each numbered game revised several times. Today three collections cover the 2D era: the 30th Anniversary Collection (the arcade games from 1987 to 3rd Strike), Capcom Fighting Collection (Hyper Street Fighter II, Puzzle Fighter) and Capcom Fighting Collection 2 (Alpha 3 Upper, Capcom vs. SNK 2). Street Fighter 6 is the current game.",
+  "evolution": [
+   {
+    "period": "1987-1994",
+    "title": "The original and the II line",
+    "text": "Street Fighter set up Ryu and Ken; Street Fighter II defined the genre and was revised four times up to Super Turbo (https://www.siliconera.com/whats-the-difference-between-all-those-street-fighter-ii-games/; https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo)."
+   },
+   {
+    "period": "1995-2001",
+    "title": "Alpha, III, EX and crossovers",
+    "text": "Alpha went back in time with an anime look, III started over on CPS-3 with parrying, Arika made the 3D EX games, and the Vs. series and Capcom vs. SNK mixed in other casts (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3; https://www.nintendolife.com/reviews/nintendo-switch/marvel-vs-capcom-fighting-collection-arcade-classics)."
+   },
+   {
+    "period": "2003-2008",
+    "title": "Remixes",
+    "text": "Hyper Street Fighter II merged all II revisions (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15), and HD Remix redrew Super Turbo (https://en.wikipedia.org/wiki/Super_Street_Fighter_II_Turbo_HD_Remix)."
+   },
+   {
+    "period": "2008-2020",
+    "title": "IV and V",
+    "text": "Street Fighter IV revived the genre and was revised up to Ultra (https://pcgamer.com/ultra-street-fighter-4-will-drop-games-for-windows-live); V launched thin and was completed in Champion Edition (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never)."
+   },
+   {
+    "period": "2018-2027",
+    "title": "Collections and 6",
+    "text": "The 30th Anniversary Collection and two Capcom Fighting Collections brought the 2D games back with online play (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection; https://nintendolife.com/reviews/nintendo-switch/capcom-fighting-collection-2), and Street Fighter 6 is still adding characters into 2027 (https://www.gematsu.com/2026/06/street-fighter-6-year-4-dlc-characters-yasmine-arjun-tifa-and-bosch-announced)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 191692,
+   "why": "Street Fighter 6 has Modern controls, a single-player World Tour that teaches the basics, and the biggest active online community; the classics are easier to appreciate after it."
+  },
+  "games": [
+   {
+    "game_id": 6930,
+    "best": {
+     "name": "Street Fighter (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 1987 arcade original: Ryu and Ken against ten CPU fighters, with special moves that are hard to pull off and big pressure-sensitive punch pads in some cabinets. It matters only as the root of everything that followed.",
+    "pros": [
+     "Shows where Ryu, Ken, Sagat and the fireball motion began."
+    ],
+    "cons": [
+     "Stiff controls and unreliable special-move inputs; the GameSpot review calls it dated by modern standards (https://gamespot.com/reviews/street-fighter-30th-anniversary-collection-review-/1900-6416920/)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "Offline only: online play covers just Hyper Fighting, Super Turbo, Alpha 3 and 3rd Strike (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "verdict": "The only sensible way to try it today, as a curiosity inside the collection.",
+      "avoid": null
+     }
+    ],
+    "skip": "A historical curiosity: Street Fighter II replaced it in every way, and reviewers expect it to be played once (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection).",
+    "requires": null
+   },
+   {
+    "game_id": 3186,
+    "best": {
+     "name": "Street Fighter II: The World Warrior (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 1991 game that defined the fighting genre: eight World Warriors, four CPU bosses, six-button controls and combos born from a quirk of the engine. Every later revision (Champion Edition, Turbo, Super, Super Turbo) is the same game rebalanced and expanded, so the first version is now mainly of historical interest. The Super Street Fighter II Turbo entry has the full comparison.",
+    "pros": [
+     "The eight original fighters are still the core of the series' identity.",
+     "Simple rules make it the clearest view of what Street Fighter is about."
+    ],
+    "cons": [
+     "Only eight playable characters and no mirror matches; Turbo raised that to twelve with mirror matches (https://www.siliconera.com/whats-the-difference-between-all-those-street-fighter-ii-games/)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter II: The World Warrior (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter II: The World Warrior, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "Offline only: online play covers just Hyper Fighting, Super Turbo, Alpha 3 and 3rd Strike (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "verdict": "Play it here for history; then move on to Super Turbo in the same collection.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter II (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1992 home port that sold the game to a generation of console owners."
+      ],
+      "cons": [
+       "Superseded on the same console by Street Fighter II Turbo, which includes a Champion Edition mode (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo)."
+      ],
+      "verdict": "Only for the nostalgia of the cartridge itself.",
+      "avoid": null
+     },
+     {
+      "name": "Hyper Street Fighter II (Capcom Fighting Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Every World Warrior character version is selectable inside Hyper, with rollback netcode online (https://pushsquare.com/reviews/ps4/capcom-fighting-collection)."
+      ],
+      "cons": [
+       "Mixed with later versions of each character, so it is not the 1991 game as a whole."
+      ],
+      "verdict": "The way to play World Warrior characters online.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded: every later revision keeps its characters and fixes its balance; play Super Turbo, or Hyper for the World Warrior versions (https://pushsquare.com/reviews/ps4/capcom-fighting-collection).",
+    "requires": null
+   },
+   {
+    "game_id": 39496,
+    "best": {
+     "name": "Street Fighter II': Champion Edition (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Champion Edition (1992) made the four bosses playable, allowed mirror matches and rebalanced the cast. It was the version most arcades ran for a year and the base of the Genesis port.",
+    "pros": [
+     "All twelve characters playable for the first time."
+    ],
+    "cons": [
+     "Slower than Turbo and without the new special moves Turbo added (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter II': Champion Edition (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter II': Champion Edition, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "Offline only: online play covers just Hyper Fighting, Super Turbo, Alpha 3 and 3rd Strike (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "verdict": "Play it here to see the 1992 balance before Turbo.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter II: Special Champion Edition (Genesis)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Based mainly on Champion Edition, with Turbo rules and speed as an extra mode, and almost the same content as the SNES Turbo (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo)."
+      ],
+      "cons": [
+       "Needs the six-button pad for proper controls; the standard three-button pad uses Start to switch punches and kicks."
+      ],
+      "verdict": "The best Champion Edition on a 16-bit console, and the Sega fan's choice.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Turbo and Super Turbo, which keep its playable bosses and add speed and new moves (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo).",
+    "requires": null
+   },
+   {
+    "game_id": 20878,
+    "best": {
+     "name": "Street Fighter II Turbo: Hyper Fighting (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Hyper Fighting (1992) sped the game up and gave most of the cast new moves: Chun-Li's Kikoken, air Hurricane Kicks for Ryu and Ken, Dhalsim's teleport, plus new default colours (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo). It was Capcom's answer to bootleg 'Rainbow' boards.",
+    "pros": [
+     "Faster pace and new moves make it the first revision that still feels quick today.",
+     "Still one of the few classic games with online play in the 30th Anniversary Collection (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+    ],
+    "cons": [
+     "Guile and the four bosses got no new moves (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter II Turbo: Hyper Fighting (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter II Turbo: Hyper Fighting, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection).",
+       "One of only four games in the set with online play: ranked, casual, lobbies and an adjustable input-delay setting (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection; https://gamespot.com/reviews/street-fighter-30th-anniversary-collection-review-/1900-6416920/)."
+      ],
+      "cons": [],
+      "verdict": "The best way to play Hyper Fighting itself, online included.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter II Turbo (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Includes a Champion Edition mode, adjustable Turbo speeds, and restores the barrel bonus stage and endings; also on the SNES Classic Edition (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo)."
+      ],
+      "cons": [
+       "Voice pitch changes for move strength were removed (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo)."
+      ],
+      "verdict": "One of the strongest 16-bit Street Fighter ports; worth playing on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter II: Hyper Fighting (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "A 2006 Xbox Live Arcade release with online versus (https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo)."
+      ],
+      "cons": [
+       "An old digital release on a closed-down storefront generation; the collection replaced it."
+      ],
+      "verdict": "Only if it is already on a 360.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Super Street Fighter II Turbo for most players, though its leaner twelve-character cast still has fans.",
+    "requires": null
+   },
+   {
+    "game_id": 12860,
+    "best": {
+     "name": "Super Street Fighter II: The New Challengers (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Super Street Fighter II (1993) added Cammy, Dee Jay, Fei Long and T. Hawk, a combo counter, redrawn stages and remastered music, but it played slower than Hyper Fighting (https://www.siliconera.com/whats-the-difference-between-all-those-street-fighter-ii-games/). Super Turbo, a year later, fixed the speed and added supers.",
+    "pros": [
+     "Sixteen characters, with four new ones who stayed in the series."
+    ],
+    "cons": [
+     "Slower than Hyper Fighting, and with no Super Combos, which only came in Super Turbo (https://www.siliconera.com/whats-the-difference-between-all-those-street-fighter-ii-games/)."
+    ],
+    "versions": [
+     {
+      "name": "Super Street Fighter II: The New Challengers (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Super Street Fighter II: The New Challengers, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "Offline only: online play covers just Hyper Fighting, Super Turbo, Alpha 3 and 3rd Strike (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "verdict": "Play it here only to see the in-between version.",
+      "avoid": null
+     },
+     {
+      "name": "Super Street Fighter II (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Adds the four New Challengers on a cartridge."
+      ],
+      "cons": [
+       "Lacks Super Turbo's speed, supers and Akuma."
+      ],
+      "verdict": "Fine on original hardware; otherwise play Super Turbo.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded: Super Turbo has the same cast, faster play and Super Combos.",
+    "requires": null
+   },
+   {
+    "game_id": 4238,
+    "best": {
+     "name": "Super Street Fighter II Turbo (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Super Street Fighter II Turbo (1994) is the definitive Street Fighter II: sixteen fighters, Super Combos, air combos, speed settings and the hidden Akuma. Competitive players still treat it as the standard version (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15). The arcade version in the 30th Anniversary Collection is the pick: it is the original game, with online play. Capcom Fighting Collection's Hyper Street Fighter II offers the same Super Turbo characters with rollback netcode and older versions of the cast, while HD Remix and Ultra are redrawn remixes with their own changes.",
+    "pros": [
+     "Super Combos and higher speed give it a pace the earlier revisions lack.",
+     "Akuma's first appearance, as a hidden boss."
+    ],
+    "cons": [
+     "Very hard CPU opponents in single player (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15)."
+    ],
+    "versions": [
+     {
+      "name": "Super Street Fighter II Turbo (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Super Street Fighter II Turbo, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection).",
+       "One of only four games in the set with online play: ranked, casual, lobbies and an adjustable input-delay setting (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection; https://gamespot.com/reviews/street-fighter-30th-anniversary-collection-review-/1900-6416920/)."
+      ],
+      "cons": [],
+      "verdict": "The pick: the arcade original with online play on every current system.",
+      "avoid": null
+     },
+     {
+      "name": "Hyper Street Fighter II (Capcom Fighting Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Every Super Turbo character is selectable, with rollback netcode in the 2022 collection (https://pushsquare.com/reviews/ps4/capcom-fighting-collection)."
+      ],
+      "cons": [
+       "Mixes in older character versions, which brings back balance problems (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15)."
+      ],
+      "verdict": "The best way to play Super Turbo characters online with rollback.",
+      "avoid": null
+     },
+     {
+      "name": "Super Street Fighter II Turbo HD Remix (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "UDON's HD sprites, an OverClocked ReMix soundtrack and a rebalanced mode, with the original sprites as an option (https://en.wikipedia.org/wiki/Super_Street_Fighter_II_Turbo_HD_Remix)."
+      ],
+      "cons": [
+       "Rebalanced characters are a different game from arcade Super Turbo, and it is tied to old consoles (https://en.wikipedia.org/wiki/Super_Street_Fighter_II_Turbo_HD_Remix)."
+      ],
+      "verdict": "For players who want the 2008 redesign; see its own entry.",
+      "avoid": null
+     },
+     {
+      "name": "Ultra Street Fighter II: The Final Challengers (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "HD Remix art over Super Turbo, two new characters and a Buddy mode (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review)."
+      ],
+      "cons": [
+       "Full price for small additions, with fewer match options and animation problems in the HD art (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review)."
+      ],
+      "verdict": "Only for Switch players who want a portable Super Turbo with local multiplayer.",
+      "avoid": null
+     },
+     {
+      "name": "Super Street Fighter II Turbo Revival (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A portable version with new stages and both Akuma variants (https://www.nintendolife.com/games/gba/super_street_fighter_ii_turbo_revival/review)."
+      ],
+      "cons": [
+       "Only four buttons for six attacks, no multiplayer and trimmed animation (https://www.nintendolife.com/games/gba/super_street_fighter_ii_turbo_revival/review)."
+      ],
+      "verdict": "A handheld adaptation, not a substitute.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Super Combos need the meter at the bottom of the screen to be full; it fills as you attack and hit specials."
+    ],
+    "fun_facts": [
+     "Akuma, introduced here as a hidden boss, went on to appear in almost every later Street Fighter."
+    ]
+   },
+   {
+    "game_id": 45195,
+    "best": {
+     "name": "Super Street Fighter II Turbo Revival (GBA)",
+     "platforms": [
+      "GBA",
+      "Wii U"
+     ]
+    },
+    "why": "A 2001 Game Boy Advance adaptation of Super Turbo with sixteen fighters, two versions of Akuma, Survival and Time Attack modes and eight new stages (https://www.nintendolife.com/games/gba/super_street_fighter_ii_turbo_revival/review). The four-button layout is its main limit.",
+    "pros": [
+     "New stages, some of which echo later Street Fighter games; Ryu's rooftop is the highlight (https://www.nintendolife.com/games/gba/super_street_fighter_ii_turbo_revival/review)."
+    ],
+    "cons": [
+     "Only four buttons for six attacks: strength depends on press length or two-button presses, which do not always register (https://www.nintendolife.com/games/gba/super_street_fighter_ii_turbo_revival/review).",
+     "No multiplayer in the Wii U re-release reviewed by Nintendo Life (https://www.nintendolife.com/games/gba/super_street_fighter_ii_turbo_revival/review)."
+    ],
+    "versions": [
+     {
+      "name": "Super Street Fighter II Turbo Revival (GBA)",
+      "platforms": [
+       "GBA",
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [
+       "The Wii U Virtual Console release fixes the Akuma crash bug of the GBA cartridge (https://www.nintendolife.com/games/gba/super_street_fighter_ii_turbo_revival/review)."
+      ],
+      "cons": [
+       "The old character versions of Super Turbo are missing, and win quotes are mixed up (https://www.nintendolife.com/games/gba/super_street_fighter_ii_turbo_revival/review)."
+      ],
+      "verdict": "Play it for the new stages or as a GBA curiosity.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by the arcade Super Turbo in the 30th Anniversary Collection, which has six-button controls and online play (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection).",
+    "requires": null
+   },
+   {
+    "game_id": 45198,
+    "best": {
+     "name": "Hyper Street Fighter II (Capcom Fighting Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Hyper Street Fighter II: The Anniversary Edition (2003) was the last CPS-2 arcade game: it lets each player pick any character from any of the five earlier revisions, so World Warrior Guile can face Super Turbo Sagat (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15; https://pushsquare.com/reviews/ps4/capcom-fighting-collection). Capcom Fighting Collection (2022) is the version to play, with rollback netcode.",
+    "pros": [
+     "About 65 character versions in one game (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15)."
+    ],
+    "cons": [
+     "Less balanced than Super Turbo, since the older versions bring their old problems back (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15)."
+    ],
+    "versions": [
+     {
+      "name": "Hyper Street Fighter II (Capcom Fighting Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rollback netcode in every game of the collection, with no noticeable lag in Push Square's tests (https://pushsquare.com/reviews/ps4/capcom-fighting-collection).",
+       "Shares the package with Puzzle Fighter, Gem Fighter and the Darkstalkers games (https://pushsquare.com/reviews/ps4/capcom-fighting-collection)."
+      ],
+      "cons": [
+       "The gallery is thin on context (https://pushsquare.com/reviews/ps4/capcom-fighting-collection)."
+      ],
+      "verdict": "The pick: the arcade game, online with rollback, on every current system.",
+      "avoid": null
+     },
+     {
+      "name": "Hyper Street Fighter II: The Anniversary Edition (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2004 PS2 port of the arcade game (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15)."
+      ],
+      "cons": [
+       "Runs in 480i instead of the arcade's 240p, so it looks blurry (https://kotaku.com/street-fighter-6-ranked-game-characters-cammy-chun-li-1850662927/15)."
+      ],
+      "verdict": "Superseded by the 2022 collection; only for original PS2 setups.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 21796,
+    "best": {
+     "name": "Super Street Fighter II Turbo HD Remix (PS3, Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "Backbone Entertainment's 2008 remake of Super Turbo for PS3 and Xbox 360, designed by David Sirlin: UDON redrew every sprite in HD, OverClocked ReMix arranged the music and a rebalanced mode sits next to an arcade-accurate one (https://en.wikipedia.org/wiki/Super_Street_Fighter_II_Turbo_HD_Remix). Its Quarter Match lobbies recreated the arcade queue online (https://www.gamesradar.com/super-street-fighter-ii-turbo-hd-remix-xbox-live-arcade-review/). Its HD art later went into Ultra Street Fighter II on Switch (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review).",
+    "pros": [
+     "Hand-drawn HD art and a remixed soundtrack (https://www.gamesradar.com/super-street-fighter-ii-turbo-hd-remix-xbox-live-arcade-review/).",
+     "Training mode with hitboxes and an optional classic sprite mode (https://en.wikipedia.org/wiki/Super_Street_Fighter_II_Turbo_HD_Remix)."
+    ],
+    "cons": [
+     "The rebalance changes the game, so it is not a straight substitute for Super Turbo.",
+     "No car-smashing bonus stage (https://www.gamesradar.com/super-street-fighter-ii-turbo-hd-remix-xbox-live-arcade-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Super Street Fighter II Turbo HD Remix (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The only version with the Sirlin rebalance; also released on disc in Capcom Digital Collection (https://en.wikipedia.org/wiki/Super_Street_Fighter_II_Turbo_HD_Remix)."
+      ],
+      "cons": [
+       "The Xbox 360 pad's D-pad is poor for it; a stick is advised (https://www.gamesradar.com/super-street-fighter-ii-turbo-hd-remix-xbox-live-arcade-review/)."
+      ],
+      "verdict": "For players curious about the 2008 redesign on old hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Ultra Street Fighter II: The Final Challengers (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Reuses the HD Remix art on a current system (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review)."
+      ],
+      "cons": [
+       "Based on Super Turbo balance rather than the HD Remix rebalance (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review)."
+      ],
+      "verdict": "The only current-system way to see this art.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: arcade Super Turbo or Hyper in the current collections are easier to get and closer to the game the community still plays (https://pushsquare.com/reviews/ps4/capcom-fighting-collection).",
+    "requires": null
+   },
+   {
+    "game_id": 26773,
+    "best": {
+     "name": "Ultra Street Fighter II: The Final Challengers (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "A 2017 Switch release of Super Turbo with the HD Remix art (switchable to the original sprites), Evil Ryu and Violent Ken, a two-player Buddy mode and a first-person motion mode, Way of the Hado (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review). It was briefly delisted from the US eShop in June 2021 and returned a week later (https://www.nintendolife.com/news/2021/06/phew_ultra_street_fighter_ii_has_returned_to_the_us_switch_eshop).",
+    "pros": [
+     "Portable Super Turbo with local wireless play between Switch consoles (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review)."
+    ],
+    "cons": [
+     "The two new fighters play much like Ryu and Ken, and Way of the Hado fails to read motions (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review).",
+     "Launched at $40, with fewer match options than older ports (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review)."
+    ],
+    "versions": [
+     {
+      "name": "Ultra Street Fighter II: The Final Challengers (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Original 16-bit sprites and sounds as an option, plus an art gallery and saved replays (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review)."
+      ],
+      "cons": [
+       "No tournament mode, and no car or barrel bonus stages (https://gamingbolt.com/ultra-street-fighter-ii-the-final-challengers-review)."
+      ],
+      "verdict": "For Switch players who want Super Turbo with extras; others are better served by the 30th Anniversary Collection.",
+      "avoid": null
+     },
+     {
+      "name": "Super Street Fighter II Turbo (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The arcade game with online play and eleven other games in the same package (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "No HD art and no new characters."
+      ],
+      "verdict": "Better value for the same core game.",
+      "avoid": null
+     }
+    ],
+    "skip": "Not essential: the arcade Super Turbo in the 30th Anniversary Collection covers the same game (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection).",
+    "requires": null
+   },
+   {
+    "game_id": 6702,
+    "best": {
+     "name": "Street Fighter Alpha: Warriors' Dreams (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Street Fighter Alpha (1995) moved the series to an anime-influenced look, set the story between the first two games and added chain combos, air blocking and a three-level Super meter. It was quickly replaced by Alpha 2.",
+    "pros": [
+     "Introduced Charlie, Rose and Guy (from Final Fight) to the fighting cast."
+    ],
+    "cons": [
+     "Small roster and rough balance compared with Alpha 2 and Alpha 3."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter Alpha: Warriors' Dreams (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter Alpha: Warriors' Dreams, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "Offline only: online play covers just Hyper Fighting, Super Turbo, Alpha 3 and 3rd Strike (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "verdict": "Fine for a look at the start of the sub-series.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha (Street Fighter Alpha Anthology, PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Lets you pick the CPS-1 or CPS-2 soundtrack, and adds Survival and Dramatic Battle modes (https://en.wikipedia.org/wiki/Street_Fighter_Alpha_Anthology)."
+      ],
+      "cons": [
+       "PS2 only; the optional hard-drive install is needed on launch-model consoles to cut load times (https://en.wikipedia.org/wiki/Street_Fighter_Alpha_Anthology)."
+      ],
+      "verdict": "Good for owners of a PS2 who want the whole Alpha series in one place.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Alpha 2, which keeps its systems and adds the custom combo and a bigger cast.",
+    "requires": null
+   },
+   {
+    "game_id": 6703,
+    "best": {
+     "name": "Street Fighter Alpha 2 (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Alpha 2 (1996) is a reworked Alpha with a bigger cast (Sakura, Rolento, Gen, Dhalsim, Zangief), redrawn stages and Custom Combos. Alpha Anthology also includes Alpha 2 Gold, a console remix where Cammy is selectable (https://en.wikipedia.org/wiki/Street_Fighter_Alpha_Anthology).",
+    "pros": [
+     "Custom Combos let you chain attacks freely for a short time.",
+     "Strong soundtrack and stage art."
+    ],
+    "cons": [
+     "Custom Combos dominate high-level play."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter Alpha 2 (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter Alpha 2, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "Offline only: online play covers just Hyper Fighting, Super Turbo, Alpha 3 and 3rd Strike (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "verdict": "The pick on current systems: the arcade game, offline only.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha Anthology (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Includes Alpha 2 Gold with the arranged PS1/Saturn soundtrack and Cammy in all modes (https://en.wikipedia.org/wiki/Street_Fighter_Alpha_Anthology)."
+      ],
+      "cons": [
+       "Only on PS2; the 30th Anniversary Collection has no Alpha 2 Gold (https://gamespot.com/reviews/street-fighter-30th-anniversary-collection-review-/1900-6416920/)."
+      ],
+      "verdict": "Pick it for Alpha 2 Gold if a PS2 is at hand.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha 2 (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "A full Alpha 2 cast on a 16-bit cartridge."
+      ],
+      "cons": [
+       "A scaled-down conversion of CPS-2 hardware, not checked in detail for this guide."
+      ],
+      "verdict": "A curiosity for SNES fans.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6704,
+    "best": {
+     "name": "Street Fighter Alpha 3 Upper (Capcom Fighting Collection 2)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Alpha 3 (1998) is the largest 2D Street Fighter of its era: it adds three fighting styles (X-, A- and V-ism) and a cast that grew with every home port. The PlayStation version added World Tour mode and the Super Street Fighter II characters, the GBA's Upper added Eagle, Maki and Yun, and the PSP's MAX added Ingrid (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3). Capcom Fighting Collection 2 (2025) has Alpha 3 Upper with the console roster, rollback netcode, and a later update added the MAX characters (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3; https://nintendolife.com/reviews/nintendo-switch/capcom-fighting-collection-2). The 30th Anniversary Collection has only the arcade original with 28 characters (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3).",
+    "pros": [
+     "Three -isms change how every character works.",
+     "The biggest roster of any 2D Street Fighter of the time."
+    ],
+    "cons": [
+     "V-ism custom combos dominate competitive play."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter Alpha 3 Upper (Capcom Fighting Collection 2)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The console roster, rollback netcode, ranked and lobby play, training with hitboxes and input display (https://nintendolife.com/reviews/nintendo-switch/capcom-fighting-collection-2).",
+       "A post-launch update added the MAX characters (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "cons": [
+       "No World Tour mode or other console-only single-player modes (https://nintendolife.com/reviews/nintendo-switch/capcom-fighting-collection-2)."
+      ],
+      "verdict": "The pick: the fullest roster with modern online play.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha 3 (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Arcade ROM of Street Fighter Alpha 3, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection).",
+       "One of only four games in the set with online play: ranked, casual, lobbies and an adjustable input-delay setting (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection; https://gamespot.com/reviews/street-fighter-30th-anniversary-collection-review-/1900-6416920/)."
+      ],
+      "cons": [
+       "Only the original 28-character arcade roster, without World Tour (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "verdict": "Fine if the collection is already at hand; otherwise pick Capcom Fighting Collection 2.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha 3 (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Adds World Tour mode and the Super Street Fighter II characters (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "cons": [
+       "Swaps hit sprites for polygons (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "verdict": "For World Tour on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha 3 (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "Unlockables available from the start and the Saikyo Dojo mode (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "cons": [
+       "Its online features are long gone."
+      ],
+      "verdict": "The best 1990s home version.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha 3 MAX (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Near arcade-faithful, adds Ingrid, Variable Battle and 100 Kumite (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "cons": [
+       "No local two-player support (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "verdict": "The best portable version, short of CFC2 on Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha 3 Upper (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "First to add Eagle, Maki and Yun (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "cons": [
+       "Compressed: some stages and music are cut and voices are shared (https://handwiki.org/wiki/Software:Street_Fighter_Alpha_3)."
+      ],
+      "verdict": "A technical feat, now superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter Alpha Anthology (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Includes arcade Alpha 3, Upper and the secret Hyper Alpha mode (https://en.wikipedia.org/wiki/Street_Fighter_Alpha_Anthology)."
+      ],
+      "cons": [
+       "No World Tour or the portable-only characters (https://en.wikipedia.org/wiki/Street_Fighter_Alpha_Anthology)."
+      ],
+      "verdict": "Good on PS2 for the whole Alpha set.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "New players should start with A-ism, the classic three-level Super meter; V-ism is the competitive pick but harder to use well."
+    ]
+   },
+   {
+    "game_id": 6708,
+    "best": {
+     "name": "Street Fighter III: New Generation (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Street Fighter III: New Generation (1997) replaced almost the whole cast and introduced parrying on CPS-3 hardware. 2nd Impact and 3rd Strike refined it, so the first version is mostly history.",
+    "pros": [
+     "Introduced parrying and the new cast: Alex, Dudley, Ibuki, Necro and others."
+    ],
+    "cons": [
+     "Small cast with no Chun-Li, and rough balance next to 3rd Strike."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter III: New Generation (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter III: New Generation, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "Offline only: online play covers just Hyper Fighting, Super Turbo, Alpha 3 and 3rd Strike (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "verdict": "The easy way to try it today, offline.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter III: Double Impact (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "New Generation plus 2nd Impact; an excellent port with no loading between rounds (https://gamespot.com/reviews/street-fighter-iii-double-impact-review/1900-2540564/)."
+      ],
+      "cons": [
+       "The Dreamcast pad's shoulder buttons are poor for six-button play (https://gamespot.com/reviews/street-fighter-iii-double-impact-review/1900-2540564/)."
+      ],
+      "verdict": "For Dreamcast owners with a stick.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by 3rd Strike, which keeps its systems and cast and adds Chun-Li and others.",
+    "requires": null
+   },
+   {
+    "game_id": 6709,
+    "best": {
+     "name": "Street Fighter III: 2nd Impact (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "2nd Impact (1997) added Akuma, Hugo and Urien and EX special moves. GameSpot called it far more refined than the original (https://gamespot.com/reviews/street-fighter-iii-double-impact-review/1900-2540564/), but 3rd Strike refined it again.",
+    "pros": [
+     "EX moves and a stronger cast than New Generation."
+    ],
+    "cons": [
+     "Still overshadowed by 3rd Strike in every respect."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter III: 2nd Impact (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter III: 2nd Impact, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "cons": [
+       "Offline only: online play covers just Hyper Fighting, Super Turbo, Alpha 3 and 3rd Strike (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection)."
+      ],
+      "verdict": "The easy way to try it today, offline.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter III: Double Impact (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "Packs 2nd Impact with New Generation in an arcade-faithful port (https://gamespot.com/reviews/street-fighter-iii-double-impact-review/1900-2540564/)."
+      ],
+      "cons": [
+       "Dreamcast only."
+      ],
+      "verdict": "For original-hardware fans.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by 3rd Strike.",
+    "requires": null
+   },
+   {
+    "game_id": 6710,
+    "best": {
+     "name": "Street Fighter III: 3rd Strike (Street Fighter 30th Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "3rd Strike (1999) is the final Street Fighter III and one of the most respected fighting games: parrying, a cast with Chun-Li back, CPS-3 animation and a hip-hop soundtrack. The 30th Anniversary Collection is the easiest version to get and plays online. The 2011 Online Edition for PS3 and Xbox 360 adds combo trials and arcade-style dip switches (https://www.engadget.com/2011-08-22-street-fighter-iii-third-strike-online-edition-review-aged-to.html), but it is tied to old consoles.",
+    "pros": [
+     "Parrying rewards reading the opponent like no other fighter.",
+     "Some of the best 2D animation Capcom made."
+    ],
+    "cons": [
+     "The CPU is not a good teacher of parrying; trials or a training partner help."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter III: 3rd Strike (Street Fighter 30th Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade ROM of Street Fighter III: 3rd Strike, with CRT-style filters, borders and fully remappable buttons (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection).",
+       "One of only four games in the set with online play: ranked, casual, lobbies and an adjustable input-delay setting (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection; https://gamespot.com/reviews/street-fighter-30th-anniversary-collection-review-/1900-6416920/)."
+      ],
+      "cons": [],
+      "verdict": "The pick: arcade 3rd Strike online on every current system.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter III: 3rd Strike Online Edition (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Combo trials, dip-switch rule settings and tournament lobbies; Engadget found online parries had no noticeable lag (https://www.engadget.com/2011-08-22-street-fighter-iii-third-strike-online-edition-review-aged-to.html)."
+      ],
+      "cons": [
+       "Trials assume knowledge of the mechanics, and tournament matches run one at a time (https://www.engadget.com/2011-08-22-street-fighter-iii-third-strike-online-edition-review-aged-to.html)."
+      ],
+      "verdict": "Worth it on a PS3 or 360 for the trials.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter III: 3rd Strike (Dreamcast, PS2)",
+      "platforms": [
+       "Dreamcast",
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original home ports."
+      ],
+      "cons": [
+       "No online play and no training extras compared with the Online Edition."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "To parry, tap forward (or down for low attacks) just as an attack lands; practise against one move at a time in training."
+    ],
+    "fun_facts": [
+     "The Evo Moment 37 clip, Daigo parrying Justin Wong's Chun-Li super, comes from this game at Evo 2004."
+    ]
+   },
+   {
+    "game_id": 884,
+    "best": {
+     "name": "Street Fighter IV (PS3, Xbox 360, Steam)",
+     "platforms": [
+      "PS3",
+      "Xbox 360",
+      "Steam"
+     ]
+    },
+    "why": "Street Fighter IV (2008) brought the series back after a decade with 3D models on a 2D plane, Focus Attacks and Ultra Combos, and restarted the fighting game scene. It was revised three times: Super (2010), Arcade Edition (2010) and Ultra (2014). Ultra Street Fighter IV has the full comparison.",
+    "pros": [
+     "Focus Attacks and Ultra Combos give comebacks a clear structure."
+    ],
+    "cons": [
+     "Only the original cast; the revisions added many characters and fixed balance."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter IV (PS3, Xbox 360, Steam)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The original 2008 balance."
+      ],
+      "cons": [
+       "The PC release was built on Games for Windows Live, which Ultra dropped for Steam (https://pcgamer.com/ultra-street-fighter-4-will-drop-games-for-windows-live)."
+      ],
+      "verdict": "Only for players curious about the 2008 launch version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded: Ultra Street Fighter IV contains its characters, stages and modes with later balance.",
+    "requires": null
+   },
+   {
+    "game_id": 7198,
+    "best": {
+     "name": "Super Street Fighter IV (PS3, Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "Super Street Fighter IV (2010) added ten characters, including Juri and Hakan, new stages and online lobbies. Arcade Edition and Ultra followed; see Ultra Street Fighter IV.",
+    "pros": [
+     "Bigger cast and a second Ultra Combo for every character."
+    ],
+    "cons": [
+     "Replaced within months by Arcade Edition."
+    ],
+    "versions": [
+     {
+      "name": "Super Street Fighter IV (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Was the full release, not an add-on, at the time."
+      ],
+      "cons": [
+       "Later updates went into Arcade Edition and Ultra instead."
+      ],
+      "verdict": "Skip in favour of Ultra.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded: Ultra Street Fighter IV contains its characters, stages and modes with later balance.",
+    "requires": null
+   },
+   {
+    "game_id": 20586,
+    "best": {
+     "name": "Super Street Fighter IV: Arcade Edition (PS3, Xbox 360, Steam)",
+     "platforms": [
+      "PS3",
+      "Xbox 360",
+      "Steam"
+     ]
+    },
+    "why": "Super Street Fighter IV: Arcade Edition (2010 arcade, 2011 home) added Yun, Yang, Evil Ryu and Oni and a balance update. Ultra kept its cast and rebalanced it.",
+    "pros": [
+     "Four new characters and stronger balance than Super."
+    ],
+    "cons": [
+     "Superseded by Ultra, which keeps its cast."
+    ],
+    "versions": [
+     {
+      "name": "Super Street Fighter IV: Arcade Edition (PS3, Xbox 360, Steam)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Was the first PC release of the Super roster."
+      ],
+      "cons": [
+       "The PC release used Games for Windows Live, which Ultra replaced with Steam (https://pcgamer.com/ultra-street-fighter-4-will-drop-games-for-windows-live)."
+      ],
+      "verdict": "Skip in favour of Ultra.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded: Ultra Street Fighter IV contains its characters, stages and modes with later balance.",
+    "requires": null
+   },
+   {
+    "game_id": 6895,
+    "best": {
+     "name": "Super Street Fighter IV: 3D Edition (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2011 3DS launch title that fits all 35 Super Street Fighter IV characters on a handheld, with local and online versus, a behind-the-back 3D camera and a figurine-collecting StreetPass mode (https://www.nintendolife.com/reviews/2011/03/super_street_fighter_iv_3d_edition_3ds).",
+    "pros": [
+     "Online play that Nintendo Life found smooth (https://www.nintendolife.com/reviews/2011/03/super_street_fighter_iv_3d_edition_3ds).",
+     "Touch-screen shortcuts for specials make it approachable (https://www.nintendolife.com/reviews/2011/03/super_street_fighter_iv_3d_edition_3ds)."
+    ],
+    "cons": [
+     "Background animations were removed and some costumes cut (https://www.nintendolife.com/reviews/2011/03/super_street_fighter_iv_3d_edition_3ds)."
+    ],
+    "versions": [
+     {
+      "name": "Super Street Fighter IV: 3D Edition (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "The full Super roster on a portable (https://www.nintendolife.com/reviews/2011/03/super_street_fighter_iv_3d_edition_3ds)."
+      ],
+      "cons": [
+       "Static backgrounds and lost animation frames (https://www.nintendolife.com/reviews/2011/03/super_street_fighter_iv_3d_edition_3ds)."
+      ],
+      "verdict": "For 3DS players who want Street Fighter IV on the go.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded on home systems by Ultra Street Fighter IV; keep it only for portable play.",
+    "requires": null
+   },
+   {
+    "game_id": 6656,
+    "best": {
+     "name": "Ultra Street Fighter IV (Steam, PS3, Xbox 360)",
+     "platforms": [
+      "Steam",
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "Ultra Street Fighter IV (2014) is the final Street Fighter IV: 44 characters, Double Ultra, Red Focus and the Omega mode with new moves for every fighter. The PC version moved from Games for Windows Live to Steam (https://pcgamer.com/ultra-street-fighter-4-will-drop-games-for-windows-live). The 2015 PS4 port by Other Ocean launched with sound glitches, unchanged online lag and altered moves, and one pro tournament dropped it for Xbox 360 (https://www.trustedreviews.com/ultra-street-fighter-iv-ps4-review).",
+    "pros": [
+     "The largest Street Fighter IV cast, with all DLC included (https://www.trustedreviews.com/ultra-street-fighter-iv-ps4-review).",
+     "The most refined balance of the IV series."
+    ],
+    "cons": [
+     "Trials mode does not cover the new characters (https://www.trustedreviews.com/ultra-street-fighter-iv-ps4-review)."
+    ],
+    "versions": [
+     {
+      "name": "Ultra Street Fighter IV (Steam, PS3, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The Steam release dropped Games for Windows Live (https://pcgamer.com/ultra-street-fighter-4-will-drop-games-for-windows-live).",
+       "Trusted Reviews recommends PS3 or 360 over PS4 for serious players (https://www.trustedreviews.com/ultra-street-fighter-iv-ps4-review)."
+      ],
+      "cons": [
+       "Older netcode with no rollback."
+      ],
+      "verdict": "The pick: the complete IV on PC, or on the last-gen consoles.",
+      "avoid": null
+     },
+     {
+      "name": "Ultra Street Fighter IV (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "1080p at 60fps with all DLC for a low price (https://www.trustedreviews.com/ultra-street-fighter-iv-ps4-review)."
+      ],
+      "cons": [
+       "Launched with sound bugs, washed-out visuals and altered move data (https://www.trustedreviews.com/ultra-street-fighter-iv-ps4-review)."
+      ],
+      "verdict": "Only if PS4 is the only option; how fully later patches fixed it is unclear.",
+      "avoid": "The launch build was called an unmitigated disaster by Trusted Reviews (https://www.trustedreviews.com/ultra-street-fighter-iv-ps4-review)."
+     },
+     {
+      "name": "Super Street Fighter IV: 3D Edition (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with 35 characters (https://www.nintendolife.com/reviews/2011/03/super_street_fighter_iv_3d_edition_3ds)."
+      ],
+      "cons": [
+       "Fewer characters and frozen backgrounds (https://www.nintendolife.com/reviews/2011/03/super_street_fighter_iv_3d_edition_3ds)."
+      ],
+      "verdict": "For handheld play only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Focus Attacks (medium punch and medium kick held) absorb one hit and can be dash-cancelled; learning them is the key to IV."
+    ]
+   },
+   {
+    "game_id": 8258,
+    "best": {
+     "name": "Street Fighter V (PS4, Steam)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "Street Fighter V (2016) launched with little single-player content and a buggy online setup (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never). Capcom kept updating it for years; the free Arcade Edition update (2018) and Champion Edition (2020) are the same game with more content, and every copy can be updated. See Champion Edition for the full comparison.",
+    "pros": [
+     "V-Skills and V-Triggers give each character two distinct mechanics."
+    ],
+    "cons": [
+     "Launched with too little content and rough balance (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter V (PS4, Steam)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The base game can be upgraded to Champion Edition (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never)."
+      ],
+      "cons": [
+       "The launch release lacked arcade mode and much else (https://gamespot.com/reviews/street-fighter-5-arcade-edition-review/1900-6416835/)."
+      ],
+      "verdict": "Only worth buying as the cheapest way into Champion Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded: Champion Edition includes this content as a free update path plus every character (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never).",
+    "requires": null
+   },
+   {
+    "game_id": 74155,
+    "best": {
+     "name": "Street Fighter V: Arcade Edition (PS4, Steam)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "Arcade Edition (2018) was a free update for existing players that added an arcade mode with paths for each mainline game, Team Battle, Extra Battle, a gallery and a second V-Trigger for every character (https://gamespot.com/reviews/street-fighter-5-arcade-edition-review/1900-6416835/).",
+    "pros": [
+     "V-Trigger II refreshed every character (https://gamespot.com/reviews/street-fighter-5-arcade-edition-review/1900-6416835/)."
+    ],
+    "cons": [
+     "Fight Money is slow to earn and the costume economy pushes real money (https://gamespot.com/reviews/street-fighter-5-arcade-edition-review/1900-6416835/)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter V: Arcade Edition (PS4, Steam)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arcade mode with classic costumes, music and bonus stages (https://gamespot.com/reviews/street-fighter-5-arcade-edition-review/1900-6416835/)."
+      ],
+      "cons": [
+       "Season 1 and 2 extra stages were not included (https://gamespot.com/reviews/street-fighter-5-arcade-edition-review/1900-6416835/)."
+      ],
+      "verdict": "Superseded by Champion Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded: Champion Edition includes this content as a free update path plus every character (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never).",
+    "requires": null
+   },
+   {
+    "game_id": 126095,
+    "best": {
+     "name": "Street Fighter V: Champion Edition (PS4, Steam)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "Champion Edition (2020) is the complete Street Fighter V: every character released up to then, including Gill and Seth, with stages, costumes and modes. Owners of the base game could upgrade for $25 (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never). It is the version to play, though Street Fighter 6 is the better game.",
+    "pros": [
+     "The full roster, with Gill and Seth (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never).",
+     "Arcade, Team Battle and Extra Battle modes carried over from Arcade Edition (https://gamespot.com/reviews/street-fighter-5-arcade-edition-review/1900-6416835/)."
+    ],
+    "cons": [
+     "Online stability lags behind its rivals, and frame rate dips remain (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter V: Champion Edition (PS4, Steam)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Bundles nearly all DLC in one purchase (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never)."
+      ],
+      "cons": [
+       "Not every DLC item is included (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never)."
+      ],
+      "verdict": "The pick for Street Fighter V.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter V (PS4, Steam)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Cheaper, and upgradable (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never)."
+      ],
+      "cons": [
+       "The upgrade costs almost as much as buying the content separately (https://gamingbolt.com/street-fighter-v-champion-edition-review-better-late-than-never)."
+      ],
+      "verdict": "Only as a route to Champion Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: Street Fighter 6 is the current game, and V is mainly for players who want its specific cast.",
+    "requires": null
+   },
+   {
+    "game_id": 191692,
+    "best": {
+     "name": "Street Fighter 6 (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Street Fighter 6 (2023) is the current game and the best starting point: Modern controls let newcomers fight with four buttons, World Tour is a full single-player RPG-style mode, Battle Hub is an online lobby, and the Drive system ties offense and defence together (https://www.nintendolife.com/reviews/nintendo-switch-2/street-fighter-6-years-1-2-fighters-edition). Capcom keeps adding characters: Year 3 brought Sagat, C. Viper, Alex and Ingrid (https://www.videogameschronicle.com/news/street-fighter-6-year-3-dlc-includes-sagat-c-viper-alex-and-ingrid), and Year 4 runs from Yasmine in summer 2026 to Bosch in spring 2027, with Tifa from Final Fantasy VII early in 2027 (https://www.gematsu.com/2026/06/street-fighter-6-year-4-dlc-characters-yasmine-arjun-tifa-and-bosch-announced). The PS5, Xbox Series and PC versions are the pick; the Switch 2 Years 1-2 Fighters Edition (2025) is a strong portable version with crossplay (https://www.nintendolife.com/reviews/nintendo-switch-2/street-fighter-6-years-1-2-fighters-edition).",
+    "pros": [
+     "Modern controls open it to newcomers without removing depth.",
+     "World Tour and the Battle Hub give it more single-player and social content than any earlier entry."
+    ],
+    "cons": [
+     "Many characters are paid DLC on top of the base game."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter 6 (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Best visuals and 60fps across all modes."
+      ],
+      "cons": [
+       "Year 3 and Year 4 characters are separate purchases (https://www.gematsu.com/2026/06/street-fighter-6-year-4-dlc-characters-yasmine-arjun-tifa-and-bosch-announced)."
+      ],
+      "verdict": "The pick for most players.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter 6: Years 1-2 Fighters Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "All Year 1 and 2 fighters included, crossplay online, and 60fps in battles (https://www.nintendolife.com/reviews/nintendo-switch-2/street-fighter-6-years-1-2-fighters-edition)."
+      ],
+      "cons": [
+       "World Tour fights drop to 30fps, and there are fewer reflections and more dithering; Joy-Con are poor for it (https://www.nintendolife.com/reviews/nintendo-switch-2/street-fighter-6-years-1-2-fighters-edition)."
+      ],
+      "verdict": "The best portable way to play; use a Pro Controller.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter 6 (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Still supported with the other versions (https://www.gematsu.com/2026/06/street-fighter-6-year-4-dlc-characters-yasmine-arjun-tifa-and-bosch-announced)."
+      ],
+      "cons": [
+       "The weakest hardware of the supported systems."
+      ],
+      "verdict": "Only if a PS5 is not available.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Start World Tour first: it teaches each master's moves and unlocks styles for your avatar.",
+     "Modern controls trade some damage for one-button specials; Classic is still available at any time."
+    ]
+   },
+   {
+    "game_id": 20803,
+    "best": {
+     "name": "Super Puzzle Fighter II Turbo (Capcom Fighting Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "A 1996 falling-block puzzle game with chibi Street Fighter and Darkstalkers characters: break gems with crash gems and send counter gems to the other side (https://pushsquare.com/reviews/ps4/capcom-fighting-collection). One of the best competitive puzzle games.",
+    "pros": [
+     "Fast, readable two-player battles with big chain combos (https://pushsquare.com/reviews/ps4/capcom-fighting-collection)."
+    ],
+    "cons": [
+     "Single-player is short; it is built for versus."
+    ],
+    "versions": [
+     {
+      "name": "Super Puzzle Fighter II Turbo (Capcom Fighting Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rollback netcode online, plus nine other games in the package (https://pushsquare.com/reviews/ps4/capcom-fighting-collection)."
+      ],
+      "cons": [
+       "Arcade content only."
+      ],
+      "verdict": "The pick: arcade version with modern online play.",
+      "avoid": null
+     },
+     {
+      "name": "Super Puzzle Fighter II Turbo HD Remix (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Redrawn blocks and backgrounds, and online play (https://www.gamespot.com/reviews/super-puzzle-fighter-ii-turbo-hd-remix-review/1900-6177922/)."
+      ],
+      "cons": [
+       "Characters look blurry next to the new art, and online matches were sometimes unplayable (https://www.gamespot.com/reviews/super-puzzle-fighter-ii-turbo-hd-remix-review/1900-6177922/)."
+      ],
+      "verdict": "Superseded by the 2022 collection.",
+      "avoid": null
+     },
+     {
+      "name": "Super Puzzle Fighter II Turbo (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A portable version."
+      ],
+      "cons": [
+       "Not compared in detail for this guide."
+      ],
+      "verdict": "For handheld fans.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 39314,
+    "best": {
+     "name": "Super Gem Fighter Mini Mix (Capcom Fighting Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Super Gem Fighter Mini Mix (1997) is a light, comic fighter with the Puzzle Fighter chibi cast, gem-powered specials and costume-change gags. It is in Capcom Fighting Collection (https://pushsquare.com/reviews/ps4/capcom-fighting-collection) and in Street Fighter Alpha Anthology (https://en.wikipedia.org/wiki/Street_Fighter_Alpha_Anthology).",
+    "pros": [
+     "Simple controls and constant jokes make it a good party fighter."
+    ],
+    "cons": [
+     "Shallow next to the main series."
+    ],
+    "versions": [
+     {
+      "name": "Super Gem Fighter Mini Mix (Capcom Fighting Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rollback netcode online (https://pushsquare.com/reviews/ps4/capcom-fighting-collection)."
+      ],
+      "cons": [
+       "Arcade content only."
+      ],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Super Gem Fighter Mini Mix (Street Fighter Alpha Anthology, PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Packed with the whole Alpha series (https://en.wikipedia.org/wiki/Street_Fighter_Alpha_Anthology)."
+      ],
+      "cons": [
+       "No online play."
+      ],
+      "verdict": "For PS2 setups.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 8244,
+    "best": {
+     "name": "X-Men vs. Street Fighter (Marvel vs. Capcom Fighting Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "X-Men vs. Street Fighter (1996) was the first Street Fighter crossover: two-character tag teams in a single round, partner recovery and team supers (https://www.nintendolife.com/reviews/nintendo-switch/marvel-vs-capcom-fighting-collection-arcade-classics). The Marvel vs. Capcom Fighting Collection (2024) is the place to play it.",
+    "pros": [
+     "Tag battles and huge air combos introduced the Vs. formula (https://www.nintendolife.com/reviews/nintendo-switch/marvel-vs-capcom-fighting-collection-arcade-classics)."
+    ],
+    "cons": [
+     "Infinite combos and balance problems."
+    ],
+    "versions": [
+     {
+      "name": "X-Men vs. Street Fighter (Marvel vs. Capcom Fighting Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Capcom's rollback netcode with ranked, casual and spectating (https://www.nintendolife.com/reviews/nintendo-switch/marvel-vs-capcom-fighting-collection-arcade-classics)."
+      ],
+      "cons": [
+       "Arcade content only."
+      ],
+      "verdict": "The pick: the arcade game online with rollback.",
+      "avoid": null
+     },
+     {
+      "name": "X-Men vs. Street Fighter (Saturn, PS1)",
+      "platforms": [
+       "Saturn",
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original home ports."
+      ],
+      "cons": [
+       "Long out of print; port quality not checked for this guide."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 8245,
+    "best": {
+     "name": "Marvel Super Heroes vs. Street Fighter (Marvel vs. Capcom Fighting Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Marvel Super Heroes vs. Street Fighter (1997) uses the same tag system with the Marvel Super Heroes cast and introduced the Variable Assist; Norimaro is playable outside Japan for the first time in the 2024 collection (https://www.nintendolife.com/reviews/nintendo-switch/marvel-vs-capcom-fighting-collection-arcade-classics).",
+    "pros": [
+     "Variable Assists, a staple of later Marvel vs. Capcom games, start here (https://www.nintendolife.com/reviews/nintendo-switch/marvel-vs-capcom-fighting-collection-arcade-classics)."
+    ],
+    "cons": [
+     "Overshadowed by Marvel vs. Capcom 2 in the same collection."
+    ],
+    "versions": [
+     {
+      "name": "Marvel Super Heroes vs. Street Fighter (Marvel vs. Capcom Fighting Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rollback netcode and Norimaro unlocked by default (https://www.nintendolife.com/reviews/nintendo-switch/marvel-vs-capcom-fighting-collection-arcade-classics)."
+      ],
+      "cons": [
+       "Arcade content only."
+      ],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Marvel Super Heroes vs. Street Fighter (Saturn, PS1)",
+      "platforms": [
+       "Saturn",
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original home ports."
+      ],
+      "cons": [
+       "Long out of print; port quality not checked for this guide."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 39319,
+    "best": {
+     "name": "Street Fighter EX Plus Alpha (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "Street Fighter EX (1996) was Arika's 3D take on the series, with new characters such as Skullomania. The PS1 version, EX Plus Alpha, adds an Expert mode and a polygonal barrel bonus stage (https://gamespot.com/reviews/street-fighter-ex-plus-alpha-review/1900-2549532/).",
+    "pros": [
+     "Original characters like Skullomania and Hokuto."
+    ],
+    "cons": [
+     "Many characters mimic existing ones, and backgrounds are flat (https://gamespot.com/reviews/street-fighter-ex-plus-alpha-review/1900-2549532/)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter EX Plus Alpha (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Expert mode unlocks extra characters and options (https://gamespot.com/reviews/street-fighter-ex-plus-alpha-review/1900-2549532/)."
+      ],
+      "cons": [
+       "Never re-released on current systems as far as confirmed."
+      ],
+      "verdict": "The only home version, for PS1 collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a side branch with its own cast; Arika later revived it as Fighting EX Layer.",
+    "requires": null
+   },
+   {
+    "game_id": 39318,
+    "best": {
+     "name": "Street Fighter EX2 Plus (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "Street Fighter EX2 (1998) continued Arika's 3D branch with Excel combos and new characters; the home release is EX2 Plus on PS1 (https://srk.shib.live/w/Street_Fighter_EX2_Plus/Version_Differences).",
+    "pros": [
+     "Excel combos give it a system of its own."
+    ],
+    "cons": [
+     "Dated 3D visuals."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter EX2 Plus (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "The updated version with more characters; the differences are listed on the SRK wiki (https://srk.shib.live/w/Street_Fighter_EX2_Plus/Version_Differences)."
+      ],
+      "cons": [
+       "Not re-released on current systems as far as confirmed."
+      ],
+      "verdict": "For PS1 collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a side branch of the series.",
+    "requires": null
+   },
+   {
+    "game_id": 3846,
+    "best": {
+     "name": "Capcom vs. SNK 2 (Capcom Fighting Collection 2)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Capcom vs. SNK 2 (2001) pits the two companies' fighters against each other with six Grooves that mimic different Capcom and SNK systems. Capcom Fighting Collection 2 (2025) has the arcade version with rollback (https://nintendolife.com/reviews/nintendo-switch/capcom-fighting-collection-2; https://en.wikipedia.org/wiki/Capcom_vs._SNK_2). The GameCube and Xbox EO versions added right-stick controls and removed the Roll Cancel glitch (https://en.wikipedia.org/wiki/Capcom_vs._SNK_2).",
+    "pros": [
+     "The Groove system lets one game feel like several.",
+     "A huge cast from both companies."
+    ],
+    "cons": [
+     "Ratio system and Grooves take time to learn."
+    ],
+    "versions": [
+     {
+      "name": "Capcom vs. SNK 2 (Capcom Fighting Collection 2)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rollback netcode, training with hitboxes and also includes Capcom vs. SNK Pro and Capcom Fighting Evolution (https://nintendolife.com/reviews/nintendo-switch/capcom-fighting-collection-2)."
+      ],
+      "cons": [
+       "No crossplay, according to readers (https://nintendolife.com/reviews/nintendo-switch/capcom-fighting-collection-2)."
+      ],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Capcom vs. SNK 2 (PS2)",
+      "platforms": [
+       "PS2",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Rated highest of the home versions on Metacritic; re-released on PS3 as a PS2 Classic (https://en.wikipedia.org/wiki/Capcom_vs._SNK_2)."
+      ],
+      "cons": [
+       "No online outside Japan (https://en.wikipedia.org/wiki/Capcom_vs._SNK_2)."
+      ],
+      "verdict": "For PS2 setups.",
+      "avoid": null
+     },
+     {
+      "name": "Capcom vs. SNK 2 EO (GameCube, Xbox)",
+      "platforms": [
+       "GameCube",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Xbox Live online and 480p on Xbox (https://en.wikipedia.org/wiki/Capcom_vs._SNK_2)."
+      ],
+      "cons": [
+       "The EO changes and the GameCube pad drew the lowest scores (https://en.wikipedia.org/wiki/Capcom_vs._SNK_2)."
+      ],
+      "verdict": "Xbox EO only if online was the point; now superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Capcom vs. SNK 2 (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "Japan-only; links to Card Fighters' Clash on Neo Geo Pocket Color (https://en.wikipedia.org/wiki/Capcom_vs._SNK_2)."
+      ],
+      "cons": [
+       "Japanese release only (https://en.wikipedia.org/wiki/Capcom_vs._SNK_2)."
+      ],
+      "verdict": "For import collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1065,
+    "best": {
+     "name": "Street Fighter X Tekken (Xbox 360, PS3, Steam)",
+     "platforms": [
+      "Xbox 360",
+      "PS3",
+      "Steam"
+     ]
+    },
+    "why": "Street Fighter X Tekken (2012) puts Capcom's 2D-style fighters against the Tekken cast in tag teams, with gems that boost stats. It drew complaints for paid gems and characters already on the disc (https://gamesradar.com/street-fighter-x-tekken-review).",
+    "pros": [
+     "Tag combos with launchers and wall bounces (https://gamesradar.com/street-fighter-x-tekken-review)."
+    ],
+    "cons": [
+     "Frequent online lag and a dull single-player mode at launch (https://gamesradar.com/street-fighter-x-tekken-review).",
+     "Gems add a layer of paid boosts (https://gamesradar.com/street-fighter-x-tekken-review)."
+    ],
+    "versions": [
+     {
+      "name": "Street Fighter X Tekken (Xbox 360, PS3, Steam)",
+      "platforms": [
+       "Xbox 360",
+       "PS3",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "PS3 launched with 43 characters to the 360's 38 (https://gamesradar.com/street-fighter-x-tekken-review)."
+      ],
+      "cons": [
+       "Heavy DLC (https://gamesradar.com/street-fighter-x-tekken-review)."
+      ],
+      "verdict": "The pick, on PS3 for its extra characters.",
+      "avoid": null
+     },
+     {
+      "name": "Street Fighter X Tekken (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable version."
+      ],
+      "cons": [
+       "Not compared in detail for this guide."
+      ],
+      "verdict": "For Vita owners.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a crossover that is weaker than Street Fighter IV or 6.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "The current game first, then the final revision of each classic, then the best spin-offs.",
+    "games": [
+     {
+      "game_id": 191692,
+      "note": null
+     },
+     {
+      "game_id": 4238,
+      "note": null
+     },
+     {
+      "game_id": 6710,
+      "note": null
+     },
+     {
+      "game_id": 6704,
+      "note": null
+     },
+     {
+      "game_id": 6656,
+      "note": null
+     },
+     {
+      "game_id": 126095,
+      "note": null
+     },
+     {
+      "game_id": 45198,
+      "note": null
+     },
+     {
+      "game_id": 20803,
+      "note": null
+     },
+     {
+      "game_id": 3846,
+      "note": null
+     },
+     {
+      "game_id": 8244,
+      "note": null
+     },
+     {
+      "game_id": 8245,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Street Fighter has no story worth following and each numbered game was revised several times, so playing in order means many near-duplicates; this order plays only the definitive version of each, starting with the most approachable."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every entry in this guide as released, revisions included.",
+    "games": [
+     {
+      "game_id": 6930,
+      "note": null
+     },
+     {
+      "game_id": 3186,
+      "note": null
+     },
+     {
+      "game_id": 39496,
+      "note": null
+     },
+     {
+      "game_id": 20878,
+      "note": null
+     },
+     {
+      "game_id": 12860,
+      "note": null
+     },
+     {
+      "game_id": 4238,
+      "note": null
+     },
+     {
+      "game_id": 6702,
+      "note": null
+     },
+     {
+      "game_id": 6703,
+      "note": null
+     },
+     {
+      "game_id": 20803,
+      "note": null
+     },
+     {
+      "game_id": 8244,
+      "note": null
+     },
+     {
+      "game_id": 39319,
+      "note": null
+     },
+     {
+      "game_id": 6708,
+      "note": null
+     },
+     {
+      "game_id": 8245,
+      "note": null
+     },
+     {
+      "game_id": 39314,
+      "note": null
+     },
+     {
+      "game_id": 6709,
+      "note": null
+     },
+     {
+      "game_id": 39318,
+      "note": null
+     },
+     {
+      "game_id": 6704,
+      "note": null
+     },
+     {
+      "game_id": 6710,
+      "note": null
+     },
+     {
+      "game_id": 3846,
+      "note": null
+     },
+     {
+      "game_id": 45195,
+      "note": null
+     },
+     {
+      "game_id": 45198,
+      "note": null
+     },
+     {
+      "game_id": 884,
+      "note": null
+     },
+     {
+      "game_id": 21796,
+      "note": null
+     },
+     {
+      "game_id": 7198,
+      "note": null
+     },
+     {
+      "game_id": 20586,
+      "note": null
+     },
+     {
+      "game_id": 6895,
+      "note": null
+     },
+     {
+      "game_id": 1065,
+      "note": null
+     },
+     {
+      "game_id": 6656,
+      "note": null
+     },
+     {
+      "game_id": 8258,
+      "note": null
+     },
+     {
+      "game_id": 26773,
+      "note": null
+     },
+     {
+      "game_id": 74155,
+      "note": null
+     },
+     {
+      "game_id": 126095,
+      "note": null
+     },
+     {
+      "game_id": 191692,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The 30th Anniversary Collection, Capcom Fighting Collection 1 and 2 together cover nearly every 2D Street Fighter on current systems (https://pushsquare.com/reviews/ps4/street_fighter_30th_anniversary_collection; https://pushsquare.com/reviews/ps4/capcom-fighting-collection; https://nintendolife.com/reviews/nintendo-switch/capcom-fighting-collection-2).",
+   "For any classic, an arcade stick or a pad with a good D-pad matters more than the version you pick."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether Super Street Fighter II Turbo HD Remix, Puzzle Fighter HD Remix and 3rd Strike Online Edition are still sold on PS3 and Xbox 360 stores was not confirmed.",
+   "The 30th Anniversary Collection's netcode type and measured input lag were not confirmed; reviews only mention an adjustable input-delay setting.",
+   "Whether the Ultra Street Fighter IV PS4 port's launch problems were fully patched was not confirmed.",
+   "Whether Street Fighter EX, EX2 Plus and X-Men vs. Street Fighter's 1990s ports were re-released digitally was not checked; the 1990s Vs. ports and the SNES Alpha 2 were not compared.",
+   "Whether a Street Fighter 6 edition bundling Year 3 characters exists, and whether the Switch 2 version gets Year 4, was not confirmed.",
+   "Whether Street Fighter X Tekken is still sold on Steam, and the Vita version's extras, were not confirmed.",
+   "Wikipedia pages for Street Fighter IV, V, 6 and Alpha 3 could not be fetched; Alpha 3 facts come from the HandWiki mirror."
+  ]
+ }
+]
