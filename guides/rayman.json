@@ -1,0 +1,718 @@
+[
+ {
+  "format": 2,
+  "id": 994,
+  "franchise": "Rayman",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "summary": "Michel Ancel's limbless hero for Ubisoft. The series started as a hand-drawn 2D platformer on the PlayStation, Jaguar and PC (1995), moved to 3D with Rayman 2 (1999) and Rayman 3 (2003), and was then taken over by its own spin-off: the Raving Rabbids party games (2006-2008), whose Rabbids became a separate Ubisoft franchise. Ancel's team brought Rayman back to 2D with the UbiArt games Origins (2011) and Legends (2013), the high point of the series, followed by mobile runners (Jungle Run, Fiesta Run, Rayman Mini). There has been no new console Rayman since Legends; the 2026 Rayman 30th Anniversary Edition collects the first game.",
+  "evolution": [
+   {
+    "period": "1995-1998",
+    "title": "The 2D original and its add-ons",
+    "text": "Rayman launched on the Atari Jaguar, PlayStation and PC, with later Saturn, Game Boy Color and GBA versions. On PC it was followed by fan-made and designer level packs (Rayman's New Levels, Rayman 60 Levels, Rayman by His Fans), now gathered in the 30th Anniversary Edition (PC Gamer, https://www.pcgamer.com/games/action/rayman-30th-anniversary-edition-is-out-tomorrow-and-features-5-versions-of-the-1995-classic-as-well-as-a-lost-snes-prototype). Ubisoft also used the character for a long run of educational games."
+   },
+   {
+    "period": "1999-2005",
+    "title": "3D: Rayman 2 and Rayman 3",
+    "text": "Rayman 2: The Great Escape moved the series to 3D on N64 and PC and was ported to nearly every system of the era, with very different PS1 and PS2 (Rayman Revolution) versions (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape). Rayman 3: Hoodlum Havoc (2003) went for comedy and combat; its GBA namesake and the isometric Hoodlums' Revenge (2005) were separate handheld games."
+   },
+   {
+    "period": "2006-2008",
+    "title": "The Rabbids take over",
+    "text": "A planned Rayman 4 was restarted as the Wii party game Rayman Raving Rabbids, which spawned two sequels and then a Rabbids franchise without Rayman (Wikipedia, https://en.wikipedia.org/wiki/Rayman_Raving_Rabbids)."
+   },
+   {
+    "period": "2011-2013",
+    "title": "The UbiArt revival",
+    "text": "Rayman Origins (2011) and Rayman Legends (2013) returned to hand-drawn 2D with four-player co-op. Legends was designed around the Wii U GamePad, then ported widely, ending with the Switch Definitive Edition in 2017 (Nintendo Life, https://Nintendolife.Com/reviews/nintendo-switch/rayman_legends_definitive_edition)."
+   },
+   {
+    "period": "2012-2026",
+    "title": "Mobile and anniversary",
+    "text": "The UbiArt engine also powered the touch-screen runners Jungle Run and Fiesta Run, both pulled from the iOS App Store in 2019 (RayCarrot/Rayman Pirate-Community forum, https://raymanpc.com/forum/viewtopic.php?p=1363759), and Rayman Mini on Apple Arcade (2019). In February 2026 Digital Eclipse released the Rayman 30th Anniversary Edition on PC, PS5, Xbox Series and Switch (Ubisoft, https://www.ubisoft.com/en-us/games/rayman/editions/30th-anniversary)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 193359,
+   "why": "Rayman Legends is the best game in the series, plays well alone or in four-player co-op, and includes 40 remastered levels from Rayman Origins, so it is both the easiest way in and a good sample of the whole revival."
+  },
+  "games": [
+   {
+    "game_id": 1963,
+    "best": {
+     "name": "Rayman 30th Anniversary Edition (PC, PS5, Xbox Series, Switch)",
+     "platforms": ["Steam", "PS5", "Xbox Series", "Switch"]
+    },
+    "why": "The 1995 original: a hand-drawn 2D platformer in which Rayman gradually earns his punch, grab and helicopter-hair moves while freeing Electoons from cages. It is beautiful and very hard, with limited continues and a demand to free every caged Electoon before the final world opens. Digital Eclipse's 30th Anniversary Edition is the best way to play it today because it bundles five versions, the PC level packs and a documentary, and adds rewind, save states and cheats that tame the difficulty. Its one real flaw is the music: the original soundtrack is replaced in every version, so purists who care about the score should play the PS1 disc.",
+    "pros": [
+     "Detailed hand-drawn sprites and backgrounds that still look good.",
+     "Abilities are earned over the game, so early worlds play very differently from late ones."
+    ],
+    "cons": [
+     "Very hard by design: limited lives and continues, and the last world is locked until every cage is found.",
+     "Hidden cages are often in places with no visual hint."
+    ],
+    "versions": [
+     {
+      "name": "Rayman 30th Anniversary Edition (PC, PS5, Xbox Series, Switch)",
+      "platforms": ["Steam", "PS5", "Xbox Series", "Switch"],
+      "best": true,
+      "pros": [
+       "Five versions in one package: PlayStation, Atari Jaguar, MS-DOS, Game Boy Color and Game Boy Advance, plus an unreleased SNES prototype (Push Square, https://pushsquare.com/reviews/ps5/rayman-30th-anniversary-edition).",
+       "Rewind, save anywhere, multiple save slots and cheats such as infinite lives and unlocked levels (Push Square, https://pushsquare.com/reviews/ps5/rayman-30th-anniversary-edition).",
+       "The DOS version carries the 120+ extra levels from Rayman's New Levels, Rayman 60 Levels and Rayman by His Fans (PC Gamer, https://www.pcgamer.com/games/action/rayman-30th-anniversary-edition-is-out-tomorrow-and-features-5-versions-of-the-1995-classic-as-well-as-a-lost-snes-prototype).",
+       "About an hour of documentary interviews, concept art and design documents (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/rayman-30th-anniversary-edition)."
+      ],
+      "cons": [
+       "The original soundtracks are missing from every version, replaced by remixed or new music by Christophe Heral (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/rayman-30th-anniversary-edition).",
+       "Reviewers noted music cutting out and save bugs (Push Square), frame-rate issues in the GBA version and nerfed ice physics in the Jaguar version (Nintendo Life).",
+       "The Saturn version is not included (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/rayman-30th-anniversary-edition)."
+      ],
+      "verdict": "The default pick: the most content, the only easy way to buy the game on current consoles, and rewind makes the hardest stretches manageable. Play the PlayStation version inside it first.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman (PS1)",
+      "platforms": ["PS1"],
+      "best": false,
+      "pros": [
+       "Has the original soundtrack that the 30th Anniversary Edition replaces.",
+       "The version Pocket Tactics' reviewer prefers among those in the collection (https://www.pockettactics.com/rayman/30th-anniversary-edition-review)."
+      ],
+      "cons": [
+       "No rewind or save states, so the difficulty is untouched.",
+       "No extra level packs."
+      ],
+      "verdict": "For players who want the game with its original music on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman (PC: DOS, Rayman Gold, Rayman Forever)",
+      "platforms": ["DOS"],
+      "best": false,
+      "pros": [
+       "The PC line got the extra level packs and the level editor that the console versions never had; the 30th Anniversary Edition makes the DOS version its home for those 120+ levels (Push Square, https://pushsquare.com/reviews/ps5/rayman-30th-anniversary-edition)."
+      ],
+      "cons": [
+       "Plays a jingle at the end of a level instead of the PS1 version's voice clip (Pocket Tactics, https://www.pockettactics.com/rayman/30th-anniversary-edition-review)."
+      ],
+      "verdict": "Now best played inside the 30th Anniversary Edition, which includes it.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman (Atari Jaguar)",
+      "platforms": ["Other"],
+      "best": false,
+      "pros": [
+       "The first release, close to the PS1 version in content (Pocket Tactics, https://www.pockettactics.com/rayman/30th-anniversary-edition-review)."
+      ],
+      "cons": [
+       "The collection's reviewer found its ice physics weaker than on PS1 (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/rayman-30th-anniversary-edition).",
+       "Original cartridges are expensive."
+      ],
+      "verdict": "A curiosity for Jaguar collectors; the PS1 version is the one to play.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Advance (GBA)",
+      "platforms": ["GBA"],
+      "best": false,
+      "pros": [
+       "Essentially the PlayStation game on a handheld (Pocket Tactics, https://www.pockettactics.com/rayman/30th-anniversary-edition-review)."
+      ],
+      "cons": [
+       "The camera is zoomed in for the small screen, which hides ledges below and makes it slightly harder (Pocket Tactics, https://www.pockettactics.com/rayman/30th-anniversary-edition-review)."
+      ],
+      "verdict": "The handheld pick on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman (Game Boy Color)",
+      "platforms": ["Game Boy"],
+      "best": false,
+      "pros": [
+       "A separate handheld take, included in the 30th Anniversary Edition."
+      ],
+      "cons": [
+       "The one version that plays differently from the rest, and reviewers' least favourite (Push Square, https://pushsquare.com/reviews/ps5/rayman-30th-anniversary-edition; Pocket Tactics, https://www.pockettactics.com/rayman/30th-anniversary-edition-review)."
+      ],
+      "verdict": "Only as a curiosity.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman (Saturn)",
+      "platforms": ["Saturn"],
+      "best": false,
+      "pros": [
+       "Another console version of the 1995 game."
+      ],
+      "cons": [
+       "Left out of the 30th Anniversary Edition (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/rayman-30th-anniversary-edition), so it only exists on the original disc."
+      ],
+      "verdict": "For Saturn collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The final world only opens once every Electoon cage in the earlier levels is broken; in the 30th Anniversary Edition the cheats menu can give infinite lives and unlock levels if this becomes a wall (Push Square, https://pushsquare.com/reviews/ps5/rayman-30th-anniversary-edition)."
+    ],
+    "fun_facts": [
+     "The 30th Anniversary Edition includes a 1992 SNES prototype that was never released; it is a single short stage (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/rayman-30th-anniversary-edition)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 843,
+    "best": {
+     "name": "Rayman 2: The Great Escape (PC, GOG)",
+     "platforms": ["Steam"]
+    },
+    "why": "Rayman's move to 3D: a linear, level-based 3D platformer in which Rayman escapes a robo-pirate prison ship and frees his world, with set pieces like water-skiing and riding a rocket. It was ported to almost every system of its time, and the versions differ more than usual: the PS1 version is cut down, the PS2's Rayman Revolution adds hubs and upgrades, and the Dreamcast version adds multiplayer minigames. The GOG release of the PC original is the best way to play today: it has the CD-quality soundtrack, high resolutions and, since a 2025 update, modern controller support. The Dreamcast version is the best console version.",
+    "pros": [
+     "Varied levels that mix platforming, shooting and vehicle set pieces.",
+     "A strong orchestral soundtrack and a dreamlike setting."
+    ],
+    "cons": [
+     "Strictly linear compared with later 3D platformers.",
+     "The camera can be awkward in tight spaces."
+    ],
+    "versions": [
+     {
+      "name": "Rayman 2: The Great Escape (PC, GOG)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "The original PC version with the CD-quality soundtrack, higher-quality textures than N64 and support for high resolutions (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape).",
+       "Still sold on GOG; the November 2025 v2 build adds Windows 10 and 11 support, DualSense, DualShock 4 and Xbox controller support and DirectX emulation options (GOG, https://www.gog.com/en/game/rayman_2_the_great_escape?page=7)."
+      ],
+      "cons": [
+       "Lacks the Dreamcast version's extra enemies, redesigned hub and Globox Village minigames (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape).",
+       "Windows only."
+      ],
+      "verdict": "The pick for most players: cheap, easy to run, and the original game at its sharpest.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman 2: The Great Escape (Dreamcast)",
+      "platforms": ["Dreamcast"],
+      "best": false,
+      "pros": [
+       "Based on the PC version, with minor graphical upgrades, extra enemies, a redesigned Isle of Doors hub and native widescreen (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape).",
+       "Adds multiplayer minigames in Globox Village, unlocked with Glob Stones; GameSpot called it the version of choice (https://www.gamespot.com/reviews/rayman-2-the-great-escape-review/1900-2540494/)."
+      ],
+      "cons": [
+       "Original hardware and discs only."
+      ],
+      "verdict": "The best console version and the most complete one; pick it if you have a Dreamcast.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman 2: The Great Escape (N64)",
+      "platforms": ["N64"],
+      "best": false,
+      "pros": [
+       "A rearranged MIDI soundtrack that reacts to play, with some different tracks (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape)."
+      ],
+      "cons": [
+       "Lower-resolution textures, shorter draw distance with heavier fog and fewer polygons than PC (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape)."
+      ],
+      "verdict": "Fine on original hardware, but PC and Dreamcast look and sound better.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Revolution (PS2)",
+      "platforms": ["PS2"],
+      "best": false,
+      "pros": [
+       "Replaces the level-select screen with three free-roaming hubs, adds minigames, new areas and bosses, and lets Rayman buy powers and items with Yellow Lums (Rayman Pirate-Community wiki, https://raymanpc.com/wiki/en/RR).",
+       "Upgraded graphics and new cutscenes (https://raymanpc.com/wiki/en/RR)."
+      ],
+      "cons": [
+       "Rayman starts with only a punch and gets abilities later, and the game is slightly harder (https://raymanpc.com/wiki/en/RR).",
+       "Level music does not replay when revisiting levels and the end-of-level tally music is gone (https://raymanpc.com/wiki/en/RR)."
+      ],
+      "verdict": "The most different version: worth a second playthrough for its hubs and upgrades, not the definitive first one.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman 2: The Great Escape (PS1)",
+      "platforms": ["PS1"],
+      "best": false,
+      "pros": [
+       "Full voice acting instead of gibberish and expanded story scenes (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape).",
+       "Collecting 90% of the Yellow Lums unlocks two levels from an early 2D prototype (TCRF)."
+      ],
+      "cons": [
+       "Many levels are cut down or changed, The Top of the World is removed, and there are only 800 Lums instead of 1,000 (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape).",
+       "Downgraded graphics with opaque water and lower-polygon models (TCRF)."
+      ],
+      "verdict": "A curiosity for its voice acting and prototype levels.",
+      "avoid": "The weakest version: cut levels and downgraded graphics."
+     },
+     {
+      "name": "Rayman 3D (3DS)",
+      "platforms": ["3DS"],
+      "best": false,
+      "pros": [
+       "Ported from the Dreamcast version, with stereoscopic 3D (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape)."
+      ],
+      "cons": [
+       "Drops the Dreamcast minigames, makes levels slightly easier, removes fall damage and adds its own glitches (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape)."
+      ],
+      "verdict": "The better of the two handheld ports, but still a reduced version.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman DS (DS)",
+      "platforms": ["DS"],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Ported from the N64 version without texture filtering or music reverb, with its own glitches (TCRF, https://new.tcrf.net/Rayman_2:_The_Great_Escape)."
+      ],
+      "verdict": "Only if no other version is available.",
+      "avoid": "The roughest port of the game."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "The Dreamcast version hid the way to Globox Village behind clues reached through the console's web browser (GameSpot, https://www.gamespot.com/reviews/rayman-2-the-great-escape-review/1900-2540494/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1966,
+    "best": {
+     "name": "Rayman 3: Hoodlum Havoc (PS2, GameCube, Xbox, PC)",
+     "platforms": ["PS2", "GameCube", "Xbox", "Steam"]
+    },
+    "why": "A comedic 3D platformer in which Rayman fights the Hoodlums with temporary power-up fists and helmets, and Globox swallows the Black Lum André. It leans more on combat and score-chasing than Rayman 2. The 2012 Rayman 3 HD is a weak remaster: it caps at 720p, adds shadow and audio glitches and can lock players out of a late area, so the original release is the one to play. The GBA game with the same name is a different, 2D game.",
+    "pros": [
+     "Power-up costumes that change how combat and traversal work.",
+     "Humour and a varied soundtrack, with a different score for each chapter."
+    ],
+    "cons": [
+     "Becomes repetitive toward the end (God is a Geek, https://godisageek.com/2012/03/rayman-3-hd-review/).",
+     "More combat-heavy and less exploratory than Rayman 2."
+    ],
+    "versions": [
+     {
+      "name": "Rayman 3: Hoodlum Havoc (PS2, GameCube, Xbox, PC)",
+      "platforms": ["PS2", "GameCube", "Xbox", "Steam"],
+      "best": true,
+      "pros": [
+       "Keeps the original opening trailer set to Groove Armada's 'Madder' (removed in HD) and plays its music without the HD version's glitches (Rayman Pirate-Community wiki, https://raymanpc.com/wiki/en/Rayman_3_HD).",
+       "On PC it runs at 1080p or higher, above the HD version's 720p cap (https://raymanpc.com/wiki/en/Rayman_3_HD).",
+       "The GameCube version links to the GBA Rayman 3 for extra 2D bonus stages (https://raymanpc.com/wiki/en/Rayman_3_gba)."
+      ],
+      "cons": [
+       "No subtitles for cutscenes, which HD added (https://raymanpc.com/wiki/en/Rayman_3_HD)."
+      ],
+      "verdict": "The version to play; PC for resolution, GameCube for the GBA link extras.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman 3 HD (PS3, Xbox 360)",
+      "platforms": ["PS3", "Xbox 360"],
+      "best": false,
+      "pros": [
+       "Digital release (March 2012) with reworked textures, subtitles and a new HUD; playable on Xbox One through backward compatibility (Rayman Pirate-Community wiki, https://raymanpc.com/wiki/en/Rayman_3_HD).",
+       "Includes 8 unlockable minigames (God is a Geek, https://godisageek.com/2012/03/rayman-3-hd-review/)."
+      ],
+      "cons": [
+       "Locked to 720p, with glitched shadows, discoloured sky and water, and music that starts late or stutters (https://raymanpc.com/wiki/en/Rayman_3_HD; God is a Geek).",
+       "Revisiting a level before finishing the game can permanently lock the Tower of the Leptys (https://raymanpc.com/wiki/en/Rayman_3_HD).",
+       "Removes the 'Madder' trailer and censors one line of dialogue (https://raymanpc.com/wiki/en/Rayman_3_HD)."
+      ],
+      "verdict": "Only if no original version is available, and avoid revisiting levels before the end.",
+      "avoid": "A glitchy remaster with a progress-blocking bug; the 2003 versions are better."
+     },
+     {
+      "name": "Rayman 3 (GBA)",
+      "platforms": ["GBA"],
+      "best": false,
+      "pros": [
+       "A separate 2D side-scrolling platformer in the style of the first game, with 1,000 Lums, 50 cages, four hub worlds and link-cable multiplayer for up to four (Rayman Pirate-Community wiki, https://raymanpc.com/wiki/en/Rayman_3_gba)."
+      ],
+      "cons": [
+       "Not the same game: its story and locations follow Rayman 2, since it began as a GBA Rayman 2 (https://raymanpc.com/wiki/en/Rayman_3_gba)."
+      ],
+      "verdict": "Worth playing as its own 2D game, not as a version of the console Rayman 3.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Rayman 3 HD, finish the story before going back to earlier levels: revisiting them first can lock the Tower of the Leptys for good (Rayman Pirate-Community wiki, https://raymanpc.com/wiki/en/Rayman_3_HD)."
+    ],
+    "fun_facts": [
+     "The GBA Rayman 3 was first developed as a Game Boy Advance Rayman 2, and Rayman 3 elements were added late so it could be sold alongside the console game (Rayman Pirate-Community wiki, https://raymanpc.com/wiki/en/Rayman_3_gba)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1967,
+    "best": {
+     "name": "Rayman: Hoodlums' Revenge (GBA)",
+     "platforms": ["GBA"]
+    },
+    "why": "A GBA sequel to Rayman 3 played from an isometric viewpoint, with some levels starring Globox and a combo-based scoring system that unlocks extras. Reviewers found the perspective made jumps hard to judge and combat messy (GamesRadar, https://www.gamesradar.com/au/rayman-3-hoodlum-havoc-review/), and Nintendo World Report gave it 5/10, criticising slow movement and ledge grabs that take seconds to register (https://nintendoworldreport.com/review/4377/rayman-hoodlums-revenge-game-boy-advance).",
+    "pros": [
+     "Detailed isometric graphics.",
+     "Globox levels add variety."
+    ],
+    "cons": [
+     "The isometric view makes jumps and item collection hard to judge.",
+     "The combo meter runs out during text boxes and rescues, even when the player isn't moving (Nintendo World Report, https://nintendoworldreport.com/review/4377/rayman-hoodlums-revenge-game-boy-advance)."
+    ],
+    "versions": [
+     {
+      "name": "Rayman: Hoodlums' Revenge (GBA)",
+      "platforms": ["GBA"],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A clumsy isometric spin-off; the GBA Rayman 3 is the better handheld Rayman.",
+    "requires": null
+   },
+   {
+    "game_id": 2277,
+    "best": {
+     "name": "Rayman Raving Rabbids (Wii)",
+     "platforms": ["Wii"]
+    },
+    "why": "Started as Rayman 4, then restarted as a Wii launch-era party game: Rayman is captured by the Rabbids and must win a run of motion-controlled minigames, with occasional on-rails shooting stages (Wikipedia, https://en.wikipedia.org/wiki/Rayman_Raving_Rabbids). The Rabbids were popular enough to get two more Rayman Raving Rabbids games and then their own franchise without Rayman. The Wii version is the one the minigames were built for.",
+    "pros": [
+     "Minigames built around the Wii Remote, from dance rhythm games to on-rails plunger shooting.",
+     "The Rabbids' slapstick humour."
+    ],
+    "cons": [
+     "A minigame collection, not a platformer, despite Rayman's name on it.",
+     "Many minigames are shallow once their joke is known."
+    ],
+    "versions": [
+     {
+      "name": "Rayman Raving Rabbids (Wii)",
+      "platforms": ["Wii"],
+      "best": true,
+      "pros": [
+       "The original, designed for motion controls; the best-reviewed version, Metacritic 76 (Wikipedia, https://en.wikipedia.org/wiki/Rayman_Raving_Rabbids)."
+      ],
+      "cons": [
+       "Lacks the Xbox 360 version's extra minigames (Wikipedia)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Raving Rabbids (Xbox 360)",
+      "platforms": ["Xbox 360"],
+      "best": false,
+      "pros": [
+       "Includes minigames not found in the other versions (Wikipedia, https://en.wikipedia.org/wiki/Rayman_Raving_Rabbids)."
+      ],
+      "cons": [
+       "Button controls replace the motion controls the game was designed for; Metacritic 67 (Wikipedia)."
+      ],
+      "verdict": "Only for the extra minigames.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Raving Rabbids (PS2, PC)",
+      "platforms": ["PS2", "Steam"],
+      "best": false,
+      "pros": [
+       "Same core minigames as the Wii version."
+      ],
+      "cons": [
+       "Button presses replace motion, for example trigger presses in the dance games; Metacritic 64 on PS2 and 58 on PC (Wikipedia, https://en.wikipedia.org/wiki/Rayman_Raving_Rabbids)."
+      ],
+      "verdict": "Not recommended.",
+      "avoid": "The minigames lose their point without motion controls."
+     }
+    ],
+    "skip": "Optional: a party game that belongs more to the Rabbids series than to Rayman.",
+    "fun_facts": [
+     "The original Rayman 4 concept had characters aware that they were in a video game controlled by a real player; it was planned for GameCube, PS2 and Xbox before being restarted (Wikipedia, https://en.wikipedia.org/wiki/Rayman_Raving_Rabbids)."
+    ],
+    "requires": "Wii Remote and Nunchuk."
+   },
+   {
+    "game_id": 981,
+    "best": {
+     "name": "Rayman Origins (PS3, Xbox 360, Wii, PC)",
+     "platforms": ["PS3", "Xbox 360", "Wii", "Steam"]
+    },
+    "why": "Michel Ancel's return to 2D, built on the UbiArt engine: a fast, hand-drawn platformer for up to four players in local co-op, with rhythm-like level design and treasure-chest chase stages. The home versions are the full game; the Vita and 3DS ports drop multiplayer. Rayman Legends later remastered 40 of its levels, but Origins itself is still worth playing for its own worlds and its tougher late game. The PC version is still sold on Steam, though its online features ended in January 2024 (https://store.steampowered.com/app/207490/Rayman_Origins/).",
+    "pros": [
+     "Precise, fast platforming with a gentle start and a demanding end.",
+     "Four-player local co-op on one screen."
+    ],
+    "cons": [
+     "The treasure-chest chases and late levels are trial and error.",
+     "Lighter on set pieces than Legends."
+    ],
+    "versions": [
+     {
+      "name": "Rayman Origins (PS3, Xbox 360, Wii, PC)",
+      "platforms": ["PS3", "Xbox 360", "Wii", "Steam"],
+      "best": true,
+      "pros": [
+       "The full game with four-player local co-op (Steam, https://store.steampowered.com/app/207490/Rayman_Origins/).",
+       "The PC version is still sold on Steam for $9.99 (https://store.steampowered.com/app/207490/Rayman_Origins/)."
+      ],
+      "cons": [
+       "Online features of the PC version ended on 25 January 2024 (Steam, https://store.steampowered.com/app/207490/Rayman_Origins/)."
+      ],
+      "verdict": "The version to play, on whichever of these systems is at hand; PC is the easiest to buy today.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Origins (PS Vita)",
+      "platforms": ["PS Vita"],
+      "best": false,
+      "pros": [
+       "Levels, controls and music match the console versions (Game Informer, https://gameinformer.com/games/rayman_origins/b/playstation_vita/archive/2012/02/14/rayman-origins-review-rayman-hits-the-vita-largely-intact).",
+       "Adds touch features, hidden fresco fragments and shareable ghost runs (Game Informer)."
+      ],
+      "cons": [
+       "No multiplayer (Game Informer, https://gameinformer.com/games/rayman_origins/b/playstation_vita/archive/2012/02/14/rayman-origins-review-rayman-hits-the-vita-largely-intact)."
+      ],
+      "verdict": "The handheld pick, for solo play.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Origins (3DS)",
+      "platforms": ["3DS"],
+      "best": false,
+      "pros": [
+       "StreetPass sharing of progress (Nintendo Life, https://www.nintendolife.com/reviews/3ds/rayman_origins)."
+      ],
+      "cons": [
+       "No multiplayer, washed-out muddy visuals compared with the Vita version, and little use of 3D (Nintendo Life, 7/10, https://www.nintendolife.com/reviews/3ds/rayman_origins)."
+      ],
+      "verdict": "The weakest version; choose Vita for handheld play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 193359,
+    "best": {
+     "name": "Rayman Legends (Wii U)",
+     "platforms": ["Wii U"]
+    },
+    "why": "The sequel to Origins and the best game in the series: more varied levels, boss fights, the music levels set to rock covers, a large Origins remaster section and the Kung Foot minigame. It was built for the Wii U GamePad, where a second player (or the solo player) controls Murfy on the touchscreen to cut ropes, move platforms and distract enemies. Digital Foundry called the Wii U version the definitive one for that reason, with the PS4 and Xbox One versions loading faster but replacing touch with button prompts (Nintendo Life, https://www.nintendolife.com/news/2014/02/rayman_legends_on_wii_u_is_still_the_definitive_version_according_to_digital_foundry). The Switch Definitive Edition is the easiest version to buy today and has every costume, but it keeps touch only for a separate set of levels in handheld mode.",
+    "pros": [
+     "The music levels, timed to covers such as 'Black Betty', are the series' best set pieces.",
+     "Includes 40 remastered Rayman Origins levels.",
+     "Up to four-player local co-op."
+    ],
+    "cons": [
+     "Origins levels are unlocked at random through Lucky Tickets rather than played in order.",
+     "Murfy stages break the flow when played with automatic or button controls."
+    ],
+    "versions": [
+     {
+      "name": "Rayman Legends (Wii U)",
+      "platforms": ["Wii U"],
+      "best": true,
+      "pros": [
+       "Murfy is controlled by touch on the GamePad throughout, the way the game was designed; Digital Foundry named it the definitive version (Nintendo Life, https://www.nintendolife.com/news/2013/09/rayman_legends_on_wii_u_wins_digital_foundry_face_off).",
+       "Runs at 60 frames per second like the PS4 and Xbox One versions (Nintendo Life, https://www.nintendolife.com/news/2014/02/rayman_legends_on_wii_u_is_still_the_definitive_version_according_to_digital_foundry)."
+      ],
+      "cons": [
+       "Solo players must control Murfy themselves (GamesRadar, https://www.gamesradar.com/rayman-legends-review).",
+       "Longer load times than PS4 and Xbox One (Nintendo Life, https://www.nintendolife.com/news/2014/02/rayman_legends_on_wii_u_is_still_the_definitive_version_according_to_digital_foundry).",
+       "Physical only since the Wii U eShop closed in 2023."
+      ],
+      "verdict": "The version as its creators intended, and the best for co-op with one player on Murfy.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Legends: Definitive Edition (Switch)",
+      "platforms": ["Switch"],
+      "best": false,
+      "pros": [
+       "All 34 playable characters, including costumes once exclusive to other versions such as Wii U's Mario Rayman and Luigi Globox, and a new Kung Foot Tournament mode (Nintendo Life, 9/10, https://Nintendolife.Com/reviews/nintendo-switch/rayman_legends_definitive_edition).",
+       "Murfy's Touch, a hub painting with 14 touch-controlled levels in handheld mode (Nintendo Life).",
+       "Still sold on the eShop and playable portably."
+      ],
+      "cons": [
+       "In the main game Murfy is a button press, which is awkward when you also need to jump; no second-player Murfy control (Destructoid, https://www.destructoid.com/reviews/review-rayman-legends-definitive-edition/).",
+       "Very long load times and some slowdown, worse when docked (Destructoid)."
+      ],
+      "verdict": "The pick for anyone without a Wii U, and the most complete content.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Legends (PS4, Xbox One)",
+      "platforms": ["PS4", "Xbox One"],
+      "best": false,
+      "pros": [
+       "The fastest load times, at 60 frames per second (Nintendo Life, https://www.nintendolife.com/news/2014/02/rayman_legends_on_wii_u_is_still_the_definitive_version_according_to_digital_foundry).",
+       "Murfy acts on his own, which suits solo players who don't want to juggle him (GamesRadar, https://www.gamesradar.com/rayman-legends-review)."
+      ],
+      "cons": [
+       "Murfy stages use button prompts and some mechanics were altered (Nintendo Life)."
+      ],
+      "verdict": "The best way to play on a TV with a standard controller.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Legends (PS3, Xbox 360, PC)",
+      "platforms": ["PS3", "Xbox 360", "Steam"],
+      "best": false,
+      "pros": [
+       "Roughly equal to the Wii U version apart from the GamePad features (Nintendo Life on Digital Foundry, https://www.nintendolife.com/news/2013/09/rayman_legends_on_wii_u_wins_digital_foundry_face_off)."
+      ],
+      "cons": [
+       "Automatic Murfy with button prompts, like PS4 and Xbox One (GamesRadar, https://www.gamesradar.com/rayman-legends-review)."
+      ],
+      "verdict": "Fine if it is the system at hand; PC is the cheapest way in.",
+      "avoid": null
+     },
+     {
+      "name": "Rayman Legends (PS Vita)",
+      "platforms": ["PS Vita"],
+      "best": false,
+      "pros": [
+       "Touch-controlled Murfy like the Wii U version (GamesRadar, https://www.gamesradar.com/rayman-legends-review)."
+      ],
+      "cons": [
+       "Solo players must handle Murfy and Rayman on one small device (GamesRadar)."
+      ],
+      "verdict": "A handheld alternative to the Wii U version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The 40 Origins levels are unlocked through Lucky Tickets, so scratch every ticket rather than ignoring them (Nintendo Life, https://Nintendolife.Com/reviews/nintendo-switch/rayman_legends_definitive_edition)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 14533,
+    "best": {
+     "name": "Rayman Jungle Run (Mobile)",
+     "platforms": ["Mobile"]
+    },
+    "why": "A touch-screen auto-runner built from Origins' art, where Rayman runs on his own and the player taps to jump, glide and punch. It was well received but is effectively gone: Ubisoft removed it from the iOS App Store in 2019, and on Android its extra data files no longer download, so the game won't start (Rayman Pirate-Community forum, https://raymanpc.com/forum/viewtopic.php?p=1363759).",
+    "pros": [
+     "Origins' art and level design adapted to one-touch controls."
+    ],
+    "cons": [
+     "No longer obtainable or playable through official stores."
+    ],
+    "versions": [
+     {
+      "name": "Rayman Jungle Run (Mobile)",
+      "platforms": ["Mobile"],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, now delisted.",
+      "avoid": null
+     }
+    ],
+    "skip": "No longer available; Rayman Mini on Apple Arcade fills the same role.",
+    "requires": null
+   },
+   {
+    "game_id": 19726,
+    "best": {
+     "name": "Rayman Fiesta Run (Mobile)",
+     "platforms": ["Mobile"]
+    },
+    "why": "The 2013 follow-up to Jungle Run, using Legends' art and a food-themed world. Like Jungle Run, it was pulled from the iOS App Store in 2019 (Rayman Pirate-Community forum, https://raymanpc.com/forum/viewtopic.php?p=1363759).",
+    "pros": [
+     "More levels and variety than Jungle Run."
+    ],
+    "cons": [
+     "Delisted on iOS."
+    ],
+    "versions": [
+     {
+      "name": "Rayman Fiesta Run (Mobile)",
+      "platforms": ["Mobile"],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "No longer sold on iOS; Rayman Mini is the available mobile Rayman.",
+    "requires": null
+   },
+   {
+    "game_id": 122560,
+    "best": {
+     "name": "Rayman Mini (Apple Arcade)",
+     "platforms": ["Mobile"]
+    },
+    "why": "An Apple Arcade auto-runner (2019) in which a shrunken Rayman runs through levels with optional paths for higher scores and costumes. It has touch controls split into screen quadrants, full controller support and no microtransactions; Destructoid called it worth the time (https://www.destructoid.com/reviews/review-rayman-mini/). It is the one Rayman runner still officially playable, on iPhone, iPad and Mac (App Store, https://apps.apple.com/se/app/rayman-mini/id1477044217?mt=12).",
+    "pros": [
+     "Controller support as well as touch.",
+     "No ads or in-app purchases."
+    ],
+    "cons": [
+     "Requires an Apple Arcade subscription."
+    ],
+    "versions": [
+     {
+      "name": "Rayman Mini (Apple Arcade)",
+      "platforms": ["Mobile"],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a pleasant mobile runner, not a full platformer.",
+    "requires": "Apple Arcade subscription (iPhone, iPad, Mac or Apple TV)."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The platformers worth playing, oldest first. The party games, the isometric GBA spin-off and the delisted mobile runners are left out.",
+    "games": [
+     {"game_id": 1963, "note": "Via the 30th Anniversary Edition; use rewind if the difficulty stops you."},
+     {"game_id": 843, "note": null},
+     {"game_id": 1966, "note": "The 2003 version, not Rayman 3 HD."},
+     {"game_id": 981, "note": null},
+     {"game_id": 193359, "note": null}
+    ],
+    "preferred": true,
+    "preferred_why": "Rayman's core games are few and each one changes the formula: the 1995 original sets up the hand-drawn world and earned abilities, Rayman 2 and 3 show the 3D detour, and Origins then Legends refine the 2D revival. Playing Origins before Legends matters most, because Legends reuses 40 Origins levels and polishes everything Origins started."
+   }
+  ],
+  "tips": [],
+  "fun_facts": [
+   "The Rabbids, introduced as Rayman's enemies in 2006, became Ubisoft's bigger brand: after three Rayman Raving Rabbids games they continued in their own series without Rayman (Wikipedia, https://en.wikipedia.org/wiki/Rayman_Raving_Rabbids)."
+  ],
+  "uncertain": [
+   "Whether the mobile Rayman Classic (port of the 1995 game) and the DSiWare and PSN releases of Rayman 1 are still sold; a 2019 forum thread disagrees on Rayman Classic.",
+   "Whether Fiesta Run still runs on Android after the 2019 removals.",
+   "Differences between the PS2, GameCube, Xbox and PC versions of Rayman 3 were not checked.",
+   "Whether Rayman Legends' online challenges still work on each platform; only the end of Rayman Origins' PC online features (January 2024) was confirmed.",
+   "The GBA and DS versions of Rayman Raving Rabbids were not researched and are left out.",
+   "Wikipedia's Rayman Legends and Rayman (1995) pages could not be fetched, so release details for those games rely on reviews."
+  ]
+ }
+]
