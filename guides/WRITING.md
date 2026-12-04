@@ -88,8 +88,8 @@ entry repeats the same comparison or summarises it.
       "requires": null or "accessory / language / control requirement" } ],
   "orders": [ {"kind": "release|story|newcomer|mechanics|<other>", "label": "...", "why": "...",
                "games": [ {"game_id": N, "note": null or "..."} ] } ],    // release always, story when there is one, others if useful
-                                                // the release order also has "preferred": true and
-                                                // "preferred_why": "what each game adds, for this series"
+                                                // one order (normally release) also has "preferred": true
+                                                // and "preferred_why": "why this order, for this series"
   "tips": ["optional: only series-wide tips"], "fun_facts": ["optional: only series-wide trivia"],
   "uncertain": ["what you couldn't confirm"] }
 ```
@@ -100,13 +100,19 @@ Platform names: NES, SNES, Game Boy (includes Game Boy Color), GBA, N64, GameCub
 Xbox One, Xbox Series, TurboGrafx-16, Neo Geo, MSX, DOS, Amiga, Other.
 
 Include a `story` order when the franchise has a story to follow, and a `release` order always.
-The recommended order is always the **release order**: mark it `preferred` and explain in
-`preferred_why`, specifically for this series, what each game adds over the previous ones. The
-reasoning: once you know a series' modern quality-of-life improvements, its older games become
-much harder to enjoy, so playing oldest first lets each improvement feel like progress. The
-release order should use each game's recommended version (a remake that's the best version is
-played in its original's place), and games marked `skip` can be passed over. Story, newcomer or
-other orders can still be included as alternatives, but never marked preferred.
+The recommended order is normally the **release order**: once you know a series' modern
+quality-of-life improvements, its older games become much harder to enjoy, so playing oldest
+first lets each improvement feel like progress. Use each game's recommended version (a remake
+that's the best version is played in its original's place), and games marked `skip` can be
+passed over. In `preferred_why`, explain for this series specifically what each game adds.
+
+Recommend a different order only when release order genuinely doesn't serve the reader, and say
+why in `preferred_why`. Good reasons: the games are standalone and largely revisions of one design
+(fighting-game revisions, puzzle or party games), so release order means playing near-duplicates;
+the series is so large and uneven that a curated selection is the only realistic way in; many of
+the older games are unavailable today; or a big difficulty gap makes an easier entry the right
+introduction. "The old games aged badly" on its own is not a reason: that is exactly why they
+should come first. Expect release order in most guides.
 
 ## Skip and avoid
 

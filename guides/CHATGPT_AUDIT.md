@@ -78,7 +78,7 @@ Rules the automatic check enforces (a guide that breaks one is rejected and not 
 - Every game has `versions`, exactly one with `"best": true`, whose `name` matches `best.name`.
   When there's more than one version, each one has pros or cons and a `verdict`. The best version
   can't be marked `avoid`.
-- Exactly one order has `"preferred": true` with a `preferred_why`, and it is the release order.
+- Exactly one order has `"preferred": true` with a `preferred_why` (normally the release order; see below).
 - No top-level `skip` or `avoid` lists; those live inside each game.
 - Platform names come from this list: NES, SNES, Game Boy (includes Game Boy Color), GBA, N64,
   GameCube, Wii, Wii U, DS, 3DS, Switch, Switch 2, Virtual Boy, Arcade, Mobile, PS1, PS2, PS3, PS4,
@@ -109,9 +109,11 @@ The Cutting Room Floor and the like).
    the case with sources and change it.
 3. **Consistency.** The best version shouldn't contradict its own cons. Skip and avoid notes
    should match the verdicts. Orders should agree with the entries. The preferred order is
-   always the release order (oldest first, so each quality-of-life improvement feels like
-   progress instead of making the older games harder to go back to); check that its
-   `preferred_why` explains, for this series specifically, what each game adds.
+   normally the release order (oldest first, so each quality-of-life improvement feels like
+   progress instead of making the older games harder to go back to). A different order is fine
+   only with a real reason in `preferred_why`: standalone games that are mostly revisions of one
+   design, a huge uneven series that needs a curated selection, older games that are unavailable
+   today, or a big difficulty gap. "The old games aged badly" alone is not a reason.
 4. **What's new.** New remasters, Switch 2 Editions, delistings, closed online services, new
    collections since the guide was written.
 5. **Tips and fun facts.** These go on the games they're about, and only where they're worth it:
