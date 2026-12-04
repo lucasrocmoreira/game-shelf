@@ -46,7 +46,7 @@
       "DOS"
      ]
     },
-    "why": "The 1994 original, made with input from the magazine Road & Track: a handful of real sports cars, point-to-point and circuit tracks, and a police car that chases you on some roads. It started on 3DO and was then ported to DOS, PlayStation and Saturn. None of these versions is sold today, so it is a game for history and original hardware. The PC Special Edition is the most complete version.",
+    "why": "The 1994 original, made with input from the magazine Road & Track: a handful of real sports cars, point-to-point and circuit tracks, and a police car that chases you on some roads. It started on 3DO with three point-to-point tracks, then came to DOS, PlayStation and Saturn, and in 1996 to PC as the Special Edition (https://en.wikipedia.org/wiki/The_Need_for_Speed). None of these versions is sold today, so it is a game for history and original hardware. The PC Special Edition is the most complete version.",
     "pros": [
      "Real car data and the Road & Track presentation gave it a simulation feel the later arcade games dropped.",
      "The first appearance of the police chases that define the series."
@@ -63,7 +63,7 @@
       ],
       "best": true,
       "pros": [
-       "The most content of any version, with extra tracks added to the PC release."
+       "Two extra tracks, Transtropolis and Burnt Sienna, plus engine improvements; it shipped with both DOS and Windows 95 versions, the Windows one with DirectX and IPX network play (https://en.wikipedia.org/wiki/The_Need_for_Speed)."
       ],
       "cons": [
        "Needs DOSBox or an old Windows setup to run today."
@@ -81,6 +81,7 @@
        "The original release."
       ],
       "cons": [
+       "Only three point-to-point tracks, fewer than any later version (https://en.wikipedia.org/wiki/The_Need_for_Speed).",
        "3DO hardware is rare and expensive."
       ],
       "verdict": "For 3DO collectors only.",
@@ -94,12 +95,13 @@
       ],
       "best": false,
       "pros": [
-       "Easy to play on common hardware."
+       "Three more tracks than the 3DO game, for six courses plus the bonus Lost Vegas; the PS1 version adds a handbrake and higher speed, and GamePro called it practically a sequel to the 3DO game (https://en.wikipedia.org/wiki/The_Need_for_Speed)."
       ],
       "cons": [
-       "Ports of the 3DO game with no real advantage over the PC edition."
+       "Lacks the Special Edition's two extra tracks (https://en.wikipedia.org/wiki/The_Need_for_Speed).",
+       "On Saturn a second police ticket ends in arrest, a stricter rule than the other versions (https://en.wikipedia.org/wiki/The_Need_for_Speed)."
       ],
-      "verdict": "Fine if that is the hardware at hand.",
+      "verdict": "A good choice on console hardware, close to the PC edition in content.",
       "avoid": null
      }
     ],
@@ -111,10 +113,10 @@
     "best": {
      "name": "Need for Speed II: Special Edition (PC)",
      "platforms": [
-      "Steam"
+      "Other"
      ]
     },
-    "why": "A short follow-up that dropped the police and focused on exotic cars (McLaren F1, Ferrari F50 and others) on fictional tracks around the world. PC and PS1 only. It is the weakest of the early games and is mostly of interest for completeness.",
+    "why": "A short follow-up released on PlayStation and Windows in 1997 that dropped the police and focused on exotic cars (McLaren F1, Ferrari F50 and others) on fictional tracks around the world (https://en.wikipedia.org/wiki/Need_for_Speed_II). It is the weakest of the early games and is mostly of interest for completeness.",
     "pros": [
      "A wide set of 1990s supercars."
     ],
@@ -126,14 +128,14 @@
      {
       "name": "Need for Speed II: Special Edition (PC)",
       "platforms": [
-       "Steam"
+       "Other"
       ],
       "best": true,
       "pros": [
-       "3D accelerator support and an extra track over the original PC release."
+       "The late-1997 Special Edition adds an exclusive track (Last Resort), extra and bonus cars, a Wild driving style and 3dfx Glide acceleration (https://en.wikipedia.org/wiki/Need_for_Speed_II)."
       ],
       "cons": [
-       "Not sold today; old Windows games like this need compatibility work."
+       "Not sold today; Windows 95-era games like this need compatibility work, and the original PC release needed a fast computer for its highest settings (https://en.wikipedia.org/wiki/Need_for_Speed_II)."
       ],
       "verdict": "The fullest version.",
       "avoid": null
@@ -148,7 +150,7 @@
        "Plays on any PlayStation."
       ],
       "cons": [
-       "Lower detail than the accelerated PC version."
+       "Lacks the Special Edition's extra track, cars and Glide visuals (https://en.wikipedia.org/wiki/Need_for_Speed_II)."
       ],
       "verdict": "For PS1 collectors.",
       "avoid": null
@@ -162,10 +164,10 @@
     "best": {
      "name": "Need for Speed III: Hot Pursuit (PC)",
      "platforms": [
-      "Steam"
+      "Other"
      ]
     },
-    "why": "The game that introduced Hot Pursuit: you race while the police try to stop you with roadblocks and spike strips. It had PC and PS1 versions made by different teams. Neither is sold today, but it remains one of the best-liked early entries.",
+    "why": "The game that introduced Hot Pursuit: you race while the police try to stop you with roadblocks and spike strips. EA Canada made the PlayStation version (March 1998) and EA Seattle the Windows one (September 1998) (https://en.wikipedia.org/wiki/Need_for_Speed_III:_Hot_Pursuit). Neither is sold today, but it remains one of the best-liked early entries; Hot Pursuit 2 (2002) and the 2010 Hot Pursuit are separate games.",
     "pros": [
      "Hot Pursuit mode, the core idea that later games keep returning to.",
      "Track design that still holds up."
@@ -177,11 +179,12 @@
      {
       "name": "Need for Speed III: Hot Pursuit (PC)",
       "platforms": [
-       "Steam"
+       "Other"
       ],
       "best": true,
       "pros": [
-       "Higher resolution with 3D acceleration and a large modding scene for extra cars."
+       "A PC-only mode where you drive the police car and stop six racers, which also unlocks extra police sports cars, plus network and online play (https://en.wikipedia.org/wiki/Need_for_Speed_III:_Hot_Pursuit).",
+       "A large modding scene for extra cars."
       ],
       "cons": [
        "Needs fan patches to run well on modern Windows."
@@ -199,7 +202,7 @@
        "Easy to run on original hardware or emulation."
       ],
       "cons": [
-       "Lower detail than the PC version."
+       "No role-reversal police mode, and two-player split screen suffered frame-rate drops according to Next Generation (https://en.wikipedia.org/wiki/Need_for_Speed_III:_Hot_Pursuit)."
       ],
       "verdict": "Fine on PlayStation.",
       "avoid": null
@@ -868,7 +871,7 @@
       "Wii"
      ]
     },
-    "why": "Nitro is a cartoonish arcade racer for Wii and DS by EA Montreal, aimed at younger players, with tags that colour the track in your style. It shares only the name with the main games.",
+    "why": "Nitro is a cartoonish arcade racer for Wii and DS, aimed at younger players: when you take the lead, your car's logos appear on the scenery (https://www.gamesradar.com/need-for-speed-nitro-review). It shares only the name with the main games. The DS version, by Firebrand Games, uses the same five cities as the Wii game (https://fanboydestroy.com/2009/11/20/review-need-for-speed-nitro/).",
     "pros": [
      "Bright, simple racing that suits the Wii Remote."
     ],
@@ -883,10 +886,10 @@
       ],
       "best": true,
       "pros": [
-       "The full home version with four-player split screen."
+       "Supports almost every control method, including pointing the Wii Remote at the screen and twisting it to steer, and has the deeper paint editor (https://www.gamesradar.com/need-for-speed-nitro-review, https://fanboydestroy.com/2009/11/20/review-need-for-speed-nitro/)."
       ],
       "cons": [
-       "Standard-definition only."
+       "Standard-definition only, and no in-car view (https://www.gamesradar.com/need-for-speed-nitro-review)."
       ],
       "verdict": "The main version.",
       "avoid": null
@@ -898,12 +901,12 @@
       ],
       "best": false,
       "pros": [
-       "Portable."
+       "Portable, with single-card and multi-card play for up to four and some wilder tracks such as a roller coaster (https://fanboydestroy.com/2009/11/20/review-need-for-speed-nitro/)."
       ],
       "cons": [
-       "A smaller game."
+       "A simpler paint editor than the Wii game (https://fanboydestroy.com/2009/11/20/review-need-for-speed-nitro/)."
       ],
-      "verdict": "For DS players.",
+      "verdict": "A solid alternative if a DS is the hardware at hand.",
       "avoid": null
      }
     ],
@@ -1351,7 +1354,7 @@
       ],
       "best": true,
       "pros": [
-       "Unlocked frame rate and added manual transmission at launch."
+       "Unlocked frame rate, 4K support, wheel support and manual gear shifting; PCWorld called it the best Need for Speed PC port in years (https://www.gamespot.com/articles/need-for-speed-pc-coming-in-march-offers-4k-visual/1100-6434703/, https://www.pcworld.com/article/419990/need-for-speed-pc-review-excellent-port-uneven-game.html)."
       ],
       "cons": [
        "Still needs an online connection."
@@ -1372,7 +1375,7 @@
        "Runs on PS5 and Xbox Series by backwards compatibility."
       ],
       "cons": [
-       "30 fps."
+       "Capped at 30 fps, and it launched without the manual transmission the PC version added (https://www.gamespot.com/articles/need-for-speed-pc-coming-in-march-offers-4k-visual/1100-6434703/)."
       ],
       "verdict": "Fine on console.",
       "avoid": null
