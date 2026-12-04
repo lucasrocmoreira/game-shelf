@@ -1,0 +1,707 @@
+[
+ {
+  "id": 2098,
+  "franchise": "God of War",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Sony Santa Monica's action series about Kratos, a Spartan warrior who becomes the god of war. It has two arcs: the Greek saga (2005 to 2013), with fixed cameras, chained blades and gods to kill, and the Norse saga (2018 and 2022), a slower, more personal story about Kratos raising his son. The PSP games and Ascension are prequels inside the Greek arc. A remake of the Greek trilogy was announced in 2026.",
+  "evolution": [
+   {
+    "period": "2005-2010",
+    "title": "The Greek saga",
+    "text": "God of War, II and III told Kratos's war on Olympus, with two PSP prequels in between. The PS2 and PSP games live on as PS3 remasters (https://en.wikipedia.org/wiki/God_of_War_video_game_collections), and III was remastered for PS4."
+   },
+   {
+    "period": "2013",
+    "title": "Ascension",
+    "text": "A PS3 prequel with multiplayer closed the Greek era."
+   },
+   {
+    "period": "2018-2022",
+    "title": "The Norse saga",
+    "text": "The 2018 reboot and Ragnarok rebuilt the series around a close camera, the Leviathan Axe and the story of Kratos and Atreus, and both came to PC."
+   },
+   {
+    "period": "2026",
+    "title": "Back to Greece",
+    "text": "Sony released Sons of Sparta and announced a remake of the Greek trilogy, still very early in development (https://blog.playstation.com/?p=415304; https://www.gamesradar.com/games/god-of-war/god-of-war-greek-trilogy-remake-is-official-but-its-still-very-early-in-development-and-the-devs-want-to-ask-for-your-patience/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 19560,
+   "why": "The 2018 game is the easiest to get, explains what you need of Kratos's past, and is the best game in the series. The Greek games can be played afterwards."
+  },
+  "games": [
+   {
+    "game_id": 549,
+    "best": {
+     "name": "God of War Collection (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "David Jaffe's 2005 original introduces Kratos, a Spartan bound to the god Ares, fighting through mythic Greece with the chained Blades of Chaos toward Pandora's Box. Its mix of combo combat, huge bosses and puzzle rooms defined the genre. The Bluepoint PS3 remaster in God of War Collection is the version to play.",
+    "pros": [
+     "Pandora's Temple is one of the best-designed levels in any action game.",
+     "Simple, satisfying combo combat with magic that grows as you go."
+    ],
+    "cons": [
+     "Some platforming sections, such as the Hades blade climb, are frustrating.",
+     "Kratos is a flat, angry character compared with the later games."
+    ],
+    "versions": [
+     {
+      "name": "God of War Collection (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Bluepoint's HD port runs at 720p with anti-aliasing at 60fps and adds Trophies (https://en.wikipedia.org/wiki/God_of_War_video_game_collections).",
+       "Streamable on PS5 and PS4 through PS Plus Premium's PS3 cloud library in supported regions (https://www.thesixthaxis.com/2022/06/23/all-classic-playstation-games-on-ps-plus-premium-ps1-ps2-psp-ps3-library/)."
+      ],
+      "cons": [
+       "The digital PSN release leaves out God of War II's bonus materials that are on the disc (https://en.wikipedia.org/wiki/God_of_War_video_game_collections).",
+       "No native PS4 or PS5 version exists (https://pushsquare.com/news/2025/02/god-of-war-remasters-could-be-coming-to-ps5-as-series-celebrates-20th-anniversary)."
+      ],
+      "verdict": "The best way to play God of War: sharp and smooth on PS3, or streamed on a current PlayStation.",
+      "avoid": null
+     },
+     {
+      "name": "God of War Collection (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Both games on a handheld, ported by Sanzaru (https://en.wikipedia.org/wiki/God_of_War_video_game_collections)."
+      ],
+      "cons": [
+       "Scored well below the PS3 collection (Metacritic 73 against 91) (https://en.wikipedia.org/wiki/God_of_War_video_game_collections; https://www.pushsquare.com/reviews/psvita/god_of_war_collection)."
+      ],
+      "verdict": "Only if you want the games portable on Vita.",
+      "avoid": null
+     },
+     {
+      "name": "God of War Saga (PS3, North America)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Bundles the PS3 Collection with God of War III and the Origins Collection, each with its PS3 features (https://en.wikipedia.org/wiki/God_of_War_video_game_collections)."
+      ],
+      "cons": [
+       "North America only, and a 2012 disc set."
+      ],
+      "verdict": "The cheapest way to get five games on PS3 in North America.",
+      "avoid": null
+     },
+     {
+      "name": "God of War (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release with all bonus content."
+      ],
+      "cons": [
+       "Standard-definition PS2 output, interlaced on many TVs; the PS3 port is cleaner at 60fps (https://en.wikipedia.org/wiki/God_of_War_video_game_collections)."
+      ],
+      "verdict": "Only for PS2 purists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 551,
+    "best": {
+     "name": "God of War Collection (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The 2007 sequel sends Kratos, now God of War, back to mortality and up against Zeus, with the Fates and time travel. It is bigger in every way and widely considered the best of the Greek games. Play it in God of War Collection on PS3.",
+    "pros": [
+     "The opening Colossus of Rhodes fight is a series highlight.",
+     "More weapons, more varied bosses and better pacing than the first game."
+    ],
+    "cons": [
+     "Ends on a cliffhanger that only God of War III resolves."
+    ],
+    "versions": [
+     {
+      "name": "God of War Collection (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Bluepoint's HD port runs at 720p with anti-aliasing at 60fps and adds Trophies (https://en.wikipedia.org/wiki/God_of_War_video_game_collections).",
+       "Streamable on PS5 and PS4 through PS Plus Premium's PS3 cloud library in supported regions (https://www.thesixthaxis.com/2022/06/23/all-classic-playstation-games-on-ps-plus-premium-ps1-ps2-psp-ps3-library/)."
+      ],
+      "cons": [
+       "The digital PSN release leaves out God of War II's bonus materials that are on the disc (https://en.wikipedia.org/wiki/God_of_War_video_game_collections).",
+       "No native PS4 or PS5 version exists (https://pushsquare.com/news/2025/02/god-of-war-remasters-could-be-coming-to-ps5-as-series-celebrates-20th-anniversary)."
+      ],
+      "verdict": "The best way to play God of War II: sharp and smooth on PS3, or streamed on a current PlayStation.",
+      "avoid": null
+     },
+     {
+      "name": "God of War Collection (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Both games on a handheld, ported by Sanzaru (https://en.wikipedia.org/wiki/God_of_War_video_game_collections)."
+      ],
+      "cons": [
+       "Scored well below the PS3 collection (Metacritic 73 against 91) (https://en.wikipedia.org/wiki/God_of_War_video_game_collections; https://www.pushsquare.com/reviews/psvita/god_of_war_collection)."
+      ],
+      "verdict": "Only if you want the games portable on Vita.",
+      "avoid": null
+     },
+     {
+      "name": "God of War Saga (PS3, North America)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Bundles the PS3 Collection with God of War III and the Origins Collection, each with its PS3 features (https://en.wikipedia.org/wiki/God_of_War_video_game_collections)."
+      ],
+      "cons": [
+       "North America only, and a 2012 disc set."
+      ],
+      "verdict": "The cheapest way to get five games on PS3 in North America.",
+      "avoid": null
+     },
+     {
+      "name": "God of War II (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release with all bonus content."
+      ],
+      "cons": [
+       "Standard-definition PS2 output, interlaced on many TVs; the PS3 port is cleaner at 60fps (https://en.wikipedia.org/wiki/God_of_War_video_game_collections)."
+      ],
+      "verdict": "Only for PS2 purists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 552,
+    "best": {
+     "name": "God of War: Origins Collection (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Ready at Dawn's 2008 PSP prequel follows Kratos while he still serves the gods, ten years before the first game. It packs the full console experience into a short handheld game. The Origins Collection on PS3 is the version to play.",
+    "pros": [
+     "Console-quality combat and bosses on a handheld.",
+     "A moving final choice about Kratos's daughter."
+    ],
+    "cons": [
+     "Short, around six hours."
+    ],
+    "versions": [
+     {
+      "name": "God of War: Origins Collection (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Native 1080p with anti-aliasing at 60fps, plus rumble, Trophies and stereoscopic 3D (https://en.wikipedia.org/wiki/God_of_War_video_game_collections).",
+       "Adds the Game Directors Live documentary, a Legionnaire costume and an arena (https://en.wikipedia.org/wiki/God_of_War_video_game_collections; https://blog.playstation.com/2011/08/12/herculean-task-remastering-god-of-war-origins-collection-for-ps3/)."
+      ],
+      "cons": [
+       "Not confirmed on PS Plus streaming, so it needs a PS3."
+      ],
+      "verdict": "The best version of both PSP games.",
+      "avoid": null
+     },
+     {
+      "name": "God of War: Chains of Olympus (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "480x272 resolution and PSP controls with no second stick."
+      ],
+      "verdict": "Only for handheld play on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 499,
+    "best": {
+     "name": "God of War III Remastered (PS4)",
+     "platforms": [
+      "PS4"
+     ]
+    },
+    "why": "The 2010 finale of the Greek saga has Kratos tear through Olympus, killing gods one after another, starting with a fight on the back of the Titan Gaia. Its spectacle was a PS3 showcase. The PS4 remaster is the version to play.",
+    "pros": [
+     "Some of the largest boss fights in games, such as Cronos.",
+     "Ends the Greek story."
+    ],
+    "cons": [
+     "Kratos is at his most brutal and least sympathetic.",
+     "Less inventive level design than God of War II."
+    ],
+    "versions": [
+     {
+      "name": "God of War III Remastered (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "1080p targeting 60fps, a photo mode and all earlier downloadable costumes (https://www.gematsu.com/2015/03/god-of-war-iii-remastered-announced-for-ps4; https://blog.playstation.com/archive/2015/05/19/new-god-of-war-iii-remastered-trailer-shows-off-full-1080p60fps-gameplay).",
+       "Plays on PS5 through backward compatibility and is in the PS Plus Extra catalogue (https://www.thesixthaxis.com/2022/06/23/all-classic-playstation-games-on-ps-plus-premium-ps1-ps2-psp-ps3-library/)."
+      ],
+      "cons": [],
+      "verdict": "The pick for everyone.",
+      "avoid": null
+     },
+     {
+      "name": "God of War III (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, also in God of War Saga (https://en.wikipedia.org/wiki/God_of_War_video_game_collections)."
+      ],
+      "cons": [
+       "720p with an unlocked frame rate that often falls well below 60fps (https://www.pushsquare.com/news/2015/07/heres_the_difference_between_god_of_war_iii_on_ps3_and_ps4)."
+      ],
+      "verdict": "No reason to pick it over the remaster.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 550,
+    "best": {
+     "name": "God of War: Origins Collection (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Ready at Dawn's 2010 PSP game sets out to find Kratos's lost brother Deimos and is a better game than Chains of Olympus. Play it in the Origins Collection on PS3.",
+    "pros": [
+     "Fills in Kratos's past with real emotional weight.",
+     "Longer and more varied than Chains of Olympus."
+    ],
+    "cons": [
+     "Still a short handheld game."
+    ],
+    "versions": [
+     {
+      "name": "God of War: Origins Collection (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Native 1080p at 60fps with rumble, Trophies and 3D (https://en.wikipedia.org/wiki/God_of_War_video_game_collections)."
+      ],
+      "cons": [
+       "Needs a PS3."
+      ],
+      "verdict": "The best version.",
+      "avoid": null
+     },
+     {
+      "name": "God of War: Ghost of Sparta (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Low resolution and PSP controls."
+      ],
+      "verdict": "Only for handheld play on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1291,
+    "best": {
+     "name": "God of War: Ascension (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The 2013 PS3 prequel, set before the first game, follows Kratos breaking his oath to Ares, and added online multiplayer. It is the weakest of the Greek console games and fine to skip.",
+    "pros": [
+     "Strong visuals and a grappling combat system."
+    ],
+    "cons": [
+     "A forgettable story and enemies who can be tiresome to fight.",
+     "Its multiplayer was the main new idea, and it is a dated relic now."
+    ],
+    "versions": [
+     {
+      "name": "God of War: Ascension (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "The only release; also streamable through PS Plus Premium where offered (https://www.thesixthaxis.com/2022/06/23/all-classic-playstation-games-on-ps-plus-premium-ps1-ps2-psp-ps3-library/)."
+      ],
+      "cons": [],
+      "verdict": "The only way to play.",
+      "avoid": null
+     }
+    ],
+    "skip": "Adds little to Kratos's story; the other Greek games come first.",
+    "requires": null
+   },
+   {
+    "game_id": 19560,
+    "best": {
+     "name": "God of War (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2018 reboot moves Kratos to Norse myth, where he raises his son Atreus. It swaps fixed cameras for a single over-the-shoulder shot, the axe for a throwing Leviathan Axe, and adds RPG gear. One of the best-reviewed games of its generation. A strong PC or a PS5 is the best way to play.",
+    "pros": [
+     "A moving father and son story.",
+     "The Leviathan Axe throw and recall feels great.",
+     "A hub world full of optional areas and Valkyrie fights."
+    ],
+    "cons": [
+     "Fewer enemy types than the Greek games.",
+     "The camera is close, which makes crowded fights hard to read."
+    ],
+    "versions": [
+     {
+      "name": "God of War (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Jetpack Interactive's 2022 port adds DLSS and FSR, ultrawide support, an unlocked frame rate and settings above PS4 quality (https://www.thesixthaxis.com/2022/01/12/god-of-war-pc-review-graphics-comparison/)."
+      ],
+      "cons": [
+       "Ultrawide and 16:10 cutscenes can show off-screen artefacts (https://www.thesixthaxis.com/2022/01/12/god-of-war-pc-review-graphics-comparison/)."
+      ],
+      "verdict": "The pick for a capable PC: the highest frame rate and image quality.",
+      "avoid": null
+     },
+     {
+      "name": "God of War (PS4, played on PS5)",
+      "platforms": [
+       "PS5",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "A free February 2021 patch gives PS5 a 4K checkerboard mode at 60fps (https://press-start.com.au/news/playstation/2021/02/02/god-of-war-is-getting-a-ps5-patch-bringing-an-enhanced-performance-experience/; https://www.gamesradar.com/god-of-war-ps5-upgrade-comparison)."
+      ],
+      "cons": [],
+      "verdict": "The pick for console players; make sure the patch is installed on PS5.",
+      "avoid": null
+     },
+     {
+      "name": "God of War (PS4 and PS4 Pro)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "30fps by default; PS4 Pro adds a performance mode that does not hold 60fps."
+      ],
+      "verdict": "Fine if a PS4 is all you have.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "On PS5, check the February 2021 patch is installed for the 60fps checkerboard 4K mode (https://press-start.com.au/news/playstation/2021/02/02/god-of-war-is-getting-a-ps5-patch-bringing-an-enhanced-performance-experience/)."
+    ]
+   },
+   {
+    "game_id": 112875,
+    "best": {
+     "name": "God of War Ragnarok (PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "The 2022 sequel concludes the Norse story as Fimbulwinter brings Ragnarok, with all nine realms open, playable Atreus sections and a larger cast. The free Valhalla roguelite epilogue followed in 2023. PS5 or a strong PC is the way to play; on PC, Valhalla is included.",
+    "pros": [
+     "All nine realms, with more variety than the first Norse game.",
+     "Valhalla is a free roguelite epilogue that adds a lot of combat."
+    ],
+    "cons": [
+     "Companions solve puzzles out loud too soon, a common complaint until a setting reduced it (https://pushsquare.com/news/2024/11/god-of-war-ragnarok-will-look-and-run-better-than-ever-on-ps5-pro-and-solve-fewer-puzzles-for-you).",
+     "Long Atreus sections slow the pace."
+    ],
+    "versions": [
+     {
+      "name": "God of War Ragnarok (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "On PS5 Pro, update 6.00 added a mode with Favor Quality visuals at 60fps, a VRR unlocked mode and the PSSR upscaler (https://psu.com/news/god-of-war-ragnarok-update-6-00-patch-notes-reveal-ps5-pro-enhancements-new-mode-enables-favors-quality-features-at-60-fps; https://pushsquare.com/news/2024/11/god-of-war-ragnarok-will-look-and-run-better-than-ever-on-ps5-pro-and-solve-fewer-puzzles-for-you).",
+       "Valhalla is free here too."
+      ],
+      "cons": [],
+      "verdict": "The pick for console players, best of all on PS5 Pro.",
+      "avoid": null
+     },
+     {
+      "name": "God of War Ragnarok (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Released in September 2024 with DLSS, FSR, XeSS, unlocked frame rates and 21:9 and 32:9 ultrawide; Valhalla and New Game+ are included (https://support.sms.playstation.com/hc/en-us/articles/27013720221069-God-of-War-Ragnarök-PC-Features; https://blog.playstation.com/2024/09/18/god-of-war-ragnarok-brings-a-host-of-new-features-to-pc-available-tomorrow/).",
+       "Since January 2025 a PSN account is optional (https://videogameschronicle.com/news/sony-is-dropping-the-psn-account-requirement-on-pc-but-having-one-will-now-unlock-in-game-benefits)."
+      ],
+      "cons": [
+       "Needs a strong PC to beat the PS5 Pro version."
+      ],
+      "verdict": "Equal to the PS5 version on a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "God of War Ragnarok (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The same game and story."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than PS5."
+      ],
+      "verdict": "Only if a PS4 is all you have.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Turn on Reduced Puzzle Hints in the options if companions spoil puzzles too early (https://psu.com/news/god-of-war-ragnarok-update-6-00-patch-notes-reveal-ps5-pro-enhancements-new-mode-enables-favors-quality-features-at-60-fps).",
+     "On PC, linking a PSN account unlocks the Armor of the Black Bear early, plus Hacksilver and XP (https://videogameschronicle.com/news/sony-is-dropping-the-psn-account-requirement-on-pc-but-having-one-will-now-unlock-in-game-benefits)."
+    ]
+   },
+   {
+    "game_id": 389443,
+    "best": {
+     "name": "God of War Sons of Sparta (PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "A 2D action platformer released by surprise in February 2026, made by Mega Cat Studios with writing from Santa Monica Studio. It tells a canon story of young Kratos and Deimos training in the Agoge, narrated by the original Kratos actor. It has the lowest review average in the series.",
+    "pros": [
+     "Canon backstory for Kratos and Deimos (https://blog.playstation.com/?p=415304)."
+    ],
+    "cons": [
+     "GamesRadar called the combat dull and the visuals muddy; its Metacritic score of 69 is the lowest in the series (https://www.gamesradar.com/games/god-of-war/new-god-of-war-game-sons-of-spartas-early-metacritic-score-places-it-as-the-worst-in-the-series-with-even-the-divisive-ascension-over-10-points-higher)."
+    ],
+    "versions": [
+     {
+      "name": "God of War Sons of Sparta (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Digital-only release (https://blog.playstation.com/?p=415304)."
+      ],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak spin-off; only for fans who want every scrap of Kratos's youth.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Norse first, then Greece",
+    "why": "Start with the modern games, then go back to the Greek saga in story order.",
+    "games": [
+     {
+      "game_id": 19560,
+      "note": null
+     },
+     {
+      "game_id": 112875,
+      "note": null
+     },
+     {
+      "game_id": 1291,
+      "note": null
+     },
+     {
+      "game_id": 552,
+      "note": null
+     },
+     {
+      "game_id": 549,
+      "note": null
+     },
+     {
+      "game_id": 550,
+      "note": null
+     },
+     {
+      "game_id": 551,
+      "note": null
+     },
+     {
+      "game_id": 499,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "The Norse games are far easier to get and play today and stand on their own, while the Greek games need a PS3 or streaming; the Greek trilogy remake may also change how best to play them."
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Kratos's life from his oath to Ares to Ragnarok.",
+    "games": [
+     {
+      "game_id": 389443,
+      "note": "Kratos's childhood; optional."
+     },
+     {
+      "game_id": 1291,
+      "note": null
+     },
+     {
+      "game_id": 552,
+      "note": null
+     },
+     {
+      "game_id": 549,
+      "note": null
+     },
+     {
+      "game_id": 550,
+      "note": null
+     },
+     {
+      "game_id": 551,
+      "note": null
+     },
+     {
+      "game_id": 499,
+      "note": null
+     },
+     {
+      "game_id": 19560,
+      "note": null
+     },
+     {
+      "game_id": 112875,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "As released.",
+    "games": [
+     {
+      "game_id": 549,
+      "note": null
+     },
+     {
+      "game_id": 551,
+      "note": null
+     },
+     {
+      "game_id": 552,
+      "note": null
+     },
+     {
+      "game_id": 499,
+      "note": null
+     },
+     {
+      "game_id": 550,
+      "note": null
+     },
+     {
+      "game_id": 1291,
+      "note": null
+     },
+     {
+      "game_id": 19560,
+      "note": null
+     },
+     {
+      "game_id": 112875,
+      "note": null
+     },
+     {
+      "game_id": 389443,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Only God of War III has a native PS4 version; the other Greek games need a PS3, a Vita, or PS Plus Premium streaming (https://www.thesixthaxis.com/2022/06/23/all-classic-playstation-games-on-ps-plus-premium-ps1-ps2-psp-ps3-library/; https://pushsquare.com/news/2025/02/god-of-war-remasters-could-be-coming-to-ps5-as-series-celebrates-20th-anniversary)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the Origins Collection is on PS Plus Premium streaming, and the current Premium catalogue for the Greek games, were not confirmed.",
+   "No developer, platforms or release window were stated for the Greek trilogy remake.",
+   "Whether Ascension's multiplayer servers are still online was not confirmed.",
+   "The Vita collection's frame rate and Digital Foundry's God of War III Remastered findings were not checked.",
+   "The PS4 Pro performance mode of the 2018 game is described from general knowledge."
+  ]
+ }
+]
