@@ -1,0 +1,1339 @@
+[
+ {
+  "format": 2,
+  "id": 493,
+  "franchise": "Grand Theft Auto",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "summary": "Rockstar's open-world crime series. It began as two top-down PC games by DMA Design, became the template for 3D open worlds with GTA III (2001), and split into eras with separate continuities: the 2D games, the PS2-era 3D games (III, Vice City, San Andreas and the handheld Stories prequels), and the HD era from GTA IV through V, its ongoing Online mode, and GTA VI (November 2026). Many older versions have been delisted or had songs cut, so which version to play matters more than in most series.",
+  "evolution": [
+   {
+    "period": "1997-1999",
+    "title": "Top-down beginnings",
+    "text": "GTA and GTA 2 were top-down PC games about stealing cars and taking jobs from phones; the first began as a police game called Race'n'Chase (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game))."
+   },
+   {
+    "period": "2001-2004",
+    "title": "The 3D trilogy",
+    "text": "GTA III, Vice City and San Andreas built the open-world formula on PS2, with licensed radio as a signature. Those licences later expired, which is why many re-releases are missing songs (https://pcgamer.com/amp/gta-trilogy-definitive-edition-radio-stations-are-missing-over-40-songs)."
+   },
+   {
+    "period": "2004-2009",
+    "title": "Handheld GTA",
+    "text": "Advance, the two Stories games on PSP and Chinatown Wars on DS kept the series going on portable systems (https://www.grandtheftwiki.com/GTA_Liberty_City_Stories; https://www.pocketgamer.com/grand-theft-auto-chinatown-wars-iphone/grand-theft-auto-chinatown-wars-iphone-vs-psp-vs-ds/)."
+   },
+   {
+    "period": "2008-2013",
+    "title": "The HD era",
+    "text": "GTA IV moved to the RAGE engine with a heavier, more realistic tone; GTA V added three playable leads and launched GTA Online (https://en.wikipedia.org/wiki/Grand_Theft_Auto_V)."
+   },
+   {
+    "period": "2014-2025",
+    "title": "Re-releases and Online",
+    "text": "GTA V was re-released on two more console generations and as PC Enhanced, while the 2021 Definitive Edition of the 3D trilogy launched badly and was finally fixed in 2024 (https://pcgamer.com/games/action/rockstar-drops-an-unexpected-gta-trilogy-update-that-makes-the-pc-version-almost-as-good-as-the-one-you-can-play-on-your-phone; https://techpowerup.com/333659/rockstar-games-launches-free-upgrade-for-grand-theft-auto-v-on-pc)."
+   },
+   {
+    "period": "2026",
+    "title": "GTA VI",
+    "text": "After delays from 2025 and May 2026, GTA VI launched on 19 November 2026 on PS5 and Xbox Series (https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026; https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1020,
+   "why": "GTA V is the most polished complete game in the series, available on every current system, and shows what the series does best without the dated controls of the PS2 games. GTA VI is the natural next step."
+  },
+  "games": [
+   {
+    "game_id": 980,
+    "best": {
+     "name": "Grand Theft Auto (PC)",
+     "platforms": [
+      "Steam",
+      "DOS"
+     ]
+    },
+    "why": "DMA Design's top-down 1997 original: three cities, missions taken from ringing payphones, and the freedom to ignore them and cause chaos. It began as a police chase game called Race'n'Chase before the team let you play the criminal (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game)). Historically important, crude to play today. The PC version is the complete one.",
+    "pros": [
+     "The open, systemic city that every later GTA grew from.",
+     "Short missions that can be tackled in any order, with points instead of a fixed story."
+    ],
+    "cons": [
+     "Top-down camera makes it hard to see what is coming at speed.",
+     "No mid-level saves; dying costs a lot of progress."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto (PC)",
+      "platforms": [
+       "Steam",
+       "DOS"
+      ],
+      "best": true,
+      "pros": [
+       "All eight playable characters, IPX network multiplayer, and the two London expansions; 1961 was a free PC-only add-on (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game); https://www.wikiwand.com/EN/Grand_Theft_Auto:_London_1969)."
+      ],
+      "cons": [
+       "Not sold anywhere: Rockstar once gave it away free through its Classics site, but that download is gone (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game))."
+      ],
+      "verdict": "The full game, if you can find a copy.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Plays with a pad from the start; London 1969 also came to PS1 (https://www.wikiwand.com/EN/Grand_Theft_Auto:_London_1969)."
+      ],
+      "cons": [
+       "Four selectable characters instead of eight (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game))."
+      ],
+      "verdict": "Fine if a PlayStation is what you have.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Tarantula Studios converted the full-size cities tile for tile (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game))."
+      ],
+      "cons": [
+       "Gore and swearing removed, and a tiny screen for a game about seeing traffic ahead (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game))."
+      ],
+      "verdict": "A curiosity only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Only for players interested in the series' roots; GTA 2 does the same thing better, and the 3D games replaced both.",
+    "fun_facts": [
+     "Publicist Max Clifford fed the press outrage about the game's violence as free promotion (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 819,
+    "best": {
+     "name": "Grand Theft Auto 2 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 1999 sequel keeps the top-down view but adds gang respect: working for one of the city's gangs makes the others hostile, which changes where you can safely go. The setting is a retro-future city 'three weeks into the future' (https://strategywiki.org/wiki/Grand_Theft_Auto_2).",
+    "pros": [
+     "Gang respect meters make choosing jobs meaningful.",
+     "Saving at churches is more forgiving than the first game's all-or-nothing levels."
+    ],
+    "cons": [
+     "Still a top-down game, with the same trouble seeing ahead at speed.",
+     "Three districts that feel alike."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto 2 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Uncensored, rated M, and the only version with the noon and dusk lighting modes (https://strategywiki.org/wiki/Grand_Theft_Auto_2)."
+      ],
+      "cons": [
+       "Like the first game, Rockstar's free release on its Classics site is no longer offered (https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game))."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto 2 (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Released the same day as PC (https://strategywiki.org/wiki/Grand_Theft_Auto_2)."
+      ],
+      "cons": [
+       "Language and violence toned down for a T rating; no extra lighting modes (https://strategywiki.org/wiki/Grand_Theft_Auto_2)."
+      ],
+      "verdict": "Only if PlayStation is your only option.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto 2 (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "Rated M like PC (https://strategywiki.org/wiki/Grand_Theft_Auto_2)."
+      ],
+      "cons": [
+       "A later port; its differences were not confirmed from a source."
+      ],
+      "verdict": "A collector's version.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto 2 (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Toned down for a T rating (https://strategywiki.org/wiki/Grand_Theft_Auto_2)."
+      ],
+      "verdict": "Skip.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional history; worth an evening only to see where the gang systems of later games came from.",
+    "fun_facts": [
+     "The year it is set in is never stated; the radio just says the millennium is coming (https://strategywiki.org/wiki/Grand_Theft_Auto_2)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3266,
+    "best": {
+     "name": "Grand Theft Auto Advance (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "A 2004 top-down Game Boy Advance game by Digital Eclipse, set in Liberty City as a prequel to GTA III, in which Mike hunts the killer of his partner Vinnie. It is not a port of GTA III: two earlier attempts at that were abandoned and Digital Eclipse started again (https://www.timeextension.com/features/the-making-of-grand-theft-auto-advance-the-gta-iii-prequel-yourve-probably-never-heard-of).",
+    "pros": [
+     "A real GTA story on a handheld, with the free-roaming city intact.",
+     "Cameos tie it to GTA III's Liberty City."
+    ],
+    "cons": [
+     "Top-down view on a small, dark GBA screen.",
+     "Short, and the story is thin."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; cheap second-hand (https://www.timeextension.com/features/the-making-of-grand-theft-auto-advance-the-gta-iii-prequel-yourve-probably-never-heard-of).",
+      "avoid": null
+     }
+    ],
+    "skip": "A curiosity for completists; the Stories games tell better Liberty City prequels.",
+    "fun_facts": [
+     "Rockstar told the developers it would not compromise what the game is because it was on Nintendo hardware (https://www.timeextension.com/features/the-making-of-grand-theft-auto-advance-the-gta-iii-prequel-yourve-probably-never-heard-of)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 730,
+    "best": {
+     "name": "Grand Theft Auto III (PC, original)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2001 game that moved the series to 3D and changed open-world design: a whole city to drive through, with missions for rival bosses and the silent Claude as your stand-in. It has aged more than the two games after it (no swimming, stiff aiming), but it is still the template. The original PC release is the faithful choice; the patched Definitive Edition is the convenient one.",
+    "pros": [
+     "Liberty City is dense and moody, and the radio stations set the tone.",
+     "Missions are short and inventive, with lots of side jobs."
+    ],
+    "cons": [
+     "Aiming and shooting are clumsy without lock-on improvements.",
+     "Falling into water is instant death."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto III (PC, original)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The original art and lighting, the largest modding scene, and full mouse aiming.",
+       "Pulled from Steam on 13 October 2021 when the remaster came out, but Rockstar promised to return the originals as a bundle on its own store (https://delistedgames.com/grand-theft-auto-iii/)."
+      ],
+      "cons": [
+       "Needs community fixes on modern Windows, and Take-Two has pursued some fan projects (https://www.pcgamer.com/stop-delisting-your-old-games-when-you-release-a-remaster)."
+      ],
+      "verdict": "The pick for PC players who want the game as it was.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto III: The Definitive Edition (PS5, Xbox Series, PS4, Xbox One, Switch, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Rockstar's Title Update 1.112 (November 2024) added a Classic Lighting toggle that restores the original sky and look, plus fixes to shadows, animations and running while firing (https://support.rockstargames.com/articles/4e0yPJAj1C2GtrbdzhkEaR/grand-theft-auto-the-trilogy-the-definitive-edition-title-update-notes-1-112-playstation-5-playstation-4-xbox-series-x-xbox-one-nintendo-switch-pc; https://pcgamer.com/games/action/rockstar-drops-an-unexpected-gta-trilogy-update-that-makes-the-pc-version-almost-as-good-as-the-one-you-can-play-on-your-phone).",
+       "GTA V style controls, weapon wheel and checkpoint retries; sold on every current system."
+      ],
+      "cons": [
+       "Launched in a poor state in November 2021, and needed three years of patches before PC Gamer called it almost as good as the mobile version (https://pcgamer.com/games/action/rockstar-drops-an-unexpected-gta-trilogy-update-that-makes-the-pc-version-almost-as-good-as-the-one-you-can-play-on-your-phone)."
+      ],
+      "verdict": "The easy choice on a modern console, now that the 2024 patch has fixed the worst of it.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto III: The Definitive Edition (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The 2023 mobile port by Netflix shipped with Classic Lighting and fixes to billboards, models and props that consoles only got a year later (https://gamesradar.com/netflixs-gta-trilogy-ports-look-like-the-real-thing-on-mobile-while-the-pc-and-console-versions-are-still-busted; https://Www.gameinformer.com/news/2023/12/14/grand-theft-auto-the-trilogy-definitive-edition-comes-to-netflix-and-mobile-today)."
+      ],
+      "cons": [
+       "Touch controls; Netflix copies stop working when the subscription ends and share no progress with other platforms (https://support.rockstargames.com/articles/55vguzFWeMshS8q26VLM7t/grand-theft-auto-trilogy-the-definitive-edition-on-netflix-games-faq)."
+      ],
+      "verdict": "For playing on a phone or tablet with a controller.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto III (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original console release."
+      ],
+      "cons": [
+       "Low resolution and frame rate by today's standards."
+      ],
+      "verdict": "For playing on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto III (PS4, PS2 Classic)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Upscaled to 1080p with trophies (https://store.playstation.com/en-us/concept/201946)."
+      ],
+      "cons": [
+       "Delisted in October 2021 (https://delistedgames.com/grand-theft-auto-iii/)."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto III (Mobile, 10th anniversary)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The 2011 port that started Rockstar's mobile re-releases."
+      ],
+      "cons": [
+       "Superseded by the Definitive Edition on mobile; its differences were not checked from a source."
+      ],
+      "verdict": "Skip in favour of newer versions.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 733,
+    "best": {
+     "name": "Grand Theft Auto: Vice City (PC, original release)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "1986 Miami pastiche with Tommy Vercetti, a voiced lead and the best soundtrack in the series. It adds motorbikes, helicopters and property you buy to earn income. The original release has the full licensed soundtrack, which every current digital version cuts.",
+    "pros": [
+     "Strong sense of place and period.",
+     "Buying businesses gives the second half a clear goal."
+    ],
+    "cons": [
+     "Some notorious missions (the RC helicopter one) are frustrating.",
+     "Combat is still awkward."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto: Vice City (PC, original release)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Keeps the original neon art direction, which reviewers prefer over the remaster's look (https://hindi3.sportskeeda.com/gta/what-best-way-play-gta-vice-city-2025).",
+       "Copies bought before late 2012 have the full soundtrack (https://cinemablend.com/games/GTA-Vice-City-Back-Steam-Nearly-10-Songs-Removed-50206.html)."
+      ],
+      "cons": [
+       "Digital copies sold after December 2012 lack Billie Jean, Wanna Be Startin' Somethin', Bark at the Moon and several other songs (https://cinemablend.com/games/GTA-Vice-City-Back-Steam-Nearly-10-Songs-Removed-50206.html).",
+       "Delisted from Steam in October 2021 (https://delistedgames.com/grand-theft-auto-vice-city/)."
+      ],
+      "verdict": "The pick for authenticity on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Vice City: The Definitive Edition (PS5, Xbox Series, PS4, Xbox One, Switch, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Rockstar's Title Update 1.112 (November 2024) added a Classic Lighting toggle that restores the original sky and look, plus fixes to shadows, animations and running while firing (https://support.rockstargames.com/articles/4e0yPJAj1C2GtrbdzhkEaR/grand-theft-auto-the-trilogy-the-definitive-edition-title-update-notes-1-112-playstation-5-playstation-4-xbox-series-x-xbox-one-nintendo-switch-pc; https://pcgamer.com/games/action/rockstar-drops-an-unexpected-gta-trilogy-update-that-makes-the-pc-version-almost-as-good-as-the-one-you-can-play-on-your-phone).",
+       "GTA V style controls, weapon wheel and checkpoint retries; sold on every current system."
+      ],
+      "cons": [
+       "Launched in a poor state in November 2021, and needed three years of patches before PC Gamer called it almost as good as the mobile version (https://pcgamer.com/games/action/rockstar-drops-an-unexpected-gta-trilogy-update-that-makes-the-pc-version-almost-as-good-as-the-one-you-can-play-on-your-phone).",
+       "Missing 8 licensed songs, including Billie Jean and Wow (https://pcgamer.com/amp/gta-trilogy-definitive-edition-radio-stations-are-missing-over-40-songs)."
+      ],
+      "verdict": "The easy choice on a modern console, now that the 2024 patch has fixed the worst of it.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Vice City: The Definitive Edition (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The 2023 mobile port by Netflix shipped with Classic Lighting and fixes to billboards, models and props that consoles only got a year later (https://gamesradar.com/netflixs-gta-trilogy-ports-look-like-the-real-thing-on-mobile-while-the-pc-and-console-versions-are-still-busted; https://Www.gameinformer.com/news/2023/12/14/grand-theft-auto-the-trilogy-definitive-edition-comes-to-netflix-and-mobile-today).",
+       "Vice City left Netflix after 13 December 2024 but is still sold on the app stores (https://www.pocketgamer.biz/netflix-removes-gta-3-and-vice-city-from-gaming-library-after-one-year)."
+      ],
+      "cons": [
+       "Touch controls; Netflix copies stop working when the subscription ends and share no progress with other platforms (https://support.rockstargames.com/articles/55vguzFWeMshS8q26VLM7t/grand-theft-auto-trilogy-the-definitive-edition-on-netflix-games-faq)."
+      ],
+      "verdict": "For playing on a phone or tablet with a controller.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Vice City (PS2, Xbox)",
+      "platforms": [
+       "PS2",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The complete soundtrack on disc (https://hindi3.sportskeeda.com/gta/what-best-way-play-gta-vice-city-2025)."
+      ],
+      "cons": [
+       "Low resolution and frame rate by today's standards."
+      ],
+      "verdict": "The most authentic way to hear the game as it shipped.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Vice City (PS3 and PS4, PS2 Classic)",
+      "platforms": [
+       "PS3",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Released on PS3 in 2013 and PS4 in 2015 (https://delistedgames.com/grand-theft-auto-vice-city/)."
+      ],
+      "cons": [
+       "The PS4 version was delisted in October 2021 (https://delistedgames.com/grand-theft-auto-vice-city/)."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Changing clothes at a safehouse outfit pickup clears your wanted level, and Pay'n'Spray repairs and cleans the car; finishing Phil Cassidy's missions unlocks heavier weapons (https://support.rockstargames.com/en-US/articles/1whGN71DLs4cASqQOHQzE4/game-tips-for-gta-vice-city)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 732,
+    "best": {
+     "name": "Grand Theft Auto: San Andreas (PC, original release)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The biggest PS2 game: three cities and the countryside between them, CJ's gang story, and RPG stats for stamina, driving and muscle. It is the one most people remember. The original PC release is the best version; the 2014 Xbox 360 and 2015 PS3 ports are the ones to avoid.",
+    "pros": [
+     "An enormous, varied state with planes, gyms, gang wars and houses to buy.",
+     "Grove Street's story and cast are the series' warmest."
+    ],
+    "cons": [
+     "Mission difficulty spikes (the toy plane missions, the flight school).",
+     "Gang wars and stat grinding can drag."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto: San Andreas (PC, original release)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The original look, mouse aiming and a huge library of fix mods; Sportskeeda calls it the best way to play in 2025 (https://widgets.sportskeeda.com/gta/what-best-way-play-gta-san-andreas-2025)."
+      ],
+      "cons": [
+       "A November 2014 Steam update removed 17 songs and resolution options and broke old saves (https://www.engadget.com/2014/11/10/17-songs-pulled-from-gta-san-andreas-in-latest-steam-update/).",
+       "Delisted from Steam in October 2021 (https://delistedgames.com/?p=15894)."
+      ],
+      "verdict": "The pick for PC players.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: San Andreas: The Definitive Edition (PS5, Xbox Series, PS4, Xbox One, Switch, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Rockstar's Title Update 1.112 (November 2024) added a Classic Lighting toggle that restores the original sky and look, plus fixes to shadows, animations and running while firing (https://support.rockstargames.com/articles/4e0yPJAj1C2GtrbdzhkEaR/grand-theft-auto-the-trilogy-the-definitive-edition-title-update-notes-1-112-playstation-5-playstation-4-xbox-series-x-xbox-one-nintendo-switch-pc; https://pcgamer.com/games/action/rockstar-drops-an-unexpected-gta-trilogy-update-that-makes-the-pc-version-almost-as-good-as-the-one-you-can-play-on-your-phone).",
+       "GTA V style controls, weapon wheel and checkpoint retries; sold on every current system."
+      ],
+      "cons": [
+       "Launched in a poor state in November 2021, and needed three years of patches before PC Gamer called it almost as good as the mobile version (https://pcgamer.com/games/action/rockstar-drops-an-unexpected-gta-trilogy-update-that-makes-the-pc-version-almost-as-good-as-the-one-you-can-play-on-your-phone).",
+       "Missing 16 licensed songs, including Killing in the Name and Express Yourself (https://pcgamer.com/amp/gta-trilogy-definitive-edition-radio-stations-are-missing-over-40-songs)."
+      ],
+      "verdict": "The easy choice on a modern console, now that the 2024 patch has fixed the worst of it.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: San Andreas: The Definitive Edition (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The 2023 mobile port by Netflix shipped with Classic Lighting and fixes to billboards, models and props that consoles only got a year later (https://gamesradar.com/netflixs-gta-trilogy-ports-look-like-the-real-thing-on-mobile-while-the-pc-and-console-versions-are-still-busted; https://Www.gameinformer.com/news/2023/12/14/grand-theft-auto-the-trilogy-definitive-edition-comes-to-netflix-and-mobile-today).",
+       "Classic Lighting matters most here: it restores the orange haze of the original (https://gamesradar.com/netflixs-gta-trilogy-ports-look-like-the-real-thing-on-mobile-while-the-pc-and-console-versions-are-still-busted)."
+      ],
+      "cons": [
+       "Touch controls; Netflix copies stop working when the subscription ends and share no progress with other platforms (https://support.rockstargames.com/articles/55vguzFWeMshS8q26VLM7t/grand-theft-auto-trilogy-the-definitive-edition-on-netflix-games-faq)."
+      ],
+      "verdict": "For playing on a phone or tablet with a controller.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: San Andreas (PS2, Xbox)",
+      "platforms": [
+       "PS2",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The original soundtrack and look on disc (https://widgets.sportskeeda.com/gta/what-best-way-play-gta-san-andreas-2025)."
+      ],
+      "cons": [
+       "Low resolution and frame rate."
+      ],
+      "verdict": "The most authentic version.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: San Andreas (Xbox 360 HD, 2014)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "720p and achievements; the only version playable through Xbox backward compatibility (https://delistedgames.com/?p=15894)."
+      ],
+      "cons": [
+       "Built from the Android port: stutters, missing effects, cutscenes without audio, missing trees and weather, crashes and cut songs (https://www.engadget.com/2014/11/01/gta-san-andreas-xbox-360-mobile-port/; https://kotaku.com/the-last-time-rockstar-rereleased-gta-san-andreas-it-d-1848020263)."
+      ],
+      "verdict": "Not worth it.",
+      "avoid": "A rushed mobile-based port with missing effects and broken cutscenes."
+     },
+     {
+      "name": "Grand Theft Auto: San Andreas (PS3, 2015)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Fixes the 360 port's camera (https://kotaku.com/the-last-time-rockstar-rereleased-gta-san-andreas-it-d-1848020263)."
+      ],
+      "cons": [
+       "The dance minigame timing is broken in a required mission (https://kotaku.com/the-last-time-rockstar-rereleased-gta-san-andreas-it-d-1848020263)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "A broken rhythm minigame can block story progress."
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The Hot Coffee sex minigame, unlocked by PC modders in 2005, led to a re-rating, lawsuits and a settlement; leftover code is still in the Definitive Edition files (https://kotaku.com/remastered-gta-trilogy-contains-controversial-hot-coffe-1848052522)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3263,
+    "best": {
+     "name": "Grand Theft Auto: Liberty City Stories (Mobile)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "A 2005 PSP prequel to GTA III, set in 1998 Liberty City with Toni Cipriani. It squeezed the full 3D GTA onto a handheld and adds motorbikes to Liberty City. The 2015 mobile port is the best-looking and is still patched.",
+    "pros": [
+     "A full 3D GTA designed for short sessions.",
+     "Fills in the Leone family's history from GTA III."
+    ],
+    "cons": [
+     "Reuses GTA III's map with few changes.",
+     "Mission design plays it safe."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto: Liberty City Stories (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Higher-resolution textures, real-time lighting and shadows, longer draw distance, reworked touch controls and controller support (https://www.phonearena.com/news/Grand-Theft-Auto-Liberty-City-Stories-now-available-for-Android-devices_id78261).",
+       "Still updated: the Android version had a patch in February 2026 (https://support.rockstargames.com/articles/57QV4aeH5n83SkTZpBQhXz/grand-theft-auto-liberty-city-stories-mobile-title-update-notes-android-ios).",
+       "Included in GTA+ on mobile from October 2023 (https://imore.com/gaming/ios-games/iphone-toting-gta-plus-subscribers-can-now-play-two-classic-grand-theft-auto-games-on-the-go)."
+      ],
+      "cons": [
+       "No multiplayer."
+      ],
+      "verdict": "The pick: best visuals and frame rate, and on sale today.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Liberty City Stories (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Up to six-player ad-hoc multiplayer and custom soundtracks ripped from your CDs (https://www.grandtheftwiki.com/GTA_Liberty_City_Stories)."
+      ],
+      "cons": [
+       "Manual camera that can't be turned while running (https://www.sportskeeda.com/gta/gta-liberty-city-stories-android-vs-psp-version-differences)."
+      ],
+      "verdict": "For multiplayer or playing on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Liberty City Stories (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "San Andreas style camera and free aim (https://www.grandtheftwiki.com/GTA_Liberty_City_Stories)."
+      ],
+      "cons": [
+       "Multiplayer and custom soundtracks removed (https://www.grandtheftwiki.com/GTA_Liberty_City_Stories)."
+      ],
+      "verdict": "Better controls than PSP, but on old hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3262,
+    "best": {
+     "name": "Grand Theft Auto: Vice City Stories (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "The 2006 PSP prequel to Vice City, set in 1984 with soldier Vic Vance. Its empire-building, where you take over and run businesses across the city, is the best idea in the Stories games. With no mobile or modern release, the PS2 port is the pick.",
+    "pros": [
+     "Empire building gives the city a reason to be fought over.",
+     "A stronger story and lead than Liberty City Stories."
+    ],
+    "cons": [
+     "Only on old hardware today.",
+     "Reuses most of Vice City's map."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto: Vice City Stories (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "Better graphics, pressure-sensitive buttons, and fixes such as side missions no longer failing when you leave a vehicle, plus small extras (https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories)."
+      ],
+      "cons": [
+       "No multiplayer (https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories)."
+      ],
+      "verdict": "The pick for single player.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Vice City Stories (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Wi-Fi multiplayer with ten modes (https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories)."
+      ],
+      "cons": [
+       "The PSN digital versions were delisted by July 2017, so only physical copies remain (https://delistedgames.com/grand-theft-auto-vice-city-stories/)."
+      ],
+      "verdict": "For multiplayer.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The 99 red balloons you collect are a nod to Nena's 99 Luftballons (https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 731,
+    "best": {
+     "name": "Grand Theft Auto IV (Xbox Series X|S, backward compatibility)",
+     "platforms": [
+      "Xbox Series"
+     ]
+    },
+    "why": "Niko Bellic's 2008 story moved the series to Rockstar's RAGE engine with Euphoria physics: heavier cars, a darker tone and a detailed New York stand-in. The two 2009 Episodes from Liberty City add biker and nightclub stories set in the same weeks. The easiest good version today is the Xbox 360 game on Xbox Series X, which runs at a locked 60fps.",
+    "pros": [
+     "Liberty City is still one of the most detailed open-world cities.",
+     "Niko's story is the series' most serious, and the Episodes show it from two other angles."
+    ],
+    "cons": [
+     "Friends calling to go bowling is famous for a reason.",
+     "Heavy driving takes time to learn."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto IV (Xbox Series X|S, backward compatibility)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Digital Foundry measured a locked 60fps with no tearing, plus Auto HDR and faster loading (https://www.denofgeek.com/games/xbox-series-x-backward-compatibility-frame-rate-test-results/; https://rockstarintel.com/new-improvements-for-red-dead-redemption-2-gta-iv-on-xbox-series-x)."
+      ],
+      "cons": [
+       "Only the Xbox 360 game; the Episodes are separate."
+      ],
+      "verdict": "The pick: the original console game at twice its old frame rate, with no setup.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto IV: The Complete Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Bundles the base game and both Episodes, and replaced Games for Windows Live with Social Club in March 2020 (https://support.rockstargames.com/articles/5znA3ag8pAsKuExHi2I3aa/grand-theft-auto-iv-and-grand-theft-auto-episodes-from-liberty-city-updates-to-remove-games-for-windows-live).",
+       "Community patches such as FusionFix fix high frame rate bugs and restore console effects (https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/)."
+      ],
+      "cons": [
+       "Multiplayer and leaderboards removed, and three radio stations taken out in 2020 (https://support.rockstargames.com/articles/5znA3ag8pAsKuExHi2I3aa/grand-theft-auto-iv-and-grand-theft-auto-episodes-from-liberty-city-updates-to-remove-games-for-windows-live; https://www.pcgamer.com/uk/gta-4-returns-to-steam-on-march-19-without-multiplayer).",
+       "A poor port without community fixes."
+      ],
+      "verdict": "For PC players willing to install FusionFix; the only version sold with everything in one package.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto IV (Xbox 360, Xbox One)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The original release with full soundtrack."
+      ],
+      "cons": [
+       "On Xbox One the frame rate is uncapped with poor frame pacing and can drop below the 360's (https://cinemablend.com/games/1624089/how-gta-4-is-performing-on-xbox-one)."
+      ],
+      "verdict": "Play it on Series X instead if you can.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto IV (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "30fps at best, and no PS4 or PS5 version exists."
+      ],
+      "verdict": "Only on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Turn on the phone's sleep mode when you want to explore without mission calls, and remember headshots kill instantly (https://www.grandtheftwiki.com/GTA_IV_Tips)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3270,
+    "best": {
+     "name": "Grand Theft Auto: Chinatown Wars (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A 2009 top-down DS game with a cel-shaded Liberty City, Huang Lee's revenge story and a drug-dealing trade game that turns the map into a stock market. One of the series' best handheld games. The PSP version adds missions and radio; the mobile ports are the easiest to play today.",
+    "pros": [
+     "The drug dealing economy is addictive.",
+     "Smart use of the top-down view, with police chases built around ramming cars to lose them."
+    ],
+    "cons": [
+     "Small, simple missions next to the console games.",
+     "Some touch minigames feel like busywork."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto: Chinatown Wars (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "New story missions, extra radio stations, local and Wi-Fi multiplayer, widescreen, and lighting with time-of-day changes (https://www.gamesradar.com/why-gta-chinatown-wars-is-bigger-better-and-bloodier-on-psp; https://sportskeeda.com/gta/gta-chinatown-wars-differences-psp-android-versions-explored)."
+      ],
+      "cons": [
+       "Touch minigames become button presses, and the small screen can look blurry (https://sportskeeda.com/gta/gta-chinatown-wars-differences-psp-android-versions-explored)."
+      ],
+      "verdict": "The most complete version.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Chinatown Wars (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Sharp visuals, smooth performance and the DS touch minigames (https://www.gamesradar.com/gta-chinatown-wars-on-iphone-the-best-version-yet).",
+       "Still on the App Store with controller support added in 2014, and part of GTA+ on mobile from October 2023 (https://support.rockstargames.com/en-US/articles/2u39GK9hEF09xqV4jAZBux/grand-theft-auto-chinatown-wars-universal-updates-and-legacy-version-retirements-on-itunes; https://imore.com/gaming/ios-games/iphone-toting-gta-plus-subscribers-can-now-play-two-classic-grand-theft-auto-games-on-the-go)."
+      ],
+      "cons": [
+       "Loose virtual-stick aiming, and sources disagree on whether it includes the PSP missions (https://www.pocketgamer.com/grand-theft-auto-chinatown-wars-iphone/grand-theft-auto-chinatown-wars-iphone-vs-psp-vs-ds/; https://sportskeeda.com/gta/gta-chinatown-wars-differences-psp-android-versions-explored)."
+      ],
+      "verdict": "The easiest way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto: Chinatown Wars (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Map and PDA always on the second screen, and stylus minigames (https://www.pocketgamer.com/grand-theft-auto-chinatown-wars-iphone/grand-theft-auto-chinatown-wars-iphone-vs-psp-vs-ds/)."
+      ],
+      "cons": [
+       "Low resolution; using the stylus while holding the shoulder buttons is awkward (https://www.pocketgamer.com/grand-theft-auto-chinatown-wars-iphone/grand-theft-auto-chinatown-wars-iphone-vs-psp-vs-ds/)."
+      ],
+      "verdict": "The original, for DS collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Check for the green arrow before selling drugs and answer dealer tip-off emails quickly; the bag holds 50 items, 100 after the courier missions (https://www.grandtheftwiki.com/Drug_Dealing)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1020,
+    "best": {
+     "name": "Grand Theft Auto V (PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "Three playable leads (Michael, Franklin and Trevor), heists you plan, and the largest map Rockstar had built. It has been released on three console generations; the PS5 and Xbox Series version and the 2025 PC Enhanced update are the ones to choose.",
+    "pros": [
+     "Switching between three characters keeps the pace high, especially in heists.",
+     "Los Santos and Blaine County are full of detail and side activities."
+    ],
+    "cons": [
+     "Only a handful of real heists.",
+     "The single-player story got no new content after release; it all went to Online."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto V (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Fidelity mode at native 4K30 with ray tracing, Performance at native 1440p60, and Performance RT at a near-locked 60fps; fast loading and DualSense support (https://wccftech.com/gta-v-runs-better-on-ps5-than-xbox-series-x/)."
+      ],
+      "cons": [
+       "No significant new content over the 2014 release (https://en.wikipedia.org/wiki/Grand_Theft_Auto_V)."
+      ],
+      "verdict": "The best console version.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto V Enhanced (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Free March 2025 upgrade with ray-traced shadows, reflections, ambient occlusion and global illumination, DLSS and FSR, DirectStorage and DualSense support (https://techpowerup.com/333659/rockstar-games-launches-free-upgrade-for-grand-theft-auto-v-on-pc)."
+      ],
+      "cons": [
+       "Legacy and Enhanced players are on separate Online servers (https://techpowerup.com/333659/rockstar-games-launches-free-upgrade-for-grand-theft-auto-v-on-pc)."
+      ],
+      "verdict": "The best-looking version on capable PCs.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto V (Xbox Series X|S)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Same three modes on Series X (https://wccftech.com/gta-v-runs-better-on-ps5-than-xbox-series-x/)."
+      ],
+      "cons": [
+       "Series X drops to 30 to 40fps in Performance RT, and Series S has no ray tracing and misses its targets (https://wccftech.com/gta-v-runs-better-on-ps5-than-xbox-series-x/)."
+      ],
+      "verdict": "Fine, slightly behind PS5.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto V (PS4, Xbox One, PC Legacy)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "First-person mode, longer draw distance and denser traffic than the 2013 release (https://en.wikipedia.org/wiki/Grand_Theft_Auto_V)."
+      ],
+      "cons": [
+       "The Rockstar Editor was removed on PS4 and Xbox One in February 2024 (https://playfront.de/en/gta-online-beendet-weiteren-support-auf-ps4-xbox-one/)."
+      ],
+      "verdict": "Fine on older hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto V (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "No first-person mode, and GTA Online closed on these systems on 16 December 2021 (https://en.wikipedia.org/wiki/Grand_Theft_Auto_Online)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": "Lower detail and no online play; every later version is better."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Before doing Lester's Hotel Assassination, have all three characters invest in Betta Pharmaceuticals and sell after about a 50% rise; save the other assassinations until after the story when you have more to invest (https://gamesradar.com/gta-5-stock-market-guide)."
+    ],
+    "fun_facts": [
+     "It made $815 million in its first day and passed $1 billion in three days (https://en.wikipedia.org/wiki/Grand_Theft_Auto_V)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 134710,
+    "best": {
+     "name": "Grand Theft Auto Online (PS5, Xbox Series)",
+     "platforms": [
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "GTA V's online world, launched in 2013 and still updated in 2026 with heists, businesses and modes; the January 2026 Mansion Raid and the July 2026 Kortz Center Heist are recent additions (https://en.wikipedia.org/wiki/Grand_Theft_Auto_Online). It is sold with GTA V or standalone on PS5 and Xbox Series.",
+    "pros": [
+     "Years of heists and activities built on GTA V's map.",
+     "Plays well with a group of friends."
+    ],
+    "cons": [
+     "Built around grinding and GTA$ purchases; solo players face a lot of repetition.",
+     "Public lobbies can be hostile."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto Online (PS5, Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Sold standalone since March 2022 and gets GTA+ (https://en.wikipedia.org/wiki/Grand_Theft_Auto_Online)."
+      ],
+      "cons": [
+       "GTA+ is a separate subscription."
+      ],
+      "verdict": "The pick on console.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto Online (PC Enhanced)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "GTA+ arrived on PC with Enhanced, plus the visual upgrades (https://en.wikipedia.org/wiki/Grand_Theft_Auto_Online; https://techpowerup.com/333659/rockstar-games-launches-free-upgrade-for-grand-theft-auto-v-on-pc)."
+      ],
+      "cons": [
+       "Separate servers from Legacy, and kernel-level anti-cheat (https://techpowerup.com/333659/rockstar-games-launches-free-upgrade-for-grand-theft-auto-v-on-pc)."
+      ],
+      "verdict": "The pick on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto Online (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Still receiving updates; Take-Two has announced no end of service (https://www.gtaboss.gg/gta-5-online/guides/will-gta-5-online-shut-down)."
+      ],
+      "cons": [
+       "Lacks the newer generation's features."
+      ],
+      "verdict": "Fine, but upgrade if you can.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto Online (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "None today."
+      ],
+      "cons": [
+       "Servers closed on 16 December 2021 (https://en.wikipedia.org/wiki/Grand_Theft_Auto_Online)."
+      ],
+      "verdict": "No longer playable.",
+      "avoid": "Shut down."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 52189,
+    "best": {
+     "name": "Grand Theft Auto VI (PS5 Pro)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "Lucia and Jason's story in Leonida, Rockstar's version of Florida, released on 19 November 2026 on PS5 and Xbox Series after two delays (https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI; https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026). Reviews were near universal acclaim (https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI). Every console version targets 30fps, and Digital Foundry's analysis put the PS5 Pro version ahead.",
+    "pros": [
+     "Lucia is the series' first female lead, alongside Jason (https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI).",
+     "Critics praise the scale and detail of Vice City and Leonida."
+    ],
+    "cons": [
+     "30fps only on every console (https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles).",
+     "No PC version yet."
+    ],
+    "versions": [
+     {
+      "name": "Grand Theft Auto VI (PS5 Pro)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Upscaled with PSSR to a near-4K image, holds close to 30fps, and is the only version with ray-traced shadows (https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles; https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f)."
+      ],
+      "cons": [
+       "Still 30fps, with brief dips."
+      ],
+      "verdict": "The best way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto VI (Xbox Series X)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "1440p with ray-traced lighting and reflections; reports of Digital Foundry's analysis say it drops less than base PS5 and benefits from 120Hz VRR (https://www.ggrecon.com/articles/gta-6-series-x-vs-ps5-digital-foundry/)."
+      ],
+      "cons": [
+       "Dips into the 20s in heavy scenes (https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles)."
+      ],
+      "verdict": "The best non-Pro version.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto VI (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Same 1440p target and ray tracing as Series X (https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f)."
+      ],
+      "cons": [
+       "More frequent drops than Series X according to one report (https://www.ggrecon.com/articles/gta-6-series-x-vs-ps5-digital-foundry/)."
+      ],
+      "verdict": "Fine; the most common version.",
+      "avoid": null
+     },
+     {
+      "name": "Grand Theft Auto VI (Xbox Series S)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Cheapest way in."
+      ],
+      "cons": [
+       "720p upscaled to about 1080p, mid-20s frame rate falling lower in action, visual cuts and pop-in (https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles)."
+      ],
+      "verdict": "Only if it's your only system.",
+      "avoid": "Struggles to hold its frame rate."
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Its second trailer drew a record 475 million views in 24 hours across platforms (https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "Modern games first, then the PS2 classics for those who want more.",
+    "games": [
+     {
+      "game_id": 1020,
+      "note": null
+     },
+     {
+      "game_id": 52189,
+      "note": null
+     },
+     {
+      "game_id": 731,
+      "note": null
+     },
+     {
+      "game_id": 732,
+      "note": null
+     },
+     {
+      "game_id": 733,
+      "note": null
+     },
+     {
+      "game_id": 3270,
+      "note": null
+     },
+     {
+      "game_id": 730,
+      "note": null
+     },
+     {
+      "game_id": 3262,
+      "note": null
+     },
+     {
+      "game_id": 3263,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Each GTA story stands alone, and the older games have controls that are harder to accept once you know the modern ones; starting with V and VI shows the series at its best, then San Andreas and Vice City make sense as classics rather than as a first impression."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Shows how the formula grew, from top-down to 3D to HD.",
+    "games": [
+     {
+      "game_id": 980,
+      "note": null
+     },
+     {
+      "game_id": 819,
+      "note": null
+     },
+     {
+      "game_id": 730,
+      "note": null
+     },
+     {
+      "game_id": 733,
+      "note": null
+     },
+     {
+      "game_id": 3266,
+      "note": null
+     },
+     {
+      "game_id": 732,
+      "note": null
+     },
+     {
+      "game_id": 3263,
+      "note": null
+     },
+     {
+      "game_id": 3262,
+      "note": null
+     },
+     {
+      "game_id": 731,
+      "note": null
+     },
+     {
+      "game_id": 3270,
+      "note": null
+     },
+     {
+      "game_id": 1020,
+      "note": null
+     },
+     {
+      "game_id": 134710,
+      "note": null
+     },
+     {
+      "game_id": 52189,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Chronological order",
+    "why": "By in-game year within each universe. The 2D, 3D and HD universes do not share a continuity.",
+    "games": [
+     {
+      "game_id": 819,
+      "note": "Separate continuity (the 2D universe), like the first game."
+     },
+     {
+      "game_id": 980,
+      "note": "2D universe; no links to the later games."
+     },
+     {
+      "game_id": 3262,
+      "note": "1984: Vic Vance."
+     },
+     {
+      "game_id": 733,
+      "note": "1986."
+     },
+     {
+      "game_id": 732,
+      "note": "1992."
+     },
+     {
+      "game_id": 3263,
+      "note": "1998: Toni Cipriani."
+     },
+     {
+      "game_id": 3266,
+      "note": "2000, just before GTA III."
+     },
+     {
+      "game_id": 730,
+      "note": "2001."
+     },
+     {
+      "game_id": 731,
+      "note": "2008: new HD universe from here on."
+     },
+     {
+      "game_id": 3270,
+      "note": "2009."
+     },
+     {
+      "game_id": 1020,
+      "note": "2013."
+     },
+     {
+      "game_id": 134710,
+      "note": "Set around V's timeline."
+     },
+     {
+      "game_id": 52189,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The licensed music differs between versions of nearly every game from III to IV; if the soundtrack matters to you, original disc releases are the only complete ones (https://pcgamer.com/amp/gta-trilogy-definitive-edition-radio-stations-are-missing-over-40-songs; https://cinemablend.com/games/GTA-Vice-City-Back-Steam-Nearly-10-Songs-Removed-50206.html)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether Rockstar's store still sells the original PC versions of III, Vice City and San Andreas in December 2026 was not confirmed.",
+   "PS1, Dreamcast and Game Boy Color versions of GTA 2: release dates and differences beyond the ratings were not sourced.",
+   "The differences of GTA III's 2011 mobile port, the Xbox versions of III and Vice City, and the original Xbox San Andreas were not researched.",
+   "Whether the three radio stations removed from GTA IV on PC in 2020 ever returned, and how PS3 and Xbox 360 performance compared, were not confirmed.",
+   "Whether Liberty City Stories or Vice City Stories was ever released on PS4 was not confirmed.",
+   "Sources disagree on whether the mobile Chinatown Wars includes the PSP-only missions.",
+   "Whether Liberty City Stories and Chinatown Wars are still in GTA+ in December 2026 was not confirmed.",
+   "GTA VI performance comes from secondary reports of Digital Foundry's analysis, which disagree on whether PS5 or Xbox Series X is ahead; its PC version was reported for 2027 but not announced.",
+   "No IGN guide pages were reached; tips come from Rockstar Support, GamesRadar and Grand Theft Wiki."
+  ]
+ }
+]
