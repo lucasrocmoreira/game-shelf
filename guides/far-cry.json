@@ -1,0 +1,936 @@
+[
+ {
+  "id": 1466,
+  "franchise": "Far Cry",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Open-world first-person shooters set in remote, lawless places: a Pacific island, a central African civil war, a tropical archipelago, the Himalayas, Montana, a fictional Caribbean dictatorship. Crytek made the 2004 original on PC; Ubisoft kept the name and, from Far Cry 2 onward, built each numbered game in its own setting with its own cast, so the stories are almost entirely standalone. Around them sit a console offshoot of the first game (Instincts, Evolution, Predator and the Wii's Vengeance), and smaller spin-offs built on a numbered game's map and engine: Blood Dragon (on Far Cry 3), Primal (on Far Cry 4) and New Dawn (a direct sequel to Far Cry 5). Since 2025 most of the PS4-era games have had free 60fps updates on PS5 and Xbox Series (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console), Far Cry 3 and Blood Dragon are due on Switch 2 in spring 2027 (https://www.gematsu.com/2026/09/far-cry-3-classic-edition-and-far-cry-3-blood-dragon-classic-edition-coming-to-switch-2-in-spring-2027), and no Far Cry 7 has been formally announced as of this writing.",
+  "evolution": [
+   {
+    "period": "2004",
+    "title": "Crytek's island",
+    "text": "The original Far Cry was a PC showcase for Crytek's CryEngine: long sight lines, dense jungle, vehicles and enemy AI that flanked and searched. Its later levels turned into a fight against mutants. Today it runs on modern Windows with community fixes such as SilentPatch, which restores water reflections broken since Windows XP and fixes 64-bit crashes (https://github.com/CookiePLMonster/SilentPatchFarCry)."
+   },
+   {
+    "period": "2005-2006",
+    "title": "The Instincts console line",
+    "text": "Ubisoft Montreal reworked the first game for the original Xbox as Far Cry Instincts, a more linear game with feral powers for the hero Jack Carver and a map editor with Xbox Live sharing (https://www.wikiwand.com/en/articles/Far_Cry_Instincts). A shorter follow-up, Instincts: Evolution, came out on Xbox the same day as Instincts Predator on Xbox 360, which bundles enhanced versions of both; Far Cry Vengeance on Wii is a remake of Evolution with motion controls and extra levels (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+   },
+   {
+    "period": "2008-2013",
+    "title": "Ubisoft's reinvention",
+    "text": "Far Cry 2 dropped Jack Carver and the mutants for a harsh, systemic game set in an African civil war. Far Cry 3 then set the template that every later game follows: radio towers that reveal the map, outposts to capture, hunting and crafting, and a memorable villain. Blood Dragon reused its engine for a short 1980s action film parody."
+   },
+   {
+    "period": "2014-2019",
+    "title": "The formula, refined and reskinned",
+    "text": "Far Cry 4 moved the Far Cry 3 structure to the Himalayas, Primal reused its map for a Stone Age game without guns, Far Cry 5 brought the series to the United States with a doomsday cult, and New Dawn continued Far Cry 5's story with light RPG systems. On PS5 and Xbox Series these PS4-era games received 60fps updates between 2025 and January 2026 (https://news.ubisoft.com/en-us/article/3794D3iudWGpJc13tBnLNR/far-cry-4-free-60-fps-patch-out-now-on-current-gen-consoles; https://pushsquare.com/news/2025/02/old-but-not-forgotten-far-cry-new-dawn-gets-60fps-patch-on-ps5; https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console)."
+   },
+   {
+    "period": "2021-2026",
+    "title": "Far Cry 6 and what comes next",
+    "text": "Far Cry 6 was the first game released on PS5 and Xbox Series, with ray tracing kept for PC (https://www.techradar.com/news/far-cry-6-on-ps5-and-xbox-series-x-wont-feature-ray-tracing). Ubisoft shut down online services for Far Cry and Far Cry 2 on PC and for Blood Dragon on PC, PS3 and Xbox 360 in 2022 (https://www.techradar.com/news/ubisoft-has-shut-down-online-multiplayer-for-90-games-and-theres-a-few-surprises). In 2026 Ubisoft said a new Far Cry would arrive before the end of March 2029 and that two Far Cry projects are in development, without naming them (https://www.nme.com/news/gaming-news/far-cry-7-assassins-creed-ghost-recon-release-dates-ubisoft-3946688); the Switch 2 versions of Far Cry 3 and Blood Dragon are planned for spring 2027 (https://www.gematsu.com/2026/09/far-cry-3-classic-edition-and-far-cry-3-blood-dragon-classic-edition-coming-to-switch-2-in-spring-2027)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 529,
+   "why": "Far Cry 3 is the highest-rated game in the series and the one every later game is built on. Its story stands alone, it is cheap on every platform, and it now runs at 60fps on PS5 and Xbox Series (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console). Anyone who likes it can move on to 4, 5 and 6 in any order."
+  },
+  "games": [
+   {
+    "game_id": 306,
+    "best": {
+     "name": "Far Cry (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Crytek's original: Jack Carver, a boat charter captain, is stranded on a Pacific archipelago run by mercenaries and a scientist breeding mutants. It was a technical landmark in 2004 for its draw distance and open levels that allowed many approaches, and the first half is still a good tactical shooter. The PC game is the only version of this exact design: Instincts on Xbox is a different, more linear game built around feral powers (https://www.wikiwand.com/en/articles/Far_Cry_Instincts). On modern Windows it needs a community fix for reflections and 64-bit crashes (https://github.com/CookiePLMonster/SilentPatchFarCry).",
+    "pros": [
+     "Wide, open levels where enemies can be scouted from a distance, flanked or avoided.",
+     "Mercenary AI that searches, takes cover and calls for help made firefights feel unscripted."
+    ],
+    "cons": [
+     "The Trigen mutants take over the second half and turn tactics into bullet sponge fights.",
+     "Checkpoint-only saving makes some late levels punishing."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The full Crytek design, with the open levels the console versions cut down because of the Xbox's limits (https://www.wikiwand.com/en/articles/Far_Cry_Instincts).",
+       "Sold on Steam and GOG, and SilentPatch restores water reflections, makes the VSync option work and fixes crashes with the 64-bit executable (https://github.com/CookiePLMonster/SilentPatchFarCry)."
+      ],
+      "cons": [
+       "Online services for the PC game were shut down by Ubisoft in 2022 (https://www.techradar.com/news/ubisoft-has-shut-down-online-multiplayer-for-90-games-and-theres-a-few-surprises).",
+       "Without community fixes it has broken reflections on Windows versions after XP (https://github.com/CookiePLMonster/SilentPatchFarCry)."
+      ],
+      "verdict": "The version to play: the original game, cheap and fixable on any modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry Instincts Predator (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Graphically enhanced versions of Instincts and Evolution on one disc (https://www.wikiwand.com/en/articles/Far_Cry_Instincts).",
+       "Keeps the console line's feral powers and map editor."
+      ],
+      "cons": [
+       "A reworked, more linear game with a changed story rather than the PC original (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "verdict": "For console players who want the Instincts take; see the Instincts entry.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry Instincts (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Adds feral speed, night vision and melee attacks, traps and claymores, and a map editor (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "cons": [
+       "Original Xbox Live closed in 2010; online play only works through the fan-run Insignia service (https://www.wikiwand.com/en/articles/Far_Cry_Instincts).",
+       "Superseded by the enhanced Predator release on Xbox 360."
+      ],
+      "verdict": "Only for original Xbox collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Install SilentPatch and launch the 64-bit executable for the most stable experience on current Windows (https://github.com/CookiePLMonster/SilentPatchFarCry)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5831,
+    "best": {
+     "name": "Far Cry Instincts Predator (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "Ubisoft Montreal's console version of Far Cry, rebuilt for the original Xbox. The setting and hero are the same, but the levels are more linear because of the hardware, and the story is changed around an implant that gives Jack Carver feral abilities: sprinting, seeing in the dark, tracking by scent and brutal melee (https://www.wikiwand.com/en/articles/Far_Cry_Instincts). It also added a map editor with sharing over Xbox Live. Instincts Predator on Xbox 360 bundles a graphically enhanced version of it with Evolution, so it is the better buy (https://www.wikiwand.com/en/articles/Far_Cry_Instincts).",
+    "pros": [
+     "Feral powers make it play differently from the PC game rather than as a cut-down port.",
+     "The map editor lets players build maps with vehicles, buildings and terrain changes (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+    ],
+    "cons": [
+     "Much less open than the PC original (https://www.wikiwand.com/en/articles/Far_Cry_Instincts).",
+     "The feral power story makes the plot sillier than Crytek's."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry Instincts Predator (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Enhanced graphics, and Evolution included on the same disc (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "cons": [
+       "Maps made in the Xbox version cannot be transferred to it (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "verdict": "The pick: two games for the price of one, in better shape.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry Instincts (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, playable online again through the Insignia revival service (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "cons": [
+       "Older graphics and no Evolution; official Xbox Live ended in 2010 (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "verdict": "Only for original Xbox owners or Insignia multiplayer.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: an interesting alternate take, but the PC Far Cry is the real first game and Far Cry 3 onward ignore this line.",
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 22584,
+    "best": {
+     "name": "Far Cry Instincts Predator (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "A shorter sequel to Instincts with a new story: Jack Carver is framed for an ambush and goes after Semeru, a rebel leader whose warriors also have feral powers (https://www.wikiwand.com/en/articles/Far_Cry_Instincts). It adds weapons, vehicles, a bonus multiplayer mode and an expanded map editor, but the campaign is considerably shorter than Instincts' (https://www.wikiwand.com/en/articles/Far_Cry_Instincts). It came out on Xbox on the same day as Instincts Predator for Xbox 360, which includes it, and was later remade for Wii as Far Cry Vengeance (https://www.wikiwand.com/en/articles/Far_Cry_Instincts).",
+    "pros": [
+     "New weapons and vehicles on top of the Instincts formula.",
+     "A bigger map editor than the first Instincts."
+    ],
+    "cons": [
+     "A short campaign that plays like an expansion (https://www.wikiwand.com/en/articles/Far_Cry_Instincts).",
+     "Little that changes the Instincts formula."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry Instincts Predator (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Evolution with enhanced graphics, sold together with Instincts (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "cons": [
+       "Lacks the extra levels added in the Wii remake (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "verdict": "The pick: best looking, and Instincts comes with it.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry Instincts: Evolution (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The original release with its full map editor."
+      ],
+      "cons": [
+       "Not compatible with Xbox 360 backward compatibility (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "verdict": "Only for original Xbox setups.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry Vengeance (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Additional levels, weapons and vehicles (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "cons": [
+       "The lowest-rated game in the series (49 in the data), with reworked pointer controls."
+      ],
+      "verdict": "Not recommended; see the Vengeance entry.",
+      "avoid": "A weak remake on weaker hardware; the Xbox 360 Predator disc is the better way to play Evolution."
+     }
+    ],
+    "skip": "Fine to skip: a short add-on to Instincts with no bearing on the rest of the series.",
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 4854,
+    "best": {
+     "name": "Far Cry Instincts Predator (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "A Wii remake of Instincts: Evolution, released in December 2006 in North America, with additional levels, weapons and vehicles and controls reworked for the Wii Remote (https://www.wikiwand.com/en/articles/Far_Cry_Instincts). It scores 49 in the data, the lowest in the series. The extra content does not make up for the weaker hardware, so Evolution is better played in the Xbox 360 Predator compilation.",
+    "pros": [
+     "Extra levels, weapons and vehicles over Evolution (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+    ],
+    "cons": [
+     "The worst-reviewed Far Cry by a wide margin.",
+     "Built on a short campaign that was already the weakest of the Instincts games."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry Instincts Predator (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Evolution with enhanced graphics, plus Instincts on the same disc (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "cons": [
+       "Lacks Vengeance's added levels (https://www.wikiwand.com/en/articles/Far_Cry_Instincts)."
+      ],
+      "verdict": "The way to play this story.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry Vengeance (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The only version with the extra levels and pointer aiming."
+      ],
+      "cons": [
+       "Weaker visuals and the series' lowest reception."
+      ],
+      "verdict": "Only for Wii completists.",
+      "avoid": "A poorly received remake; Predator on Xbox 360 offers the same story in better form."
+     }
+    ],
+    "skip": "Skip it: a remake of the weakest Instincts game, and the lowest-rated entry in the series.",
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 361,
+    "best": {
+     "name": "Far Cry 2: Fortune's Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Ubisoft Montreal's first in-house Far Cry has nothing to do with the first game: a mercenary arrives in an unnamed central African country to kill an arms dealer, the Jackal, and catches malaria. It is a harsh, systemic game with weapons that jam and degrade, fire that spreads through dry grass, buddies who can die for good and no safe zones. It divided players at launch and has since become a cult favourite. Fortune's Edition is the complete PC release with the Fortunes Pack (three weapons, two vehicles and multiplayer maps), sold DRM-free on GOG (https://gog.com/game/far_cry_2_fortunes_edition).",
+    "pros": [
+     "Fire propagation and weapon decay make every fight unpredictable.",
+     "The map, compass and GPS are physical objects in Jack's hands, so the game rarely leaves first person."
+    ],
+    "cons": [
+     "Checkpoints respawn almost immediately, so the same roads must be fought through again and again.",
+     "Malaria attacks and long drives make it slow and repetitive for many players."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry 2: Fortune's Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the Fortunes Pack, patched to the latest version and DRM-free on GOG (https://gog.com/game/far_cry_2_fortunes_edition).",
+       "Higher resolutions and frame rates than the PS3 and Xbox 360 versions on any modern PC."
+      ],
+      "cons": [
+       "Online services were shut down in 2022 (https://www.techradar.com/news/ubisoft-has-shut-down-online-multiplayer-for-90-games-and-theres-a-few-surprises); the GOG version lists multiplayer as LAN only (https://gog.com/game/far_cry_2_fortunes_edition)."
+      ],
+      "verdict": "The pick: the complete game, often a few dollars on sale.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 2 (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Plays well on a controller."
+      ],
+      "cons": [
+       "Capped at console resolution and frame rate of 2008.",
+       "The Fortunes Pack content was a separate download on console."
+      ],
+      "verdict": "Only for players without a PC.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 529,
+    "best": {
+     "name": "Far Cry 3 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Jason Brody, on holiday with his friends in the Rook Islands, is captured by the pirate Vaas and has to turn into a killer to save them. Far Cry 3 is the template for the modern series: radio towers, outposts, hunting for crafting upgrades, a skill tree and a villain who dominates the marketing. It is the highest-rated game in the data. The PC original is the most complete version, with the co-op campaign and multiplayer that the 2018 Classic Edition for PS4 and Xbox One cut (https://pushsquare.com/reviews/ps4/far_cry_3_classic_edition). Since January 2026, though, the Classic Edition runs at 60fps on PS5 and Xbox Series (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console), which makes it a strong console choice, and Switch 2 versions are planned for spring 2027 (https://www.gematsu.com/2026/09/far-cry-3-classic-edition-and-far-cry-3-blood-dragon-classic-edition-coming-to-switch-2-in-spring-2027).",
+    "pros": [
+     "Vaas and the first island are the series' best-remembered villain and setting.",
+     "Taking outposts undetected with a bow, rocks and takedowns is still satisfying."
+    ],
+    "cons": [
+     "The story loses its focus once Vaas leaves and the second island begins.",
+     "Crafting wallets and holsters from animal skins turns early hours into hunting chores."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry 3 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Keeps the four-player co-op campaign and competitive multiplayer missing from the Classic Edition (https://pushsquare.com/reviews/ps4/far_cry_3_classic_edition).",
+       "Frame rate and resolution are limited only by the hardware."
+      ],
+      "cons": [
+       "Requires Ubisoft Connect, even when bought on Steam."
+      ],
+      "verdict": "The pick for anyone with a PC: the complete game at its best.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 3 Classic Edition (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Runs more smoothly and consistently than the PS3 original, with a modest graphical upgrade (https://pushsquare.com/reviews/ps4/far_cry_3_classic_edition).",
+       "A free update on 21 January 2026 brought 60fps on PS5, PS5 Pro and Xbox Series (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console)."
+      ],
+      "cons": [
+       "Single player only: co-op and multiplayer were dropped (https://pushsquare.com/reviews/ps4/far_cry_3_classic_edition).",
+       "Push Square found aiming harder than it should be because of a large stick dead zone (https://pushsquare.com/reviews/ps4/far_cry_3_classic_edition)."
+      ],
+      "verdict": "The console pick, ideally on PS5 or Xbox Series for the 60fps update.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 3 Classic Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Announced for spring 2027, the first time the game will be portable (https://www.gematsu.com/2026/09/far-cry-3-classic-edition-and-far-cry-3-blood-dragon-classic-edition-coming-to-switch-2-in-spring-2027)."
+      ],
+      "cons": [
+       "Not out yet; frame rate and resolution have not been detailed."
+      ],
+      "verdict": "Worth waiting for only if playing handheld matters.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 3 (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the co-op mode the Classic Edition lacks."
+      ],
+      "cons": [
+       "Struggles to hold 30fps (https://pushsquare.com/reviews/ps4/far_cry_3_classic_edition)."
+      ],
+      "verdict": "Superseded by the Classic Edition on console.",
+      "avoid": "The weakest-performing version; the Classic Edition is the same campaign running far better."
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2001,
+    "best": {
+     "name": "Far Cry 3: Blood Dragon (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A standalone, roughly five-hour spin-off on Far Cry 3's engine that parodies 1980s action films: cyborg commando Rex Power Colt fights neon dragons on a synthwave island. It keeps the outpost and tower structure but strips out the crafting grind. The original PC release plays at whatever frame rate the hardware allows. The Classic Edition for PS4, Xbox One and PC adds nothing of note and launched at 30fps (https://www.destructoid.com/far-cry-3-blood-dragon-classic-edition-feels-dated/), although a January 2026 update brought 60fps on PS5 and Xbox Series (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console). A Switch 2 version is due in spring 2027 (https://www.gematsu.com/2026/09/far-cry-3-classic-edition-and-far-cry-3-blood-dragon-classic-edition-coming-to-switch-2-in-spring-2027).",
+    "pros": [
+     "A short, focused campaign without Far Cry 3's crafting chores.",
+     "Michael Biehn voices Rex, and the jokes land as a loving parody of VHS action films."
+    ],
+    "cons": [
+     "Dark neon visuals make enemies hard to read at times.",
+     "The humour leans on references that will not mean much without a taste for 1980s films."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry 3: Blood Dragon (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Not limited to 30fps like the Classic Edition was at launch (https://www.destructoid.com/far-cry-3-blood-dragon-classic-edition-feels-dated/)."
+      ],
+      "cons": [
+       "Its online services were shut down in 2022 (https://www.techradar.com/news/ubisoft-has-shut-down-online-multiplayer-for-90-games-and-theres-a-few-surprises), though the game itself is single player."
+      ],
+      "verdict": "The pick: the original release, cheap and smooth.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 3: Blood Dragon Classic Edition (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Sold standalone at $14.99 and included in the Far Cry 6 Season Pass (https://www.destructoid.com/far-cry-3-blood-dragon-classic-edition-feels-dated/).",
+       "60fps on PS5, PS5 Pro and Xbox Series since 21 January 2026 (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console)."
+      ],
+      "cons": [
+       "Destructoid found the aiming sluggish and saw no meaningful upgrades over the original (https://www.destructoid.com/far-cry-3-blood-dragon-classic-edition-feels-dated/).",
+       "Still 30fps on PS4 and Xbox One hardware."
+      ],
+      "verdict": "The console pick, on PS5 or Xbox Series only.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 3: Blood Dragon (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original console release, sold digitally."
+      ],
+      "cons": [
+       "Online services ended in 2022 (https://www.techradar.com/news/ubisoft-has-shut-down-online-multiplayer-for-90-games-and-theres-a-few-surprises).",
+       "Older hardware with lower performance than the Classic Edition on current consoles."
+      ],
+      "verdict": "Superseded on console by the Classic Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 6801,
+    "best": {
+     "name": "Far Cry 4 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Ajay Ghale returns to the Himalayan country of Kyrat to scatter his mother's ashes and ends up in a civil war against the self-styled king Pagan Min. It is Far Cry 3's structure with more verticality (a grappling hook, a gyrocopter, elephants to ride), a world that is better to explore, and online co-op for the whole map. The PC version gives the best image and frame rate. On consoles, the PS4 and Xbox One versions run at 60fps on PS5, PS5 Pro and Xbox Series since a free update in April 2025 (https://news.ubisoft.com/en-us/article/3794D3iudWGpJc13tBnLNR/far-cry-4-free-60-fps-patch-out-now-on-current-gen-consoles), which makes them a close second.",
+    "pros": [
+     "The grappling hook and gyrocopter make Kyrat's mountains fun to cross.",
+     "Pagan Min is a more playful villain than Vaas, and the alternate early ending is a well-known secret."
+    ],
+    "cons": [
+     "Structurally very close to Far Cry 3, with the same towers and outposts.",
+     "The two rebel leaders' choices are both unpleasant, which some find more frustrating than interesting."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry 4 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Unlocked frame rate and higher settings than any console version."
+      ],
+      "cons": [
+       "Requires Ubisoft Connect."
+      ],
+      "verdict": "The pick for PC players.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 4 (PS4 / Xbox One, on PS5 or Xbox Series)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Free 60fps update on PS5, PS5 Pro and Xbox Series since 29 April 2025 (https://news.ubisoft.com/en-us/article/3794D3iudWGpJc13tBnLNR/far-cry-4-free-60-fps-patch-out-now-on-current-gen-consoles)."
+      ],
+      "cons": [
+       "Still a 30fps game on PS4 and Xbox One hardware."
+      ],
+      "verdict": "The console pick, now nearly as smooth as PC.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 4 (PS3 / Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The same campaign."
+      ],
+      "cons": [
+       "Last-generation hardware with reduced visuals and performance."
+      ],
+      "verdict": "Only if nothing newer is available.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 13182,
+    "best": {
+     "name": "Far Cry Primal (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A Stone Age spin-off set in 10,000 BC that reuses much of Far Cry 4's map: the hunter Takkar rebuilds his tribe, fights rival tribes with spears, bows and clubs, and tames animals such as wolves, sabretooth tigers and an owl that scouts ahead. There are no guns or vehicles, and the characters speak an invented language. PC gives the best performance; the PS4 and Xbox One versions gained a 60fps mode on PS5, PS5 Pro and Xbox Series on 21 January 2026 (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console).",
+    "pros": [
+     "Taming and commanding beasts, plus scouting with the owl, gives it a unique toolset in the series.",
+     "The prehistoric setting and invented language make it the most distinctive-looking spin-off."
+    ],
+    "cons": [
+     "Melee and bow combat gets repetitive without the variety of firearms.",
+     "A thin story with little of the series' villain-led drama."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry Primal (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Highest resolution and frame rate."
+      ],
+      "cons": [
+       "Requires Ubisoft Connect."
+      ],
+      "verdict": "The pick for PC players.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry Primal (PS4 / Xbox One, on PS5 or Xbox Series)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Free 60fps update on PS5, PS5 Pro and Xbox Series since 21 January 2026 (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console)."
+      ],
+      "cons": [
+       "30fps on PS4 and Xbox One hardware."
+      ],
+      "verdict": "The console pick, on PS5 or Xbox Series.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 28552,
+    "best": {
+     "name": "Far Cry 5 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The series' first American setting: a rookie deputy in Hope County, Montana, faces Joseph Seed and his doomsday cult, Eden's Gate. It replaced radio towers with exploration and a resistance meter, added hireable specialists (including a dog and a bear) and full-campaign co-op, and introduced the Arcade map editor. PC offers the best performance; on consoles Push Square reports a PS5 frame rate patch for it (https://pushsquare.com/news/2025/02/old-but-not-forgotten-far-cry-new-dawn-gets-60fps-patch-on-ps5). Its ending leads directly into New Dawn.",
+    "pros": [
+     "Removing towers makes discovering Hope County feel more natural than in 3 and 4.",
+     "Guns for Hire and Fangs for Hire, like Boomer the dog, add character and tactics."
+    ],
+    "cons": [
+     "Forced capture sequences pull the player out of the open world when the resistance meter fills.",
+     "The ending is divisive and the cult story never quite commits to its themes."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry 5 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Highest frame rate and settings."
+      ],
+      "cons": [
+       "Requires Ubisoft Connect."
+      ],
+      "verdict": "The pick for PC players.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 5 (PS4 / Xbox One, on PS5 or Xbox Series)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Enhanced with a frame rate patch on PS5 (https://pushsquare.com/news/2025/02/old-but-not-forgotten-far-cry-new-dawn-gets-60fps-patch-on-ps5)."
+      ],
+      "cons": [
+       "30fps on PS4 and Xbox One hardware."
+      ],
+      "verdict": "The console pick, played on PS5 or Xbox Series.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play it before New Dawn, which continues its story and assumes its ending."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 113111,
+    "best": {
+     "name": "Far Cry New Dawn (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A smaller, direct sequel to Far Cry 5, set in Hope County seventeen years after its ending, against the raider twins Mickey and Lou. It adds light RPG systems: enemy levels, weapon tiers, a home base to upgrade and Expeditions to other locations. It is the lowest-scored Ubisoft-era game here (69). On consoles, a February 2025 update brought 60fps to the PS4 version on PS5, while Xbox's FPS Boost was temporarily disabled to make the change (https://pushsquare.com/news/2025/02/old-but-not-forgotten-far-cry-new-dawn-gets-60fps-patch-on-ps5).",
+    "pros": [
+     "A colourful post-apocalyptic take on Far Cry 5's map with improvised weapons.",
+     "Shorter than the numbered games, and it resolves Joseph Seed's story."
+    ],
+    "cons": [
+     "Level-scaled enemies make headshots less decisive than in the rest of the series.",
+     "Recycles most of Far Cry 5's map and assets."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry New Dawn (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Highest frame rate and settings."
+      ],
+      "cons": [
+       "Requires Ubisoft Connect."
+      ],
+      "verdict": "The pick for PC players.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry New Dawn (PS4 / Xbox One, on PS5 or Xbox Series)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "60fps on PS5 since February 2025 (https://pushsquare.com/news/2025/02/old-but-not-forgotten-far-cry-new-dawn-gets-60fps-patch-on-ps5)."
+      ],
+      "cons": [
+       "On Xbox Series the FPS Boost option was temporarily disabled when the update arrived (https://pushsquare.com/news/2025/02/old-but-not-forgotten-far-cry-new-dawn-gets-60fps-patch-on-ps5)."
+      ],
+      "verdict": "The console pick, best on PS5.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: worth it only after Far Cry 5 for the end of the Seed story; the RPG level system is a weaker fit for Far Cry.",
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 126290,
+    "best": {
+     "name": "Far Cry 6 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Dani Rojas joins a guerrilla uprising against Antón Castillo (Giancarlo Esposito), dictator of the Caribbean island of Yara. It is the largest map in the series, with improvised 'resolver' weapons, the Supremo backpack and third-person camps. On PC it has ray-traced reflections and shadows and contrast adaptive sharpening; PS5 and Xbox Series X reach about 1800p at a steady 60fps, Series S runs at 1440p, and PS5, Series X and PC can install a 26GB HD texture pack (https://wccftech.com/new-far-cry-6-pc-console-comparison-shows-solid-performance-across-all-platforms-faster-loading-on-ps5-slight-resolution-advantage-on-xsx/). The PS4 and Xbox One versions lack the better LODs, draw distance and HD textures (https://www.techradar.com/news/far-cry-6-on-ps5-and-xbox-series-x-wont-feature-ray-tracing).",
+    "pros": [
+     "Esposito's Castillo is a strong presence whenever he is on screen.",
+     "Yara is the biggest and most varied Far Cry map."
+    ],
+    "cons": [
+     "Weapon damage types and gear rarity add busywork to the shooting.",
+     "Long and padded: 25 hours for the main story."
+    ],
+    "versions": [
+     {
+      "name": "Far Cry 6 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only version with ray tracing, plus CAS sharpening and 4K with FSR (https://wccftech.com/new-far-cry-6-pc-console-comparison-shows-solid-performance-across-all-platforms-faster-loading-on-ps5-slight-resolution-advantage-on-xsx/)."
+      ],
+      "cons": [
+       "Some HD textures may not load correctly on GPUs with less than about 11GB of VRAM (https://wccftech.com/new-far-cry-6-pc-console-comparison-shows-solid-performance-across-all-platforms-faster-loading-on-ps5-slight-resolution-advantage-on-xsx/).",
+       "Requires Ubisoft Connect."
+      ],
+      "verdict": "The pick for a capable gaming PC.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 6 (PS5 / Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Steady 60fps at a dynamic 4K averaging about 1800p, with the HD texture pack on PS5 and Series X; PS5 loads fastest (https://wccftech.com/new-far-cry-6-pc-console-comparison-shows-solid-performance-across-all-platforms-faster-loading-on-ps5-slight-resolution-advantage-on-xsx/)."
+      ],
+      "cons": [
+       "No ray tracing (https://www.techradar.com/news/far-cry-6-on-ps5-and-xbox-series-x-wont-feature-ray-tracing); Series S drops to 1440p and slightly lower draw distance (https://wccftech.com/new-far-cry-6-pc-console-comparison-shows-solid-performance-across-all-platforms-faster-loading-on-ps5-slight-resolution-advantage-on-xsx/)."
+      ],
+      "verdict": "The console pick, and very close to PC.",
+      "avoid": null
+     },
+     {
+      "name": "Far Cry 6 (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The same content."
+      ],
+      "cons": [
+       "Lower LODs, draw distance and textures than the current-generation versions (https://www.techradar.com/news/far-cry-6-on-ps5-and-xbox-series-x-wont-feature-ray-tracing)."
+      ],
+      "verdict": "Only for players still on PS4 or Xbox One.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The Far Cry 6 Season Pass includes Far Cry 3: Blood Dragon Classic Edition (https://www.destructoid.com/far-cry-3-blood-dragon-classic-edition-feels-dated/)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "Starts with the series' high point and leaves the oldest and most divisive games for those already hooked.",
+    "games": [
+     {
+      "game_id": 529,
+      "note": "The template for the modern series."
+     },
+     {
+      "game_id": 2001,
+      "note": "A short palate cleanser on the same engine."
+     },
+     {
+      "game_id": 6801,
+      "note": null
+     },
+     {
+      "game_id": 28552,
+      "note": null
+     },
+     {
+      "game_id": 113111,
+      "note": "Direct sequel to Far Cry 5; optional."
+     },
+     {
+      "game_id": 126290,
+      "note": null
+     },
+     {
+      "game_id": 13182,
+      "note": "For a change of pace: no guns."
+     },
+     {
+      "game_id": 361,
+      "note": "The cult classic, harsher and slower."
+     },
+     {
+      "game_id": 306,
+      "note": "For history; the PC original."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "The numbered Far Cry games share no story apart from Far Cry 5 leading into New Dawn, so order matters less than how each game has aged. Far Cry 3 is the best-reviewed and set the formula, so it is the best introduction. The 2004 original and Far Cry 2 are worth playing, but their checkpoint saves, mutants and respawning checkpoints are a harder sell to someone new, and the Instincts console line can be left out."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Shows how the series went from Crytek's tech showcase to Ubisoft's open-world formula.",
+    "games": [
+     {
+      "game_id": 306,
+      "note": null
+     },
+     {
+      "game_id": 5831,
+      "note": "Console rework of Far Cry."
+     },
+     {
+      "game_id": 22584,
+      "note": null
+     },
+     {
+      "game_id": 4854,
+      "note": "Wii remake of Evolution."
+     },
+     {
+      "game_id": 361,
+      "note": null
+     },
+     {
+      "game_id": 529,
+      "note": null
+     },
+     {
+      "game_id": 2001,
+      "note": null
+     },
+     {
+      "game_id": 6801,
+      "note": null
+     },
+     {
+      "game_id": 13182,
+      "note": null
+     },
+     {
+      "game_id": 28552,
+      "note": null
+     },
+     {
+      "game_id": 113111,
+      "note": null
+     },
+     {
+      "game_id": 126290,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The PS4 and Xbox One versions of Far Cry 3, Blood Dragon, 4, Primal and New Dawn only run at 60fps on PS5 or Xbox Series after their free updates, so install the latest patch before playing (https://news.ubisoft.com/en-us/article/4MfNeJwzHOgosbS4JfJZ39/3-far-cry-classics-now-run-at-60fps-on-console; https://news.ubisoft.com/en-us/article/3794D3iudWGpJc13tBnLNR/far-cry-4-free-60-fps-patch-out-now-on-current-gen-consoles)."
+  ],
+  "fun_facts": [
+   "Ubisoft has also announced a live-action Far Cry series (https://www.nme.com/news/gaming-news/far-cry-7-assassins-creed-ghost-recon-release-dates-ubisoft-3946688)."
+  ],
+  "uncertain": [
+   "Far Cry VR (2021) is left out: no sources were checked for it.",
+   "Whether Far Cry 5 on Xbox Series has FPS Boost or a native 60fps update; only a PS5 frame rate patch was confirmed (Push Square).",
+   "Exact PC differences between the original Blood Dragon and its Classic Edition on PC.",
+   "Whether Far Cry 2, Far Cry 3 and Instincts Predator are playable through Xbox One and Series backward compatibility.",
+   "Whether Far Cry 3 Classic Edition includes the original's single-player DLC.",
+   "Switch 2 frame rate, resolution and price for Far Cry 3 and Blood Dragon (spring 2027).",
+   "Far Cry 7: not formally announced; Ubisoft only confirmed a new Far Cry before the end of March 2029 and two projects in development.",
+   "The Wikipedia page for Far Cry Instincts could not be fetched; Instincts line facts come from the Wikiwand mirror.",
+   "PCGamingWiki pages were not checked; PC claims about Ubisoft Connect requirements and frame rates are general rather than sourced."
+  ]
+ }
+]
