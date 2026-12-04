@@ -1,0 +1,683 @@
+[
+ {
+  "id": 2052,
+  "franchise": "Jak and Daxter",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Naughty Dog's PS2 series about Jak, a young hero, and Daxter, his friend turned into a talking ottsel. It began as a bright 3D platformer (The Precursor Legacy, 2001), turned into darker open-city action games with guns and vehicles (Jak II and Jak 3), and ended its Naughty Dog run with a combat racer, Jak X. Two PSP games by other studios followed: Ready at Dawn's Daxter, set between the first two games, and High Impact Games' The Lost Frontier. The trilogy has been remastered for PS3 and Vita by Mass Media (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection), emulated on PS4 with Jak X in 2017 (https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4), and every game in the series is now playable on PS4 and PS5, including both PSP games since 2024 (https://www.pushsquare.com/news/2024/06/soon-all-of-the-main-jak-and-daxter-games-will-be-playable-on-ps5-ps4). In April 2026 the fan-made OpenGOAL project completed native PC ports of all three main games, which need an original copy of each game to run (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports). No new Jak game has been made since 2009.",
+  "evolution": [
+   {
+    "period": "2001",
+    "title": "A seamless platformer",
+    "text": "The Precursor Legacy put a whole world on the PS2 without loading screens between areas, built around collecting power cells. Naughty Dog wrote the game in its own Lisp-based language, GOAL, which is where the OpenGOAL port gets its name (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports)."
+   },
+   {
+    "period": "2003-2005",
+    "title": "Haven City and the darker sequels",
+    "text": "Jak II gave Jak a voice, guns and a grudge, and moved the series into an open city with vehicles and missions. Jak 3 took the same structure into the desert and finished the story, and Jak X turned the cast into a vehicle combat racer with online play on PS2."
+   },
+   {
+    "period": "2006-2009",
+    "title": "Handheld spin-offs",
+    "text": "With Naughty Dog moving to Uncharted, the PSP got two games by other studios. Ready at Dawn's Daxter was well received (https://www.pushsquare.com/reviews/psp/daxter); High Impact Games' The Lost Frontier, also on PS2, was not (https://www.pushsquare.com/reviews/psp/jak_and_daxter_the_lost_frontier)."
+   },
+   {
+    "period": "2012-2017",
+    "title": "HD collection and PS2 Classics",
+    "text": "Mass Media's Jak and Daxter Collection brought the trilogy to PS3 in 2012 at 720p and 60fps, and to Vita in 2013 at around 30fps (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection). In 2017 the trilogy and Jak X came to PS4 as emulated PS2 Classics with 1080p up-rendering and trophies; Jak X lost its online modes (https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4)."
+   },
+   {
+    "period": "2024-2026",
+    "title": "PS Plus Premium and OpenGOAL",
+    "text": "The Lost Frontier (March 2024) and Daxter (June 2024) came to PS4 and PS5 with rewind and quick saves (https://store.playstation.com/en-us/concept/10007600; https://store.playstation.com/en-us/concept/10005947), and The Precursor Legacy was re-released in December 2024 on Sony's newer emulator with a new trophy list (https://store.playstation.com/concept/10010137; https://opencritic.com/news/9795/ps-plus-premium-subscribers-have-15-new-games-to-play-for-december-2024). On PC, OpenGOAL finished Jak II in 2023 and Jak 3 in April 2026, completing the trilogy (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1528,
+   "why": "The Precursor Legacy is the start of the story, the most approachable game and the one with the best modern versions: OpenGOAL on PC, the PS3 collection, or the December 2024 PS5 release with rewind (https://store.playstation.com/concept/10010137). Jak II begins with a big change in tone and difficulty, so it is worth seeing where Jak and Daxter started first."
+  },
+  "games": [
+   {
+    "game_id": 1528,
+    "best": {
+     "name": "Jak and Daxter: The Precursor Legacy (PC, OpenGOAL fan port)",
+     "platforms": [
+      "PC",
+      "Linux",
+      "Mac"
+     ]
+    },
+    "why": "Naughty Dog's first PS2 game is a bright, collect-a-thon 3D platformer: Jak explores a seamless world of villages, jungles and caves, gathering power cells to cure his friend Daxter, who has been turned into an ottsel by Dark Eco. It has almost no loading between areas and a light, comic tone that the sequels drop. It exists in more versions than any other Jak game. The OpenGOAL port is the best of them: it is the only one of the three OpenGOAL ports that its developers no longer call a beta (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports), and it adds settings, ultrawide and mods on top of a native PC build (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/). It needs the PS2 disc, though. Without a PC, the PS3 collection is the steadiest console version, and on PS5 the December 2024 re-release with rewind and the newer emulator is better than the 2017 PS4 release (https://store.playstation.com/concept/10010137; https://www.playstationlifestyle.net/2024/12/20/ps2-classic-jak-and-daxter-on-ps5-improved-sony-new-emulator/).",
+    "pros": [
+     "One continuous world with no loading screens between areas, unusual for 2001.",
+     "Short and approachable: power cells, orbs and scout flies give clear goals.",
+     "Daxter's commentary gives the game its humour without the darker tone of the sequels."
+    ],
+    "cons": [
+     "Jak himself never speaks, so the story is thin next to Jak II and Jak 3.",
+     "Collecting every orb for 100 percent can drag in the later areas."
+    ],
+    "versions": [
+     {
+      "name": "Jak and Daxter: The Precursor Legacy (PC, OpenGOAL fan port)",
+      "platforms": [
+       "PC",
+       "Linux",
+       "Mac"
+      ],
+      "best": true,
+      "pros": [
+       "A native port rebuilt from the decompiled game code, not emulation, running on Windows, Linux and Mac (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports).",
+       "More settings, ultrawide support and mods, with fewer bugs than emulation (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/).",
+       "The only OpenGOAL port out of beta as of April 2026 (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports).",
+       "A fan mod, Teamruns, adds couch co-op and online play in a shared world, plus speedrun leaderboards (https://gamesradar.com/games/platformer/after-23-long-years-jak-and-daxter-fans-do-what-sony-wont-and-port-the-classic-ps2-game-to-pc-now-with-local-and-online-multiplayer)."
+      ],
+      "cons": [
+       "Fan-made and unofficial: it needs a legally obtained copy of the original PS2 game, dumped to a disc image, to run (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/)."
+      ],
+      "verdict": "The best way to play for anyone with a PC and an original PS2 disc.",
+      "avoid": null
+     },
+     {
+      "name": "Jak and Daxter: The Precursor Legacy (PS5, 2024 re-release)",
+      "platforms": [
+       "PS5",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Re-released on 10 December 2024 with up-rendering, rewind, quick save and video filters, and included in PS Plus Premium (https://store.playstation.com/concept/10010137).",
+       "A new trophy list (https://opencritic.com/news/9795/ps-plus-premium-subscribers-have-15-new-games-to-play-for-december-2024), and noticeably higher resolution than the earlier PS5 release after Sony's emulator updates (https://www.playstationlifestyle.net/2024/12/20/ps2-classic-jak-and-daxter-on-ps5-improved-sony-new-emulator/)."
+      ],
+      "cons": [
+       "Still emulation of the PS2 game rather than a remaster like the PS3 collection.",
+       "Bought separately from the 2017 PS4 bundle, at 9.99 dollars before discounts (https://store.playstation.com/concept/10010137)."
+      ],
+      "verdict": "The pick on PS5, or for PS Plus Premium subscribers.",
+      "avoid": null
+     },
+     {
+      "name": "Jak and Daxter: The Precursor Legacy (PS3, Jak and Daxter Collection)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Mass Media's remaster runs at 720p and usually a fixed 60fps, with trophies (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "Sold as one collection with the other two games of the trilogy."
+      ],
+      "cons": [
+       "Capped at 720p; the optional stereoscopic 3D mode drops to 30fps (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "Needs a PS3; it is not playable on PS4 or PS5."
+      ],
+      "verdict": "The most consistent console version of the trilogy: a stable 60fps without emulation quirks.",
+      "avoid": null
+     },
+     {
+      "name": "Jak and Daxter: The Precursor Legacy (PS4, PS2 Classic)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Emulated PS2 version with 1080p up-rendering and trophies, released on 28 November 2017 and playable on PS5 (https://www.playstation.com/en-us/games/jak-and-daxter-ps4/; https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4).",
+       "Looks sharper than the PS3 remaster in Push Square's comparison (https://www.pushsquare.com/news/2017/08/video_heres_how_jak_and_daxter_scrubs_up_on_ps4)."
+      ],
+      "cons": [
+       "The frame rate is not smooth even on a PS4 Pro (https://www.pushsquare.com/news/2017/08/video_heres_how_jak_and_daxter_scrubs_up_on_ps4).",
+       "Superseded on PS5 by the 2024 re-release, which adds rewind and quick saves (https://store.playstation.com/concept/10010137)."
+      ],
+      "verdict": "Fine on a PS4 or PS5 without a PS3, but it is the older emulation and less stable than the PS3 remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Jak and Daxter: The Precursor Legacy (PS Vita, Jak and Daxter Collection)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The whole trilogy portable, with extra trophies and touch screen options for some minigames (https://www.pushsquare.com/reviews/psvita/jak_and_daxter_collection)."
+      ],
+      "cons": [
+       "Runs at an unlocked frame rate of around 30fps instead of the PS3's 60 (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "L2 and R2 are moved to the rear touch pad, and rear touches that bring up the HUD or a first-person view cannot be turned off, so a stray finger can stop Jak mid-jump (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/).",
+       "The first game survives the move best of the three thanks to its cartoon style (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/)."
+      ],
+      "verdict": "Only if portability matters more than frame rate; the PS3 version is the same content played better.",
+      "avoid": "The weakest way to play the trilogy: half the PS3's frame rate and rear-touch inputs that cause accidental deaths."
+     },
+     {
+      "name": "Jak and Daxter: The Precursor Legacy (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with nothing changed or cut, and still the reference that the PS3 remaster, the PS4 emulation and the OpenGOAL port are all built from."
+      ],
+      "cons": [
+       "Standard definition only, and it needs PS2 hardware or a PS3 that plays PS2 discs."
+      ],
+      "verdict": "For original hardware setups; the disc is also what the OpenGOAL PC port needs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On PS5, buy or download the December 2024 version rather than the 2017 PS4 bundle copy: it has rewind and quick saves, and its own trophy list (https://store.playstation.com/concept/10010137; https://opencritic.com/news/9795/ps-plus-premium-subscribers-have-15-new-games-to-play-for-december-2024).",
+     "For OpenGOAL, the game must be dumped from a PS2 disc to an image; PC Gamer points to most Blu-ray drives with a tool such as MPF or ImgBurn (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/)."
+    ],
+    "fun_facts": [],
+    "requires": "The OpenGOAL version requires an original PS2 copy of the game to dump."
+   },
+   {
+    "game_id": 1529,
+    "best": {
+     "name": "Jak II (PS3, Jak and Daxter Collection)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A hard reset of the series: Jak is dragged into Haven City, a dystopian city ruled by Baron Praxis, and the game becomes a darker open-city action game with guns, hover vehicles, a talking hero and a much stiffer challenge. It is the series' biggest game and divides fans over its difficulty and city driving. The PS3 collection is the best pick here: a fixed 60fps at 720p with trophies (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection). The OpenGOAL port is close behind and may pass it, but as of April 2026 its developers still listed Jak II as having audio and graphical issues (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports). The Vita version suffers most in this game, with frame rate problems that the PS3 version mostly avoids (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/).",
+    "pros": [
+     "Haven City is a large hub with missions, races and side activities that the first game lacked.",
+     "Gunplay and the Dark Jak transformation add combat depth.",
+     "A full voiced story with a memorable villain in Baron Praxis."
+    ],
+    "cons": [
+     "Checkpoint placement in some missions is harsh, and several escort and timed missions are infamous.",
+     "Crossing the city on hover vehicles between missions gets repetitive."
+    ],
+    "versions": [
+     {
+      "name": "Jak II (PS3, Jak and Daxter Collection)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Mass Media's remaster runs at 720p and usually a fixed 60fps, with trophies (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "Sold as one collection with the other two games of the trilogy.",
+       "Avoids most of the frame rate problems the Vita port shows in this game (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/)."
+      ],
+      "cons": [
+       "Capped at 720p; the optional stereoscopic 3D mode drops to 30fps (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "Needs a PS3; it is not playable on PS4 or PS5."
+      ],
+      "verdict": "The most consistent console version of the trilogy: a stable 60fps without emulation quirks.",
+      "avoid": null
+     },
+     {
+      "name": "Jak II (PC, OpenGOAL fan port)",
+      "platforms": [
+       "PC",
+       "Linux",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "A native port rebuilt from the decompiled game code, not emulation, running on Windows, Linux and Mac (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports).",
+       "More settings, ultrawide support and mods, with fewer bugs than emulation (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/).",
+       "Completable from start to finish, according to its developers (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports)."
+      ],
+      "cons": [
+       "Fan-made and unofficial: it needs a legally obtained copy of the original PS2 game, dumped to a disc image, to run (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/).",
+       "Still in beta as of April 2026, with audio and graphical issues listed (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports)."
+      ],
+      "verdict": "The best way to play for anyone with a PC and an original PS2 disc.",
+      "avoid": null
+     },
+     {
+      "name": "Jak II (PS4, PS2 Classic)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Emulated PS2 version with 1080p up-rendering and trophies, released on 28 November 2017 and playable on PS5 (https://www.playstation.com/en-us/games/jak-and-daxter-ps4/; https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4).",
+       "Looks sharper than the PS3 remaster in Push Square's comparison (https://www.pushsquare.com/news/2017/08/video_heres_how_jak_and_daxter_scrubs_up_on_ps4)."
+      ],
+      "cons": [
+       "The frame rate is not smooth even on a PS4 Pro (https://www.pushsquare.com/news/2017/08/video_heres_how_jak_and_daxter_scrubs_up_on_ps4).",
+       "Still runs on Sony's older PS2 emulator, which Push Square says does not play as well as it should (https://www.pushsquare.com/news/2024/06/soon-all-of-the-main-jak-and-daxter-games-will-be-playable-on-ps5-ps4)."
+      ],
+      "verdict": "Fine on a PS4 or PS5 without a PS3, but it is the older emulation and less stable than the PS3 remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Jak II (PS Vita, Jak and Daxter Collection)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The whole trilogy portable, with extra trophies and touch screen options for some minigames (https://www.pushsquare.com/reviews/psvita/jak_and_daxter_collection)."
+      ],
+      "cons": [
+       "Runs at an unlocked frame rate of around 30fps instead of the PS3's 60 (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "L2 and R2 are moved to the rear touch pad, and rear touches that bring up the HUD or a first-person view cannot be turned off, so a stray finger can stop Jak mid-jump (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/).",
+       "Frame rate drops are worst here, with muddy backgrounds and character models at times (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/)."
+      ],
+      "verdict": "Only if portability matters more than frame rate; the PS3 version is the same content played better.",
+      "avoid": "The weakest way to play the trilogy: half the PS3's frame rate and rear-touch inputs that cause accidental deaths."
+     },
+     {
+      "name": "Jak II (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with nothing changed or cut, and still the reference that the PS3 remaster, the PS4 emulation and the OpenGOAL port are all built from."
+      ],
+      "cons": [
+       "Standard definition only, and it needs PS2 hardware or a PS3 that plays PS2 discs."
+      ],
+      "verdict": "For original hardware setups; the disc is also what the OpenGOAL PC port needs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The difficulty spike is real: the PS3 and PS4 versions both offer trophies but no rewind, so expect to retry some missions several times."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1530,
+    "best": {
+     "name": "Jak 3 (PS3, Jak and Daxter Collection)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Exiled from Haven City, Jak is left in the desert and taken in by Spargus, a city of wasteland warriors, before returning to a city at war. Jak 3 keeps Jak II's structure but adds desert buggy driving, Light Jak powers and more forgiving checkpoints, and closes the trilogy's story. As with Jak II, the PS3 collection is the safest pick for its stable 60fps (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection). The OpenGOAL port arrived in April 2026 and its developers have since shipped fixes after the beta (https://opengoal.dev/blog/progress-report-q2-2026), so it is the one to watch, but in April it still had known issues (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports). On Vita, Jak 3 looks best of the three but has frame rate trouble and an aspect ratio that crops the edges of the screen (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/).",
+    "pros": [
+     "Wasteland vehicle sections give it a different feel from Jak II.",
+     "Light Jak powers balance the Dark Jak abilities from the previous game.",
+     "Ties up the story threads of the first two games."
+    ],
+    "cons": [
+     "Recycles a lot of Haven City from Jak II.",
+     "Lots of short missions can make the pacing feel fragmented."
+    ],
+    "versions": [
+     {
+      "name": "Jak 3 (PS3, Jak and Daxter Collection)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Mass Media's remaster runs at 720p and usually a fixed 60fps, with trophies (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "Sold as one collection with the other two games of the trilogy."
+      ],
+      "cons": [
+       "Capped at 720p; the optional stereoscopic 3D mode drops to 30fps (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "Needs a PS3; it is not playable on PS4 or PS5."
+      ],
+      "verdict": "The most consistent console version of the trilogy: a stable 60fps without emulation quirks.",
+      "avoid": null
+     },
+     {
+      "name": "Jak 3 (PC, OpenGOAL fan port)",
+      "platforms": [
+       "PC",
+       "Linux",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "A native port rebuilt from the decompiled game code, not emulation, running on Windows, Linux and Mac (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports).",
+       "More settings, ultrawide support and mods, with fewer bugs than emulation (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/).",
+       "Fixes in version 0.3.1 after the beta, including high frame rate and wide aspect ratio bugs (https://opengoal.dev/blog/progress-report-q2-2026)."
+      ],
+      "cons": [
+       "Fan-made and unofficial: it needs a legally obtained copy of the original PS2 game, dumped to a disc image, to run (https://www.pcgamer.com/games/action/the-most-hardcore-jak-and-daxter-heads-in-the-world-have-finished-their-native-pc-ports-of-the-entire-trilogy/).",
+       "The newest OpenGOAL port, released as a beta in April 2026 with audio and graphical issues at the time (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports)."
+      ],
+      "verdict": "The best way to play for anyone with a PC and an original PS2 disc.",
+      "avoid": null
+     },
+     {
+      "name": "Jak 3 (PS4, PS2 Classic)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Emulated PS2 version with 1080p up-rendering and trophies, released on 28 November 2017 and playable on PS5 (https://www.playstation.com/en-us/games/jak-and-daxter-ps4/; https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4).",
+       "Looks sharper than the PS3 remaster in Push Square's comparison (https://www.pushsquare.com/news/2017/08/video_heres_how_jak_and_daxter_scrubs_up_on_ps4)."
+      ],
+      "cons": [
+       "The frame rate is not smooth even on a PS4 Pro (https://www.pushsquare.com/news/2017/08/video_heres_how_jak_and_daxter_scrubs_up_on_ps4).",
+       "Runs on Sony's older PS2 emulator, like Jak II (https://www.pushsquare.com/news/2024/06/soon-all-of-the-main-jak-and-daxter-games-will-be-playable-on-ps5-ps4)."
+      ],
+      "verdict": "Fine on a PS4 or PS5 without a PS3, but it is the older emulation and less stable than the PS3 remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Jak 3 (PS Vita, Jak and Daxter Collection)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The whole trilogy portable, with extra trophies and touch screen options for some minigames (https://www.pushsquare.com/reviews/psvita/jak_and_daxter_collection)."
+      ],
+      "cons": [
+       "Runs at an unlocked frame rate of around 30fps instead of the PS3's 60 (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection).",
+       "L2 and R2 are moved to the rear touch pad, and rear touches that bring up the HUD or a first-person view cannot be turned off, so a stray finger can stop Jak mid-jump (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/).",
+       "An aspect ratio problem cuts off content at the sides and top of the screen (https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/)."
+      ],
+      "verdict": "Only if portability matters more than frame rate; the PS3 version is the same content played better.",
+      "avoid": "The weakest way to play the trilogy: half the PS3's frame rate and rear-touch inputs that cause accidental deaths."
+     },
+     {
+      "name": "Jak 3 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with nothing changed or cut, and still the reference that the PS3 remaster, the PS4 emulation and the OpenGOAL port are all built from."
+      ],
+      "cons": [
+       "Standard definition only, and it needs PS2 hardware or a PS3 that plays PS2 discs."
+      ],
+      "verdict": "For original hardware setups; the disc is also what the OpenGOAL PC port needs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1532,
+    "best": {
+     "name": "Jak X: Combat Racing (PS4, PS2 Classic)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Naughty Dog's last Jak game is a vehicle combat racer set after Jak 3, with the cast of the trilogy and a story told through cutscenes between races. It was released on PS2 with online play, and on PS4 in 2017 as part of the PS2 Classics release with up-rendering and trophies (https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4). The PS4 version is the one playable on current hardware, including PS5, so it is the pick, but it drops online play entirely: multiplayer is split screen on one console only (https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4; https://www.pushsquare.com/news/2017/12/hands_on_jak_x_helps_plug_a_hole_in_ps4s_library). Push Square also found it gets choppy in busy races and has strong rubber-banding (https://www.pushsquare.com/news/2017/12/hands_on_jak_x_helps_plug_a_hole_in_ps4s_library). It was not included in the PS3 or Vita collections (https://www.pushsquare.com/reviews/psvita/jak_and_daxter_collection), and the OpenGOAL team has not started decompiling it (https://opengoal.dev/blog/progress-report-q2-2026).",
+    "pros": [
+     "Continues the story and characters of Jak 3, so it is more than a licensed kart racer.",
+     "Weapons and vehicle upgrades give the races a combat focus."
+    ],
+    "cons": [
+     "Heavy rubber-banding can steal races at the last moment (https://www.pushsquare.com/news/2017/12/hands_on_jak_x_helps_plug_a_hole_in_ps4s_library).",
+     "Online multiplayer, a main feature at launch, is missing from the PS4 version."
+    ],
+    "versions": [
+     {
+      "name": "Jak X: Combat Racing (PS4, PS2 Classic)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "1080p up-rendering and trophies, and playable on PS5 (https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4).",
+       "Runs on current PlayStation hardware without a PS2."
+      ],
+      "cons": [
+       "No online features; multiplayer is split screen only (https://blog.playstation.com/archive/2017/04/03/jak-and-daxter-ps2-classics-coming-to-playstation-4).",
+       "The frame rate drops when races get hectic, even on PS4 Pro (https://www.pushsquare.com/news/2017/12/hands_on_jak_x_helps_plug_a_hole_in_ps4s_library)."
+      ],
+      "verdict": "The pick: the easiest way to play the campaign today.",
+      "avoid": null
+     },
+     {
+      "name": "Jak X: Combat Racing (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with the online modes that were cut from the PS4 version."
+      ],
+      "cons": [
+       "Standard definition only, and needs PS2 hardware; whether its online modes can still connect anywhere was not confirmed."
+      ],
+      "verdict": "Only for original hardware collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a racing spin-off rather than a platformer. Its story epilogue to the trilogy is the main reason to play it, and the 77 score is the lowest of the Naughty Dog games.",
+    "tips": [],
+    "fun_facts": [
+     "The OpenGOAL team says Jak X also uses Naughty Dog's GOAL language, which makes a port possible in principle, but no decompilation has officially started (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports; https://opengoal.dev/blog/progress-report-q2-2026)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1533,
+    "best": {
+     "name": "Daxter (PS5, 2024 re-release)",
+     "platforms": [
+      "PS5",
+      "PS4"
+     ]
+    },
+    "why": "Ready at Dawn's PSP platformer stars Daxter alone and fills the two years between The Precursor Legacy and Jak II: with Jak imprisoned, Daxter takes a job with a pest control company in Haven City while looking for him (https://www.pushsquare.com/reviews/psp/daxter). His bug spray doubles as a hover, with later flamethrower and sonic attachments, and dream sequences parody films such as Indiana Jones and The Matrix (https://www.pushsquare.com/reviews/psp/daxter). On 18 June 2024 it came to PS4 and PS5, its first home console release, with up-rendering, rewind, quick save and filters, in PS Plus Premium or for 9.99 dollars (https://store.playstation.com/en-us/concept/10005947; https://www.gfinityesports.com/news/jak-and-daxter-playable-on-ps5). That version is the pick for its sharper image, rewind and quick saves, though the camera is still the one designed for the PSP's single stick (https://www.pushsquare.com/reviews/psp/daxter).",
+    "pros": [
+     "Tight platforming and a strong hover mechanic, often compared to Super Mario Sunshine's F.L.U.D.D. (https://www.pushsquare.com/reviews/psp/daxter).",
+     "Fills in story that Jak II only mentions."
+    ],
+    "cons": [
+     "Short, at around ten hours with all orbs and dreams (https://www.pushsquare.com/reviews/psp/daxter).",
+     "The camera can get stuck, a legacy of the PSP's single analog stick (https://www.pushsquare.com/reviews/psp/daxter)."
+    ],
+    "versions": [
+     {
+      "name": "Daxter (PS5, 2024 re-release)",
+      "platforms": [
+       "PS5",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Up-rendering, rewind, quick save and custom video filters (https://store.playstation.com/en-us/concept/10005947).",
+       "Trophy support (https://www.gfinityesports.com/news/jak-and-daxter-playable-on-ps5), and included with PS Plus Premium (https://store.playstation.com/en-us/concept/10005947)."
+      ],
+      "cons": [
+       "Emulation of the PSP game, so the camera and controls are still designed for one analog stick."
+      ],
+      "verdict": "The pick for anyone with a PS4 or PS5.",
+      "avoid": null
+     },
+     {
+      "name": "Daxter (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The original handheld release, playable portably."
+      ],
+      "cons": [
+       "Small screen and low resolution; the camera suffers from the single analog stick (https://www.pushsquare.com/reviews/psp/daxter).",
+       "No rewind or quick saves."
+      ],
+      "verdict": "For PSP owners and portable play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1531,
+    "best": {
+     "name": "Jak and Daxter: The Lost Frontier (PS5, 2024 re-release)",
+     "platforms": [
+      "PS5",
+      "PS4"
+     ]
+    },
+    "why": "High Impact Games' last entry sends Jak, Daxter and Keira to the edge of the world to find the source of failing Eco, mixing platforming with sky-pirate ship dogfights and a Dark Daxter brawling mode. It was released on PSP and PS2. Reviews liked the Star Fox-style dogfights and ship upgrades but found the levels sparse and forgettable, the Dark Daxter sections tiresome, and the camera limited to swinging left and right, a legacy of its PSP design that remains in the PS2 port (https://www.pushsquare.com/reviews/psp/jak_and_daxter_the_lost_frontier; https://gamesradar.com/jak-daxter-the-lost-frontier-review). The PS4 and PS5 version released on 19 March 2024 is converted from the PSP game and adds up-rendering, rewind, quick save and filters (https://store.playstation.com/en-us/concept/10007600) plus a trophy list with a platinum (https://pushsquare.com/news/2024/03/jak-and-daxter-the-lost-frontier-unearths-another-retro-platinum-trophy-for-ps5-ps4), so it is the pick, mainly because rewind helps with the tough jumps and fights.",
+    "pros": [
+     "Aerial dogfights and ship customisation are the strongest part (https://www.pushsquare.com/reviews/psp/jak_and_daxter_the_lost_frontier).",
+     "Plenty of collectibles and some smart puzzles built around Jak's new Eco powers (https://gamesradar.com/jak-daxter-the-lost-frontier-review)."
+    ],
+    "cons": [
+     "Sparse levels with little personality and almost no ambient sound (https://www.pushsquare.com/reviews/psp/jak_and_daxter_the_lost_frontier).",
+     "Unreliable auto-aim and no strafing in combat (https://gamesradar.com/jak-daxter-the-lost-frontier-review).",
+     "Judging jumps is hard with its fixed camera (https://www.pushsquare.com/reviews/psp/jak_and_daxter_the_lost_frontier)."
+    ],
+    "versions": [
+     {
+      "name": "Jak and Daxter: The Lost Frontier (PS5, 2024 re-release)",
+      "platforms": [
+       "PS5",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, quick save, up-rendering and video filters (https://store.playstation.com/en-us/concept/10007600).",
+       "Trophies including a platinum (https://pushsquare.com/news/2024/03/jak-and-daxter-the-lost-frontier-unearths-another-retro-platinum-trophy-for-ps5-ps4); included in PS Plus Premium or 9.99 dollars to buy (https://store.playstation.com/en-us/concept/10007600)."
+      ],
+      "cons": [
+       "Based on the PSP version, not the PS2 one (https://store.playstation.com/en-us/concept/10007600), so the PSP camera design is unchanged."
+      ],
+      "verdict": "The pick: rewind smooths over the game's worst platforming and it runs on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Jak and Daxter: The Lost Frontier (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Played on a TV with a DualShock 2 rather than the PSP's single stick."
+      ],
+      "cons": [
+       "Still a port of the PSP design, with a camera that only swings left and right (https://gamesradar.com/jak-daxter-the-lost-frontier-review).",
+       "Standard definition and no rewind; only on original discs."
+      ],
+      "verdict": "For PS2 collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Jak and Daxter: The Lost Frontier (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The version the game was designed for, and portable."
+      ],
+      "cons": [
+       "Camera and jump judging are hardest on PSP hardware (https://www.pushsquare.com/reviews/psp/jak_and_daxter_the_lost_frontier).",
+       "No rewind or quick saves."
+      ],
+      "verdict": "Only for portable play on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": "Fine to skip: not made by Naughty Dog, the lowest-rated game in the series (67 in the data), and its story is a self-contained side adventure. Push Square gave it 5/10 (https://www.pushsquare.com/reviews/psp/jak_and_daxter_the_lost_frontier).",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Follows the events in sequence, with Daxter in the gap between the first two games.",
+    "preferred": true,
+    "preferred_why": "The trilogy is one continuous story, and Jak II opens straight after the first game's ending. Daxter fits neatly in the two-year gap it fills, and both spin-offs that come after Jak 3 are optional epilogues. Release order only differs in where Daxter goes.",
+    "games": [
+     {
+      "game_id": 1528,
+      "note": null
+     },
+     {
+      "game_id": 1533,
+      "note": "Set during the two years between the first two games; optional."
+     },
+     {
+      "game_id": 1529,
+      "note": null
+     },
+     {
+      "game_id": 1530,
+      "note": "Ends the trilogy's story."
+     },
+     {
+      "game_id": 1532,
+      "note": "Optional racing epilogue."
+     },
+     {
+      "game_id": 1531,
+      "note": "Optional side adventure; skippable."
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Shows the move from platformer to open-city action game, then to the handheld spin-offs.",
+    "games": [
+     {
+      "game_id": 1528,
+      "note": "2001"
+     },
+     {
+      "game_id": 1529,
+      "note": "2003"
+     },
+     {
+      "game_id": 1530,
+      "note": "2004"
+     },
+     {
+      "game_id": 1532,
+      "note": "2005"
+     },
+     {
+      "game_id": 1533,
+      "note": "2006, PSP"
+     },
+     {
+      "game_id": 1531,
+      "note": "2009, PSP and PS2"
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The PS Vita collection is the weakest way to play the trilogy: about half the PS3's frame rate and rear-touch inputs that cannot be disabled (https://en.wikipedia.org/wiki/Jak_and_Daxter_Collection; https://www.digitaltrends.com/gaming/jak-and-daxter-collection-for-ps-vita-review/). The PS3 collection or OpenGOAL are better.",
+   "On PS4 and PS5, Jak II, Jak 3 and Jak X are still the 2017 releases on Sony's older PS2 emulator, while The Precursor Legacy, Daxter and The Lost Frontier have the newer features such as rewind (https://www.pushsquare.com/news/2024/06/soon-all-of-the-main-jak-and-daxter-games-will-be-playable-on-ps5-ps4; https://store.playstation.com/concept/10010137)."
+  ],
+  "fun_facts": [
+   "The OpenGOAL team has said it will not port the PSP games, since they use different engines and were not made by Naughty Dog (https://www.timeextension.com/news/2026/04/all-three-mainline-jak-and-daxter-ps2-games-now-have-native-pc-ports)."
+  ],
+  "uncertain": [
+   "Whether Jak II, Jak 3 and Jak X have received the same newer-emulator re-release on PS5 that The Precursor Legacy got in December 2024; only the first game's re-release was confirmed.",
+   "The current beta or stable status of the OpenGOAL Jak II and Jak 3 ports after April 2026; the Q2 2026 progress report mentions post-beta Jak 3 fixes but gives no status label.",
+   "Exact frame rate and resolution options of the OpenGOAL ports; sources mention ultrawide and high frame rate fixes but no specifics.",
+   "Whether the PS3 Jak and Daxter Collection is still sold digitally on the PS3 store.",
+   "When the PS2 online servers for Jak X were shut down.",
+   "Concrete technical differences between the PS2 and PSP versions of The Lost Frontier (resolution, frame rate, content); no review comparing them was found.",
+   "Whether the PS4/PS5 versions of Daxter and The Lost Frontier map the camera to the right stick.",
+   "Gfinity says digital PSP or Vita purchasers of Daxter got the PS4/PS5 version free; not confirmed by Sony.",
+   "The story placement of The Lost Frontier relative to Jak X; both come after Jak 3.",
+   "Wikipedia pages for Daxter, Jak X and The Lost Frontier could not be fetched; facts about them come from reviews and store pages."
+  ]
+ }
+]
