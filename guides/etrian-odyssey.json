@@ -1,0 +1,643 @@
+[
+ {
+  "id": -935,
+  "franchise": "Etrian Odyssey",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Atlus's first-person dungeon crawlers, built around one idea: the player draws the labyrinth's map by hand on the lower screen while a custom guild of adventurers fights turn-based battles above. Each numbered game is a standalone adventure with its own town and tree-shaped labyrinth. The first three are DS games (2007-2010) that returned in 2023 as HD remasters on Switch and Steam in the Origins Collection (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667). The 3DS era added IV and V, the Untold remakes of the first two games with story modes, the Persona Q crossovers and Nexus, a 2018 series finale for the system. None of the 3DS games has been re-released.",
+  "evolution": [
+   {
+    "period": "2007-2010",
+    "title": "The DS trilogy",
+    "text": "Etrian Odyssey, Heroes of Lagaard and The Drowned City set the formula: stylus mapping, custom guilds, FOEs visible on the map, and a deliberately steep difficulty."
+   },
+   {
+    "period": "2012-2016",
+    "title": "3DS: overworlds, remakes and crossovers",
+    "text": "IV added an airship overworld and Casual mode (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_iv_legends_of_the_titan); the Untold remakes rebuilt the first two games with story modes, voices and new dungeons (https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/; https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight); Persona Q borrowed the system for Atlus's other series (https://nintendolife.com/reviews/3ds/persona_q_shadow_of_the_labyrinth); V focused on races and character building (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_v_beyond_the_myth)."
+   },
+   {
+    "period": "2018-2019",
+    "title": "Nexus",
+    "text": "Etrian Odyssey X, released in the West as Nexus, gathered nineteen classes and many earlier locations as the 3DS farewell (https://gematsu.com/2018/04/etrian-odyssey-x-announced-3ds; https://www.gamespot.com/reviews/etrian-odyssey-nexus-review-where-all-paths-cross/1900-6417079/)."
+   },
+   {
+    "period": "2023-2026",
+    "title": "HD remasters",
+    "text": "The Origins Collection brought the three DS games to Switch and Steam on 1 June 2023 with difficulty settings, automap and redrawn art (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review). The 3DS eShop had closed for purchases that March (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847), leaving IV, V, Nexus and the Untold games available only on cartridge."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 14716,
+   "why": "The first game teaches mapping, FOEs and party building with the fewest systems. Untold: The Millennium Girl is the best version for 3DS owners; without a 3DS, Etrian Odyssey HD on Switch or Steam on Picnic or Basic difficulty is the gentlest entry point still sold (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+  },
+  "games": [
+   {
+    "game_id": 14716,
+    "best": {
+     "name": "Etrian Odyssey Untold: The Millennium Girl (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Atlus's 2007 DS dungeon crawler: a guild of five custom characters explores the Yggdrasil Labyrinth below the town of Etria in first-person, and the player draws the map on the touchscreen. It is the most bare of the series, with almost no story and a steep difficulty. Two later versions improve it in different directions. Untold: The Millennium Girl (3DS, 2013) is a full remake with a new Story mode, a new dungeon and a rebuilt Classic mode, and is the better game. Etrian Odyssey HD (Switch and Steam, 2023, also in the Origins Collection) is a faithful remaster with difficulty options, an automap and many small fixes, and is the one still on sale (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667).",
+    "pros": [
+     "Map drawing turns exploration into the main reward: every corridor charted is progress.",
+     "FOEs, powerful monsters visible on the map that move as you move, make each floor a puzzle of routes and timing."
+    ],
+    "cons": [
+     "The thinnest story and smallest class list of the series.",
+     "The early floors are punishing and expect grinding."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Odyssey Untold: The Millennium Girl (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Two ways to play: Classic mode is the original labyrinth with your own guild, Story mode adds a fixed, voiced party, cutscenes and Gladsheim, a new puzzle-heavy dungeon found only in that mode (https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/).",
+       "Grimoire Stones let characters learn skills outside their class, and Ronin and Hexer are available from the start of Classic mode (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/).",
+       "Picnic, Normal and Expert difficulty, automap and sprinting (https://en.wikipedia.org/wiki/Etrian_Odyssey_Untold:_The_Millennium_Girl).",
+       "3D monsters and dungeons, and a choice between the original soundtrack and a new arranged one (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/)."
+      ],
+      "cons": [
+       "A single save slot shared by both modes; data only carries across after finishing one, so pick a mode and stay with it (https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/; https://en.wikipedia.org/wiki/Etrian_Odyssey_Untold:_The_Millennium_Girl).",
+       "Story mode leans on clichés such as the amnesiac heroine, and its party cannot change classes (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/; https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/).",
+       "The 3DS eShop stopped selling games on 27 March 2023, so new buyers need a physical cartridge; earlier digital purchases can still be redownloaded (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847)."
+      ],
+      "verdict": "The fullest version of the first game, for anyone with a 3DS: Classic mode for the original experience with modern systems, Story mode for a guided first run.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey HD (Switch, Steam)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Three difficulty settings switchable in town: Picnic, Basic and Expert, where Expert matches the DS original (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection).",
+       "Nine save slots plus a labyrinth quicksave, an automap that draws most of each floor, and adjustable battle and travel speed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "Redrawn widescreen art and a Yuzo Koshiro remaster of the FM soundtrack on a PC-88 sound source (https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "On sale today on Switch and Steam, alone or in the Origins Collection (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667).",
+       "Specific fixes to the first game: sidestepping, 30 guild slots instead of 16, resting costs 5 levels instead of 10, key items no longer fill the bag, plus New Game+ and mid-battle row swapping (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+      ],
+      "cons": [
+       "The two-screen layout becomes a map panel beside the view; drawing with a controller works on a TV but feels awkward next to touch or a mouse (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "None of the Untold remakes' extra content: no story mode, extra dungeon or voice acting (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection).",
+       "Digital only in the West; the boxed release was an Asian edition with English text (https://www.gonintendo.com/contents/17431-etrian-odyssey-origins-collection-physical-version-up-for-pre-order-from-asia)."
+      ],
+      "verdict": "The easiest way to buy and play the original game today, and the pick without a 3DS. It keeps the 2007 design rather than the remake's extra content.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Map drawing on the second screen with the stylus, which is what the series was designed around."
+      ],
+      "cons": [
+       "One difficulty (the HD versions' Expert), 16 guild slots and no automap (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection).",
+       "Several skills were bugged and later fixed or rebalanced in HD (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+      ],
+      "verdict": "Only for collectors; both the HD version and Untold play better.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Untold, choose Story or Classic before starting and stick with it: the one save slot means switching wipes progress until a mode is finished (https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/).",
+     "Finishing Untold's Story mode and carrying the save into Classic mode unlocks two extra classes (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/).",
+     "In the HD version, loading a normal save deletes the labyrinth quicksave, so treat the quicksave as a suspend point (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+    ],
+    "fun_facts": [
+     "Yuzo Koshiro wrote the music; the HD versions remaster his FM soundtrack on a PC-88 sound chip rather than rearranging it (https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+     "Untold reveals early that Etria's world is post-apocalyptic, a twist the original kept for late in the game (https://en.wikipedia.org/wiki/Etrian_Odyssey_Untold:_The_Millennium_Girl)."
+    ],
+    "requires": "Untold is 3DS-only and now physical-only; Etrian Odyssey HD is the alternative on Switch and Steam."
+   },
+   {
+    "game_id": 14717,
+    "best": {
+     "name": "Etrian Odyssey 2 Untold: The Fafnir Knight (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2008 sequel moves to the town of High Lagaard and a sky-high labyrinth with a larger class list and a hidden floating castle as its goal. As with the first game, there are three ways to play it: the DS original, the 3DS remake Untold 2: The Fafnir Knight (2014) with a Story mode and new dungeon, and Etrian Odyssey II HD (2023, Switch and Steam). Untold 2 is the best of them (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight); the HD version is the faithful, purchasable alternative (https://www.nintendo.com/us/store/products/etrian-odyssey-ii-hd-switch/).",
+    "pros": [
+     "A bigger class roster and labyrinth than the first game, with the same mapping core."
+    ],
+    "cons": [
+     "Like the first game, it has little story outside the Untold remake's Story mode."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Odyssey 2 Untold: The Fafnir Knight (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Story mode follows a preset party (Arianna, Chloe, Bertrand and the Fafnir Knight) whose classes can be changed, a stronger story than the first Untold's (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+       "Classic mode builds a guild from scratch, as on DS; Ginnungagap is a new labyrinth for Story mode (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+       "Picnic, Standard and Expert difficulty, switchable at any time, and Grimoire Stones that are better explained than in the first Untold (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+       "English voice acting, and a toggle back to the original FM-synth soundtrack (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight)."
+      ],
+      "cons": [
+       "Classic players get nothing from the new dungeon, which is tied to Story mode (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+       "The 3DS eShop stopped selling games on 27 March 2023, so new buyers need a physical cartridge; earlier digital purchases can still be redownloaded (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847)."
+      ],
+      "verdict": "The best version of the second game, scored 9/10 by Nintendo Life. Play it if a 3DS is at hand.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey II HD (Switch, Steam)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Three difficulty settings switchable in town: Picnic, Basic and Expert, where Expert matches the DS original (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection).",
+       "Nine save slots plus a labyrinth quicksave, an automap that draws most of each floor, and adjustable battle and travel speed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "Redrawn widescreen art and a Yuzo Koshiro remaster of the FM soundtrack on a PC-88 sound source (https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "On sale today on Switch and Steam, alone or in the Origins Collection (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667).",
+       "Key items get their own inventory tab, New Game+ and mid-battle row swapping are added, and bugged skills are fixed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.nintendo.com/us/store/products/etrian-odyssey-ii-hd-switch/)."
+      ],
+      "cons": [
+       "The two-screen layout becomes a map panel beside the view; drawing with a controller works on a TV but feels awkward next to touch or a mouse (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "None of the Untold remakes' extra content: no story mode, extra dungeon or voice acting (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection).",
+       "Digital only in the West; the boxed release was an Asian edition with English text (https://www.gonintendo.com/contents/17431-etrian-odyssey-origins-collection-physical-version-up-for-pre-order-from-asia)."
+      ],
+      "verdict": "The pick without a 3DS: the original Heroes of Lagaard with modern conveniences.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey II: Heroes of Lagaard (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Stylus mapping on the second screen, as designed."
+      ],
+      "cons": [
+       "One difficulty, no automap, and skill bugs that HD later fixed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+      ],
+      "verdict": "Superseded by both later versions.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On Untold 2's Picnic difficulty, auto-battle can handle most ordinary fights, which makes it a good setting for a first look at the series (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 14718,
+    "best": {
+     "name": "Etrian Odyssey III HD (Switch, Steam)",
+     "platforms": [
+      "Switch",
+      "Steam"
+     ]
+    },
+    "why": "The last DS game (2010) moves to the port town of Armoroad, with a labyrinth that sinks into the sea and branching story choices near the end. It is the only one of the first three games without a 3DS remake, so Etrian Odyssey III HD (2023) is the clear pick (https://www.nintendo.com/us/store/products/etrian-odyssey-iii-hd-switch/; https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667).",
+    "pros": [
+     "A large, new class lineup and a story with diverging paths.",
+     "Sea exploration between labyrinth trips adds a second layer of discovery."
+    ],
+    "cons": [
+     "Still the older DS-era structure, with steep difficulty on the original setting."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Odyssey III HD (Switch, Steam)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Three difficulty settings switchable in town: Picnic, Basic and Expert, where Expert matches the DS original (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection).",
+       "Nine save slots plus a labyrinth quicksave, an automap that draws most of each floor, and adjustable battle and travel speed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "Redrawn widescreen art and a Yuzo Koshiro remaster of the FM soundtrack on a PC-88 sound source (https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "On sale today on Switch and Steam, alone or in the Origins Collection (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667).",
+       "Adds a new normal-battle theme for the sixth stratum, and fixes bugged skills (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+      ],
+      "cons": [
+       "The two-screen layout becomes a map panel beside the view; drawing with a controller works on a TV but feels awkward next to touch or a mouse (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "Digital only in the West; the boxed release was an Asian edition with English text (https://www.gonintendo.com/contents/17431-etrian-odyssey-origins-collection-physical-version-up-for-pre-order-from-asia)."
+      ],
+      "verdict": "The version to play: III never got an Untold remake, so HD is the only improved release.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey III: The Drowned City (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Stylus mapping on a dedicated second screen."
+      ],
+      "cons": [
+       "Original difficulty only, few save options and no automap (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review)."
+      ],
+      "verdict": "For collectors; the HD version is the same game with options.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6767,
+    "best": {
+     "name": "Etrian Odyssey IV: Legends of the Titan (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The first 3DS game (2012) and the series' most approachable. Instead of one labyrinth below a town, the guild flies an airship over 3D overworlds to several labyrinths and single-floor mini-dungeons, and a Casual mode wakes the party in town after a wipe instead of ending the game (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_iv_legends_of_the_titan). Nintendo Life gave it 9/10. It has had no remaster: it is 3DS only.",
+    "pros": [
+     "Airship overworld exploration and short mini-dungeons break up the long labyrinths (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_iv_legends_of_the_titan).",
+     "Casual mode, switchable in town, removes the game-over penalty without removing the challenge (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_iv_legends_of_the_titan).",
+     "Subclasses let characters borrow another class's skills (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_iv_legends_of_the_titan)."
+    ],
+    "cons": [
+     "The 3D effect adds little in the labyrinth (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_iv_legends_of_the_titan).",
+     "Stuck on 3DS, with no re-release."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Odyssey IV: Legends of the Titan (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release. The 3DS eShop stopped selling games on 27 March 2023, so new buyers need a physical cartridge; earlier digital purchases can still be redownloaded (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Always carry an Ariadne Thread for the way back to town; later items take over that job (https://www.destructoid.com/essential-tips-for-etrian-odyssey-iv/).",
+     "Match Burst skills to the current dungeon's element, and keep one party member applying status effects or binds every turn (https://www.destructoid.com/essential-tips-for-etrian-odyssey-iv/).",
+     "Shiny enemies give large experience rewards: kill them fast (https://www.destructoid.com/essential-tips-for-etrian-odyssey-iv/).",
+     "When stuck on a boss, do the optional mini-dungeons rather than grinding the same floor (https://www.destructoid.com/essential-tips-for-etrian-odyssey-iv/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 6768,
+    "best": {
+     "name": "Etrian Odyssey Untold: The Millennium Girl (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2013 3DS remake of the first Etrian Odyssey, and the best version of it. See the Etrian Odyssey entry for the full comparison. In short: Classic mode is the original adventure rebuilt with Grimoire Stones, automap and difficulty settings, and Story mode adds a voiced, fixed party and the new Gladsheim dungeon (https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/; https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/). Etrian Odyssey HD (Switch, Steam) is the faithful alternative still on sale.",
+    "pros": [
+     "Story mode gives the first game the characters and plot it lacked.",
+     "Gladsheim's switch and light puzzles are a different kind of dungeon from the main labyrinth."
+    ],
+    "cons": [
+     "Only one save slot.",
+     "Story mode's fixed party removes the series' party building."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Odyssey Untold: The Millennium Girl (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Two ways to play: Classic mode is the original labyrinth with your own guild, Story mode adds a fixed, voiced party, cutscenes and Gladsheim, a new puzzle-heavy dungeon found only in that mode (https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/).",
+       "Grimoire Stones let characters learn skills outside their class, and Ronin and Hexer are available from the start of Classic mode (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/).",
+       "Picnic, Normal and Expert difficulty, automap and sprinting (https://en.wikipedia.org/wiki/Etrian_Odyssey_Untold:_The_Millennium_Girl).",
+       "3D monsters and dungeons, and a choice between the original soundtrack and a new arranged one (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/)."
+      ],
+      "cons": [
+       "A single save slot shared by both modes; data only carries across after finishing one, so pick a mode and stay with it (https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/; https://en.wikipedia.org/wiki/Etrian_Odyssey_Untold:_The_Millennium_Girl).",
+       "Story mode leans on clichés such as the amnesiac heroine, and its party cannot change classes (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/; https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/).",
+       "The 3DS eShop stopped selling games on 27 March 2023, so new buyers need a physical cartridge; earlier digital purchases can still be redownloaded (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847)."
+      ],
+      "verdict": "The fullest version of the first game, for anyone with a 3DS: Classic mode for the original experience with modern systems, Story mode for a guided first run.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey HD (Switch, Steam)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Three difficulty settings switchable in town: Picnic, Basic and Expert, where Expert matches the DS original (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection).",
+       "Nine save slots plus a labyrinth quicksave, an automap that draws most of each floor, and adjustable battle and travel speed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "Redrawn widescreen art and a Yuzo Koshiro remaster of the FM soundtrack on a PC-88 sound source (https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "On sale today on Switch and Steam, alone or in the Origins Collection (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667).",
+       "Specific fixes to the first game: sidestepping, 30 guild slots instead of 16, resting costs 5 levels instead of 10, key items no longer fill the bag, plus New Game+ and mid-battle row swapping (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+      ],
+      "cons": [
+       "The two-screen layout becomes a map panel beside the view; drawing with a controller works on a TV but feels awkward next to touch or a mouse (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "None of the Untold remakes' extra content: no story mode, extra dungeon or voice acting (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection).",
+       "Digital only in the West; the boxed release was an Asian edition with English text (https://www.gonintendo.com/contents/17431-etrian-odyssey-origins-collection-physical-version-up-for-pre-order-from-asia)."
+      ],
+      "verdict": "The easiest way to buy and play the original game today, and the pick without a 3DS. It keeps the 2007 design rather than the remake's extra content.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Map drawing on the second screen with the stylus, which is what the series was designed around."
+      ],
+      "cons": [
+       "One difficulty (the HD versions' Expert), 16 guild slots and no automap (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection).",
+       "Several skills were bugged and later fixed or rebalanced in HD (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+      ],
+      "verdict": "Only for collectors; both the HD version and Untold play better.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Untold, choose Story or Classic before starting and stick with it: the one save slot means switching wipes progress until a mode is finished (https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/).",
+     "Finishing Untold's Story mode and carrying the save into Classic mode unlocks two extra classes (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 6887,
+    "best": {
+     "name": "Persona Q: Shadow of the Labyrinth (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2014 crossover built on Etrian Odyssey's systems: the Persona 3 and Persona 4 casts explore labyrinths in first-person while the player draws the map on the touchscreen. It adds Persona's elements on top: a Boost mechanic that makes the next skill free after a critical or weakness hit, and sub-Personas that any character can equip and fuse (https://nintendolife.com/reviews/3ds/persona_q_shadow_of_the_labyrinth). Nintendo Life gave it 9/10. Best for players who know both series; Etrian newcomers lose most of the character comedy.",
+    "pros": [
+     "Five difficulty options, including a Safety setting that lets a lost battle be retried (https://nintendolife.com/reviews/3ds/persona_q_shadow_of_the_labyrinth).",
+     "Boost and sub-Personas give combat a faster rhythm than mainline Etrian games (https://nintendolife.com/reviews/3ds/persona_q_shadow_of_the_labyrinth)."
+    ],
+    "cons": [
+     "The writing is below the mainline Persona games, and Social Links are absent (https://nintendolife.com/reviews/3ds/persona_q_shadow_of_the_labyrinth).",
+     "Assumes knowledge of Persona 3 and 4."
+    ],
+    "versions": [
+     {
+      "name": "Persona Q: Shadow of the Labyrinth (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release. The 3DS eShop stopped selling games on 27 March 2023, so new buyers need a physical cartridge; earlier digital purchases can still be redownloaded (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Familiarity with Persona 3 and Persona 4 is assumed."
+   },
+   {
+    "game_id": 14709,
+    "best": {
+     "name": "Etrian Odyssey 2 Untold: The Fafnir Knight (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2014 3DS remake of Etrian Odyssey II and its best version; see that entry for the full comparison. Story mode, with its own party and the new Ginnungagap labyrinth, is a clear step up from the first Untold's story, and Classic mode keeps the original guild-building game with Picnic, Standard and Expert settings and Grimoire Stones (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight). Etrian Odyssey II HD (Switch, Steam) is the alternative on sale today.",
+    "pros": [
+     "The Story mode cast is more likeable than the first Untold's (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+     "Characters in Story mode can change class, unlike in the first Untold (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight; https://www.siliconera.com/etrian-odyssey-untolds-story-mode-completely-new-experience/)."
+    ],
+    "cons": [
+     "Physical-only on 3DS today."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Odyssey 2 Untold: The Fafnir Knight (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Story mode follows a preset party (Arianna, Chloe, Bertrand and the Fafnir Knight) whose classes can be changed, a stronger story than the first Untold's (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+       "Classic mode builds a guild from scratch, as on DS; Ginnungagap is a new labyrinth for Story mode (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+       "Picnic, Standard and Expert difficulty, switchable at any time, and Grimoire Stones that are better explained than in the first Untold (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+       "English voice acting, and a toggle back to the original FM-synth soundtrack (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight)."
+      ],
+      "cons": [
+       "Classic players get nothing from the new dungeon, which is tied to Story mode (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight).",
+       "The 3DS eShop stopped selling games on 27 March 2023, so new buyers need a physical cartridge; earlier digital purchases can still be redownloaded (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847)."
+      ],
+      "verdict": "The best version of the second game, scored 9/10 by Nintendo Life. Play it if a 3DS is at hand.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey II HD (Switch, Steam)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Three difficulty settings switchable in town: Picnic, Basic and Expert, where Expert matches the DS original (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection).",
+       "Nine save slots plus a labyrinth quicksave, an automap that draws most of each floor, and adjustable battle and travel speed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "Redrawn widescreen art and a Yuzo Koshiro remaster of the FM soundtrack on a PC-88 sound source (https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "On sale today on Switch and Steam, alone or in the Origins Collection (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667).",
+       "Key items get their own inventory tab, New Game+ and mid-battle row swapping are added, and bugged skills are fixed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.nintendo.com/us/store/products/etrian-odyssey-ii-hd-switch/)."
+      ],
+      "cons": [
+       "The two-screen layout becomes a map panel beside the view; drawing with a controller works on a TV but feels awkward next to touch or a mouse (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection; https://www.rpgsite.net/review/14267-etrian-odyssey-origins-collection-review).",
+       "None of the Untold remakes' extra content: no story mode, extra dungeon or voice acting (https://www.nintendolife.com/reviews/switch-eshop/etrian-odyssey-origins-collection).",
+       "Digital only in the West; the boxed release was an Asian edition with English text (https://www.gonintendo.com/contents/17431-etrian-odyssey-origins-collection-physical-version-up-for-pre-order-from-asia)."
+      ],
+      "verdict": "The pick without a 3DS: the original Heroes of Lagaard with modern conveniences.",
+      "avoid": null
+     },
+     {
+      "name": "Etrian Odyssey II: Heroes of Lagaard (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Stylus mapping on the second screen, as designed."
+      ],
+      "cons": [
+       "One difficulty, no automap, and skill bugs that HD later fixed (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+      ],
+      "verdict": "Superseded by both later versions.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 18224,
+    "best": {
+     "name": "Etrian Odyssey V: Beyond the Myth (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The fifth numbered game (2016 in Japan, 2017 in the West) returns to a single labyrinth and puts its effort into party building: four races (Earthlians, Celestrians, Therians, Brouni) combine with ten classes, Union skills need several powered-up teammates, and Legendary Titles replace subclasses with two specialisation paths at high level (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_v_beyond_the_myth). The character creator offers portraits, colour sliders and 40 voices. It is 3DS only.",
+    "pros": [
+     "Races and Legendary Titles give the deepest character building of the numbered games (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_v_beyond_the_myth).",
+     "Optional automap and a customisable icon palette (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_v_beyond_the_myth)."
+    ],
+    "cons": [
+     "Frame rate drops in labyrinths with 3D on, and the retro FM soundtrack is paid DLC (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_v_beyond_the_myth).",
+     "Steep boss difficulty spikes, and no airship overworld after IV (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_v_beyond_the_myth)."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Odyssey V: Beyond the Myth (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release. The 3DS eShop stopped selling games on 27 March 2023, so new buyers need a physical cartridge; earlier digital purchases can still be redownloaded (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play with 3D off: it costs frame rate in the labyrinth for little gain."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 57012,
+    "best": {
+     "name": "Etrian Odyssey Nexus (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Released in Japan as Etrian Odyssey X (https://gematsu.com/2018/04/etrian-odyssey-x-announced-3ds) and in the West in February 2019 (https://www.nintendolife.com/news/2018/08/etrian_odyssey_nexus_announced_for_nintendo_3ds_in_the_west_available_february_2019), Nexus is the series' farewell to the 3DS: nineteen classes from across the series, and labyrinths, enemies and music that call back to earlier games (https://www.gamespot.com/reviews/etrian-odyssey-nexus-review-where-all-paths-cross/1900-6417079/). It is the largest entry and works best as a final game after the others, since its callbacks land harder with that history.",
+    "pros": [
+     "Nineteen classes from the whole series in one game (https://www.gamespot.com/reviews/etrian-odyssey-nexus-review-where-all-paths-cross/1900-6417079/).",
+     "Many dungeons and returning areas, enemies and music from earlier games (https://www.gamespot.com/reviews/etrian-odyssey-nexus-review-where-all-paths-cross/1900-6417079/)."
+    ],
+    "cons": [
+     "Uneven difficulty: some dungeons are far harder than the party's level suggests (https://www.gamespot.com/reviews/etrian-odyssey-nexus-review-where-all-paths-cross/1900-6417079/).",
+     "Stuck on 3DS, with no re-release."
+    ],
+    "versions": [
+     {
+      "name": "Etrian Odyssey Nexus (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release. The 3DS eShop stopped selling games on 27 March 2023, so new buyers need a physical cartridge; earlier digital purchases can still be redownloaded (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "GameSpot reviewed it as the last Etrian Odyssey on the 3DS (https://www.gamespot.com/reviews/etrian-odyssey-nexus-review-where-all-paths-cross/1900-6417079/)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first, with each Untold remake played in its original's place and Persona Q as an optional detour.",
+    "games": [
+     {
+      "game_id": 6768,
+      "note": "Untold remake in the first game's slot; Etrian Odyssey HD (Switch, Steam) without a 3DS."
+     },
+     {
+      "game_id": 14709,
+      "note": "Untold 2 in Heroes of Lagaard's slot; Etrian Odyssey II HD without a 3DS."
+     },
+     {
+      "game_id": 14718,
+      "note": "The HD version."
+     },
+     {
+      "game_id": 6767,
+      "note": null
+     },
+     {
+      "game_id": 6887,
+      "note": "Optional, for Persona 3 and 4 fans."
+     },
+     {
+      "game_id": 18224,
+      "note": null
+     },
+     {
+      "game_id": 57012,
+      "note": "Best saved for last: it is built from the earlier games."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "The stories are standalone, but the design grows game by game: the first game is the bare formula, II and III widen the class lists and labyrinths, IV adds an overworld and Casual mode (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_iv_legends_of_the_titan), V deepens character building with races and Legendary Titles (https://www.nintendolife.com/reviews/3ds/etrian_odyssey_v_beyond_the_myth), and Nexus is a reunion of nineteen classes and returning places that means most after the rest (https://www.gamespot.com/reviews/etrian-odyssey-nexus-review-where-all-paths-cross/1900-6417079/). Going in order lets each convenience arrive as an improvement, and the remakes and HD versions already soften the oldest games."
+   },
+   {
+    "kind": "newcomer",
+    "label": "Without a 3DS",
+    "why": "Only the first three games are sold today, as HD versions on Switch and Steam (https://animenewsnetwork.com/news/2023-02-09/1st-3-etrian-odyssey-games-get-remastered-versions-on-switch-pc-on-june-1/.194667); everything else needs a 3DS and a cartridge (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847).",
+    "games": [
+     {
+      "game_id": 14716,
+      "note": "As Etrian Odyssey HD."
+     },
+     {
+      "game_id": 14717,
+      "note": "As Etrian Odyssey II HD."
+     },
+     {
+      "game_id": 14718,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Treat FOEs, the large enemies shown on the map, as obstacles to avoid on a first visit; many are meant to be fought much later (https://www.gamespot.com/reviews/etrian-odyssey-untold-the-millenium-girl-review/1900-6415138/).",
+   "Use a consistent set of map icons for doors, shortcuts, traps and breakable walls; returning to a floor is much faster with a readable map (https://www.megavisions.net/the-newcomers-guide-to-etrian-odyssey-origins-collection/; https://www.destructoid.com/essential-tips-for-etrian-odyssey-iv/).",
+   "Build a balanced party of five, front-row defender, healer and back-row damage, before experimenting; a party without healing struggles from the first floor.",
+   "Difficulty can be changed in town in the HD versions and Untold games, so dropping to an easier setting for one boss costs nothing permanent (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection; https://www.nintendolife.com/reviews/3ds/etrian_odyssey_2_untold_the_fafnir_knight)."
+  ],
+  "fun_facts": [
+   "The HD versions add optional portraits from other Atlus games as DLC, including Joker and the Demi-Fiend (https://etrian.fandom.com/wiki/Etrian_Odyssey_Origins_Collection)."
+  ],
+  "uncertain": [
+   "No new Etrian Odyssey game had been announced as of December 2026 in the searches made; this could not be confirmed from an official source.",
+   "No PS4, PS5, Xbox or native Switch 2 release of the Origins Collection was found; Switch 2 backward compatibility for the Switch version was not checked.",
+   "Whether the first Untold's Picnic setting exists in every region was not checked; Wikipedia lists Picnic, Normal and Expert.",
+   "Persona Q2: New Cinema Labyrinth is not in the franchise data and is covered in the Persona guide instead."
+  ]
+ }
+]
