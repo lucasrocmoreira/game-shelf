@@ -1,0 +1,3776 @@
+[
+ {
+  "format": 2,
+  "id": 799,
+  "franchise": "Bomberman",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "summary": "Hudson Soft's maze-bombing series, now owned by Konami. Every game uses the same idea: drop bombs on a grid, blow up soft blocks for power-ups and catch enemies or rivals in the blast. It splits into a single-player stage-clearing side, which started with the 1983 computer game and the 1985 Famicom Bomberman, and the multiplayer battle mode that made the series famous on PC Engine, Super Famicom and Saturn. Around that core sit 3D adventures on N64 and GameCube, handheld RPG-style games (Quest, Tournament, Max), the Bomberman Land minigame collections, the Panic Bomber puzzle games and online-only Asian PC games. Konami revived it with Super Bomberman R (2017) and R 2 (2023), and in 2026 collected the five Super Bomberman games and the two Famicom games in Super Bomberman Collection (https://www.nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition).",
+  "evolution": [
+   {
+    "period": "1983-1991",
+    "title": "Computer origins and the first battles",
+    "text": "Bomber Man began on Japanese computers in 1983 and was rebuilt for the Famicom in 1985 as a single-player game of 50 stages (https://randomhoohaas.flyingomelette.com/bomb/nes-1). Battle mode came in 1990: first one-on-one on the Game Boy's Atomic Punk, then for five players on the PC Engine Bomberman (https://randomhoohaas.flyingomelette.com/bomb/gb-boy)."
+   },
+   {
+    "period": "1992-1997",
+    "title": "The multitap era",
+    "text": "Bomberman '93 added kicking (https://www.nintendo.com/en-gb/Games/TurboGrafx/Bomberman-93-276434.html), Bomberman '94 added the rideable Louies (https://www.wikiwand.com/en/articles/Bomberman_'94), and the five Super Bomberman games made the series a party staple on the Super Famicom, sold with the Super Multitap (https://en.wikipedia.org/wiki/Super_Bomberman). Saturn Bomberman pushed battles to ten players and won EGM's Saturn Game of the Year (https://en.wikipedia.org/wiki/Saturn_Bomberman)."
+   },
+   {
+    "period": "1997-2004",
+    "title": "3D, handhelds and spin-offs",
+    "text": "Bomberman 64 moved the series into free-roaming 3D and split fans (https://randomhoohaas.flyingomelette.com/bomb/n64-1), followed by Hero, The Second Attack and Generation. Handhelds got monster-collecting and RPG-style games such as Quest, Tournament and Max, and the series branched into racing, puzzles and minigame collections. The Japan-only Bomberman 64 (2001) returned to 2D as the last N64 game released in Japan (https://www.wikiwand.com/en/articles/Bomberman_64_(2001_video_game))."
+   },
+   {
+    "period": "2005-2010",
+    "title": "DS, download games and Hudson's last years",
+    "text": "The DS games and the download titles on WiiWare, Xbox Live Arcade and PSN went back to classic battle with online play. Bomberman Live: Battlefest (2010) was the last console game Hudson published before Konami absorbed it (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games). The online services of the Wii and DS games ended when Nintendo Wi-Fi Connection closed on 20 May 2014 (https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+   },
+   {
+    "period": "2017-2026",
+    "title": "Konami's revival",
+    "text": "Super Bomberman R launched with the Switch in 2017, the free-to-play R Online ran from 2020 to 1 December 2022 (https://www.gematsu.com/2022/05/super-bomberman-r-online-to-end-service-on-december-1-new-bomberman-projects-underway), and Super Bomberman R 2 followed in 2023 with its 64-player mode. Super Bomberman Collection (February 2026) brought Super Bomberman 4 and 5 to English for the first time, and added Panic Bomber W as a free update in August 2026 (https://www.videogameschronicle.com/news/90s-puzzler-panic-bomber-w-joins-super-bomberman-collection-for-free-marking-its-first-western-release/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 3450,
+   "why": "Super Bomberman is the classic battle-and-story formula in its simplest good form, and Super Bomberman Collection sells it on every current system with its four sequels and the two Famicom games, so the next steps are in the same package."
+  },
+  "games": [
+   {
+    "game_id": 247059,
+    "best": {
+     "name": "Bomber Man (PC-8801, MSX and other Japanese computers)",
+     "platforms": [
+      "PC",
+      "MSX"
+     ]
+    },
+    "why": "The 1983 original: a single-player maze game Hudson released on a long list of Japanese home computers (PC-8801, PC-6001 mkII, FM-7, MZ-700, X1, MSX and more), first written in 1980 as a demo for Hudson's BASIC compiler (https://en.wikipedia.org/wiki/Bomberman_(1983_video_game)). In Europe the MSX and ZX Spectrum versions were reworked and sold as Eric and the Floaters (https://en.wikipedia.org/wiki/Bomberman_(1983_video_game)). The 1985 Famicom game remade it and is where the series really starts (https://en.wikipedia.org/wiki/Bomberman_(1983_video_game)).",
+    "pros": [
+     "The seed of the whole series: bombs, mazes and enemies to blow up."
+    ],
+    "cons": [
+     "Single player only, no power-ups to speak of and very primitive next to the 1985 remake."
+    ],
+    "versions": [
+     {
+      "name": "Bomber Man (PC-8801, MSX and other Japanese computers)",
+      "platforms": [
+       "PC",
+       "MSX"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only form of the game; worth it only as a history lesson.",
+      "avoid": null
+     }
+    ],
+    "skip": "A historical curiosity on old Japanese computers; the 1985 NES Bomberman remade it and replaced it.",
+    "fun_facts": [
+     "Eric and the Floaters was renamed to avoid any association with IRA bombings during the Troubles (https://en.wikipedia.org/wiki/Bomberman_(1983_video_game)).",
+     "Zero magazine noted that it borrowed elements from Pengo (https://en.wikipedia.org/wiki/Bomberman_(1983_video_game))."
+    ],
+    "requires": "Original home computer hardware or software only; never re-released"
+   },
+   {
+    "game_id": 85953,
+    "best": {
+     "name": "3-D Bomberman (PC-8801, MSX, X1, PC-6001 mkII)",
+     "platforms": [
+      "PC",
+      "MSX"
+     ]
+    },
+    "why": "A 1984 Japan-only sequel to Bomber Man that switches to a first-person view of a maze, in the style of dungeon crawlers: you drop bombs on balloon enemies and look for a ladder out (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games; https://lunaticobscurity.blogspot.com/2019/11/3-d-bomberman-msx.html). It is the only first-person Bomberman.",
+    "pros": [
+     "A one-of-a-kind first-person take on the formula."
+    ],
+    "cons": [
+     "Grid movement with 90-degree turns makes it easy to get stuck while being chased, and breakable and solid walls look identical (https://lunaticobscurity.blogspot.com/2019/11/3-d-bomberman-msx.html)."
+    ],
+    "versions": [
+     {
+      "name": "3-D Bomberman (PC-8801, MSX, X1, PC-6001 mkII)",
+      "platforms": [
+       "PC",
+       "MSX"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Only for collectors of oddities.",
+      "avoid": null
+     }
+    ],
+    "skip": "An interesting experiment that one retro reviewer calls more interesting than good (https://lunaticobscurity.blogspot.com/2019/11/3-d-bomberman-msx.html); never released outside Japan or re-released.",
+    "requires": "Japanese release only, on 1980s Japanese computers"
+   },
+   {
+    "game_id": 3445,
+    "best": {
+     "name": "Bomberman (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 1985 Famicom game, programmed single-handedly by Shinichi Nakamoto, set the rules of the series: 50 stages in which you blow up every enemy, find power-up panels and reach the exit (https://randomhoohaas.flyingomelette.com/bomb/nes-1). It is single-player only. The best way to play it today is the Japanese version inside Super Bomberman Collection, where save states and rewind fix the brittle password system (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html).",
+    "pros": [
+     "Introduced power-up panels and the enemies (such as Onil and Pontan) that recur for decades (https://randomhoohaas.flyingomelette.com/bomb/nes-1).",
+     "Simple, readable stages that still play well in short bursts."
+    ],
+    "cons": [
+     "No multiplayer at all; the battle mode that defines the series came later (https://randomhoohaas.flyingomelette.com/bomb/nes-1).",
+     "Fifty stages with little variety in look or layout."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Japanese Famicom version with its 50 stages, as a bonus in the 2026 collection (released 5 February 2026) (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html).",
+       "Save anywhere and rewind take the sting out of a password system that, on the original, had no fail-safe (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html; https://randomhoohaas.flyingomelette.com/bomb/nes-1)."
+      ],
+      "cons": [
+       "Tucked away as an extra next to the Super Bomberman games, with little attention from reviewers (https://nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition).",
+       "Japanese version only, not the US NES release (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html)."
+      ],
+      "verdict": "The way to play it today: the original game plus modern conveniences, bundled with much better Bomberman games.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman (NES / Famicom)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge: Japan December 1985, US January 1989 (https://randomhoohaas.flyingomelette.com/bomb/nes-1)."
+      ],
+      "cons": [
+       "No battle mode, which is why US critics found it dated next to later games (https://randomhoohaas.flyingomelette.com/bomb/nes-1)."
+      ],
+      "verdict": "For cartridge collectors; the game is the same as in the collection.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman (Famicom Disk System)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Identical to the cartridge, released in 1990 (https://randomhoohaas.flyingomelette.com/bomb/nes-1)."
+      ],
+      "cons": [],
+      "verdict": "No reason to pick it over the cartridge or the collection.",
+      "avoid": null
+     },
+     {
+      "name": "Classic NES Series / Famicom Mini: Bomberman (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Portable reissue in 2004 in Japan, the US and Europe; it was the first official European release of the game (https://randomhoohaas.flyingomelette.com/bomb/nes-1)."
+      ],
+      "cons": [],
+      "verdict": "A handheld option on GBA hardware; superseded by the 2026 collection.",
+      "avoid": null
+     },
+     {
+      "name": "Hudson Best Collection Vol. 1: Bomberman Collection (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Bundles the NES Bomberman and Bomberman II on one cartridge (2005) (https://en.wikipedia.org/wiki/Bomberman_II)."
+      ],
+      "cons": [
+       "Japanese release only."
+      ],
+      "verdict": "Superseded by the 2026 collection, which has both games and more.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Special (MSX)",
+      "platforms": [
+       "MSX"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "A different game in practice: new level layouts and items, weaker graphics and sound, flip-screen instead of scrolling (https://randomhoohaas.flyingomelette.com/bomb/nes-1)."
+      ],
+      "verdict": "Only for MSX enthusiasts.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Party Edition (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "A PlayStation remake of the NES game (Japan 1998, Europe 1999, US 2000) (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games); see its own entry for details."
+      ],
+      "cons": [],
+      "verdict": "See the Bomberman Party Edition entry; it is a remake rather than the original game.",
+      "avoid": null
+     }
+    ],
+    "skip": "Historically important but single-player only; play it as a bonus in Super Bomberman Collection rather than seeking it out.",
+    "fun_facts": [
+     "The US manual's story has Bomberman as a robot escaping underground to become human, a tie-in to Hudson's Lode Runner, whose port supplied Bomberman's character design (https://randomhoohaas.flyingomelette.com/bomb/nes-1).",
+     "It reportedly sold close to a million copies in Japan (https://randomhoohaas.flyingomelette.com/bomb/nes-1)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 7760,
+    "best": {
+     "name": "Atomic Punk / Dynablaster / Bomber Boy (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "Hudson's first portable Bomberman packs three games: an original adventure mode with nine areas you can tackle in any order from a map, a shop for buying power-ups and level hazards; a port of the NES Bomberman; and a one-on-one link-cable battle, which is the series' first battle mode (https://randomhoohaas.flyingomelette.com/bomb/gb-boy). No modern re-release has been made.",
+    "pros": [
+     "The map, shop and unlockable items make the main mode more than a straight port (https://randomhoohaas.flyingomelette.com/bomb/gb-boy).",
+     "The first Bomberman battle mode, a few months before the PC Engine game (https://randomhoohaas.flyingomelette.com/bomb/gb-boy)."
+    ],
+    "cons": [
+     "A small monochrome screen with only two players in battle.",
+     "Not re-released on any modern system."
+    ],
+    "versions": [
+     {
+      "name": "Atomic Punk / Dynablaster / Bomber Boy (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The original cartridge: Japan August 1990 as Bomber Boy, Europe 1991 as Dynablaster, US October 1991 as Atomic Punk (https://randomhoohaas.flyingomelette.com/bomb/gb-boy)."
+      ],
+      "cons": [
+       "The 2-player battle needs two Game Boys, two cartridges and a link cable (https://randomhoohaas.flyingomelette.com/bomb/gb-boy)."
+      ],
+      "verdict": "The only practical way to play it; pick whichever regional cart is easiest to find.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Collection (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Japan-only 1996 cartridge with Bomber Boy, Bomberman GB and Bomberman GB 2 (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "cons": [
+       "Japanese text."
+      ],
+      "verdict": "A space-saving option for importers.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Selection (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Korea-only 2003 cartridge with Bomber Boy and Bomberman GB (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "cons": [
+       "Drops Super Game Boy support (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Bomberman GB (Wario Blast) and the console games; only for Game Boy fans.",
+    "fun_facts": [
+     "The Western releases sell it as three games in one (https://randomhoohaas.flyingomelette.com/bomb/gb-boy).",
+     "In the Japanese version the hero is a boy called Kid rescuing robots; the US version rewrites the story around villains called Nukies (https://randomhoohaas.flyingomelette.com/bomb/gb-boy)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3446,
+    "best": {
+     "name": "Bomberman (PC Engine / TurboGrafx-16)",
+     "platforms": [
+      "TurboGrafx-16"
+     ]
+    },
+    "why": "The 1990 PC Engine game turned Bomberman into a party game: a solid single-player mode with passwords, and a battle mode for up to five players through the multitap (https://www.randomhoohaas.flyingomelette.com/bomb/pce-1/; https://www.wikiwand.com/en/articles/Dyna_Blaster). Bomberman '93 and '94 refine it in every way, so this one matters mostly as the first.",
+    "pros": [
+     "Often called the first last-man-standing battle game (https://www.wikiwand.com/en/articles/Dyna_Blaster).",
+     "Skull items that hit the holder with a random curse add chaos to battles (https://www.wikiwand.com/en/articles/Dyna_Blaster)."
+    ],
+    "cons": [
+     "Battle power-ups are limited to bombs and fire range (https://www.wikiwand.com/en/articles/Dyna_Blaster).",
+     "Plain looks next to the later PC Engine games."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman (PC Engine / TurboGrafx-16)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": true,
+      "pros": [
+       "Five-player battle with the TurboGrafx-16 Multitap, the first home console Bomberman with a multiplayer battle mode (https://www.wikiwand.com/en/articles/Dyna_Blaster; https://www.randomhoohaas.flyingomelette.com/bomb/pce-1/).",
+       "The original Hudson version, Japan December 1990, US 1991."
+      ],
+      "cons": [
+       "Needs a multitap and five pads for the full experience."
+      ],
+      "verdict": "The version to play; it is the one the others are ported from.",
+      "avoid": null
+     },
+     {
+      "name": "Dyna Blaster (Amiga, Atari ST, DOS)",
+      "platforms": [
+       "Amiga",
+       "DOS",
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Ubi Soft's 1992 European computer ports; the Amiga box included a joystick adapter for multiplayer, and the DOS version supports four players (https://www.wikiwand.com/en/articles/Dyna_Blaster)."
+      ],
+      "cons": [
+       "Reviewers found the Amiga single-player neglected, ST Format criticised the ST controls and the DOS sound drew complaints (https://www.wikiwand.com/en/articles/Dyna_Blaster)."
+      ],
+      "verdict": "Good for computer-only players in the 1990s; no reason to prefer them now.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman (X68000)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "A 1991 Japanese computer port that was well received (https://www.wikiwand.com/en/articles/Dyna_Blaster; https://www.randomhoohaas.flyingomelette.com/bomb/pce-1/)."
+      ],
+      "cons": [
+       "Japanese release only."
+      ],
+      "verdict": "A curiosity for X68000 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Collection Vol. 1 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Included in a 2003 PC compilation with Bomberman '93 (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games)."
+      ],
+      "cons": [],
+      "verdict": "Hard to find today.",
+      "avoid": null
+     }
+    ],
+    "skip": "Bomberman '93 and '94 do the same thing better; play those first.",
+    "fun_facts": [
+     "Europe got the title Dyna Blaster because of the name's association with terrorist bombings in the media there (https://www.wikiwand.com/en/articles/Dyna_Blaster).",
+     "It appears in the book 1001 Video Games You Must Play Before You Die (https://www.wikiwand.com/en/articles/Dyna_Blaster)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3447,
+    "best": {
+     "name": "Bomberman II (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The second NES game keeps the first one's maze-clearing structure but adds PC Engine style graphics, a prison-break story in which Black Bomberman frames the hero, and battle modes for two or three players (https://randomhoohaas.flyingomelette.com/bomb/nes-2/; https://en.wikipedia.org/wiki/Bomberman_II).",
+    "pros": [
+     "The first NES Bomberman with versus play, for up to three players (https://randomhoohaas.flyingomelette.com/bomb/nes-2/).",
+     "Passwords keep your level, bomb count and fire strength (https://en.wikipedia.org/wiki/Bomberman_II)."
+    ],
+    "cons": [
+     "A smaller playfield than the first game, as Famitsu noted (https://en.wikipedia.org/wiki/Bomberman_II).",
+     "Only three players at most, while the PC Engine games allow five."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman II (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Japanese version, bundled as an extra in the 2026 collection with save anywhere and rewind (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html; https://en.wikipedia.org/wiki/Bomberman_II)."
+      ],
+      "cons": [
+       "Japanese version only.",
+       "No online multiplayer: battles are local only, one controller per player (https://nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition; https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html)."
+      ],
+      "verdict": "The easy way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman II / Dynablaster (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original: Japan June 1991, Europe 1991 as Dynablaster, US February 1993 (https://en.wikipedia.org/wiki/Bomberman_II)."
+      ],
+      "cons": [
+       "Three-player battle requires the NES Four Score (https://en.wikipedia.org/wiki/Bomberman_II)."
+      ],
+      "verdict": "For cartridge collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Hudson Best Collection Vol. 1: Bomberman Collection (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "With the first NES Bomberman on one cartridge (2005) (https://en.wikipedia.org/wiki/Bomberman_II)."
+      ],
+      "cons": [
+       "Japanese release only."
+      ],
+      "verdict": "Superseded by the 2026 collection.",
+      "avoid": null
+     }
+    ],
+    "skip": "Fine but outclassed by the Super Bomberman games it is bundled with today.",
+    "requires": null
+   },
+   {
+    "game_id": 18937,
+    "best": {
+     "name": "Bomberman / Dynablaster / Atomic Punk (Arcade)",
+     "platforms": [
+      "Arcade"
+     ]
+    },
+    "why": "Irem's 1991 coin-op, the first arcade Bomberman and the first developed outside Hudson. It follows the PC Engine game's rules but is faster and more colourful, with up to four players in co-operative and battle modes (https://randomhoohaas.flyingomelette.com/bomb/arc-1/). It was sold as Dynablaster in Europe and Atomic Punk in the US (https://randomhoohaas.flyingomelette.com/bomb/arc-1/).",
+    "pros": [
+     "Four simultaneous players on one cabinet (https://randomhoohaas.flyingomelette.com/bomb/arc-1/).",
+     "A faster, busier arcade take on the console formula."
+    ],
+    "cons": [
+     "Never ported or re-released, so it is hard to play legally today."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman / Dynablaster / Atomic Punk (Arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; no home port or re-release has been made.",
+      "avoid": null
+     }
+    ],
+    "skip": "Unavailable outside original arcade boards; the home games give you the same fun.",
+    "requires": null
+   },
+   {
+    "game_id": 39495,
+    "best": {
+     "name": "Bomber Man World / New Atomic Punk: Global Quest / New Dyna Blaster: Global Quest (Arcade)",
+     "platforms": [
+      "Arcade"
+     ]
+    },
+    "why": "Irem's second arcade Bomberman (1992, Irem M-97 hardware): the four Bomberman brothers travel six worlds of six levels to stop King Bomber, with a bonus stage every five levels (https://en.wikipedia.org/wiki/Bomber_Man_World). Unlike the console games, you lose your power-ups after each stage (https://en.wikipedia.org/wiki/Bomber_Man_World).",
+    "pros": [
+     "It did well in arcades: tenth most successful table unit in Japan in July 1992 (https://en.wikipedia.org/wiki/Bomber_Man_World).",
+     "A globe-trotting set of themed worlds."
+    ],
+    "cons": [
+     "Power-ups reset every stage, so you never build up a strong Bomberman (https://en.wikipedia.org/wiki/Bomber_Man_World)."
+    ],
+    "versions": [
+     {
+      "name": "Bomber Man World / New Atomic Punk: Global Quest / New Dyna Blaster: Global Quest (Arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; never ported or re-released.",
+      "avoid": null
+     }
+    ],
+    "skip": "Arcade-only and never re-released; the console games are easier to play and deeper.",
+    "requires": null
+   },
+   {
+    "game_id": 42097,
+    "best": {
+     "name": "Bomberman '93 (TurboGrafx-16 / PC Engine, also on TurboGrafx-16 Mini)",
+     "platforms": [
+      "TurboGrafx-16"
+     ]
+    },
+    "why": "The second PC Engine Bomberman expands the first: 48 stages over six rounds, the kick ability for the first time in the series, and new traps such as conveyor belts, plus five-player battles (https://www.nintendo.com/en-gb/Games/TurboGrafx/Bomberman-93-276434.html). Nintendo Life calls its soundtrack one of the best on the system (https://www.nintendolife.com/reviews/2006/11/bomberman_93_virtual_console).",
+    "pros": [
+     "Bomb kicking debuts here (https://www.nintendo.com/en-gb/Games/TurboGrafx/Bomberman-93-276434.html).",
+     "More varied playfields and brighter visuals than the 1990 game (https://www.nintendolife.com/reviews/2006/11/bomberman_93_virtual_console)."
+    ],
+    "cons": [
+     "The single-player mode is fine but the game only shines with a group (https://www.nintendolife.com/reviews/2006/11/bomberman_93_virtual_console)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman '93 (TurboGrafx-16 / PC Engine, also on TurboGrafx-16 Mini)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": true,
+      "pros": [
+       "Five-player battle with a multitap; on the TurboGrafx-16 Mini it sits on the US side of the lineup and a Mini multitap supports three to five players (https://strategywiki.org/wiki/TurboGrafx-16_Mini; https://www.destructoid.com/review-turbografx-16-mini/)."
+      ],
+      "cons": [
+       "The Mini comes with one pad, so extra pads and the multitap are separate purchases (https://www.destructoid.com/review-turbografx-16-mini/)."
+      ],
+      "verdict": "The pick: the original, and the Mini is the simplest legal way to play it now.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman '93 (Wii and Wii U Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Wii release on 21 November 2006 (US) and 8 December 2006 (Europe); five players by holding R on a GameCube controller at launch (https://www.nintendolife.com/reviews/2006/11/bomberman_93_virtual_console)."
+      ],
+      "cons": [
+       "No longer sold: Wii U eShop purchases ended on 27 March 2023 (https://www.nintendo.com/en-gb/Games/TurboGrafx/Bomberman-93-276434.html)."
+      ],
+      "verdict": "Only if it is already downloaded on your system.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Collection Vol. 1 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Part of a 2003 PC compilation (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games)."
+      ],
+      "cons": [],
+      "verdict": "Hard to find today.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On Wii Virtual Console, hold R on a GameCube controller when starting the game to enable five-player mode (https://www.nintendolife.com/reviews/2006/11/bomberman_93_virtual_console)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3450,
+    "best": {
+     "name": "Super Bomberman (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 1993 SNES game made Bomberman a four-player party staple: a two-player co-operative story over six worlds of eight stages with bosses, and a battle mode for four players on twelve arenas (https://en.wikipedia.org/wiki/Super_Bomberman). It sold about 497,000 copies in Japan and won GamePro's strategy game of the year (https://en.wikipedia.org/wiki/Super_Bomberman).",
+    "pros": [
+     "Two players can clear the story together (with friendly fire) (https://en.wikipedia.org/wiki/Super_Bomberman).",
+     "Twelve battle arenas with distinct gimmicks (https://en.wikipedia.org/wiki/Super_Bomberman)."
+    ],
+    "cons": [
+     "No Louies or advanced abilities; later Super Bomberman games add more variety."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Japanese, US and European versions included (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html).",
+       "Save and load anywhere, rewind, screen filters and a Boss Rush mode, plus a music player and a gallery of over 200 items (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html).",
+       "Four-player battles without hunting for a Super Multitap."
+      ],
+      "cons": [
+       "No online multiplayer: battles are local only, one controller per player (https://nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition; https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html).",
+       "The Switch 2 Edition adds GameShare (online play through GameChat) and a minor resolution bump for a small upgrade fee (https://nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition; https://www.nintendoworldreport.com/review/74293)."
+      ],
+      "verdict": "The best way to play it today, with the four sequels and the NES games in the same package (US $19.99) (https://www.pushsquare.com/games/ps5/super_bomberman_collection).",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman (SNES / Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Originally sold with the Super Multitap (1993) (https://en.wikipedia.org/wiki/Super_Bomberman)."
+      ],
+      "cons": [
+       "Three or four human players need the multitap (https://en.wikipedia.org/wiki/Super_Bomberman)."
+      ],
+      "verdict": "For SNES collectors; nothing is lost in the collection.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Collection Vol. 2 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "A 2004 Japanese PC compilation of the three SNES Super Bomberman games (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games)."
+      ],
+      "cons": [
+       "Japanese release only."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman (mobile, J2ME)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "A 2004 European phone version by Living Mobile (https://en.wikipedia.org/wiki/Super_Bomberman); long gone."
+      ],
+      "verdict": "Not available today.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Each stage gives a four-digit password you can enter in Options to return to it (https://en.wikipedia.org/wiki/Super_Bomberman)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3448,
+    "best": {
+     "name": "Bomberman '94 (PC Engine, also on PC Engine Mini / TurboGrafx-16 Mini)",
+     "platforms": [
+      "TurboGrafx-16"
+     ]
+    },
+    "why": "The last and best PC Engine Bomberman (Japan, December 1993): six themed areas, five-player battles and the debut of the Louies, the kangaroo mounts with special moves (https://www.wikiwand.com/en/articles/Bomberman_'94). Nintendo Life gave the Virtual Console release 9/10 (https://nintendolife.com/games/tg16/bomberman_94).",
+    "pros": [
+     "Introduces Louies, which later games keep (https://www.wikiwand.com/en/articles/Bomberman_'94).",
+     "Strong single-player areas, from Jammin' Jungle to Bagular's comet (https://www.wikiwand.com/en/articles/Bomberman_'94)."
+    ],
+    "cons": [
+     "Never released in English outside the Genesis version."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman '94 (PC Engine, also on PC Engine Mini / TurboGrafx-16 Mini)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": true,
+      "pros": [
+       "Five-player battle, against four on the Genesis (https://www.wikiwand.com/en/articles/Bomberman_'94).",
+       "On the Japanese side of the PC Engine and TurboGrafx-16 Mini lineups, with Mini multitap support for up to five players (https://strategywiki.org/wiki/TurboGrafx-16_Mini; https://www.destructoid.com/review-turbografx-16-mini/)."
+      ],
+      "cons": [
+       "Japanese release only; the text is untranslated, though there is little of it (https://nintendolife.com/games/tg16/bomberman_94)."
+      ],
+      "verdict": "The definitive version of the best PC Engine Bomberman.",
+      "avoid": null
+     },
+     {
+      "name": "Mega Bomberman (Genesis / Mega Drive)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "English release by Sega (1994), redeveloped by Westone (https://www.wikiwand.com/en/articles/Bomberman_'94)."
+      ],
+      "cons": [
+       "Four players maximum, and a different soundtrack (https://www.wikiwand.com/en/articles/Bomberman_'94)."
+      ],
+      "verdict": "The choice if you want an English cartridge for a Genesis.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman '94 (Wii and Wii U Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Wii in Japan (2006) and the West (2009), and on Wii U in Japan (2014) and the West (2 February 2017), untranslated (https://www.wikiwand.com/en/articles/Bomberman_'94; https://nintendolife.com/games/tg16/bomberman_94)."
+      ],
+      "cons": [
+       "No longer sold: the Wii U eShop stopped sales in March 2023 (https://www.nintendo.com/en-gb/Games/TurboGrafx/Bomberman-93-276434.html)."
+      ],
+      "verdict": "Only if it is already downloaded.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman '94 (PlayStation Network, PS3 / PSP)",
+      "platforms": [
+       "PS3",
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Released in Japan in July 2009 and North America in June 2011 (https://www.wikiwand.com/en/articles/Bomberman_'94)."
+      ],
+      "cons": [],
+      "verdict": "Another legacy download, now hard to buy.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Its first-area music was reused in Super Bomberman 4 (https://www.wikiwand.com/en/articles/Bomberman_'94)."
+    ],
+    "requires": "Japanese release only (outside the Genesis Mega Bomberman); little text, partly in Japanese"
+   },
+   {
+    "game_id": 77942,
+    "best": {
+     "name": "Hi-Ten Bomberman (custom NEC hardware, events only)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "A 1993 ten-player Bomberman Hudson ran on custom hardware and early widescreen HD displays at events and on TV; it was never sold (https://www.siliconera.com/long-lost-early-hd-game-hi-ten-bomberman-preserved-thanks-to-hudsons-takahashi-meijin/; https://en.wikipedia.org/wiki/List_of_Bomberman_video_games). Its large arenas meant one round per match, and it had a detonation switch item (https://www.siliconera.com/long-lost-early-hd-game-hi-ten-bomberman-preserved-thanks-to-hudsons-takahashi-meijin/). It is considered the basis for Saturn Bomberman (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games).",
+    "pros": [
+     "Ten-player battles years before any home version."
+    ],
+    "cons": [
+     "Never released."
+    ],
+    "versions": [
+     {
+      "name": "Hi-Ten Bomberman (custom NEC hardware, events only)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Not playable by the public.",
+      "avoid": null
+     }
+    ],
+    "skip": "Never released; play Saturn Bomberman, which grew out of it.",
+    "fun_facts": [
+     "Former Hudson executive Takahashi Meijin donated discs of it to the Game Preservation Society in hope of making it playable again (https://www.siliconera.com/long-lost-early-hd-game-hi-ten-bomberman-preserved-thanks-to-hudsons-takahashi-meijin/).",
+     "NHK's studio could rent the setup for 500,000 yen for two days (https://www.siliconera.com/long-lost-early-hd-game-hi-ten-bomberman-preserved-thanks-to-hudsons-takahashi-meijin/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 64335,
+    "best": {
+     "name": "Hi-Ten Chara Bomb (custom NEC hardware, events only)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "A 1994 update of Hi-Ten Bomberman that added other Hudson characters to the ten-player event game (https://www.siliconera.com/long-lost-early-hd-game-hi-ten-bomberman-preserved-thanks-to-hudsons-takahashi-meijin/; https://en.wikipedia.org/wiki/List_of_Bomberman_video_games). Like its predecessor, it was never sold.",
+    "pros": [
+     "A Hudson character crossover on the ten-player setup."
+    ],
+    "cons": [
+     "Never released."
+    ],
+    "versions": [
+     {
+      "name": "Hi-Ten Chara Bomb (custom NEC hardware, events only)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Not playable by the public.",
+      "avoid": null
+     }
+    ],
+    "skip": "Never released to the public.",
+    "requires": null
+   },
+   {
+    "game_id": 14530,
+    "best": {
+     "name": "Super Bomberman 2 (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 1994 sequel adds remote, throwable and other special bombs, five worlds whose bosses fight on foot and then in a giant machine, and the G-Bomber option in battle, where the winner starts the next round with a bonus power-up (https://en.wikipedia.org/wiki/Super_Bomberman_2). Next Generation called it \"God's perfect party game\" (https://en.wikipedia.org/wiki/Super_Bomberman_2).",
+    "pros": [
+     "Ten battle arenas with free-for-all and team play (https://en.wikipedia.org/wiki/Super_Bomberman_2).",
+     "More power-ups and boss variety than the first game (https://en.wikipedia.org/wiki/Super_Bomberman_2)."
+    ],
+    "cons": [
+     "The only entry with no two-player story mode (https://en.wikipedia.org/wiki/Super_Bomberman_2)."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman 2 (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Japanese, US and European versions included (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html).",
+       "Save and load anywhere, rewind, screen filters and a Boss Rush mode, plus a music player and a gallery of over 200 items (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html)."
+      ],
+      "cons": [
+       "No online multiplayer: battles are local only, one controller per player (https://nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition; https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html)."
+      ],
+      "verdict": "The pick today, in the same package as the rest of the 16-bit series.",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman 2 (SNES / Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original 1994 release in all regions (https://en.wikipedia.org/wiki/Super_Bomberman_2)."
+      ],
+      "cons": [
+       "Four-player battles need a multitap (https://en.wikipedia.org/wiki/Super_Bomberman_2)."
+      ],
+      "verdict": "For SNES collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 7793,
+    "best": {
+     "name": "Wario Blast: Featuring Bomberman! (Game Boy, on Super Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A Game Boy Bomberman built for multiplayer: up to four players, and in the West Nintendo rebranded it around Wario, who invades Bomberman's world (https://en.wikipedia.org/wiki/Bomberman_GB). Choosing Wario or Bomberman only changes which enemies you face (https://en.wikipedia.org/wiki/Bomberman_GB).",
+    "pros": [
+     "Four-player battles on the Super Game Boy, rare for a Game Boy game (https://en.wikipedia.org/wiki/Bomberman_GB)."
+    ],
+    "cons": [
+     "GamePro criticised the graphics and the difficult controls (https://en.wikipedia.org/wiki/Bomberman_GB)."
+    ],
+    "versions": [
+     {
+      "name": "Wario Blast: Featuring Bomberman! (Game Boy, on Super Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "English release published by Nintendo (US November 1994, Europe 1995) with Wario as a playable character (https://en.wikipedia.org/wiki/Bomberman_GB).",
+       "On a Super Game Boy it adds colour, custom explosion sounds, four-player simultaneous play and a Wario and Bomberman border (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "cons": [
+       "Not re-released on any modern system."
+      ],
+      "verdict": "The version to get, ideally played on a Super Game Boy.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman GB (Game Boy, Japan)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The Japanese original (August 1994), with Black Bomberman's gang as the villains (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "cons": [
+       "No Wario, and Japanese text."
+      ],
+      "verdict": "Only for importers.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Collection / Bomberman Selection (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Included in the Japan-only Bomberman Collection (1996) and the Korea-only Bomberman Selection (2003) (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "cons": [
+       "Bomberman Selection drops Super Game Boy support (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "verdict": "Collector items.",
+      "avoid": null
+     }
+    ],
+    "skip": "A handheld footnote now that the Super Bomberman games are easy to buy.",
+    "fun_facts": [
+     "Wario's passwords are Bomberman's written backwards (https://en.wikipedia.org/wiki/Bomberman_GB)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 39663,
+    "best": {
+     "name": "Super Bomberman: Panic Bomber W (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A falling-block puzzle spin-off: you match coloured Bomberman heads, earn bombs and detonate them to drop rubble on your opponent, in the vein of Puyo Puyo (https://www.videogameschronicle.com/news/90s-puzzler-panic-bomber-w-joins-super-bomberman-collection-for-free-marking-its-first-western-release/). It started on PC Engine CD in 1994 and spread to Neo Geo, Super Famicom (as Panic Bomber W), Virtual Boy and Japanese computers (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber). The Super Famicom version in Super Bomberman Collection is the one to play now: up to four players and sold on current systems (https://www.timeextension.com/news/2026/08/japan-exclusive-super-famicom-title-super-bomberman-panic-bomber-w-makes-its-way-west-31-years-after-its-original-launch).",
+    "pros": [
+     "Four-player competitive puzzle play in the Super Famicom version (https://www.timeextension.com/news/2026/08/japan-exclusive-super-famicom-title-super-bomberman-panic-bomber-w-makes-its-way-west-31-years-after-its-original-launch).",
+     "A single-player story where Bomberman hunts the Golden Bomber statue (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+    ],
+    "cons": [
+     "Reviews were mixed: Next Generation gave the Virtual Boy version 2/5 and AllGame 2.5/5 (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman: Panic Bomber W (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Added as a free update on 20 August 2026; its first official release outside Japan (https://www.videogameschronicle.com/news/90s-puzzler-panic-bomber-w-joins-super-bomberman-collection-for-free-marking-its-first-western-release/).",
+       "Konami lists it for one to four players, and its music joins the collection's BOMB Radio (https://www.timeextension.com/news/2026/08/japan-exclusive-super-famicom-title-super-bomberman-panic-bomber-w-makes-its-way-west-31-years-after-its-original-launch)."
+      ],
+      "cons": [
+       "Whether its text is translated is not stated in coverage of the update (https://www.videogameschronicle.com/news/90s-puzzler-panic-bomber-w-joins-super-bomberman-collection-for-free-marking-its-first-western-release/)."
+      ],
+      "verdict": "The easy, current way to play Panic Bomber.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman: Panic Bomber (PC Engine Super CD-ROM², also on PC Engine Mini / TurboGrafx-16 Mini)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": false,
+      "pros": [
+       "The 1994 original with a password-saved story mode (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber); on the Japanese side of the Mini lineups with multitap support (https://strategywiki.org/wiki/TurboGrafx-16_Mini; https://www.destructoid.com/review-turbografx-16-mini/)."
+      ],
+      "cons": [
+       "Untranslated in its Western Virtual Console release (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "verdict": "For PC Engine fans and Mini owners.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman: Panic Bomber (Neo Geo MVS)",
+      "platforms": [
+       "Neo Geo",
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [
+       "Arcade release that did moderately well in Japan (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "cons": [
+       "EGM called it a \"decent if unexceptional Tetris clone\"; a Neo Geo CD version was shown but never released (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "verdict": "Only for Neo Geo collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Panic Bomber (Virtual Boy)",
+      "platforms": [
+       "Virtual Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Released in Japan and North America in 1995, the only English cartridge of the game (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "cons": [
+       "Red and black only, which makes pieces harder to tell apart, and it does not use 3D in any meaningful way (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "verdict": "A Virtual Boy curiosity; play another version.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman: Panic Bomber (Wii and Wii U Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The PC Engine CD version on Wii (2008) and Wii U (Japan 2015, West 2017) (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "cons": [
+       "Untranslated, and Wii U eShop sales ended in March 2023 (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber; https://www.nintendo.com/en-gb/Games/TurboGrafx/Bomberman-93-276434.html)."
+      ],
+      "verdict": "Only if already downloaded.",
+      "avoid": null
+     },
+     {
+      "name": "Panic Bomber (PC-9821, FM Towns, X68000)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Japanese computer ports (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "cons": [
+       "Japanese release only."
+      ],
+      "verdict": "Collector curiosities.",
+      "avoid": null
+     }
+    ],
+    "skip": "A pleasant puzzle diversion, not essential Bomberman.",
+    "fun_facts": [
+     "Panic Bomber returns as a minigame in Bomberman 64 (2001) and Bomberman Land 2 (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 42546,
+    "best": {
+     "name": "Super Bomberman: Panic Bomber W (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The Super Famicom version of Panic Bomber (1995) and the best of the family: Konami lists it for one to four players (https://www.timeextension.com/news/2026/08/japan-exclusive-super-famicom-title-super-bomberman-panic-bomber-w-makes-its-way-west-31-years-after-its-original-launch). The full comparison of Panic Bomber versions is in the Bomberman: Panic Bomber entry.",
+    "pros": [
+     "Up to four players (https://www.timeextension.com/news/2026/08/japan-exclusive-super-famicom-title-super-bomberman-panic-bomber-w-makes-its-way-west-31-years-after-its-original-launch)."
+    ],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Super Bomberman: Panic Bomber W (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Free update from 20 August 2026; first release outside Japan (https://www.videogameschronicle.com/news/90s-puzzler-panic-bomber-w-joins-super-bomberman-collection-for-free-marking-its-first-western-release/)."
+      ],
+      "cons": [],
+      "verdict": "The pick; see the Bomberman: Panic Bomber entry for the full comparison.",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman: Panic Bomber W (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The March 1995 original (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "cons": [
+       "Japanese release only."
+      ],
+      "verdict": "For Super Famicom importers.",
+      "avoid": null
+     }
+    ],
+    "skip": "A side puzzle game; fun, but optional.",
+    "requires": null
+   },
+   {
+    "game_id": 18618,
+    "best": {
+     "name": "Super Bomberman 3 (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 1995 entry is the first Super Bomberman with five-player battles, adds Louies in the SNES series and a story across five planets where collecting all chips unlocks each boss (https://en.wikipedia.org/wiki/Super_Bomberman_3; https://www.nintendoworldreport.com/review/74293). It sold over 612,000 copies in Japan (https://en.wikipedia.org/wiki/Super_Bomberman_3).",
+    "pros": [
+     "Five-player battles, up from four (https://en.wikipedia.org/wiki/Super_Bomberman_3).",
+     "Louie mounts, singled out by Nintendo World Report as a highlight (https://www.nintendoworldreport.com/review/74293).",
+     "Multiplayer characters with their own nationalities, including Pretty Bomber as France (https://en.wikipedia.org/wiki/Super_Bomberman_3)."
+    ],
+    "cons": [
+     "Story stages get repetitive, a complaint reviewers make about the collection's single-player modes (https://nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition)."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman 3 (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The first official release in North America (the original never left Japan and Europe) (https://en.wikipedia.org/wiki/Super_Bomberman_3; https://www.nintendoworldreport.com/review/74293).",
+       "Japanese and European versions included (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html).",
+       "Save and load anywhere, rewind, screen filters and a Boss Rush mode, plus a music player and a gallery of over 200 items (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html)."
+      ],
+      "cons": [
+       "No online multiplayer: battles are local only, one controller per player (https://nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition; https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Game-3016670.html)."
+      ],
+      "verdict": "The clear pick, especially outside Europe and Japan.",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman 3 (SNES / Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original 1995 release in Japan and PAL regions (https://en.wikipedia.org/wiki/Super_Bomberman_3)."
+      ],
+      "cons": [
+       "Five-player battles need a multitap and five pads.",
+       "Never released in North America because Hudson Soft USA had closed (https://en.wikipedia.org/wiki/Super_Bomberman_3)."
+      ],
+      "verdict": "For PAL and Japanese SNES collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 20388,
+    "best": {
+     "name": "Panic Bomber (Virtual Boy)",
+     "platforms": [
+      "Virtual Boy"
+     ]
+    },
+    "why": "The 1995 Virtual Boy port of Panic Bomber, released in Japan and North America (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber). Critics found it addictive but pointless on the hardware, since it makes no real use of 3D (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber). See the Bomberman: Panic Bomber entry for the other versions.",
+    "pros": [],
+    "cons": [
+     "Next Generation gave it 2/5 (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+    ],
+    "versions": [
+     {
+      "name": "Panic Bomber (Virtual Boy)",
+      "platforms": [
+       "Virtual Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [
+       "Red and black graphics make pieces harder to tell apart (https://en.wikipedia.org/wiki/Bomberman:_Panic_Bomber)."
+      ],
+      "verdict": "Only for Virtual Boy owners; other versions are better (see the Bomberman: Panic Bomber entry).",
+      "avoid": null
+     }
+    ],
+    "skip": "Panic Bomber W in Super Bomberman Collection is the same idea with colour and four players.",
+    "requires": "Virtual Boy hardware"
+   },
+   {
+    "game_id": 135909,
+    "best": {
+     "name": "Bomberman GB (Game Boy, US / Europe 1998)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "Indy Bomber searches a cave for the Ring of Wishes. Stages alternate between clearing all enemies and beating them in a set order, and each area grants an ability for later stages; battle supports four players through link cables or the Super Game Boy multitap (https://en.wikipedia.org/wiki/Bomberman_GB).",
+    "pros": [
+     "The ordered-kill stages vary the usual formula (https://en.wikipedia.org/wiki/Bomberman_GB)."
+    ],
+    "cons": [
+     "Not re-released on any modern system."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman GB (Game Boy, US / Europe 1998)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The English release of Bomberman GB 2, published in 1998 by Nintendo (US) and Virgin (Europe) (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "cons": [
+       "Not to be confused with the Japanese 1994 Bomberman GB, which is Wario Blast (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "verdict": "The English version; the game is the same as the Japanese one.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman GB 2 (Game Boy, Japan)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The Japanese original from August 1995, also on the Japan-only Bomberman Collection (1996) (https://en.wikipedia.org/wiki/Bomberman_GB)."
+      ],
+      "cons": [
+       "Japanese text."
+      ],
+      "verdict": "Only for importers.",
+      "avoid": null
+     }
+    ],
+    "skip": "A small handheld entry; worth it only for Game Boy completists.",
+    "requires": null
+   },
+   {
+    "game_id": 80539,
+    "best": {
+     "name": "Super Bomberman Collection (Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The fourth Super Famicom game (April 1996, Japan only) adds rideable creatures hatched from eggs dropped by defeated enemies, cages that free helper allies, two-player warps where one player throws the other with the Power Glove, and playable Bomber Kings in battle mode (https://en.wikipedia.org/wiki/Super_Bomberman_4). It stayed in Japanese for 30 years; Super Bomberman Collection finally localised it, so that is the version to play.",
+    "pros": [
+     "Egg riding is new: defeated enemies turn into eggs you can ride or stockpile (https://en.wikipedia.org/wiki/Super_Bomberman_4).",
+     "Five-player Battle Royale with optional teams, plus Champion and Maniac modes (https://en.wikipedia.org/wiki/Super_Bomberman_4).",
+     "Import reviews were strong, such as 94% from Consoles + (https://en.wikipedia.org/wiki/Super_Bomberman_4)."
+    ],
+    "cons": [
+     "The bonus-stage warps only work with two players (https://en.wikipedia.org/wiki/Super_Bomberman_4).",
+     "The Normal Game supports only two players."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman Collection (Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "First official English localisation of the game, switchable with the Japanese original (https://en.wikipedia.org/wiki/Super_Bomberman_Collection).",
+       "Rewind and save states in every game, plus a boss rush mode for each Super Bomberman game (https://en.wikipedia.org/wiki/Super_Bomberman_Collection).",
+       "Five-player local battles without hunting for a Super Multitap (https://en.wikipedia.org/wiki/Super_Bomberman_Collection).",
+       "Released February 2026 digitally and August 2026 on disc and cartridge, so it is easy to buy today (https://en.wikipedia.org/wiki/Super_Bomberman_Collection; https://store.steampowered.com/sub/1321792)."
+      ],
+      "cons": [
+       "No native online play; the Switch 2 Edition only offers online through GameShare in a GameChat room with friends (https://www.nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition).",
+       "The Switch 2 Edition's resolution bump is hard to notice outside the menus (https://www.nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition)."
+      ],
+      "verdict": "The way to play it today: English text, five-player local battles and quality-of-life tools, on every current system.",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman 4 (Super Famicom, Japan)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, playable on original hardware."
+      ],
+      "cons": [
+       "Japanese only and never released outside Japan before 2026 (https://en.wikipedia.org/wiki/Super_Bomberman_Collection).",
+       "Five-player battles need a multitap and five controllers."
+      ],
+      "verdict": "For collectors of Super Famicom cartridges; everyone else should take the collection.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 28393,
+    "best": {
+     "name": "Saturn Bomberman (Saturn, North America)",
+     "platforms": [
+      "Saturn"
+     ]
+    },
+    "why": "Hudson's Saturn game is remembered for ten-player battles: two multitaps for ten people, one multitap for six (https://en.wikipedia.org/wiki/Saturn_Bomberman). EGM named it Saturn Game of the Year and Multiplayer Game of the Year for 1997. It has never been re-released, so an original disc is the only option.",
+    "pros": [
+     "Up to ten human players in battle mode, a series record at the time (https://en.wikipedia.org/wiki/Saturn_Bomberman).",
+     "Story mode for one or two players and a timed Master mode with a ranked scoreboard (https://en.wikipedia.org/wiki/Saturn_Bomberman)."
+    ],
+    "cons": [
+     "With more than eight players the arena shrinks, many power-ups including dinosaurs are disabled, and the screen is hard to read on most TVs (https://en.wikipedia.org/wiki/Saturn_Bomberman).",
+     "Critics felt it added little beyond Super Bomberman 2, and found story and Master modes frustrating (https://en.wikipedia.org/wiki/Saturn_Bomberman)."
+    ],
+    "versions": [
+     {
+      "name": "Saturn Bomberman (Saturn, North America)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": true,
+      "pros": [
+       "English release; adds Sega NetLink online play for up to four players, two per console (https://en.wikipedia.org/wiki/Saturn_Bomberman)."
+      ],
+      "cons": [
+       "Arrived over a year after the Japanese release, in September 1997 (https://en.wikipedia.org/wiki/Saturn_Bomberman).",
+       "NetLink play is a 1990s modem service and of little use today."
+      ],
+      "verdict": "The version to get for English menus and the full feature set.",
+      "avoid": null
+     },
+     {
+      "name": "Saturn Bomberman (Saturn, Japan and Europe)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "Japan got it first (July 1996); Europe in May 1997 (https://en.wikipedia.org/wiki/Saturn_Bomberman)."
+      ],
+      "cons": [
+       "NetLink online support is listed only for the North American release (https://en.wikipedia.org/wiki/Saturn_Bomberman)."
+      ],
+      "verdict": "An equal choice for local play; the multiplayer is the same draw.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Two Saturn multitaps for ten-player battles (one for six)."
+   },
+   {
+    "game_id": 49081,
+    "best": {
+     "name": "Bomberman GB 3 (Game Boy, Japan)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A Japan-only Game Boy game (December 1996) with objective-based stages, three worlds you can tackle in any order and power-ups bought after each boss. It is the only Game Boy Bomberman with no multiplayer at all; a Challenge Mode for score and time attack replaces it (https://randomhoohaas.flyingomelette.com/bomb/gb-3/). It was re-released on the Japanese 3DS Virtual Console in July 2012 (https://randomhoohaas.flyingomelette.com/bomb/gb-3/).",
+    "pros": [
+     "Stage goals vary, including block-pushing puzzles, a step up from Bomberman GB 2 (https://randomhoohaas.flyingomelette.com/bomb/gb-3/).",
+     "Choose your power-ups: save up for expensive items or buy gradually (https://randomhoohaas.flyingomelette.com/bomb/gb-3/)."
+    ],
+    "cons": [
+     "No multiplayer, which removes the series' main draw (https://randomhoohaas.flyingomelette.com/bomb/gb-3/)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman GB 3 (Game Boy, Japan)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only way to play it now: an original Japanese cartridge. Its 2012 3DS Virtual Console release in Japan is gone with the 3DS eShop.",
+      "avoid": null
+     }
+    ],
+    "skip": "A Japan-only curiosity with no battle mode; the Game Boy has better Bomberman games for most players.",
+    "fun_facts": [
+     "Its villain, Devil Bomber, shows up as a secret boss in Bomberman Hero, and its Challenge Mode returned in Bomberman World (https://randomhoohaas.flyingomelette.com/bomb/gb-3/)."
+    ],
+    "requires": "Japanese release only; menus in Japanese."
+   },
+   {
+    "game_id": 38387,
+    "best": {
+     "name": "Super Bomberman Collection (Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The last Bomberman on the Super Famicom (February 1997, Japan only). The campaign is a branching map where you choose the next stage; four worlds remix stages from earlier Super Famicom games and one is new, with two endings and a 200% completion goal after the map resets. Battle mode starts with nine characters and 10 maps, and a customisation mode spends points earned in Normal mode (https://en.wikipedia.org/wiki/Super_Bomberman_5). Super Bomberman Collection is the first English release.",
+    "pros": [
+     "Nonlinear campaign with two endings (https://en.wikipedia.org/wiki/Super_Bomberman_5).",
+     "Largest battle roster and map count of the Super Famicom games (https://en.wikipedia.org/wiki/Super_Bomberman_5).",
+     "Well reviewed: 18/20 from Jeuxvideo.com, 81% from Official Nintendo Magazine (https://en.wikipedia.org/wiki/Super_Bomberman_5)."
+    ],
+    "cons": [
+     "Four of the five worlds reuse stages from earlier games (https://en.wikipedia.org/wiki/Super_Bomberman_5)."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman Collection (Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "First official English localisation, with the Japanese original also included (https://en.wikipedia.org/wiki/Super_Bomberman_Collection).",
+       "Rewind, save states (no more passwords) and a boss rush mode (https://en.wikipedia.org/wiki/Super_Bomberman_Collection; https://www.nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition).",
+       "Five-player local battles (https://en.wikipedia.org/wiki/Super_Bomberman_Collection)."
+      ],
+      "cons": [
+       "No native online play (https://www.nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition)."
+      ],
+      "verdict": "The way to play it: in English, with modern conveniences, on any current system.",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman 5 (Super Famicom, Japan, standard cartridge)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware experience."
+      ],
+      "cons": [
+       "Japanese only.",
+       "Five-player battles need a multitap."
+      ],
+      "verdict": "For Super Famicom collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman 5 Gold Cartridge (Super Famicom, Japan)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Adds extra battle-mode maps (https://en.wikipedia.org/wiki/Super_Bomberman_5)."
+      ],
+      "cons": [
+       "Sold only through CoroCoro Comic, so it is a rare collector's item (https://en.wikipedia.org/wiki/Super_Bomberman_5)."
+      ],
+      "verdict": "Only for collectors chasing the extra maps on original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 39463,
+    "best": {
+     "name": "Neo Bomberman (Neo Geo MVS arcade)",
+     "platforms": [
+      "Arcade"
+     ]
+    },
+    "why": "Hudson's 1997 arcade game for SNK's MVS hardware, and the only traditional Bomberman on Neo Geo (Panic Bomber is a puzzle game). It brings Super Bomberman 4 ideas to the arcade: eggs to ride and stockpile, caged allies, two-player co-op and huge bosses, with a mostly new cast (https://randomhoohaas.flyingomelette.com/bomb/arc-neo). Battle mode is a tournament against up to three CPU opponents, or one-on-one when a second player joins (https://en.wikipedia.org/wiki/Neo_Bomberman).",
+    "pros": [
+     "Some of the best 2D sprite work in the series (https://randomhoohaas.flyingomelette.com/bomb/arc-neo).",
+     "Two-player co-op through the campaign (https://en.wikipedia.org/wiki/Neo_Bomberman)."
+    ],
+    "cons": [
+     "Battle mode caps at two humans, a big step down from home versions (https://en.wikipedia.org/wiki/Neo_Bomberman).",
+     "No official home or modern re-release (https://en.wikipedia.org/wiki/Neo_Bomberman)."
+    ],
+    "versions": [
+     {
+      "name": "Neo Bomberman (Neo Geo MVS arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release: an MVS arcade cartridge. It never came to the Neo Geo AES or CD, has no home release, and is not part of Hamster's ACA NeoGeo line on Switch (https://en.wikipedia.org/wiki/Neo_Bomberman; https://www.nintendolife.com/guides/every-aca-neo-geo-game-on-nintendo-switch-plus-our-top-picks).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "On European systems its text appears in Spanish instead of English (https://en.wikipedia.org/wiki/Neo_Bomberman)."
+    ],
+    "requires": "Neo Geo MVS arcade hardware; there is no home release."
+   },
+   {
+    "game_id": 18153,
+    "best": {
+     "name": "Atomic Bomberman (PC, Windows 95)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "Interplay's licensed PC Bomberman (July 1997), built on Super Bomberman 3's code and the first Bomberman made by a non-Japanese studio that was not a home computer port (https://en.wikipedia.org/wiki/Atomic_Bomberman; https://www.randomhoohaas.flyingomelette.com/bomb/pc-atom/). It is a battle-only game: up to 8 players on one PC with gamepad adapters and up to 10 over LAN or online, with editable sounds, sprites and arenas (https://www.randomhoohaas.flyingomelette.com/bomb/pc-atom/).",
+    "pros": [
+     "Ten-player network battles in 1997 (https://www.randomhoohaas.flyingomelette.com/bomb/pc-atom/).",
+     "Bundled tools to edit sound effects, sprites and arenas (https://www.randomhoohaas.flyingomelette.com/bomb/pc-atom/).",
+     "Voice clips by Billy West and Charlie Adler (https://en.wikipedia.org/wiki/Atomic_Bomberman)."
+    ],
+    "cons": [
+     "No single-player campaign, no rideable creatures and no Revenge option (https://www.randomhoohaas.flyingomelette.com/bomb/pc-atom/).",
+     "GameSpot found its online play jerky; average reviews, 68% on GameRankings (https://en.wikipedia.org/wiki/Atomic_Bomberman)."
+    ],
+    "versions": [
+     {
+      "name": "Atomic Bomberman (PC, Windows 95)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release. It is not sold digitally today; it appears only as a request on GOG's Dreamlist (https://static02.gog.com/dreamlist/game/atomic-bomberman), so a 1997 disc is the way in.",
+      "avoid": null
+     }
+    ],
+    "skip": "Only worth it for big local or LAN battles; the console games offer the same core play with a campaign.",
+    "fun_facts": [
+     "The game files contain unused profane voice clips that never play in the game (https://en.wikipedia.org/wiki/Atomic_Bomberman)."
+    ],
+    "requires": "A Windows PC; local multiplayer needs separate keyboard layouts or gamepad adapters."
+   },
+   {
+    "game_id": 3451,
+    "best": {
+     "name": "Bomberman 64 (N64)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "Bomberman's first 3D game (1997): large story stages built on exploration and bomb puzzles (powering elevators, building staircases from bombs), 100 Gold Cards to unlock the final world, and four-player battles in multi-tier arenas where you can knock rivals off the edge (https://randomhoohaas.flyingomelette.com/bomb/n64-1). It split critics: some found battles chaotic and stages oversized, scores ranged from 4.6/10 at GameSpot to 86% in 64 Magazine (https://randomhoohaas.flyingomelette.com/bomb/n64-1). It has never been on Nintendo Switch Online.",
+    "pros": [
+     "Bomb puzzles and hidden secrets make the adventure mode more than a maze clearer (https://randomhoohaas.flyingomelette.com/bomb/n64-1).",
+     "Battle mode lets you throw, kick and bounce bombs and throw stunned opponents off the map (https://randomhoohaas.flyingomelette.com/bomb/n64-1)."
+    ],
+    "cons": [
+     "Drops the grid and cross-shaped blasts, so it does not play like classic Bomberman (https://randomhoohaas.flyingomelette.com/bomb/n64-1).",
+     "Story stages can be confusing and oversized (https://randomhoohaas.flyingomelette.com/bomb/n64-1)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman 64 (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "The only version you can still buy, secondhand; released as Baku Bomberman in Japan (https://randomhoohaas.flyingomelette.com/bomb/n64-1)."
+      ],
+      "cons": [],
+      "verdict": "Play the cartridge: the game is not in the Nintendo Switch Online N64 library as of November 2026 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman 64 (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released March 2017 as an emulated download (https://gameinformer.com/b/news/archive/2017/03/09/bomberman-64-available-now-on-wii-u-virtual-console)."
+      ],
+      "cons": [
+       "No longer sold since the Wii U eShop closed."
+      ],
+      "verdict": "Only as a redownload for earlier buyers; the Wii U eShop no longer sells it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The last world stays locked until you collect all 100 Gold Cards, so search each stage for them as you go (https://randomhoohaas.flyingomelette.com/bomb/n64-1)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 66221,
+    "best": {
+     "name": "Saturn Bomberman Fight!! (Saturn, Japan)",
+     "platforms": [
+      "Saturn"
+     ]
+    },
+    "why": "A Japan-only 1997 Saturn game that turns Bomberman into something close to a fighting game: an isometric view, free jumping, bomb throwing from the air, health bars and a Deca-Bomb super move charged by placing bombs. Battles take up to four players (https://www.hardcoregaming101.net/saturn-bomberman-fight/).",
+    "pros": [
+     "Deep, readable mechanics: jumps, backflips, dashes and kicks are all standard (https://www.hardcoregaming101.net/saturn-bomberman-fight/).",
+     "Strong personality, with victory screens that reward win streaks (https://www.hardcoregaming101.net/saturn-bomberman-fight/)."
+    ],
+    "cons": [
+     "Weak CPU opponents that run into walls, and a repetitive single-player story mode (https://www.hardcoregaming101.net/saturn-bomberman-fight/).",
+     "Four players only, far below Saturn Bomberman's ten (https://www.hardcoregaming101.net/saturn-bomberman-fight/)."
+    ],
+    "versions": [
+     {
+      "name": "Saturn Bomberman Fight!! (Saturn, Japan)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; a fan translation was announced in December 2024 (https://www.hardcoregaming101.net/saturn-bomberman-fight/).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese release only; menus in Japanese (fan translation exists)."
+   },
+   {
+    "game_id": 2980,
+    "best": {
+     "name": "Pocket Bomberman (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A single-player side-scrolling platformer: 25 stages over five worlds where you clear every enemy to advance, each world ending in a boss, plus a Jump Mode score attack in which Bomberman bounces constantly (https://en.wikipedia.org/wiki/Pocket_Bomberman). It has had no re-release (https://retroxp.substack.com/p/40-years-of-bomberman-pocket-bomberman).",
+    "pros": [
+     "Tight, varied levels with distinct themes per world (https://retroxp.substack.com/p/40-years-of-bomberman-pocket-bomberman).",
+     "Wings power-up adds a double jump (https://retroxp.substack.com/p/40-years-of-bomberman-pocket-bomberman)."
+    ],
+    "cons": [
+     "No multiplayer (https://en.wikipedia.org/wiki/Pocket_Bomberman).",
+     "Short; N64 Magazine found it repetitive (https://en.wikipedia.org/wiki/Pocket_Bomberman)."
+    ],
+    "versions": [
+     {
+      "name": "Pocket Bomberman (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "Colour release that launched alongside the Game Boy Color in North America, November 1998 (https://en.wikipedia.org/wiki/Pocket_Bomberman)."
+      ],
+      "cons": [],
+      "verdict": "The version to look for, with the same platformer and Jump Mode.",
+      "avoid": null
+     },
+     {
+      "name": "Pocket Bomberman (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Has Super Game Boy support (https://retroxp.substack.com/p/40-years-of-bomberman-pocket-bomberman)."
+      ],
+      "cons": [
+       "Original monochrome release, Japan (December 1997) and Europe only (https://en.wikipedia.org/wiki/Pocket_Bomberman)."
+      ],
+      "verdict": "Fine on a Super Game Boy; otherwise take the Color release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 27255,
+    "best": {
+     "name": "Bomberman World (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "Bomberman's PlayStation debut (1998) uses an isometric view, unique in the series, with prerendered graphics and large sprites. Normal mode has you collect crystals, battles take up to five players, some arenas have two levels linked by springs and trapdoors, and a Challenge Game ranks you on time and score (https://randomhoohaas.flyingomelette.com/bomb/psx-wo).",
+    "pros": [
+     "Five-player battles with multi-level arenas (https://randomhoohaas.flyingomelette.com/bomb/psx-wo)."
+    ],
+    "cons": [
+     "The angled view makes the grid harder to read, and purists found it a step down from Saturn Bomberman (https://randomhoohaas.flyingomelette.com/bomb/psx-wo).",
+     "Mixed reviews, from 5.2/10 at GameSpot to 7.8/10 at IGN (https://randomhoohaas.flyingomelette.com/bomb/psx-wo)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman World (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Released in all regions in 1998 (Hudson in Japan, Sony in Europe, Atlus in the US) (https://randomhoohaas.flyingomelette.com/bomb/psx-wo)."
+      ],
+      "cons": [],
+      "verdict": "The version to play, on any PlayStation.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Collection (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the PlayStation version alongside other games (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games)."
+      ],
+      "cons": [
+       "An old PC compilation that is hard to find."
+      ],
+      "verdict": "Only if you come across it.",
+      "avoid": null
+     }
+    ],
+    "skip": "Saturn Bomberman and the Super Famicom games do the same thing better.",
+    "fun_facts": [
+     "Several of its features came from the cancelled Virtual Boy game Virtual Bomberman (https://randomhoohaas.flyingomelette.com/bomb/psx-wo)."
+    ],
+    "requires": "PlayStation Multitap for more than two players."
+   },
+   {
+    "game_id": 3453,
+    "best": {
+     "name": "Bomberman Hero (N64)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "A 1998 3D platformer rather than a Bomberman game in the usual sense: jumping, a life meter, 14 areas across six planets, and Power Gears that switch to swimming, rail shooting, flying or snowboarding (https://en.wikipedia.org/wiki/Bomberman_Hero). It is not on Nintendo Switch Online as of November 2026 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), so the N64 cartridge is the way to play.",
+    "pros": [
+     "Jun Chikuma's drum and bass soundtrack is the most praised part of the game (https://en.wikipedia.org/wiki/Bomberman_Hero).",
+     "Varied stage types thanks to the Power Gears (https://en.wikipedia.org/wiki/Bomberman_Hero)."
+    ],
+    "cons": [
+     "No multiplayer at all, the main complaint from IGN and others (https://en.wikipedia.org/wiki/Bomberman_Hero).",
+     "Heavy fog and repetitive textures (Edge); 58% average on GameRankings (https://en.wikipedia.org/wiki/Bomberman_Hero)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Hero (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "Still obtainable second-hand, while the Wii Virtual Console release can no longer be bought since the Wii Shop Channel closed in January 2019 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/27560/wii-shop-channel-discontinuation)."
+      ],
+      "cons": [],
+      "verdict": "The original cartridge, published by Nintendo outside Japan; a Player's Choice reprint exists in North America (https://en.wikipedia.org/wiki/Bomberman_Hero). The version to pick now that the Wii release is delisted.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Hero (Wii Virtual Console)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Released in March 2011 in the West and November 2011 in Japan (https://www.nintendolife.com/news/2011/02/bomberman_hero_gets_rated_for_virtual_console)."
+      ],
+      "cons": [
+       "No longer sold since the Wii Shop closed."
+      ],
+      "verdict": "Only as a redownload for earlier buyers; the Wii Shop no longer sells it.",
+      "avoid": null
+     }
+    ],
+    "skip": "A middling platformer with no battle mode; optional unless you want the soundtrack or are curious.",
+    "tips": [
+     "Each stage awards 1 to 5 points against a score target; gold medals on every planet unlock a bonus stage (https://en.wikipedia.org/wiki/Bomberman_Hero)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 22773,
+    "best": {
+     "name": "Bomberman Fantasy Race (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "A racing spin-off where Bomberman characters ride the series' animal mounts instead of karts, with Bomberman power-ups and curses turned into race items; two players in Vs. Mode (https://www.randomhoohaas.flyingomelette.com/bomb/psx-race/).",
+    "pros": [
+     "Uses the series' rideable animals, which sets it apart from kart racers (https://www.randomhoohaas.flyingomelette.com/bomb/psx-race/)."
+    ],
+    "cons": [
+     "Only two players."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Fantasy Race (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Released in Japan (1998), the US (1999) and Europe (2000) (https://www.randomhoohaas.flyingomelette.com/bomb/psx-race/)."
+      ],
+      "cons": [],
+      "verdict": "The version to play, in English.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Fantasy Race (PSone Classics, Japan)",
+      "platforms": [
+       "PS3",
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Digital re-release in Japan, August 2008 (https://www.randomhoohaas.flyingomelette.com/bomb/psx-race/)."
+      ],
+      "cons": [
+       "Japanese version only."
+      ],
+      "verdict": "Only for Japanese store accounts.",
+      "avoid": null
+     }
+    ],
+    "skip": "A minor racing spin-off; there is nothing here for fans of the main series.",
+    "requires": null
+   },
+   {
+    "game_id": 18786,
+    "best": {
+     "name": "Bomberman Party Edition (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "A PlayStation remake of the 1985 NES Bomberman (titled just Bomberman in Japan and Europe), released 1998 in Japan, 1999 in Europe and 2000 in North America (https://en.wikipedia.org/wiki/Bomberman_Party_Edition). Against the NES original it keeps the same 50-stage campaign, offers both NES-style and new visuals, adds saving, and adds the battle mode the 1985 game never had. That makes it the better pick unless you want the original's exact feel, which Super Bomberman Collection now offers as a bonus.",
+    "pros": [
+     "The original campaign with a choice of retro or modern presentation (https://bomberman.fandom.com/wiki/Bomberman_Party_Edition).",
+     "Bonus stage every five levels (https://bomberman.fandom.com/wiki/Bomberman_Party_Edition)."
+    ],
+    "cons": [
+     "Still a simple 1985 game at heart; GamePro faulted its limited single-player content (https://en.wikipedia.org/wiki/Bomberman_Party_Edition)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Party Edition (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Keeps all 50 levels of the 1985 NES game, with Retro (NES graphics and sounds) and Modern (new graphics, remixed music, cutscenes every 10 levels) options (https://bomberman.fandom.com/wiki/Bomberman_Party_Edition).",
+       "Adds saving and passwords, plus a battle mode with 8 courses of 3 levels each, which the NES game lacks (https://bomberman.fandom.com/wiki/Bomberman_Party_Edition; https://en.wikipedia.org/wiki/Bomberman_Party_Edition)."
+      ],
+      "cons": [
+       "Limited single-player modes and long loading times (GamePro) (https://en.wikipedia.org/wiki/Bomberman_Party_Edition)."
+      ],
+      "verdict": "The best way to play the original Bomberman campaign, and it adds multiplayer.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Party Edition (PSone Classics, PS3 and PSP)",
+      "platforms": [
+       "PS3",
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Digital re-release in Japan (May 2008) and North America (December 2009) (https://en.wikipedia.org/wiki/Bomberman_Party_Edition)."
+      ],
+      "cons": [
+       "Same game as the disc."
+      ],
+      "verdict": "A digital way in on PS3 and PSP, where it is still listed.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman (NES, 1985)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Bonus game in Super Bomberman Collection, with rewind and save states, on current systems (https://en.wikipedia.org/wiki/Super_Bomberman_Collection)."
+      ],
+      "cons": [
+       "Single-player only, no saving, original graphics only."
+      ],
+      "verdict": "For the pure original; see its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 49837,
+    "best": {
+     "name": "Bomberman Quest (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A Zelda-style action RPG by Eleven: a hub town, four areas with dungeons and bosses, enemies fought one at a time like mini-bosses, and 15 bomb types built from parts at a workshop (https://www.rpgfan.com/review/bomberman-quest/).",
+    "pros": [
+     "Crafting bombs from enemy drops is a neat idea (https://www.rpgfan.com/review/bomberman-quest/).",
+     "Good music (https://www.rpgfan.com/review/bomberman-quest/)."
+    ],
+    "cons": [
+     "Very short, linear and without side quests (https://www.rpgfan.com/review/bomberman-quest/).",
+     "Clumsy menus and constant item swapping; too many unnecessary bomb types (https://www.rpgfan.com/review/bomberman-quest/)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Quest (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release (Japan 1998, US and Europe 1999) (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games).",
+      "avoid": null
+     }
+    ],
+    "skip": "RPGFan scored it 66 and called it a dud; Bomberman Tournament on GBA does the same idea better.",
+    "requires": null
+   },
+   {
+    "game_id": 3452,
+    "best": {
+     "name": "Bomberman 64: The Second Attack (N64, North America)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "The real sequel to Bomberman 64: 3D adventure stages with elemental bombs from crystals, a shop selling heart containers, hidden armour granting kick, throw and remote bombs, and a partner, Pommy, whom you raise by feeding and a second player can control. Battle mode takes four players (https://en.wikipedia.org/wiki/Bomberman_64:_The_Second_Attack; https://randomhoohaas.flyingomelette.com/bomb/n64-2). It returns to cross-shaped explosions. Never re-released.",
+    "pros": [
+     "Cross-shaped blasts instead of the first game's round ones (https://en.wikipedia.org/wiki/Bomberman_64:_The_Second_Attack).",
+     "Co-op via Pommy (https://en.wikipedia.org/wiki/Bomberman_64:_The_Second_Attack)."
+    ],
+    "cons": [
+     "Mixed reviews: GameSpot called it not revolutionary and criticised graphics and sound; IGN found the campaign short (https://en.wikipedia.org/wiki/Bomberman_64:_The_Second_Attack)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman 64: The Second Attack (N64, North America)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "English release (May 2000, Vatical Entertainment) (https://randomhoohaas.flyingomelette.com/bomb/n64-2)."
+      ],
+      "cons": [
+       "Published by a small label, so copies are scarcer than other N64 Bomberman games."
+      ],
+      "verdict": "The version to get for English text.",
+      "avoid": null
+     },
+     {
+      "name": "Baku Bomberman 2 (N64, Japan)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Came out first, December 1999 (https://randomhoohaas.flyingomelette.com/bomb/n64-2)."
+      ],
+      "cons": [
+       "Japanese text."
+      ],
+      "verdict": "Only for Japanese collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 49839,
+    "best": {
+     "name": "Bomberman Max: Blue Champion (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A two-version Game Boy Color game (Japan 1999, US 2000) in the Pokemon mould: 100 stages, 80 playable in each version and 20 unlocked by infrared link with the other, plus collectible Charaboms (https://en.wikipedia.org/wiki/Bomberman_Max). Never re-released.",
+    "pros": [
+     "Solid stage-clearing play, praised by IGN and GameSpot (https://en.wikipedia.org/wiki/Bomberman_Max)."
+    ],
+    "cons": [
+     "No traditional battle mode, the most common complaint (https://en.wikipedia.org/wiki/Bomberman_Max).",
+     "Full completion needs both versions and two Game Boy Colors."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Max: Blue Champion (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "Stars Bomberman, with its own set of Charaboms and 20 exclusive stages (https://en.wikipedia.org/wiki/Bomberman_Max)."
+      ],
+      "cons": [
+       "The 20 exclusive stages unlock only by infrared link with Red Challenger (https://en.wikipedia.org/wiki/Bomberman_Max)."
+      ],
+      "verdict": "Either version gives the same 80-stage game; pick by character.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Max: Red Challenger (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Stars Max, with its own Charaboms and exclusive stages (https://en.wikipedia.org/wiki/Bomberman_Max)."
+      ],
+      "cons": [
+       "Same infrared lock on its 20 exclusive stages."
+      ],
+      "verdict": "Equal to Blue Champion; choose whichever you find.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Max: Ain Version (Game Boy Color, Japan)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "A third version (https://en.wikipedia.org/wiki/Bomberman_Max)."
+      ],
+      "cons": [
+       "Only 2,000 copies, given away in a Pentel promotion (https://en.wikipedia.org/wiki/Bomberman_Max)."
+      ],
+      "verdict": "A collector's rarity only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "A second Game Boy Color and the other version for the infrared-locked stages."
+   },
+   {
+    "game_id": 77674,
+    "best": {
+     "name": "Bomberman Land (PS1, Japan)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "A Japan-only PlayStation party game set in a theme park: you clear minigame attractions to collect 125 B-Card pieces in Story Mode, with a classic Battle Pack mode on the side (https://en.wikipedia.org/wiki/Bomberman_Land). It started the Bomberman Land spin-off line that continued on Wii, PSP and DS, and its park continues in the Bomberman Park mode of the 2001 Japanese Bomberman 64 (https://en.wikipedia.org/wiki/Bomberman_Land).",
+    "pros": [
+     "A classic battle mode is included alongside the minigames (https://en.wikipedia.org/wiki/Bomberman_Land)."
+    ],
+    "cons": [
+     "Japanese only, and the story mode relies on reading."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Land (PS1, Japan)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release, December 2000 in Japan (https://en.wikipedia.org/wiki/Bomberman_Land).",
+      "avoid": null
+     }
+    ],
+    "skip": "A Japan-only minigame collection; the later Bomberman Land games on Wii and PSP were released in English.",
+    "requires": "Japanese release only; menus in Japanese."
+   },
+   {
+    "game_id": 6334,
+    "best": {
+     "name": "Bomberman Tournament (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Two games in one: a Bomberman Quest-style adventure with towns, dungeons and 25 collectible Karabons that grant abilities, and a battle mode with eight arenas for up to four players over link cable, including single-cartridge play (https://www.gamespot.com/reviews/bomberman-tournament-review/1900-2782867/). Battle mode is the highlight: GameSpot called it the best Bomberman in the West since Saturn Bomberman, and Nintendo World Report gave it 9.5 (https://www.nintendoworldreport.com/review/3799/bomberman-tournament-game-boy-advance). Not on Nintendo Switch Online as of November 2026 (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+    "pros": [
+     "Eight battle arenas with their own twists, and capable CPU opponents (https://www.gamespot.com/reviews/bomberman-tournament-review/1900-2782867/; https://www.nintendoworldreport.com/review/3799/bomberman-tournament-game-boy-advance).",
+     "Super Revenge Bomber rule lets knocked-out players come back with a kill (https://www.nintendoworldreport.com/review/3799/bomberman-tournament-game-boy-advance).",
+     "Dungeons play like Super Bomberman with puzzles (https://www.nintendoworldreport.com/review/3799/bomberman-tournament-game-boy-advance)."
+    ],
+    "cons": [
+     "The quest's towns and story are dull, and Karabon fights are decided by stats before they start (https://www.nintendoworldreport.com/review/3799/bomberman-tournament-game-boy-advance; https://www.gamespot.com/reviews/bomberman-tournament-review/1900-2782867/).",
+     "Few match options, and single-cartridge play has long load times (https://www.gamespot.com/reviews/bomberman-tournament-review/1900-2782867/)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Tournament (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "English release (July 2001, Activision) (https://www.nintendoworldreport.com/review/3799/bomberman-tournament-game-boy-advance)."
+      ],
+      "cons": [],
+      "verdict": "The version to play for English text.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Story (GBA, Japan)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Came out first, April 2001 (https://www.nintendoworldreport.com/review/3799/bomberman-tournament-game-boy-advance)."
+      ],
+      "cons": [
+       "Japanese text in the RPG-style quest."
+      ],
+      "verdict": "Only for Japanese collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Link cables and extra Game Boy Advance systems for multiplayer."
+   },
+   {
+    "game_id": 6716,
+    "best": {
+     "name": "Bomberman Online (Dreamcast)",
+     "platforms": [
+      "Dreamcast"
+     ]
+    },
+    "why": "A Sega-published, North America-only Dreamcast game (October 2001) built for online battles with up to eight players (https://timeextension.com/news/2026/05/23-years-after-it-shut-down-bomberman-on-dreamcast-is-online-once-more). Reviews were positive: 9/10 from IGN, 8.5 from Game Informer, 6.9 from GameSpot (https://randomhoohaas.flyingomelette.com/bomb/dc-1/ref.html). The official service ended in 2003; a fan revival restored online play in 2026. A separate 2003 PC game of the same name came out in Asia (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games).",
+    "pros": [
+     "Online battles for eight players on a 2001 console (https://timeextension.com/news/2026/05/23-years-after-it-shut-down-bomberman-on-dreamcast-is-online-once-more)."
+    ],
+    "cons": [
+     "Its online focus meant that from 2003 to 2026 the main feature was gone (https://timeextension.com/news/2026/05/23-years-after-it-shut-down-bomberman-on-dreamcast-is-online-once-more)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Online (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": true,
+      "pros": [
+       "Up to 8 players online; official servers closed in 2003, but fans brought online play back in May 2026 (https://timeextension.com/news/2026/05/23-years-after-it-shut-down-bomberman-on-dreamcast-is-online-once-more)."
+      ],
+      "cons": [
+       "North America only (https://timeextension.com/news/2026/05/23-years-after-it-shut-down-bomberman-on-dreamcast-is-online-once-more)."
+      ],
+      "verdict": "The game this entry covers; online play now goes through fan-run Dreamcast servers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Dreamcast online setup for the fan servers; local play needs extra controllers."
+   },
+   {
+    "game_id": 80368,
+    "best": {
+     "name": "Bomberman 64 (N64, Japan, 2001)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "A Japan-only 2001 N64 game, unrelated to the 1997 Bomberman 64 and the last N64 game released in Japan (https://www.wikiwand.com/en/articles/Bomberman_64_(2001_video_game)). It is fully 2D and bundles four modes: classic grid Bomberman with a four-player Battle Royale, the Panic Bomber puzzle game, SameGame, and Bomberman Park, a minigame epilogue to the PS1 Bomberman Land (https://www.wikiwand.com/en/articles/Bomberman_64_(2001_video_game); https://djcube.co.uk/?p=39594).",
+    "pros": [
+     "A well-made classic Bomberman mode; one reviewer calls it the best Bomberman on N64 (https://djcube.co.uk/?p=39594).",
+     "Four-player battles in both Bomberman and Panic Bomber modes (https://www.wikiwand.com/en/articles/Bomberman_64_(2001_video_game))."
+    ],
+    "cons": [
+     "Fewer classic stages than expected, and some weak minigames (https://djcube.co.uk/?p=39594).",
+     "Panic Bomber here is score attack only (https://djcube.co.uk/?p=39594)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman 64 (N64, Japan, 2001)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; Japanese text, though a fan translation exists (https://djcube.co.uk/?p=39594).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese release only; menus in Japanese (fan translation exists)."
+   },
+   {
+    "game_id": 43535,
+    "best": {
+     "name": "Bomberman Kart (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A Mario Kart-style racer with Bomberman characters, separate vehicle choices and bomb, rocket and boost pickups (https://en.wikipedia.org/wiki/Bomberman_Kart).",
+    "pros": [
+     "Four-player split-screen with a Multitap (https://en.wikipedia.org/wiki/Bomberman_Kart)."
+    ],
+    "cons": [
+     "Poorly received: Jeuxvideo.com gave it 6/20 (https://en.wikipedia.org/wiki/Bomberman_Kart)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Kart (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "Released in Japan (December 2001) and Europe (October 2003), with four-player racing via the PS2 Multitap (https://en.wikipedia.org/wiki/Bomberman_Kart)."
+      ],
+      "cons": [
+       "Never released in North America (https://en.wikipedia.org/wiki/Bomberman_Kart)."
+      ],
+      "verdict": "The version to play, in English via the European release.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Kart DX (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Better graphics, new tracks and modes, a four-player classic Bomberman mode and a two-player co-op dungeon mode (https://en.wikipedia.org/wiki/Bomberman_Kart)."
+      ],
+      "cons": [
+       "Drops four-player GP racing to two players; Japan only; expansion packs needed the PS2 hard drive and Network Adaptor (https://en.wikipedia.org/wiki/Bomberman_Kart)."
+      ],
+      "verdict": "More content, but only for Japanese readers who do not need four-player races.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak kart racer; play a better one.",
+    "requires": null
+   },
+   {
+    "game_id": 6331,
+    "best": {
+     "name": "Bomberman Max 2: Blue Advance (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Released as two versions in the Pokemon manner (Japan February 2002, North America June 2002, Europe March 2003), Max 2 is a stage-based adventure of 100 levels over five worlds with about 20 minigames, plus Charabom monsters you collect, fuse and battle (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/; https://en.wikipedia.org/wiki/Bomberman_Max_2). The two versions differ only in hero (Bomberman in Blue, Max in Red), Charabom set and a block of exclusive stages, so either one is fine.",
+    "pros": [
+     "New stage features such as bridges, puddles and transport items, and a four-player mode with side-scrolling arenas (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/).",
+     "Strategic two-player Charabom battles with elemental matchups and fusion."
+    ],
+    "cons": [
+     "No classic Bomberman battle mode, which GameSpot calls a letdown for series fans (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/).",
+     "Only 60 Charaboms, and the collecting is split across two cartridges."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Max 2: Blue Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "Stars Bomberman himself, with its own set of 30 Charaboms (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+      ],
+      "cons": [
+       "Holds only 80 of the 100 stages and half of the 60 Charaboms; the rest need a link trade with Red (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+      ],
+      "verdict": "Pick either; Blue is the natural choice if you want to play as Bomberman. The two are near-identical in quality (Metacritic 75 for both, https://en.wikipedia.org/wiki/Bomberman_Max_2).",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Max 2: Red Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Stars the rival Max, with a different set of 30 Charaboms and its own exclusive stages (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+      ],
+      "cons": [
+       "Same 80-of-100 stage split as Blue; completion needs the other version (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+      ],
+      "verdict": "Equal to Blue in everything but the hero and the exclusive content; pick it if you prefer Max.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Each version is missing 20 of the 100 stages, which can only be reached by linking with the other version (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 6333,
+    "best": {
+     "name": "Bomberman Max 2: Red Advance (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Red Advance is the Max-led half of Bomberman Max 2; see the Blue Advance entry for the full comparison. The versions are near-identical, so either one works; Red only changes the hero to Max, the Charabom set and the exclusive stages (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/).",
+    "pros": [
+     "New stage features such as bridges, puddles and transport items, and a four-player mode with side-scrolling arenas (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/).",
+     "Strategic two-player Charabom battles with elemental matchups and fusion."
+    ],
+    "cons": [
+     "No classic Bomberman battle mode, which GameSpot calls a letdown for series fans (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/).",
+     "Only 60 Charaboms, and the collecting is split across two cartridges."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Max 2: Red Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "Stars the rival Max, with a different set of 30 Charaboms and its own exclusive stages (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+      ],
+      "cons": [
+       "Same 80-of-100 stage split as Blue; completion needs the other version (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+      ],
+      "verdict": "The pick for this entry: equal to Blue in quality, with Max as the hero and its own exclusive stages and Charaboms.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Max 2: Blue Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Stars Bomberman himself, with its own set of 30 Charaboms (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+      ],
+      "cons": [
+       "Holds only 80 of the 100 stages and half of the 60 Charaboms; the rest need a link trade with Red (https://www.gamespot.com/reviews/bomberman-max-2-blue-red-advance/1900-2871244/)."
+      ],
+      "verdict": "Equal to Red; pick it to play as Bomberman himself.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3832,
+    "best": {
+     "name": "Bomberman Generation (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "Game Arts' 2002 GameCube game mixes a six-world 3D adventure (about five levels each, with puzzles, minigames and bosses) with Charabom battles and a full four-player battle mode. It was one of the first cel-shaded GameCube games and the best-reviewed 3D Bomberman of its era (Metacritic 81) (https://en.wikipedia.org/wiki/Bomberman_Generation). GameCube only.",
+    "pros": [
+     "Five multiplayer modes: Standard, Reversi (paint panels), Coin, Dodge (bombs from the sky) and Revenge (https://en.wikipedia.org/wiki/Bomberman_Generation).",
+     "Nonlinear adventure with merge areas that fuse bombs, items or Charaboms into stronger versions."
+    ],
+    "cons": [
+     "Charabom battles borrow Pokemon structure that does not suit everyone.",
+     "Never re-released; only the original disc exists."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Generation (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; the strongest of the early 2000s 3D Bomberman games.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Nintendo Power named it the Most Underrated Game of 2002 (https://en.wikipedia.org/wiki/Bomberman_Generation)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 67859,
+    "best": {
+     "name": "Bomberman Jetters: Densetsu no Bomberman (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "A Japan-only 2002 GBA action game tied to the Jetters anime: Bomberman or Max must destroy the four engines of the artificial planet Dark Star built by the Hige Hige Bandits. It also has a battle mode for up to four players (https://www.mobygames.com/game/bomberman-jetters-densetsu-no-bomberman; https://en.wikipedia.org/wiki/List_of_Bomberman_video_games).",
+    "pros": [
+     "Four-player head-to-head battle mode alongside the story (https://www.mobygames.com/game/bomberman-jetters-densetsu-no-bomberman)."
+    ],
+    "cons": [
+     "Japan only, with no official English release."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Jetters: Densetsu no Bomberman (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; for Jetters fans and importers.",
+      "avoid": null
+     }
+    ],
+    "skip": "A Japan-only licensed handheld game; Bomberman Tournament and the Max games cover GBA Bomberman in English.",
+    "requires": "Japanese release only; menus in Japanese."
+   },
+   {
+    "game_id": 3833,
+    "best": {
+     "name": "Bomberman Jetters (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "The follow-up to Generation, based on the Jetters anime (Japan December 2002, North America March 2004 on GameCube only). You control White Bomber and can switch to Max at any time; stages are now sequential instead of Generation's open worlds, and the battle mode adds unlockable characters, Killer Shot abilities and three new modes (https://en.wikipedia.org/wiki/Bomberman_Jetters_(video_game)). Reviews were mixed (Metacritic 70), with the multiplayer the main draw.",
+    "pros": [
+     "Battle mode extras: Battle One-Two, Battle for Balloms and Knockout Battle, plus the Dig Em Bomber minigame (https://en.wikipedia.org/wiki/Bomberman_Jetters_(video_game))."
+    ],
+    "cons": [
+     "Critics disliked the voice acting, the altered characters and a gameplay loop barely changed from Generation (https://en.wikipedia.org/wiki/Bomberman_Jetters_(video_game))."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Jetters (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Cel-shaded graphics like Generation, and the only version released in English (https://en.wikipedia.org/wiki/Bomberman_Jetters_(video_game))."
+      ],
+      "cons": [
+       "The North American release drops the anime's theme song, though the anime's opening sequence remains (https://en.wikipedia.org/wiki/Bomberman_Jetters_(video_game))."
+      ],
+      "verdict": "The version to play: it has the cel-shaded look and English text.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Jetters (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the Japanese presentation, including the theme song (https://en.wikipedia.org/wiki/Bomberman_Jetters_(video_game))."
+      ],
+      "cons": [
+       "Japan only, and drops the cel-shading the GameCube version uses (https://en.wikipedia.org/wiki/Bomberman_Jetters_(video_game))."
+      ],
+      "verdict": "Only for Japanese PS2 collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Generation does the same thing better; play Jetters only if you finished Generation and want more.",
+    "requires": null
+   },
+   {
+    "game_id": 3834,
+    "best": {
+     "name": "Bomberman Land 2 (GameCube, Japan)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "A Japan-only 2003 theme park game: you explore a park collecting 125 BOMPAD pieces, playing minigames that include Survival Bomberman, Bomberman Kart, a themed SameGame, Panic Bomber and a battle mode with new Star and Point rules (https://www.wikiwand.com/en/Bomberman_Land_2). Released on PS2 and GameCube.",
+    "pros": [
+     "Big spread of minigames, including Bomberman Kart and a four-player Panic Bomber (https://www.wikiwand.com/en/Bomberman_Land_2)."
+    ],
+    "cons": [
+     "Japan only, with text-heavy park exploration in Japanese."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Land 2 (GameCube, Japan)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "Game Boy Advance link lets you download and play 10 minigames on a GBA (https://www.wikiwand.com/en/Bomberman_Land_2)."
+      ],
+      "cons": [
+       "Came out after the PS2 version (https://randomhoohaas.flyingomelette.com/bomb/ps2-lan2)."
+      ],
+      "verdict": "The more complete version thanks to the GBA extras.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman Land 2 (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Released first (https://randomhoohaas.flyingomelette.com/bomb/ps2-lan2)."
+      ],
+      "cons": [
+       "No GBA minigame downloads."
+      ],
+      "verdict": "Fine if a Japanese PS2 is what you have.",
+      "avoid": null
+     }
+    ],
+    "skip": "A Japan-only minigame collection; the English Land Touch games on DS give the same kind of experience without a language barrier.",
+    "requires": "Japanese release only; menus and story in Japanese."
+   },
+   {
+    "game_id": 27256,
+    "best": {
+     "name": "Online Bomberman (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "An online-only PC game by MGAME and Hudson for Japan, South Korea, Taiwan, Hong Kong and Macau, with Survival, Panel Paint, Hyperbomb and Boss Battle modes and an item shop. Its official servers ran on and off from 2003 and are all permanently closed; the Japanese successor Bomberman Online Japan ended in June 2009 (https://en.wikipedia.org/wiki/Online_Bomberman).",
+    "pros": [],
+    "cons": [
+     "Cannot be played on official servers; only a fan-run version exists (https://en.wikipedia.org/wiki/Online_Bomberman)."
+    ],
+    "versions": [
+     {
+      "name": "Online Bomberman (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "No longer playable officially; of historical interest only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Online-only and shut down; there is no official way to play it.",
+    "requires": "Asian regional release; required an online account and service that no longer exists."
+   },
+   {
+    "game_id": 77673,
+    "best": {
+     "name": "Net de Bomberman (PS2, Japan)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A 2004 Japan-only PS2 port of Online Bomberman: online only, no offline play, ten maps and up to eight players with chat, on a 500 yen monthly fee after a free trial. The service closed in 2008 (https://en.wikipedia.org/wiki/Online_Bomberman).",
+    "pros": [],
+    "cons": [
+     "Online only, so the disc does nothing since the 2008 shutdown (https://en.wikipedia.org/wiki/Online_Bomberman)."
+    ],
+    "versions": [
+     {
+      "name": "Net de Bomberman (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Unplayable today; a collector's item only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Online-only service that closed in 2008.",
+    "requires": "Japanese release only; needed the PS2 network adapter and a paid subscription that no longer exists."
+   },
+   {
+    "game_id": 162426,
+    "best": {
+     "name": "Bomberman (N-Gage)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "A 2004 N-Gage take on the classic formula: stage-clearing single player with boss stages and a two-player Bluetooth battle, the first series entry with wireless play (https://www.gamespot.com/bomberman/reviews/bomberman-review-6104862/; https://en.wikipedia.org/wiki/List_of_Bomberman_video_games).",
+    "pros": [
+     "Faithful to the classic power-ups, including a rideable lizard mount (https://www.gamespot.com/bomberman/reviews/bomberman-review-6104862/)."
+    ],
+    "cons": [
+     "Only two-player battle, no four-player mode, and pixelated, sparsely animated sprites (https://www.gamespot.com/bomberman/reviews/bomberman-review-6104862/)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman (N-Gage)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; a curiosity for N-Gage owners.",
+      "avoid": null
+     }
+    ],
+    "skip": "A bare-bones portable entry that the DS and PSP games outdo in every way.",
+    "requires": null
+   },
+   {
+    "game_id": 22287,
+    "best": {
+     "name": "Bomberman (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Hudson's 2005 DS game (published by Ubisoft in the West) has a 100-stage normal game over ten worlds and a battle mode for up to eight players from a single game card. In battle the arena spans both screens with tunnels between them, some stages use the microphone, and eliminated players flick Revenge bombs with the stylus (https://en.wikipedia.org/wiki/Bomberman_(2005_video_game); https://nintendoworldreport.com/review/4372/bomberman-ds-nintendo-ds).",
+    "pros": [
+     "Eight-player battle from one card, and CPU opponents fill in when you play alone (https://nintendoworldreport.com/review/4372/bomberman-ds-nintendo-ds).",
+     "Super Revenge: a flicked bomb that kills an opponent puts you back in at their spot (https://en.wikipedia.org/wiki/Bomberman_(2005_video_game))."
+    ],
+    "cons": [
+     "The single-player adventure is easy and dull, with no real reward for finishing (https://nintendoworldreport.com/review/4372/bomberman-ds-nintendo-ds).",
+     "No online play (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; one of the best local-multiplayer Bomberman games of its time.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Only one player needs the card: the others download the multiplayer game (https://en.wikipedia.org/wiki/Bomberman_(2005_video_game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 162409,
+    "best": {
+     "name": "Super Bomberman: Panic Bomber W (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Listed as a 2005 remake of the 1994 Bomberman: Panic Bomber. The platform of this release could not be confirmed; the puzzle game is compared under the 1994 entry, where Super Bomberman: Panic Bomber W in Super Bomberman Collection is the recommended version (https://www.videogameschronicle.com/news/90s-puzzler-panic-bomber-w-joins-super-bomberman-collection-for-free-marking-its-first-western-release/).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Super Bomberman: Panic Bomber W (Super Bomberman Collection: Switch, Switch 2, PS5, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Panic Bomber game sold on current systems, for up to four players (https://www.timeextension.com/news/2026/08/japan-exclusive-super-famicom-title-super-bomberman-panic-bomber-w-makes-its-way-west-31-years-after-its-original-launch)."
+      ],
+      "cons": [],
+      "verdict": "Play this instead; the full comparison of Panic Bomber versions is in the 1994 entry.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman: Panic Bomber (2005)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Its platform and contents could not be confirmed, so it cannot be recommended over the documented versions."
+      ],
+      "verdict": "Unconfirmed release; see the 1994 Panic Bomber entry.",
+      "avoid": null
+     }
+    ],
+    "skip": "Play Panic Bomber W in Super Bomberman Collection instead (see the 1994 Panic Bomber entry).",
+    "requires": null
+   },
+   {
+    "game_id": 64947,
+    "best": {
+     "name": "Bomberman Land 3 (PS2, Japan)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "The third Bomberman Land theme park minigame game, released only in Japan on PS2 in 2005 (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games).",
+    "pros": [],
+    "cons": [
+     "Japan only."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Land 3 (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; for importers who liked Land 2.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan-only minigame collection; the English DS Land Touch games are easier to play.",
+    "requires": "Japanese release only; menus and story in Japanese."
+   },
+   {
+    "game_id": 129853,
+    "best": {
+     "name": "Bomberman (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Hudson's 2006 PSP game (published by Konami outside Japan) is classic-look Bomberman with a single-player mode and up to four players over local wireless; it uses game sharing so others can join from one copy (https://en.wikipedia.org/wiki/Bomberman_(2006_video_game); https://www.gamesradar.com/bomberman-psp-review/). Metacritic 73.",
+    "pros": [
+     "Fast multiplayer with game sharing, rare on PSP (https://www.gamesradar.com/bomberman-psp-review/)."
+    ],
+    "cons": [
+     "Dull single player with cheating CPU opponents, and no online mode (https://www.gamesradar.com/bomberman-psp-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; good for local PSP multiplayer, weak alone.",
+      "avoid": null
+     }
+    ],
+    "skip": "The DS game does local multiplayer with more players; this is only worth it for a group of PSP owners.",
+    "requires": null
+   },
+   {
+    "game_id": 6925,
+    "best": {
+     "name": "Bomberman: Act Zero (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "A 2006 gritty reimagining that turns the Bombermen into robotic gladiators, with 99 single-player floors, a close FPB camera mode and eight-player Xbox Live battles but no local multiplayer. Reviews were harsh (GameSpot 2.9, IGN 3/10) (https://www.randomhoohaas.flyingomelette.com/bomb/x360-0/; https://en.wikipedia.org/wiki/List_of_Bomberman_video_games).",
+    "pros": [
+     "Early international online console multiplayer with some new ideas, such as the Unlimited Bomb item (https://www.randomhoohaas.flyingomelette.com/bomb/x360-0/)."
+    ],
+    "cons": [
+     "No local multiplayer, an overlong and harsh single player, and a full $49.99 launch price (https://www.randomhoohaas.flyingomelette.com/bomb/x360-0/)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman: Act Zero (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; a curiosity, not a game to play.",
+      "avoid": null
+     }
+    ],
+    "skip": "One of the worst-reviewed games in the series; Bomberman Live replaced it on the same console a year later.",
+    "requires": null
+   },
+   {
+    "game_id": 20612,
+    "best": {
+     "name": "Bomberman Land Touch! (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2006 DS theme park game of stylus minigames framed as an adventure, plus a traditional battle mode for eight players locally or four over Wi-Fi (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games). Its sequel, Land Touch! 2, keeps the same formula, and reviewers said the sequel offers little new (https://en.wikipedia.org/wiki/Bomberman_Land_Touch!_2).",
+    "pros": [
+     "Touch-screen minigames plus a full classic battle mode in one package (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games)."
+    ],
+    "cons": [
+     "Nintendo Wi-Fi Connection closed on May 20, 2014, so online battles are gone (https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Land Touch! (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; pick either Land Touch game, not both.",
+      "avoid": null
+     }
+    ],
+    "skip": "Land Touch! 2 has the same formula with 40-plus minigames; one of the two is enough.",
+    "requires": null
+   },
+   {
+    "game_id": 21613,
+    "best": {
+     "name": "Bomberman Land (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "A Wii minigame adventure, described as a remake of the 2000 Japan-only Bomberman Land and built around the Wii Remote (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games). It has 40 single-player and 5 multiplayer minigames (skiing, skateboarding, archery and more) and a classic battle mode for four players with six rule sets, including a Wii mode where you throw bombs with the remote (https://www.mobygames.com/game/36693/). Japan 2007, West 2008. Hudson made the PSP Bomberman Land a different game (https://gamesradar.com/bomberman-land-review).",
+    "pros": [
+     "Classic four-player battle with a Wii-specific bomb-throwing mode (https://www.mobygames.com/game/36693/).",
+     "Supports the GameCube controller as well as Remote and Nunchuk (https://www.mobygames.com/game/36693/)."
+    ],
+    "cons": [
+     "Mostly single-player minigames; only five are multiplayer (https://www.mobygames.com/game/36693/)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Land (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version of this game; better than the PSP Bomberman Land, which is a separate game.",
+      "avoid": null
+     }
+    ],
+    "skip": "A minigame collection; Bomberman Blast is the Wii game to get for battle mode.",
+    "requires": null
+   },
+   {
+    "game_id": 197973,
+    "best": {
+     "name": "Bomberman Land (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Not a port of the Wii game: Hudson made a separate PSP version of mostly single-player minigames linked by story scenes, with a four-player battle mode that resembles the earlier PSP Bomberman (https://gamesradar.com/bomberman-land-review; https://en.wikipedia.org/wiki/Bomberman_Land_(PSP)). Metacritic 55.",
+    "pros": [
+     "Battle mode works with one copy through game sharing, as do most story minigames (https://en.wikipedia.org/wiki/Bomberman_Land_(PSP))."
+    ],
+    "cons": [
+     "Heavy dialogue slows unlocking, minigames are mostly solo, and battle has no online play (https://gamesradar.com/bomberman-land-review)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Land (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; the weakest Land game in English.",
+      "avoid": null
+     }
+    ],
+    "skip": "Poorly reviewed (Metacritic 55); the PSP Bomberman from 2006 is the better battle game and the DS Land Touch games are better minigame collections.",
+    "requires": null
+   },
+   {
+    "game_id": 17456,
+    "best": {
+     "name": "Bomberman Live (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "The July 2007 Xbox Live Arcade game that brought the series back to classic top-down battle after Act Zero: two to eight players in battle and tournament modes, with three Bomb-Up Pack add-ons later in 2007. It was well received (Metacritic 84) and sold over 600,000 copies by December 2010 (https://en.wikipedia.org/wiki/Bomberman_Live).",
+    "pros": [
+     "Clean classic battle for up to eight players (https://en.wikipedia.org/wiki/Bomberman_Live)."
+    ],
+    "cons": [
+     "Little single-player content; it is built around multiplayer."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Live (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; superseded by Battlefest, which is the one confirmed playable on Xbox One and Series.",
+      "avoid": null
+     }
+    ],
+    "skip": "Battlefest is its direct successor and the one confirmed for Xbox One backward compatibility (https://www.windowscentral.com/bomberman-battlefest-explodes-xbox-one-backwards-compatibility).",
+    "requires": null
+   },
+   {
+    "game_id": 20774,
+    "best": {
+     "name": "Bomberman Land Touch! 2 (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2007 sequel to Land Touch!: explore Star Bomber's theme park in story mode to unlock over 40 minigames, replay them in Attractions, and play classic battle with 21 rule types, up to seven local players or four online (https://en.wikipedia.org/wiki/Bomberman_Land_Touch!_2; https://www.pocketgamer.com/bomberman-land-touch-2/review/). Metacritic 74.",
+    "pros": [
+     "Extensive battle mode with 21 game types and up to seven AI opponents (https://www.pocketgamer.com/bomberman-land-touch-2/review/)."
+    ],
+    "cons": [
+     "Strictly linear progression with a lot of backtracking (https://www.pocketgamer.com/bomberman-land-touch-2/review/; https://en.wikipedia.org/wiki/Bomberman_Land_Touch!_2).",
+     "Online play ended with Nintendo Wi-Fi Connection on May 20, 2014 (https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Land Touch! 2 (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; the better of the two Land Touch games to pick if you want only one.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "A few minigames carry over from the first Land Touch! (https://www.pocketgamer.com/bomberman-land-touch-2/review/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 66613,
+    "best": {
+     "name": "Bomberman Story DS (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A light action RPG (Japan March 2007, Europe November 2007): bomb-throwing combat with experience points, NPCs, inventory, coloured bombs with special effects and short dungeons, plus a traditional battle mode (https://www.nintendolife.com/reviews/2007/12/bomberman_story_ds_ds). Not released in North America (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games).",
+    "pros": [
+     "Brisk combat with varied bomb types, such as fireball and enemy-attracting bombs (https://www.nintendolife.com/reviews/2007/12/bomberman_story_ds_ds)."
+    ],
+    "cons": [
+     "Basic RPG systems and plain visuals (https://www.nintendolife.com/reviews/2007/12/bomberman_story_ds_ds).",
+     "Its online battle mode went offline with Nintendo Wi-Fi Connection in May 2014 (https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Story DS (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; the European release is in English.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Released in Japan and Europe only."
+   },
+   {
+    "game_id": 50701,
+    "best": {
+     "name": "Bomberman Blast (WiiWare)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Hudson's 2008 Wii battle game: eight players locally (four Wii Remotes plus four GameCube controllers) or online, Mii support, and shake-activated items such as the rocket and shield. Metacritic 86 (https://en.wikipedia.org/wiki/Bomberman_Blast). The West got only the WiiWare download; Japan also got a retail disc with a story mode.",
+    "pros": [
+     "Many battle variants, including Air Raid, King and Revenge mode, with large and small versions of each stage (https://www.nintendolife.com/reviews/2008/09/bomberman_blast).",
+     "Eight-player local play on one Wii (https://en.wikipedia.org/wiki/Bomberman_Blast)."
+    ],
+    "cons": [
+     "No classic Bomberman music; tracks come from Generation (https://www.nintendolife.com/reviews/2008/09/bomberman_blast).",
+     "No Classic Controller support (https://en.wikipedia.org/wiki/Bomberman_Blast).",
+     "Online play ended with Nintendo Wi-Fi Connection on May 20, 2014 (https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Blast (WiiWare)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "The version released in English, in Europe, North America and Japan (https://en.wikipedia.org/wiki/Bomberman_Blast).",
+       "Previous buyers can still redownload it even though the Wii Shop Channel closed on January 30, 2019 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/27560/wii-shop-channel-discontinuation)."
+      ],
+      "cons": [
+       "Battle mode only: 10 stages and 10 appeal motions, no story or tutorial (https://en.wikipedia.org/wiki/Bomberman_Blast).",
+       "No longer sold since the Wii Shop Channel closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/27560/wii-shop-channel-discontinuation)."
+      ],
+      "verdict": "The version for English-speaking players and the one most people own; the battle mode is the whole point anyway.",
+      "avoid": null
+     },
+     {
+      "name": "Bomberman (Wii retail, Japan)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Adds a 39-stage story mode over five worlds, a beginners' tutorial, 12 battle stages, 20 appeal motions and gem-bought upgrades (https://en.wikipedia.org/wiki/Bomberman_Blast)."
+      ],
+      "cons": [
+       "Japan only, so it needs a Japanese Wii."
+      ],
+      "verdict": "The more complete game, but only for importers with a Japanese console.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 85843,
+    "best": {
+     "name": "Bomberman 2 (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Called Custom Battler Bomberman in Japan (2008), released in Europe in 2009 (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games). The single player moves to structured objective levels (find a key, beat a timer, destroy energy cores) and you equip collected Bomberman parts, such as bomb-kicking legs, before each stage; multiplayer supports eight players (https://www.gamesradar.com/bomberman-2-review).",
+    "pros": [
+     "Part customisation adds real choices to the single player (https://www.gamesradar.com/bomberman-2-review).",
+     "Strong themed areas and boss fights, and one of the best-looking DS Bomberman games (https://www.gamesradar.com/bomberman-2-review)."
+    ],
+    "cons": [
+     "Can get frantic, and the generic title makes it easy to confuse with older games (https://www.gamesradar.com/bomberman-2-review)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman 2 (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; the best single-player Bomberman on DS.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Released in Japan (as Custom Battler Bomberman) and Europe only."
+   },
+   {
+    "game_id": 44572,
+    "best": {
+     "name": "Bomberman Ultra (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A 2009 download-only PS3 battle game for PlayStation Network with heavy customisation: all outfits unlocked from the start, over 150,000 combinations. Metacritic 81, and IGN rated it a good deal at ten dollars (https://en.wikipedia.org/wiki/Bomberman_Ultra).",
+    "pros": [
+     "Full costume customisation available from the start (https://en.wikipedia.org/wiki/Bomberman_Ultra)."
+    ],
+    "cons": [
+     "Battle mode focus with little to do alone."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Ultra (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; the PS3's classic Bomberman.",
+      "avoid": null
+     }
+    ],
+    "skip": "Super Bomberman R 2 gives the same classic battle on current systems.",
+    "requires": null
+   },
+   {
+    "game_id": 67318,
+    "best": {
+     "name": "Bomberman Blitz (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2009 DSiWare battle game (500 DSi Points): ten gimmick arenas in small or large sizes, matches for up to eight local players or four online, bots for solo play and a tutorial, but no adventure mode (https://www.nintendolife.com/games/dsiware/bomberman_blitz/review).",
+    "pros": [
+     "Highly customisable matches and varied arenas (https://www.nintendolife.com/games/dsiware/bomberman_blitz/review)."
+    ],
+    "cons": [
+     "No Download Play, so every player needs a copy, and only six power-ups (https://www.nintendolife.com/games/dsiware/bomberman_blitz/review).",
+     "Online play was capped at four and ended with Nintendo Wi-Fi Connection in May 2014 (https://www.nintendolife.com/games/dsiware/bomberman_blitz/review; https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Blitz (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; a cheap download that the 2005 DS Bomberman outdoes for local play.",
+      "avoid": null
+     }
+    ],
+    "skip": "The 2005 DS Bomberman does local battle better and needs only one card.",
+    "requires": null
+   },
+   {
+    "game_id": 67696,
+    "best": {
+     "name": "Bomberman Live: Battlefest (Xbox 360, Xbox One and Series backward compatibility)",
+     "platforms": [
+      "Xbox 360",
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "The December 2010 successor to Bomberman Live, developed by Pi Studios: classic battle for up to eight players online with team play, several modes and Avatar support. It was the last console game published by Hudson Soft (https://en.wikipedia.org/wiki/Bomberman_Live:_Battlefest; https://en.wikipedia.org/wiki/List_of_Bomberman_video_games). It became playable on Xbox One through backward compatibility in August 2016 (https://www.windowscentral.com/bomberman-battlefest-explodes-xbox-one-backwards-compatibility).",
+    "pros": [
+     "Classic battle with eight-player online and team play (https://en.wikipedia.org/wiki/Bomberman_Live:_Battlefest)."
+    ],
+    "cons": [
+     "GameSpot called it \"not bad, just unnecessary\" next to Bomberman Live (https://en.wikipedia.org/wiki/Bomberman_Live:_Battlefest)."
+    ],
+    "versions": [
+     {
+      "name": "Bomberman Live: Battlefest (Xbox 360, Xbox One and Series backward compatibility)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Runs on Xbox One through backward compatibility since August 2016 (https://www.windowscentral.com/bomberman-battlefest-explodes-xbox-one-backwards-compatibility)."
+      ],
+      "cons": [],
+      "verdict": "The one version, playable on Xbox 360 or newer Xbox consoles.",
+      "avoid": null
+     }
+    ],
+    "skip": "Super Bomberman R 2 offers the same classic battle with more modes on current systems.",
+    "requires": null
+   },
+   {
+    "game_id": 26760,
+    "best": {
+     "name": "Super Bomberman R (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Konami's 2017 Switch launch game and the first major console entry in seven years, made with HexaDrive: an eight-player battle mode and a story mode, later ported to PS4, Xbox One and PC (https://en.wikipedia.org/wiki/List_of_Bomberman_video_games). Free updates, including version 2.0 in late 2017, added the 3v3 Grand Prix mode, Konami guest characters (Dracula, Jehuty, Goemon and others), new stages and a post-game world (https://www.gamespot.com/articles/big-nintendo-switch-super-bomberman-r-update-out-n/1100-6454967). The ports include all those updates, so versions differ mainly in their exclusive guest.",
+    "pros": [
+     "Large guest roster of Konami characters with special abilities that can be turned off (https://worthplaying.com/article/2018/8/17/reviews/110484-pc-review-super-bomberman-r/).",
+     "Grand Prix 3v3 team mode (https://www.gamespot.com/articles/big-nintendo-switch-super-bomberman-r-update-out-n/1100-6454967)."
+    ],
+    "cons": [
+     "Serviceable campaign with few bosses, and classic features such as animal mounts and remote bombs are missing (https://worthplaying.com/article/2018/8/17/reviews/110484-pc-review-super-bomberman-r/)."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman R (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The original version, updated for free with all the content the ports launched with (https://www.gamespot.com/articles/big-nintendo-switch-super-bomberman-r-update-out-n/1100-6454967).",
+       "Handheld and tabletop play for local battles anywhere."
+      ],
+      "cons": [
+       "No platform-exclusive guest character like the other versions."
+      ],
+      "verdict": "The pick: the full updated game, playable on the go.",
+      "avoid": null
+     },
+     {
+      "name": "Super Bomberman R (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Launched in 2018 with all Switch updates included, plus one exclusive guest: Ratchet and Clank on PS4, Master Chief on Xbox One, P-body from Portal 2 on PC (https://worthplaying.com/article/2018/8/17/reviews/110484-pc-review-super-bomberman-r/)."
+      ],
+      "cons": [
+       "Worthplaying found PC online play laggy and empty, and some players reported controller recognition problems (https://worthplaying.com/article/2018/8/17/reviews/110484-pc-review-super-bomberman-r/)."
+      ],
+      "verdict": "Equal content; pick it for a TV-only setup or a favourite guest character.",
+      "avoid": null
+     }
+    ],
+    "skip": "Super Bomberman R 2 replaces it with more modes, a stage editor and 64-player battles; play R only for its guest characters.",
+    "requires": null
+   },
+   {
+    "game_id": 135826,
+    "best": {
+     "name": "Super Bomberman R Online (Stadia, PS4, Xbox One, Switch, PC)",
+     "platforms": [
+      "Other",
+      "PS4",
+      "Xbox One",
+      "Switch",
+      "Steam"
+     ]
+    },
+    "why": "A free-to-play 64-player battle royale that launched on Stadia on September 1, 2020 and on PS4, Xbox One, Switch and PC on May 27, 2021. Konami ended the service on December 1, 2022, so it can no longer be played (https://www.gematsu.com/2022/05/super-bomberman-r-online-to-end-service-on-december-1-new-bomberman-projects-underway). Its Battle 64 mode lives on in Super Bomberman R 2 (https://www.nintendoworldreport.com/review/64937/super-bomberman-r-2-switch-review).",
+    "pros": [],
+    "cons": [
+     "Online-only service, shut down on December 1, 2022 (https://www.gematsu.com/2022/05/super-bomberman-r-online-to-end-service-on-december-1-new-bomberman-projects-underway)."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman R Online (Stadia, PS4, Xbox One, Switch, PC)",
+      "platforms": [
+       "Other",
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Defunct on every platform; play Battle 64 in Super Bomberman R 2 instead.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shut down in December 2022; Super Bomberman R 2 includes its 64-player mode.",
+    "requires": null
+   },
+   {
+    "game_id": 206807,
+    "best": {
+     "name": "Super Bomberman R 2 (Switch, PS4, PS5, Xbox One, Xbox Series, PC)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The September 2023 sequel adds Castle, an asymmetric mode where one king defends treasure chests against up to 15 attackers, a stage editor for sharing Castle maps online, the 64-player Battle 64 mode, Grand Prix and a story mode built around rescuing Ellons (https://nintendolife.com/reviews/nintendo-switch/super-bomberman-r-2; https://www.nintendo.com/us/store/products/super-bomberman-r-2-switch/). Reviews split: Nintendo Life gave 8/10 for the multiplayer, Nintendo World Report 5.5 for a thin upgrade (https://www.nintendoworldreport.com/review/64937/super-bomberman-r-2-switch-review). It is still sold and is the current classic-battle Bomberman.",
+    "pros": [
+     "Biggest mode list in the series: Standard, Castle, Grand Prix and Battle 64, with ranked Grade Match and custom Room Match online (https://www.nintendo.com/us/store/products/super-bomberman-r-2-switch/).",
+     "Eight players offline on one system, 16 online in Standard and Castle (https://www.nintendo.com/us/store/products/super-bomberman-r-2-switch/)."
+    ],
+    "cons": [
+     "Weak, repetitive story mode that works more as a tutorial (https://nintendolife.com/reviews/nintendo-switch/super-bomberman-r-2).",
+     "Grade Match rotates one or two modes per hour, so you may wait for Battle 64 (https://www.nintendoworldreport.com/review/64937/super-bomberman-r-2-switch-review)."
+    ],
+    "versions": [
+     {
+      "name": "Super Bomberman R 2 (Switch, PS4, PS5, Xbox One, Xbox Series, PC)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Switch version runs on Switch 2, where Nintendo lists it as behaving the same as on Switch (https://www.nintendo.com/us/store/products/super-bomberman-r-2-switch/)."
+      ],
+      "cons": [],
+      "verdict": "Same content everywhere; pick the platform your friends use for local play, or Switch for portable battles.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Castle stages from the community can be downloaded online, and you must playtest your own before saving it (https://nintendolife.com/reviews/nintendo-switch/super-bomberman-r-2)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first",
+    "why": "The Super Famicom games in order through the collection, then the PC Engine and Saturn high points, the modern R 2 for online play, and the best 3D and handheld games.",
+    "games": [
+     {
+      "game_id": 3450,
+      "note": null
+     },
+     {
+      "game_id": 14530,
+      "note": null
+     },
+     {
+      "game_id": 18618,
+      "note": null
+     },
+     {
+      "game_id": 80539,
+      "note": null
+     },
+     {
+      "game_id": 38387,
+      "note": null
+     },
+     {
+      "game_id": 3448,
+      "note": null
+     },
+     {
+      "game_id": 28393,
+      "note": null
+     },
+     {
+      "game_id": 42097,
+      "note": null
+     },
+     {
+      "game_id": 206807,
+      "note": null
+     },
+     {
+      "game_id": 3451,
+      "note": null
+     },
+     {
+      "game_id": 3452,
+      "note": null
+     },
+     {
+      "game_id": 6334,
+      "note": null
+     },
+     {
+      "game_id": 3832,
+      "note": null
+     },
+     {
+      "game_id": 50701,
+      "note": null
+     },
+     {
+      "game_id": 22287,
+      "note": null
+     },
+     {
+      "game_id": 85843,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Bomberman has no story worth following across games, and the early computer and Famicom games have aged badly, so starting with the Super Bomberman games, which build on each other one mechanic at a time and now sit in one collection, shows the series at its best before the side branches."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every game in this guide, as released.",
+    "games": [
+     {
+      "game_id": 247059,
+      "note": null
+     },
+     {
+      "game_id": 85953,
+      "note": null
+     },
+     {
+      "game_id": 3445,
+      "note": null
+     },
+     {
+      "game_id": 7760,
+      "note": null
+     },
+     {
+      "game_id": 3446,
+      "note": null
+     },
+     {
+      "game_id": 3447,
+      "note": null
+     },
+     {
+      "game_id": 18937,
+      "note": null
+     },
+     {
+      "game_id": 39495,
+      "note": null
+     },
+     {
+      "game_id": 42097,
+      "note": null
+     },
+     {
+      "game_id": 3450,
+      "note": null
+     },
+     {
+      "game_id": 3448,
+      "note": null
+     },
+     {
+      "game_id": 77942,
+      "note": null
+     },
+     {
+      "game_id": 64335,
+      "note": null
+     },
+     {
+      "game_id": 14530,
+      "note": null
+     },
+     {
+      "game_id": 7793,
+      "note": null
+     },
+     {
+      "game_id": 39663,
+      "note": null
+     },
+     {
+      "game_id": 42546,
+      "note": null
+     },
+     {
+      "game_id": 18618,
+      "note": null
+     },
+     {
+      "game_id": 20388,
+      "note": null
+     },
+     {
+      "game_id": 135909,
+      "note": null
+     },
+     {
+      "game_id": 80539,
+      "note": null
+     },
+     {
+      "game_id": 28393,
+      "note": null
+     },
+     {
+      "game_id": 49081,
+      "note": null
+     },
+     {
+      "game_id": 38387,
+      "note": null
+     },
+     {
+      "game_id": 39463,
+      "note": null
+     },
+     {
+      "game_id": 18153,
+      "note": null
+     },
+     {
+      "game_id": 3451,
+      "note": null
+     },
+     {
+      "game_id": 66221,
+      "note": null
+     },
+     {
+      "game_id": 2980,
+      "note": null
+     },
+     {
+      "game_id": 27255,
+      "note": null
+     },
+     {
+      "game_id": 3453,
+      "note": null
+     },
+     {
+      "game_id": 22773,
+      "note": null
+     },
+     {
+      "game_id": 18786,
+      "note": null
+     },
+     {
+      "game_id": 49837,
+      "note": null
+     },
+     {
+      "game_id": 3452,
+      "note": null
+     },
+     {
+      "game_id": 49839,
+      "note": null
+     },
+     {
+      "game_id": 77674,
+      "note": null
+     },
+     {
+      "game_id": 6334,
+      "note": null
+     },
+     {
+      "game_id": 6716,
+      "note": null
+     },
+     {
+      "game_id": 80368,
+      "note": null
+     },
+     {
+      "game_id": 43535,
+      "note": null
+     },
+     {
+      "game_id": 6331,
+      "note": null
+     },
+     {
+      "game_id": 6333,
+      "note": null
+     },
+     {
+      "game_id": 3832,
+      "note": null
+     },
+     {
+      "game_id": 67859,
+      "note": null
+     },
+     {
+      "game_id": 3833,
+      "note": null
+     },
+     {
+      "game_id": 3834,
+      "note": null
+     },
+     {
+      "game_id": 27256,
+      "note": null
+     },
+     {
+      "game_id": 77673,
+      "note": null
+     },
+     {
+      "game_id": 162426,
+      "note": null
+     },
+     {
+      "game_id": 22287,
+      "note": null
+     },
+     {
+      "game_id": 162409,
+      "note": null
+     },
+     {
+      "game_id": 64947,
+      "note": null
+     },
+     {
+      "game_id": 129853,
+      "note": null
+     },
+     {
+      "game_id": 6925,
+      "note": null
+     },
+     {
+      "game_id": 20612,
+      "note": null
+     },
+     {
+      "game_id": 21613,
+      "note": null
+     },
+     {
+      "game_id": 197973,
+      "note": null
+     },
+     {
+      "game_id": 17456,
+      "note": null
+     },
+     {
+      "game_id": 20774,
+      "note": null
+     },
+     {
+      "game_id": 66613,
+      "note": null
+     },
+     {
+      "game_id": 50701,
+      "note": null
+     },
+     {
+      "game_id": 85843,
+      "note": null
+     },
+     {
+      "game_id": 44572,
+      "note": null
+     },
+     {
+      "game_id": 67318,
+      "note": null
+     },
+     {
+      "game_id": 67696,
+      "note": null
+     },
+     {
+      "game_id": 26760,
+      "note": null
+     },
+     {
+      "game_id": 135826,
+      "note": null
+     },
+     {
+      "game_id": 206807,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Super Bomberman Collection has no native online play, so for online battles the current option is Super Bomberman R 2 (https://www.nintendolife.com/reviews/nintendo-switch-2/super-bomberman-collection-nintendo-switch-2-edition; https://nintendolife.com/reviews/nintendo-switch/super-bomberman-r-2)."
+  ],
+  "fun_facts": [
+   "The Western titles Dynablaster and Eric and the Floaters were chosen to avoid associations with real bombings (https://www.wikiwand.com/en/articles/Dyna_Blaster; https://en.wikipedia.org/wiki/Bomberman_(1983_video_game)).",
+   "Atomic Bomberman (1997) was built by Interplay on Super Bomberman 3's code (https://www.randomhoohaas.flyingomelette.com/bomb/pc-atom/)."
+  ],
+  "uncertain": [
+   "NES Bomberman (1985) on Wii, 3DS or Wii U Virtual Console: could not confirm any release or dates, so none is listed.",
+   "No Bomberman game in this share was confirmed in the Nintendo Switch Online NES, SNES or Game Boy libraries; none is claimed.",
+   "The 1990 PC Engine Bomberman: no Virtual Console or Mini release was confirmed (it is not on the TurboGrafx-16 Mini list checked).",
+   "Super Bomberman Collection: reviewers report no native online play; a Nintendo World Report game profile lists online 1-4, which contradicts its own review. Input lag is mentioned only by reader comments on Nintendo Life.",
+   "Whether Bomberman II's three-player battle works in Super Bomberman Collection, and whether Panic Bomber W has English text there, were not confirmed.",
+   "Game 162409 (Panic Bomber 2005 remake): platform not confirmed; Wikipedia lists a PSP version of Panic Bomber without date or details.",
+   "Bomberman Collection Vol. 1 and 2 (PC, 2003 and 2004) are known only from the Wikipedia list; exact contents beyond that list not verified. Platform mapped to Steam per the format's 'PC releases' rule, though these were boxed Japanese PC releases.",
+   "Hardcore Gaming 101's Bomberman articles were unreachable (site under maintenance).",
+   "Whether Super Bomberman Collection includes the Super Bomberman 5 Gold Cartridge's extra battle maps.",
+   "Input lag in Super Bomberman Collection: Nintendo Life commenters reported it, the review did not test it.",
+   "Neo Bomberman: Wikipedia lists US and EU releases while another source says there is no record of an official overseas release; not on ACA NeoGeo for Switch per Nintendo Life's list, other stores not checked.",
+   "Atomic Bomberman player count: Wikipedia says up to 10 players, another source says 8 locally and 10 over a network; compatibility with modern Windows not checked.",
+   "Whether Bomberman Party Edition (NA PSone Classic) and Bomberman Fantasy Race (JP PSone Classic) are still buyable on the PS3 store today.",
+   "Differences between the Game Boy and Game Boy Color releases of Pocket Bomberman beyond colour (none documented).",
+   "Saturn Bomberman: whether the European release has NetLink support and any other regional content differences.",
+   "Bomberman Online: offline player count and exact modes not confirmed (segaretro and Wikipedia pages could not be read).",
+   "Whether the 2007 Wii Bomberman Land is a remake of the PS1 game (one Wikipedia list says so, the Bomberman Land article does not).",
+   "Bomberman Max: how many stages are shared vs exclusive is from Wikipedia (80 + 20); not cross-checked.",
+   "Blocked or unreadable pages: Wikipedia articles for Bomberman 64 (1997), Bomberman World, Bomberman Quest, Bomberman Online; Hardcore Gaming 101 was mostly down for server migration.",
+   "Bomberman Land 2 release dates: one source says PS2 March 2003 and GameCube July 2003 (flyingomelette), Wikipedia gives July 2003; dates left out of the text.",
+   "Bomberman Jetters: Famitsu also reviewed a GBA version; unclear whether that is Densetsu no Bomberman.",
+   "Whether Densetsu no Bomberman is a remake of an earlier game could not be confirmed.",
+   "Bomberman Live (2007) Xbox One/Series backward compatibility could not be confirmed; only Battlefest (August 2016) was. Current store listing for Battlefest after the July 2024 Xbox 360 store closure was not verified (xbox.com page blocked).",
+   "Bomberman Blitz: whether it is still playable or was ever sold on the 3DS eShop was not checked; DSi Shop closure date not sourced.",
+   "Wiimmfi or other fan servers for Bomberman Blast, Land Touch or Story DS online play not confirmed.",
+   "Wikipedia says the PSP Bomberman was later sold in North America as 'Bomberman Legacy'; not verified elsewhere, left out.",
+   "Whether Super Bomberman R had a Stadia version, and its Switch 2 compatibility, not checked; PS Store availability of Bomberman Ultra not checked.",
+   "Bomberman Land (Wii) review scores not found (Wikipedia page blocked); Bomberman Land 3 content not researched beyond its release.",
+   "No new Bomberman game announced for 2026 besides Super Bomberman Collection (Feb 2026) turned up in one search.",
+   "Net de Bomberman (77673) is a PS2 game per Wikipedia (https://en.wikipedia.org/wiki/Online_Bomberman), although some catalogues list it as a PC release."
+  ]
+ }
+]
