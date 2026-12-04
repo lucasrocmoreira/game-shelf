@@ -1,0 +1,1684 @@
+[
+ {
+  "id": 726,
+  "franchise": "Call of Duty",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Activision's yearly military shooter, made in turn by Infinity Ward, Treyarch and Sledgehammer. Each game has a short single-player campaign plus multiplayer, and Treyarch's games add Zombies. The campaigns fall into lines: the Second World War games (2003 to 2008, then 2017 and 2021), the original Modern Warfare trilogy (2007 to 2011), Black Ops (2010 onwards), one-off futures (Ghosts, Advanced Warfare, Infinite Warfare) and the rebooted Modern Warfare (2019 onwards). Warzone is the free battle royale that runs alongside.",
+  "evolution": [
+   {
+    "period": "2003-2006",
+    "title": "Second World War",
+    "text": "The PC original and Call of Duty 2 defined the squad-based, scripted war shooter; regenerating health arrived in 2005. Call of Duty 3 was console only."
+   },
+   {
+    "period": "2007-2012",
+    "title": "The peak years",
+    "text": "Call of Duty 4 moved to a modern setting and invented the perk and killstreak multiplayer the genre copied. World at War introduced Zombies, and Black Ops started Treyarch's own saga. Most 360 versions of this era still run on Xbox One and Series (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+   },
+   {
+    "period": "2013-2018",
+    "title": "Jetpacks and experiments",
+    "text": "Ghosts, Advanced Warfare, Black Ops III and Infinite Warfare pushed into the future with boost jumps and wall-running; WWII went back to 1944, and Black Ops 4 dropped the campaign for a battle royale. Modern Warfare Remastered (2016) rebuilt CoD4 (https://www.gamespot.com/articles/call-of-duty-4-remaster-graphics-comparison/1100-6439423/)."
+   },
+   {
+    "period": "2019-2026",
+    "title": "Reboot and Warzone",
+    "text": "Modern Warfare (2019) rebooted the series on a new engine and spawned Warzone. Games now share one launcher, Black Ops 6 launched on Game Pass, and from 2026 new games reach Game Pass about a year after release (https://www.windowscentral.com/gaming/call-of-duty/microsoft-says-xbox-game-pass-is-getting-more-old-call-of-duty-games-in-2026-after-price-drop-loss-of-day-one-releases). Modern Warfare 4 dropped PS4 and Xbox One and came to Switch 2 (https://www.callofduty.com/blog/2026/05/call-of-duty-modern-warfare-4-announcement)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 623,
+   "why": "Modern Warfare Remastered is a short, near-perfect campaign that shows what the series does best, and it starts the Price story that the later Modern Warfare games continue."
+  },
+  "games": [
+   {
+    "game_id": 621,
+    "best": {
+     "name": "Call of Duty with United Offensive (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Infinity Ward's 2003 debut put you in American, British and Soviet boots through short, scripted Second World War missions with AI squadmates fighting around you, which set the template for every later game. It was a PC game; the console Finest Hour was a different spin-off. The PC version, with the United Offensive expansion, is the one to play.",
+    "pros": [
+     "Three separate national campaigns, with the Soviet Stalingrad missions as the high point.",
+     "Squadmates and scripted set pieces made it feel like a war film rather than a lone-hero shooter."
+    ],
+    "cons": [
+     "Short, linear missions with very little room to experiment.",
+     "Health packs and dated AI make it feel older than Call of Duty 2."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty with United Offensive (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only version of the original game; Microsoft listed it with United Offensive on its PC store in December 2024 (https://www.videogameschronicle.com/news/multiple-classic-call-of-duty-titles-appear-on-microsoft-pc-store-sparking-game-pass-hopes).",
+       "United Offensive adds a further campaign and was never released on consoles (https://www.videogameschronicle.com/news/multiple-classic-call-of-duty-titles-appear-on-microsoft-pc-store-sparking-game-pass-hopes)."
+      ],
+      "cons": [
+       "Online play on old PC Call of Duty games carries security risks; stick to the campaign (https://pcgamer.com/original-modern-warfare-2-servers-yanked-offline-after-players-report-self-replicating-malware)."
+      ],
+      "verdict": "The way to play the original; the campaigns are what matter today.",
+      "avoid": null
+     }
+    ],
+    "skip": "Call of Duty 2 does the same thing better; play this for history.",
+    "requires": null
+   },
+   {
+    "game_id": 622,
+    "best": {
+     "name": "Call of Duty 2 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2005 sequel kept the three-nation Second World War structure but added regenerating health and a grenade indicator, both copied by almost every shooter after it. It was also an Xbox 360 launch game. The PC version and the 360 version played on a modern Xbox are both good; the PC version is the easier one to buy.",
+    "pros": [
+     "Regenerating health removed health-pack hunting and made levels faster.",
+     "Bigger battles than the first game, with the North Africa campaign as the standout."
+    ],
+    "cons": [
+     "Enemies respawn until you push forward, which makes some fights a slog on Veteran."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty 2 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Sold on Microsoft's PC store since December 2024 (https://www.videogameschronicle.com/news/multiple-classic-call-of-duty-titles-appear-on-microsoft-pc-store-sparking-game-pass-hopes).",
+       "Runs at whatever resolution your PC allows."
+      ],
+      "cons": [
+       "Avoid online play on old PC Call of Duty games because of security risks (https://pcgamer.com/original-modern-warfare-2-servers-yanked-offline-after-players-report-self-replicating-malware)."
+      ],
+      "verdict": "The default pick for the campaign.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty 2 (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Backward compatible on Xbox One and Xbox Series since 2016 (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles; https://gameinformer.com/b/news/archive/2016/08/23/call-of-duty-2-is-now-playable-on-xbox-one-via-backward-compatibility.aspx)."
+      ],
+      "cons": [
+       "Console version of a PC shooter; aiming is less precise with a pad."
+      ],
+      "verdict": "The pick for Xbox owners who want to play on a TV.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 949,
+    "best": {
+     "name": "Call of Duty 3 (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "Treyarch's first main entry (2006) follows the Allied push through Normandy toward Paris with one connected campaign and vehicle sections. It was a console-only game, with no PC release. The Xbox 360 version, backward compatible on current Xboxes, is the one to play.",
+    "pros": [
+     "A single connected campaign with Canadian and Polish soldiers alongside Americans and British."
+    ],
+    "cons": [
+     "Many quick-time melee scenes that have aged badly.",
+     "No PC version, and weaker than Call of Duty 2."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty 3 (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Backward compatible on Xbox One and Xbox Series, so it still runs on current hardware (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [
+       "Only on disc or the 360 store library; no modern re-release."
+      ],
+      "verdict": "The only version that still runs on a current console.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty 3 (PS3, Wii, PS2, Xbox)",
+      "platforms": [
+       "PS3",
+       "Wii",
+       "PS2",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The Wii version used motion controls for aiming."
+      ],
+      "cons": [
+       "Tied to old hardware, with no modern way to play."
+      ],
+      "verdict": "Only for owners of that hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weaker World War II entry; fine to skip unless you want every campaign.",
+    "requires": null
+   },
+   {
+    "game_id": 623,
+    "best": {
+     "name": "Modern Warfare Remastered (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 2007 game that moved the series to a modern setting and made it a phenomenon: a tight campaign split between an SAS squad and US Marines, with famous missions such as the Chernobyl sniper level, plus the perk and killstreak multiplayer that every later game copied. Modern Warfare Remastered (2016) rebuilt it with new visuals and is the best way to play the campaign today.",
+    "pros": [
+     "A short campaign with almost no weak mission; All Ghillied Up and the nuclear blast still hold up.",
+     "Its multiplayer invented the create-a-class, perk and killstreak system the whole genre adopted."
+    ],
+    "cons": [
+     "The campaign lasts only around five or six hours."
+    ],
+    "versions": [
+     {
+      "name": "Modern Warfare Remastered (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Raven Software redid textures, lighting, particles, animation and audio while keeping the full campaign (https://www.gamespot.com/articles/call-of-duty-4-remaster-graphics-comparison/1100-6439423/).",
+       "Launched with ten remade multiplayer maps (https://www.gamespot.com/articles/call-of-duty-4-remaster-graphics-comparison/1100-6439423/)."
+      ],
+      "cons": [
+       "At launch it was only sold with premium editions of Infinite Warfare (https://www.gamespot.com/articles/call-of-duty-4-remaster-graphics-comparison/1100-6439423/)."
+      ],
+      "verdict": "The pick for nearly everyone: same missions, modern presentation.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty 4: Modern Warfare (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, listed on Microsoft's PC store in December 2024 (https://www.videogameschronicle.com/news/multiple-classic-call-of-duty-titles-appear-on-microsoft-pc-store-sparking-game-pass-hopes).",
+       "PC Gamer argued the original plays at least as well and is cheaper (https://www.pcgamer.com/pass-on-modern-warfare-remastered-for-the-original-version)."
+      ],
+      "cons": [
+       "Older visuals than the remaster.",
+       "Online play on old PC Call of Duty games has had security problems (https://pcgamer.com/original-modern-warfare-2-servers-yanked-offline-after-players-report-self-replicating-malware)."
+      ],
+      "verdict": "For purists who prefer the original's look and feel.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty 4: Modern Warfare (Xbox 360, PS3)",
+      "platforms": [
+       "Xbox 360",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The 360 version runs on Xbox One and Series through backward compatibility (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [
+       "Sub-HD console visuals next to the remaster."
+      ],
+      "verdict": "A cheap way on a current Xbox if you do not want the remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Modern Warfare: Reflex (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Motion aiming works well, and GameSpot rated it a must-play for Wii shooter fans (https://gamespot.com/reviews/call-of-duty-modern-warfare-reflex-review/1900-6241040/)."
+      ],
+      "cons": [
+       "Softer visuals, an erratic aim assist, no Kill Cam, no Wii Speak and only 10 players online (https://gamespot.com/reviews/call-of-duty-modern-warfare-reflex-review/1900-6241040/)."
+      ],
+      "verdict": "Only for Wii pointer aiming; no reason to buy it if you can play another version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The epilogue mission after the credits, Mile High Club, is a short timed challenge on Veteran; it is optional and much harder than the rest."
+    ]
+   },
+   {
+    "game_id": 625,
+    "best": {
+     "name": "Call of Duty: World at War (PC, Xbox 360)",
+     "platforms": [
+      "Steam",
+      "Xbox 360"
+     ]
+    },
+    "why": "Treyarch's 2008 return to the Second World War added the Pacific front and a brutal Soviet campaign ending in Berlin, and introduced the Nazi Zombies mode that became a series pillar. The PC version or the 360 version on a modern Xbox are the ways to play.",
+    "pros": [
+     "The first Zombies mode, Nacht der Untoten, began here.",
+     "The Pacific campaign is darker and more varied than earlier war games in the series."
+    ],
+    "cons": [
+     "Grenade spam on Veteran is notorious.",
+     "Feels like a Modern Warfare engine in a World War II skin."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: World at War (PC, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The 360 version is backward compatible on Xbox One and Series (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles; https://gamespot.com/articles/four-more-xbox-one-backwards-compatibility-games-a/1100-6443958/)."
+      ],
+      "cons": [
+       "Online play on old PC Call of Duty games has had security problems (https://pcgamer.com/original-modern-warfare-2-servers-yanked-offline-after-players-report-self-replicating-malware)."
+      ],
+      "verdict": "The full game, with Zombies, on hardware you can still buy.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: World at War (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same game as the 360 version."
+      ],
+      "cons": [
+       "Tied to PS3 hardware."
+      ],
+      "verdict": "Only for PS3 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: World at War (Wii, DS) and Final Fronts (PS2)",
+      "platforms": [
+       "Wii",
+       "DS",
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Different, cut-down takes on the campaign for weaker hardware."
+      ],
+      "cons": [
+       "Final Fronts on PS2 is a separate, smaller campaign rather than a port."
+      ],
+      "verdict": "Curiosities only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 559,
+    "best": {
+     "name": "Modern Warfare 2 Campaign Remastered (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 2009 sequel escalated everything: a globe-trotting campaign with an invasion of the United States, the controversial No Russian airport mission, and the most popular multiplayer of its era. Campaign Remastered (2020) rebuilt the story mode only, so the best pick depends on what you want.",
+    "pros": [
+     "The campaign is a run of memorable set pieces, from the snowmobile chase to the Washington levels.",
+     "Special Ops added co-op challenge missions."
+    ],
+    "cons": [
+     "The story is overblown and hard to follow.",
+     "Its multiplayer was famously unbalanced (noob tubes, Commando, nukes)."
+    ],
+    "versions": [
+     {
+      "name": "Modern Warfare 2 Campaign Remastered (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The full campaign rebuilt with modern visuals (https://www.dualshockers.com/call-of-duty-modern-warfare-2-remastered-review/)."
+      ],
+      "cons": [
+       "Campaign only: no multiplayer and no Special Ops (https://www.dualshockers.com/call-of-duty-modern-warfare-2-remastered-review/; https://gamespot.com/articles/why-cod-modern-warfare-2-remastered-lacks-multipla/1100-6475496/)."
+      ],
+      "verdict": "The pick for the story, which is what most players come for today.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Modern Warfare 2 (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Backward compatible on Xbox One and Series, with the full multiplayer and Special Ops (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [
+       "Sub-HD 2009 visuals."
+      ],
+      "verdict": "For Special Ops and the original multiplayer on a current Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Modern Warfare 2 (PC, PS3)",
+      "platforms": [
+       "Steam",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The complete original game."
+      ],
+      "cons": [
+       "Steam multiplayer was taken offline in July 2023 after a self-spreading malware attack in modded lobbies (https://pcgamer.com/original-modern-warfare-2-servers-yanked-offline-after-players-report-self-replicating-malware)."
+      ],
+      "verdict": "Campaign only on PC; do not play its multiplayer.",
+      "avoid": "PC online play has been a security risk."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "fun_facts": [
+     "No Russian can be skipped at the start of the game without penalty, an option Infinity Ward added because of the mission's content."
+    ]
+   },
+   {
+    "game_id": 545,
+    "best": {
+     "name": "Call of Duty: Black Ops (PC, Xbox 360)",
+     "platforms": [
+      "Steam",
+      "Xbox 360"
+     ]
+    },
+    "why": "Treyarch's 2010 Cold War story follows Alex Mason, questioned in an interrogation room, through brainwashing, Vietnam and Soviet prisons, with a twist that set up the whole Black Ops line. It also brought Zombies to the front and offered one of the best-loved multiplayer modes. Play it on PC or the 360 version on a modern Xbox.",
+    "pros": [
+     "The strongest story of the early games, with a memorable twist.",
+     "Zombies grew into a full mode with Kino der Toten and Five."
+    ],
+    "cons": [
+     "The PC version had serious stuttering problems at launch."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Black Ops (PC, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The 360 version is backward compatible on Xbox One and Series (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles).",
+       "A digital copy was bundled with the PS3 and 360 versions of Black Ops III (https://support.activision.com/call-of-duty--black-ops-iii/articles/details-for-the-playstation-3-and-xbox-360-versions-of-call-of-duty-black-ops-iii)."
+      ],
+      "cons": [
+       "Online play on old PC Call of Duty games has had security problems (https://pcgamer.com/original-modern-warfare-2-servers-yanked-offline-after-players-report-self-replicating-malware)."
+      ],
+      "verdict": "The pick for the campaign and Zombies.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Black Ops (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same game."
+      ],
+      "cons": [
+       "Tied to PS3 hardware."
+      ],
+      "verdict": "Only for PS3 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Black Ops (Wii, DS)",
+      "platforms": [
+       "Wii",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Wii pointer aiming."
+      ],
+      "cons": [
+       "Weaker visuals; the DS game is a separate, much smaller title."
+      ],
+      "verdict": "Curiosities only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 979,
+    "best": {
+     "name": "Call of Duty: Modern Warfare 3 (PC, Xbox 360)",
+     "platforms": [
+      "Steam",
+      "Xbox 360"
+     ]
+    },
+    "why": "The 2011 finale of the original Modern Warfare trilogy, finished after Infinity Ward's leadership left, closes Price and Soap's story with a world war across Europe. It is a solid, safe sequel. Play the 360 version on a modern Xbox or the PC version.",
+    "pros": [
+     "A satisfying end to the Price, Soap and Makarov story.",
+     "Survival mode added a wave-based co-op mode to Special Ops."
+    ],
+    "cons": [
+     "The campaign repeats Modern Warfare 2's ideas with less surprise."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Modern Warfare 3 (PC, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The 360 version is backward compatible on Xbox One and Series (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [
+       "No remaster exists; 2011 visuals."
+      ],
+      "verdict": "The pick to finish the trilogy.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Modern Warfare 3 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same game."
+      ],
+      "cons": [
+       "Tied to PS3 hardware."
+      ],
+      "verdict": "Only for PS3 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Modern Warfare 3 (Wii, DS)",
+      "platforms": [
+       "Wii",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Wii pointer aiming."
+      ],
+      "cons": [
+       "Cut-down versions for weaker hardware."
+      ],
+      "verdict": "Curiosities only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1122,
+    "best": {
+     "name": "Call of Duty: Black Ops II (PC, Xbox 360)",
+     "platforms": [
+      "Steam",
+      "Xbox 360"
+     ]
+    },
+    "why": "Treyarch's 2012 sequel split the story between the 1980s and 2025, added branching missions whose choices change the ending, and introduced Pick 10 create-a-class in multiplayer. It is often ranked the best Black Ops. Play it on PC or the 360 version on a modern Xbox.",
+    "pros": [
+     "Branching choices and Strike Force missions give the campaign replay value.",
+     "Raul Menendez is one of the series' best villains.",
+     "Pick 10 made class building flexible."
+    ],
+    "cons": [
+     "Strike Force missions are clumsy and can fail a story branch.",
+     "Tranzit, the main Zombies map, is weaker than later ones."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Black Ops II (PC, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The 360 version is backward compatible on Xbox One and Series (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [
+       "Online play on old PC Call of Duty games has had security problems (https://pcgamer.com/original-modern-warfare-2-servers-yanked-offline-after-players-report-self-replicating-malware)."
+      ],
+      "verdict": "The default pick.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Black Ops II (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Full off-TV play on the GamePad, and two-player split-screen gives each player a full screen, one on the TV and one on the GamePad; Zombies includes Tranzit and Grief (https://gamesradar.com/call-of-duty-black-ops-ii-wii-u-review)."
+      ],
+      "cons": [
+       "Tied to Wii U hardware and a small online community."
+      ],
+      "verdict": "Best for local two-player, thanks to the GamePad split.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Black Ops II (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same game."
+      ],
+      "cons": [
+       "Tied to PS3 hardware."
+      ],
+      "verdict": "Only for PS3 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "To get the best ending, keep key characters alive and succeed at the Strike Force missions; the ending depends on choices spread across the campaign."
+    ]
+   },
+   {
+    "game_id": 2033,
+    "best": {
+     "name": "Call of Duty: Ghosts (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Infinity Ward's 2013 game imagines a broken United States fighting a South American federation and gives you a dog, Riley. It launched across two console generations. It is the weakest Infinity Ward campaign and fine to skip; if you play it, use a current-generation version.",
+    "pros": [
+     "Extinction, a co-op alien survival mode, was a fresh alternative to Zombies."
+    ],
+    "cons": [
+     "A thin story that ends on a cliffhanger that was never resolved.",
+     "Large multiplayer maps that suit campers."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Ghosts (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Native current-generation versions; the Xbox One and 360 versions have separate matchmaking (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [],
+      "verdict": "The version to play if you play it at all.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Ghosts (Xbox 360, PS3, Wii U)",
+      "platforms": [
+       "Xbox 360",
+       "PS3",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The 360 version is backward compatible (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than the native current versions."
+      ],
+      "verdict": "No reason to pick it over the PS4, Xbox One or PC versions.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest Infinity Ward campaign, with an unresolved ending.",
+    "requires": null
+   },
+   {
+    "game_id": 6632,
+    "best": {
+     "name": "Call of Duty: Advanced Warfare (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Sledgehammer's first lead game (2014) is set in a near future of private military companies, with Kevin Spacey as the villain and exoskeletons that let you boost-jump and dash. It changed how Call of Duty moved for years. Play it on a current-generation version.",
+    "pros": [
+     "Exo movement made multiplayer faster and more vertical.",
+     "A well-produced campaign with striking future tech."
+    ],
+    "cons": [
+     "The story is predictable.",
+     "Exo movement split the community; some players prefer the classic feel."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Advanced Warfare (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The native current-generation versions (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Advanced Warfare (Xbox 360, PS3)",
+      "platforms": [
+       "Xbox 360",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The 360 version is backward compatible on later Xboxes (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "cons": [
+       "Built down for older hardware, with weaker visuals."
+      ],
+      "verdict": "No reason to pick it over the native current-generation versions.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 9509,
+    "best": {
+     "name": "Call of Duty: Black Ops III (PC, PS4, Xbox One)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Treyarch's 2015 game is set in 2065, with cybernetic powers, a four-player co-op campaign and a wall-running movement system, plus Shadows of Evil and some of the most loved Zombies maps. Play it on PC, PS4 or Xbox One; avoid the last-generation versions.",
+    "pros": [
+     "Four-player co-op across the whole campaign.",
+     "Zombies is at its peak, with a long list of maps.",
+     "Specialists gave multiplayer distinct hero abilities."
+    ],
+    "cons": [
+     "The campaign story is confused, with an infamous twist that explains little."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Black Ops III (PC, PS4, Xbox One)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "The complete game with campaign, co-op, split-screen and all modes (https://support.activision.com/call-of-duty--black-ops-iii/articles/details-for-the-playstation-3-and-xbox-360-versions-of-call-of-duty-black-ops-iii)."
+      ],
+      "cons": [],
+      "verdict": "The only full version.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Black Ops III (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Came with a digital copy of the original Black Ops (https://support.activision.com/call-of-duty--black-ops-iii/articles/details-for-the-playstation-3-and-xbox-360-versions-of-call-of-duty-black-ops-iii)."
+      ],
+      "cons": [
+       "No campaign, no co-op, no split-screen, no Gunsmith, Paint Shop or Theater, and no season pass (https://support.activision.com/call-of-duty--black-ops-iii/articles/details-for-the-playstation-3-and-xbox-360-versions-of-call-of-duty-black-ops-iii).",
+       "The 360 version is not on the Xbox backward compatibility list (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+      ],
+      "verdict": "Do not buy.",
+      "avoid": "Multiplayer and one Zombies map only; the campaign and much more are missing."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 18968,
+    "best": {
+     "name": "Call of Duty: Infinite Warfare (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Infinity Ward's 2016 space war follows Captain Reyes commanding a carrier, with optional side missions and space dogfights. Its reveal trailer was mocked, but the campaign is now widely considered one of the better ones. One version across PS4, Xbox One and PC.",
+    "pros": [
+     "A campaign with a hub ship and optional missions, more structure than usual.",
+     "Zombies in Spaceland is a lighter, funnier Zombies take."
+    ],
+    "cons": [
+     "The space setting puts some fans off.",
+     "Multiplayer is forgettable."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Infinite Warfare (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Its premium editions included Modern Warfare Remastered (https://www.gamespot.com/articles/call-of-duty-4-remaster-graphics-comparison/1100-6439423/)."
+      ],
+      "cons": [],
+      "verdict": "One release; a premium edition adds the CoD4 remaster.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 28204,
+    "best": {
+     "name": "Call of Duty: WWII (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Sledgehammer's 2017 return to the Second World War follows a US infantry squad from D-Day into Germany, with a social hub, Headquarters, in multiplayer. It is a solid but cautious campaign. One version across PS4, Xbox One and PC; it is on Game Pass.",
+    "pros": [
+     "War Mode objective battles are good team play.",
+     "Health packs return, a nod to older games."
+    ],
+    "cons": [
+     "A conventional campaign with few surprises."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: WWII (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "On Game Pass; PC Gamer called it the oldest Call of Duty there as of 2026 (https://www.pcgamer.com/games/call-of-duty/older-call-of-duty-games-are-coming-to-game-pass-in-2026/)."
+      ],
+      "cons": [
+       "The PC Game Pass and Microsoft Store version was taken offline in July 2025 after a remote code execution exploit in multiplayer (https://www.malwarebytes.com/blog/news/2025/07/gamers-hacked-playing-call-of-duty-wwii-pc-version-temporarily-taken-offline)."
+      ],
+      "verdict": "Console is the safest way to play online; on PC stick to the campaign.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 83727,
+    "best": {
+     "name": "Call of Duty: Black Ops 4 (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Treyarch's 2018 entry dropped the single-player campaign entirely and replaced it with Blackout, the series' first battle royale, plus multiplayer and Zombies. Only for multiplayer and Zombies fans.",
+    "pros": [
+     "Blackout was a strong first battle royale.",
+     "Several Zombies maps at launch."
+    ],
+    "cons": [
+     "No campaign at all.",
+     "Its online modes depend on a shrinking player base."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Black Ops 4 (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "One release.",
+      "avoid": null
+     }
+    ],
+    "skip": "No campaign; skip it unless you want the Zombies maps.",
+    "requires": null
+   },
+   {
+    "game_id": 119177,
+    "best": {
+     "name": "Call of Duty: Modern Warfare (2019) (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Infinity Ward's 2019 reboot of Modern Warfare kept Price but rebuilt the series around a grounded, darker campaign, a new engine and cross-play. Its Verdansk map became Warzone. One version across PS4, Xbox One and PC.",
+    "pros": [
+     "The best-looking campaign of its time, with tense night-vision raids.",
+     "Gunsmith weapon customisation, kept by later games."
+    ],
+    "cons": [
+     "Grim scenes and moral choices that the story does not handle well."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Modern Warfare (2019) (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Joined Game Pass on 17 April 2026 (https://www.nme.com/news/gaming-news/xbox-game-pass-april-2026-additions-call-of-duty-hades-2-3939044; https://www.windowscentral.com/gaming/call-of-duty/microsoft-says-xbox-game-pass-is-getting-more-old-call-of-duty-games-in-2026-after-price-drop-loss-of-day-one-releases)."
+      ],
+      "cons": [
+       "A very large install."
+      ],
+      "verdict": "One release; on Game Pass now.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 131800,
+    "best": {
+     "name": "Call of Duty: Warzone (2020) (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The original free-to-play battle royale (2020), set in Verdansk with up to 150 players and the Gulag second-chance duel. It was renamed Caldera and switched off on 21 September 2023, and its name passed to the 2022 game; it can no longer be played.",
+    "pros": [
+     "The Gulag duel gave eliminated players a way back."
+    ],
+    "cons": [
+     "No longer playable."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Warzone (2020) (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [
+       "Shut down on 21 September 2023 (https://www.windowscentral.com/gaming/call-of-duty/call-of-duty-warzone-caldera-to-shutdown-permanently)."
+      ],
+      "verdict": "Gone; play the current Warzone instead.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shut down in 2023; the current Warzone replaces it.",
+    "requires": null
+   },
+   {
+    "game_id": 217815,
+    "best": {
+     "name": "Call of Duty: Warzone (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The current free-to-play battle royale, launched as Warzone 2.0 in 2022 and renamed Warzone when the original closed. It takes content from each new main game, and the classic Verdansk map returned in 2025. From Modern Warfare 4's first season it is no longer playable on PS4 and Xbox One.",
+    "pros": [
+     "Free, and updated every season.",
+     "Verdansk returned in 2025 (https://www.callofduty.com/blog/2025/03/call-of-duty-warzone-verdansk-map-return-intel-drop)."
+    ],
+    "cons": [
+     "Constant changes to weapons and maps; a big download."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Warzone (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The supported platforms, with Modern Warfare 4 content from Season 1 (https://www.callofduty.com/blog/2026/05/call-of-duty-modern-warfare-4-announcement)."
+      ],
+      "cons": [],
+      "verdict": "The only way to play now.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Warzone (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "New downloads ended on 4 June 2026 and it stops working from Modern Warfare 4 Season 1 (https://www.callofduty.com/blog/2026/05/call-of-duty-modern-warfare-4-announcement)."
+      ],
+      "verdict": "No longer an option.",
+      "avoid": "Support ended in 2026."
+     },
+     {
+      "name": "Call of Duty: Warzone Mobile (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Delisted in May 2025 and switched off on 17 April 2026 (https://www.engadget.com/gaming/call-of-duty-warzone-mobile-will-go-offline-on-april-17-222240967.html)."
+      ],
+      "verdict": "Gone.",
+      "avoid": "Shut down."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 137001,
+    "best": {
+     "name": "Call of Duty: Black Ops Cold War (PS5, Xbox Series, PC, PS4, Xbox One)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Treyarch's 2020 Black Ops game, co-written with Raven, returns to Adler, Mason and Woods in the early 1980s, with dialogue choices, an evidence board and multiple endings. A short but stylish campaign. One release on current and last-generation consoles and PC.",
+    "pros": [
+     "Optional side missions where you solve puzzles from evidence.",
+     "Multiple endings based on your choices."
+    ],
+    "cons": [
+     "A short campaign; multiplayer was received as thin."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Black Ops Cold War (PS5, Xbox Series, PC, PS4, Xbox One)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "One release; the current-generation consoles or PC look best.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 165067,
+    "best": {
+     "name": "Call of Duty: Vanguard (PS5, Xbox Series, PC, PS4, Xbox One)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Sledgehammer's 2021 Second World War game follows a special forces unit through origin-story flashbacks. It was poorly received and is the weakest of the recent games; skip it.",
+    "pros": [
+     "Each squad member's flashback mission has a different play style."
+    ],
+    "cons": [
+     "A short, thin campaign and a weak Zombies mode.",
+     "Not on Game Pass as of April 2026 (https://www.windowscentral.com/gaming/call-of-duty/microsoft-says-xbox-game-pass-is-getting-more-old-call-of-duty-games-in-2026-after-price-drop-loss-of-day-one-releases)."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Vanguard (PS5, Xbox Series, PC, PS4, Xbox One)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "One release.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest recent campaign; nothing here other games do not do better.",
+    "requires": null
+   },
+   {
+    "game_id": 200165,
+    "best": {
+     "name": "Call of Duty: Modern Warfare II (PS5, Xbox Series, PC, PS4, Xbox One)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Infinity Ward's 2022 sequel to the 2019 reboot brings back Ghost, Soap and Price for a campaign about a missile threat that moves from the Middle East to Mexico and the US, with standout stealth and sniping levels. On Game Pass.",
+    "pros": [
+     "Varied missions, including a strong crafting and stealth level.",
+     "Its DMZ extraction mode was well liked."
+    ],
+    "cons": [
+     "Its content now lives inside the shared Call of Duty launcher, which makes installs confusing."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Modern Warfare II (PS5, Xbox Series, PC, PS4, Xbox One)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "On Game Pass (https://www.windowscentral.com/gaming/call-of-duty/microsoft-says-xbox-game-pass-is-getting-more-old-call-of-duty-games-in-2026-after-price-drop-loss-of-day-one-releases)."
+      ],
+      "cons": [],
+      "verdict": "One release; Game Pass is the cheapest way in.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 260780,
+    "best": {
+     "name": "Call of Duty: Modern Warfare III (PS5, Xbox Series, PC, PS4, Xbox One)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "The 2023 direct sequel to Modern Warfare II, rushed out by Sledgehammer, with a short campaign built around open combat missions and multiplayer made from remastered 2009 maps. Its campaign was the worst-reviewed in the series at the time. On Game Pass.",
+    "pros": [
+     "The Modern Warfare 2 (2009) maps in modern form."
+    ],
+    "cons": [
+     "A short campaign of open combat missions that end abruptly.",
+     "The story wastes Makarov's return."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Modern Warfare III (PS5, Xbox Series, PC, PS4, Xbox One)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "On Game Pass (https://www.windowscentral.com/gaming/call-of-duty/microsoft-says-xbox-game-pass-is-getting-more-old-call-of-duty-games-in-2026-after-price-drop-loss-of-day-one-releases)."
+      ],
+      "cons": [],
+      "verdict": "One release.",
+      "avoid": null
+     }
+    ],
+    "skip": "The campaign is short and weak; play it only to see the story through.",
+    "requires": null
+   },
+   {
+    "game_id": 302156,
+    "best": {
+     "name": "Call of Duty: Black Ops 6 (PS5, Xbox Series, PC, PS4, Xbox One)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Treyarch and Raven's 2024 game set during the 1991 Gulf War, with an espionage campaign full of varied missions and the new omnimovement system that lets you dive and sprint in any direction. It was the first Call of Duty to launch on Game Pass on day one.",
+    "pros": [
+     "Omnimovement makes moving feel fresh.",
+     "One of the most varied campaigns in years, with a heist and a horror mission.",
+     "Round-based Zombies returned."
+    ],
+    "cons": [
+     "Requires an online connection even for the campaign.",
+     "Very large install."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Black Ops 6 (PS5, Xbox Series, PC, PS4, Xbox One)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Released on PS5, PS4, Xbox Series, Xbox One and PC through Battle.net, Steam and the Microsoft Store (https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-6).",
+       "On Game Pass since launch (https://pcgamer.com/games/call-of-duty/call-of-duty-black-ops-6-is-coming-to-game-pass-on-day-one)."
+      ],
+      "cons": [],
+      "verdict": "One release; current-generation hardware is the best way to play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 348220,
+    "best": {
+     "name": "Call of Duty: Black Ops 7 (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Treyarch's 2025 sequel to Black Ops II, set in 2035, built its campaign around four-player co-op. Early reviews were positive, but players turned away and Activision's marketing chief admitted in October 2026 that it missed the mark.",
+    "pros": [
+     "A co-op focused campaign.",
+     "Early critics' scores were among the highest of the Black Ops series (https://www.gamesradar.com/games/call-of-duty/call-of-duty-black-ops-7s-metacritic-score-narrowly-beats-battlefield-6-based-on-early-reviews-earns-second-highest-rating-of-the-black-ops-series-so-far)."
+    ],
+    "cons": [
+     "Sold below expectations and Activision called it something its community was not looking for (https://www.windowscentral.com/gaming/call-of-duty/activision-marketing-chief-admits-black-ops-7-missed-the-mark-it-was-not-something-that-our-community-was-looking-for)."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Black Ops 7 (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [
+       "Not on Switch 2 at launch (https://www.videogameschronicle.com/news/call-of-duty-black-ops-7-will-reportedly-not-be-on-switch-2-at-launch)."
+      ],
+      "verdict": "One release on current hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 403310,
+    "best": {
+     "name": "Call of Duty: Modern Warfare 4 (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Infinity Ward's 2026 game, released on 23 October, is set during a North Korean invasion of South Korea and continues the rebooted Modern Warfare line. It dropped PS4 and Xbox One, and was the first Call of Duty on Switch 2. Reviewers praised the campaign and the DMZ mode, with some saying it plays it safe.",
+    "pros": [
+     "Critics singled out the campaign and DMZ (https://www.theshortcut.com/p/call-of-duty-modern-warfare-4-review-roundup).",
+     "Cross-play and cross-progression across every platform, including Switch 2 (https://www.nintendolife.com/reviews/nintendo-switch-2/call-of-duty-modern-warfare-4)."
+    ],
+    "cons": [
+     "Some reviews felt it could have been bolder (https://www.theshortcut.com/p/call-of-duty-modern-warfare-4-review-roundup).",
+     "Not on Game Pass at launch; new games arrive there about a year later (https://www.t3.com/tech/gaming/call-of-duty-modern-warfare-4-is-official-and-this-time-theres-no-xbox-game-pass-free-option-but-it-will-be-on-nintendo-switch-2; https://www.windowscentral.com/gaming/call-of-duty/microsoft-says-xbox-game-pass-is-getting-more-old-call-of-duty-games-in-2026-after-price-drop-loss-of-day-one-releases)."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty: Modern Warfare 4 (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Full visual fidelity on the platforms it was built for (https://www.callofduty.com/blog/2026/05/call-of-duty-modern-warfare-4-announcement)."
+      ],
+      "cons": [],
+      "verdict": "The pick for most players.",
+      "avoid": null
+     },
+     {
+      "name": "Call of Duty: Modern Warfare 4 (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "A native port by Infinity Ward with Digital Legends with nothing cut; Nintendo Life gave it 9/10 (https://www.callofduty.com/blog/2026/05/call-of-duty-modern-warfare-4-announcement; https://www.nintendolife.com/reviews/nintendo-switch-2/call-of-duty-modern-warfare-4).",
+       "Multiplayer runs at about 60fps (https://www.nintendolife.com/reviews/nintendo-switch-2/call-of-duty-modern-warfare-4)."
+      ],
+      "cons": [
+       "The campaign runs at 30fps and DMZ at 40fps docked and 30fps handheld, with visibly simpler environments (https://www.nintendolife.com/reviews/nintendo-switch-2/call-of-duty-modern-warfare-4)."
+      ],
+      "verdict": "The pick for handheld play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 77289,
+    "best": {
+     "name": "Call of Duty Online (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A free-to-play PC game Tencent ran in China from 2015, built on older Modern Warfare and Black Ops content. Tencent shut it down in 2021 to move players to Call of Duty Mobile.",
+    "pros": [],
+    "cons": [
+     "No longer playable."
+    ],
+    "versions": [
+     {
+      "name": "Call of Duty Online (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [
+       "Shut down in 2021 (https://www.nme.com/news/tencent-announces-it-will-shut-down-call-of-duty-online-this-summer-2953395)."
+      ],
+      "verdict": "Gone.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shut down in 2021 and was only in China.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best campaigns first",
+    "why": "The strongest campaigns, from the classics to the modern era, skipping the weak ones.",
+    "games": [
+     {
+      "game_id": 623,
+      "note": null
+     },
+     {
+      "game_id": 559,
+      "note": null
+     },
+     {
+      "game_id": 979,
+      "note": null
+     },
+     {
+      "game_id": 545,
+      "note": null
+     },
+     {
+      "game_id": 1122,
+      "note": null
+     },
+     {
+      "game_id": 119177,
+      "note": null
+     },
+     {
+      "game_id": 200165,
+      "note": null
+     },
+     {
+      "game_id": 302156,
+      "note": null
+     },
+     {
+      "game_id": 9509,
+      "note": null
+     },
+     {
+      "game_id": 625,
+      "note": null
+     },
+     {
+      "game_id": 622,
+      "note": null
+     },
+     {
+      "game_id": 403310,
+      "note": null
+     },
+     {
+      "game_id": 137001,
+      "note": null
+     },
+     {
+      "game_id": 18968,
+      "note": null
+     },
+     {
+      "game_id": 6632,
+      "note": null
+     },
+     {
+      "game_id": 28204,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "The games share little except a few characters, and campaign quality varies widely, so the best ones first is the most rewarding route; the Modern Warfare and Black Ops arcs still come in the right internal order."
+   },
+   {
+    "kind": "story",
+    "label": "By story line",
+    "why": "Each campaign line in its internal order: World War II, Black Ops, the one-off futures, the original Modern Warfare trilogy, then the reboot.",
+    "games": [
+     {
+      "game_id": 621,
+      "note": null
+     },
+     {
+      "game_id": 622,
+      "note": null
+     },
+     {
+      "game_id": 949,
+      "note": null
+     },
+     {
+      "game_id": 625,
+      "note": null
+     },
+     {
+      "game_id": 28204,
+      "note": null
+     },
+     {
+      "game_id": 165067,
+      "note": null
+     },
+     {
+      "game_id": 545,
+      "note": "Black Ops starts here."
+     },
+     {
+      "game_id": 1122,
+      "note": null
+     },
+     {
+      "game_id": 9509,
+      "note": null
+     },
+     {
+      "game_id": 137001,
+      "note": null
+     },
+     {
+      "game_id": 302156,
+      "note": null
+     },
+     {
+      "game_id": 348220,
+      "note": null
+     },
+     {
+      "game_id": 6632,
+      "note": null
+     },
+     {
+      "game_id": 18968,
+      "note": null
+     },
+     {
+      "game_id": 2033,
+      "note": null
+     },
+     {
+      "game_id": 623,
+      "note": "Original Modern Warfare trilogy."
+     },
+     {
+      "game_id": 559,
+      "note": null
+     },
+     {
+      "game_id": 979,
+      "note": null
+     },
+     {
+      "game_id": 119177,
+      "note": "Rebooted Modern Warfare line."
+     },
+     {
+      "game_id": 200165,
+      "note": null
+     },
+     {
+      "game_id": 260780,
+      "note": null
+     },
+     {
+      "game_id": 403310,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games, Warzone and Call of Duty Online by first release.",
+    "games": [
+     {
+      "game_id": 621,
+      "note": null
+     },
+     {
+      "game_id": 622,
+      "note": null
+     },
+     {
+      "game_id": 949,
+      "note": null
+     },
+     {
+      "game_id": 623,
+      "note": null
+     },
+     {
+      "game_id": 625,
+      "note": null
+     },
+     {
+      "game_id": 559,
+      "note": null
+     },
+     {
+      "game_id": 545,
+      "note": null
+     },
+     {
+      "game_id": 979,
+      "note": null
+     },
+     {
+      "game_id": 1122,
+      "note": null
+     },
+     {
+      "game_id": 2033,
+      "note": null
+     },
+     {
+      "game_id": 6632,
+      "note": null
+     },
+     {
+      "game_id": 77289,
+      "note": null
+     },
+     {
+      "game_id": 9509,
+      "note": null
+     },
+     {
+      "game_id": 18968,
+      "note": null
+     },
+     {
+      "game_id": 28204,
+      "note": null
+     },
+     {
+      "game_id": 83727,
+      "note": null
+     },
+     {
+      "game_id": 119177,
+      "note": null
+     },
+     {
+      "game_id": 131800,
+      "note": null
+     },
+     {
+      "game_id": 137001,
+      "note": null
+     },
+     {
+      "game_id": 165067,
+      "note": null
+     },
+     {
+      "game_id": 200165,
+      "note": null
+     },
+     {
+      "game_id": 217815,
+      "note": null
+     },
+     {
+      "game_id": 260780,
+      "note": null
+     },
+     {
+      "game_id": 302156,
+      "note": null
+     },
+     {
+      "game_id": 348220,
+      "note": null
+     },
+     {
+      "game_id": 403310,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "On PC, play only the campaigns of games from before Modern Warfare (2019): multiplayer in older PC Call of Duty games has had remote code execution exploits (https://pcgamer.com/original-modern-warfare-2-servers-yanked-offline-after-players-report-self-replicating-malware; https://www.malwarebytes.com/blog/news/2025/07/gamers-hacked-playing-call-of-duty-wwii-pc-version-temporarily-taken-offline).",
+   "Most Xbox 360 games from Call of Duty 2 to Advanced Warfare run on Xbox One and Series through backward compatibility, though the first game and the 360 Black Ops III do not (https://tracker.gg/checkpoint/articles/call-of-duty-xbox-backwards-compatible-titles)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Which Xbox backward compatible games have Xbox One X or FPS Boost enhancements was not confirmed.",
+   "Which older Call of Duty games joined Game Pass after April 2026, and whether the PC Call of Duty and Call of Duty 2 are also on Steam, were not confirmed.",
+   "Whether the WWII and Modern Warfare 2 (2009) PC multiplayer services came back online was not confirmed.",
+   "Finest Hour, Big Red One, Roads to Victory and Black Ops Declassified were not researched and are left out.",
+   "Platform details for Black Ops 7 (PS4 and Xbox One versions, day-one Game Pass) and Modern Warfare 2 Campaign Remastered's launch platforms were not confirmed.",
+   "The Wii, DS and PS2 versions of World at War, Black Ops and Modern Warfare 3, and Ghosts on Wii U, are described only in general terms.",
+   "Black Ops 7's later review average is given as about 65 in one roundup, against 84 for early reviews, so its standing is unsettled."
+  ]
+ }
+]
