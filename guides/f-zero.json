@@ -1,0 +1,686 @@
+[
+ {
+  "id": 1764,
+  "franchise": "F-Zero",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Nintendo's futuristic racing series: hovercars, magnetic tracks with no guard rails worth trusting, and a sense of speed that set it apart from Mario Kart. The 1990 Super Famicom launch game used Mode 7 to fake 3D with four pilots and 15 tracks (https://wikiwand.com/en/F-Zero_(video_game)); F-Zero X on N64 added 30-car fields and a 64DD expansion in Japan; Sega's Amusement Vision made F-Zero GX for GameCube and its arcade twin F-Zero AX (https://en.wikipedia.org/wiki/F-Zero_GX). Three Game Boy Advance games followed, the last of them (Climax) only in Japan. After almost two decades without a new game, F-Zero 99 turned the SNES original into a 99-player online battle royale for Switch Online members (https://wikiwand.com/en/F-Zero_(video_game)), and in 2026 the cancelled Virtual Boy spin-off Zero Racers finally came out on Nintendo Classics (https://www.nintendolife.com/news/2026/08/two-cancelled-virtual-boy-games-join-nintendo-classics-today). Every main game is now playable on Switch or Switch 2 through Nintendo Switch Online. There is no story to follow between games.",
+  "evolution": [
+   {
+    "period": "1990-1997",
+    "title": "Mode 7 and the Satellaview",
+    "text": "F-Zero launched with the Super Famicom: single player only, three leagues of five tracks, a power meter that doubled as health, and the fastest pseudo-3D racing of its day (https://wikiwand.com/en/F-Zero_(video_game)). In Japan it had two broadcast follow-ups on the Satellaview service, BS F-Zero Grand Prix and BS F-Zero Grand Prix 2, which added new tracks and machines (https://wikiwand.com/en/F-Zero_(video_game))."
+   },
+   {
+    "period": "1996-2000",
+    "title": "3D, 30 racers and a lost Virtual Boy game",
+    "text": "A Virtual Boy spin-off, previewed as G-Zero, was finished but cancelled when the system failed (https://en.wikipedia.org/wiki/Zero_Racers). F-Zero X on N64 traded detail for 60 frames per second and 30-car races, and Japan got the 64DD Expansion Kit in April 2000 with track and car editors, 12 new tracks and two new cups (https://mutecity.org/wiki/Expansion_Kit)."
+   },
+   {
+    "period": "2001-2004",
+    "title": "Sega's GX and the GBA trilogy",
+    "text": "Maximum Velocity launched with the Game Boy Advance, set 25 years after the SNES game (https://www.gematsu.com/2024/03/game-boy-advance-nintendo-switch-online-adds-f-zero-maximum-velocity-on-march-29). Amusement Vision built F-Zero GX on an enhanced Super Monkey Ball engine, with the series' first story mode and a memory card link to the F-Zero AX arcade machine (https://en.wikipedia.org/wiki/F-Zero_GX). GP Legend tied in with the anime of the same name, and Climax closed the run in Japan only (https://www.videogameschronicle.com/news/f-zero-gp-legend-and-the-japan-only-f-zero-climax-are-coming-to-switch-onlines-gba-library)."
+   },
+   {
+    "period": "2006-2026",
+    "title": "Re-releases, F-Zero 99 and Zero Racers",
+    "text": "With no new game, the series lived on in Virtual Console, the SNES Classic and Switch Online (https://wikiwand.com/en/F-Zero_(video_game)). F-Zero 99 arrived in 2023 and gained the BS F-Zero Grand Prix 2 tracks in 2024 (https://www.thesixthaxis.com/?p=453519); GP Legend and Climax joined the Switch Online GBA library in October 2024 (https://gematsu.com/2024/10/game-boy-advance-nintendo-switch-online-adds-f-zero-gp-legend-and-f-zero-climax-on-october-11). GX became a Nintendo Classics launch title on Switch 2 on 5 June 2025 (https://en.wikipedia.org/wiki/F-Zero_GX), and Zero Racers came out on Virtual Boy Nintendo Classics on 4 August 2026 (https://en.wikipedia.org/wiki/Zero_Racers)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 3489,
+   "why": "F-Zero X is the clearest version of what the series is about: 30 machines on screen, a steady frame rate, simple controls and races that last a couple of minutes. It is easier to get into than GX, whose story mode is notoriously hard, and it is on Switch Online with online play. GX is the natural next step."
+  },
+  "games": [
+   {
+    "game_id": 3490,
+    "best": {
+     "name": "F-Zero (Switch Online, SNES)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The 1990 Super Famicom launch game that started the series. Mode 7 rotates and scales a flat plane around the car to fake 3D, and it was praised as the fastest and smoothest pseudo-3D racer of its time on home systems (https://wikiwand.com/en/F-Zero_(video_game)). Four pilots (Captain Falcon, Dr. Stewart, Pico, Samurai Goroh) race 15 tracks in three leagues, with a power meter that drains on contact and recharges in the pit lane (https://wikiwand.com/en/F-Zero_(video_game)). It has been re-released on almost every Nintendo system since; all versions are the same game, so the pick is about what is easiest to reach today. The Switch Online SNES app has had it since September 2019 (https://wikiwand.com/en/F-Zero_(video_game)).",
+    "pros": [
+     "Tracks like Mute City and Big Blue are short, readable layouts that reward learning every corner.",
+     "Saving boosts for the straights and managing the power meter gives each race a small strategic layer."
+    ],
+    "cons": [
+     "No multiplayer at all, something reviewers have long called its biggest gap (https://wikiwand.com/en/F-Zero_(video_game)).",
+     "Only 15 tracks and four cars; an afternoon covers most of it."
+    ],
+    "versions": [
+     {
+      "name": "F-Zero (Switch Online, SNES)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Included in the base Nintendo Switch Online subscription since September 2019 (https://wikiwand.com/en/F-Zero_(video_game)), and runs on Switch 2 through the same app.",
+       "Suspend points make the Master difficulty runs less punishing to practise."
+      ],
+      "cons": [
+       "Needs an ongoing subscription rather than a purchase."
+      ],
+      "verdict": "The pick: the easiest legal way to play it today, on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge with no emulation latency on a CRT."
+      ],
+      "cons": [
+       "PAL cartridges run at 50Hz, slower than the 60Hz original."
+      ],
+      "verdict": "For anyone with a SNES set up; loose cartridges are common and cheap.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero (Wii, Wii U and New 3DS Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Bought once rather than rented; released on Wii in 2006, Wii U in 2013 and New 3DS in 2016 (https://wikiwand.com/en/F-Zero_(video_game))."
+      ],
+      "cons": [
+       "The Wii U and 3DS eShops stopped selling games on 27 March 2023, so these can only be redownloaded by earlier buyers (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847).",
+       "The 3DS version is for New 3DS models only (https://wikiwand.com/en/F-Zero_(video_game))."
+      ],
+      "verdict": "Only for those who already bought it; nothing here beats Switch Online.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero (Super NES Classic Edition)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Built into the September 2017 mini console (https://wikiwand.com/en/F-Zero_(video_game)), with no subscription or online account needed."
+      ],
+      "cons": [
+       "The console is discontinued, and its short controller cables are awkward for a seated setup."
+      ],
+      "verdict": "Fine if the mini console is already plugged in.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "F-Zero 99 reuses this game's graphics, machines and tracks for its 99-player races (https://wikiwand.com/en/F-Zero_(video_game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 38348,
+    "best": {
+     "name": "BS F-Zero Grand Prix 2 (SNES, Satellaview)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "A Japan-only follow-up broadcast in 1997 over the St.GIGA service to the Super Famicom's Satellaview add-on, saved onto flash cartridges (https://wikiwand.com/en/F-Zero_(video_game)). It added one league of five new tracks with Grand Prix and Practice modes; the Practice release from 1 June 1997 taught Mute City IV, Big Blue II, Sand Storm I, Silence II and Sand Storm II (https://mutecity.org/wiki/Grand_Prix_2). The broadcasts are long over and parts of the series are lost media (https://mutecity.org/wiki/Grand_Prix_2), so there is no legal way to play it as it was. Those five tracks now live in F-Zero 99 as the Ace League, adjusted for 99-player races (https://www.thesixthaxis.com/?p=453519).",
+    "pros": [
+     "The five Ace League tracks are tougher than the original's, with narrow sections built for experts."
+    ],
+    "cons": [
+     "Tied to a broadcast service that ended decades ago; no official re-release.",
+     "Japanese only."
+    ],
+    "versions": [
+     {
+      "name": "BS F-Zero Grand Prix 2 (SNES, Satellaview)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; for historians. Play its tracks in F-Zero 99 instead.",
+      "avoid": null
+     }
+    ],
+    "skip": "Its tracks are playable in F-Zero 99's Grand Prix Ace League (https://www.thesixthaxis.com/?p=453519), and the original broadcast game cannot be obtained legally.",
+    "fun_facts": [
+     "Live Soundlink events with voiced broadcasts accompanied the weekly releases, and their data was never archived (https://mutecity.org/wiki/Grand_Prix_2)."
+    ],
+    "requires": "Satellaview add-on and a Japanese Super Famicom; the broadcasts have ended."
+   },
+   {
+    "game_id": 3489,
+    "best": {
+     "name": "F-Zero X (Switch Online Expansion Pack, N64)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The N64 game that took the series into 3D: 30 machines per race, tracks that loop, corkscrew and become tubes, and a death race mode. It kept 60 frames per second by stripping back the visuals, which Nintendo Life noted with low-resolution textures and distant pop-in, while calling the controls 'incredibly tight and precise' in a 9/10 review (https://www.nintendolife.com/reviews/2007/06/f_zero_x_virtual_console). Boosting spends the same energy that keeps the car alive, so every race balances speed against survival. In Japan the 64DD Expansion Kit (April 2000) added a track editor, a car editor, 12 new circuits and two cups (https://mutecity.org/wiki/Expansion_Kit), but it was never released elsewhere. The Switch Online version adds online races with up to three friends (https://www.nintendolife.com/news/2022/03/f-zero-x-is-now-available-on-switch-onlines-expansion-pack), which tips the choice.",
+    "pros": [
+     "30-car fields and spin attacks make races messier and more aggressive than any other F-Zero.",
+     "The X Cup generates random tracks, so there is always something new to race."
+    ],
+    "cons": [
+     "Sparse, flat-shaded tracks with pop-in; it looks plain next to GX (https://www.nintendolife.com/reviews/2007/06/f_zero_x_virtual_console).",
+     "Without the Japan-only Expansion Kit there is no track editor."
+    ],
+    "versions": [
+     {
+      "name": "F-Zero X (Switch Online Expansion Pack, N64)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Online multiplayer against up to three friends, added in March 2022 (https://www.nintendolife.com/news/2022/03/f-zero-x-is-now-available-on-switch-onlines-expansion-pack).",
+       "On current hardware with suspend points, and reachable on Switch 2."
+      ],
+      "cons": [
+       "Requires the more expensive Expansion Pack tier.",
+       "No Expansion Kit content was announced; Nintendo's coverage only mentions the cartridge game (https://www.nintendolife.com/news/2022/03/f-zero-x-is-now-available-on-switch-onlines-expansion-pack)."
+      ],
+      "verdict": "The pick: the only version with online play and the easiest to reach.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero X Expansion Kit (N64 + 64DD, Japan)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Track editor, car editor, 12 new circuits, two new cups, custom cups, stereo soundtrack, three replacement machines and a special ending (https://mutecity.org/wiki/Expansion_Kit).",
+       "Stores up to 100 custom tracks on the disk (https://mutecity.org/wiki/Expansion_Kit)."
+      ],
+      "cons": [
+       "Needs the Japan-only 64DD drive plus a Japanese F-Zero X cartridge, both rare and expensive.",
+       "Never re-released anywhere, as far as could be found."
+      ],
+      "verdict": "The most complete F-Zero X, but only for collectors with a 64DD.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero X (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Four-player split screen on one system, on the original controller it was designed for."
+      ],
+      "cons": [
+       "PAL cartridges run at 50Hz."
+      ],
+      "verdict": "For players with an N64 and three friends on the couch.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero X (Wii and Wii U Virtual Console)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Wii in 2007 and Wii U in 2016-2017 (https://www.nintendolife.com/reviews/2007/06/f_zero_x_virtual_console)."
+      ],
+      "cons": [
+       "No longer sold since the Wii and Wii U shops closed (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847).",
+       "Reader reports mention a stick deadzone problem on the Wii U version (https://www.nintendolife.com/reviews/2007/06/f_zero_x_virtual_console)."
+      ],
+      "verdict": "Only for existing owners; Switch Online replaces it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Some of the Expansion Kit's creation features reappeared in F-Zero GX's Garage mode (https://mutecity.org/wiki/Expansion_Kit)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3491,
+    "best": {
+     "name": "F-Zero: Maximum Velocity (Switch Online Expansion Pack, GBA)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The Game Boy Advance launch game and the first handheld F-Zero: a Mode 7 racer in the style of the SNES game, set 25 years after it, with 20 courses over four difficulty levels and new pilots (https://www.gematsu.com/2024/03/game-boy-advance-nintendo-switch-online-adds-f-zero-maximum-velocity-on-march-29). Nintendo Life gave it 8/10, praising its depth and track design but warning about a high difficulty and few new ideas (https://www.nintendolife.com/reviews/3ds-eshop/f_zero_maximum_velocity_gba). The Switch Online GBA app added it on 29 March 2024 (https://www.gematsu.com/2024/03/game-boy-advance-nintendo-switch-online-adds-f-zero-maximum-velocity-on-march-29), and that is the version still available.",
+    "pros": [
+     "Tighter handling and more tracks than the SNES original, on hardware that shows off Mode 7 well (https://www.nintendolife.com/reviews/3ds-eshop/f_zero_maximum_velocity_gba).",
+     "Unlockable machines and the Master class give a reason to replay the cups."
+    ],
+    "cons": [
+     "Steep difficulty, with rivals that punish mistakes (https://www.nintendolife.com/reviews/3ds-eshop/f_zero_maximum_velocity_gba).",
+     "Adds little to the series beyond more tracks (https://www.nintendolife.com/reviews/3ds-eshop/f_zero_maximum_velocity_gba)."
+    ],
+    "versions": [
+     {
+      "name": "F-Zero: Maximum Velocity (Switch Online Expansion Pack, GBA)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Available since March 2024 on the Expansion Pack tier (https://www.gematsu.com/2024/03/game-boy-advance-nintendo-switch-online-adds-f-zero-maximum-velocity-on-march-29), on a bigger and sharper screen than the unlit original GBA."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier."
+      ],
+      "verdict": "The pick: still available and with suspend points for the hardest cups.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero: Maximum Velocity (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, with link-cable multiplayer."
+      ],
+      "cons": [
+       "The launch-era GBA screen has no backlight."
+      ],
+      "verdict": "For GBA SP or later owners; the cartridge is easy to find.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero: Maximum Velocity (3DS Ambassador and Wii U Virtual Console)",
+      "platforms": [
+       "3DS",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "One of the ten GBA games given to 3DS Ambassador Program members in December 2011 (https://www.nintendolife.com/reviews/3ds-eshop/f_zero_maximum_velocity_gba)."
+      ],
+      "cons": [
+       "The 3DS version was never sold to the public, and the Wii U shop stopped selling games in March 2023 (https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847)."
+      ],
+      "verdict": "Only for those who already have it on those systems.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 3492,
+    "best": {
+     "name": "F-Zero GX (Nintendo Classics, Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The high point of the series and the best-rated game here (Metacritic 89): built by Sega's Amusement Vision on an enhanced Super Monkey Ball engine, with 30-car races at speeds no other racer of its era matched, a Garage to build machines, and the series' first story mode, nine chapters for Captain Falcon at three difficulties (https://en.wikipedia.org/wiki/F-Zero_GX). That story mode is also its most criticised part: EGM complained about the difficulty spike, and GameTrailers ranked it among the hardest games to beat (https://en.wikipedia.org/wiki/F-Zero_GX). Its arcade twin, F-Zero AX, ran on the Triforce board and shared machines and parts with GX through a GameCube memory card (https://en.wikipedia.org/wiki/F-Zero_GX). GX joined Nintendo Classics on Switch 2 at the console's launch on 5 June 2025 (https://en.wikipedia.org/wiki/F-Zero_GX), with a higher resolution than the GameCube and online multiplayer (https://traxion.gg/f-zero-gx-coming-to-nintendo-switch-2-via-gamecube-classic-game-library/), which makes it the pick.",
+    "pros": [
+     "The fastest and best-looking F-Zero, with track designs (cylinders, pipes, Aeropolis's jumps) the other games never matched.",
+     "Garage parts, unlockable AX content and story chapters give it far more to do than any other entry (https://en.wikipedia.org/wiki/F-Zero_GX)."
+    ],
+    "cons": [
+     "Story mode on hard and very hard is punishing, and some chapters are a matter of memorising one route (https://en.wikipedia.org/wiki/F-Zero_GX).",
+     "Unlocking the AX tracks requires clearing all four cups on the hardest difficulty (https://en.wikipedia.org/wiki/F-Zero_GX)."
+    ],
+    "versions": [
+     {
+      "name": "F-Zero GX (Nintendo Classics, Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Higher resolution and clearer image than the GameCube original (https://traxion.gg/f-zero-gx-coming-to-nintendo-switch-2-via-gamecube-classic-game-library/).",
+       "Local and online multiplayer for up to four players (https://traxion.gg/f-zero-gx-coming-to-nintendo-switch-2-via-gamecube-classic-game-library/)."
+      ],
+      "cons": [
+       "Switch 2 only, and part of the Expansion Pack tier (https://traxion.gg/f-zero-gx-coming-to-nintendo-switch-2-via-gamecube-classic-game-library/).",
+       "No GameCube memory card link to an F-Zero AX cabinet, and no source confirms whether the hidden AX build on the disc can be reached."
+      ],
+      "verdict": "The pick: the sharpest picture and online races, with nothing removed from the main game.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero GX (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Owned outright on disc, and the memory card link to AX gave arcade-exclusive parts (https://en.wikipedia.org/wiki/F-Zero_GX).",
+       "The disc contains a full build of F-Zero AX, reachable with an Action Replay code (https://www.nintendolife.com/news/2013/03/f_zero_ax_found_hidden_in_gamecube_f_zero_gx)."
+      ],
+      "cons": [
+       "480p at most, and no online play.",
+       "Second-hand discs now cost far more than a year of Switch Online."
+      ],
+      "verdict": "For GameCube players and anyone who wants the hidden AX build.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero AX (Arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [
+       "Arcade-exclusive tracks and characters, and parts that could be carried to GX on a memory card (https://en.wikipedia.org/wiki/F-Zero_GX)."
+      ],
+      "cons": [
+       "Against-the-clock arcade structure without GX's story or Garage depth (https://www.nintendolife.com/news/2013/03/f_zero_ax_found_hidden_in_gamecube_f_zero_gx).",
+       "Cabinets are rare today; its tracks are unlockable in GX anyway (https://en.wikipedia.org/wiki/F-Zero_GX)."
+      ],
+      "verdict": "A curiosity: its content is in GX, so there is no need to hunt a cabinet.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "It was the first major collaboration between Nintendo and Sega, and Toshihiro Nagoshi said in 2018 that it had sold over 1.5 million copies (https://en.wikipedia.org/wiki/F-Zero_GX).",
+     "In North America a GX demo was on the bonus disc packaged with Mario Kart: Double Dash!! (https://en.wikipedia.org/wiki/F-Zero_GX)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 329620,
+    "best": {
+     "name": "F-Zero: GP Legend (Switch Online Expansion Pack, GBA)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The second GBA game, based on the F-Zero anime of the same name, with Grand Prix and a Story mode that follows the show's cast (https://www.videogameschronicle.com/news/f-zero-gp-legend-and-the-japan-only-f-zero-climax-are-coming-to-switch-onlines-gba-library). It keeps the Mode 7 racing of Maximum Velocity but with more characters and story scenes between races. The Switch Online GBA app added it on 11 October 2024 alongside Climax (https://gematsu.com/2024/10/game-boy-advance-nintendo-switch-online-adds-f-zero-gp-legend-and-f-zero-climax-on-october-11).",
+    "pros": [
+     "Story mode gives each pilot a short campaign with specific race goals, a change from straight cups.",
+     "A larger roster than Maximum Velocity, drawn from the whole series."
+    ],
+    "cons": [
+     "The anime framing and its cast (built around a new hero) will not mean much to players outside the show's audience.",
+     "The racing itself is close to Maximum Velocity's."
+    ],
+    "versions": [
+     {
+      "name": "F-Zero: GP Legend (Switch Online Expansion Pack, GBA)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Available since October 2024 on the Expansion Pack tier (https://www.videogameschronicle.com/news/f-zero-gp-legend-and-the-japan-only-f-zero-climax-are-coming-to-switch-onlines-gba-library)."
+      ],
+      "cons": [
+       "Needs the Expansion Pack tier ($49.99 a year at the time) (https://www.videogameschronicle.com/news/f-zero-gp-legend-and-the-japan-only-f-zero-climax-are-coming-to-switch-onlines-gba-library)."
+      ],
+      "verdict": "The pick: the only version still available new.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero: GP Legend (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, playable on any GBA or a DS with a GBA slot."
+      ],
+      "cons": [
+       "No suspend points or rewind, so a failed Story mode race has to be retried from the cartridge's own save."
+      ],
+      "verdict": "For handheld purists; the content is the same.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 6400,
+    "best": {
+     "name": "F-Zero Climax (Switch Online Expansion Pack, GBA)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The last GBA game, released only in Japan on 21 October 2004 (https://gematsu.com/2024/10/game-boy-advance-nintendo-switch-online-adds-f-zero-gp-legend-and-f-zero-climax-on-october-11). It plays like GP Legend (https://www.videogameschronicle.com/news/f-zero-gp-legend-and-the-japan-only-f-zero-climax-are-coming-to-switch-onlines-gba-library), adds Grand Prix, Time Attack and Survival modes, and has an Edit mode that saves up to 30 custom courses, the first track editor outside Japan's 64DD (https://gematsu.com/2024/10/game-boy-advance-nintendo-switch-online-adds-f-zero-gp-legend-and-f-zero-climax-on-october-11). Switch Online made it officially available outside Japan for the first time in October 2024, but it remains in Japanese (https://www.gamereactor.eu/two-retro-f-zero-games-are-now-available-on-switch-including-one-youve-probably-never-played-before-1442843/). A fan translation into English exists for the cartridge (https://www.nintendolife.com/news/2021/10/f-zero-climax-for-gba-now-has-a-complete-fan-made-translation-patch).",
+    "pros": [
+     "The course editor is the main reason to play it, and the GBA games' best feature.",
+     "Survival mode is a different take on racing from the standard cups."
+    ],
+    "cons": [
+     "Japanese text in every official version (https://www.gamereactor.eu/two-retro-f-zero-games-are-now-available-on-switch-including-one-youve-probably-never-played-before-1442843/).",
+     "Much of the racing is shared with GP Legend."
+    ],
+    "versions": [
+     {
+      "name": "F-Zero Climax (Switch Online Expansion Pack, GBA)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "The first official release outside Japan, since 11 October 2024 (https://nintendolife.com/games/gba/f-zero_climax)."
+      ],
+      "cons": [
+       "Not translated: menus and story text are still in Japanese (https://www.gamereactor.eu/two-retro-f-zero-games-are-now-available-on-switch-including-one-youve-probably-never-played-before-1442843/)."
+      ],
+      "verdict": "The pick for most: the racing and the editor are easy to navigate without reading much Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "F-Zero Climax (GBA, Japan)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge can be patched with the complete fan translation for English text (https://www.nintendolife.com/news/2021/10/f-zero-climax-for-gba-now-has-a-complete-fan-made-translation-patch)."
+      ],
+      "cons": [
+       "An import cartridge, and the translation only applies to a patched copy, not the cartridge itself."
+      ],
+      "verdict": "For players who want to read the story; the only way to get English.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "It was the last new F-Zero game for almost two decades, until F-Zero 99 (https://www.videogameschronicle.com/news/f-zero-gp-legend-and-the-japan-only-f-zero-climax-are-coming-to-switch-onlines-gba-library)."
+    ],
+    "requires": "Japanese text; English only through a fan patch on the cartridge."
+   },
+   {
+    "game_id": 266686,
+    "best": {
+     "name": "F-Zero 99 (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "A free online game for Nintendo Switch Online members that reworks the SNES F-Zero, keeping its graphics, machines and tracks, into a 99-player battle royale (https://wikiwand.com/en/F-Zero_(video_game)). Ninety-nine cars on one track turns the original's quiet time trials into constant knockouts and fights for the boost lane. Updates have added tracks, including the Ace League from BS F-Zero Grand Prix 2 in version 1.5.0 in October 2024 (https://www.thesixthaxis.com/?p=453519), and private lobbies for friends (https://www.gematsu.com/2024/03/game-boy-advance-nintendo-switch-online-adds-f-zero-maximum-velocity-on-march-29). It is the only F-Zero still being updated.",
+    "pros": [
+     "Racing against 98 people every match gives the SNES tracks a life they never had.",
+     "The only official way to play the BS F-Zero Grand Prix 2 tracks (https://www.thesixthaxis.com/?p=453519)."
+    ],
+    "cons": [
+     "Online only: when Nintendo turns the servers off it will stop working.",
+     "Rewards and events are built around repeated play, with limited-time challenges (https://www.thesixthaxis.com/?p=453519)."
+    ],
+    "versions": [
+     {
+      "name": "F-Zero 99 (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; free to download with any Nintendo Switch Online membership and playable on Switch 2.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [],
+    "requires": "Nintendo Switch Online membership and an internet connection."
+   },
+   {
+    "game_id": 176043,
+    "best": {
+     "name": "Zero Racers (Virtual Boy Nintendo Classics)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "A Virtual Boy spin-off by Nintendo R&D1, co-produced by Gunpei Yokoi, previewed as G-Zero for late 1996 and finished but cancelled after the Virtual Boy failed (https://en.wikipedia.org/wiki/Zero_Racers). Like the SNES game it offers four hovercars, but races take place in 3D tunnels made of connected square ducts over five laps, and staying inside a required position each lap keeps the run alive (https://www.nintendolife.com/news/2026/08/two-cancelled-virtual-boy-games-join-nintendo-classics-today). Nintendo released it for the first time on 4 August 2026 in Virtual Boy Nintendo Classics, with Dragon Hopper (https://en.wikipedia.org/wiki/Zero_Racers). Nintendo Life gave it 8/10 and called it the most enjoyable Virtual Boy game its reviewer had played (https://en.wikipedia.org/wiki/Zero_Racers), although it scores lower in the data than the main games.",
+    "pros": [
+     "The red stereoscopic tunnels give a sense of depth no other F-Zero has; Game Informer compared it to the Death Star trench run (https://en.wikipedia.org/wiki/Zero_Racers).",
+     "A playable piece of lost Nintendo history."
+    ],
+    "cons": [
+     "Requires a Virtual Boy accessory for Switch on top of the Expansion Pack subscription (https://www.nintendolife.com/news/2025/09/icymi-if-you-want-to-play-virtual-boy-classics-youll-need-to-buy-one-of-nintendos-accessories).",
+     "Short: the tunnel courses lack the variety of the open tracks in other games."
+    ],
+    "versions": [
+     {
+      "name": "Zero Racers (Virtual Boy Nintendo Classics)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; worth it for anyone who already has the Virtual Boy accessory.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a curiosity that needs extra hardware, with little in common with the main games beyond the cars.",
+    "fun_facts": [
+     "It never had a physical release; the 2026 Nintendo Classics version is its first release in any form (https://en.wikipedia.org/wiki/Zero_Racers)."
+    ],
+    "requires": "Virtual Boy accessory for Switch (replica $99.99 or cardboard $24.99), a separate controller and Nintendo Switch Online + Expansion Pack (https://www.nintendolife.com/news/2025/09/icymi-if-you-want-to-play-virtual-boy-classics-youll-need-to-buy-one-of-nintendos-accessories)."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Shows how each generation pushed speed and field size, from Mode 7 to GX.",
+    "games": [
+     {
+      "game_id": 3490,
+      "note": null
+     },
+     {
+      "game_id": 38348,
+      "note": "Japan-only broadcast; play its tracks in F-Zero 99."
+     },
+     {
+      "game_id": 3489,
+      "note": null
+     },
+     {
+      "game_id": 3491,
+      "note": null
+     },
+     {
+      "game_id": 3492,
+      "note": null
+     },
+     {
+      "game_id": 329620,
+      "note": null
+     },
+     {
+      "game_id": 6400,
+      "note": "Japanese text."
+     },
+     {
+      "game_id": 266686,
+      "note": null
+     },
+     {
+      "game_id": 176043,
+      "note": "Made in 1996, released in 2026; needs the Virtual Boy accessory."
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Home console games first",
+    "why": "The three home console games carry the series; the handheld games are variations on the SNES formula.",
+    "games": [
+     {
+      "game_id": 3489,
+      "note": "Start here."
+     },
+     {
+      "game_id": 3492,
+      "note": "Grand Prix first, story mode later."
+     },
+     {
+      "game_id": 3490,
+      "note": "Short; then try F-Zero 99."
+     },
+     {
+      "game_id": 266686,
+      "note": null
+     },
+     {
+      "game_id": 3491,
+      "note": null
+     },
+     {
+      "game_id": 329620,
+      "note": null
+     },
+     {
+      "game_id": 6400,
+      "note": "For the track editor."
+     },
+     {
+      "game_id": 176043,
+      "note": "Only with the Virtual Boy accessory."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "There is no story, and every game is self-contained, so the order only matters for how the series grips. F-Zero X teaches the 3D racing and energy-for-boost rule at a fair difficulty, which is the best preparation for GX, the series peak but also its hardest game. The SNES original feels slow and lonely after them, but makes sense as a lead-in to F-Zero 99, which uses its tracks. The GBA games play like the SNES game with more tracks, so they come last."
+   }
+  ],
+  "tips": [
+   "In every F-Zero the energy meter is also the car's health: boosting, wall hits and attacks all drain it, and the pit strips refill it, so learn where each track's pit lane is before racing hard.",
+   "Every main game is on Nintendo Switch Online; SNES F-Zero is in the base tier, and the N64, GBA and GameCube games need the Expansion Pack (https://www.videogameschronicle.com/news/f-zero-gp-legend-and-the-japan-only-f-zero-climax-are-coming-to-switch-onlines-gba-library)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the Switch Online F-Zero X includes any Expansion Kit content: no source mentions it, and reader comments say the track editor is absent.",
+   "Whether F-Zero GX on Nintendo Classics can access the hidden F-Zero AX build or the AX unlocks link; assumed no memory card link.",
+   "Maximum Velocity's Wii U Virtual Console release date was not confirmed.",
+   "Wikipedia pages for the SNES F-Zero, Maximum Velocity and F-Zero Climax could not be fetched; SNES facts come from the Wikiwand mirror.",
+   "GP Legend's release dates and the North American and European differences, if any, were not checked."
+  ]
+ }
+]
