@@ -1,0 +1,1011 @@
+[
+ {
+  "id": 977,
+  "franchise": "Total War",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "summary": "Creative Assembly's Total War series mixes a turn-based campaign on a map, where you manage provinces, armies and diplomacy, with real-time battles between thousands of soldiers. The games are standalone: each takes one historical period or setting, and there is no story running between them. The historical line runs from Shogun (2000) to Pharaoh (2023); the Warhammer trilogy (2016-2022) applies the formula to Games Workshop's fantasy world and merges into one giant campaign, Immortal Empires. Two smaller Total War Sagas (Thrones of Britannia, Troy), an action spin-off (Spartan: Total Warrior) and several mobile and online spin-offs sit alongside. Total War: Medieval III was announced in December 2025 and has no release date.",
+  "evolution": [
+   {
+    "period": "2000-2002",
+    "title": "Sprites on a province map",
+    "text": "Shogun and Medieval set the formula: a flat, board-like campaign map and 2D sprite armies in 3D-terrain battles. Both are sold today only as Steam collections with their expansions (https://store.steampowered.com/app/345240/SHOGUN_Total_War_Collection/; https://steamdb.info/app/345260/info)."
+   },
+   {
+    "period": "2004-2006",
+    "title": "Full 3D: Rome and Medieval II",
+    "text": "Rome introduced the 3D campaign map and Medieval II refined it. Both are still sold in updated forms: Rome Remastered by Feral in 2021 (https://store.steampowered.com/app/885970/Total_War_ROME_REMASTERED/) and Medieval II's Definitive Edition, which also reached iOS and Android (https://store.steampowered.com/app/4700/Total_War_MEDIEVAL_II__Definitive_Edition/; https://apps.apple.com/app/id1477203766)."
+   },
+   {
+    "period": "2009-2015",
+    "title": "Warscape: naval battles and gunpowder",
+    "text": "Empire's new engine added real-time naval battles; Napoleon tightened it, Shogun 2 and Fall of the Samurai (https://www.pcgamer.com/shogun-2-fall-of-the-samurai-review) perfected it, and Rome II's troubled 2013 launch led to the free Emperor Edition (https://www.pcgamer.com/au/total-war-rome-ii-emperor-edition-releases-later-this-month-is-free-to-all-rome-2-owners). Attila closed the era."
+   },
+   {
+    "period": "2016-2022",
+    "title": "Warhammer and Three Kingdoms",
+    "text": "The fantasy trilogy ended in Immortal Empires, which since 2025-2026 needs only one game or one DLC to access (https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ; https://www.pcgamer.com/games/strategy/come-september-you-wont-need-a-single-total-war-warhammer-game-to-play-its-colossal-trilogy-spanning-immortal-empires-campaign/). Three Kingdoms added deep character diplomacy before support ended in 2021 (https://pcgamer.com/total-war-three-kingdoms-gets-final-update-new-three-kingdoms-game-in-development)."
+   },
+   {
+    "period": "2018-2024",
+    "title": "Sagas and Pharaoh",
+    "text": "The smaller Saga games tried focused settings; Troy launched free for a day on Epic (https://pcgamer.com/over-75-million-people-got-a-total-war-saga-troy-for-free). Pharaoh's weak launch was answered with price refunds and the free Dynasties update (https://www.pcgamer.com/games/strategy/after-fans-declared-total-war-on-total-war-creative-assembly-completes-the-apology-tour-with-a-major-free-expansion-for-pharaoh-this-month/)."
+   },
+   {
+    "period": "2025-2026",
+    "title": "Medieval III and consoles",
+    "text": "At the 25th anniversary in December 2025, Creative Assembly announced Medieval III in early pre-production and the Warcore engine, built with PlayStation and Xbox in mind (GamesRadar, https://www.gamesradar.com/games/total-war/after-almost-20-years-creative-assembly-announces-the-long-awaited-total-war-medieval-3; The Sixth Axis, https://www.thesixthaxis.com/2025/12/04/total-war-medieval-iii-announced-at-series-25th-anniversary-total-war-engine-gets-ready-for-console-gaming/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 432,
+   "why": "Shogun 2 has one culture, a small unit roster and the clearest battles in the series, so it teaches the campaign-plus-battle loop without the clutter of larger maps or fantasy rules. From there, go back to Rome Remastered and Medieval II, or on to Warhammer III."
+  },
+  "format": 2,
+  "games": [
+   {
+    "game_id": 436,
+    "best": {
+     "name": "SHOGUN: Total War Collection (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Creative Assembly's first Total War (2000) set the formula the whole series still uses: a turn-based campaign on a map of feudal Japan, with every clash fought out as a real-time battle between armies of hundreds of 2D sprite soldiers. The only way to buy it today is the Steam collection, which bundles the Mongol Invasion expansion.",
+    "pros": [
+     "Rock-paper-scissors unit roles (spears, cavalry, archers) are easy to read with only a handful of unit types.",
+     "Mongol Invasion adds an outside threat to a campaign that is otherwise samurai against samurai."
+    ],
+    "cons": [
+     "The campaign map is a flat, province-by-province board, far plainer than the 3D maps from Rome onward.",
+     "Sprite armies and early-2000s interface make it the hardest Total War to go back to."
+    ],
+    "versions": [
+     {
+      "name": "SHOGUN: Total War Collection (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Bundles the base game and the Mongol Invasion expansion in one digital purchase (https://store.steampowered.com/app/345240/SHOGUN_Total_War_Collection/)."
+      ],
+      "cons": [
+       "English only and listed with Windows requirements only; Steam lists XP to 8 specs, so modern-system support is not promised (https://store.steampowered.com/app/345240/SHOGUN_Total_War_Collection/)."
+      ],
+      "verdict": "The only version still sold; the practical choice.",
+      "avoid": null
+     },
+     {
+      "name": "Shogun: Total War (original retail, 2000)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original disc release, with the expansion sold separately."
+      ],
+      "cons": [
+       "Old disc copies need workarounds on current Windows that the Steam version spares you."
+      ],
+      "verdict": "For collectors; the Steam collection has the same content plus the expansion.",
+      "avoid": null
+     }
+    ],
+    "skip": "Historically important but superseded by Total War: Shogun 2, which covers the same period with far better battles and campaign. Play it only for the series' history.",
+    "requires": null
+   },
+   {
+    "game_id": 437,
+    "best": {
+     "name": "Medieval: Total War Collection (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2002 follow-up moved the formula to medieval Europe, North Africa and the Middle East, added religion, crusades and a Pope to keep happy, and stayed with 2D sprite armies on a province map. The Steam collection includes the Viking Invasion expansion.",
+    "pros": [
+     "A much larger map and faction list than Shogun, with crusades and jihads changing the campaign.",
+     "Viking Invasion adds a separate British Isles campaign."
+    ],
+    "cons": [
+     "The same flat province map and sprite battles as Shogun.",
+     "Medieval II covers the same era in 3D, which makes this one hard to recommend first."
+    ],
+    "versions": [
+     {
+      "name": "Medieval: Total War Collection (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Bundles Medieval: Total War and the Viking Invasion expansion, released on Steam in June 2015 (https://steamdb.info/app/345260/info)."
+      ],
+      "cons": [
+       "Windows only and English only per SteamDB (https://steamdb.info/app/345260/info)."
+      ],
+      "verdict": "The only version still sold.",
+      "avoid": null
+     },
+     {
+      "name": "Medieval: Total War (original retail, 2002)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original disc release."
+      ],
+      "cons": [
+       "Viking Invasion was a separate disc; the Steam collection has both."
+      ],
+      "verdict": "For collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Medieval II: Total War, which covers the same period and is still updated. Optional unless you want the series' roots.",
+    "requires": null
+   },
+   {
+    "game_id": 438,
+    "best": {
+     "name": "Total War: Rome Remastered (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Rome (2004) is where Total War became what it is today: the first game with a fully 3D campaign map and 3D battles, covering the rise of Rome against Carthage, Gaul, Greece and the eastern kingdoms. Feral Interactive's Total War: Rome Remastered (2021) is the version to play: it keeps the original's design but adds a modern camera, 4K and ultrawide support, 16 previously locked factions, a merchant agent and both expansions, Barbarian Invasion and Alexander. Buying the remaster also gives a copy of the original Rome: Total War Collection.",
+    "pros": [
+     "The Roman family factions (Julii, Brutii, Scipii) share a state with the Senate, which hands out missions and eventually becomes a target.",
+     "Barbarian Invasion turns the map into the collapse of the Western Empire, with hordes and religion."
+    ],
+    "cons": [
+     "Battle AI is passive and city battles suffer from poor pathfinding, even in the remaster (GameSpot, https://www.gamespot.com/reviews/total-war-rome-remastered-review-et-tu-total-war/1900-6417671/).",
+     "Long loading times remain on modern hardware (https://www.gamespot.com/reviews/total-war-rome-remastered-review-et-tu-total-war/1900-6417671/)."
+    ],
+    "versions": [
+     {
+      "name": "Total War: Rome Remastered (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Adds map rotation and wider zoom, heat maps for diplomacy and security, a tactical battle map, 4K and ultrawide support and 38 playable factions, 16 of them previously locked (Steam, https://store.steampowered.com/app/885970/Total_War_ROME_REMASTERED/).",
+       "Every faction is playable from the start, where the original made you beat one first; an optional arcade mode and the optional Feral-made merchant agent are new (The Sixth Axis, 8/10, https://www.thesixthaxis.com/2021/04/28/total-war-rome-remastered-review/).",
+       "Includes Barbarian Invasion and Alexander, runs on Windows, macOS and Linux with cross-platform multiplayer, and comes with a copy of the original Rome: Total War Collection (https://store.steampowered.com/app/885970/Total_War_ROME_REMASTERED/)."
+      ],
+      "cons": [
+       "GameSpot found the units dated next to modern Total War and the AI as easy to exploit as before (https://www.gamespot.com/reviews/total-war-rome-remastered-review-et-tu-total-war/1900-6417671/).",
+       "The 4K textures need the separate free Enhanced Graphics Pack download (https://store.steampowered.com/app/885970/Total_War_ROME_REMASTERED/)."
+      ],
+      "verdict": "The pick for everyone: the same campaign with a far easier interface, and the original included.",
+      "avoid": null
+     },
+     {
+      "name": "Rome: Total War Collection (Steam, original 2004 game)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original game with both expansions; given free with the remaster (https://store.steampowered.com/app/885970/Total_War_ROME_REMASTERED/).",
+       "The base for the classic mods built over two decades."
+      ],
+      "cons": [
+       "Windows only, per the remaster's store page (https://store.steampowered.com/app/885970/Total_War_ROME_REMASTERED/).",
+       "Locked factions, no merchant, no tactical map and no widescreen-era interface work."
+      ],
+      "verdict": "For mods made for the 2004 game; otherwise the remaster replaces it.",
+      "avoid": null
+     },
+     {
+      "name": "ROME: Total War (Feral, iPad, iPhone and Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Feral's port offers the full PC campaign on tablets and phones; the phone versions have a redesigned interface, and the iPad got range markers, unit health displays and a hideable battle UI in updates (Pocket Gamer, https://www.pocketgamer.com/articles/081379/rome-total-war-alexander-is-available-now-for-iphone-and-android/).",
+       "Barbarian Invasion (MacRumors, https://www.macrumors.com/2019/05/09/rome-total-war-barbarian-invasion-iphone/) and Alexander (https://www.pocketgamer.com/articles/081379/rome-total-war-alexander-is-available-now-for-iphone-and-android/) were also ported, as separate purchases."
+      ],
+      "cons": [
+       "Touch controls cannot match a mouse for selecting and ordering dozens of units in battle.",
+       "Based on the 2004 game, without the remaster's additions."
+      ],
+      "verdict": "The way to play on a tablet or phone.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Download the free Enhanced Graphics Pack on Steam if your PC can handle 4K textures (https://store.steampowered.com/app/885970/Total_War_ROME_REMASTERED/).",
+     "The merchant agent can be switched off when starting a campaign if you want the original's economy (https://www.thesixthaxis.com/2021/04/28/total-war-rome-remastered-review/)."
+    ]
+   },
+   {
+    "game_id": 439,
+    "best": {
+     "name": "Spartan: Total Warrior (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A 2005 third-person hack-and-slash spin-off by Creative Assembly for PS2, Xbox and GameCube: a Spartan warrior fights through large-scale battles against Rome, with mythological bosses. It borrows the Total War name and the big-army feel, not the strategy. GameSpot gave it 7.1.",
+    "pros": [
+     "Missions vary well and several weapons let you switch tactics mid-fight (GameSpot, https://www.gamespot.com/reviews/spartan-total-warrior-review/1900-6136762/).",
+     "Fights take place inside battles with dozens of soldiers on screen, unusual for its time."
+    ],
+    "cons": [
+     "Combat gets repetitive, and checkpoints can leave you with little health (GameSpot, https://www.gamespot.com/reviews/spartan-total-warrior-review/1900-6136762/).",
+     "Weak voice acting and dialogue, blocky models and fuzzy textures (https://www.gamespot.com/reviews/spartan-total-warrior-review/1900-6136762/)."
+    ],
+    "versions": [
+     {
+      "name": "Spartan: Total Warrior (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "GameSpot found its extra shoulder buttons make switching between normal, rage and power attacks easiest of the three versions (https://www.gamespot.com/reviews/spartan-total-warrior-review/1900-6136762/)."
+      ],
+      "cons": [
+       "Occasional frame-rate drops in a couple of early levels, noted without tying them to one platform (https://www.gamespot.com/reviews/spartan-total-warrior-review/1900-6136762/)."
+      ],
+      "verdict": "The pick, mainly for its controls.",
+      "avoid": null
+     },
+     {
+      "name": "Spartan: Total Warrior (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the other versions."
+      ],
+      "cons": [
+       "Attack switching is less comfortable than with the PS2 pad (https://www.gamespot.com/reviews/spartan-total-warrior-review/1900-6136762/)."
+      ],
+      "verdict": "Fine if the Xbox is what you have.",
+      "avoid": null
+     },
+     {
+      "name": "Spartan: Total Warrior (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the other versions."
+      ],
+      "cons": [
+       "Attack switching is less comfortable than with the PS2 pad (https://www.gamespot.com/reviews/spartan-total-warrior-review/1900-6136762/)."
+      ],
+      "verdict": "Fine on a GameCube.",
+      "avoid": null
+     }
+    ],
+    "skip": "An action game, not a strategy game: nothing in it matters to the rest of the series. Worth it only for fans of 2000s brawlers.",
+    "requires": null
+   },
+   {
+    "game_id": 440,
+    "best": {
+     "name": "Total War: MEDIEVAL II - Definitive Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Medieval II (2006) remade Medieval in the Rome engine: 3D battles across Europe, the Middle East and later the Americas, with crusades, the Pope, merchants and the Mongols and Timurids arriving late in the campaign. It is often cited as the high point of the older games, and it is still sold and updated. The PC Definitive Edition is the version to play, with the Kingdoms expansion (four extra campaigns) as a separate purchase.",
+    "pros": [
+     "Kingdoms adds four focused campaigns: Britannia, the Teutonic Order, the Crusades and the conquest of the Americas.",
+     "Huge modding scene, built over almost 20 years."
+    ],
+    "cons": [
+     "Siege and battle AI is as easy to exploit as Rome's.",
+     "Campaign turns grow long and repetitive once your empire is large."
+    ],
+    "versions": [
+     {
+      "name": "Total War: MEDIEVAL II - Definitive Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes all DLC and feature updates since launch; Windows plus Feral-made macOS and Linux versions (Steam, https://store.steampowered.com/app/4700/Total_War_MEDIEVAL_II__Definitive_Edition/).",
+       "The 2018 Definitive Edition update made all earlier DLC free (PC Gamer, https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/)."
+      ],
+      "cons": [
+       "Kingdoms is a separate expansion that requires the Definitive Edition, sold bundled with it on Steam (Steam, https://store.steampowered.com/app/4780; https://store.steampowered.com/app/4700/Total_War_MEDIEVAL_II__Definitive_Edition/).",
+       "Recent macOS is required; older Macs need a beta branch (https://store.steampowered.com/app/4700/Total_War_MEDIEVAL_II__Definitive_Edition/)."
+      ],
+      "verdict": "The pick: the full game with mod support, on any desktop.",
+      "avoid": null
+     },
+     {
+      "name": "Total War: MEDIEVAL II (Feral, iOS and Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Kingdoms arrived as a $6.99 in-app purchase in November 2022 with all four campaigns (Feral, https://feralinteractive.com/en/news/total-war-medieval-ii-kingdoms-massive-expansion-comes-to-ios-android-november-10th).",
+       "A June 2025 update added a Hotseat campaign mode and a modern camera rotation option; it supports mouse and keyboard on iPad (App Store, https://apps.apple.com/app/id1477203766)."
+      ],
+      "cons": [
+       "The base game is $14.99 plus Kingdoms, and the four Kingdoms campaigns need about 7.65 GB extra (https://apps.apple.com/app/id1477203766).",
+       "No mods."
+      ],
+      "verdict": "The best Total War on a tablet; the PC version is still the main pick.",
+      "avoid": null
+     },
+     {
+      "name": "Medieval II: Total War (2006 launch version)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release on disc."
+      ],
+      "cons": [
+       "Superseded on Steam by the Definitive Edition, which has all later fixes and DLC (https://store.steampowered.com/app/4700/Total_War_MEDIEVAL_II__Definitive_Edition/)."
+      ],
+      "verdict": "Obsolete; existing Steam copies are the Definitive Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Buy the base game and Kingdoms together: Steam sells them as a bundle (https://store.steampowered.com/app/4700/Total_War_MEDIEVAL_II__Definitive_Edition/)."
+    ]
+   },
+   {
+    "game_id": 441,
+    "best": {
+     "name": "Empire: Total War - Definitive Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Empire (2009) is the most ambitious of the older games: the 18th century across Europe, India and the Americas, with line infantry, artillery and the series' first real-time naval battles, on the new Warscape engine. It launched rough and buggy; patches, then the 2018 Definitive Edition and a 2023 update, are what is sold today.",
+    "pros": [
+     "Naval battles with broadsides and boarding were new to the series.",
+     "A global map spanning three theatres with trade routes at sea."
+    ],
+    "cons": [
+     "Even with the patches, PC Gamer called it the most flawed Total War, with an oversized scale (https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/).",
+     "Campaign AI handles the huge map poorly."
+    ],
+    "versions": [
+     {
+      "name": "Empire: Total War - Definitive Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All earlier DLC unlocked for free in 2018, and a 2023 update improved performance on modern PCs and fixed a 12th-generation Intel CPU problem (PC Gamer, https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/)."
+      ],
+      "cons": [
+       "The 2023 update removed the in-game chat, so multiplayer relies on the official Discord (https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/)."
+      ],
+      "verdict": "The only version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Empire: Total War (2009 launch version)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Historical interest only."
+      ],
+      "cons": [
+       "Rough and buggy at launch, with naval battles below the land battles (PC Gamer, https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/)."
+      ],
+      "verdict": "Gone: Steam copies were updated in place.",
+      "avoid": "The launch state was the most criticised in the series until Rome II; any copy today should be patched to the Definitive Edition."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 442,
+    "best": {
+     "name": "Napoleon: Total War - Definitive Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Napoleon (2010) narrowed Empire's engine to Napoleon's campaigns in Italy, Egypt and Europe, with a story-led structure, better AI and tighter battles. It works as a polished, smaller Empire.",
+    "pros": [
+     "Much more stable and focused than Empire at launch.",
+     "Short campaigns built around Napoleon's real wars."
+    ],
+    "cons": [
+     "A smaller sandbox than Empire, with less freedom.",
+     "Naval battles keep Empire's limits."
+    ],
+    "versions": [
+     {
+      "name": "Napoleon: Total War - Definitive Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The 2018 Definitive Edition update unlocked all of its DLC for free (PC Gamer, https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/)."
+      ],
+      "cons": [
+       "In-game chat was removed from the legacy games in 2023 (https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/)."
+      ],
+      "verdict": "The only version sold today.",
+      "avoid": null
+     },
+     {
+      "name": "Napoleon: Total War (2010 version with paid DLC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Unit and campaign packs were paid extras until 2018 (https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/)."
+      ],
+      "verdict": "Obsolete; Steam copies became the Definitive Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 432,
+    "best": {
+     "name": "Total War: Shogun 2 (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Shogun 2 (2011) returned to the first game's setting with everything learned since: a tight, readable campaign in feudal Japan, sieges of tiered castles, naval battles, and the best-balanced battles of the historical games. It had one PC release, still sold on Steam, and the standalone expansion Fall of the Samurai.",
+    "pros": [
+     "A small unit roster and one culture make every unit's role clear.",
+     "Realm Divide, where every clan turns on the player late in the campaign, gives the endgame a threat older games lack."
+    ],
+    "cons": [
+     "One culture means less variety between factions than other entries.",
+     "Realm Divide can feel like an abrupt difficulty spike."
+    ],
+    "versions": [
+     {
+      "name": "Total War: Shogun 2 (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only release."
+      ],
+      "cons": [],
+      "verdict": "The pick.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "fun_facts": [
+     "It shares its setting with the first game, eleven years apart; Fall of the Samurai then took it to the 1868 Boshin War (https://www.pcgamer.com/shogun-2-fall-of-the-samurai-review)."
+    ]
+   },
+   {
+    "game_id": 15155,
+    "best": {
+     "name": "Total War: Shogun 2 - Fall of the Samurai (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Fall of the Samurai (2012) is a standalone expansion to Shogun 2 covering the 1868 Boshin War, when the Emperor's modernised forces fought the Shogunate: rifles, Gatling guns, artillery, ironclads and railways. PC Gamer scored it 89 and said to buy it even without having played Shogun 2.",
+    "pros": [
+     "Railways move troops instantly late in the campaign, and steam warships can shell coastal targets on the campaign map (PC Gamer, https://www.pcgamer.com/shogun-2-fall-of-the-samurai-review).",
+     "39 new land units, including line infantry, Gatling guns and reward units like US Marines (https://www.pcgamer.com/shogun-2-fall-of-the-samurai-review)."
+    ],
+    "cons": [
+     "Naval combat is slow; the reviewer auto-resolved most sea battles (https://www.pcgamer.com/shogun-2-fall-of-the-samurai-review).",
+     "The Imperial and Shogunate sides feel too similar in units and progression (https://www.pcgamer.com/shogun-2-fall-of-the-samurai-review)."
+    ],
+    "versions": [
+     {
+      "name": "Total War: Shogun 2 - Fall of the Samurai (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Standalone, so it does not need Shogun 2 to run (https://www.pcgamer.com/shogun-2-fall-of-the-samurai-review)."
+      ],
+      "cons": [],
+      "verdict": "The pick.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 2359,
+    "best": {
+     "name": "Total War: ROME II - Emperor Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Rome II (2013) returned to the ancient world on a much bigger scale: a map from Iberia to Bactria, provinces made of several regions, political parties and naval-land combined battles. It launched with widely criticised AI and performance problems; the free Emperor Edition update of September 2014 reworked politics, buildings, battle balance and lighting and added the Imperator Augustus campaign. Every copy sold today is the Emperor Edition.",
+    "pros": [
+     "The largest map and faction count of the historical games.",
+     "Imperator Augustus covers the civil war after Caesar's death as a full-size campaign."
+    ],
+    "cons": [
+     "Battles are faster and less weighty than in Shogun 2 or Attila.",
+     "Several campaigns, such as Rise of the Republic and Empire Divided, are paid DLC on top."
+    ],
+    "versions": [
+     {
+      "name": "Total War: ROME II - Emperor Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Improved politics, reworked building chains, rebalanced battles and new lighting, plus every free update since launch and the Imperator Augustus campaign (Steam, https://store.steampowered.com/app/214950/Total_War_ROME_II_Emperor_Edition; PC Gamer, https://www.pcgamer.com/au/total-war-rome-ii-emperor-edition-releases-later-this-month-is-free-to-all-rome-2-owners).",
+       "Steam reviews stand at 85% positive (Steam, https://store.steampowered.com/app/214950/Total_War_ROME_II_Emperor_Edition)."
+      ],
+      "cons": [
+       "Rise of the Republic and Empire Divided remain paid DLC (https://store.steampowered.com/app/214950/Total_War_ROME_II_Emperor_Edition)."
+      ],
+      "verdict": "The only version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Total War: Rome II (2013 launch version)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "None today."
+      ],
+      "cons": [
+       "Emperor Edition was released a year later to rework politics, buildings and balance; it was free to all owners (https://www.pcgamer.com/au/total-war-rome-ii-emperor-edition-releases-later-this-month-is-free-to-all-rome-2-owners)."
+      ],
+      "verdict": "Gone: owners were updated for free.",
+      "avoid": "The 2013 launch build had severe AI and performance problems; make sure any copy is updated."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 8200,
+    "best": {
+     "name": "Total War: Attila (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Attila (2015) is a darker sequel to Rome II, set as the Huns and climate change break the late Roman world. Settlements can be razed and the map turns to wasteland, horde factions roam, and the Western Roman Empire starts the campaign collapsing. It is one of the hardest historical entries.",
+    "pros": [
+     "Playing the Western Roman Empire is a defensive survival campaign unlike anything else in the series.",
+     "Battles are slower and weightier than Rome II's."
+    ],
+    "cons": [
+     "Demanding on hardware for its age.",
+     "Many campaigns are hard enough to frustrate newcomers."
+    ],
+    "versions": [
+     {
+      "name": "Total War: Attila (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only release."
+      ],
+      "cons": [],
+      "verdict": "The pick.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 9898,
+    "best": {
+     "name": "Total War: WARHAMMER (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Total War: Warhammer (2016) moved the series to Games Workshop's fantasy world: magic, flying monsters, heroes and races with completely different rules (Greenskins, Dwarfs, Vampire Counts, the Empire and later more). It is the first of a trilogy whose maps were later merged into Warhammer III's Immortal Empires campaign.",
+    "pros": [
+     "Each race plays differently on the campaign map, not just in battle.",
+     "Lords and heroes with skill trees make individual characters matter."
+    ],
+    "cons": [
+     "Its own campaign is the simplest of the trilogy, and its races are better played in Immortal Empires.",
+     "Much of the roster is paid DLC."
+    ],
+    "versions": [
+     {
+      "name": "Total War: WARHAMMER (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The first game's own campaign, as released.",
+       "Since 4 December 2025, owning it also unlocks Immortal Empires and the Lost God prologue, played through Warhammer III (Sega FAQ, https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ)."
+      ],
+      "cons": [
+       "Immortal Empires does not appear inside Warhammer I; you launch Warhammer III for it (https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ)."
+      ],
+      "verdict": "The pick for the original campaign; most players now use it as an entry ticket to Immortal Empires.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: its races and much of its map are playable in Warhammer III's Immortal Empires, which plays better. Play it for its own campaign only if you want the trilogy from the start.",
+    "requires": null
+   },
+   {
+    "game_id": 28028,
+    "best": {
+     "name": "Total War: WARHAMMER II (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Warhammer II (2017) brought the trilogy to the New World with High Elves, Dark Elves, Lizardmen and Skaven, and later the Mortal Empires campaign that combined the first two maps. Its Eye of the Vortex story campaign is the best of the trilogy's own campaigns for many players.",
+    "pros": [
+     "Four very different starting races, each with its own victory race to the Great Vortex.",
+     "Its map is part of Warhammer III's Immortal Empires today."
+    ],
+    "cons": [
+     "The Vortex campaign's rituals interrupt your expansion with forced invasions.",
+     "Lots of paid DLC races."
+    ],
+    "versions": [
+     {
+      "name": "Total War: WARHAMMER II (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Since 4 December 2025, owning it also unlocks Immortal Empires in Warhammer III, with co-op for up to eight players (Sega FAQ, https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ)."
+      ],
+      "cons": [
+       "Multiplayer battles, Realm of Chaos and Warhammer III's legendary lords still need the Warhammer III Upgrade Pack (https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ)."
+      ],
+      "verdict": "The pick for the Vortex campaign.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 80961,
+    "best": {
+     "name": "Total War: THREE KINGDOMS (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Three Kingdoms (2019) adapted the Romance of the Three Kingdoms era of China, with a Romance mode where heroic generals duel and fight like Warhammer heroes and a Records mode for more historical battles. Its diplomacy and character relationships are the most elaborate in the series. Creative Assembly ended development in May 2021 after seven DLC, with patch 1.7.1 as the final update.",
+    "pros": [
+     "Characters have relationships, rivalries and loyalties that drive diplomacy and betrayal.",
+     "Romance and Records modes let you choose between hero-led and historical battles."
+    ],
+    "cons": [
+     "No further fixes or content will come; the planned follow-up was moved to a new project (PC Gamer, https://pcgamer.com/total-war-three-kingdoms-gets-final-update-new-three-kingdoms-game-in-development).",
+     "Unit variety in battle is narrower than in other entries."
+    ],
+    "versions": [
+     {
+      "name": "Total War: THREE KINGDOMS (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only release, with seven DLC packs."
+      ],
+      "cons": [
+       "Final state after patch 1.7.1 in May 2021 (https://pcgamer.com/total-war-three-kingdoms-gets-final-update-new-three-kingdoms-game-in-development)."
+      ],
+      "verdict": "The pick.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 44102,
+    "best": {
+     "name": "Total War Saga: Thrones of Britannia (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The first Total War Saga (2018): a smaller, focused game set in Britain after Alfred the Great's victory over the Vikings, built on Attila's engine with simplified settlements and recruitment. It is a side game, not a main entry.",
+    "pros": [
+     "A tightly focused map of the British Isles in 878.",
+     "Its recruitment and settlement changes tried things the main games did not."
+    ],
+    "cons": [
+     "Less unit variety than the main games, since nearly all factions draw from the same era.",
+     "Little reason to choose it over Attila or Medieval II's Kingdoms campaigns, which cover similar ground."
+    ],
+    "versions": [
+     {
+      "name": "Total War Saga: Thrones of Britannia (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The only release."
+      ],
+      "cons": [],
+      "verdict": "The pick.",
+      "avoid": null
+     }
+    ],
+    "skip": "A side game for players who already like Attila. Fine to skip.",
+    "requires": null
+   },
+   {
+    "game_id": 122649,
+    "best": {
+     "name": "A Total War Saga: TROY (Steam, Epic Games Store)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The second Saga (2020) is set around the Trojan War, with heroes like Achilles and Hector leading armies and a 'Truth behind the Myth' take on monsters. It launched as an Epic Games Store exclusive, free for its first 24 hours, when over 7.5 million people claimed it. It came to Steam on 2 September 2021 alongside the Mythos expansion, which adds Cerberus, the Griffin and the Hydra as legendary beasts.",
+    "pros": [
+     "Heroic Bronze Age duels with a strong art style.",
+     "Mythos adds three expeditions to tame mythical beasts you can field on the campaign map and in battle (PCGamesN, https://www.pcgamesn.com/total-war-saga-troy/steam-release-date-mythos-expansion)."
+    ],
+    "cons": [
+     "Infantry-heavy rosters, since the period had little cavalry.",
+     "A modest score compared with the main games."
+    ],
+    "versions": [
+     {
+      "name": "A Total War Saga: TROY (Steam, Epic Games Store)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "On Steam since 2 September 2021 with Mythos available from the same day (PCGamesN, https://www.pcgamesn.com/total-war-saga-troy/steam-release-date-mythos-expansion).",
+       "Feral released it with Mythos for macOS on Steam (https://feralinteractive.com/en/news/1125)."
+      ],
+      "cons": [
+       "Mythos is a separate purchase (https://www.pcgamesn.com/total-war-saga-troy/steam-release-date-mythos-expansion)."
+      ],
+      "verdict": "The pick, on either store.",
+      "avoid": null
+     }
+    ],
+    "skip": "A side game. Worth it if you enjoy Pharaoh, which reuses its setting and much of its design; otherwise fine to skip.",
+    "requires": null,
+    "fun_facts": [
+     "Over 7.5 million people claimed it in its free first 24 hours on the Epic Games Store in August 2020 (PC Gamer, https://pcgamer.com/over-75-million-people-got-a-total-war-saga-troy-for-free)."
+    ]
+   },
+   {
+    "game_id": 143114,
+    "best": {
+     "name": "Total War: WARHAMMER III (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Warhammer III (2022) closes the trilogy with Chaos (Khorne, Nurgle, Tzeentch, Slaanesh), Kislav and Grand Cathay. Its own Realm of Chaos campaign is the weakest of the three games' campaigns, but Immortal Empires, which merges the maps and races of all three games, is why most people play it. Creative Assembly is still supporting it in 2026.",
+    "pros": [
+     "Immortal Empires combines the whole trilogy into one huge sandbox campaign.",
+     "Continued support in 2026 with Lords of the End Times and a free End Times update (The Sixth Axis, https://www.thesixthaxis.com/2025/12/04/total-war-medieval-iii-announced-at-series-25th-anniversary-total-war-engine-gets-ready-for-console-gaming/)."
+    ],
+    "cons": [
+     "The Realm of Chaos story campaign is built around a race through portals that many players dislike.",
+     "The full set of races costs a lot across three games and many DLC."
+    ],
+    "versions": [
+     {
+      "name": "Total War: WARHAMMER III (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Hosts Immortal Empires. Since September 2026, buying any Lords of the End Times DLC unlocks Immortal Empires without owning any of the three games, with 14 factions and 24 legendary lords in its base form (PC Gamer, https://www.pcgamer.com/games/strategy/come-september-you-wont-need-a-single-total-war-warhammer-game-to-play-its-colossal-trilogy-spanning-immortal-empires-campaign/).",
+       "Owners of Warhammer I or II also get Immortal Empires and the prologue since December 2025 (Sega FAQ, https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ)."
+      ],
+      "cons": [
+       "Without the full game, Realm of Chaos and expansion races are locked; each DLC race still has to be bought (PC Gamer, https://www.pcgamer.com/games/strategy/come-september-you-wont-need-a-single-total-war-warhammer-game-to-play-its-colossal-trilogy-spanning-immortal-empires-campaign/; https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ)."
+      ],
+      "verdict": "The pick: buy the full game for both campaigns and multiplayer.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Immortal Empires runs inside Warhammer III; owning Warhammer I or II only adds its races and access, never a mode in the older games (Sega FAQ, https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ)."
+    ]
+   },
+   {
+    "game_id": 250531,
+    "best": {
+     "name": "Total War: PHARAOH with Dynasties (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Pharaoh (2023) is set in the Bronze Age collapse in Egypt, Canaan and the Hittite lands, building on Troy. It launched at full price to a poor reception; Creative Assembly then cut the price, refunded the difference to early buyers, and in July 2024 released the free Dynasties update, which nearly doubles the map, adds Mycenae, Troy, Babylon and Assyria and a dynasty system. Pharaoh with Dynasties is the game sold today.",
+    "pros": [
+     "Dynasties expands the map to the Aegean and Mesopotamia, with factions rising from 95 to 189 (PC Gamer, https://www.pcgamer.com/games/strategy/after-fans-declared-total-war-on-total-war-creative-assembly-completes-the-apology-tour-with-a-major-free-expansion-for-pharaoh-this-month/).",
+     "Battles use stamina, weather and armour damage, rewarding careful positioning."
+    ],
+    "cons": [
+     "Bronze Age rosters are similar across factions.",
+     "Recent Steam reviews are mixed (Steam, https://store.steampowered.com/app/2951630)."
+    ],
+    "versions": [
+     {
+      "name": "Total War: PHARAOH with Dynasties (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Dynasties, released 25 July 2024, is free with Pharaoh: a near-doubled map, 168 new settlements, four new playable factions and over 150 new or reworked units (Steam, https://store.steampowered.com/app/2951630).",
+       "A lower price than at launch; the higher-priced editions were removed (PC Gamer, https://www.pcgamer.com/games/strategy/after-fans-declared-total-war-on-total-war-creative-assembly-completes-the-apology-tour-with-a-major-free-expansion-for-pharaoh-this-month/)."
+      ],
+      "cons": [
+       "Dynasties was announced as the game's last official expansion (https://www.pcgamer.com/games/strategy/after-fans-declared-total-war-on-total-war-creative-assembly-completes-the-apology-tour-with-a-major-free-expansion-for-pharaoh-this-month/)."
+      ],
+      "verdict": "The pick, and what every copy now includes.",
+      "avoid": null
+     },
+     {
+      "name": "Total War: Pharaoh (2023 launch version)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original, smaller map."
+      ],
+      "cons": [
+       "Launched at $60 with less content; early buyers were refunded the price difference (https://www.pcgamer.com/games/strategy/after-fans-declared-total-war-on-total-war-creative-assembly-completes-the-apology-tour-with-a-major-free-expansion-for-pharaoh-this-month/)."
+      ],
+      "verdict": "Superseded by the free Dynasties update.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order (curated)",
+    "why": "The historical and Warhammer games worth a reader's time, oldest first, each in its recommended version. Shogun and Medieval (superseded by their sequels), Warhammer I (absorbed into Warhammer III), the Sagas and the spin-offs are left out.",
+    "games": [
+     {
+      "game_id": 438,
+      "note": "Total War: Rome Remastered. Shogun and Medieval are optional history; start here if you skip them."
+     },
+     {
+      "game_id": 440,
+      "note": "With the Kingdoms expansion."
+     },
+     {
+      "game_id": 441,
+      "note": null
+     },
+     {
+      "game_id": 442,
+      "note": null
+     },
+     {
+      "game_id": 432,
+      "note": null
+     },
+     {
+      "game_id": 15155,
+      "note": "Standalone; play after Shogun 2."
+     },
+     {
+      "game_id": 2359,
+      "note": "The Emperor Edition, which every copy now is."
+     },
+     {
+      "game_id": 8200,
+      "note": null
+     },
+     {
+      "game_id": 28028,
+      "note": "Warhammer I is optional; its races return in Warhammer III."
+     },
+     {
+      "game_id": 80961,
+      "note": null
+     },
+     {
+      "game_id": 143114,
+      "note": "Play Immortal Empires."
+     },
+     {
+      "game_id": 250531,
+      "note": "With the free Dynasties update."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "The games are standalone sandboxes with no shared story, but release order still works well here because each generation adds a system the next one assumes: Rome brings the 3D campaign map, Medieval II religion and merchants, Empire naval battles and gunpowder, Shogun 2 tight balance and Realm Divide, Rome II and Attila larger provinces and attrition, Warhammer races with different rules, Three Kingdoms character diplomacy, and Pharaoh weather and stamina. Going back from Warhammer III's interface to Rome is far harder than the reverse. Each game can take 50 hours or more, so it is fine to stop at any point and jump to the setting you care about."
+   },
+   {
+    "kind": "newcomer",
+    "label": "Three-game sampler",
+    "why": "For someone who wants a taste rather than the whole series: one modern historical game, the classic sandbox, and the fantasy trilogy in one campaign.",
+    "games": [
+     {
+      "game_id": 432,
+      "note": "Small, readable and well balanced: the best place to learn battles."
+     },
+     {
+      "game_id": 440,
+      "note": "The classic sandbox, with Kingdoms."
+     },
+     {
+      "game_id": 143114,
+      "note": "For fantasy: Immortal Empires covers the whole trilogy."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Most games cut DLC prices heavily in Steam sales, and the historical games from Medieval II to Napoleon include all their DLC as Definitive Editions (PC Gamer, https://www.pcgamer.com/uk/the-most-ambitious-and-flawed-total-war-has-just-received-its-first-update-in-years/)."
+  ],
+  "fun_facts": [
+   "Medieval III was announced on 4 December 2025, the series' 25th anniversary, almost 20 years after Medieval II (GamesRadar, https://www.gamesradar.com/games/total-war/after-almost-20-years-creative-assembly-announces-the-long-awaited-total-war-medieval-3)."
+  ],
+  "uncertain": [
+   "Total War Battles: Shogun, Total War Battles: Kingdom and Total War: Arena were not researched and are left out; Arena's online service is believed closed but was not confirmed.",
+   "Whether Spartan: Total Warrior was ever re-released digitally was not checked.",
+   "The App Store lists a 'MEDIEVAL II + EMPIRE Bundle', which suggests a mobile Empire port by Feral; it was not researched.",
+   "The exact iPad release date of Feral's Rome: Total War and the Android release dates of its expansions were not confirmed.",
+   "Mac and Linux availability of Shogun 2, Attila, Warhammer I-III and Three Kingdoms was not checked.",
+   "Whether the Shogun and Medieval Steam collections run without issues on Windows 10 and 11 was not checked; Steam lists only older Windows requirements.",
+   "No IGN guide pages were checked for tips (search budget)."
+  ]
+ }
+]
