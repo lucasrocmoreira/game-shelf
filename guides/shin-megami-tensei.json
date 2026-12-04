@@ -1,0 +1,2017 @@
+[
+ {
+  "id": 538,
+  "franchise": "Shin Megami Tensei",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Atlus's demon-summoning RPG series. You talk demons into joining you, fuse them into stronger ones and, in most main games, choose between Law, Chaos and Neutral in a ruined Tokyo. It began as Megami Tensei (1987, 1990) on the Famicom, became Shin Megami Tensei on the SNES in 1992, and reached its modern form with Nocturne (2003), whose Press Turn combat every later game uses. The numbered games and Strange Journey are the core; Devil Summoner, Digital Devil Saga and Devil Survivor are separate spin-off lines with their own stories. Persona started as a spin-off too but is covered in its own guide. Most games before Nocturne never left Japan officially, so English readers start in 2003 or later.",
+  "evolution": [
+   {
+    "period": "1987-1995",
+    "title": "Famicom and SNES dungeon crawlers",
+    "text": "Megami Tensei began as a 1987 Famicom first-person RPG based on a novel, with a different action game on Japanese computers the same year (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei). Shin Megami Tensei (1992) and II (1994) moved to the SNES with the Law and Chaos alignment system, if... (1994) set a story in a high school, and Kyuuyaku (1995) remade the first two games. None were released in English at the time; the PS1, Mega CD and GBA ports came later and also stayed in Japan (https://hardcoregaming101.net/megaten/megaten2.htm)."
+   },
+   {
+    "period": "1995-2002",
+    "title": "Spin-offs everywhere",
+    "text": "The Saturn era brought Devil Summoner and Soul Hackers, the Virtual Boy got Jack Bros., and handheld lines like Last Bible and Devil Children aimed at younger players (https://hardcoregaming101.net/megaten/lastbible.htm). Shin Megami Tensei: Nine on Xbox tried real-time battles and online play and sold poorly (https://en.wikipedia.org/wiki/Shin_Megami_Tensei:_Nine)."
+   },
+   {
+    "period": "2003-2008",
+    "title": "Nocturne and the PS2",
+    "text": "Nocturne (2003) moved to 3D, introduced Press Turn combat and was the first main game released in English. Digital Devil Saga 1 and 2 and the two Raidou Kuzunoha games followed on PS2 (https://www.gematsu.com/2014/05/shin-megami-tensei-nocturne-coming-psn-today)."
+   },
+   {
+    "period": "2009-2017",
+    "title": "Nintendo handhelds",
+    "text": "Strange Journey, Devil Survivor 1 and 2, IV and IV: Apocalypse all landed on DS or 3DS, several with enhanced 3DS versions. Since the 3DS eShop closed in March 2023 these are physical-only purchases (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023)."
+   },
+   {
+    "period": "2020-2026",
+    "title": "Remasters and Vengeance",
+    "text": "Nocturne returned as an HD Remaster in 2020 and 2021, Shin Megami Tensei V (2021) was replaced by the expanded Vengeance on every platform in 2024 (https://gematsu.com/2024/05/shin-megami-tensei-v-and-all-dlc-to-be-delisted-on-june-13), and Raidou Remastered rebuilt the first Raidou game in 2025 (https://gematsu.com/2025/04/raidou-remastered-the-mystery-of-the-soulless-army-english-voice-cast-announced-quality-of-life-changes-and-combat-videos). No new main game had been announced by late 2026; Atlus's big reveal that year was Persona 6 (https://www.gamedeveloper.com/press-release/persona-6-announced-at-the-xbox-games-showcase-2026)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 287850,
+   "why": "Shin Megami Tensei V: Vengeance is on every current system, has the series' best combat and exploration, lets you save anywhere and offers easier settings. Nocturne HD is the classic alternative for players who want the harder, moodier game first."
+  },
+  "games": [
+   {
+    "game_id": 136113,
+    "best": {
+     "name": "Digital Devil Story: Megami Tensei (Japanese computers)",
+     "platforms": [
+      "MSX",
+      "Other"
+     ]
+    },
+    "why": "Telenet's 1987 computer game based on the same novel as the Famicom Megami Tensei, released a few months earlier. It is a different game: a top-down real-time action RPG where you control only Nakajima, with a boss at the end of each section, and Hardcore Gaming 101 called it a poor clone of Gauntlet (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei). It exists because Telenet's bosses turned the author's plan into a computer game while Atlus made the console RPG (https://www.timeextension.com/news/2025/01/megami-tensei-author-on-why-the-game-got-two-versions-for-nintendo-famicom-and-japanese-computers). An English fan translation of the MSX version exists (https://destructoid.com/the-original-megami-tensei-game-not-that-one-finally-has-a-fan-translation).",
+    "pros": [
+     "A historical oddity: the road the series did not take."
+    ],
+    "cons": [
+     "Shares almost nothing with the series beyond the story; the demon negotiation and fusion that define it are in the Famicom game."
+    ],
+    "versions": [
+     {
+      "name": "Digital Devil Story: Megami Tensei (Japanese computers)",
+      "platforms": [
+       "MSX",
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release of this design, on PC-8801, MSX2, X1 and FM77AV.",
+      "avoid": null
+     }
+    ],
+    "skip": "A curiosity with no link to how the series plays; the Famicom game, via Kyuuyaku Megami Tensei, is the real start.",
+    "requires": null
+   },
+   {
+    "game_id": 5081,
+    "best": {
+     "name": "Kyuuyaku Megami Tensei (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "Atlus's 1987 Famicom RPG, published by Namco and based on Aya Nishitani's novel: Akemi Nakajima summons demons with a computer program and must clean up the mess. It introduced the series' core: first-person dungeons, turn-based battles, talking demons into joining you and fusing them into stronger ones (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei). The SNES remake Kyuuyaku Megami Tensei is the better way to play it.",
+    "pros": [
+     "Demon negotiation and fusion already work here, in 1987.",
+     "Short by series standards and a clear look at where everything began."
+    ],
+    "cons": [
+     "Huge, featureless mazes and password saves; hard going today.",
+     "No official English release in any version."
+    ],
+    "versions": [
+     {
+      "name": "Kyuuyaku Megami Tensei (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Remakes Megami Tensei I and II together on one cartridge, with reworked graphics, adjusted gameplay, demon art redrawn by Kazuma Kaneko and music arranged by Hitoshi Sakimoto (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei).",
+       "The only version of either game with an English fan translation of the console RPG, released by The Romhacking Aerie in 2014 (https://www.gameskinny.com/news/first-two-megami-tensei-games-finally-playable-in-english/)."
+      ],
+      "cons": [
+       "Japanese only officially; the Japanese Wii Virtual Console release from 2012 is the last official digital version (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei).",
+       "Still a 1980s first-person dungeon crawl underneath: big mazes, high encounter rate."
+      ],
+      "verdict": "The way to play both Famicom games today, especially with the fan translation.",
+      "avoid": null
+     },
+     {
+      "name": "Digital Devil Story: Megami Tensei (Famicom)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1987 Atlus game published by Namco that set up demon negotiation and fusion, with a party of two humans plus demons (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei).",
+       "Reissued in Japan in Namco's Namcot Collection in 2020 (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei)."
+      ],
+      "cons": [
+       "Password saves and very plain wireframe-like dungeons.",
+       "No official English text, and the remake covers it fully."
+      ],
+      "verdict": "For historians who want the exact 1987 experience.",
+      "avoid": null
+     },
+     {
+      "name": "Megami Tensei (Japanese mobile, 2004 to 2005)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Added an auto-map and saving anywhere (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei)."
+      ],
+      "cons": [
+       "Japanese feature phones only; long dead."
+      ],
+      "verdict": "Not a practical option today.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 48656,
+    "best": {
+     "name": "Kyuuyaku Megami Tensei (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "The 1990 Famicom sequel moves to a Tokyo ruined by nuclear war, the setting and Law, Neutral and Chaos tone that Shin Megami Tensei made famous two years later. Like the first game it is best played in the Kyuuyaku Megami Tensei remake (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei).",
+    "pros": [
+     "The real prototype for Shin Megami Tensei's post-apocalyptic Tokyo.",
+     "Bigger and more ambitious than the first game."
+    ],
+    "cons": [
+     "Still a grindy 8-bit dungeon crawler.",
+     "Japanese only officially."
+    ],
+    "versions": [
+     {
+      "name": "Kyuuyaku Megami Tensei (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Contains a remade Megami Tensei II alongside the first game, with Kaneko's redrawn demons and Sakimoto's arrangements (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei).",
+       "Covered by the 2014 English fan translation (https://www.gameskinny.com/news/first-two-megami-tensei-games-finally-playable-in-english/)."
+      ],
+      "cons": [
+       "Japanese only officially."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Digital Devil Story: Megami Tensei II (Famicom)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1990 original: a bigger, post-apocalyptic Tokyo that later Shin Megami Tensei games build on."
+      ],
+      "cons": [
+       "Japanese only and superseded by the Kyuuyaku remake."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 23880,
+    "best": {
+     "name": "Kyuuyaku Megami Tensei (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "The 1995 SNES remake of both Famicom Megami Tensei games by Opera House: new graphics, rebalanced play, Kaneko's demon art and Sakimoto's arrangements (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei). It is the best version of both games, and the one the 2014 English fan translation covers (https://www.gameskinny.com/news/first-two-megami-tensei-games-finally-playable-in-english/). See the Megami Tensei and Megami Tensei II entries for the full comparison.",
+    "pros": [
+     "Two complete games in one package.",
+     "Kaneko's art and Sakimoto's music lift the presentation to SNES standard."
+    ],
+    "cons": [
+     "Still faithful to the 1980s designs, mazes and all."
+    ],
+    "versions": [
+     {
+      "name": "Kyuuyaku Megami Tensei (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Contains a remade Megami Tensei II alongside the first game, with Kaneko's redrawn demons and Sakimoto's arrangements (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei).",
+       "Covered by the 2014 English fan translation (https://www.gameskinny.com/news/first-two-megami-tensei-games-finally-playable-in-english/)."
+      ],
+      "cons": [
+       "Japanese only officially."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Digital Devil Story: Megami Tensei (Famicom)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1987 Atlus game published by Namco that set up demon negotiation and fusion, with a party of two humans plus demons (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei).",
+       "Reissued in Japan in Namco's Namcot Collection in 2020 (https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei)."
+      ],
+      "cons": [
+       "Password saves and very plain wireframe-like dungeons.",
+       "No official English text, and the remake covers it fully."
+      ],
+      "verdict": "For historians who want the exact 1987 experience.",
+      "avoid": null
+     },
+     {
+      "name": "Digital Devil Story: Megami Tensei II (Famicom)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1990 original: a bigger, post-apocalyptic Tokyo that later Shin Megami Tensei games build on."
+      ],
+      "cons": [
+       "Japanese only and superseded by the Kyuuyaku remake."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 21074,
+    "best": {
+     "name": "Shin Megami Tensei (PS1, 2001)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "The 1992 game that gave the series its name: a young man in near-future Tokyo is drawn into a war between angels and demons, Tokyo is destroyed, and the choice between Law, Chaos and Neutral decides how it ends. Still a first-person dungeon crawler with demon negotiation and fusion. There is no official English version on sale, so the PS1 remake with the 2022 fan translation is the one to play.",
+    "pros": [
+     "The alignment system and its three endings, copied by every later game.",
+     "A bleak, memorable story for 1992."
+    ],
+    "cons": [
+     "Grindy and easy to get lost in without a map.",
+     "No official English release still on sale."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei (PS1, 2001)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Adds 60fps smooth scrolling in dungeons, an easier mode and a new interface (https://hardcoregaming101.net/megaten/megaten2.htm).",
+       "An English fan translation of this version was released in 2022 (https://www.timeextension.com/news/2022/07/fans-can-finally-play-shin-megami-tenseis-playstation-remake-in-english)."
+      ],
+      "cons": [
+       "The music sounds more like MIDI than the SNES chip original (https://hardcoregaming101.net/megaten/megaten2.htm).",
+       "Japanese only officially."
+      ],
+      "verdict": "The best way to play it, with the fan translation.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei (Mega CD)",
+      "platforms": [
+       "Sega CD"
+      ],
+      "best": false,
+      "pros": [
+       "The most upgraded of the 1990s ports: smooth scrolling, portraits, several demons per battle, a new intro and CD audio (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "cons": [
+       "Japanese only and expensive to find."
+      ],
+      "verdict": "A strong alternative for Sega fans who read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1992 original and its chip soundtrack."
+      ],
+      "cons": [
+       "Choppy step-by-step dungeon movement and no easy mode compared with the PS1 version (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "verdict": "For purists.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei (PC Engine Super CD)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": false,
+      "pros": [
+       "Nearly identical to the SNES game, with a little voice work (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "cons": [
+       "Adds almost nothing else."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with visuals close to the PS1 version (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "cons": [
+       "No smooth scrolling or easy mode and slightly toned down (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "verdict": "Only for handheld play in Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei (iOS)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The first official English release, in 2014, based on the GBA version (https://www.gematsu.com/2014/02/original-shin-megami-tensei-coming-ios-english)."
+      ],
+      "cons": [
+       "Delisted, so it can no longer be bought (https://www.timeextension.com/news/2022/07/fans-can-finally-play-shin-megami-tenseis-playstation-remake-in-english)."
+      ],
+      "verdict": "Only if it is still on a device you already have.",
+      "avoid": "No longer sold and stuck on old iOS versions."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 23879,
+    "best": {
+     "name": "Shin Megami Tensei II (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "A direct sequel set decades after the first game, in the Law faction's Tokyo Millennium. It takes the Law versus Chaos theme further than the first game. There has never been an official English release.",
+    "pros": [
+     "Ambitious story with an unusually morally grey Law side.",
+     "Improves the first game's pacing and dungeon design."
+    ],
+    "cons": [
+     "Japanese only officially.",
+     "Long, maze-heavy dungeons."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei II (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Smooth scrolling, overhauled areas and a lower difficulty option (https://hardcoregaming101.net/megaten/megaten2.htm).",
+       "A fan translation project targets this version (https://github.com/Roman215/smt2-psx-translation/releases)."
+      ],
+      "cons": [
+       "The first print run is buggy; get the fixed later print (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "verdict": "The best version, as with the first game.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei II (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The 1994 original."
+      ],
+      "cons": [
+       "Stiffer movement and no lower difficulty option."
+      ],
+      "verdict": "For purists.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei II (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "PS1-style visuals plus a few unlockable scenes (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "cons": [
+       "No smooth scrolling (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "verdict": "For handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei II (mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Listed among the versions by Hardcore Gaming 101 (https://hardcoregaming101.net/megaten/megaten2.htm)."
+      ],
+      "cons": [
+       "Japanese only and no longer practical to buy."
+      ],
+      "verdict": "Not a realistic option.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 79726,
+    "best": {
+     "name": "Shin Megami Tensei if... (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "A 1994 side story set in a single high school pulled into the demon world. You choose a partner, and that choice changes your path through the game. It is a direct ancestor of Persona: the school setting and the Guardian system point straight at Revelations: Persona.",
+    "pros": [
+     "Short and focused compared with SMT I and II.",
+     "Partner choice gives it real replay value."
+    ],
+    "cons": [
+     "Japanese only officially.",
+     "Dungeons are as long and samey as the other 2D games."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei if... (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Has a complete English fan translation from Aeon Genesis, released in 2018 (https://megatenwiki.com/wiki/If)."
+      ],
+      "cons": [
+       "Lower-quality sound than the PS1 version."
+      ],
+      "verdict": "The best way to play it in English.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei if... (PS1, 2002)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Updated graphics, a higher-quality soundtrack and new battle, encounter and level-up music for the Akira route (https://megatenwiki.com/wiki/If)."
+      ],
+      "cons": [
+       "Japanese only, with no fan translation of this version found."
+      ],
+      "verdict": "The better production for Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6050,
+    "best": {
+     "name": "Shin Megami Tensei: Nine (Xbox)",
+     "platforms": [
+      "Xbox"
+     ]
+    },
+    "why": "A Japan-only 2002 Xbox game, originally planned with an online version that was cancelled; its PC work became Shin Megami Tensei: Imagine. Battles are real-time and command-based and give no experience, and alignment spans nine positions instead of three. It sold about 45,000 copies against a target of 67,000, and Atlus said in 2006 it had no plans to bring it west (https://en.wikipedia.org/wiki/Shin_Megami_Tensei:_Nine).",
+    "pros": [
+     "A nine-point alignment grid that is unique in the series."
+    ],
+    "cons": [
+     "Hardcore Gaming 101 called it not really worth tracking down (https://en.wikipedia.org/wiki/Shin_Megami_Tensei:_Nine).",
+     "Japanese only, on original Xbox."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Nine (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release, in Japan only.",
+      "avoid": null
+     }
+    ],
+    "skip": "An experiment that sold poorly, is Japanese only and has no fan translation; nothing later depends on it.",
+    "requires": null
+   },
+   {
+    "game_id": 336392,
+    "best": {
+     "name": "Shin Megami Tensei III: Nocturne HD Remaster (PS4, Steam)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "Tokyo ends in the first hour: the Conception turns the city into a sphere of sand and demons, and you, now the half-demon Demi-fiend, wander it while factions compete to create the next world. Nocturne brought the series to 3D and introduced the Press Turn battle system that every later game uses: hitting weaknesses earns extra actions, missing loses them. It is the series' most acclaimed game. The HD Remaster on PS4 or Steam is the one to buy, but it is a thin remaster with a 30fps cap and DLC for content the old Western release included.",
+    "pros": [
+     "Press Turn combat rewards planning more than levels.",
+     "A strange, lonely world and one of the best soundtracks in the series.",
+     "Several endings tied to which philosophy, or none, you back."
+    ],
+    "cons": [
+     "Hard and unforgiving, with the famous Matador wall early on.",
+     "Very little story is told directly; much is left to scattered dialogue."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei III: Nocturne HD Remaster (PS4, Steam)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Adds partial English and Japanese voice acting, a free Merciful difficulty and lets you choose which skills a fused demon inherits (https://www.rpgsite.net/review/11141-shin-megami-tensei-iii-nocturne-hd-remaster-review; https://www.rpgsite.net/news/10368-atlus-outlines-dlc-offerings-for-shin-megami-tensei-iii-nocturne-hd-remaster).",
+       "Still sold, in HD, and runs at a steadier 30fps than the Switch version (https://gamingbolt.com/shin-megami-tensei-3-nocturne-hd-remaster-is-locked-to-30-fps-on-ps4-pc)."
+      ],
+      "cons": [
+       "Locked to 30fps even on PC, with heavily compressed battle music and a camera flicker after talking to people or opening chests (https://www.rpgsite.net/review/11141-shin-megami-tensei-iii-nocturne-hd-remaster-review).",
+       "Dante's Maniax content, free in the Western PS2 release, is paid DLC here (https://www.nintendolife.com/news/2020/08/devil_may_crys_dante_returns_as_dlc_in_the_shin_megami_tensei_iii_remaster).",
+       "Push Square called it a barebones remaster and gave it 7/10 (https://www.pushsquare.com/reviews/ps4/shin_megami_tensei_iii_nocturne_hd_remaster)."
+      ],
+      "verdict": "The default pick: the easiest version to buy, with real quality-of-life gains, if you accept the 30fps cap and the DLC split.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei III: Nocturne HD Remaster (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the PS4 and Steam versions, portable.",
+       "On Switch 2 it boots almost twice as fast and slows down less, though there is no native version or patch (https://www.rpgsite.net/feature/18123-shin-megami-tensei-v-vengeance-nintendo-switch-2-performance-graphics-upgrade-smt-5-iii-nocturne-hd-remaster)."
+      ],
+      "cons": [
+       "On the original Switch it often struggles, with jittery cutscenes and battle slowdown (https://nintendoworldreport.com/review/57187/shin-megami-tensei-iii-nocturne-switch-review)."
+      ],
+      "verdict": "Fine on Switch 2 or for handheld play; on an original Switch, the PS4 or Steam version runs better.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Nocturne / Lucifer's Call (PS2)",
+      "platforms": [
+       "PS2",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The Western PS2 release is based on Nocturne Maniax, so Dante is included at no extra cost; the US version came to PS3 as a PS2 Classic in 2014 (https://www.gematsu.com/2014/05/shin-megami-tensei-nocturne-coming-psn-today).",
+       "Uncompressed original soundtrack."
+      ],
+      "cons": [
+       "No voice acting, no Merciful difficulty and no choice over skill inheritance.",
+       "Standard definition, and the PS2 discs are now collector priced."
+      ],
+      "verdict": "For purists who want the Dante version without paying for DLC, on original hardware or a PS3.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei III: Nocturne / Maniax / Chronicle Edition (Japanese PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2003 original, the 2004 Maniax version and the Chronicle Edition, a pack-in with a limited edition of Devil Summoner 2 that swaps Dante for Raidou (https://primagames.com/tips/why-shin-megami-tensei-3-dante-paid-dlc)."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Matador, the first wall, beats players who just attack: use Sukukaja and Sukunda to fix accuracy and evasion, because skills matter more than levels in this game (https://www.destructoid.com/fairy-quick-tips-shin-megami-tensei-iii-nocturne-hd-remaster/).",
+     "Pick Magatama that cover your weaknesses: every weakness an enemy hits gives it extra turns (same source).",
+     "Keep the Pixie you recruit at the start and do not fuse her away; she pays off late in the game (same source)."
+    ],
+    "fun_facts": [
+     "The Western PS2 release was the Maniax version with Dante from Devil May Cry, while the Japan-only Chronicle Edition swapped him for Raidou Kuzunoha (https://primagames.com/tips/why-shin-megami-tensei-3-dante-paid-dlc)."
+    ]
+   },
+   {
+    "game_id": 135913,
+    "best": {
+     "name": "Shin Megami Tensei III: Nocturne HD Remaster (PS4, Steam)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "The 2020 HD Remaster of Nocturne (2021 in the West) on PS4, Switch and Steam. It adds partial voice acting, a free Merciful difficulty and chosen skill inheritance, but stays at 30fps, compresses the music and sells the Dante content as DLC (https://www.rpgsite.net/review/11141-shin-megami-tensei-iii-nocturne-hd-remaster-review). The PS4 or Steam version is the best way to play Nocturne today; see the Nocturne entry for the full comparison.",
+    "pros": [
+     "The only version on sale today, in HD.",
+     "Merciful mode and skill inheritance choice lower the barrier for newcomers."
+    ],
+    "cons": [
+     "A thin remaster: 30fps, compressed music, paid DLC for old content."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei III: Nocturne HD Remaster (PS4, Steam)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Adds partial English and Japanese voice acting, a free Merciful difficulty and lets you choose which skills a fused demon inherits (https://www.rpgsite.net/review/11141-shin-megami-tensei-iii-nocturne-hd-remaster-review; https://www.rpgsite.net/news/10368-atlus-outlines-dlc-offerings-for-shin-megami-tensei-iii-nocturne-hd-remaster).",
+       "Still sold, in HD, and runs at a steadier 30fps than the Switch version (https://gamingbolt.com/shin-megami-tensei-3-nocturne-hd-remaster-is-locked-to-30-fps-on-ps4-pc)."
+      ],
+      "cons": [
+       "Locked to 30fps even on PC, with heavily compressed battle music and a camera flicker after talking to people or opening chests (https://www.rpgsite.net/review/11141-shin-megami-tensei-iii-nocturne-hd-remaster-review).",
+       "Dante's Maniax content, free in the Western PS2 release, is paid DLC here (https://www.nintendolife.com/news/2020/08/devil_may_crys_dante_returns_as_dlc_in_the_shin_megami_tensei_iii_remaster).",
+       "Push Square called it a barebones remaster and gave it 7/10 (https://www.pushsquare.com/reviews/ps4/shin_megami_tensei_iii_nocturne_hd_remaster)."
+      ],
+      "verdict": "The default pick: the easiest version to buy, with real quality-of-life gains, if you accept the 30fps cap and the DLC split.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei III: Nocturne HD Remaster (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the PS4 and Steam versions, portable.",
+       "On Switch 2 it boots almost twice as fast and slows down less, though there is no native version or patch (https://www.rpgsite.net/feature/18123-shin-megami-tensei-v-vengeance-nintendo-switch-2-performance-graphics-upgrade-smt-5-iii-nocturne-hd-remaster)."
+      ],
+      "cons": [
+       "On the original Switch it often struggles, with jittery cutscenes and battle slowdown (https://nintendoworldreport.com/review/57187/shin-megami-tensei-iii-nocturne-switch-review)."
+      ],
+      "verdict": "Fine on Switch 2 or for handheld play; on an original Switch, the PS4 or Steam version runs better.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Nocturne / Lucifer's Call (PS2)",
+      "platforms": [
+       "PS2",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The Western PS2 release is based on Nocturne Maniax, so Dante is included at no extra cost; the US version came to PS3 as a PS2 Classic in 2014 (https://www.gematsu.com/2014/05/shin-megami-tensei-nocturne-coming-psn-today).",
+       "Uncompressed original soundtrack."
+      ],
+      "cons": [
+       "No voice acting, no Merciful difficulty and no choice over skill inheritance.",
+       "Standard definition, and the PS2 discs are now collector priced."
+      ],
+      "verdict": "For purists who want the Dante version without paying for DLC, on original hardware or a PS3.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei III: Nocturne / Maniax / Chronicle Edition (Japanese PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2003 original, the 2004 Maniax version and the Chronicle Edition, a pack-in with a limited edition of Devil Summoner 2 that swaps Dante for Raidou (https://primagames.com/tips/why-shin-megami-tensei-3-dante-paid-dlc)."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 72672,
+    "best": {
+     "name": "Shin Megami Tensei: Imagine (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "An online game for PC, launched in Japan in 2007 and in the West at the end of 2008. Western servers closed in January 2014 and Japanese ones in May 2016 (https://megatenwiki.com/wiki/Shin_Megami_Tensei:_Imagine). The New Moon fan server opened in 2023 and claims informal approval from Atlus community support, which RPG Site could not confirm, while Atlus sued over another private server (https://www.rpgsite.net/feature/15517-a-broken-world-preserved-shin-megami-tensei-imagine-mmorpg-preservation; https://gamerant.com/shin-megami-tensei-imagine-fan-servers-shut-down-atlus-lawsuit/).",
+    "pros": [
+     "The only Shin Megami Tensei MMO, with demon partners and a post-apocalyptic Tokyo."
+    ],
+    "cons": [
+     "No official way to play it since 2016."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Imagine (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; the official servers are closed.",
+      "avoid": null
+     }
+    ],
+    "skip": "Officially dead since 2016; only fan servers remain.",
+    "requires": null
+   },
+   {
+    "game_id": 15467,
+    "best": {
+     "name": "Shin Megami Tensei: Strange Journey Redux (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A UN expedition flies into the Schwarzwelt, a spreading void over Antarctica, and you command a team that captures, studies and fuses demons. It is a first-person dungeon crawler with heavy map puzzles, darker and stricter than the numbered games. Redux on 3DS is the better version by a wide margin.",
+    "pros": [
+     "A tight science-fiction setting and some of the series' best dungeon design.",
+     "Alignment choices with real weight."
+    ],
+    "cons": [
+     "Punishing difficulty and maze puzzles that will frustrate some players."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Strange Journey Redux (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds a new character, Alex, a new dungeon (the Womb of Grief), three new endings, about 30 new demons and new missions (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release).",
+       "Big quality-of-life gains: save anywhere, 18 demon slots instead of 12, choosable inherited skills, dash, free healing at base, skippable battle animations and detailed maps of other floors (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release).",
+       "New art by Masayuki Doi, Japanese voice acting and three difficulty levels you can switch at any time (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release).",
+       "Plays on any 3DS, with an English release; Siliconera found the new presentation makes the setting feel more like a real place (https://www.siliconera.com/shin-megami-tensei-strange-journey-redux-alterations-affect-ambiance/)."
+      ],
+      "cons": [
+       "The 3DS eShop closed in March 2023, so it is now a physical-only purchase (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023)."
+      ],
+      "verdict": "The version to play: more content and far kinder to play than the DS original.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Strange Journey (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 2009 original, with Kazuma Kaneko's original character art and no added subplot.",
+       "Also plays on a 3DS."
+      ],
+      "cons": [
+       "Save points only, 12 demon slots, slower battles and no difficulty choice (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release).",
+       "Missing the Womb of Grief and its three endings."
+      ],
+      "verdict": "Only if you prefer the original art and want the game exactly as first released.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 27959,
+    "best": {
+     "name": "Shin Megami Tensei: Strange Journey Redux (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2017 3DS remake of Strange Journey adds a new character, a new dungeon, three endings, about 30 demons and many comfort features (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release). It is the best version; see the Strange Journey entry for the full comparison.",
+    "pros": [
+     "Everything from the original plus new content and modern conveniences."
+    ],
+    "cons": [
+     "The Alex subplot is a bolt-on to a story that worked without her."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Strange Journey Redux (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds a new character, Alex, a new dungeon (the Womb of Grief), three new endings, about 30 new demons and new missions (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release).",
+       "Big quality-of-life gains: save anywhere, 18 demon slots instead of 12, choosable inherited skills, dash, free healing at base, skippable battle animations and detailed maps of other floors (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release).",
+       "New art by Masayuki Doi, Japanese voice acting and three difficulty levels you can switch at any time (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release).",
+       "Plays on any 3DS, with an English release; Siliconera found the new presentation makes the setting feel more like a real place (https://www.siliconera.com/shin-megami-tensei-strange-journey-redux-alterations-affect-ambiance/)."
+      ],
+      "cons": [
+       "The 3DS eShop closed in March 2023, so it is now a physical-only purchase (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023)."
+      ],
+      "verdict": "The version to play: more content and far kinder to play than the DS original.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Strange Journey (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 2009 original, with Kazuma Kaneko's original character art and no added subplot.",
+       "Also plays on a 3DS."
+      ],
+      "cons": [
+       "Save points only, 12 demon slots, slower battles and no difficulty choice (https://rpgsite.net/preview/7135-shin-megami-tensei-strange-journey-redux-changes-and-additions-in-the-re-release).",
+       "Missing the Womb of Grief and its three endings."
+      ],
+      "verdict": "Only if you prefer the original art and want the game exactly as first released.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6886,
+    "best": {
+     "name": "Shin Megami Tensei IV (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Flynn, a young Samurai of the medieval kingdom of Mikado, descends into a ruined Tokyo below and has to choose between Law, Chaos and neither. It brought back the overworld map, uses Press Turn combat with the Smirk state that makes your hits nearly certain criticals and enemy attacks likely to miss, and lets you save anywhere (https://www.siliconera.com/shin-megami-tensei-iv-tips-for-the-aspiring-samurai/). No port has been announced as of late 2026 (https://noobfeed.com/news/atlus-rpg-lineup-persona-6).",
+    "pros": [
+     "Saving anywhere and Charon's retry option make its difficulty fair.",
+     "A great reveal early on and a large, varied Tokyo to explore."
+    ],
+    "cons": [
+     "The Tokyo overworld map is confusing to navigate.",
+     "Stuck on 3DS, which only sells physically now."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei IV (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; physical only since the 3DS eShop closed in March 2023 (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Recruit demons rather than buying them back from the Compendium, which gets expensive, and sell relics for money (https://www.siliconera.com/shin-megami-tensei-iv-tips-for-the-aspiring-samurai/).",
+     "Keep two saves: one somewhere safe and one deep in the current dungeon (same source).",
+     "Spread Recarm across several demons and always carry an area-attack spell (same source)."
+    ]
+   },
+   {
+    "game_id": 19329,
+    "best": {
+     "name": "Shin Megami Tensei IV: Apocalypse (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A 2016 follow-up set in the same Tokyo as IV, with a new hero, Nanashi, a larger party focus and a more character-driven story. It is 3DS only and no port has been announced (https://noobfeed.com/news/atlus-rpg-lineup-persona-6). A Sega Bits beginner's guide covers its changes to IV's systems (https://segabits.com/blog/2016/09/20/shin-megami-tensei-iv-apocalypse-beginners-guide/).",
+    "pros": [
+     "Refines IV's combat and is easier to navigate.",
+     "Best played straight after IV, whose world it reuses."
+    ],
+    "cons": [
+     "Reuses a lot of IV's map and assets.",
+     "A friendlier, anime-style cast that not every series fan likes."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei IV: Apocalypse (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; physical only since the 3DS eShop closed (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 26775,
+    "best": {
+     "name": "Shin Megami Tensei V: Vengeance (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A student in present-day Tokyo fuses with a mysterious being, becomes the Nahobino and is sent into Da'at, a desert Tokyo in a war between angels and demons. Open areas full of demons, Press Turn combat and the series' best demon models. Vengeance (2024) contains the whole original plus a second full route, Canon of Vengeance, and many fixes, and the original was delisted when it launched (https://gematsu.com/2024/05/shin-megami-tensei-v-and-all-dlc-to-be-delisted-on-june-13). Play Vengeance, ideally on PS5, Xbox Series or PC.",
+    "pros": [
+     "Exploration of big open areas full of secrets.",
+     "Fast, demanding Press Turn combat with a huge demon roster."
+    ],
+    "cons": [
+     "The original route's story is thin; Vengeance's new route is stronger.",
+     "Switch versions look soft and fuzzy."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei V: Vengeance (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Contains the original story (Canon of Creation) plus a full alternate route, Canon of Vengeance, with new villains (the Qadistu) and a new party member, Yoko Hiromine (https://nintendolife.com/reviews/nintendo-switch/shin-megami-tensei-v-vengeance).",
+       "Adds save anywhere, Magatsuhi Rails, the Demon Haunt, demon side quests, a new dungeon and areas, a level cap of 150 and a Godborn difficulty (https://blog.playstation.com/2024/06/04/shin-megami-tensei-v-vengeance-launches-june-14-on-ps5-and-ps4-full-details-on-enhanced-gameplay/).",
+       "On these systems the frame-rate drops of the Switch versions are largely gone (https://vip-develop.dotesports.com/?p=1260950)."
+      ],
+      "cons": [
+       "The original game and its DLC were delisted when Vengeance launched, so there is no cheaper base version to buy digitally (https://gematsu.com/2024/05/shin-megami-tensei-v-and-all-dlc-to-be-delisted-on-june-13)."
+      ],
+      "verdict": "The definitive version, best played on PS5, Xbox Series or PC.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei V: Vengeance (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the other Vengeance versions, portable.",
+       "Holds a steady 30fps (https://nintendolife.com/reviews/nintendo-switch/shin-megami-tensei-v-vengeance), and on Switch 2 it hitches less through backward compatibility (https://www.rpgsite.net/feature/18123-shin-megami-tensei-v-vengeance-nintendo-switch-2-performance-graphics-upgrade-smt-5-iii-nocturne-hd-remaster)."
+      ],
+      "cons": [
+       "Fuzzy resolution and pop-in, no better looking than the 2021 original (https://nintendolife.com/reviews/nintendo-switch/shin-megami-tensei-v-vengeance).",
+       "No Switch 2 Edition or patch (https://www.rpgsite.net/feature/18123-shin-megami-tensei-v-vengeance-nintendo-switch-2-performance-graphics-upgrade-smt-5-iii-nocturne-hd-remaster)."
+      ],
+      "verdict": "Pick it for handheld play or if Nintendo is your only system.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei V (Switch, 2021)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The original release; Digital Foundry looked at its performance at launch (https://www.nintendolife.com/news/2021/12/digital-foundry-gives-its-assessment-of-shin-megami-tensei-v)."
+      ],
+      "cons": [
+       "Only the Canon of Creation route, no Yoko, no save anywhere, and delisted with its DLC in June 2024 (https://gematsu.com/2024/05/shin-megami-tensei-v-and-all-dlc-to-be-delisted-on-june-13)."
+      ],
+      "verdict": "Only if a cheap used copy turns up and you want the shorter original.",
+      "avoid": "Superseded: Vengeance contains everything in it and more."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Carry Spyglasses to see enemy weaknesses and build a party that covers every element (https://nintendoeverything.com/10-tips-for-getting-started-in-shin-megami-tensei-v-vengeance/).",
+     "Unlock the Divine Amalgamation miracle early so you can change the Nahobino's resistances with Essences (same source).",
+     "When recruiting, offer items rather than Macca, and do the side quests for experience (same source)."
+    ]
+   },
+   {
+    "game_id": 287850,
+    "best": {
+     "name": "Shin Megami Tensei V: Vengeance (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2024 expanded version of Shin Megami Tensei V on every current platform: the original route plus the new Canon of Vengeance, save anywhere, rails, a new dungeon and a level cap of 150 (https://blog.playstation.com/2024/06/04/shin-megami-tensei-v-vengeance-launches-june-14-on-ps5-and-ps4-full-details-on-enhanced-gameplay/). Nintendo Life gave it 9/10 (https://nintendolife.com/reviews/nintendo-switch/shin-megami-tensei-v-vengeance). The PS5, Xbox Series or PC version runs best; see the Shin Megami Tensei V entry for the full comparison.",
+    "pros": [
+     "Two full routes, each about 80 hours (https://nintendolife.com/reviews/nintendo-switch/shin-megami-tensei-v-vengeance).",
+     "Many fixes to the original's balance and comfort."
+    ],
+    "cons": [
+     "Same soft visuals as the original on Switch."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei V: Vengeance (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Contains the original story (Canon of Creation) plus a full alternate route, Canon of Vengeance, with new villains (the Qadistu) and a new party member, Yoko Hiromine (https://nintendolife.com/reviews/nintendo-switch/shin-megami-tensei-v-vengeance).",
+       "Adds save anywhere, Magatsuhi Rails, the Demon Haunt, demon side quests, a new dungeon and areas, a level cap of 150 and a Godborn difficulty (https://blog.playstation.com/2024/06/04/shin-megami-tensei-v-vengeance-launches-june-14-on-ps5-and-ps4-full-details-on-enhanced-gameplay/).",
+       "On these systems the frame-rate drops of the Switch versions are largely gone (https://vip-develop.dotesports.com/?p=1260950)."
+      ],
+      "cons": [
+       "The original game and its DLC were delisted when Vengeance launched, so there is no cheaper base version to buy digitally (https://gematsu.com/2024/05/shin-megami-tensei-v-and-all-dlc-to-be-delisted-on-june-13)."
+      ],
+      "verdict": "The definitive version, best played on PS5, Xbox Series or PC.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei V: Vengeance (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the other Vengeance versions, portable.",
+       "Holds a steady 30fps (https://nintendolife.com/reviews/nintendo-switch/shin-megami-tensei-v-vengeance), and on Switch 2 it hitches less through backward compatibility (https://www.rpgsite.net/feature/18123-shin-megami-tensei-v-vengeance-nintendo-switch-2-performance-graphics-upgrade-smt-5-iii-nocturne-hd-remaster)."
+      ],
+      "cons": [
+       "Fuzzy resolution and pop-in, no better looking than the 2021 original (https://nintendolife.com/reviews/nintendo-switch/shin-megami-tensei-v-vengeance).",
+       "No Switch 2 Edition or patch (https://www.rpgsite.net/feature/18123-shin-megami-tensei-v-vengeance-nintendo-switch-2-performance-graphics-upgrade-smt-5-iii-nocturne-hd-remaster)."
+      ],
+      "verdict": "Pick it for handheld play or if Nintendo is your only system.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei V (Switch, 2021)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The original release; Digital Foundry looked at its performance at launch (https://www.nintendolife.com/news/2021/12/digital-foundry-gives-its-assessment-of-shin-megami-tensei-v)."
+      ],
+      "cons": [
+       "Only the Canon of Creation route, no Yoko, no save anywhere, and delisted with its DLC in June 2024 (https://gematsu.com/2024/05/shin-megami-tensei-v-and-all-dlc-to-be-delisted-on-june-13)."
+      ],
+      "verdict": "Only if a cheap used copy turns up and you want the shorter original.",
+      "avoid": "Superseded: Vengeance contains everything in it and more."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "On the Vengeance route, invest in resistance to charm (https://kotaku.com/shin-megami-tensei-v-vengeance-tips-beginners-1851540628)."
+    ]
+   },
+   {
+    "game_id": 23088,
+    "best": {
+     "name": "Shin Megami Tensei: Devil Summoner (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A 1995 Saturn game that started the Devil Summoner line: a young man in the city of Hirasaki takes over a dead detective's body and solves demon cases. It is a first-person dungeon crawler with negotiation and fusion. Neither version had an official English release (https://www.gameskinny.com/news/first-two-megami-tensei-games-finally-playable-in-english/).",
+    "pros": [
+     "A detective story in a modern city, unusual for the time."
+    ],
+    "cons": [
+     "No official English release."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Devil Summoner (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "The 2005 port of the Saturn game, portable and easier to find."
+      ],
+      "cons": [
+       "Japanese only; what it changes over the Saturn game was not confirmed."
+      ],
+      "verdict": "The more practical way to play it in Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Devil Summoner (Saturn)",
+      "platforms": [
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "The 1995 original."
+      ],
+      "cons": [
+       "Japanese only and needs a Japanese Saturn."
+      ],
+      "verdict": "For Saturn collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japanese only; Soul Hackers, its follow-up, is the Devil Summoner game to play in English.",
+    "requires": null
+   },
+   {
+    "game_id": 6883,
+    "best": {
+     "name": "Devil Summoner: Soul Hackers (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "A cyberpunk first-person RPG from 1997 about a hacker group in Amami City, a city wired into a virtual world called Paradigm X, and the demons using it to harvest souls. Its demons are kept in a gun-shaped computer, and their loyalty changes how they obey in battle.",
+    "pros": [
+     "A great 1990s cyberpunk mood and likeable cast.",
+     "Demon loyalty adds personality to every party member."
+    ],
+    "cons": [
+     "Slow, maze-like dungeons from its Saturn origins."
+    ],
+    "versions": [
+     {
+      "name": "Devil Summoner: Soul Hackers (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "The only English release (2013). It adds near-complete voice acting, difficulty settings, full maps on the touchscreen and Nemechi, a StreetPass pet that unlocks special demons (https://www.gamespot.com/reviews/devil-summoner-soul-hackers-review/1900-6407296/)."
+      ],
+      "cons": [
+       "Visuals are largely unchanged from the 1990s (same source).",
+       "Physical only since the 3DS eShop closed (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Devil Summoner: Soul Hackers (Saturn, PS1)",
+      "platforms": [
+       "Saturn",
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The 1997 Saturn original and the 1999 PS1 port (https://www.gamespot.com/reviews/devil-summoner-soul-hackers-review/1900-6407296/)."
+      ],
+      "cons": [
+       "Japanese only, unvoiced and without the 3DS maps and difficulty options."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 18227,
+    "best": {
+     "name": "Shin Megami Tensei: Digital Devil Saga (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A tribe of warriors in the Junkyard, a grey world of endless war, suddenly gain hearts and the power to turn into demons that eat their enemies. A party-based RPG with Nocturne's Press Turn combat, a Mantra skill grid and a tight, linear story told over two games. One of the best things the series has made and best played straight into Digital Devil Saga 2.",
+    "pros": [
+     "Press Turn combat with a fixed, well-written party.",
+     "A short, focused story with a strong ending hook."
+    ],
+    "cons": [
+     "Linear corridors and a lot of backtracking.",
+     "Only half a story without part 2."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Digital Devil Saga (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The original 2004 release, sold in Europe by Ghostlight as well as in North America."
+      ],
+      "cons": [
+       "Original discs are now collector priced."
+      ],
+      "verdict": "The standard way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Digital Devil Saga (PS2 Classic, PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "A digital release of the PS2 game for PS3 in North America in 2014, with a European release promised by Ghostlight (https://archive.rpgamer.com/news/Q2-2014/052314b.html)."
+      ],
+      "cons": [
+       "Same game emulated on PS3, with no upgrades.",
+       "No PS4, PS5, PC or Switch version was found."
+      ],
+      "verdict": "The cheaper digital option on a PS3.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Save often; the official hints page from the European publisher stresses it (https://digitaldevilsaga.ghostlight.uk.com/hints.php).",
+     "Don't spend money on ammo: few enemies are weak to guns and you find plenty (same source).",
+     "Only learn the Mantras you need, because costs climb steeply on the grid (same source)."
+    ]
+   },
+   {
+    "game_id": 18229,
+    "best": {
+     "name": "Shin Megami Tensei: Digital Devil Saga 2 (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "The second half of Digital Devil Saga: the tribe leaves the Junkyard for a ruined Earth under a deadly black sun. It keeps the first game's systems and finishes its story, and many fans rank it above part 1.",
+    "pros": [
+     "Completes the story with one of the series' best endings.",
+     "Better pacing and harder, more interesting bosses than part 1."
+    ],
+    "cons": [
+     "Makes little sense without the first game."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Digital Devil Saga 2 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The 2005 original."
+      ],
+      "cons": [
+       "Original discs are collector priced."
+      ],
+      "verdict": "The standard way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Digital Devil Saga 2 (PS2 Classic, PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Released digitally on PS3 in North America in June 2014 (https://gematsu.com/2014/06/shin-megami-tensei-digital-devil-saga-2-coming-psn; https://www.giantbomb.com/shin-megami-tensei-digital-devil-saga-2/3030-1914/releases/)."
+      ],
+      "cons": [
+       "No upgrades over the PS2 game, and PS3 only."
+      ],
+      "verdict": "The cheaper digital option on a PS3.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 20640,
+    "best": {
+     "name": "Raidou Remastered: The Mystery of the Soulless Army (PS5, Switch 2, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Switch 2",
+      "Xbox Series",
+      "Steam",
+      "PS4",
+      "Switch",
+      "Xbox One"
+     ]
+    },
+    "why": "Raidou Kuzunoha, a teenage Devil Summoner in an alternate 1931 Tokyo, works for a detective agency on a case involving a kidnapped girl and soldiers made of nothing. The 2006 PS2 game had simple real-time battles and random encounters; the 2025 Raidou Remastered rebuilds the combat on the sequel's system, removes random encounters and adds English voices (https://www.pcgamer.com/games/rpg/raidou-remastered-is-more-of-a-remake-with-a-hugely-overhauled-combat-system-and-no-more-random-encounters). Play the remaster.",
+    "pros": [
+     "The Taisho-era Tokyo setting is unique in the series.",
+     "Demons help solve investigations outside battle, not just fight."
+    ],
+    "cons": [
+     "A short, simple game by series standards."
+    ],
+    "versions": [
+     {
+      "name": "Raidou Remastered: The Mystery of the Soulless Army (PS5, Switch 2, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Switch 2",
+       "Xbox Series",
+       "Steam",
+       "PS4",
+       "Switch",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "More a light remake than a remaster: real-time combat rebuilt on the Raidou 2 system with free movement, jumping and dodging, and no random encounters (https://www.pcgamer.com/games/rpg/raidou-remastered-is-more-of-a-remake-with-a-hugely-overhauled-combat-system-and-no-more-random-encounters; https://gamermatters.com/raidou-remastered-the-mystery-of-the-soulless-army-will-use-the-second-games-combat-system/).",
+       "Adds an English voice cast, save anywhere, an objectives screen and updated demon visuals (https://gematsu.com/2025/04/raidou-remastered-the-mystery-of-the-soulless-army-english-voice-cast-announced-quality-of-life-changes-and-combat-videos).",
+       "Released June 2025 on every current platform, including a Switch 2 version (https://gematsu.com/2025/04/raidou-remastered-the-mystery-of-the-soulless-army-english-voice-cast-announced-quality-of-life-changes-and-combat-videos)."
+      ],
+      "cons": [
+       "Demon recruitment now happens mid-battle and only for demons at or below your level, which changes how the original played (https://www.pcgamer.com/games/rpg/raidou-remastered-is-more-of-a-remake-with-a-hugely-overhauled-combat-system-and-no-more-random-encounters)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Devil Summoner: Raidou Kuzunoha vs. The Soulless Army (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2006 original, with its random encounters and simpler real-time battles intact."
+      ],
+      "cons": [
+       "Clunkier combat than the remaster, no voice acting, and save points only.",
+       "Only on PS2 discs."
+      ],
+      "verdict": "For people who want the original design.",
+      "avoid": "Superseded by the remaster for almost everyone."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Recruit demons at or below your level and keep a healer and a support demon in the stock (https://noobfeed.com/articles/raidou-remastered-the-mystery-of-the-soulless-army-guide-beginners-guide).",
+     "Put Raidou's stat points into Magic, which lowers MAG costs, and sell Sake rather than drink it (same source)."
+    ]
+   },
+   {
+    "game_id": 21192,
+    "best": {
+     "name": "Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Raidou's second case, in a mountain village and back in Tokyo, fixes most of the first game's weaknesses: the smoother combat system that the first game's remaster later borrowed, and a more involved story. A 2024 Steam data leak pointed to an HD collection of both games, but only the first was remade (https://www.gematsu.com/2024/09/steam-achievements-update-suggests-shin-megami-tensei-devil-summoner-raidou-kuzunoha-hd-collection-planned), and the original director has said he hopes the series continues (https://gamesradar.com/games/jrpg/shin-megami-tenseis-overlooked-action-spin-off-is-coming-back-this-summer-after-almost-20-years-and-the-og-jrpgs-director-hopes-things-dont-end-here).",
+    "pros": [
+     "Clearly the better of the two original Raidou games.",
+     "A longer, more personal story for Raidou and Gouto."
+    ],
+    "cons": [
+     "Not re-released on any modern system yet."
+    ],
+    "versions": [
+     {
+      "name": "Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The 2008 original, with the better combat that the first game's remaster borrows (https://gamermatters.com/raidou-remastered-the-mystery-of-the-soulless-army-will-use-the-second-games-combat-system/)."
+      ],
+      "cons": [
+       "PS2 discs only in the West, at collector prices."
+      ],
+      "verdict": "The version to play until a remaster arrives.",
+      "avoid": null
+     },
+     {
+      "name": "Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon (PS2 Classic, PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "A 2014 digital re-release of the PS2 game (https://www.gematsu.com/tag/shin-megami-tensei-devil-summoner-2-raidou-kuzunoha-vs-king-abaddon)."
+      ],
+      "cons": [
+       "Same game, PS3 only, no upgrades."
+      ],
+      "verdict": "A cheaper digital option on a PS3.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6884,
+    "best": {
+     "name": "Shin Megami Tensei: Devil Survivor Overclocked (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Tokyo's Yamanote line is sealed off and a group of teenagers with demon-summoning COMPs have seven days to survive. A tactics RPG on a grid where each fight drops into short Press Turn-style exchanges, while the hero can see how many days the people around him have left to live. Overclocked on 3DS is the better version.",
+    "pros": [
+     "A tense seven-day structure with five routes.",
+     "Fast, inventive mix of tactics and demon fusion."
+    ],
+    "cons": [
+     "Hard spikes on some routes and a steep early learning curve."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Devil Survivor Overclocked (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds full voice acting with an English dub, an easy difficulty, an eighth day on three of the five routes, more demons (150 against 130), a compendium, sharper art and a remastered soundtrack (https://megatenwiki.com/wiki/Devil_Survivor_Overclocked; https://www.siliconera.com/after-the-8th-day-in-shin-megami-tensei-devil-survivor-overclocked/).",
+       "Released in Europe too, in 2013 (https://megatenwiki.com/wiki/Devil_Survivor_Overclocked)."
+      ],
+      "cons": [
+       "Physical only since the 3DS eShop closed in March 2023 (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Devil Survivor (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 2009 original; the story and battle system are the same."
+      ],
+      "cons": [
+       "No voices, no eighth day, fewer demons and no easy mode."
+      ],
+      "verdict": "Skip unless you only have a DS.",
+      "avoid": "Overclocked contains all of it and more."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6885,
+    "best": {
+     "name": "Shin Megami Tensei: Devil Survivor 2 Record Breaker (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Survivors of a sudden apocalypse in Japan fight seven alien invaders called the Septentriones while trying to keep the cast alive. Same tactics system as the first game with Fate (relationship) events. Record Breaker adds a whole second story arc.",
+    "pros": [
+     "Polished tactics combat and a likeable cast.",
+     "Record Breaker's Triangulum arc nearly doubles the game."
+    ],
+    "cons": [
+     "The Septentriones fights can feel like puzzles with one solution."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Devil Survivor 2 Record Breaker (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds the Triangulum arc, a standalone second story with its own endings and new Fate events, more than a playable epilogue (https://www.rpgsite.net/preview/4238-what-s-new-in-shin-megami-tensei-devil-surivivor-2-record-breaker).",
+       "Fully voiced cutscenes (can be turned off), released in North America and Europe in 2015 (same source); RPGFan review: https://www.rpgfan.com/review/shin-megami-tensei-devil-survivor-2-record-breaker."
+      ],
+      "cons": [
+       "Physical only since the 3DS eShop closed (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Shin Megami Tensei: Devil Survivor 2 (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 2011 original, the same main story."
+      ],
+      "cons": [
+       "No Triangulum arc and no voice acting."
+      ],
+      "verdict": "Only if Record Breaker is out of reach.",
+      "avoid": "Record Breaker includes the full original story."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 20384,
+    "best": {
+     "name": "Jack Bros. (Virtual Boy - Nintendo Classics)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "A short 1995 Virtual Boy action game in which Jack Frost, Jack O'Lantern or Jack the Ripper races through timed floors back to the fairy world. The only Megami Tensei game released in English on Virtual Boy.",
+    "pros": [
+     "Quick, arcade-like runs with three characters to choose from."
+    ],
+    "cons": [
+     "Very short and simple."
+    ],
+    "versions": [
+     {
+      "name": "Jack Bros. (Virtual Boy - Nintendo Classics)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Added to Switch Online + Expansion Pack on 14 May 2026 (https://www.nintendolife.com/news/2026/05/nintendo-expands-switch-onlines-virtual-boy-library-with-five-more-games; https://www.gematsu.com/2025/09/virtual-boy-nintendo-classics-announced-for-nintendo-switch-online-expansion-pack)."
+      ],
+      "cons": [
+       "Needs Nintendo's Virtual Boy headset accessory to play as designed (same source)."
+      ],
+      "verdict": "The practical way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Jack Bros. (Virtual Boy)",
+      "platforms": [
+       "Virtual Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The 1995 original cartridge."
+      ],
+      "cons": [
+       "Rare and expensive, and needs Virtual Boy hardware."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Switch Online + Expansion Pack and Nintendo's Virtual Boy accessory for the Switch release."
+   },
+   {
+    "game_id": 49830,
+    "best": {
+     "name": "Revelations: The Demon Slayer (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A fantasy spin-off for younger players: a boy studying Gaia magic sets out to save a world of monsters. It keeps demon negotiation and fusion but drops the modern setting.",
+    "pros": [
+     "A gentle, short introduction to demon recruiting."
+    ],
+    "cons": [
+     "Simple and plain next to the main games."
+    ],
+    "versions": [
+     {
+      "name": "Revelations: The Demon Slayer (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [
+       "The 1999 Game Boy Color remake, released in English by Atlus USA (https://en.wikipedia.org/wiki/Megami_Tensei_Gaiden:_Last_Bible)."
+      ],
+      "cons": [
+       "No modern re-release was found; cartridge only."
+      ],
+      "verdict": "The only English option.",
+      "avoid": null
+     },
+     {
+      "name": "Megami Tensei Gaiden: Last Bible (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The 1992 original."
+      ],
+      "cons": [
+       "Japanese only and superseded by the colour remake."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     },
+     {
+      "name": "Megami Tensei Gaiden: Last Bible (Game Gear)",
+      "platforms": [
+       "Game Gear"
+      ],
+      "best": false,
+      "pros": [
+       "A 1994 Game Gear version, included on the Japanese Game Gear Micro in 2020 (https://en.wikipedia.org/wiki/Megami_Tensei_Gaiden:_Last_Bible; https://hardcoregaming101.net/megaten/lastbible.htm)."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": "A mild handheld fantasy RPG; worth it only for series completists.",
+    "requires": null
+   },
+   {
+    "game_id": 191738,
+    "best": {
+     "name": "Soul Hackers 2 (PS5, PS4, Xbox, Steam)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Xbox Series",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "A 2022 follow-up in name to Soul Hackers: Ringo, an AI agent, revives dead Devil Summoners to stop the end of the world. Press Turn-style Stack combat and a Persona-like social side. Sega said sales fell short, and players criticised its day-one DLC (https://gamerant.com/soul-hackers-2-sales-below-expectations/; https://inverse.com/gaming/soul-hackers-2-day-one-dlc-is-bad-business).",
+    "pros": [
+     "Stylish, quick and approachable; a good 30-hour RPG.",
+     "Likeable cast."
+    ],
+    "cons": [
+     "Repetitive dungeons, especially the Soul Matrix.",
+     "A small demon roster by series standards."
+    ],
+    "versions": [
+     {
+      "name": "Soul Hackers 2 (PS5, PS4, Xbox, Steam)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The same game on every platform; there is no Switch version (https://www.nintendolife.com/news/2022/02/atlus-announces-soul-hackers-2-but-its-not-coming-to-switch).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 74492,
+    "best": {
+     "name": "Shin Megami Tensei: Synchronicity Prologue (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "A free 2D action game for PC from 2017 starring Jack Frost and Jack O'Lantern, made by Krobon's Ladybug team after a joke side-scrolling clip in a Strange Journey Redux trailer. It was only downloadable from 16 October to 24 December 2017 (https://gematsu.com/2017/10/shin-megami-tensei-synchronicity-prologue-side-scroller-pc-released-free-download).",
+    "pros": [
+     "A well-made small Metroidvania with Megami Tensei demons."
+    ],
+    "cons": [
+     "Short, and no longer officially available."
+    ],
+    "versions": [
+     {
+      "name": "Shin Megami Tensei: Synchronicity Prologue (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; no longer officially downloadable.",
+      "avoid": null
+     }
+    ],
+    "skip": "A free promotional game that can no longer be downloaded officially.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Best first, then backwards",
+    "preferred": true,
+    "preferred_why": "The main games share themes but not stories, and the pre-2003 games are Japanese only and have aged hard. Starting with the most modern, most comfortable games and working back means the difficulty and old design come once you already love the series.",
+    "why": "From the most approachable English releases to the older and harder ones, ending with the Japan-only classics.",
+    "games": [
+     {
+      "game_id": 287850,
+      "note": "Start here, ideally on PS5, Xbox Series or PC."
+     },
+     {
+      "game_id": 20640,
+      "note": "The Raidou remaster, a short and friendly detour."
+     },
+     {
+      "game_id": 6884,
+      "note": "Overclocked on 3DS."
+     },
+     {
+      "game_id": 336392,
+      "note": "The HD Remaster."
+     },
+     {
+      "game_id": 18227,
+      "note": null
+     },
+     {
+      "game_id": 18229,
+      "note": "Straight after part 1."
+     },
+     {
+      "game_id": 6886,
+      "note": null
+     },
+     {
+      "game_id": 19329,
+      "note": "Right after IV."
+     },
+     {
+      "game_id": 15467,
+      "note": "Redux on 3DS."
+     },
+     {
+      "game_id": 6885,
+      "note": "Record Breaker on 3DS."
+     },
+     {
+      "game_id": 6883,
+      "note": "3DS version."
+     },
+     {
+      "game_id": 21192,
+      "note": null
+     },
+     {
+      "game_id": 191738,
+      "note": null
+     },
+     {
+      "game_id": 21074,
+      "note": "PS1 version with the fan translation."
+     },
+     {
+      "game_id": 23879,
+      "note": null
+     },
+     {
+      "game_id": 79726,
+      "note": null
+     },
+     {
+      "game_id": 23880,
+      "note": "Kyuuyaku, for Megami Tensei I and II."
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games and the notable spin-offs in the order they first came out, remakes at their own year.",
+    "games": [
+     {
+      "game_id": 136113,
+      "note": "1987, Japanese computers."
+     },
+     {
+      "game_id": 5081,
+      "note": "1987, Famicom."
+     },
+     {
+      "game_id": 48656,
+      "note": "1990."
+     },
+     {
+      "game_id": 21074,
+      "note": "1992."
+     },
+     {
+      "game_id": 49830,
+      "note": "1992, Game Boy."
+     },
+     {
+      "game_id": 23879,
+      "note": "1994."
+     },
+     {
+      "game_id": 79726,
+      "note": "1994."
+     },
+     {
+      "game_id": 23880,
+      "note": "1995, remake of I and II."
+     },
+     {
+      "game_id": 20384,
+      "note": "1995, Virtual Boy."
+     },
+     {
+      "game_id": 23088,
+      "note": "1995, Saturn."
+     },
+     {
+      "game_id": 6883,
+      "note": "1997."
+     },
+     {
+      "game_id": 6050,
+      "note": "2002, Xbox."
+     },
+     {
+      "game_id": 336392,
+      "note": "2003."
+     },
+     {
+      "game_id": 18227,
+      "note": "2004."
+     },
+     {
+      "game_id": 18229,
+      "note": "2005."
+     },
+     {
+      "game_id": 20640,
+      "note": "2006."
+     },
+     {
+      "game_id": 72672,
+      "note": "2007, online."
+     },
+     {
+      "game_id": 21192,
+      "note": "2008."
+     },
+     {
+      "game_id": 15467,
+      "note": "2009."
+     },
+     {
+      "game_id": 6884,
+      "note": "2009."
+     },
+     {
+      "game_id": 6885,
+      "note": "2011."
+     },
+     {
+      "game_id": 6886,
+      "note": "2013."
+     },
+     {
+      "game_id": 19329,
+      "note": "2016."
+     },
+     {
+      "game_id": 27959,
+      "note": "2017, remake of Strange Journey."
+     },
+     {
+      "game_id": 74492,
+      "note": "2017, free PC game."
+     },
+     {
+      "game_id": 135913,
+      "note": "2020, remaster of Nocturne."
+     },
+     {
+      "game_id": 26775,
+      "note": "2021."
+     },
+     {
+      "game_id": 191738,
+      "note": "2022."
+     },
+     {
+      "game_id": 287850,
+      "note": "2024, expanded V."
+     }
+    ]
+   },
+   {
+    "kind": "english",
+    "label": "English releases only",
+    "why": "For readers who want to stay with official translations: every game here was released in English and has a version that is still reasonably easy to buy or find.",
+    "games": [
+     {
+      "game_id": 336392,
+      "note": null
+     },
+     {
+      "game_id": 18227,
+      "note": null
+     },
+     {
+      "game_id": 18229,
+      "note": null
+     },
+     {
+      "game_id": 20640,
+      "note": null
+     },
+     {
+      "game_id": 21192,
+      "note": null
+     },
+     {
+      "game_id": 15467,
+      "note": null
+     },
+     {
+      "game_id": 6884,
+      "note": null
+     },
+     {
+      "game_id": 6885,
+      "note": null
+     },
+     {
+      "game_id": 6883,
+      "note": null
+     },
+     {
+      "game_id": 6886,
+      "note": null
+     },
+     {
+      "game_id": 19329,
+      "note": null
+     },
+     {
+      "game_id": 287850,
+      "note": null
+     },
+     {
+      "game_id": 191738,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Press Turn combat runs every game from Nocturne on: hitting a weakness or landing a critical gives an extra action, while misses and blocked attacks cost turns, so buffs, debuffs and covering your weaknesses matter more than levels.",
+   "The 3DS games (Strange Journey Redux, IV, IV: Apocalypse, Devil Survivor Overclocked and Record Breaker, Soul Hackers) can only be bought on cartridge since the 3DS eShop closed in March 2023 (https://www.pokemon.com/us/pokemon-news/the-nintendo-3ds-and-wii-u-eshop-closes-on-march-27-2023)."
+  ],
+  "fun_facts": [
+   "Two different games called Megami Tensei came out in 1987: Atlus's Famicom RPG and Telenet's computer action game, because the author's publisher and Telenet each took the novel in a different direction (https://www.timeextension.com/news/2025/01/megami-tensei-author-on-why-the-game-got-two-versions-for-nintendo-famicom-and-japanese-computers)."
+  ],
+  "uncertain": [
+   "Shin Megami Tensei II, if..., Megami Tensei II and Devil Summoner details come partly from Hardcore Gaming 101 and the Megami Tensei wiki; Wikipedia pages for SMT, SMT II and MT II could not be read.",
+   "What the PSP version of Devil Summoner changes over the Saturn original was not confirmed.",
+   "Nocturne HD Remaster: whether Raidou's Chronicle content is in the base game or free DLC varies between sources and platforms; only Dante's paid Maniax pack is confirmed. Exact resolutions were not found.",
+   "Whether the Digital Devil Saga and Raidou 2 PS2 Classics are still sold on the PS3 store, and whether Raidou 1 also had a PS3 release, was not checked.",
+   "Whether the Namcot Collection that includes the Famicom Megami Tensei is a Switch release was not confirmed.",
+   "Whether the New Moon fan server for Imagine is still running in December 2026.",
+   "No Digital Foundry analysis of Vengeance was found; the claim that PS5, Xbox and PC run it smoothly rests on player reports cited by Dot Esports.",
+   "News from October to December 2026 about a Raidou 2 remaster, an SMT IV port or a new main game was not checked exhaustively.",
+   "Spin-offs without entries (Majin Tensei, Last Bible II and III, Another Bible, Devil Children, Giten Megami Tensei, Ronde, Card Summoner, The Reborn World, Meteor Tensei, Shin Megami Tensei VX) were not researched; the Persona games are in their own guide."
+  ]
+ }
+]
