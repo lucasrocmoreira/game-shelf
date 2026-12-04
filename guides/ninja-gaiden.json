@@ -1,0 +1,896 @@
+[
+ {
+  "id": 447,
+  "franchise": "Ninja Gaiden",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Tecmo's ninja series starring Ryu Hayabusa has two lives. The first is the NES trilogy (1988-1991), hard 2D action games with story cutscenes, plus a Game Boy side story. The second is Team Ninja's 3D series that began with the 2004 Xbox reboot: Ninja Gaiden, Ninja Gaiden II and Ninja Gaiden 3, each revised at least once (Black, Sigma, Sigma 2, Razor's Edge, Ninja Gaiden 2 Black), so picking the right version matters more here than in most series. 2025 brought both a 2D game in the NES style (Ragebound) and a new 3D sequel (Ninja Gaiden 4).",
+  "evolution": [
+   {
+    "period": "1988-1995",
+    "title": "Arcade and the NES trilogy",
+    "text": "The 1988 arcade Ninja Gaiden was a side-scrolling beat 'em up; the NES game of the same name, released the same year, became the series' real start, with platforming and cutscenes. Two NES sequels followed, then Ninja Gaiden Trilogy on SNES in 1995, which added passwords but changed music and suffered slowdown (Ninja Gaiden Wiki, https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+   },
+   {
+    "period": "1991-1992",
+    "title": "Handheld side story",
+    "text": "Natsume's Ninja Gaiden Shadow on Game Boy began as a version of Shadow of the Ninja and was reworked into a prequel (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Shadow)."
+   },
+   {
+    "period": "2004-2009",
+    "title": "Team Ninja's 3D reboot",
+    "text": "Ninja Gaiden (2004) and its revision Black (2005) defined the 3D series on Xbox, Dragon Sword brought it to the DS, and Ninja Gaiden II (2008) pushed gore and enemy counts. The PS3 Sigma versions added characters but cut enemies and gore (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2)."
+   },
+   {
+    "period": "2012-2021",
+    "title": "Ninja Gaiden 3 and the Master Collection",
+    "text": "Ninja Gaiden 3 was poorly received and reworked as Razor's Edge (Engadget, https://www.engadget.com/2012-11-21-ninja-gaiden-3-razors-edge-review.html). In 2021 the Master Collection brought Sigma, Sigma 2 and Razor's Edge to current systems, without the Black versions or online modes (Nintendo World Report, https://www.nintendoworldreport.com/review/57408/ninja-gaiden-master-collection-switch-review)."
+   },
+   {
+    "period": "2025-2026",
+    "title": "Revival",
+    "text": "Ninja Gaiden 2 Black remastered the second game in Unreal Engine 5 (Team Ninja, https://teamninja-studio.com/ng2black/uk/comparison/), Ragebound returned to 2D (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound), Ninja Gaiden 4 followed in October 2025 (GamesRadar+, https://www.gamesradar.com/games/action/ninja-gaiden-4-review), and the whole NES trilogy reached Switch Online by September 2026 (Game Informer, https://gameinformer.com/2026/09/02/ninja-gaiden-iii-ikari-warriors-and-rc-pro-am-ii-join-nintendo-switch-online-classics)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 6782,
+   "why": "Ninja Gaiden 2 Black is the most accessible way into the 3D series: it is on every current system and in Game Pass, has a Hero mode that helps struggling players, and its story needs little background. Those who prefer 2D should start with the NES Ninja Gaiden on Switch Online instead."
+  },
+  "games": [
+   {
+    "game_id": 210484,
+    "best": {
+     "name": "Ninja Gaiden (Nintendo Switch Online, NES)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Tecmo's 1988 NES game, not to be confused with the very different arcade beat 'em up of the same name: Ryu Hayabusa goes to America to avenge his father, wall-jumping through six acts and swinging the Dragon Sword. It is famous for two things: anime-style cutscenes between acts, which were rare in 1988, and its difficulty, above all birds that knock Ryu into pits and a final act where dying to the last boss sends you back three stages. Play the NES game itself; the Switch Online release adds rewind without changing it.",
+    "pros": [
+     "Wall-clinging, sub-weapons and fast, precise movement still feel good.",
+     "Cutscenes between acts tell a full story, a first for an action game of its era."
+    ],
+    "cons": [
+     "Knockback into pits and respawning enemies make some screens pure memorisation.",
+     "The final boss sequence sends you back to the start of Act 6-1 if you die."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden (Nintendo Switch Online, NES)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the NES library since 12 December 2018 (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "Switch Online's rewind and suspend points take the sting out of the infamous final act without changing the game itself."
+      ],
+      "cons": [
+       "Needs a Switch Online membership; it is not sold on its own."
+      ],
+      "verdict": "The pick: the original NES game, unchanged, with rewind and save states as an optional safety net.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, with unlimited continues and the original music and palette."
+      ],
+      "cons": [
+       "Dying to the last boss sends you back to the start of the final act, with no saving."
+      ],
+      "verdict": "For collectors and anyone with the hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden Trilogy (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Redrawn graphics, remixed music and a password system that restarts you at the beginning of the act (Ninja Gaiden Wiki, https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+      ],
+      "cons": [
+       "Slowdown, unresponsive controls and finicky hit detection, plus a glitch that flashes the screen in the cutscene before the final boss (Ninja Gaiden Wiki, https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+      ],
+      "verdict": "A curiosity; the NES version plays better.",
+      "avoid": "The port handles worse than the NES original, which matters in a game this demanding (https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 15540,
+    "best": {
+     "name": "Ninja Gaiden II: The Dark Sword of Chaos (Nintendo Switch Online, NES)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 1990 sequel is usually ranked the best of the NES trilogy. Ryu gains shadow clones that copy his attacks, can climb walls freely, and fights through stages with wind, rain and darkness that change how he moves. Most players find it fairer than the first game, though it is still hard. The NES game on Switch Online is the version to play.",
+    "pros": [
+     "Shadow clones add a layer of strategy to sub-weapon use.",
+     "Weather effects such as wind and darkness change how each stage plays."
+    ],
+    "cons": [
+     "Still punishing: the final act sends you back if you die to the last bosses."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden II: The Dark Sword of Chaos (Nintendo Switch Online, NES)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the Switch Online NES library on 26 November 2025 (Game Informer, https://www.gameinformer.com/2025/11/26/battletoads-ninja-gaiden-ii-and-more-come-to-nintendo-switch-online).",
+       "Rewind and suspend points on top of the unchanged NES game."
+      ],
+      "cons": [
+       "Membership only."
+      ],
+      "verdict": "The pick: the NES original with optional rewind.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden II: The Dark Sword of Chaos (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, unlimited continues as in the first game."
+      ],
+      "cons": [
+       "In Europe it was renamed Shadow Warriors II (Wikiwand, https://www.wikiwand.com/en/Ninja_Gaiden_II:_The_Dark_Sword_of_Chaos)."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden Trilogy (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Passwords and redrawn graphics (Ninja Gaiden Wiki, https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+      ],
+      "cons": [
+       "Boss music is replaced with the first game's 5-1 theme, the colour-cycling HUD is gone, Jaquio's blood is turned green, and passwords do not keep your Ninpo; the port also has slowdown (Ninja Gaiden Wiki, https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+      ],
+      "verdict": "Only as a curiosity.",
+      "avoid": "Changed music, slowdown and looser controls (https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+     },
+     {
+      "name": "Ninja Gaiden II (DOS, Amiga)",
+      "platforms": [
+       "DOS",
+       "Amiga"
+      ],
+      "best": false,
+      "pros": [
+       "Computer ports exist (Wikiwand, https://www.wikiwand.com/en/Ninja_Gaiden_II:_The_Dark_Sword_of_Chaos)."
+      ],
+      "cons": [
+       "No reliable comparison with the NES game was found."
+      ],
+      "verdict": "Only for computer collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 17249,
+    "best": {
+     "name": "Ninja Gaiden III: The Ancient Ship of Doom (Nintendo Switch Online, NES)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 1991 finale of the NES trilogy, with a hanging grip on ceilings, a sword-extending power-up and a story about a clone of Ryu. The Japanese release is noticeably fairer: for the North American version, Tecmo raised enemy damage, rearranged enemies, removed sub-act checkpoints and passwords, and capped continues at five (TCRF, https://tcrf.net/Ninja_Gaiden_Episode_III). On Switch Online, rewind evens that out.",
+    "pros": [
+     "Tight stage design and the sword extension power-up."
+    ],
+    "cons": [
+     "The US version's five-continue limit sends you back to the very start when you run out."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden III: The Ancient Ship of Doom (Nintendo Switch Online, NES)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Added on 2 September 2026, completing the NES trilogy on the service (Game Informer, https://gameinformer.com/2026/09/02/ninja-gaiden-iii-ikari-warriors-and-rc-pro-am-ii-join-nintendo-switch-online-classics).",
+       "Rewind and suspend points make up for the North American version's limited continues."
+      ],
+      "cons": [
+       "Game Informer does not say which regional version is used; if it is the North American one, it has the harder damage values and only five continues (TCRF, https://tcrf.net/Ninja_Gaiden_Episode_III)."
+      ],
+      "verdict": "The pick: the NES game on current hardware, where rewind takes care of the US version's continue limit.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden III (NES, North America)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The US cartridge."
+      ],
+      "cons": [
+       "Made harder than the Japanese release: most damage values raised, rearranged enemies, fewer checkpoints, only five continues and no passwords (TCRF, https://tcrf.net/Ninja_Gaiden_Episode_III)."
+      ],
+      "verdict": "For collectors; a hidden code gives 99 continues (see tips).",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Ryukenden III (Famicom, Japan)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original design: lower damage, more checkpoints, a password feature and unlimited continues (TCRF, https://tcrf.net/Ninja_Gaiden_Episode_III)."
+      ],
+      "cons": [
+       "Japanese text in the cutscenes; Famicom hardware or an import needed."
+      ],
+      "verdict": "The fairer version of the game, for those who can deal with the Japanese text.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden III (Virtual Console: Wii, Wii U, 3DS)",
+      "platforms": [
+       "Wii",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The North American release with restore points on 3DS, which Nintendo Life says effectively bring back unlimited continues (Nintendo Life, https://www.nintendolife.com/reviews/3ds-eshop/ninja_gaiden_iii_the_ancient_ship_of_doom_nes)."
+      ],
+      "cons": [
+       "No longer sold, since Nintendo has closed these shops to new purchases; playable only where already bought."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden Trilogy (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Every hit only takes one block of health, even attacks that took more on Famicom, making it the easiest version (Ninja Gaiden Wiki, https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+      ],
+      "cons": [
+       "Uses the harder US-style enemy layout and checkpoints, swaps out several music tracks, and has slowdown (Ninja Gaiden Wiki, https://ninjagaiden.fandom.com/wiki/Ninja_Gaiden_Trilogy)."
+      ],
+      "verdict": "A curiosity with an odd difficulty balance.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "In the US version, let the title screen play through eight times, then hold Left, Up, A, B and Select and press Start for 99 continues (TCRF, https://tcrf.net/Ninja_Gaiden_Episode_III)."
+    ]
+   },
+   {
+    "game_id": 48929,
+    "best": {
+     "name": "Ninja Gaiden Shadow (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A 1991 Game Boy action game by Natsume's Nagoya team, who made the NES game Shadow of the Ninja; it began as a Game Boy version of that game and was turned into a Ninja Gaiden prequel set three years before the first NES game (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Shadow). It swaps wall-climbing for a grappling hook.",
+    "pros": [
+     "The grappling hook gives it its own feel within the series.",
+     "Shares its developers with Shadow of the Ninja, a respected NES action game."
+    ],
+    "cons": [
+     "No wall-climbing, which sets it apart from the NES games."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden Shadow (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A competent but minor side story; play it after the NES trilogy if you want more.",
+    "requires": null
+   },
+   {
+    "game_id": 5972,
+    "best": {
+     "name": "Ninja Gaiden Black (Xbox)",
+     "platforms": [
+      "Xbox"
+     ]
+    },
+    "why": "Team Ninja's 2004 reboot turned the series into a 3D action game built around blocking, rolling and punishing openings, with a famously steep learning curve. It exists in three main forms: the Xbox original, Ninja Gaiden Black (2005, the revised edition) and Ninja Gaiden Sigma (PS3, later the basis of the 2021 Master Collection). Black is the version fans hold up; Sigma in the Master Collection is the one you can buy today.",
+    "pros": [
+     "Combat that rewards learning every enemy's timing.",
+     "Interconnected levels with keys and puzzles between fights."
+    ],
+    "cons": [
+     "The difficulty curve is steep from the first chapter, with little teaching."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden Black (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": true,
+      "pros": [
+       "The 2005 revision of the 2004 game, with extra cutscenes, the Hurricane Pack DLC content built in and exclusive costumes (G2A, https://www.g2a.com/news/features/ninja-gaiden-black-vs-sigma/).",
+       "Keeps the original game's puzzles and detail, which Sigma trimmed (G2A, https://www.g2a.com/news/features/ninja-gaiden-black-vs-sigma/).",
+       "Includes content that Sigma later dropped, such as two costumes, an item and the unlockable NES games (GamingBolt, https://gamingbolt.com/ninja-gaiden-master-collection-review-not-quite-masterful)."
+      ],
+      "cons": [
+       "Original Xbox hardware or backward compatibility needed; no current store release."
+      ],
+      "verdict": "The pick for purists: the version most fans rank highest, if you can play an Xbox disc.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden Sigma (Master Collection: PS4, Xbox One, Switch, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The easiest way to play today: released 10 June 2021 on Switch, PS4, Xbox One and PC (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_3:_Razor%27s_Edge).",
+       "Higher resolution and a better frame rate than the PS3 original (GamingBolt, https://gamingbolt.com/ninja-gaiden-master-collection-review-not-quite-masterful); Nintendo World Report found it runs well on Switch, even handheld (https://www.nintendoworldreport.com/review/57408/ninja-gaiden-master-collection-switch-review)."
+      ],
+      "cons": [
+       "Based on Sigma, not Black, so it has Sigma's cuts; GamingBolt calls the Sigma versions the weaker take on both games (https://gamingbolt.com/ninja-gaiden-master-collection-review-not-quite-masterful).",
+       "On Switch, autosave can freeze the game for a few seconds around the shop (Nintendo World Report, https://www.nintendoworldreport.com/review/57408/ninja-gaiden-master-collection-switch-review)."
+      ],
+      "verdict": "The practical choice on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden Sigma (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Rachel chapters, Mission Mode and two new weapon types, with a steady 60 frames per second (G2A, https://www.g2a.com/news/features/ninja-gaiden-black-vs-sigma/)."
+      ],
+      "cons": [
+       "Fewer puzzles and less detail than Black, and a lower overall difficulty (G2A, https://www.g2a.com/news/features/ninja-gaiden-black-vs-sigma/)."
+      ],
+      "verdict": "Superseded by the Master Collection version.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden (Xbox, 2004)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Lacks the extra content and modes that Black added (G2A, https://www.g2a.com/news/features/ninja-gaiden-black-vs-sigma/)."
+      ],
+      "verdict": "Superseded by Black on the same console.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 21466,
+    "best": {
+     "name": "Ninja Gaiden: Dragon Sword (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2008 DS game played with the system held sideways like a book: Ryu moves, slashes, jumps and throws shuriken all by stylus. It is set six months after the 2004 game, as Ryu rebuilds Hayabusa Village (Nintendo Life, https://www.nintendolife.com/reviews/2009/04/ninja_gaiden_dragon_sword_ds). Nintendo Life gave it 8/10.",
+    "pros": [
+     "Stylus controls that make full 3D-style combat work on DS (Nintendo Life, https://www.nintendolife.com/reviews/2009/04/ninja_gaiden_dragon_sword_ds).",
+     "An unlockable harder difficulty after a first run of about seven hours (https://www.nintendolife.com/reviews/2009/04/ninja_gaiden_dragon_sword_ds)."
+    ],
+    "cons": [
+     "Running and jumping feel awkward because 2D backgrounds sit in a 3D world, and the combat gets repetitive (https://www.nintendolife.com/reviews/2009/04/ninja_gaiden_dragon_sword_ds)."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden: Dragon Sword (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Stylus controls; the DS is held sideways."
+   },
+   {
+    "game_id": 6782,
+    "best": {
+     "name": "Ninja Gaiden 2 Black (Xbox Series, PS5, PC)",
+     "platforms": [
+      "Xbox Series",
+      "PS5",
+      "Steam"
+     ]
+    },
+    "why": "Team Ninja's 2008 Xbox 360 sequel is the series' high point for many players: faster than the first game, with Obliteration Techniques that finish off limbless enemies and swarms of foes on the higher difficulties. Its PS3 version, Sigma 2, cut enemies and gore, and Ninja Gaiden 2 Black (2025) splits the difference on current hardware.",
+    "pros": [
+     "Dismemberment-based combat where wounded enemies become more dangerous until you finish them.",
+     "A wide set of weapons, each with its own full move list."
+    ],
+    "cons": [
+     "Projectile spam from enemies on higher difficulties, which Sigma 2 later toned down (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2)."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden 2 Black (Xbox Series, PS5, PC)",
+      "platforms": [
+       "Xbox Series",
+       "PS5",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "An Unreal Engine 5 remaster released 23 January 2025 on Xbox Series, PS5 and PC, and included in PC Game Pass and Game Pass Ultimate (Team Ninja, https://teamninja-studio.com/ng2black/uk/comparison/; Xbox Store, https://xbox.com/en-US/games/store/ninja-gaiden-2-black/9N51FH42VQDS).",
+       "Brings back the dismemberment that Sigma 2 cut, with Sigma 2's effects as an option, and adds a fifth difficulty level and a Hero mode with automatic help (Team Ninja, https://teamninja-studio.com/ng2black/uk/comparison/; https://xbox.com/en-US/games/store/ninja-gaiden-2-black/9N51FH42VQDS).",
+       "Keeps Ayane, Momiji and Rachel from Sigma 2, with more enemies and a higher difficulty than Sigma 2 (PC Gamer, https://www.pcgamer.com/games/action/ninja-gaiden-2-black-review)."
+      ],
+      "cons": [
+       "Not the full 360 game: the 360's large enemy swarms do not return, and there are no online features or Tag Mission co-op online (PC Gamer, https://www.pcgamer.com/games/action/ninja-gaiden-2-black-review; Team Ninja, https://teamninja-studio.com/ng2black/uk/comparison/).",
+       "PC Gamer saw occasional texture loading and stutter (PC Gamer, https://www.pcgamer.com/games/action/ninja-gaiden-2-black-review)."
+      ],
+      "verdict": "The pick: the best-looking version, sitting between the 360 original and Sigma 2, on every current system.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden II (Xbox 360)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "The original design with its huge enemy counts and full gore (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2).",
+       "Backward compatible on Xbox One since April 2019 and enhanced for Xbox One X (Gematsu, https://gematsu.com/2019/04/ninja-gaiden-ii-added-to-xbox-one-backward-compatibility-xbox-one-x-enhanced-alongside-five-existing-titles)."
+      ],
+      "cons": [
+       "Only Ryu is playable, with four difficulty levels and no co-op (Team Ninja, https://teamninja-studio.com/ng2black/uk/comparison/)."
+      ],
+      "verdict": "For purists who want the uncut enemy swarms.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden Sigma 2 (Master Collection: PS4, Xbox One, Switch, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Available on four platforms since 2021 and runs well on Switch, with minor slowdown in big fights (Nintendo World Report, https://www.nintendoworldreport.com/review/57408/ninja-gaiden-master-collection-switch-review)."
+      ],
+      "cons": [
+       "Based on Sigma 2: fewer enemies and less gore than the original (GamingBolt, https://gamingbolt.com/ninja-gaiden-master-collection-review-not-quite-masterful).",
+       "Online modes such as Tag Missions removed (Nintendo World Report, https://www.nintendoworldreport.com/review/57408/ninja-gaiden-master-collection-switch-review)."
+      ],
+      "verdict": "Only if Ninja Gaiden 2 Black is not an option.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden Sigma 2 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Ayane, Momiji and Rachel chapters, new bosses and online co-op (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2)."
+      ],
+      "cons": [
+       "Fewer enemies with more health, purple mist in place of most blood, and cuts such as Karma scoring, Tests of Valor and several weapons (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": "The cut enemy counts and gore change how the combat feels (https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2)."
+     },
+     {
+      "name": "Ninja Gaiden Sigma 2 Plus (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Restores the gore outside Japan and adds a Ninja Race mode (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2)."
+      ],
+      "cons": [
+       "Scored 66 on Metacritic against 83 for PS3 (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_Sigma_2)."
+      ],
+      "verdict": "For Vita collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Upgrade the Dragon Sword to level 3 first, then the Lunar Staff, Tonfa and Scythe (Kotaku, https://kotaku.com/ninja-gaiden-black-2-karma-dragon-sword-ultimate-power-1851770833).",
+     "Charge Ultimate Techniques while enemies approach, and land from a jump while charging to absorb nearby essence instantly (Kotaku, https://kotaku.com/ninja-gaiden-black-2-karma-dragon-sword-ultimate-power-1851770833).",
+     "Learn the Izuna Drop early, and finish limbless enemies with the Strong Attack before they grab you (Kotaku, https://kotaku.com/ninja-gaiden-black-2-karma-dragon-sword-ultimate-power-1851770833)."
+    ]
+   },
+   {
+    "game_id": 7122,
+    "best": {
+     "name": "Ninja Gaiden 3: Razor's Edge (Master Collection: PS4, Xbox One, Switch, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Switch",
+      "Steam"
+     ]
+    },
+    "why": "The 2012 sequel, focused on a cursed-arm story, quick-time events and a single sword, and was poorly received. Razor's Edge (2012-2013) brought back extra weapons, Ninpo, a Karma upgrade tree and more gore, added two Ayane chapters and harder bosses, and cut the worst button-mashing scenes (Engadget, https://www.engadget.com/2012-11-21-ninja-gaiden-3-razors-edge-review.html). Play Razor's Edge only.",
+    "pros": [
+     "Razor's Edge's boss fights are much improved over the original (Engadget, https://www.engadget.com/2012-11-21-ninja-gaiden-3-razors-edge-review.html)."
+    ],
+    "cons": [
+     "The camera is still a problem even in Razor's Edge (Engadget, https://www.engadget.com/2012-11-21-ninja-gaiden-3-razors-edge-review.html).",
+     "Thinner story and level design than the first two 3D games."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden 3: Razor's Edge (Master Collection: PS4, Xbox One, Switch, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Razor's Edge revision on current systems since June 2021 (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_3:_Razor%27s_Edge); Nintendo World Report says it looks and runs well on Switch (https://www.nintendoworldreport.com/review/57408/ninja-gaiden-master-collection-switch-review)."
+      ],
+      "cons": [
+       "Online multiplayer removed (Nintendo World Report, https://www.nintendoworldreport.com/review/57408/ninja-gaiden-master-collection-switch-review)."
+      ],
+      "verdict": "The pick: the improved version of the game on current hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden 3: Razor's Edge (Wii U, PS3, Xbox 360)",
+      "platforms": [
+       "Wii U",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Wii U in November 2012, then on PS3 and Xbox 360 in April 2013 (Wikipedia, https://en.wikipedia.org/wiki/Ninja_Gaiden_3:_Razor%27s_Edge).",
+       "Online modes intact at the time."
+      ],
+      "cons": [
+       "On Wii U, the GamePad adds little and its small screen is hard to follow; Engadget recommends the Pro Controller (https://www.engadget.com/2012-11-21-ninja-gaiden-3-razors-edge-review.html)."
+      ],
+      "verdict": "Fine if you already own it.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden 3 (PS3, Xbox 360, 2012)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2012 release."
+      ],
+      "cons": [
+       "Lacks everything Razor's Edge adds: more weapons and Ninpo, Karma upgrades, Ayane chapters and fewer button-mashing sequences (Engadget, https://www.engadget.com/2012-11-21-ninja-gaiden-3-razors-edge-review.html)."
+      ],
+      "verdict": "Skip it.",
+      "avoid": "Razor's Edge fixes most of what was wrong with it (https://www.engadget.com/2012-11-21-ninja-gaiden-3-razors-edge-review.html)."
+     }
+    ],
+    "skip": "The weakest main game; worth playing only as Razor's Edge, and only after the first two 3D games.",
+    "requires": null
+   },
+   {
+    "game_id": 5617,
+    "best": {
+     "name": "Yaiba: Ninja Gaiden Z (PS3, Xbox 360, PC)",
+     "platforms": [
+      "PS3",
+      "Xbox 360",
+      "Steam"
+     ]
+    },
+    "why": "A 2014 spin-off in which a cyborg ninja named Yaiba fights zombies, in a cel-shaded comic style. It has little to do with the main series' combat.",
+    "pros": [
+     "A distinct comic-book art style."
+    ],
+    "cons": [
+     "Shallow combat compared with the main games."
+    ],
+    "versions": [
+     {
+      "name": "Yaiba: Ninja Gaiden Z (PS3, Xbox 360, PC)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "A low-scoring spin-off outside the main story; nothing in later games depends on it.",
+    "requires": null
+   },
+   {
+    "game_id": 325580,
+    "best": {
+     "name": "Ninja Gaiden: Ragebound (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A 2025 2D action game from The Game Kitchen (Blasphemous) and Dotemu, published by Koei Tecmo, that runs parallel to the 1988 NES game: while Ryu leaves for America, Kenji Mozu defends Hayabusa Village and merges with Kumori, a Black Spider Clan kunoichi, so you control both (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound). It released on 31 July 2025 and got 8/10 from Nintendo Life.",
+    "pros": [
+     "Pixel art, animation and music, and inventive stage design with varied set pieces (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound).",
+     "Combines Kenji's sword with Kumori's ranged abilities in the same character."
+    ],
+    "cons": [
+     "Cutscene art is uneven (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound)."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden: Ragebound (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Avoids the Switch version's frame-rate problems that cost it a point in Nintendo Life's review (https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound)."
+      ],
+      "cons": [],
+      "verdict": "The pick: the same game without the Switch versions' frame-rate problems.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden: Ragebound (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Locked to 30 frames per second and smoother than on Switch 1 (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound)."
+      ],
+      "cons": [
+       "Still 30 frames per second, and Nintendo Life says it needs a performance patch (https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound)."
+      ],
+      "verdict": "Acceptable for portable play.",
+      "avoid": null
+     },
+     {
+      "name": "Ninja Gaiden: Ragebound (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Does not hold 30 frames per second, even docked (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound)."
+      ],
+      "verdict": "Only if no other system is available.",
+      "avoid": "The frame rate judders even with few enemies on screen (https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound)."
+     },
+     {
+      "name": "Ninja Gaiden: Ragebound (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Listed as a platform (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/ninja-gaiden-ragebound)."
+      ],
+      "cons": [
+       "No separate performance review was checked."
+      ],
+      "verdict": "For PS4 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 329130,
+    "best": {
+     "name": "Ninja Gaiden 4 (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Team Ninja and PlatinumGames' 2025 sequel, published by Xbox Game Studios. The new lead, Yakumo of the Raven Clan, uses a Bloodraven power to transform his weapons, and Ryu Hayabusa is playable in his own stages; after the story you can replay any stage as either (GamesRadar+, https://www.gamesradar.com/games/action/ninja-gaiden-4-review).",
+    "pros": [
+     "Polished, fast combat that rewards mastery, plus a grappling hook that is useful in fights (GamesRadar+, https://www.gamesradar.com/games/action/ninja-gaiden-4-review).",
+     "Varied Tokyo districts with side paths and collectibles (https://www.gamesradar.com/games/action/ninja-gaiden-4-review)."
+    ],
+    "cons": [
+     "Ryu's stages have a small weapon set and make him re-unlock his Ninpo late in the game (GamesRadar+, https://www.gamesradar.com/games/action/ninja-gaiden-4-review).",
+     "A few short final chapters feel unnecessary (https://www.gamesradar.com/games/action/ninja-gaiden-4-review)."
+    ],
+    "versions": [
+     {
+      "name": "Ninja Gaiden 4 (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Released on 21 October 2025 on PC, PS5 and Xbox Series; there is a PS5 Pro enhanced version (GamesRadar+, https://www.gamesradar.com/games/action/ninja-gaiden-4-review; PlayStation Store, https://store.playstation.com/en-us/concept/10012110)."
+      ],
+      "cons": [],
+      "verdict": "One release across platforms; pick by system.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first, each in its recommended version. Ninja Gaiden Shadow, Ninja Gaiden 3 and Yaiba are left out as fine to skip.",
+    "games": [
+     {
+      "game_id": 210484,
+      "note": null
+     },
+     {
+      "game_id": 15540,
+      "note": null
+     },
+     {
+      "game_id": 17249,
+      "note": null
+     },
+     {
+      "game_id": 5972,
+      "note": "Black on Xbox, or Sigma in the Master Collection."
+     },
+     {
+      "game_id": 21466,
+      "note": "Optional DS side story."
+     },
+     {
+      "game_id": 6782,
+      "note": "As Ninja Gaiden 2 Black."
+     },
+     {
+      "game_id": 325580,
+      "note": null
+     },
+     {
+      "game_id": 329130,
+      "note": null
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "The NES trilogy teaches the series' core of precise movement and memorising enemies, and each NES game adds something (clones in II, the hanging grip in III). The 2004 reboot then moves that to 3D with blocking and rolling, II adds dismemberment and bigger crowds and Ragebound and Ninja Gaiden 4 build on both halves, so they land best after the older games."
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Shadow is a prequel to the NES game and Ragebound runs alongside it; Dragon Sword sits between the first two 3D games.",
+    "games": [
+     {
+      "game_id": 48929,
+      "note": "Prequel, three years before the NES game."
+     },
+     {
+      "game_id": 210484,
+      "note": null
+     },
+     {
+      "game_id": 325580,
+      "note": "Runs parallel to the NES game."
+     },
+     {
+      "game_id": 15540,
+      "note": null
+     },
+     {
+      "game_id": 17249,
+      "note": null
+     },
+     {
+      "game_id": 5972,
+      "note": null
+     },
+     {
+      "game_id": 21466,
+      "note": "Six months after the 2004 game."
+     },
+     {
+      "game_id": 6782,
+      "note": null
+     },
+     {
+      "game_id": 7122,
+      "note": null
+     },
+     {
+      "game_id": 329130,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether Ninja Gaiden Black and the 2004 Ninja Gaiden are backward compatible on Xbox One and Series could not be confirmed (the Xbox Store page was not reachable).",
+   "Which regional version of Ninja Gaiden III is on Switch Online is not stated in the sources checked; the content of 'Ninja Gaiden SP' on Switch Online was not checked.",
+   "Placement of NES Ninja Gaiden III in the story (it may take place between I and II) was not confirmed; the story order lists it in release order.",
+   "Details of the DOS and Amiga ports of Ninja Gaiden II, and of Ninja Gaiden Sigma Plus on PS Vita, were not researched.",
+   "Whether Ninja Gaiden 4 is in Game Pass, and whether Ragebound is on Xbox One, was not checked.",
+   "Yaiba's developers and platforms are from general knowledge, not a checked source.",
+   "Ninja Gaiden Shadow may have had a 3DS Virtual Console release; not confirmed."
+  ]
+ }
+]
