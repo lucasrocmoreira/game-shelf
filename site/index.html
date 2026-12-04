@@ -154,6 +154,11 @@ details.gd-v summary::-webkit-details-marker{display:none}
 .gd-chip.skip{background:color-mix(in srgb,var(--mid) 18%,transparent);color:var(--mid)}
 .gd-chip.avoid{background:color-mix(in srgb,var(--lo) 16%,transparent);color:var(--lo)}
 .gd-ver.bad{border-color:color-mix(in srgb,var(--lo) 50%,var(--line))}
+.gd-list li[data-gdjump]{cursor:pointer}
+.gd-list li[data-gdjump]:hover b{color:var(--accent)}
+details.gd-v{scroll-margin-top:70px}
+details.gd-v.gd-flash{animation:gdflash 1.6s ease-out}
+@keyframes gdflash{0%{background:color-mix(in srgb,#D9A21B 28%,transparent)}100%{background:transparent}}
 .gd-x{margin:0;padding-left:18px;font-size:13.5px}.gd-x li{margin:3px 0}
 .gd-ver .vd{margin:6px 0 0;color:var(--muted);font-size:13px}
 .fr-tags{display:flex;flex-wrap:wrap;gap:3px 0;margin-top:2px}
@@ -1810,6 +1815,14 @@ function frGuideNext(g, next){  // what the guide says about the app's next game
       ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}</details>`}
   </div>`;
 }
+function gdJump(id){  // from a play order to that game's best-version entry
+  let el = document.getElementById("gdv-"+id);
+  if(!el){ FR.gallV = true; render(); el = document.getElementById("gdv-"+id); }  // a spin-off: show all games
+  if(!el) return;
+  el.open = true;
+  el.scrollIntoView({behavior:"smooth", block:"start"});
+  el.classList.remove("gd-flash"); void el.offsetWidth; el.classList.add("gd-flash");
+}
 function frGuideHtml(g, list){
   gdNorm(g);
   const byId = new Map(list.map(e=>[e.id, e]));
@@ -1838,11 +1851,11 @@ function frGuideHtml(g, list){
     <div class="tabs" style="margin:0 0 8px">${orders.map((x,i)=>`<button type="button" data-gdo="${i}" aria-selected="${i===FR.gord}"${x.preferred?` class="gd-pref"`:""}>${x.preferred?"★ ":""}${esc(x.label)}</button>`).join("")}</div>
     ${o.preferred ? `<div class="gd-prefbox"><span class="gold-lbl">Recommended order for this series</span>${gdText(o.preferred_why||"")}</div>` : ""}
     <p class="fr-muted" style="margin:4px 0 6px">${gdText(o.why)}</p>
-    <ol class="gd-list${o.preferred?" gd-pref-list":""}">${oGames.map((x,i)=>{ const e = G(x.game_id); return `<li><span class="n">${i+1}</span>${cv(e,"sm")}<span class="t">${name(e)}${st(e)}<small>${e.year||""}${x.note?" · "+gdText(x.note):""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></li>`; }).join("")}</ol>
+    <ol class="gd-list${o.preferred?" gd-pref-list":""}">${oGames.map((x,i)=>{ const e = G(x.game_id); return `<li data-gdjump="${x.game_id}" title="See the best version"><span class="n">${i+1}</span>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}<small>${e.year||""}${x.note?" · "+gdText(x.note):""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></li>`; }).join("")}</ol>
     ${oGames.length!==o.games.length || FR.gallO ? `<button type="button" class="more" data-gdtog="o">${FR.gallO?"Main games only":`Show spin-offs too (${o.games.length})`}</button>` : ""}` : ""}
     <h2>Best version of each game</h2>
     <p class="fr-muted" style="margin:-4px 0 6px">In release order.</p>
-    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}${v.skip?`<span class="gd-chip skip">Fine to skip</span>`:""}<small>${e.year?e.year+" · ":""}Best: ${gdText(v.best.name)}${gdVersions(v).length>1?` · ${gdVersions(v).length} versions`:""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
+    ${vers.map(v=>{ const e = G(v.game_id); return `<details class="gd-v" id="gdv-${v.game_id}"><summary>${cv(e,"sm")}<span class="t"><b>${esc(e.title)}</b>${st(e)}${v.skip?`<span class="gd-chip skip">Fine to skip</span>`:""}<small>${e.year?e.year+" · ":""}Best: ${gdText(v.best.name)}${gdVersions(v).length>1?` · ${gdVersions(v).length} versions`:""}</small></span><span class="gsc s ${tone(e.score)}">${e.score??"–"}</span></summary>
       <div class="gd-vb">${gdFlags(v)}<p style="margin:0 0 6px">${gdText(v.why)}</p>
       ${v.requires ? `<p class="gd-warn">Needs: ${gdText(v.requires)}</p>` : ""}
       ${v.pros.length||v.cons.length ? `<div class="gd-pc"><div><b style="color:var(--hi)">The game: pros</b>${ul(v.pros)}</div><div><b style="color:var(--lo)">Cons</b>${ul(v.cons)}</div></div>` : ""}
@@ -2070,6 +2083,7 @@ function setup(){
       const t = e.target;
       const card = t.closest("[data-fr]"); if(card){ frOpenFromList(card); return; }
       if(t.closest("[data-frback]")){ if(history.state && history.state.fr) history.back(); else frBackToList(); return; }
+      const gj = t.closest("[data-gdjump]"); if(gj){ gdJump(+gj.dataset.gdjump); return; }
       const gt = t.closest("[data-frgtab]"); if(gt){ FR.gtab = gt.dataset.frgtab; render(); return; }
       const go = t.closest("[data-gdo]"); if(go){ FR.gord = +go.dataset.gdo; FR.gallO = false; render(); return; }
       const gg = t.closest("[data-gdtog]"); if(gg){ if(gg.dataset.gdtog==="v") FR.gallV = !FR.gallV; else FR.gallO = !FR.gallO; render(); return; }
