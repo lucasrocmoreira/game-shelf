@@ -1061,7 +1061,7 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "Every game in this guide in the order it came out.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
       "game_id": 740,
@@ -1092,36 +1092,16 @@
       "note": null
      },
      {
-      "game_id": 4839,
-      "note": null
-     },
-     {
-      "game_id": 7849,
-      "note": null
-     },
-     {
       "game_id": 6803,
       "note": null
-     },
-     {
-      "game_id": 24782,
-      "note": "Free Windows 10 Forge client."
      },
      {
       "game_id": 11570,
       "note": null
      },
      {
-      "game_id": 102066,
-      "note": "Arcade."
-     },
-     {
       "game_id": 103281,
       "note": null
-     },
-     {
-      "game_id": 375232,
-      "note": "Remake of Combat Evolved."
      }
     ],
     "preferred": true,

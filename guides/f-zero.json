@@ -588,15 +588,11 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "Shows how each generation pushed speed and field size, from Mode 7 to GX.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
       "game_id": 3490,
       "note": null
-     },
-     {
-      "game_id": 38348,
-      "note": "Japan-only broadcast; play its tracks in F-Zero 99."
      },
      {
       "game_id": 3489,
@@ -621,10 +617,6 @@
      {
       "game_id": 266686,
       "note": null
-     },
-     {
-      "game_id": 176043,
-      "note": "Made in 1996, released in 2026; needs the Virtual Boy accessory."
      }
     ],
     "preferred": true,

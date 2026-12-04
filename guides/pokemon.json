@@ -2626,19 +2626,19 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "The main games in release order, with the best version of each generation marked.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
-      "game_id": 1561,
-      "note": null
+      "game_id": 1559,
+      "note": "Play the 2004 remake instead."
      },
      {
       "game_id": 1512,
       "note": null
      },
      {
-      "game_id": 1558,
-      "note": null
+      "game_id": 1556,
+      "note": "Play the 2009 remake instead."
      },
      {
       "game_id": 1514,
@@ -2649,24 +2649,12 @@
       "note": null
      },
      {
-      "game_id": 1559,
-      "note": "Best for Kanto."
-     },
-     {
       "game_id": 1517,
       "note": "Best for Hoenn."
      },
      {
-      "game_id": 1560,
-      "note": null
-     },
-     {
       "game_id": 1519,
       "note": "Best for Sinnoh."
-     },
-     {
-      "game_id": 1556,
-      "note": "Best for Johto."
      },
      {
       "game_id": 1521,
@@ -2681,27 +2669,11 @@
       "note": null
      },
      {
-      "game_id": 6898,
-      "note": null
-     },
-     {
-      "game_id": 18099,
-      "note": null
-     },
-     {
       "game_id": 36793,
       "note": "Best for Alola."
      },
      {
-      "game_id": 102873,
-      "note": null
-     },
-     {
       "game_id": 115653,
-      "note": null
-     },
-     {
-      "game_id": 144051,
       "note": null
      },
      {

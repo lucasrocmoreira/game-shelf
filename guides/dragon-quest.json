@@ -4168,7 +4168,7 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "The numbered games as first released, with the major spin-offs; play the version each entry recommends.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
       "game_id": 205229,
@@ -4191,15 +4191,7 @@
       "note": null
      },
      {
-      "game_id": 42439,
-      "note": "The first Mystery Dungeon game."
-     },
-     {
       "game_id": 145497,
-      "note": null
-     },
-     {
-      "game_id": 24818,
       "note": null
      },
      {
@@ -4232,14 +4224,6 @@
      },
      {
       "game_id": 54548,
-      "note": null
-     },
-     {
-      "game_id": 150022,
-      "note": null
-     },
-     {
-      "game_id": 254332,
       "note": null
      }
     ],

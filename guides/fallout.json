@@ -766,7 +766,7 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "How the series was made, from Interplay's PC games to Bethesda's open worlds.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
       "game_id": 13,
@@ -774,14 +774,6 @@
      },
      {
       "game_id": 14,
-      "note": null
-     },
-     {
-      "game_id": 17,
-      "note": null
-     },
-     {
-      "game_id": 7412,
       "note": null
      },
      {
@@ -793,16 +785,8 @@
       "note": null
      },
      {
-      "game_id": 11119,
-      "note": "June 2015."
-     },
-     {
       "game_id": 9630,
       "note": "November 2015."
-     },
-     {
-      "game_id": 103020,
-      "note": null
      }
     ],
     "preferred": true,

@@ -1240,7 +1240,7 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "First releases in order, remakes at their own year.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
       "game_id": 240506,
@@ -1251,68 +1251,32 @@
       "note": "1999."
      },
      {
-      "game_id": 11454,
-      "note": "2000."
+      "game_id": 230226,
+      "note": "Play the 2012 remake instead."
      },
      {
-      "game_id": 9577,
-      "note": "2006."
+      "game_id": 252647,
+      "note": "Play the 2024 remake instead."
      },
      {
       "game_id": 9600,
       "note": "2008."
      },
      {
-      "game_id": 21842,
-      "note": "2009, PSP remake of Persona."
-     },
-     {
       "game_id": 5650,
       "note": "2012."
-     },
-     {
-      "game_id": 230226,
-      "note": "2012, PSP remake."
      },
      {
       "game_id": 11445,
       "note": "2013."
      },
      {
-      "game_id": 6887,
-      "note": "2014."
-     },
-     {
-      "game_id": 11056,
-      "note": "2015."
-     },
-     {
       "game_id": 9927,
       "note": "2016."
      },
      {
-      "game_id": 54217,
-      "note": "2018."
-     },
-     {
-      "game_id": 54220,
-      "note": "2018."
-     },
-     {
       "game_id": 117731,
       "note": "2020."
-     },
-     {
-      "game_id": 252729,
-      "note": "2023."
-     },
-     {
-      "game_id": 252647,
-      "note": "2024, remake of Persona 3."
-     },
-     {
-      "game_id": 242315,
-      "note": "2024 in Asia, 2025 worldwide."
      }
     ],
     "preferred": true,

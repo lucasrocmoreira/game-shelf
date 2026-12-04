@@ -1813,15 +1813,11 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "Main games and the notable spin-offs in the order they first came out, remakes at their own year.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
-      "game_id": 136113,
-      "note": "1987, Japanese computers."
-     },
-     {
-      "game_id": 5081,
-      "note": "1987, Famicom."
+      "game_id": 23880,
+      "note": "Play the 1995 remake instead."
      },
      {
       "game_id": 48656,
@@ -1832,10 +1828,6 @@
       "note": "1992."
      },
      {
-      "game_id": 49830,
-      "note": "1992, Game Boy."
-     },
-     {
       "game_id": 23879,
       "note": "1994."
      },
@@ -1844,24 +1836,8 @@
       "note": "1994."
      },
      {
-      "game_id": 23880,
-      "note": "1995, remake of I and II."
-     },
-     {
-      "game_id": 20384,
-      "note": "1995, Virtual Boy."
-     },
-     {
-      "game_id": 23088,
-      "note": "1995, Saturn."
-     },
-     {
       "game_id": 6883,
       "note": "1997."
-     },
-     {
-      "game_id": 6050,
-      "note": "2002, Xbox."
      },
      {
       "game_id": 336392,
@@ -1878,10 +1854,6 @@
      {
       "game_id": 20640,
       "note": "2006."
-     },
-     {
-      "game_id": 72672,
-      "note": "2007, online."
      },
      {
       "game_id": 21192,
@@ -1908,28 +1880,12 @@
       "note": "2016."
      },
      {
-      "game_id": 27959,
-      "note": "2017, remake of Strange Journey."
-     },
-     {
-      "game_id": 74492,
-      "note": "2017, free PC game."
-     },
-     {
-      "game_id": 135913,
-      "note": "2020, remaster of Nocturne."
-     },
-     {
-      "game_id": 26775,
-      "note": "2021."
+      "game_id": 287850,
+      "note": "Play the 2024 remake instead."
      },
      {
       "game_id": 191738,
       "note": "2022."
-     },
-     {
-      "game_id": 287850,
-      "note": "2024, expanded V."
      }
     ],
     "preferred": true,

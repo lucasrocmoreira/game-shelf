@@ -107,25 +107,29 @@ The Cutting Room Floor and the like).
    versions when they differ meaningfully. Each version needs concrete differences against the
    others and a verdict. Is the "best" pick really the best for most players? If you disagree, make
    the case with sources and change it.
-3. **Consistency.** The best version shouldn't contradict its own cons. Skip and avoid notes
+3. **Curated orders.** Every order, including the release order, should be a considered
+   selection: games worth playing, not every game. The release order leaves out games marked
+   skip, weak entries, minor spin-offs and near-duplicates, and puts a better remake in its
+   original's place. Prune or add games where your research says so.
+4. **Consistency.** The best version shouldn't contradict its own cons. Skip and avoid notes
    should match the verdicts. Orders should agree with the entries. The preferred order is
    normally the release order (oldest first, so each quality-of-life improvement feels like
    progress instead of making the older games harder to go back to). A different order is fine
    only with a real reason in `preferred_why`: standalone games that are mostly revisions of one
    design, a huge uneven series that needs a curated selection, older games that are unavailable
    today, or a big difficulty gap. "The old games aged badly" alone is not a reason.
-4. **What's new.** New remasters, Switch 2 Editions, delistings, closed online services, new
+5. **What's new.** New remasters, Switch 2 Editions, delistings, closed online services, new
    collections since the guide was written.
-5. **Tips and fun facts.** These go on the games they're about, and only where they're worth it:
+6. **Tips and fun facts.** These go on the games they're about, and only where they're worth it:
    missable content, things the game doesn't explain, early choices with lasting effects, good
    trivia. Use IGN guides first. Write tips in your own words and cite the page. Never copy
    passages from any source.
-6. **The writing.** Make it read like a great magazine feature: vivid, confident, specific and
+7. **The writing.** Make it read like a great magazine feature: vivid, confident, specific and
    fun to read, with a clear verdict for every game. There are no word limits. A landmark game can
    take several paragraphs, as long as every sentence earns its place. Cut anything generic (a
    sentence that would fit any game), any repetition, and any hedging. Keep the language plain and
    free of hype words.
-7. **Sources.** Put a source URL in parentheses in the text for every non-obvious claim and
+8. **Sources.** Put a source URL in parentheses in the text for every non-obvious claim and
    every correction or addition you make. Replace dead or weak links. Move claims you can't
    confirm into `uncertain` rather than stating them.
 

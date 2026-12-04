@@ -988,7 +988,7 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "Each game in release order, which is also how the collections present them.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
       "game_id": 393742,
@@ -1009,10 +1009,6 @@
      {
       "game_id": 1224,
       "note": null
-     },
-     {
-      "game_id": 1225,
-      "note": "HD movie is enough."
      },
      {
       "game_id": 1226,

@@ -1638,7 +1638,7 @@
    {
     "kind": "release",
     "label": "Release order",
-    "why": "Every game in the data by first release.",
+    "why": "The games worth playing, oldest first. Weak entries and the ones marked fine to skip are left out, and where a remake is the better game it's played in the original's place.",
     "games": [
      {
       "game_id": 42439,
@@ -1646,14 +1646,6 @@
      },
      {
       "game_id": 103496,
-      "note": null
-     },
-     {
-      "game_id": 130810,
-      "note": null
-     },
-     {
-      "game_id": 18070,
       "note": null
      },
      {
@@ -1665,23 +1657,7 @@
       "note": null
      },
      {
-      "game_id": 191328,
-      "note": null
-     },
-     {
       "game_id": 67376,
-      "note": null
-     },
-     {
-      "game_id": 85949,
-      "note": null
-     },
-     {
-      "game_id": 80485,
-      "note": null
-     },
-     {
-      "game_id": 49173,
       "note": null
      },
      {
@@ -1689,47 +1665,15 @@
       "note": null
      },
      {
-      "game_id": 2319,
-      "note": null
-     },
-     {
-      "game_id": 75986,
-      "note": null
-     },
-     {
-      "game_id": 78341,
-      "note": null
-     },
-     {
-      "game_id": 2322,
-      "note": null
+      "game_id": 128069,
+      "note": "Play the 2020 remake instead."
      },
      {
       "game_id": 18069,
       "note": null
      },
      {
-      "game_id": 5154,
-      "note": null
-     },
-     {
-      "game_id": 103508,
-      "note": null
-     },
-     {
       "game_id": 2323,
-      "note": null
-     },
-     {
-      "game_id": 103513,
-      "note": null
-     },
-     {
-      "game_id": 103511,
-      "note": null
-     },
-     {
-      "game_id": 103512,
       "note": null
      },
      {
@@ -1741,10 +1685,6 @@
       "note": null
      },
      {
-      "game_id": 4566,
-      "note": null
-     },
-     {
       "game_id": 8607,
       "note": null
      },
@@ -1753,15 +1693,7 @@
       "note": null
      },
      {
-      "game_id": 27960,
-      "note": null
-     },
-     {
       "game_id": 109465,
-      "note": null
-     },
-     {
-      "game_id": 128069,
       "note": null
      },
      {

@@ -100,6 +100,12 @@ Platform names: NES, SNES, Game Boy (includes Game Boy Color), GBA, N64, GameCub
 Xbox One, Xbox Series, TurboGrafx-16, Neo Geo, MSX, DOS, Amiga, Other.
 
 Include a `story` order when the franchise has a story to follow, and a `release` order always.
+The release order is a curated list, not a dump of every game: only the games worth playing,
+oldest first. Leave out games marked `skip`, weak entries (roughly under 70 unless they matter to
+the story), minor spin-offs, and near-duplicates such as re-releases and revisions. Where a remake
+is the better game, put it in the original's place with a note, and don't list both. Spin-offs
+belong only if they're genuinely worth a reader's time.
+
 The recommended order is normally the **release order**: once you know a series' modern
 quality-of-life improvements, its older games become much harder to enjoy, so playing oldest
 first lets each improvement feel like progress. Use each game's recommended version (a remake
