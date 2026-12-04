@@ -1,0 +1,1435 @@
+[
+ {
+  "id": 824,
+  "franchise": "Monster Hunter",
+  "written_by": "Claude",
+  "written_on": "2026-12-04",
+  "format": 2,
+  "summary": "Capcom's action series about hunting huge monsters, alone or with up to three friends, then crafting better weapons and armour from their parts. Each generation came first as a base game and then as an expanded G or Ultimate version, so most older games are superseded by their own expansion. The series grew on Sony and Nintendo handhelds in Japan, then went worldwide with World (2018), Rise (2021) and Wilds (2025). Stories is a separate turn-based RPG line. The games share a world but not a story, so you can start anywhere.",
+  "evolution": [
+   {
+    "period": "2004-2009",
+    "title": "PS2 and PSP",
+    "text": "The PS2 original and G led to the PSP Freedom games, which made the series a hit in Japan (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game); https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite)."
+   },
+   {
+    "period": "2009-2018",
+    "title": "Nintendo era",
+    "text": "Tri, 3 Ultimate, 4 Ultimate and Generations Ultimate moved the series to Nintendo systems; the 3DS and Wii U servers closed in April 2024 (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down)."
+   },
+   {
+    "period": "2018-2026",
+    "title": "Worldwide",
+    "text": "World and Iceborne, Rise and Sunbreak, and Wilds brought seamless maps and global hits. Wilds reached Switch 2 in December 2026 and its Ascendance expansion is due in 2027 (https://www.nintendolife.com/news/2026/09/monster-hunter-wilds-launches-for-switch-2-this-december-includes-local-and-cross-platform-play). Mobile spin-offs Now and Outlanders run alongside (https://www.gaming.net/capcom-sets-october-29-mobile-launch-for-monster-hunter-outlanders/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 36926,
+   "why": "World with Iceborne is cheap, runs on most systems, and teaches the series well with a full endgame. Rise is the faster alternative and the best choice on Switch."
+  },
+  "games": [
+   {
+    "game_id": 69721,
+    "best": {
+     "name": "Monster Hunter Freedom (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Capcom's 2004 PS2 game was built for online co-op: you hunt big monsters, carve materials and craft better gear. Monster Hunter G expanded it, and Freedom on PSP ported G, turning it into a handheld game that became a phenomenon in Japan. Freedom is the version to play today, since the original's online is long dead.",
+    "pros": [
+     "The core loop of the whole series is already here."
+    ],
+    "cons": [
+     "Stiff controls and no lock-on; very hard to go back to."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Freedom (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "A portable port of Monster Hunter G, the expanded version of the first game, and the only way to play that content in English (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Local co-op only, and PSP controls make the camera awkward."
+      ],
+      "verdict": "The best way to play the first generation today.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter G (PS2, Wii)",
+      "platforms": [
+       "PS2",
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Dual Swords, colour variants and harder monsters to the original; the 2009 Wii port came with a Classic Controller option (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Japan only, and its online play is long gone."
+      ],
+      "verdict": "Collectors who read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2004 original, released in North America and Europe (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Its online servers closed in 2007 outside Japan (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)), and it lacks G's content."
+      ],
+      "verdict": "History only.",
+      "avoid": "Its online-focused design does not hold up offline, and G's content is missing."
+     }
+    ],
+    "skip": "Historically important but superseded; start with a modern game.",
+    "requires": null
+   },
+   {
+    "game_id": 70413,
+    "best": {
+     "name": "Monster Hunter Freedom (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "The expanded version of the first game, Japan only on PS2 and Wii, and the basis of Monster Hunter Freedom (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)). See the Monster Hunter entry for the comparison.",
+    "pros": [
+     "Dual Swords and harder monsters."
+    ],
+    "cons": [
+     "Japan only."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Freedom (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "A portable port of Monster Hunter G, the expanded version of the first game, and the only way to play that content in English (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Local co-op only, and PSP controls make the camera awkward."
+      ],
+      "verdict": "The best way to play the first generation today.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter G (PS2, Wii)",
+      "platforms": [
+       "PS2",
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Dual Swords, colour variants and harder monsters to the original; the 2009 Wii port came with a Classic Controller option (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Japan only, and its online play is long gone."
+      ],
+      "verdict": "Collectors who read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2004 original, released in North America and Europe (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Its online servers closed in 2007 outside Japan (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)), and it lacks G's content."
+      ],
+      "verdict": "History only.",
+      "avoid": "Its online-focused design does not hold up offline, and G's content is missing."
+     }
+    ],
+    "skip": "Play Freedom instead, which contains it in English.",
+    "requires": null
+   },
+   {
+    "game_id": 2269,
+    "best": {
+     "name": "Monster Hunter Freedom (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "The PSP port of Monster Hunter G that brought the series to handhelds (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)). See the Monster Hunter entry for the comparison.",
+    "pros": [
+     "Portable local co-op that made the series huge in Japan."
+    ],
+    "cons": [
+     "PSP camera controls."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Freedom (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "A portable port of Monster Hunter G, the expanded version of the first game, and the only way to play that content in English (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Local co-op only, and PSP controls make the camera awkward."
+      ],
+      "verdict": "The best way to play the first generation today.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter G (PS2, Wii)",
+      "platforms": [
+       "PS2",
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Adds Dual Swords, colour variants and harder monsters to the original; the 2009 Wii port came with a Classic Controller option (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Japan only, and its online play is long gone."
+      ],
+      "verdict": "Collectors who read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 2004 original, released in North America and Europe (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game))."
+      ],
+      "cons": [
+       "Its online servers closed in 2007 outside Japan (https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)), and it lacks G's content."
+      ],
+      "verdict": "History only.",
+      "avoid": "Its online-focused design does not hold up offline, and G's content is missing."
+     }
+    ],
+    "skip": "Freedom Unite is the better PSP game to play.",
+    "requires": null
+   },
+   {
+    "game_id": 43668,
+    "best": {
+     "name": "Monster Hunter 2 (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Japan-only 2006 PS2 sequel with real-time seasons shared across its online servers and day and night versions of each area. Its online ended in 2011 (https://monsterhunterwiki.org/wiki/Monster_Hunter_2). Its content lives on in Freedom 2 and Freedom Unite.",
+    "pros": [
+     "Seasons and day/night were ambitious ideas."
+    ],
+    "cons": [
+     "Japanese only and built around servers that no longer exist."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter 2 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release, Japan only, with dead servers.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only and online-dependent; Freedom Unite is its playable form.",
+    "requires": null
+   },
+   {
+    "game_id": 23066,
+    "best": {
+     "name": "Monster Hunter Freedom Unite (PSP)",
+     "platforms": [
+      "PSP",
+      "PS Vita"
+     ]
+    },
+    "why": "The 2007 PSP game that adapted Monster Hunter 2 for handhelds. Freedom Unite expands it with G-rank and more monsters (https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite).",
+    "pros": [
+     "A big second-generation roster."
+    ],
+    "cons": [
+     "Superseded by Unite."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Freedom Unite (PSP)",
+      "platforms": [
+       "PSP",
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "Adds over Freedom 2 more monsters such as Ukanlos, the Felyne Comrade, G-rank quests and gear, and quests with up to four monsters (https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite)."
+      ],
+      "cons": [
+       "PSP-era controls and visuals; local co-op only."
+      ],
+      "verdict": "The definitive second-generation game.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Freedom 2 (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The base game that Unite expands."
+      ],
+      "cons": [
+       "Unite includes everything in it."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "Superseded by Freedom Unite."
+     },
+     {
+      "name": "Monster Hunter Freedom Unite (iOS)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Touch controls and a 2014 worldwide release (https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite)."
+      ],
+      "cons": [
+       "Delisted in 2019 and only supported up to iOS 10.2 (https://www.pocketgamer.com/monster-hunter-freedom-unite/monster-hunter-freedom-unite-set-to-be-delisted-on-the-app-store/)."
+      ],
+      "verdict": "Not available.",
+      "avoid": "Delisted and does not run on current iOS."
+     }
+    ],
+    "skip": "Freedom Unite includes everything in it.",
+    "requires": null
+   },
+   {
+    "game_id": 20427,
+    "best": {
+     "name": "Monster Hunter Freedom Unite (PSP)",
+     "platforms": [
+      "PSP",
+      "PS Vita"
+     ]
+    },
+    "why": "The definitive second-generation game: Freedom 2 plus Ukanlos, Felyne Comrades, G-rank and four-monster quests (https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite). It sold enormously in Japan and kept PSP and Vita owners busy for hundreds of hours.",
+    "pros": [
+     "Huge amount of content for a handheld game.",
+     "Felyne Comrades make solo play easier."
+    ],
+    "cons": [
+     "Brutal grind and PSP camera controls.",
+     "Local co-op only."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Freedom Unite (PSP)",
+      "platforms": [
+       "PSP",
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "Adds over Freedom 2 more monsters such as Ukanlos, the Felyne Comrade, G-rank quests and gear, and quests with up to four monsters (https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite)."
+      ],
+      "cons": [
+       "PSP-era controls and visuals; local co-op only."
+      ],
+      "verdict": "The definitive second-generation game.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Freedom 2 (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The base game that Unite expands."
+      ],
+      "cons": [
+       "Unite includes everything in it."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "Superseded by Freedom Unite."
+     },
+     {
+      "name": "Monster Hunter Freedom Unite (iOS)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Touch controls and a 2014 worldwide release (https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite)."
+      ],
+      "cons": [
+       "Delisted in 2019 and only supported up to iOS 10.2 (https://www.pocketgamer.com/monster-hunter-freedom-unite/monster-hunter-freedom-unite-set-to-be-delisted-on-the-app-store/)."
+      ],
+      "verdict": "Not available.",
+      "avoid": "Delisted and does not run on current iOS."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 2268,
+    "best": {
+     "name": "Monster Hunter 3 Ultimate (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "The Wii game that introduced underwater fights and a new set of monsters led by Lagiacrus. 3 Ultimate on Wii U and 3DS expands it and is the version to play (https://www.nintendo.com/en-gb/News/2013/March/In-shops-and-on-Nintendo-eShop-now-Monster-Hunter-3-Ultimate-738547.html).",
+    "pros": [
+     "A strong new monster roster.",
+     "Its monsters all return in 3 Ultimate."
+    ],
+    "cons": [
+     "Underwater fights are clumsy."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter 3 Ultimate (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [
+       "HD visuals and the same monsters, quests and gear as the 3DS version; saves transfer between them (https://www.nintendo.com/en-gb/News/2013/March/In-shops-and-on-Nintendo-eShop-now-Monster-Hunter-3-Ultimate-738547.html)."
+      ],
+      "cons": [
+       "Online play ended on 8 April 2024 (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down).",
+       "Underwater combat is divisive."
+      ],
+      "verdict": "The best version of the third generation for solo or local play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter 3 Ultimate (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with local play and StreetPass (https://www.nintendo.com/en-gb/News/2013/March/In-shops-and-on-Nintendo-eShop-now-Monster-Hunter-3-Ultimate-738547.html)."
+      ],
+      "cons": [
+       "Never had its own online play, only through a Wii U relay app, now shut down (https://www.nintendolife.com/news/2012/09/3ds_monster_hunter_3_ultimate_wont_be_venturing_online; https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down)."
+      ],
+      "verdict": "For handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Tri (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The 2009 original; 3 Ultimate builds on it."
+      ],
+      "cons": [
+       "Online servers closed in April 2013 (https://www.nintendolife.com/news/2013/01/monster_hunter_tri_servers_to_be_shutdown_at_the_end_of_april), and it has far fewer monsters than 3 Ultimate."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "3 Ultimate contains it and much more."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 42759,
+    "best": {
+     "name": "Monster Hunter Portable 3rd (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "A Japan-only PSP game with third-generation monsters. It was never released in the West.",
+    "pros": [
+     "A large third-generation roster."
+    ],
+    "cons": [
+     "Japan only."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Portable 3rd (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The Japan-only PSP original; a PS3 HD version also came out in Japan.",
+      "avoid": null
+     }
+    ],
+    "skip": "Japan only; 3 Ultimate covers the third generation in English.",
+    "requires": null
+   },
+   {
+    "game_id": 2271,
+    "best": {
+     "name": "Monster Hunter 3 Ultimate (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "The expanded Tri on Wii U and 3DS, released in the West in 2013 with G-rank and many more monsters. Online play closed in April 2024, so it is now a solo or local game (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down).",
+    "pros": [
+     "Large roster and full Tri content.",
+     "Saves move between Wii U and 3DS."
+    ],
+    "cons": [
+     "Underwater fights.",
+     "No online any more."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter 3 Ultimate (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [
+       "HD visuals and the same monsters, quests and gear as the 3DS version; saves transfer between them (https://www.nintendo.com/en-gb/News/2013/March/In-shops-and-on-Nintendo-eShop-now-Monster-Hunter-3-Ultimate-738547.html)."
+      ],
+      "cons": [
+       "Online play ended on 8 April 2024 (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down).",
+       "Underwater combat is divisive."
+      ],
+      "verdict": "The best version of the third generation for solo or local play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter 3 Ultimate (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with local play and StreetPass (https://www.nintendo.com/en-gb/News/2013/March/In-shops-and-on-Nintendo-eShop-now-Monster-Hunter-3-Ultimate-738547.html)."
+      ],
+      "cons": [
+       "Never had its own online play, only through a Wii U relay app, now shut down (https://www.nintendolife.com/news/2012/09/3ds_monster_hunter_3_ultimate_wont_be_venturing_online; https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down)."
+      ],
+      "verdict": "For handheld play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Tri (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The 2009 original; 3 Ultimate builds on it."
+      ],
+      "cons": [
+       "Online servers closed in April 2013 (https://www.nintendolife.com/news/2013/01/monster_hunter_tri_servers_to_be_shutdown_at_the_end_of_april), and it has far fewer monsters than 3 Ultimate."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "3 Ultimate contains it and much more."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 65676,
+    "best": {
+     "name": "Monster Hunter 4 Ultimate (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The 2013 Japanese 3DS game that added mounting and vertical maps; the West got its expanded version, 4 Ultimate (https://monsterhunter.fandom.com/wiki/Monster_Hunter_4_Ultimate).",
+    "pros": [
+     "Jumping and mounting changed the series."
+    ],
+    "cons": [
+     "Japan only."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter 4 Ultimate (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds G-rank, the Dunes, Apex monsters and Gogmazios to MH4, and was the first fourth-generation game released in the West (https://monsterhunter.fandom.com/wiki/Monster_Hunter_4_Ultimate; https://www.nintendolife.com/reviews/3ds/monster_hunter_4_ultimate)."
+      ],
+      "cons": [
+       "Online ended on 8 April 2024 (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down).",
+       "Small 3DS screen and camera; a New 3DS with its C-stick helps."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter 4 (3DS, Japan)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 2013 base game."
+      ],
+      "cons": [
+       "Japan only and without 4 Ultimate's G-rank (https://monsterhunter.fandom.com/wiki/Monster_Hunter_4_Ultimate)."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": "Superseded by 4 Ultimate."
+     }
+    ],
+    "skip": "4 Ultimate contains it in English.",
+    "requires": null
+   },
+   {
+    "game_id": 6440,
+    "best": {
+     "name": "Monster Hunter 4 Ultimate (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Many fans' favourite 3DS Monster Hunter: verticality, mounting, a real story campaign and G-rank with Apex monsters. Nintendo Life praised its online play, which has since closed (https://www.nintendolife.com/reviews/3ds/monster_hunter_4_ultimate; https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down).",
+    "pros": [
+     "Varied, vertical maps and mounting.",
+     "Deep endgame."
+    ],
+    "cons": [
+     "3DS controls and screen.",
+     "Online closed in 2024."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter 4 Ultimate (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Adds G-rank, the Dunes, Apex monsters and Gogmazios to MH4, and was the first fourth-generation game released in the West (https://monsterhunter.fandom.com/wiki/Monster_Hunter_4_Ultimate; https://www.nintendolife.com/reviews/3ds/monster_hunter_4_ultimate)."
+      ],
+      "cons": [
+       "Online ended on 8 April 2024 (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down).",
+       "Small 3DS screen and camera; a New 3DS with its C-stick helps."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter 4 (3DS, Japan)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 2013 base game."
+      ],
+      "cons": [
+       "Japan only and without 4 Ultimate's G-rank (https://monsterhunter.fandom.com/wiki/Monster_Hunter_4_Ultimate)."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": "Superseded by 4 Ultimate."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 18181,
+    "best": {
+     "name": "Monster Hunter Generations Ultimate (Switch)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "A 2016 anniversary game mixing monsters and villages from across the series, with Hunting Styles and Hunter Arts that change how each weapon plays. Generations Ultimate on Switch is the version to play (https://rpgsite.net/review/6026-monster-hunter-generations-ultimate-review).",
+    "pros": [
+     "The biggest roster of the handheld era."
+    ],
+    "cons": [
+     "Loose story and lots of recycled content."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Generations Ultimate (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Adds G-rank, the Brave and Alchemy styles and new monsters such as Valstrax (https://rpgsite.net/review/6026-monster-hunter-generations-ultimate-review).",
+       "Still has working online play, unlike the 3DS versions (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down).",
+       "1080p docked and 720p handheld at 30fps (https://nintendosoup.com/digital-foundry-compares-monster-hunter-xx-nintendo-switch-3ds)."
+      ],
+      "cons": [
+       "RPG Site called it not a perfect conversion, with uneven visual quality (https://rpgsite.net/review/6026-monster-hunter-generations-ultimate-review)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Generations (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The base game, portable on 3DS."
+      ],
+      "cons": [
+       "No G-rank, two fewer styles, and online ended in April 2024 (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down)."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "Generations Ultimate contains it all."
+     },
+     {
+      "name": "Monster Hunter XX (3DS, Japan)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 2017 Japanese 3DS release of the Ultimate content (https://rpgsite.net/review/6026-monster-hunter-generations-ultimate-review)."
+      ],
+      "cons": [
+       "Japanese only, lower resolution, online closed."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 25623,
+    "best": {
+     "name": "Monster Hunter Generations Ultimate (Switch)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The expanded Generations with G-rank, two extra Hunting Styles and new monsters, on Switch in the West (https://rpgsite.net/review/6026-monster-hunter-generations-ultimate-review). The last old-style Monster Hunter and the only one of that era with working online.",
+    "pros": [
+     "Brave and Alchemy styles add variety.",
+     "Online still works on Switch."
+    ],
+    "cons": [
+     "Old-style 30fps visuals and slow interface."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Generations Ultimate (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Adds G-rank, the Brave and Alchemy styles and new monsters such as Valstrax (https://rpgsite.net/review/6026-monster-hunter-generations-ultimate-review).",
+       "Still has working online play, unlike the 3DS versions (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down).",
+       "1080p docked and 720p handheld at 30fps (https://nintendosoup.com/digital-foundry-compares-monster-hunter-xx-nintendo-switch-3ds)."
+      ],
+      "cons": [
+       "RPG Site called it not a perfect conversion, with uneven visual quality (https://rpgsite.net/review/6026-monster-hunter-generations-ultimate-review)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Generations (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The base game, portable on 3DS."
+      ],
+      "cons": [
+       "No G-rank, two fewer styles, and online ended in April 2024 (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down)."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "Generations Ultimate contains it all."
+     },
+     {
+      "name": "Monster Hunter XX (3DS, Japan)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The 2017 Japanese 3DS release of the Ultimate content (https://rpgsite.net/review/6026-monster-hunter-generations-ultimate-review)."
+      ],
+      "cons": [
+       "Japanese only, lower resolution, online closed."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 36926,
+    "best": {
+     "name": "Monster Hunter: World Iceborne Master Edition (PS4/PS5, Xbox, Steam)",
+     "platforms": [
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The series' big 2018 reboot for home consoles and PC: seamless maps, no loading between areas, Scoutflies to track monsters and an easier start. It brought Monster Hunter to a worldwide audience. Buy the Iceborne Master Edition, which includes the expansion (https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000).",
+    "pros": [
+     "Living ecosystems and turf wars between monsters.",
+     "Easier to learn than any earlier game."
+    ],
+    "cons": [
+     "The base story's monster roster is smaller than older games'."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter: World Iceborne Master Edition (PS4/PS5, Xbox, Steam)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "World plus the Iceborne expansion with its Master Rank content in one purchase; often heavily discounted (https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000).",
+       "The PS4 version plays on PS5 (https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000)."
+      ],
+      "cons": [
+       "No native PS5 or Xbox Series version (https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000)."
+      ],
+      "verdict": "The way to buy World.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter: World (base game)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The full 2018 story on its own."
+      ],
+      "cons": [
+       "Without Iceborne you miss its Master Rank, new area and monsters; the Master Edition costs little more."
+      ],
+      "verdict": "Only if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Start with sword and shield or dual blades, which are forgiving, and try other weapons in the training area (https://www.gamespot.com/gallery/monster-hunter-world-starting-tips-and-beginners-g/2900-1777/).",
+     "Eat a meal before every hunt and use the wishlist to track the materials you need (same source)."
+    ]
+   },
+   {
+    "game_id": 113344,
+    "best": {
+     "name": "Monster Hunter: World Iceborne Master Edition (PS4/PS5, Xbox, Steam)",
+     "platforms": [
+      "PS4",
+      "PS5",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 2019 expansion to World, adding Master Rank, a new area and many monsters. It needs the base game, so the Master Edition bundle is the way to buy it (https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000).",
+    "pros": [
+     "One of the best endgames in the series."
+    ],
+    "cons": [
+     "Steep difficulty jump."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter: World Iceborne Master Edition (PS4/PS5, Xbox, Steam)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "World plus the Iceborne expansion with its Master Rank content in one purchase; often heavily discounted (https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000).",
+       "The PS4 version plays on PS5 (https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000)."
+      ],
+      "cons": [
+       "No native PS5 or Xbox Series version (https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000)."
+      ],
+      "verdict": "The way to buy World.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter: World (base game)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The full 2018 story on its own."
+      ],
+      "cons": [
+       "Without Iceborne you miss its Master Rank, new area and monsters; the Master Edition costs little more."
+      ],
+      "verdict": "Only if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 138950,
+    "best": {
+     "name": "Monster Hunter Rise + Sunbreak (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A faster, more acrobatic game made for Switch in 2021, with Wirebugs for aerial moves, Palamute mounts and Rampage defence missions. Its ports to PS5, Xbox Series and PC are excellent (https://pushsquare.com/news/2023/01/monster-hunter-rise-ps5-port-is-practically-perfect-says-performance-report). Play it with the Sunbreak expansion.",
+    "pros": [
+     "Very fast hunts and freedom of movement.",
+     "Japanese village style."
+    ],
+    "cons": [
+     "Base story ends abruptly without Sunbreak.",
+     "Rampage quests are weak."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Rise + Sunbreak (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Digital Foundry called the PS5 port near-perfect: frame-rate, balanced and graphics modes, almost always 60fps, and 4K output (https://pushsquare.com/news/2023/01/monster-hunter-rise-ps5-port-is-practically-perfect-says-performance-report).",
+       "A 120fps option on PS5 and Xbox Series X (https://gamingbolt.com/monster-hunter-rise-will-feature-a-120-fps-option-on-ps5-and-xbox-series-x)."
+      ],
+      "cons": [],
+      "verdict": "The best version.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Rise + Sunbreak (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The original platform, portable; on Switch 2 Sunbreak runs much more stably through backward compatibility (https://www.rpgsite.net/feature/17771-monster-hunter-switch-2-upgrade-performance-rise-sunbreak-stories-mhgu-backward-compatibility)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate, and no Switch 2 Edition (https://www.rpgsite.net/feature/17771-monster-hunter-switch-2-upgrade-performance-rise-sunbreak-stories-mhgu-backward-compatibility)."
+      ],
+      "verdict": "For handheld play, ideally on Switch 2.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 172425,
+    "best": {
+     "name": "Monster Hunter Rise + Sunbreak (PS5, Xbox Series, Steam)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Rise's 2022 expansion adds Master Rank, new areas and monsters. Same versions as Rise; PS5 and PC run it best (https://pushsquare.com/news/2023/01/monster-hunter-rise-ps5-port-is-practically-perfect-says-performance-report).",
+    "pros": [
+     "A deep endgame."
+    ],
+    "cons": [
+     "Requires Rise."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Rise + Sunbreak (PS5, Xbox Series, Steam)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Digital Foundry called the PS5 port near-perfect: frame-rate, balanced and graphics modes, almost always 60fps, and 4K output (https://pushsquare.com/news/2023/01/monster-hunter-rise-ps5-port-is-practically-perfect-says-performance-report).",
+       "A 120fps option on PS5 and Xbox Series X (https://gamingbolt.com/monster-hunter-rise-will-feature-a-120-fps-option-on-ps5-and-xbox-series-x)."
+      ],
+      "cons": [],
+      "verdict": "The best version.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Rise + Sunbreak (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The original platform, portable; on Switch 2 Sunbreak runs much more stably through backward compatibility (https://www.rpgsite.net/feature/17771-monster-hunter-switch-2-upgrade-performance-rise-sunbreak-stories-mhgu-backward-compatibility)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate, and no Switch 2 Edition (https://www.rpgsite.net/feature/17771-monster-hunter-switch-2-upgrade-performance-rise-sunbreak-stories-mhgu-backward-compatibility)."
+      ],
+      "verdict": "For handheld play, ideally on Switch 2.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 279661,
+    "best": {
+     "name": "Monster Hunter Wilds (PS5, Xbox Series)",
+     "platforms": [
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "The 2025 game with seamless open regions, weather that changes the land and a Seikret mount. It sold hugely, but its PC version struggled for a year; Capcom ended major updates with Title Update 4, and a paid expansion, Ascendance, is due in 2027 (https://www.rpgsite.net/news/20550-monster-hunter-wilds-ascendance-announced-for-2027-release). A Switch 2 version launched on 4 December 2026 (https://www.nintendolife.com/news/2026/09/monster-hunter-wilds-launches-for-switch-2-this-december-includes-local-and-cross-platform-play).",
+    "pros": [
+     "The most approachable Monster Hunter, with a story-driven start.",
+     "Focus mode and wounds add depth to fights."
+    ],
+    "cons": [
+     "Easy main story and a thin endgame at launch.",
+     "PC performance problems."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Wilds (PS5, Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Received the Title Update 4 optimisation on all platforms (https://www.gamesradar.com/games/action-rpg/we-apologize-monster-hunter-wilds-to-get-steam-specific-stability-patch-in-january-nearly-a-year-after-launch-as-capcom-ends-major-updates)."
+      ],
+      "cons": [
+       "Console resolution and frame-rate figures were not confirmed for this guide."
+      ],
+      "verdict": "The safest choice on a TV.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Wilds (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "After a January 2026 patch an RTX 4070 held over 70fps (https://www.pcgamer.com/games/action/sorry-if-this-jinxes-it-but-the-latest-monster-hunter-wilds-performance-improvement-patch-seems-like-it-actually-improved-performance)."
+      ],
+      "cons": [
+       "Poor performance for most of its first year; Steam reviews only climbed back to about 50% positive (https://www.gamesradar.com/au/games/monster-hunter/after-a-year-of-bad-reviews-monster-hunter-wilds-claws-its-way-to-50-percent-positive-on-steam-after-a-big-performance-patch-finally-moves-the-needle/).",
+       "Title Update 4 made some high textures look worse or fail to load (https://www.notebookcheck.net/Monster-Hunter-Wilds-Title-Update-4-improves-FPS-kills-stutter-but-at-a-cost.1189840.0.html)."
+      ],
+      "verdict": "Good now on a strong PC; check reviews of your hardware first.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Wilds (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Out on 4 December 2026 with four-player local play and crossplay; the Game-Key Card includes the Deluxe Pack (https://www.nintendolife.com/news/2026/09/monster-hunter-wilds-launches-for-switch-2-this-december-includes-local-and-cross-platform-play)."
+      ],
+      "cons": [
+       "Reportedly no cross-save with other platforms, and too new for performance reviews (https://www.nintendolife.com/news/2026/09/monster-hunter-wilds-launches-for-switch-2-this-december-includes-local-and-cross-platform-play)."
+      ],
+      "verdict": "Wait for performance tests unless handheld play matters most.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Play in online single player so you can still call for help with SOS flares, or turn on support hunters if you have no online subscription (https://www.rpgsite.net/guide/16911-monster-hunter-wilds-beginners-guide-quick-tips-and-tricks-for-the-early-hours-and-more).",
+     "Don't grind during the story; basic gathering gives good enough gear (same source)."
+    ]
+   },
+   {
+    "game_id": 9692,
+    "best": {
+     "name": "Monster Hunter Stories (Switch, PS4, Steam)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "A turn-based RPG spin-off where you raise monsters as partners, Monsties, instead of hunting them. A gentle way into the world.",
+    "pros": [
+     "Charming and easy to get into."
+    ],
+    "cons": [
+     "Simple rock-paper-scissors combat."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Stories (Switch, PS4, Steam)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The 2024 remaster adds HD models and lighting, full Japanese and English voice acting, a Museum mode and the formerly Japan-only updates (https://www.gematsu.com/2024/02/monster-hunter-stories-remaster-announced-for-ps4-switch-and-pc; https://www.gematsu.com/2024/03/monster-hunter-stories-remaster-launches-june-14)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Monster Hunter Stories (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original."
+      ],
+      "cons": [
+       "Lower resolution, no voices, and online ended in 2024 (https://www.nintendolife.com/news/2024/04/capcom-reminds-monster-hunter-fans-about-3ds-and-wii-u-online-shut-down)."
+      ],
+      "verdict": "No reason today.",
+      "avoid": "The remaster is better in every way."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 138951,
+    "best": {
+     "name": "Monster Hunter Stories 2: Wings of Ruin (Switch, Steam, PS4)",
+     "platforms": [
+      "Switch",
+      "Steam",
+      "PS4"
+     ]
+    },
+    "why": "A deeper sequel to Stories with a story about vanishing Rathalos. Better combat and many more Monsties.",
+    "pros": [
+     "A big step up from the first Stories."
+    ],
+    "cons": [
+     "Uneven frame rate on the original Switch."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Stories 2: Wings of Ruin (Switch, Steam, PS4)",
+      "platforms": [
+       "Switch",
+       "Steam",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The same game on all platforms; on Switch 2 it often approaches 60fps through backward compatibility (https://www.rpgsite.net/feature/17771-monster-hunter-switch-2-upgrade-performance-rise-sunbreak-stories-mhgu-backward-compatibility).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 358525,
+    "best": {
+     "name": "Monster Hunter Stories 3: Twisted Reflection (Switch 2, PS5, Xbox Series, Steam)",
+     "platforms": [
+      "Switch 2",
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The third Stories RPG, released in March 2026. TechRadar praised its looks and warm writing but noted padded side quests and janky open-world platforming (https://www.techradar.com/gaming/monster-hunter-stories-3-twisted-reflection-review).",
+    "pros": [
+     "Visually striking with warm writing."
+    ],
+    "cons": [
+     "Side quests muddy the pacing."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Stories 3: Twisted Reflection (Switch 2, PS5, Xbox Series, Steam)",
+      "platforms": [
+       "Switch 2",
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "One release on all four, launched 13 March 2026 (https://www.rpgsite.net/news/19863-monster-hunter-stories-3-twisted-reflection-is-now-available-worldwide-on-switch-2-ps5-xbox-and-steam).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 7075,
+    "best": {
+     "name": "Monster Hunter Frontier Z (PC, PS3, PS4, Vita)",
+     "platforms": [
+      "PC",
+      "PS3",
+      "PS4",
+      "PS Vita"
+     ]
+    },
+    "why": "A Japan-only online Monster Hunter that ran from 2007 to 18 December 2019, free to play in its final month (https://www.gematsu.com/2019/06/monster-hunter-frontier-z-to-end-service-on-december-18-in-japan; https://www.siliconera.com/2019/11/13/monster-hunter-frontier-z-goes-free-to-play-for-its-final-month-of-service/).",
+    "pros": [
+     "Its own monsters, some later brought into the main series."
+    ],
+    "cons": [
+     "Unplayable since 2019."
+    ],
+    "versions": [
+     {
+      "name": "Monster Hunter Frontier Z (PC, PS3, PS4, Vita)",
+      "platforms": [
+       "PC",
+       "PS3",
+       "PS4",
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Japan only; service ended in December 2019.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shut down in 2019.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Modern first",
+    "preferred": true,
+    "preferred_why": "There is no story to follow, and older games are much harder to learn; starting with the modern games builds the skills that make the classics enjoyable.",
+    "why": "From the friendliest modern games to the older handheld ones.",
+    "games": [
+     {
+      "game_id": 36926,
+      "note": "With Iceborne."
+     },
+     {
+      "game_id": 138950,
+      "note": "With Sunbreak."
+     },
+     {
+      "game_id": 279661,
+      "note": null
+     },
+     {
+      "game_id": 25623,
+      "note": null
+     },
+     {
+      "game_id": 6440,
+      "note": null
+     },
+     {
+      "game_id": 2271,
+      "note": null
+     },
+     {
+      "game_id": 20427,
+      "note": null
+     },
+     {
+      "game_id": 9692,
+      "note": "Remaster; a separate RPG line."
+     },
+     {
+      "game_id": 138951,
+      "note": null
+     },
+     {
+      "game_id": 358525,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Main games and notable spin-offs by first release.",
+    "games": [
+     {
+      "game_id": 69721,
+      "note": null
+     },
+     {
+      "game_id": 70413,
+      "note": null
+     },
+     {
+      "game_id": 2269,
+      "note": null
+     },
+     {
+      "game_id": 43668,
+      "note": null
+     },
+     {
+      "game_id": 23066,
+      "note": null
+     },
+     {
+      "game_id": 7075,
+      "note": null
+     },
+     {
+      "game_id": 20427,
+      "note": null
+     },
+     {
+      "game_id": 2268,
+      "note": null
+     },
+     {
+      "game_id": 42759,
+      "note": null
+     },
+     {
+      "game_id": 2271,
+      "note": null
+     },
+     {
+      "game_id": 65676,
+      "note": null
+     },
+     {
+      "game_id": 6440,
+      "note": null
+     },
+     {
+      "game_id": 18181,
+      "note": null
+     },
+     {
+      "game_id": 9692,
+      "note": null
+     },
+     {
+      "game_id": 25623,
+      "note": null
+     },
+     {
+      "game_id": 36926,
+      "note": null
+     },
+     {
+      "game_id": 113344,
+      "note": null
+     },
+     {
+      "game_id": 138950,
+      "note": null
+     },
+     {
+      "game_id": 138951,
+      "note": null
+     },
+     {
+      "game_id": 172425,
+      "note": null
+     },
+     {
+      "game_id": 279661,
+      "note": null
+     },
+     {
+      "game_id": 358525,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Each generation's expanded version (G, Unite, Ultimate, Iceborne, Sunbreak) contains the base game, so buy the expanded one."
+  ],
+  "fun_facts": [
+   "Freedom Unite was ported to iOS in 2014 and delisted in 2019 (https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite)."
+  ],
+  "uncertain": [
+   "Monster Hunter Freedom and Freedom 2 release dates and Portable 3rd's PS3 HD version details were not confirmed.",
+   "Whether Frontier also ran on Xbox 360 and Wii U was not confirmed; only PC, PS3, PS4 and Vita are listed.",
+   "World's PC performance, high-resolution texture pack and any PS5 or Xbox Series patch were not checked.",
+   "Wilds console resolution and frame-rate modes, and the Switch 2 version's performance (released on the day this guide was written).",
+   "Rise's cross-save rules and Stories 2's PS4 release were not confirmed.",
+   "Pazuru in Airou, Airu Village, Monster Hunter Online and the mobile games Now and Outlanders have no entries."
+  ]
+ }
+]
