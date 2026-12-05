@@ -135,18 +135,36 @@
       "avoid": null
      },
      {
-      "name": "Double Dragon (Genesis, Game Boy, Lynx and home computers)",
+      "name": "Double Dragon (Genesis, 1992)",
       "platforms": [
-       "Genesis",
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Published by Accolade under its Ballistic label in North America and Europe in 1992, as an unlicensed cartridge, and judged at the time the closest home version to the arcade (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon).",
+       "The 16-bit hardware removes the arcade's slowdown (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon).",
+       "Looks close to the arcade game (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+      ],
+      "cons": [
+       "A smaller colour palette and weaker sound than the arcade, because the cartridge used a 4-megabit ROM to save cost (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon).",
+       "Mean Machines criticised the missing difficulty settings and the ending, and Mega Action noted the arcade's bugs came along with it (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon).",
+       "Drops the enemy Jick (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+      ],
+      "verdict": "The best of the old home ports for original-hardware players, but Arcade Archives now gives the real arcade game, and Advance a better one.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (Game Boy, Lynx and home computers)",
+      "platforms": [
        "Game Boy",
        "Other"
       ],
       "best": false,
       "pros": [
-       "The Genesis version looks close to the arcade; the Game Boy version is based on the NES game with different levels, all moves from the start and a link-cable versus mode (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+       "The Game Boy version is based on the NES game with different levels, all moves from the start and a link-cable versus mode (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
       ],
       "cons": [
-       "The Game Boy and Lynx versions are one-player only, the Lynx keeps only four enemy types, and the Genesis drops Jick (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions).",
+       "The Game Boy and Lynx versions are one-player only, and the Lynx keeps only four enemy types (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions).",
        "The computer ports vary from rough (Amstrad CPC, Atari ST and Amiga palette-swapped enemies) to cut-down (UK Commodore 64: one player, one weapon) (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
       ],
       "verdict": "Curiosities for fans of those systems; none beats the versions above.",
@@ -330,9 +348,10 @@
        "The arcade game itself, in the 2013 Double Dragon Trilogy for iOS, Android and Steam alongside the first two arcade games (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
       ],
       "cons": [
-       "Trilogy only includes the overseas version with the coin shops, not the Japanese version that removed them (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
+       "Trilogy only includes the overseas version with the coin shops, not the Japanese version that removed them (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone).",
+       "No Arcade Archives release was found: Hamster has released the first two arcade games, not this one (Hamster, https://hamster.co.jp/american_hamster/arcadearchives/switch/dd.htm; https://hamster.co.jp/american_hamster/arcadearchives/switch/ddII.htm), and MobyGames lists no modern console release (https://www.mobygames.com/game/1841/)."
       ],
-      "verdict": "The only modern way found to play it; check that Trilogy is still on sale before buying.",
+      "verdict": "The only modern way found to play it, since it has no Arcade Archives release; check that Trilogy is still on sale before buying.",
       "avoid": null
      },
      {
@@ -418,6 +437,91 @@
      "Nunchaku can only be used a few times per stage; save them for bosses (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes).",
      "Switch characters before one is about to die: a character lost on a stage stays lost for the rest of the game (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes)."
     ],
+    "requires": null
+   },
+   {
+    "game_id": 201322,
+    "best": {
+     "name": "Double Dragon Advance (Switch, PS4, Xbox, Steam)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "This is the 1992 Genesis (Mega Drive) port of the 1987 arcade Double Dragon, the only release of a game with that exact title in 1992 (the Lynx version followed in 1993). Accolade published it under its Ballistic label as an unlicensed cartridge; reviewers called it the closest home version of its day, with no slowdown but a smaller palette and thinner sound (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon). It is the same game as the arcade original, so the full comparison of every version is in the Double Dragon (1987) entry. In short: play Double Dragon Advance for the best version of the game, or Arcade Archives Double Dragon for the real arcade game; the Genesis cartridge has no re-release and is only worth it on original hardware.",
+    "pros": [
+     "No slowdown, unlike the arcade board (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon)."
+    ],
+    "cons": [
+     "Weaker sound and colours than the arcade, no difficulty settings, and the arcade's bugs carried over (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon Advance (Switch, PS4, Xbox, Steam)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A remake rather than a port: eight stages instead of four, new moves such as the spin kick, dashing tackle, counter block and rising knee, weapons from Super Double Dragon including nunchaku, and remixed music (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/).",
+       "Sold today on Switch, PS4, Xbox One, Xbox Series and Steam (Gematsu, https://www.gematsu.com/2023/07/double-dragon-collection-announced-for-switch-super-double-dragon-and-double-dragon-advance-coming-to-ps4-xbox-one-switch-and-pc), with simultaneous local co-op and a Survival mode."
+      ],
+      "cons": [
+       "Not the 1987 game: layouts, music and the moveset are reworked, and some stages borrow from later games.",
+       "Still-image cutscenes between stages and scratchy GBA-era audio (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/)."
+      ],
+      "verdict": "The best way to play Double Dragon: it keeps the original's story and early stages and fixes nearly everything that aged.",
+      "avoid": null
+     },
+     {
+      "name": "Arcade Archives Double Dragon (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The arcade original with free credits, two-player co-op, scanline options, adjustable lives and difficulty, plus a one-credit Hi Score mode and a five-minute Caravan score attack with online leaderboards (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon).",
+       "The only current way to play the real 1987 arcade game that is confirmed on sale."
+      ],
+      "cons": [
+       "Faithful slowdown: it crawls when four enemies are on screen (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon).",
+       "Nintendo Life saw occasional audio distortion, fixed by entering and leaving the settings, and the default zoom cuts off the life bars until changed (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon; HonestGamers, https://www.honestgamers.com/13774/switch/arcade-archives-double-dragon/review.html).",
+       "HonestGamers gave it 2/5 and preferred the NES version's flow (https://www.honestgamers.com/13774/switch/arcade-archives-double-dragon/review.html)."
+      ],
+      "verdict": "For players who want the 1987 arcade game as it was, especially in co-op, after playing Advance.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (Genesis, 1992)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Published by Accolade under its Ballistic label in North America and Europe in 1992, as an unlicensed cartridge, and judged at the time the closest home version to the arcade (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon).",
+       "The 16-bit hardware removes the arcade's slowdown (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon).",
+       "Looks close to the arcade game (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+      ],
+      "cons": [
+       "A smaller colour palette and weaker sound than the arcade, because the cartridge used a 4-megabit ROM to save cost (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon).",
+       "Mean Machines criticised the missing difficulty settings and the ending, and Mega Action noted the arcade's bugs came along with it (Sega Wiki, https://sega.fandom.com/wiki/Double_Dragon).",
+       "Drops the enemy Jick (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+      ],
+      "verdict": "The best of the old home ports for original-hardware players, but Arcade Archives now gives the real arcade game, and Advance a better one.",
+      "avoid": null
+     }
+    ],
+    "skip": "A port of the 1987 arcade game, not a separate game: play the versions recommended in the Double Dragon (1987) entry instead.",
+    "tips": [],
+    "fun_facts": [],
     "requires": null
    },
    {
@@ -1217,7 +1321,7 @@
    "Battletoads/Double Dragon, Double Dragon V and the arcade Double Dragon 3 were all made outside Technos, by Rare, Leland Interactive Media and East Technology respectively (https://en.wikipedia.org/wiki/Battletoads/Double_Dragon; https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls; https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
   ],
   "uncertain": [
-   "Game 201322 ('Double Dragon', 1992, spin-off) could not be identified within the search budget (possibly the Genesis or another 1992 port), so it has no entry.",
+   "Game 201322 ('Double Dragon', 1992) is taken to be the Genesis port, the only 1992 release with that title found; the game data does not name its platform.",
    "Game 175799 ('Double Dragon', 2009) is taken to be Brizo Interactive's Zeebo remake; whether the 2011 iOS remake is the same game is assumed, not confirmed.",
    "Which versions of Double Dragon, II and III are in the Switch Double Dragon Collection: sources say only 'English versions', presumably the NES games.",
    "Whether Double Dragon Advance was released on Wii U Virtual Console was not confirmed.",
@@ -1225,8 +1329,8 @@
    "Whether Double Dragon Neon is still sold on Steam, PS3 or Xbox 360 stores in December 2026, and whether the Switch version has online co-op, was not confirmed.",
    "Whether the 1995 Neo Geo Double Dragon has an ACA NEOGEO (Hamster) re-release on current consoles was not confirmed.",
    "Double Dragon Gaiden is believed to also be on Xbox and PC, and Double Dragon IV on Steam, but this was not confirmed in the sources read. No Switch 2 Edition of Revive or Gaiden was found.",
-   "Whether an Arcade Archives release of Double Dragon 3 exists was not checked within the search budget.",
-   "The Famicom version of Double Dragon III reportedly differs from the US NES version in difficulty; not researched."
+   "The Famicom version of Double Dragon III reportedly differs from the US NES version in difficulty; not researched.",
+   "No Arcade Archives or other current console release of the arcade Double Dragon 3 was found, but a very recent announcement could have been missed."
   ]
  }
 ]
