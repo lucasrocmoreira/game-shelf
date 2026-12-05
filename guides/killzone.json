@@ -1,0 +1,446 @@
+[
+ {
+  "id": 2111,
+  "franchise": "Killzone",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Killzone is Guerrilla Games' PlayStation shooter series about the war between the Interplanetary Strategic Alliance (ISA) and the Helghast, a militarised offshoot of humanity in gas-mask helmets. The core is three first-person games (Killzone on PS2, Killzone 2 and 3 on PS3), a top-down PSP spin-off (Liberation), a Vita shooter by Guerrilla Cambridge (Mercenary) and the PS4 launch game Shadow Fall, set thirty years later. Guerrilla moved on to Horizon after Shadow Fall, so there has been no new Killzone since 2014. Every online mode in the series is now shut down, so the guide is about the campaigns, and the version choices come down to the PS3 Killzone Trilogy and the PS4/PS5 emulated release of Liberation.",
+  "evolution": [
+   {
+    "period": "2004-2006",
+    "title": "PS2 and PSP",
+    "text": "The first Killzone was hyped as a PS2 answer to Halo and arrived with performance problems that its 2012 HD remaster later smoothed over (Push Square, https://www.pushsquare.com/reviews/psn/killzone_hd). Liberation turned the series into a top-down cover shooter on PSP and gained a free fifth chapter and online play in a 2007 update (VideoGamer, https://www.videogamer.com/news/new-killzone-campaign-and-online-play)."
+   },
+   {
+    "period": "2009-2013",
+    "title": "PS3 and Vita",
+    "text": "Killzone 2 became a PS3 showcase for its lighting and heavy, physical feel (Push Square, https://www.pushsquare.com/news/2019/03/10_years_later_killzone_2_is_still_a_stunning_visual_and_technical_showcase), and Killzone 3 added jetpacks, PlayStation Move and stereoscopic 3D (GameSpot, https://gamespot.com/reviews/killzone-3-review/1900-6297405/). The 2012 Killzone Trilogy put the HD remaster of the first game on one disc with both PS3 games and all their DLC (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/). Mercenary brought a full console-style shooter to the Vita in 2013."
+   },
+   {
+    "period": "2013-2014",
+    "title": "Shadow Fall and the end of online",
+    "text": "Shadow Fall launched with the PS4 and its Intercept co-op expansion followed in 2014. Killzone 2 and 3 lost their servers on 29 March 2018 (Push Square, https://www.pushsquare.com/news/2017/12/sony_killing_killzone_2_killzone_3_servers_in_march_2018), and Shadow Fall, Intercept and Mercenary went offline on 12 August 2022 (GamesRadar, https://gamesradar.com/sonys-shutting-down-multiplayer-for-killzone-shadow-fall-and-two-other-games). Liberation returned on PS4 and PS5 in 2023 through PS Plus Premium (Push Square, https://Pushsquare.com/news/2023/06/ps-plus-premiums-killzone-liberation-adds-ps5-ps4-trophies-to-underappreciated-shooter)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1865,
+   "why": "Killzone 2 is the best place to see what the series does well, but the first game, played as Killzone HD, introduces Templar, Rico and the Helghast invasion of Vekta that the sequels pick up, and it is short enough not to be a chore."
+  },
+  "games": [
+   {
+    "game_id": 1865,
+    "best": {
+     "name": "Killzone HD (PS3, standalone or in Killzone Trilogy)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Captain Templar's squad fights the Helghast invasion of the colony Vekta across a linear campaign with four playable characters. The 2004 PS2 original was over-hyped and hampered by performance problems. Guerrilla's 2012 PS3 remaster, Killzone HD, raised the resolution, used full-size textures, improved shaders and level of detail, added MSAA, fixed late bugs and moved to a control layout closer to Killzone 2 and 3 (Shacknews, https://shacknews.com/article/76078/killzone-hd-tweaked-to-be-more-familiar-to-players-of). It runs better than the PS2 game but still not at a steady 60 frames per second, keeps the split-screen bot matches but drops online play, and adds trophies; Push Square still found the gunplay clunky and gave it 5 out of 10 (Push Square, https://www.pushsquare.com/reviews/psn/killzone_hd). It was sold on its own on PSN and in the Killzone Trilogy, both released on 24 October 2012 (Shacknews, https://shacknews.com/article/76078/killzone-hd-tweaked-to-be-more-familiar-to-players-of). Before that, the PS2 game had also been sold on PS3 as an emulated PS2 Classic (MCV, https://mcvuk.com/business-news/ps2-killzone-coming-to-ps3-on-psn/).",
+    "pros": [
+     "The art direction and the Helghast design that defined the series start here.",
+     "Varied playable squad members, each with a different weapon and route."
+    ],
+    "cons": [
+     "Imprecise, clunky gunplay even in the remaster (Push Square, https://www.pushsquare.com/reviews/psn/killzone_hd).",
+     "Repetitive, drab environments and uneven voice acting (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/)."
+    ],
+    "versions": [
+     {
+      "name": "Killzone HD (PS3, standalone or in Killzone Trilogy)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Higher resolution, full-size textures, MSAA, better shaders and bug fixes (Shacknews, https://shacknews.com/article/76078/killzone-hd-tweaked-to-be-more-familiar-to-players-of).",
+       "Smoother than the PS2 version, with modernised controls and trophies (Push Square, https://www.pushsquare.com/reviews/psn/killzone_hd)."
+      ],
+      "cons": [
+       "No online multiplayer at all (Push Square, https://www.pushsquare.com/reviews/psn/killzone_hd).",
+       "Still not a steady 60 frames per second, and needs PS3 hardware."
+      ],
+      "verdict": "The version to play; the Trilogy disc is the better buy since it adds both PS3 sequels.",
+      "avoid": null
+     },
+     {
+      "name": "Killzone (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, which also had online play in its day."
+      ],
+      "cons": [
+       "The performance problems the remaster fixed (Push Square, https://www.pushsquare.com/reviews/psn/killzone_hd).",
+       "Original control layout, unlike the later games."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Killzone (PS2 Classic on PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Cheap at release, at $9.99 (MCV, https://mcvuk.com/business-news/ps2-killzone-coming-to-ps3-on-psn/)."
+      ],
+      "cons": [
+       "An emulation of the PS2 game, not the remaster (MCV, https://mcvuk.com/business-news/ps2-killzone-coming-to-ps3-on-psn/)."
+      ],
+      "verdict": "Superseded by Killzone HD on the same console.",
+      "avoid": "Killzone HD is the better version on the same hardware."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Guerrilla chose not to add jumping to Killzone HD, keeping the original's design (Shacknews, https://shacknews.com/article/76078/killzone-hd-tweaked-to-be-more-familiar-to-players-of)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1868,
+    "best": {
+     "name": "Killzone: Liberation (PS4, PS5)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "A top-down, cover-based shooter on PSP in which Templar rescues hostages from General Metrac, with four acts of five missions and weapons bought with collected money (Push Square, https://www.pushsquare.com/reviews/psp/killzone-liberation). A free 2007 update added Chapter 5, four more missions and two multiplayer arenas, plus online Infrastructure play with a one-on-one Duel mode (VideoGamer, https://www.videogamer.com/news/new-killzone-campaign-and-online-play). On 20 June 2023 it came to PS4 and PS5 as an emulated release, sold separately and included in PS Plus Premium, with a new trophy list including a Platinum (Push Square, https://Pushsquare.com/news/2023/06/ps-plus-premiums-killzone-liberation-adds-ps5-ps4-trophies-to-underappreciated-shooter); (PlayStation Store, https://store.playstation.com/en-ca/concept/10006484). Push Square's review of that version found the upscaled image smooth and crisp and called the added rewind and quick save and load 'life savers' for the difficulty spikes, though it scored the game itself 5 out of 10 (Push Square, https://www.pushsquare.com/reviews/psp/killzone-liberation).",
+    "pros": [
+     "A focused, mission-based structure that suits short sessions.",
+     "Plenty of weapons to unlock and some impressive set pieces for a PSP game (Push Square, https://www.pushsquare.com/reviews/psp/killzone-liberation)."
+    ],
+    "cons": [
+     "Imprecise left-stick aiming and inconsistent targeting (Push Square, https://www.pushsquare.com/reviews/psp/killzone-liberation).",
+     "Repetitive missions and harsh difficulty spikes in later boss fights."
+    ],
+    "versions": [
+     {
+      "name": "Killzone: Liberation (PS4, PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind and quick save and load, which soften the trial-and-error sections, and a crisp upscaled image (Push Square, https://www.pushsquare.com/reviews/psp/killzone-liberation).",
+       "Trophies, and still sold on the PlayStation Store as well as included in PS Plus Premium (PlayStation Store, https://store.playstation.com/en-ca/concept/10006484)."
+      ],
+      "cons": [
+       "Whether it includes the Chapter 5 content and online play was not confirmed."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Killzone: Liberation (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "With the free update, it has Chapter 5 and online Infrastructure play (VideoGamer, https://www.videogamer.com/news/new-killzone-campaign-and-online-play)."
+      ],
+      "cons": [
+       "Small screen, no rewind or save states, and the update must be downloaded on the PSP itself."
+      ],
+      "verdict": "For PSP owners and anyone who wants the certain-to-be-complete version with Chapter 5.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Use rewind on the PS4 and PS5 version for the boss fights at the end of the campaign, which are the main difficulty spikes (Push Square, https://www.pushsquare.com/reviews/psp/killzone-liberation)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1866,
+    "best": {
+     "name": "Killzone 2 (PS3, Killzone Trilogy)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The ISA counter-invades the Helghast home world, Helghan, in a dense, heavy shooter whose lighting and weighty movement made it a PS3 landmark (Push Square, https://www.pushsquare.com/news/2019/03/10_years_later_killzone_2_is_still_a_stunning_visual_and_technical_showcase). It has only ever been released on PS3, on its own and in the 2012 Killzone Trilogy, which also includes all of Killzone 2's and Killzone 3's DLC (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/). Its 32-player online multiplayer, the other half of the game, shut down on 29 March 2018; the single-player campaign is unaffected (Push Square, https://www.pushsquare.com/news/2017/12/sony_killing_killzone_2_killzone_3_servers_in_march_2018). With identical game code either way, the Trilogy is the pick simply because it bundles the rest of the series.",
+    "pros": [
+     "Heavy, deliberate movement and a cover system that make firefights feel physical.",
+     "Lighting, smoke and particle effects that still look impressive."
+    ],
+    "cons": [
+     "The deliberate controls feel sluggish next to other shooters.",
+     "Its excellent multiplayer is gone, and the campaign's story is thin."
+    ],
+    "versions": [
+     {
+      "name": "Killzone 2 (PS3, Killzone Trilogy)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Comes with Killzone HD, Killzone 3 and all DLC for both PS3 games (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/)."
+      ],
+      "cons": [
+       "The DLC map packs are multiplayer content that no longer has servers (Push Square, https://www.pushsquare.com/news/2017/12/sony_killing_killzone_2_killzone_3_servers_in_march_2018)."
+      ],
+      "verdict": "The way to buy it today.",
+      "avoid": null
+     },
+     {
+      "name": "Killzone 2 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same campaign, often very cheap second-hand."
+      ],
+      "cons": [
+       "No other games or DLC included."
+      ],
+      "verdict": "Fine if found cheap; the campaign is identical.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1867,
+    "best": {
+     "name": "Killzone 3 (PS3, Killzone Trilogy)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Picks up straight after Killzone 2 on Helghan, with jetpack sections, snow and jungle levels, and a lighter, faster feel. It supports PlayStation Move with the navigation controller, which GameSpot found smooth and precise, stereoscopic 3D on 3D televisions, and two-player split-screen co-op for the campaign (no online co-op) (GameSpot, https://gamespot.com/reviews/killzone-3-review/1900-6297405/). It is a PS3 exclusive, sold alone and in the Killzone Trilogy with all its DLC (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/), and its online multiplayer has been closed since 29 March 2018 (Push Square, https://www.pushsquare.com/news/2017/12/sony_killing_killzone_2_killzone_3_servers_in_march_2018).",
+    "pros": [
+     "Jetpack combat and more varied settings than Killzone 2 (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/).",
+     "Split-screen co-op and optional Move controls."
+    ],
+    "cons": [
+     "Overlong cutscenes and a brief, abrupt final chapter (GameSpot, https://gamespot.com/reviews/killzone-3-review/1900-6297405/).",
+     "A weaker story than Killzone 2 (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/)."
+    ],
+    "versions": [
+     {
+      "name": "Killzone 3 (PS3, Killzone Trilogy)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Bundled with the other two games and all DLC (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/)."
+      ],
+      "cons": [
+       "Multiplayer DLC is useless without servers."
+      ],
+      "verdict": "The way to buy it today.",
+      "avoid": null
+     },
+     {
+      "name": "Killzone 3 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same campaign, co-op, Move and 3D support."
+      ],
+      "cons": [
+       "No other games or DLC included."
+      ],
+      "verdict": "Fine if found cheap.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1869,
+    "best": {
+     "name": "Killzone: Mercenary (PS Vita)",
+     "platforms": [
+      "PS Vita"
+     ]
+    },
+    "why": "Guerrilla Cambridge's Vita shooter puts you in the boots of a mercenary working for whoever pays, so you fight for both the ISA and the Helghast. Its nine missions take about five hours, with alternative objectives on different difficulty levels for replays, and the visuals could pass for a PS3 game, though the frame rate hitches in heavy action (Push Square, https://www.pushsquare.com/reviews/psvita/killzone_mercenary). Touch-screen swipes for melee kills are its weakest idea (GameSpot, https://gamespot.com/reviews/killzone-mercenary-review/1900-6414309/). It was only released on Vita. Its online modes stopped working in May 2020 without notice (GamesRadar, https://gamesradar.com/did-sony-pull-this-fan-favourite-ps-vita-game-without-notice), and Sony formally closed them on 12 August 2022 (GamesRadar, https://gamesradar.com/sonys-shutting-down-multiplayer-for-killzone-shadow-fall-and-two-other-games).",
+    "pros": [
+     "The closest thing to a full console shooter on a handheld, with twin-stick controls.",
+     "Seeing the war from the Helghast side for part of the campaign."
+    ],
+    "cons": [
+     "Laggy touch-screen stealth kills (GameSpot, https://gamespot.com/reviews/killzone-mercenary-review/1900-6414309/).",
+     "Long cutscenes play every time a level starts, and the frame rate hitches (Push Square, https://www.pushsquare.com/reviews/psvita/killzone_mercenary)."
+    ],
+    "versions": [
+     {
+      "name": "Killzone: Mercenary (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; campaign only since the 2022 shutdown.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1937,
+    "best": {
+     "name": "Killzone: Shadow Fall (PS4)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Set thirty years after Killzone 3, with the ISA and Helghast sharing the planet Vekta behind a wall, Shadow Fall was a PS4 launch game built to show off the hardware, with wider levels, a drone companion and a stealthier campaign. It is PS4 only and runs on PS5 through backward compatibility. Its campaign ran between about 30 and 35 frames per second until patch 1.09 added an option to lock it to a steady 30, while multiplayer stayed unlocked aiming for 60 (Push Square, https://pushsquare.com/news/2014/02/killzone_shadow_fall_patch_v109_smoothes_out_the_ps4_exclusive). Multiplayer reached its frame rate by rendering 960x1080 and reconstructing 1080p with temporal reprojection, which Guerrilla admitted after Eurogamer's analysis (GameSpot, https://www.gamespot.com/articles/ps4-game-killzone-shadow-fall-dev-responds-to-1080p-controversy/1100-6418142/). The multiplayer and the Intercept expansion went offline on 12 August 2022, leaving the campaign (GamesRadar, https://gamesradar.com/sonys-shutting-down-multiplayer-for-killzone-shadow-fall-and-two-other-games).",
+    "pros": [
+     "Still one of the best-looking games of the PS4's launch year.",
+     "Open, multi-route levels and the OWL drone give the campaign more freedom than Killzone 2 or 3."
+    ],
+    "cons": [
+     "A confusing story and some poorly signposted objectives.",
+     "Online play, a big part of its appeal, is gone."
+    ],
+    "versions": [
+     {
+      "name": "Killzone: Shadow Fall (PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; lock the campaign to 30 frames per second in the options if the judder bothers you.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Turn on the 30 frames per second lock in the options for a smoother-feeling campaign than the unlocked 30 to 35 (Push Square, https://pushsquare.com/news/2014/02/killzone_shadow_fall_patch_v109_smoothes_out_the_ps4_exclusive)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 21609,
+    "best": {
+     "name": "Killzone: Shadow Fall - Intercept (PS4)",
+     "platforms": [
+      "PS4"
+     ]
+    },
+    "why": "A 2014 four-player co-op expansion for Shadow Fall: wave-based survival in which a team defends uplinks against Helghast attackers. It required online play, and its servers closed with Shadow Fall's multiplayer on 12 August 2022 (GamesRadar, https://gamesradar.com/sonys-shutting-down-multiplayer-for-killzone-shadow-fall-and-two-other-games), so it can no longer be played.",
+    "pros": [
+     "Class-based co-op that made good use of Shadow Fall's multiplayer maps."
+    ],
+    "cons": [
+     "Online-only, and offline since August 2022."
+    ],
+    "versions": [
+     {
+      "name": "Killzone: Shadow Fall - Intercept (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, and unplayable today.",
+      "avoid": null
+     }
+    ],
+    "skip": "An online-only co-op expansion whose servers closed on 12 August 2022; it cannot be played.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Online connection (servers closed)"
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Release order also follows the story for almost every game, and Killzone's controls changed a lot from game to game, so playing oldest first lets each step feel like progress. Killzone HD sets up the Vekta war and its squad; Liberation continues Templar's story in a smaller, top-down form; Killzone 2 is the big leap in feel and presentation; Killzone 3 loosens it up with jetpacks and co-op; Mercenary shows the war from a hired gun's side on Vita; and Shadow Fall jumps thirty years ahead with open levels and a drone. Intercept is left out because it can no longer be played.",
+    "why": "Every playable game, oldest first, each in its recommended version.",
+    "games": [
+     {
+      "game_id": 1865,
+      "note": "Killzone HD on PS3, ideally from the Killzone Trilogy."
+     },
+     {
+      "game_id": 1868,
+      "note": "PS4 or PS5 version."
+     },
+     {
+      "game_id": 1866,
+      "note": null
+     },
+     {
+      "game_id": 1867,
+      "note": null
+     },
+     {
+      "game_id": 1869,
+      "note": "Optional; needs a Vita."
+     },
+     {
+      "game_id": 1937,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Highlights only",
+    "why": "For players who want the best of the series without the weaker entries: the two PS3 games, which share one story arc on Helghan, and Shadow Fall for the later setting.",
+    "games": [
+     {
+      "game_id": 1866,
+      "note": null
+     },
+     {
+      "game_id": 1867,
+      "note": null
+     },
+     {
+      "game_id": 1937,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The Killzone Trilogy on PS3 is the cheapest way into the series: Killzone HD, Killzone 2, Killzone 3 and all DLC for the two PS3 games on one disc (CGM, https://www.cgmagonline.com/review/game/killzone-trilogy/)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the PS4 and PS5 version of Killzone: Liberation includes the Chapter 5 update and any multiplayer was not confirmed.",
+   "Whether Killzone 2, Killzone 3 and Mercenary have offline bot matches that still work without servers was not checked.",
+   "Whether Shadow Fall's unlocked campaign runs any better on PS5 through backward compatibility was not checked.",
+   "Where Mercenary sits in the story timeline was not confirmed, so there is no separate story order.",
+   "Whether the Killzone Trilogy or Killzone HD is still sold on the PS3 store was not checked."
+  ]
+ }
+]
