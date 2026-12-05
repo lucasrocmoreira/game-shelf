@@ -1,0 +1,654 @@
+[
+{
+ "id": 425,
+ "franchise": "Half-Life",
+ "written_by": "Claude",
+ "written_on": "2026-12-05",
+ "format": 2,
+ "summary": "Half-Life is Valve's series of story-driven first-person shooters about Gordon Freeman, a physicist whose experiment at the Black Mesa Research Facility opens a door to the alien world of Xen. It has three main eras. Half-Life (1998) and Gearbox Software's expansions Opposing Force (1999), Blue Shift (2001) and the PS2-only co-op Decay (2001) all tell the Black Mesa incident from different employees' eyes. Half-Life 2 (2004) and its Episodes One (2006) and Two (2007) jump years ahead to an Earth occupied by the Combine and stop on a cliffhanger, because Episode Three was never released. Half-Life: Alyx (2020) is a VR-only prequel to Half-Life 2 whose ending reaches forward past Episode Two. Around them sit the fan-made, Valve-approved remake Black Mesa (2020), the multiplayer Half-Life 2: Deathmatch and the Flash promo game Codename: Gordon. On PC, Valve's anniversary updates (2023 for Half-Life, 2024 for Half-Life 2) have made the Steam versions the definitive ones.",
+ "evolution": [
+  {
+   "period": "1998-2001",
+   "title": "Black Mesa, seen from every side",
+   "text": "Half-Life told its whole story in first person with scripted scenes instead of cutscenes, and Gearbox Software then built the expansions around it: Opposing Force follows a Marine sent to clean up the incident, about ten hours long with nine new weapons (GameSpot, https://gamespot.com/reviews/half-life-opposing-force-review/1900-2543541), and Blue Shift follows the security guard Barney Calhoun, a shorter standalone game that shipped with Gearbox's High Definition Pack of new models (GameSpot, https://gamespot.com/reviews/half-life-blue-shift-review/1900-2771697/; Combine OverWiki, https://combineoverwiki.net/wiki/Half-Life_High_Definition_Pack). Gearbox also ported Half-Life to PS2 in November 2001 with the exclusive co-op campaign Decay (Combine OverWiki, https://combineoverwiki.net/wiki/PS2); a Dreamcast port was finished but never released."
+  },
+  {
+   "period": "2004-2007",
+   "title": "Source, Half-Life 2 and the Episodes",
+   "text": "Half-Life 2 launched in November 2004 with the Source engine's physics and the Gravity Gun, alongside Half-Life: Source, a straight port of the first game to the new engine that fans criticised for not being a remake (Combine OverWiki, https://www.combineoverwiki.net/wiki/Half-Life:_Source). An Xbox port followed (GameSpot, https://gamespot.com/reviews/half-life-2-review/1900-6139872/). Episode One and Episode Two continued the story in shorter chunks; The Orange Box (2007) bundled Half-Life 2, both Episodes, Portal and Team Fortress 2 on PC, Xbox 360 and PS3, where EA's PS3 version had serious frame rate problems (GameSpot, https://www.gamespot.com/reviews/the-orange-box-review/1900-6183951/; bit-tech, https://bit-tech.net/news/gaming/orange_box_on_ps3_largely_unplayable/1)."
+  },
+  {
+   "period": "2008-2020",
+   "title": "The long wait, Black Mesa and Alyx",
+   "text": "Episode Three never appeared. Nvidia's Shield devices got Android ports of Half-Life 2 and Episode One in 2014 (Pocket Gamer, https://www.pocketgamer.com/half-life-2/review/; Pocket Gamer, https://www.pocketgamer.com/half-life-2-episode-one/half-life-2-episode-one-out-now-on-nvidia-shield-controller-required/). The fan team Crowbar Collective rebuilt Half-Life in Source as Black Mesa, finished with a reworked Xen and a Definitive Edition update in November 2020 after what PC Gamer called a 16-year journey (PC Gamer, https://www.pcgamer.com/black-mesa-is-finally-finished-for-real-this-time). Valve returned in March 2020 with Half-Life: Alyx, a VR-only game that cannot be played on a monitor (Road to VR, https://www.roadtovr.com/half-life-alyx-which-vr-headset-support-compatible-oculus-quest-faq/)."
+  },
+  {
+   "period": "2023-2026",
+   "title": "Anniversary updates and HLX rumours",
+   "text": "For Half-Life's 25th anniversary in November 2023 Valve updated the original with the Uplink demo, new and restored deathmatch maps, widescreen and modern display options and Steam Deck verification, called it the definitive version, and de-emphasised Half-Life: Source on the store (PC Gamer, https://pcgamer.com/valve-just-made-half-life-free-and-put-out-a-massive-update-with-cut-content-and-an-hour-long-making-of-documentary; GamesRadar+, https://www.gamesradar.com/half-life-gets-a-massive-update-restoring-cut-content-and-fixing-old-bugs-valve-says-we-now-consider-this-to-be-the-definitive-version). Half-Life 2 got the same treatment in November 2024, merging both Episodes into the base game (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam). Orbifold Studios' Half-Life 2 RTX released a demo in March 2025, with the full game still in development (Valve Developer Community, https://developer.valvesoftware.com/wiki/Half-Life_2_RTX). In September 2026 Half-Life: Alyx gained standalone support on Valve's Steam Frame headset (VR.org, https://vr.org/half-life-alyx). As of December 2026 no new Half-Life game has been announced: a Valve composer said 'HLX' aloud at a conference in October 2026, but the codename remains unconfirmed (PC Gamer, https://pcgamer.com/games/fps/half-life-3-re-re-re-confirmed-a-valve-dev-just-said-hlx-out-loud)."
+  }
+ ],
+ "where_to_start": {
+  "game_id": 231,
+  "why": "Half-Life is where the story, the setting and Valve's way of telling a story without cutscenes begin, and Half-Life 2 assumes you know who Gordon Freeman, the G-Man and Black Mesa are. Play the Steam version with the 25th anniversary update, which Valve calls definitive and which runs well on modern monitors and the Steam Deck (GamesRadar+, https://www.gamesradar.com/half-life-gets-a-massive-update-restoring-cut-content-and-fixing-old-bugs-valve-says-we-now-consider-this-to-be-the-definitive-version). If the 1998 controls and the original Xen chapters feel too stiff, Black Mesa is a fine replacement for the same story."
+ },
+ "games": [
+  {
+   "game_id": 231,
+   "best": {"name": "Half-Life (Steam, 25th anniversary update)", "platforms": ["Steam"]},
+   "why": "Gordon Freeman arrives late for work at Black Mesa, a test chamber experiment goes wrong, and the rest of the game is one continuous escape through a facility overrun by aliens and then by the soldiers sent to silence everyone. It never cuts away from Gordon's eyes, and its set pieces, soldier AI and pacing shaped shooters for years. The final chapters on Xen, with low-gravity platforming and a weak final boss, are its widely acknowledged low point (PC Gamer, https://pcgamer.com/black-mesa-review). The Steam version with the November 2023 anniversary update is the one to play: it is the original game, with modern resolution, widescreen field of view and lower input latency options, a 'look like 1998' mode, the Uplink demo restored, and Steam Deck verification (PC Gamer, https://pcgamer.com/valve-just-made-half-life-free-and-put-out-a-massive-update-with-cut-content-and-an-hour-long-making-of-documentary). Black Mesa is the main alternative: a larger, prettier re-imagining with a far better Xen, but not the original design.",
+   "pros": [
+    "Story told entirely through play, with no cutscenes and no loss of control.",
+    "Human soldiers that flank and flush you out with grenades were a revelation in 1998 and still hold up.",
+    "Varied chapters: tram ride, Surface Tension's canyon and dam, On A Rail, Blast Pit."
+   ],
+   "cons": [
+    "Xen's floating platforms and the Nihilanth fight drag at the very end (PC Gamer, https://pcgamer.com/black-mesa-review).",
+    "PC Gamer called it 'increasingly stiff and dated' next to its remake (https://pcgamer.com/black-mesa-review)."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life (Steam, 25th anniversary update)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [
+      "Modern settings added in 2023: desktop resolution by default, widescreen field of view, UI scaling, texture filtering toggle and a 'Lower Input Latency' option (PC Gamer, https://pcgamer.com/valve-just-made-half-life-free-and-put-out-a-massive-update-with-cut-content-and-an-hour-long-making-of-documentary).",
+      "Includes Half-Life: Uplink, the old standalone demo chapter, from the New Game menu, plus new and restored deathmatch maps (PC Gamer, same article).",
+      "Steam Deck verified with a native Linux build (PC Gamer, same article); Valve calls it 'the definitive version' (GamesRadar+, https://www.gamesradar.com/half-life-gets-a-massive-update-restoring-cut-content-and-fixing-old-bugs-valve-says-we-now-consider-this-to-be-the-definitive-version).",
+      "Original 1998 models by default, with the High Definition Pack as an option; the pre-update build is kept on a 'steam_legacy' beta branch for old mods (PC Gamer, same article)."
+     ],
+     "cons": [
+      "Still the 1998 game underneath: dated movement and the weak Xen ending are untouched."
+     ],
+     "verdict": "The pick for almost everyone: the original as designed, with every practical fix.",
+     "avoid": null
+    },
+    {
+     "name": "Black Mesa (Steam)",
+     "platforms": ["Steam"],
+     "best": false,
+     "pros": [
+      "A full remake in the Source engine with bigger, more detailed levels and Half-Life 2-style physics and weapon handling (PC Gamer, https://pcgamer.com/black-mesa-review).",
+      "Xen is rebuilt from scratch and becomes 'one of the best parts of the game' (PC Gamer, same review)."
+     ],
+     "cons": [
+      "Not a 1:1 remake: layouts, puzzles and some locations are changed, and the Definitive Edition added Half-Life 2-style supply boxes that proved controversial (PC Gamer, https://pcgamer.com/black-mesa-review; https://www.pcgamer.com/black-mesa-is-finally-finished-for-real-this-time).",
+      "Noticeably longer than the original, mostly because of the expanded Xen."
+     ],
+     "verdict": "For anyone who bounces off the 1998 controls, or who has played the original and wants a second, more modern take with a better ending.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life (PS2)",
+     "platforms": ["PS2"],
+     "best": false,
+     "pros": [
+      "Gearbox's 2001 port adds the exclusive co-op campaign Decay and split-screen deathmatch (Combine OverWiki, https://combineoverwiki.net/wiki/PS2).",
+      "More detailed character models with moving eyes and facial expressions, a lock-on aim and easier long jumps (Combine OverWiki, same page)."
+     ],
+     "cons": [
+      "Twitchy analogue aiming, and the lock-on struggles with groups (GameRevolution, https://www.gamerevolution.com/review/33390-half-life-review-2).",
+      "No autosave, only manual quick saves, and no online play (Combine OverWiki, https://combineoverwiki.net/wiki/PS2).",
+      "Not sold digitally; disc only."
+     ],
+     "verdict": "Only worth it today for Decay, which exists nowhere else officially.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life: Source (Steam)",
+     "platforms": ["Steam"],
+     "best": false,
+     "pros": [
+      "Source-engine water, lighting and 3D skyboxes, ragdoll deaths and Half-Life 2-style chapter select (Combine OverWiki, https://www.combineoverwiki.net/wiki/Half-Life:_Source)."
+     ],
+     "cons": [
+      "A straight port with the original's models and design, not the remake fans expected, and it shipped with bugs that a 2013 update made worse (Combine OverWiki, same page).",
+      "Unlisted from the Steam store in November 2023, with Valve pointing players to the updated original (Combine OverWiki, same page)."
+     ],
+     "verdict": "No reason to choose it over the anniversary version or Black Mesa.",
+     "avoid": "Buggy and superseded: the 2023 update of the original looks and plays better on modern PCs, and Valve itself no longer promotes it."
+    }
+   ],
+   "skip": null,
+   "tips": [
+    "Turn on 'Allow widescreen Field of View' and 'Lower Input Latency' in the settings added by the 2023 update before starting (PC Gamer, https://pcgamer.com/valve-just-made-half-life-free-and-put-out-a-massive-update-with-cut-content-and-an-hour-long-making-of-documentary).",
+    "Half-Life: Uplink, a short side chapter made for the old demo, is now under New Game; it is optional and not part of the main campaign (PC Gamer, same article).",
+    "Quicksave often: the game has many instant deaths from falls, traps and tripmines, and autosaves only at level transitions."
+   ],
+   "fun_facts": [
+    "The 25th anniversary update brought back the original Valve intro video and a main menu modelled on the 1998 one (PC Gamer, https://pcgamer.com/valve-just-made-half-life-free-and-put-out-a-massive-update-with-cut-content-and-an-hour-long-making-of-documentary).",
+    "A Dreamcast port was developed and announced but never released (Combine OverWiki, https://combineoverwiki.net/wiki/PS2)."
+   ],
+   "requires": null
+  },
+  {
+   "game_id": 232,
+   "best": {"name": "Half-Life: Opposing Force (Steam)", "platforms": ["Steam"]},
+   "why": "Gearbox's first expansion retells the Black Mesa incident as Corporal Adrian Shephard, one of the Marines sent in to kill the scientists. It adds nine weapons including a grappling barnacle, a new race of alien soldiers that fight as cleverly as the Marines, squads of up to eight allies and several boss fights, in a tight campaign of about ten hours with little filler; GameSpot called it 'the finest mission pack yet created' (GameSpot, https://gamespot.com/reviews/half-life-opposing-force-review/1900-2543541). It was only released on PC, and the Steam version is the one to buy.",
+   "pros": [
+    "Seeing the familiar facility from the soldiers' side, with sly crossovers into Gordon's route.",
+    "The barnacle grappling hook and the new alien enemies change how fights and traversal work (GameSpot, https://gamespot.com/reviews/half-life-opposing-force-review/1900-2543541).",
+    "Medics and engineers in your squad heal you and open doors, a first for the series."
+   ],
+   "cons": [
+    "Squad AI often gets stuck or refuses to follow, so you rarely keep more than four together (GameSpot, same review).",
+    "Its ending ties into the G-Man storyline that the main series never follows up."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life: Opposing Force (Steam)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [],
+     "cons": [],
+     "verdict": "The only release. On Steam it runs on Windows, Mac and Linux, and the optional High Definition Pack covers it too (Combine OverWiki, https://combineoverwiki.net/wiki/Half-Life_High_Definition_Pack).",
+     "avoid": null
+    }
+   ],
+   "skip": null,
+   "tips": [
+    "Keep medics alive: they heal you as well as the squad, and the campaign has few health chargers in its middle stretch."
+   ],
+   "requires": null
+  },
+  {
+   "game_id": 2549,
+   "best": {"name": "Half-Life: Blue Shift (Steam)", "platforms": ["Steam"]},
+   "why": "The second Gearbox expansion puts you in the uniform of Barney Calhoun, a security guard trying to get a group of scientists out of Black Mesa. It is short (GameSpot estimated 4 to 10 hours), its fights are straightforward and its Xen section adds little, but it has clever jumping puzzles and in-jokes for fans of the first two games. It was standalone and shipped with the High Definition Pack, which upgraded models and textures for Half-Life and both expansions (GameSpot, https://gamespot.com/reviews/half-life-blue-shift-review/1900-2771697/). Only released on PC; the Steam version is the one to play.",
+   "pros": [
+    "A brisk evening's adventure with good environmental puzzles.",
+    "Nods to Opposing Force and the original that reward knowing them (GameSpot, https://gamespot.com/reviews/half-life-blue-shift-review/1900-2771697/)."
+   ],
+   "cons": [
+    "Very short, with no new weapons or enemies and no multiplayer (GameSpot, same review).",
+    "Barney never speaks, so the security guards' famous banter is missing from his own game (GameSpot, same review)."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life: Blue Shift (Steam)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [],
+     "cons": [],
+     "verdict": "The only release; a planned Dreamcast version was cancelled.",
+     "avoid": null
+    }
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 6738,
+   "best": {"name": "Half-Life: Decay (PS2, in Half-Life)", "platforms": ["PS2"]},
+   "why": "A ten-chapter co-op campaign included only in the PS2 version of Half-Life, starring the scientists Gina Cross and Colette Green during the Black Mesa incident; it is built around puzzles that need both characters (Valve Developer Community, https://developer.valvesoftware.com/wiki/Decay). It can be played alone by switching between the two, but GameRevolution found it not much fun without a partner (https://www.gamerevolution.com/review/33390-half-life-review-2). Gearbox finished a PC version that was never released, so the PS2 disc is the only official way to play it; a fan-made PC port appeared in 2008 and adds online co-op the PS2 never had (Valve Developer Community, https://developer.valvesoftware.com/wiki/Decay; Kotaku, https://kotaku.com/lets-rank-the-half-life-games-from-worst-to-best-1846027599/4).",
+   "pros": [
+    "The only Half-Life campaign designed for two players.",
+    "Fills in the moments around the resonance cascade from the scientists' side."
+   ],
+   "cons": [
+    "Solo play turns the co-op puzzles into tedious character swapping (GameRevolution, https://www.gamerevolution.com/review/33390-half-life-review-2).",
+    "Locked to a 2001 PS2 disc with twitchy console aiming."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life: Decay (PS2, in Half-Life)",
+     "platforms": ["PS2"],
+     "best": true,
+     "pros": [
+      "The official release, with local co-op on two controllers (Valve Developer Community, https://developer.valvesoftware.com/wiki/Decay)."
+     ],
+     "cons": [
+      "No online play, and the PS2 port's aiming is twitchy (GameRevolution, https://www.gamerevolution.com/review/33390-half-life-review-2)."
+     ],
+     "verdict": "The way to play it, ideally with a friend on the couch.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life: Decay (unofficial PC port)",
+     "platforms": ["Other"],
+     "best": false,
+     "pros": [
+      "Mouse and keyboard aiming, and online co-op that the PS2 version lacked (Kotaku, https://kotaku.com/lets-rank-the-half-life-games-from-worst-to-best-1846027599/4)."
+     ],
+     "cons": [
+      "A fan project released in 2008, not sold or supported by Valve or Gearbox and not on Steam (Valve Developer Community, https://developer.valvesoftware.com/wiki/Decay)."
+     ],
+     "verdict": "For PC players with a co-op partner who don't have a PS2.",
+     "avoid": null
+    }
+   ],
+   "skip": "Optional: a short co-op side story that adds nothing the main games need, and it is only officially playable on a PS2.",
+   "requires": "Best with a second player and two controllers."
+  },
+  {
+   "game_id": 11749,
+   "best": {"name": "Codename: Gordon (Steam)", "platforms": ["Steam"]},
+   "why": "A free 2D side-scrolling Flash shooter made by Nuclearvision Entertainment and published by Valve to promote Half-Life 2. It was hidden from the Steam store after the developer went bankrupt but can still be launched through Steam, using a bundled standalone Flash Player; its online scoreboard no longer works (Valve Developer Community, https://developer.valvesoftware.com/wiki/Codename:_Gordon).",
+   "pros": [
+    "A ten-minute curiosity with a 2D Gravity Gun."
+   ],
+   "cons": [
+    "A promotional mini-game with no story weight; the online scoreboard is dead."
+   ],
+   "versions": [
+    {
+     "name": "Codename: Gordon (Steam)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [],
+     "cons": [],
+     "verdict": "The only release; launch it with Steam's 'launch' link since it is no longer listed (Valve Developer Community, https://developer.valvesoftware.com/wiki/Codename:_Gordon).",
+     "avoid": null
+    }
+   ],
+   "skip": "A promotional Flash game; only for completists.",
+   "requires": null
+  },
+  {
+   "game_id": 233,
+   "best": {"name": "Half-Life 2 (Steam, 20th anniversary update)", "platforms": ["Steam"]},
+   "why": "Gordon wakes years later in City 17, an Earth occupied by the alien Combine, and fights from the city's canals and the haunted town of Ravenholm through the coast and the prison of Nova Prospekt to an uprising in the city. Physics are the heart of it: the Gravity Gun turns crates, saw blades and radiators into weapons and puzzles, and the vehicle chapters stretch the pacing. Alyx Vance and her father Eli give the series its first real characters. The PC version on Steam is clearly the one to play: since the November 2024 anniversary update it includes Episodes One and Two as a continuous campaign, Lost Coast, 3.5 hours of developer commentary, Steam Workshop support and lighting and bug fixes on every map (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam). The console versions all run worse, and the PS3 Orange Box is the weakest.",
+   "pros": [
+    "The Gravity Gun, still one of the best-designed weapons in any shooter.",
+    "Ravenholm and the Nova Prospekt antlion assault are standout set pieces.",
+    "Facial animation and performances that make Alyx and Eli people, not mission givers."
+   ],
+   "cons": [
+    "The long airboat and buggy sections in the middle slow the pace.",
+    "Ends abruptly; the story only resolves in the Episodes, and not fully even then."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life 2 (Steam, 20th anniversary update)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [
+      "Episodes One and Two are in the main menu and follow on automatically, Lost Coast is in Extras, and about 3.5 hours of developer commentary can be turned on from New Game (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam).",
+      "HDR lighting on every map, higher-resolution lightmaps, 4x MSAA by default, ultrawide support, and map fixes by the original level designers (PC Gamer, same article).",
+      "New gamepad settings with aim assist modes and Steam Deck improvements; the old build stays on a 'steam_legacy' beta branch for mods (PC Gamer, same article)."
+     ],
+     "cons": [
+      "None of note against the other versions; some players prefer the original blood and fire effects, which are an option (PC Gamer, same article)."
+     ],
+     "verdict": "The definitive version for everyone, on a desktop PC or a Steam Deck.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2 RTX (Steam, demo)",
+     "platforms": ["Steam"],
+     "best": false,
+     "pros": [
+      "A community remaster by Orbifold Studios using Nvidia's RTX Remix, with full ray tracing, remade weapons, enemies and skyboxes and updated audio; free on Steam for Half-Life 2 owners (Nvidia, https://www.nvidia.com/en-gb/geforce/news/rtx-remix-half-life-2-rtx-demo-launching-march-18)."
+     ],
+     "cons": [
+      "Only a demo (Ravenholm and Nova Prospekt) has been released, in March 2025; the full game is still in development (Valve Developer Community, https://developer.valvesoftware.com/wiki/Half-Life_2_RTX).",
+      "Needs at least a GeForce RTX 3060 Ti-class ray tracing GPU (Nvidia, https://www.nvidia.com/en-gb/geforce/news/rtx-remix-half-life-2-rtx-demo-launching-march-18)."
+     ],
+     "verdict": "A showcase for owners of strong RTX cards after finishing the real game; not a way to play the campaign yet.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2 (The Orange Box, Xbox 360)",
+     "platforms": ["Xbox 360"],
+     "best": false,
+     "pros": [
+      "Bundles Half-Life 2, both Episodes, Portal and Team Fortress 2 on one disc (GameSpot, https://www.gamespot.com/reviews/the-orange-box-review/1900-6183951/).",
+      "Runs better and loads faster than the PS3 version (GameSpot, same review)."
+     ],
+     "cons": [
+      "Controller-only, no mods, and none of the 2024 lighting fixes and commentary (bit-tech, https://bit-tech.net/news/gaming/orange_box_on_ps3_largely_unplayable/1)."
+     ],
+     "verdict": "The best console way to play, if a PC is out of the question.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2 (Xbox)",
+     "platforms": ["Xbox"],
+     "best": false,
+     "pros": [
+      "The full single-player campaign, matching the PC game (GameSpot, https://gamespot.com/reviews/half-life-2-review/1900-6139872/)."
+     ],
+     "cons": [
+      "Struggles to hold a decent frame rate, especially in physics-heavy scenes, with scaled-down resolution and blurry textures (GameSpot, same review).",
+      "No multiplayer of any kind and no Episodes (GameSpot, same review)."
+     ],
+     "verdict": "Superseded by The Orange Box on Xbox 360.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2 (Nvidia Shield, Android)",
+     "platforms": ["Mobile"],
+     "best": false,
+     "pros": [
+      "Rebuilt for the Shield's buttons and sticks, with on-screen prompts (Pocket Gamer, https://www.pocketgamer.com/half-life-2/review/)."
+     ],
+     "cons": [
+      "Toned-down graphics and a frame rate that lurches between smooth and choppy; a 'bare bones' port in Pocket Gamer's 2014 review (https://www.pocketgamer.com/half-life-2/review/).",
+      "Limited to Nvidia Shield devices."
+     ],
+     "verdict": "Only for Shield owners who want it portable; a Steam Deck runs the full PC version.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2 (The Orange Box, PS3)",
+     "platforms": ["PS3"],
+     "best": false,
+     "pros": [
+      "Same five-game contents as the Xbox 360 version (GameSpot, https://www.gamespot.com/reviews/the-orange-box-review/1900-6183951/)."
+     ],
+     "cons": [
+      "Frame rate noticeably worse than on Xbox 360 and PC, in quiet moments as well as fights, and longer, frequent loads (GameSpot, https://www.gamespot.com/reviews/the-orange-box-review/1900-6183951/).",
+      "Made by EA rather than Valve; Gabe Newell reportedly called the PS3 version 'a waste of everybody's time' (bit-tech, https://bit-tech.net/news/gaming/orange_box_on_ps3_largely_unplayable/1)."
+     ],
+     "verdict": "Playable, but the worst way to play Half-Life 2 today.",
+     "avoid": "The weakest port: frame drops and long loads throughout, and every other version runs better."
+    }
+   ],
+   "skip": null,
+   "tips": [
+    "Use the Gravity Gun instead of bullets whenever there is debris around: flinging crates, barrels and saw blades saves ammo, and you can catch enemy grenades and throw them back (GameSpot, https://www.gamespot.com/articles/half-life-2-walkthrough/1100-6113893).",
+    "Rebel medics heal you but not themselves; drop spare medkits near your squad to keep them useful (GameSpot, same guide).",
+    "Turn on the developer commentary for a second playthrough, not the first: it is long and full of spoilers (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam)."
+   ],
+   "fun_facts": [
+    "The 20th anniversary update came with a two-hour documentary and an updated edition of the Raising the Bar art book (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam)."
+   ],
+   "requires": null
+  },
+  {
+   "game_id": 9471,
+   "best": {"name": "Half-Life 2: Deathmatch (Steam)", "platforms": ["Steam"]},
+   "why": "Valve's 2004 multiplayer companion to Half-Life 2: free-for-all and team deathmatch with the Gravity Gun and physics props as weapons. It is a footnote for anyone playing the series for its story, and how busy its servers are today depends on community events. The 20th anniversary update added fixes and spawn points to deathmatch (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam).",
+   "pros": [
+    "Killing someone with a flung toilet or radiator is still unique to it."
+   ],
+   "cons": [
+    "No single-player content and no story; few maps."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life 2: Deathmatch (Steam)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [],
+     "cons": [],
+     "verdict": "The only release; PC only.",
+     "avoid": null
+    }
+   ],
+   "skip": "Multiplayer only and not part of the story; try it only if you find a lively server.",
+   "requires": null
+  },
+  {
+   "game_id": 338,
+   "best": {"name": "Half-Life 2: Episode One (Steam, in Half-Life 2)", "platforms": ["Steam"]},
+   "why": "A short follow-up that picks up minutes after Half-Life 2 and has Gordon and Alyx escape the collapsing Citadel and the city. Alyx at your side for almost the whole game is the big change: she fights, comments and solves problems with you, and a pitch-dark zombie section is built around her flashlight cover. It is the weakest of the Half-Life 2 trilogy in scale, but essential to the story. On PC it is now part of Half-Life 2 and starts automatically after the ending (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam), which makes the Steam version the obvious choice; the console versions match their Half-Life 2 counterparts.",
+   "pros": [
+    "Alyx as a constant, well-written companion.",
+    "Tight, varied chapters with no filler."
+   ],
+   "cons": [
+    "Short, and reuses a lot of City 17.",
+    "A late escort section with many citizens can feel repetitive."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life 2: Episode One (Steam, in Half-Life 2)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [
+      "Included in Half-Life 2 since November 2024, with the anniversary lighting fixes and commentary (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam)."
+     ],
+     "cons": [
+      "The separate Episode store page and library entry are now de-emphasised, which confuses some buyers (PC Gamer, same article)."
+     ],
+     "verdict": "The version for everyone; it comes with Half-Life 2.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2: Episode One (The Orange Box, Xbox 360)",
+     "platforms": ["Xbox 360"],
+     "best": false,
+     "pros": [
+      "On the same disc as Half-Life 2 and Episode Two, and better on Xbox 360 than PS3 (GameSpot, https://www.gamespot.com/reviews/the-orange-box-review/1900-6183951/)."
+     ],
+     "cons": [
+      "Lacks the PC's 2024 fixes, mods and commentary."
+     ],
+     "verdict": "The best console option.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2: Episode One (Nvidia Shield, Android)",
+     "platforms": ["Mobile"],
+     "best": false,
+     "pros": [
+      "Portable, on Google Play for Shield tablets from December 2014 (Pocket Gamer, https://www.pocketgamer.com/half-life-2-episode-one/half-life-2-episode-one-out-now-on-nvidia-shield-controller-required/)."
+     ],
+     "cons": [
+      "Requires a Shield tablet and controller (Pocket Gamer, same article), and sold separately from Half-Life 2."
+     ],
+     "verdict": "Only for Shield owners.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2: Episode One (The Orange Box, PS3)",
+     "platforms": ["PS3"],
+     "best": false,
+     "pros": [
+      "Same content as the other versions."
+     ],
+     "cons": [
+      "Same frame drops and long loads as the rest of the PS3 Orange Box (GameSpot, https://www.gamespot.com/reviews/the-orange-box-review/1900-6183951/)."
+     ],
+     "verdict": "The last choice.",
+     "avoid": "Part of the weak PS3 Orange Box port; any other version runs better."
+    }
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 247,
+   "best": {"name": "Half-Life 2: Episode Two (Steam, in Half-Life 2)", "platforms": ["Steam"]},
+   "why": "The strongest Episode: Gordon and Alyx leave City 17 for the forests and mines of White Forest, with an antlion nest, a car you keep for most of the game, the new Hunter enemies and a huge final battle to protect a rocket. It ends on the series' most painful cliffhanger, which Half-Life: Alyx later revisits. As with Episode One, the Steam version is part of Half-Life 2 since 2024 and is the one to play (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam). The PS3 version was singled out in previews for frame rates falling below 10 frames per second (bit-tech, https://bit-tech.net/news/gaming/orange_box_on_ps3_largely_unplayable/1).",
+   "pros": [
+    "Open countryside and driving that the Half-Life 2 trilogy had not tried before.",
+    "Hunters are fast, nasty enemies that force you to use the Gravity Gun creatively.",
+    "The final Strider defence is the best battle in the series."
+   ],
+   "cons": [
+    "Its cliffhanger has never been resolved in a Half-Life 2 sequel.",
+    "The antlion caves in the first half run long."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life 2: Episode Two (Steam, in Half-Life 2)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [
+      "Included in Half-Life 2 with the 2024 fixes, commentary and merged achievements (PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam)."
+     ],
+     "cons": [],
+     "verdict": "The version for everyone.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2: Episode Two (The Orange Box, Xbox 360)",
+     "platforms": ["Xbox 360"],
+     "best": false,
+     "pros": [
+      "Part of The Orange Box and runs better than on PS3 (GameSpot, https://www.gamespot.com/reviews/the-orange-box-review/1900-6183951/)."
+     ],
+     "cons": [
+      "Lower fidelity than PC, with no mods or 2024 updates."
+     ],
+     "verdict": "The best console option.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life 2: Episode Two (The Orange Box, PS3)",
+     "platforms": ["PS3"],
+     "best": false,
+     "pros": [
+      "Same content as the other versions."
+     ],
+     "cons": [
+      "Episode Two was the worst-hit part of the PS3 port in previews, with frame rates reported below 10 frames per second (bit-tech, https://bit-tech.net/news/gaming/orange_box_on_ps3_largely_unplayable/1); the final review build still ran noticeably worse than on Xbox 360 (GameSpot, https://www.gamespot.com/reviews/the-orange-box-review/1900-6183951/)."
+     ],
+     "verdict": "Avoid if any other platform is available.",
+     "avoid": "Its big outdoor battles are exactly where the PS3 port struggles most."
+    }
+   ],
+   "skip": null,
+   "requires": null
+  },
+  {
+   "game_id": 6739,
+   "best": {"name": "Black Mesa (Steam)", "platforms": ["Steam"]},
+   "why": "Crowbar Collective's remake of Half-Life in the Source engine began as a fan mod and was finished with Valve's approval; its Definitive Edition update in November 2020 refreshed the older chapters to match the new Xen (PC Gamer, https://www.pcgamer.com/black-mesa-is-finally-finished-for-real-this-time). It follows the original's story and chapter order but rebuilds every level larger and more detailed, with Half-Life 2-style physics, and replaces the original's dull Xen with a long, vivid alien world that PC Gamer called one of the best parts of the game (PC Gamer, 84/100, https://pcgamer.com/black-mesa-review). The comparison is in Half-Life's entry: the 2023 update of the original is the purer and shorter experience and the recommended first play; Black Mesa is the better-looking, better-ending reinterpretation and the right choice for anyone who finds the 1998 game too stiff.",
+   "pros": [
+    "Xen goes from the original's weakest chapters to a highlight, and the Gonarch and Nihilanth fights are rebuilt (PC Gamer, https://pcgamer.com/black-mesa-review).",
+    "Production values well beyond what you'd expect of a fan project (PC Gamer, same review)."
+   ],
+   "cons": [
+    "Not 1:1: purists will notice changed layouts, new puzzles and different aesthetics (PC Gamer, same review).",
+    "The expanded Xen has meandering level design and some unnecessary puzzling (PC Gamer, same review)."
+   ],
+   "versions": [
+    {
+     "name": "Black Mesa (Steam)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [
+      "Modern visuals and physics, a reworked Xen, and the 2020 Definitive Edition rebalance (PC Gamer, https://www.pcgamer.com/black-mesa-is-finally-finished-for-real-this-time)."
+     ],
+     "cons": [
+      "Definitive Edition's Half-Life 2-style supply boxes were its most controversial change (PC Gamer, same article).",
+      "Longer than the original, mainly because of Xen."
+     ],
+     "verdict": "Pick this if you want Half-Life's story with modern feel, or as a second run after the original.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life (Steam, 25th anniversary update)",
+     "platforms": ["Steam"],
+     "best": false,
+     "pros": [
+      "The authentic 1998 design, now with widescreen, input latency and Steam Deck fixes (PC Gamer, https://pcgamer.com/valve-just-made-half-life-free-and-put-out-a-massive-update-with-cut-content-and-an-hour-long-making-of-documentary)."
+     ],
+     "cons": [
+      "Dated movement and the weak original Xen (PC Gamer, https://pcgamer.com/black-mesa-review)."
+     ],
+     "verdict": "The recommended first play; see Half-Life's entry for the full comparison.",
+     "avoid": null
+    }
+   ],
+   "skip": "Optional if you play the original Half-Life: it retells the same story. Play it instead of the original, or later as a replay.",
+   "fun_facts": [
+    "PC Gamer described the Definitive Edition as the end of a 16-year journey for the team (PC Gamer, https://www.pcgamer.com/black-mesa-is-finally-finished-for-real-this-time)."
+   ],
+   "requires": null
+  },
+  {
+   "game_id": 126098,
+   "best": {"name": "Half-Life: Alyx (Steam, PC VR)", "platforms": ["Steam"]},
+   "why": "Valve's 2020 return to the series is a full-length VR game set five years before Half-Life 2, with Alyx Vance infiltrating the Combine in City 17. Physical interaction is the point: the Gravity Gloves pull items to your hand, you reload by hand, solve multitool circuit puzzles and stash grenades and syringes on your wrist (GameSpot, https://gamespot.com/articles/half-life-alyx-top-10-tips-before-playing/1100-6475111/). It is VR-only: no monitor mode, no gamepad or keyboard support, only tracked VR controllers (Road to VR, https://www.roadtovr.com/half-life-alyx-which-vr-headset-support-compatible-oculus-quest-faq/), so a Steam Deck cannot run it. It works with almost every SteamVR headset, including Valve Index, Vive, Rift and Quest through Link, Air Link, Steam Link or Virtual Desktop (Road to VR, same page; VR.org, https://vr.org/half-life-alyx). Since September 2026 it also runs standalone on Valve's Steam Frame (VR.org, https://vr.org/half-life-alyx). Its ending connects directly to Episode Two's, so it is best played after the Half-Life 2 Episodes.",
+   "pros": [
+    "The most convincing interactive world in VR: almost every object can be picked up and used.",
+    "Ravenholm-style horror sections and the Jeff chapter are standouts.",
+    "Comfort options: smooth movement, teleport and seated play (GameSpot, https://gamespot.com/articles/half-life-alyx-top-10-tips-before-playing/1100-6475111/)."
+   ],
+   "cons": [
+    "Requires a VR headset with tracked controllers and, except on Steam Frame, a capable gaming PC (VR.org, https://vr.org/half-life-alyx).",
+    "Combat is slower and more deliberate than the flat-screen games, by design."
+   ],
+   "versions": [
+    {
+     "name": "Half-Life: Alyx (Steam, PC VR)",
+     "platforms": ["Steam"],
+     "best": true,
+     "pros": [
+      "Runs on nearly every SteamVR headset, wired or streamed to a Quest; Valve's minimum is a GTX 1060 or RX 580 class GPU (VR.org, https://vr.org/half-life-alyx; Road to VR, https://www.roadtovr.com/half-life-alyx-which-vr-headset-support-compatible-oculus-quest-faq/).",
+      "A fast PC gives the sharpest image and steadiest frame rate, which matters for comfort in VR."
+     ],
+     "cons": [
+      "Quest players stream from a PC; there is no native Quest version (VR.org, https://vr.org/half-life-alyx)."
+     ],
+     "verdict": "The standard way to play, on any SteamVR headset connected to a capable PC.",
+     "avoid": null
+    },
+    {
+     "name": "Half-Life: Alyx (Steam Frame, standalone)",
+     "platforms": ["Other"],
+     "best": false,
+     "pros": [
+      "Runs on the headset itself with no PC since the 14 September 2026 update, and Steam Frame includes a free copy for accounts that don't already have it (VR.org, https://vr.org/half-life-alyx)."
+     ],
+     "cons": [
+      "Standalone mode is new and has been patched several times since launch; this guide found no detailed performance comparison against PC VR."
+     ],
+     "verdict": "The easy option for Steam Frame owners without a gaming PC.",
+     "avoid": null
+    }
+   ],
+   "skip": null,
+   "tips": [
+    "Spend resin on laser sights for the pistol, SMG and shotgun first; the shotgun grenade launcher and SMG extra clip are also worth it (GameSpot, https://gamespot.com/articles/half-life-alyx-top-10-tips-before-playing/1100-6475111/).",
+    "Shoot the headcrab on a zombie's head to kill both at once, and throw objects into barnacle tongues to get past without wasting ammo (GameSpot, same article).",
+    "Try smooth movement and teleport early to find what is comfortable, and use the seated options if needed (GameSpot, same article)."
+   ],
+   "requires": "A VR headset with tracked motion controllers (SteamVR compatible); a gaming PC unless played standalone on Steam Frame."
+  }
+ ],
+ "orders": [
+  {
+   "kind": "release",
+   "label": "Release order (curated)",
+   "why": "The games worth a reader's time, oldest first, in their recommended versions. Black Mesa can replace Half-Life in the first slot; Decay (PS2 only), Codename: Gordon and Half-Life 2: Deathmatch are left out.",
+   "games": [
+    {"game_id": 231, "note": "Steam version with the 25th anniversary update; Black Mesa is a valid replacement."},
+    {"game_id": 232, "note": "The best expansion; the Marines' side of the incident."},
+    {"game_id": 2549, "note": "Optional: short, but a good Black Mesa epilogue."},
+    {"game_id": 233, "note": "Steam version; Episodes One and Two follow on automatically."},
+    {"game_id": 338, "note": null},
+    {"game_id": 247, "note": null},
+    {"game_id": 126098, "note": "Needs a VR headset. Its ending picks up from Episode Two, so play it last."}
+   ],
+   "preferred": true,
+   "preferred_why": "Release order works perfectly here because it is almost the story order and each step shows Valve's next idea. Half-Life sets the rules: uninterrupted first-person storytelling and smart soldiers. Opposing Force and Blue Shift replay that night from other eyes and only make sense once you know Gordon's route. Half-Life 2 adds physics and the Gravity Gun, real characters and a much bigger world; Episode One makes Alyx a constant partner, and Episode Two opens the world and ends on the cliffhanger. Half-Life: Alyx is a prequel in setting, but its last scene changes the meaning of Episode Two's ending, so it lands hardest last. The only real alternative is swapping Half-Life for Black Mesa if the original's 1998 controls are a deal-breaker."
+  },
+  {
+   "kind": "story",
+   "label": "Story order",
+   "why": "Events in chronological order. Opposing Force, Blue Shift and Decay run alongside Half-Life; Alyx takes place five years before Half-Life 2 but its ending follows Episode Two, which is why release order is better for a first run.",
+   "games": [
+    {"game_id": 231, "note": null},
+    {"game_id": 232, "note": "Same night, the Marines' side."},
+    {"game_id": 2549, "note": "Same night, a security guard's side."},
+    {"game_id": 6738, "note": "Optional: same night, PS2 co-op."},
+    {"game_id": 126098, "note": "Set five years before Half-Life 2; its ending jumps past Episode Two."},
+    {"game_id": 233, "note": null},
+    {"game_id": 338, "note": null},
+    {"game_id": 247, "note": null}
+   ]
+  }
+ ],
+ "tips": [
+  "On Steam, the anniversary updates kept the old builds on a 'steam_legacy' beta branch: switch to it only if an old mod refuses to run (PC Gamer, https://pcgamer.com/valve-just-made-half-life-free-and-put-out-a-massive-update-with-cut-content-and-an-hour-long-making-of-documentary; PC Gamer, https://www.pcgamer.com/games/fps/valve-gets-the-original-half-life-2-development-team-back-together-for-a-huge-20th-anniversary-update-and-the-game-is-now-free-on-steam)."
+ ],
+ "fun_facts": [
+  "'HLX', the rumoured codename of a new Half-Life, first surfaced in Counter-Strike 2 data in 2024; in October 2026 Valve composer Mike Morasky said it aloud on a conference panel, prompting his co-panelist to joke 'Good job, you only said HLX once' (PC Gamer, https://pcgamer.com/games/fps/half-life-3-re-re-re-confirmed-a-valve-dev-just-said-hlx-out-loud)."
+ ],
+ "uncertain": [
+  "No new Half-Life game (Half-Life 3 or 'HLX') had been officially announced as of the latest source found (PC Gamer, 22 October 2026); an announcement between then and 5 December 2026 could not be ruled out within the search budget.",
+  "Half-Life 2 RTX was still a demo with the full game in development according to the Valve Developer Community wiki; whether the full release came out later in 2025 or 2026 was not confirmed.",
+  "Steam Frame details for Half-Life: Alyx (standalone support since 14 September 2026, free copy with the headset) come from a single site, VR.org, and were not cross-checked with Valve's own pages.",
+  "Whether Opposing Force and Blue Shift received any of the 2023 anniversary update's improvements (widescreen, input latency, Steam Deck verification) was not confirmed; the sources only describe Half-Life itself.",
+  "Whether Half-Life 2: Episode Two was also released on Nvidia Shield was not confirmed, so it is left out of that game's versions.",
+  "Whether The Orange Box (Xbox 360) is backward compatible on Xbox One and Series consoles was not checked.",
+  "Black Mesa's exact length compared with the original and its Steam Deck status were not confirmed; 'longer' is based on the expanded Xen described by PC Gamer.",
+  "IGN's Half-Life guides could not be consulted (the page was not reachable), so tips come from GameSpot."
+ ]
+}
+]
