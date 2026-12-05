@@ -667,7 +667,11 @@
      }
     ],
     "skip": "Optional: its races and much of its map are playable in Warhammer III's Immortal Empires, which plays better. Play it for its own campaign only if you want the trilogy from the start.",
-    "requires": null
+    "requires": null,
+    "tips": [
+     "Chase routed armies with any movement left: a beaten lord who escapes comes back a few turns later (PC Gamer, https://www.pcgamer.com/total-war-warhammer-beginners-guide).",
+     "Early on you can afford roughly one strong army and one front, so ignore the advisor's push to grab many settlements at once, and sack rather than occupy when public order would suffer (PC Gamer, https://www.pcgamer.com/total-war-warhammer-beginners-guide)."
+    ]
    },
    {
     "game_id": 28028,
@@ -857,7 +861,11 @@
     "skip": null,
     "requires": null,
     "tips": [
-     "Immortal Empires runs inside Warhammer III; owning Warhammer I or II only adds its races and access, never a mode in the older games (Sega FAQ, https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ)."
+     "Immortal Empires runs inside Warhammer III; owning Warhammer I or II only adds its races and access, never a mode in the older games (Sega FAQ, https://support.sega.com/hc/en-gb/articles/41097768542737-Total-War-WARHAMMER-I-2-Immortal-Empires-Unlock-FAQ).",
+     "Play the Realm of Chaos story campaign before Immortal Empires: it has the tutorials, while Immortal Empires is an open sandbox (Game Rant, https://gamerant.com/total-war-warhammer-3-beginner-tips-immortal-empires).",
+     "In Realm of Chaos, expand as fast as you can before the Chaos Rifts start opening around turn 35, and close rifts with a hero rather than tying up an army (PC Gamer, https://www.pcgamer.com/total-war-warhammer-3-tips-guide).",
+     "Take whole provinces before spreading out, and check an enemy's alliances (click its icon) before declaring war; joining an ally's war on request can also cost you reliability (Game Rant, https://gamerant.com/total-war-warhammer-3-beginner-tips-immortal-empires).",
+     "Fight close battles yourself: auto-resolve often misjudges them (Game Rant, https://gamerant.com/total-war-warhammer-3-beginner-tips-immortal-empires)."
     ]
    },
    {
@@ -1005,7 +1013,7 @@
    "The exact iPad release date of Feral's Rome: Total War and the Android release dates of its expansions were not confirmed.",
    "Mac and Linux availability of Shogun 2, Attila, Warhammer I-III and Three Kingdoms was not checked.",
    "Whether the Shogun and Medieval Steam collections run without issues on Windows 10 and 11 was not checked; Steam lists only older Windows requirements.",
-   "No IGN guide pages were checked for tips (search budget)."
+   "IGN has no Total War guide pages that turned up in searches; the Warhammer tips cite PC Gamer and Game Rant instead, and the older historical games have no sourced tips."
   ]
  }
 ]
