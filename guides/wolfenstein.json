@@ -190,6 +190,71 @@
       ],
       "verdict": "A curiosity of Nintendo's 1990s content rules.",
       "avoid": "Censored and cut to half the game; the PC version is complete and cheap."
+     },
+     {
+      "name": "Wolfenstein 3D (Mac, Third Encounter)",
+      "platforms": [
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "Double-resolution 128x128 wall textures and sprites, screen sizes above 320x200, an automap, and the flamethrower and rocket launcher (The Cutting Room Floor, https://tcrf.net/Wolfenstein_3D_(Mac_OS_Classic)).",
+       "The Third Encounter rebuilds all 60 DOS levels for the Mac engine; the Second Encounter is the 30-level SNES map set (Mac Wolf, https://wolfenstein3d.nl/ports/)."
+      ],
+      "cons": [
+       "Built from the Jaguar and SNES code, with a short guitar-heavy soundtrack that drops the original's quieter tracks, and enemies limited to one or two voice lines (Mac Wolf, https://wolfenstein3d.nl/ports/).",
+       "Enemies always turn to face you, so there is no sneaking up on them (Mac Wolf, https://wolfenstein3d.nl/ports/).",
+       "Needs a Classic Mac OS machine or emulator today."
+      ],
+      "verdict": "The best-looking 1990s version and a fun alternative for retro Mac fans, but not the original's feel or sound.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein 3D (3DO)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Contains all 60 DOS levels plus the 30-level Second Encounter set, with an automap and more detailed sprites than the Jaguar version (Mac Wolf, https://wolfenstein3d.nl/ports-2/).",
+       "A new orchestrated soundtrack by Todd Dennis (Mac Wolf, https://wolfenstein3d.nl/ports-2/)."
+      ],
+      "cons": [
+       "Based on the Jaguar and Mac line, so the Nocturnal Missions bosses are swapped for Spear of Destiny ones and enemies always face you (Mac Wolf, https://wolfenstein3d.nl/ports-2/; https://wolfenstein3d.nl/ports/).",
+       "Only on 3DO hardware, which is rare and expensive today."
+      ],
+      "verdict": "The most complete console version of the 1990s, for 3DO collectors only.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein 3D (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A fairly faithful adaptation of the DOS game rather than of the SNES or Mac versions (Mac Wolf, https://wolfenstein3d.nl/ports-2/)."
+      ],
+      "cons": [
+       "Only the first three episodes, visually compressed, and a password system instead of free saving (Mac Wolf, https://wolfenstein3d.nl/ports-2/)."
+      ],
+      "verdict": "A handheld curiosity; half the game on a small screen.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein 3D Classic (iOS)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "John Carmack's own 2009 port for iPhone, with iPad support from 2010, based on the Wolfenstein 3D Redux source port and including Spear of Destiny (Mac Wolf, https://wolfenstein3d.nl/ports-2/)."
+      ],
+      "cons": [
+       "Touch controls; its current App Store availability was not confirmed."
+      ],
+      "verdict": "Only for playing on a phone; the PC version is better in every other way.",
+      "avoid": null
      }
     ],
     "skip": null,
@@ -676,7 +741,7 @@
   ],
   "uncertain": [
    "Whether a Wolfenstein (2009) remaster was actually announced or released at or after QuakeCon 2026 could not be confirmed; only the July-August 2026 rumour reports were found. If one exists, it would likely become that game's best version.",
-   "The 3DO, GBA, Mac, Acorn and iOS versions of Wolfenstein 3D were not researched within the search budget and are left out of the comparison.",
+   "The 3DO, GBA and iOS details of Wolfenstein 3D rest on one fan site (wolfenstein3d.nl); censorship in those versions and whether Wolfenstein 3D Classic is still on the App Store were not confirmed. The Acorn version was not covered.",
    "Whether the Spear of Destiny mission packs are back on Steam (as on GOG since 2023) was not confirmed.",
    "Whether the Xbox 360 and PS3 releases of Wolfenstein 3D are still purchasable today was not checked.",
    "Whether Wolfenstein (2009) on Xbox 360 is backward compatible on Xbox One and Series, and whether its online multiplayer still works, was not confirmed.",
