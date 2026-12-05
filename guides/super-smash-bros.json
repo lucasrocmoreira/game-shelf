@@ -1,0 +1,400 @@
+[
+ {
+  "id": 1787,
+  "franchise": "Super Smash Bros.",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "summary": "Super Smash Bros. is Nintendo's crossover fighting series, created by Masahiro Sakurai at HAL Laboratory and later Sora Ltd. Instead of health bars, damage raises a percentage, and the higher it is the further a hit knocks a fighter, who loses a stock by flying off the screen. The six games are really one design revised over 20 years: 64 (1999), Melee (2001), Brawl (2008), the twin Nintendo 3DS and Wii U versions of 2014, and Ultimate (2018), which brings back every fighter from the earlier games. Each adds fighters, stages and modes, while the physics swing between Melee's speed and Brawl's floatiness.",
+  "evolution": [
+   {
+    "period": "1999-2001",
+    "title": "N64 and GameCube",
+    "text": "The original's twelve fighters became Melee's 26, with Adventure mode, Event matches and trophies. Melee's hidden movement techniques built a competitive scene that still plays the North American 1.02 revision, online through Project Slippi (SmashWiki, https://www.ssbwiki.com/Online)."
+   },
+   {
+    "period": "2008",
+    "title": "Brawl",
+    "text": "Brawl added third-party fighters, Final Smashes, The Subspace Emissary and the series' first online play, which Nintendo shut down on 20 May 2014 (SmashWiki, https://www.ssbwiki.com/Online)."
+   },
+   {
+    "period": "2014",
+    "title": "Smash 4",
+    "text": "Two versions with one roster: a 3DS game with Smash Run, and a Wii U game with 8-player battles and the Stage Builder (SmashWiki, https://www.ssbwiki.com/Super_Smash_Bros._4). Their online play ended on 8 April 2024 (SmashWiki, https://www.ssbwiki.com/Super_Smash_Bros._4)."
+   },
+   {
+    "period": "2018-present",
+    "title": "Ultimate",
+    "text": "Ultimate gathers every fighter from the series (Nintendo, https://www.nintendo.com/us/store/products/super-smash-bros-ultimate-us/) and is the only entry still sold and online. On Switch 2 it runs as a Switch game with faster loading (GamesRadar, https://www.gamesradar.com/games/super-smash-bros/super-smash-bros-ultimate-on-nintendo-switch-2-has-fixed-the-most-annoying-bit-of-loading-the-fighting-game-has-to-offer-even-without-a-proper-next-gen-update)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 90101,
+   "why": "Ultimate has every fighter from the series, the most modes, and the only working online play, so it teaches the series better than any older entry."
+  },
+  "format": 2,
+  "games": [
+   {
+    "game_id": 1626,
+    "best": {
+     "name": "Super Smash Bros. (N64)",
+     "platforms": [
+      "N64"
+     ]
+    },
+    "why": "HAL Laboratory's 1999 original puts twelve Nintendo characters on a stage and replaces health bars with a damage percentage: the higher it climbs, the further a hit sends you, and you lose a stock by being knocked off the screen. It is the smallest game in the series (twelve fighters, nine stages, a one-player Classic mode and the Break the Targets and Board the Platforms challenges), and it plays faster and with longer combos than the later games. Beyond the cartridge it was sold on the Wii and Wii U Virtual Console, but the Wii U eShop stopped selling games in March 2023 (Nintendo, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847). It had not been confirmed for the Nintendo Switch Online N64 library: in July 2025 its box art only leaked through a bug in the Switch Online app (KitGuru, https://www.kitguru.net/gaming/matthew-wilson/smash-bros-donkey-kong-64-and-more-to-join-switch-online-library/). With no current way to buy it, the cartridge on an N64 is the version to look for; a Virtual Console copy that is already installed plays the same game.",
+    "pros": [
+     "The fastest, most combo-heavy physics in the series; a hit can lead to a long string that ends in a knockout.",
+     "Short and readable: twelve fighters and nine stages, each with a clear identity."
+    ],
+    "cons": [
+     "Very thin on content next to every later game: one-player mode is a short Classic run plus two challenge modes.",
+     "Fighters can only grab the ledge in limited ways and recovery is weak, so matches can end abruptly."
+    ],
+    "versions": [
+     {
+      "name": "Super Smash Bros. (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": true,
+      "pros": [
+       "The original hardware and controller the game was designed around.",
+       "Still buyable second hand, unlike the digital releases."
+      ],
+      "cons": [
+       "Needs an N64 and four controllers for the full multiplayer it is known for."
+      ],
+      "verdict": "The version to get today, for anyone who wants to try where the series began.",
+      "avoid": null
+     },
+     {
+      "name": "Super Smash Bros. (Wii U, Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The same game on a later console, with save states on the Virtual Console menu."
+      ],
+      "cons": [
+       "No longer sold: the Wii U eShop closed for purchases in March 2023, so only existing owners can redownload it (Nintendo, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847)."
+      ],
+      "verdict": "Fine if it is already on a Wii U; otherwise not an option.",
+      "avoid": null
+     },
+     {
+      "name": "Super Smash Bros. (Wii, Virtual Console)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The same game playable on a Wii, with GameCube controller support on early Wii models."
+      ],
+      "cons": [
+       "The Wii Shop Channel no longer sells games, so this too is limited to existing owners."
+      ],
+      "verdict": "Only for people who already have it installed.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "The game began as a prototype called Dragon King: The Fighting Game, which Masahiro Sakurai and Satoru Iwata reworked into Smash after a colleague suggested using Nintendo characters (SmashWiki, https://www.ssbwiki.com/Dragon_King:_The_Fighting_Game)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1627,
+    "best": {
+     "name": "Super Smash Bros. Melee (GameCube, North American version)",
+     "platforms": [
+      "GameCube",
+      "Wii"
+     ]
+    },
+    "why": "Melee (2001) expanded the original to 26 fighters, added Adventure mode, Event matches and hundreds of trophies, and sped the game up. Techniques its designers never meant to matter, such as wavedashing and L-cancelling, turned it into one of the longest-lived competitive fighting games. It was only ever sold on GameCube, and it plays on the original Wii models that run GameCube discs. It has not joined the Switch 2 GameCube library: Nintendo was still adding other GameCube games in August 2026 (Nintendo Life, https://www.nintendolife.com/news/2026/08/nintendo-expands-switch-2s-gamecube-library-with-another-game-this-week), and Melee has not been announced. The regional versions differ more than most Smash games: the North American disc had three revisions (1.0, 1.01, 1.02), each removing glitches, and the PAL version rebalanced many characters and cut the Special Movie and Archives section (SmashWiki, https://www.ssbwiki.com/Version_differences_(SSBM)). The North American disc is the better pick: its 1.02 revision is the one the competitive scene plays, and the online community uses Project Slippi, a Dolphin-based netplay client, since the game has no online mode (SmashWiki, https://www.ssbwiki.com/Online).",
+    "pros": [
+     "The deepest movement in the series: wavedashing, dash dancing and L-cancelling reward practice like no other entry.",
+     "Event Matches and the Adventure mode give solo players far more than the N64 game did."
+    ],
+    "cons": [
+     "Its techniques are hard on the hands and unexplained by the game; casual players meet a very different game from the one at tournaments.",
+     "Only on GameCube and Wii hardware; no official re-release since 2001."
+    ],
+    "versions": [
+     {
+      "name": "Super Smash Bros. Melee (GameCube, North American version)",
+      "platforms": [
+       "GameCube",
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "The 1.02 revision fixes many glitches of the 1.0 release, including the Multi-Man Melee score glitch and the Superjump glitch (SmashWiki, https://www.ssbwiki.com/Version_differences_(SSBM)).",
+       "The balance the competitive scene plays and that Slippi is built around (SmashWiki, https://www.ssbwiki.com/Online)."
+      ],
+      "cons": [
+       "The three NTSC revisions are hard to tell apart on the shelf; earlier 1.0 discs keep some glitches."
+      ],
+      "verdict": "The version to play, ideally a 1.02 disc, on a GameCube or a Wii with GameCube ports.",
+      "avoid": null
+     },
+     {
+      "name": "Super Smash Bros. Melee (GameCube, PAL version)",
+      "platforms": [
+       "GameCube",
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Some characters are rebalanced: Bowser, Kirby and Yoshi are buffed (SmashWiki, https://www.ssbwiki.com/Version_differences_(SSBM)).",
+       "Offers a 60Hz (480i60) mode alongside 50Hz (SmashWiki, https://www.ssbwiki.com/Version_differences_(SSBM))."
+      ],
+      "cons": [
+       "Fox, Falco, Sheik, Link and Captain Falcon are nerfed, so it plays differently from the version most guides describe (SmashWiki, https://www.ssbwiki.com/Version_differences_(SSBM)).",
+       "The Special Movie and the Archives section are removed and the Tamagon trophy is cut (SmashWiki, https://www.ssbwiki.com/Version_differences_(SSBM))."
+      ],
+      "verdict": "For PAL owners, set to 60Hz; otherwise pick the North American disc.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Event Matches are short, scripted challenges that teach characters and items; they are the best solo content and unlock extra stages and fighters."
+    ],
+    "fun_facts": [
+     "In PAL Melee, Captain Falcon needs four presses for his rapid jab instead of three (SmashWiki, https://www.ssbwiki.com/Version_differences_(SSBM))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1628,
+    "best": {
+     "name": "Super Smash Bros. Brawl (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Brawl (2008) slowed the game down, added the first third-party fighters (Solid Snake and Sonic), Final Smashes, a stage builder and The Subspace Emissary, a long side-scrolling adventure with cutscenes that tie the cast together. It was also the first Smash game with official online play, through Nintendo Wi-Fi Connection, which ended on 20 May 2014; fan-run Wiimmfi servers keep it going (SmashWiki, https://www.ssbwiki.com/Online). It had a single release, on Wii, and also runs on a Wii U through its Wii mode. Its random tripping and floatier physics made it the least liked entry among competitive players, but its single-player content is still unmatched.",
+    "pros": [
+     "The Subspace Emissary is the series' biggest single-player campaign, with cutscenes that bring the whole roster together.",
+     "A huge museum of extras: trophies, stickers, music choices per stage and timed demos of older Nintendo games."
+    ],
+    "cons": [
+     "Characters sometimes trip at random when they dash, a mechanic unique to Brawl.",
+     "Official online play has been gone since 2014 (SmashWiki, https://www.ssbwiki.com/Online)."
+    ],
+    "versions": [
+     {
+      "name": "Super Smash Bros. Brawl (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; play it on a Wii, or on a Wii U in Wii mode.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The Subspace Emissary unlocks most of the hidden fighters as you play it; finishing it is the easiest way to open up the roster."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 9621,
+    "best": {
+     "name": "Super Smash Bros. for Nintendo 3DS (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "The first handheld Smash, released in September and October 2014, shares its roster and core game with the Wii U version but has its own stage list (only 13 stages are shared) leaning on handheld games, and two exclusive modes, Smash Run and StreetSmash (SmashWiki, https://www.ssbwiki.com/Super_Smash_Bros._4). Smash Run puts four players in a maze for five minutes collecting power-ups before a final battle. Online play ended on 8 April 2024 (SmashWiki, https://www.ssbwiki.com/Super_Smash_Bros._4), and its DLC fighters and stages can no longer be bought since the 3DS eShop stopped sales in March 2023 (Nintendo, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847). Ultimate has every fighter from this game and is the better choice; Smash Run is the only reason to come back.",
+    "pros": [
+     "Smash Run, a mode found in no other entry, is a genuinely different take on Smash.",
+     "Many 3DS-only stages, such as the Paper Mario and Tomodachi Life stages."
+    ],
+    "cons": [
+     "A fighting game on a small screen, where the action can be hard to read; the game's knockback was moderated for this reason (SmashWiki, https://www.ssbwiki.com/Super_Smash_Bros._4).",
+     "No more online play and no way to buy the DLC fighters."
+    ],
+    "versions": [
+     {
+      "name": "Super Smash Bros. for Nintendo 3DS (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; a New 3DS or 2DS is the better hardware for it.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by Ultimate, which has its whole roster, with online play gone and DLC unbuyable; only worth it for Smash Run.",
+    "tips": [],
+    "fun_facts": [
+     "Custom fighters trained on 3DS could be transferred to the Wii U game (SmashWiki, https://www.ssbwiki.com/Super_Smash_Bros._4)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 9602,
+    "best": {
+     "name": "Super Smash Bros. for Wii U (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "The first HD Smash (November 2014) runs at 60 frames per second and adds 8-Player Smash, Smash Tour, Special Orders, Event mode and a returning Stage Builder, none of which the 3DS version has (SmashWiki, https://www.ssbwiki.com/Super_Smash_Bros._4). It supports GameCube controllers through Nintendo's adapter. Its DLC added Cloud, Bayonetta, Corrin, Ryu and others, but online play ended on 8 April 2024 (SmashWiki, https://www.ssbwiki.com/Super_Smash_Bros._4) and the Wii U eShop no longer sells the DLC (Nintendo, https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847). Ultimate brought back every fighter and most of its stages, so this is now mainly for the Wii U-only modes.",
+    "pros": [
+     "8-Player Smash on large stages made its debut here.",
+     "Special Orders (Master Orders and Crazy Orders) are a risk-and-reward challenge mode that Ultimate dropped."
+    ],
+    "cons": [
+     "Smash Tour, its board-game mode, is widely seen as the weakest mode in the series.",
+     "No online play and no way to buy the DLC fighters today."
+    ],
+    "versions": [
+     {
+      "name": "Super Smash Bros. for Wii U (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Ultimate contains its full roster and most of its stages, with online play that still works.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 90101,
+    "best": {
+     "name": "Super Smash Bros. Ultimate (Switch, played on Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Ultimate (December 2018) brings back every fighter who has ever appeared in Smash (Nintendo, https://www.nintendo.com/us/store/products/super-smash-bros-ultimate-us/), adds the World of Light adventure, Spirits, a huge music library and DLC from many other publishers (Joker, Steve, Sora and more). It is quicker than Brawl and Smash 4 without demanding Melee's techniques, and it is the only Smash game with official online play today. There is no Switch 2 Edition, but on Switch 2 it boots faster and costumes for DLC fighters load instantly instead of leaving a blank screen (GamesRadar, https://www.gamesradar.com/games/super-smash-bros/super-smash-bros-ultimate-on-nintendo-switch-2-has-fixed-the-most-annoying-bit-of-loading-the-fighting-game-has-to-offer-even-without-a-proper-next-gen-update). At the Switch 2 launch a match could end instantly when a Switch 2 player met a Switch player online with a Mii Fighter in play; a firmware update on 19 June 2025 fixed it (Nintendo Life, https://nintendolife.com/news/2025/06/more-switch-titles-get-switch-2-backwards-compatibility-fixes).",
+    "pros": [
+     "The largest roster and stage list in the series, almost a museum of everything that came before.",
+     "Online play still works, with a Switch Online subscription (SmashWiki, https://www.ssbwiki.com/Online)."
+    ],
+    "cons": [
+     "World of Light is long and padded with similar Spirit battles.",
+     "Online matches often suffer from input delay and lag compared with local play."
+    ],
+    "versions": [
+     {
+      "name": "Super Smash Bros. Ultimate (Switch, played on Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Faster boot and loading, and DLC costumes that load instantly (GamesRadar, https://www.gamesradar.com/games/super-smash-bros/super-smash-bros-ultimate-on-nintendo-switch-2-has-fixed-the-most-annoying-bit-of-loading-the-fighting-game-has-to-offer-even-without-a-proper-next-gen-update)."
+      ],
+      "cons": [
+       "No resolution or frame rate upgrade; there is no Switch 2 Edition (GamesRadar, https://www.gamesradar.com/games/super-smash-bros/super-smash-bros-ultimate-on-nintendo-switch-2-has-fixed-the-most-annoying-bit-of-loading-the-fighting-game-has-to-offer-even-without-a-proper-next-gen-update)."
+      ],
+      "verdict": "The version to play if you have a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Super Smash Bros. Ultimate (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The same game and content."
+      ],
+      "cons": [
+       "Longer loading, and costume changes for later fighters can leave the screen blank (GamesRadar, https://www.gamesradar.com/games/super-smash-bros/super-smash-bros-ultimate-on-nintendo-switch-2-has-fixed-the-most-annoying-bit-of-loading-the-fighting-game-has-to-offer-even-without-a-proper-next-gen-update)."
+      ],
+      "verdict": "Perfectly good; the Switch 2 just loads it faster.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The quickest way to unlock fighters is Classic Mode: each run takes about six minutes and ends with a New Challenger fight (GameSpot, https://www.gamespot.com/articles/smash-bros-ultimate-how-to-unlock-characters/1100-6463723/).",
+     "In Versus mode a challenger appears roughly every ten minutes; restarting the game resets that cooldown (GameSpot, https://www.gamespot.com/articles/smash-bros-ultimate-how-to-unlock-characters/1100-6463723/).",
+     "Lost a New Challenger fight? The Challenger's Approach option on the Games and More menu lets you retry it (GameSpot, https://www.gamespot.com/articles/smash-bros-ultimate-how-to-unlock-characters/1100-6463723/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "Ultimate first, then the classics",
+    "preferred": true,
+    "preferred_why": "Smash is one fighting game revised over and over, not a story, so release order would mean playing near-duplicates and then, in the 3DS and Wii U games, a version Ultimate fully contains. Ultimate is also the only entry still sold and online. Start there to learn the cast and the rules, then go back for what only the older games offer: Melee's speed and Event matches, Brawl's Subspace Emissary campaign, and the 64 original's raw combos. Smash 4 is left out because Ultimate has its whole roster.",
+    "why": "The definitive game first, then the three older games that still offer something Ultimate does not.",
+    "games": [
+     {
+      "game_id": 90101,
+      "note": "Play on Switch 2 for faster loading."
+     },
+     {
+      "game_id": 1627,
+      "note": "North American 1.02 disc on GameCube or Wii."
+     },
+     {
+      "game_id": 1628,
+      "note": "For The Subspace Emissary."
+     },
+     {
+      "game_id": 1626,
+      "note": "The original, on N64."
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first; the two Smash 4 versions are left out because Ultimate contains them.",
+    "games": [
+     {
+      "game_id": 1626,
+      "note": null
+     },
+     {
+      "game_id": 1627,
+      "note": null
+     },
+     {
+      "game_id": 1628,
+      "note": null
+     },
+     {
+      "game_id": 90101,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Only Ultimate still has official online play; Brawl, Smash for 3DS and Smash for Wii U lost theirs in 2014 and 2024 (SmashWiki, https://www.ssbwiki.com/Online)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the N64 Super Smash Bros. has been added to Nintendo Switch Online's N64 library (and with online play) could not be confirmed; the latest found was a July 2025 leak from a bug in the Switch Online app (KitGuru, https://www.kitguru.net/gaming/matthew-wilson/smash-bros-donkey-kong-64-and-more-to-join-switch-online-library/).",
+   "Melee was not found in the Switch 2 GameCube library or its announcements as of August 2026, but the full current list was not checked.",
+   "Differences between the Japanese and North American versions of Smash 64 were not checked."
+  ]
+ }
+]
