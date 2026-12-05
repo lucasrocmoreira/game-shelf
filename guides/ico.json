@@ -1,0 +1,347 @@
+[
+ {
+  "id": 2151,
+  "franchise": "Ico",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "The Ico series is the three games directed by Fumito Ueda at Sony's Team Ico: Ico (2001), Shadow of the Colossus (2005) and The Last Guardian (2016), plus Bluepoint's 2018 remake of Shadow of the Colossus. Each is a standalone game built on a bond between two characters, minimal dialogue and large architectural spaces. All three are PlayStation exclusives, and the first two are best played in remastered or remade form.",
+  "evolution": [
+   {
+    "period": "2001-2005",
+    "title": "PS2",
+    "text": "Ico arrived in 2001 in a cut-down North American version, then gained extra content in Japan and Europe (The Cutting Room Floor, https://tcrf.net/ICO). Shadow of the Colossus followed in 2005, pushing the PS2 so hard that its frame rate fell as low as 15 (Engadget, https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html)."
+   },
+   {
+    "period": "2011-2018",
+    "title": "HD collection and remake",
+    "text": "Bluepoint's 2011 PS3 collection brought both games to HD at a steady 30 frames per second (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection), and its 2018 PS4 remake rebuilt Shadow of the Colossus with a 60 frames per second mode on PS4 Pro (Push Square, https://www.pushsquare.com/news/2017/12/psx_2017_shadow_of_the_colossus_has_a_60fps_performance_mode_on_ps4_pro)."
+   },
+   {
+    "period": "2016-present",
+    "title": "The Last Guardian",
+    "text": "The Last Guardian finally came out on PS4 in 2016. On PS5, only its unpatched disc version runs at 60 frames per second (Push Square, https://www.pushsquare.com/news/2020/11/the_last_guardian_runs_at_60fps_on_ps5_but_theres_a_catch)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 7170,
+   "why": "Ico is the first game and the shortest; its hand-holding and puzzle design set up the companion ideas The Last Guardian returns to."
+  },
+  "games": [
+   {
+    "game_id": 7170,
+    "best": {
+     "name": "Ico (PS3, Ico & Shadow of the Colossus Collection)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A boy with horns is locked in a vast castle and leads Yorda, a girl who speaks another language, out by the hand, solving environmental puzzles and fighting off shadow creatures that try to drag her away. Its regional versions differ more than most games: the first release, in North America on 24 September 2001, lacks the two-player mode, the translation of Yorda's speech on a second playthrough, the unlockable glowing sword and several puzzles, and has tougher shadows and a weaker Yorda AI (The Cutting Room Floor, https://tcrf.net/ICO). The Japanese (December 2001) and European (March 2002) versions added all of that, and the 2011 PS3 HD collection is based on the European version (The Cutting Room Floor, https://tcrf.net/ICO); (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection). The PS3 version runs at up to 1080p and a fixed 30 frames per second, with stereoscopic 3D support (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection), which makes it the best way to play.",
+    "pros": [
+     "The hand-holding mechanic makes protecting Yorda feel personal in a way few games manage.",
+     "Spare, nearly wordless storytelling and a castle that is a single, connected puzzle."
+    ],
+    "cons": [
+     "Combat against the shadows is simple and repetitive.",
+     "Short, at roughly an evening or two, though the second-playthrough extras add reasons to replay."
+    ],
+    "versions": [
+     {
+      "name": "Ico (PS3, Ico & Shadow of the Colossus Collection)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Based on the European version, so it has the two-player mode, Yorda's translated speech on a second playthrough and the changed puzzles (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection).",
+       "Up to 1080p, a fixed 30 frames per second and stereoscopic 3D (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection)."
+      ],
+      "cons": [
+       "Eurogamer's comparison noted it still cannot hold 60 frames per second (Engadget, https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html).",
+       "PS3 hardware is needed; it does not run on PS4 or PS5 consoles."
+      ],
+      "verdict": "The version to play: the complete content with a sharper image.",
+      "avoid": null
+     },
+     {
+      "name": "Ico (PS2, Japan and Europe)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The same extra content as the PS3 version: two-player mode, translated Yorda speech, the glowing sword and the extra puzzles (The Cutting Room Floor, https://tcrf.net/ICO)."
+      ],
+      "cons": [
+       "Standard-definition image.",
+       "The European disc's 50Hz mode differs slightly from the 60Hz one, which speedrunners note (speedrun.com, https://www.speedrun.com/ico/guide/ucdyi)."
+      ],
+      "verdict": "For PS2 owners: pick the European disc in 60Hz mode, or the Japanese one.",
+      "avoid": null
+     },
+     {
+      "name": "Ico (PS2, North America)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "No two-player mode, no translation of Yorda's speech, no glowing sword or film-grain option, and no drawbridge, water pump or water mill puzzles (The Cutting Room Floor, https://tcrf.net/ICO).",
+       "Shadows have more health and attack more often, and Yorda's AI is weaker (The Cutting Room Floor, https://tcrf.net/ICO)."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": "Missing content and harder in unhelpful ways compared with every later version."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Finish the game and start a new game from the cleared save: in the European, Japanese and PS3 versions, Yorda's speech is then translated, and a second player can control her (The Cutting Room Floor, https://tcrf.net/ICO)."
+    ],
+    "fun_facts": [
+     "The sword unlocked on a second playthrough looks and sounds like a lightsaber (The Cutting Room Floor, https://tcrf.net/ICO)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 2207,
+    "best": {
+     "name": "Shadow of the Colossus (2018, PS4)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Wander rides across an empty land to kill sixteen colossi, each a climbable boss and a puzzle in itself, in the hope of reviving a girl. There are no other enemies and almost no dialogue. The PS2 original struggled to run, dropping as low as 15 frames per second (Engadget, https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html); the 2011 PS3 collection fixed that at a steady 30 and up to 1080p (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection). Bluepoint's 2018 PS4 remake rebuilt the visuals, added a 60 frames per second mode on PS4 Pro and a modern control scheme (Push Square, https://www.pushsquare.com/news/2017/12/psx_2017_shadow_of_the_colossus_has_a_60fps_performance_mode_on_ps4_pro); (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review), which makes it the best way to play for most. The PS3 version is the choice for anyone who wants the original art and controls. The remake has its own entry.",
+    "pros": [
+     "Every colossus is a different climbing puzzle, and the scale still impresses.",
+     "The empty world and the ending make one of the most discussed stories in games."
+    ],
+    "cons": [
+     "Climbing and horse controls are deliberately heavy and can frustrate.",
+     "Long rides between fights with nothing else to do."
+    ],
+    "versions": [
+     {
+      "name": "Shadow of the Colossus (2018, PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Rebuilt by Bluepoint with new graphics; a PS4 Pro offers a 60 frames per second Performance mode and a 4K Cinematic mode at 30 (Push Square, https://www.pushsquare.com/news/2017/12/psx_2017_shadow_of_the_colossus_has_a_60fps_performance_mode_on_ps4_pro).",
+       "A modern control scheme (X to jump, circle to roll), items on the d-pad, a clearer stamina bar, a stats screen and a mirrored mode after the ending (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review).",
+       "Plays on PS5 through backward compatibility (VGC, https://www.videogameschronicle.com/news/ps5s-backwards-compatibility-with-ps4-praised-as-phenomenal-by-reviewers)."
+      ],
+      "cons": [
+       "Only 30 frames per second on a standard PS4 (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review).",
+       "Wander's redesigned face looks worse than the original's, and Game Informer found the remake does not improve on the original in every way (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review)."
+      ],
+      "verdict": "The version to play for most people, ideally on a PS4 Pro or PS5.",
+      "avoid": null
+     },
+     {
+      "name": "Shadow of the Colossus (PS3, Ico & Shadow of the Colossus Collection)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original game and art direction at up to 1080p with a fixed 30 frames per second, ending the PS2 version's frame drops (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection); (Engadget, https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html).",
+       "Team Ico kept the content faithful to the original (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection)."
+      ],
+      "cons": [
+       "The original, less conventional controls.",
+       "Needs PS3 hardware."
+      ],
+      "verdict": "For players who want Fumito Ueda's original design and look rather than Bluepoint's reinterpretation.",
+      "avoid": null
+     },
+     {
+      "name": "Shadow of the Colossus (2005, PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release and art."
+      ],
+      "cons": [
+       "The frame rate lurches between 30, 20 and 15 frames per second (Engadget, quoting Eurogamer, https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html)."
+      ],
+      "verdict": "Only for collectors; the PS3 version is the same game, running far better.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "For the PS3 collection Team Ico considered adding cut colossi but chose to stay faithful to the original (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 37094,
+    "best": {
+     "name": "Shadow of the Colossus (2018, PS4)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Bluepoint's 2018 remake of Shadow of the Colossus, released on 6 February 2018 and scored 9 out of 10 by Game Informer (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review). It is the version this guide recommends for the game: new visuals, 60 frames per second on PS4 Pro (Push Square, https://www.pushsquare.com/news/2017/12/psx_2017_shadow_of_the_colossus_has_a_60fps_performance_mode_on_ps4_pro), modern controls, a stats screen and a mirrored mode. Purists may prefer the PS3 version's original look; see the Shadow of the Colossus entry for the full comparison.",
+    "pros": [
+     "Modern controls and quick-select items make the climbing less of a fight with the camera (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review)."
+    ],
+    "cons": [
+     "Few true additions beyond the mirrored mode (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review)."
+    ],
+    "versions": [
+     {
+      "name": "Shadow of the Colossus (2018, PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Rebuilt by Bluepoint with new graphics; a PS4 Pro offers a 60 frames per second Performance mode and a 4K Cinematic mode at 30 (Push Square, https://www.pushsquare.com/news/2017/12/psx_2017_shadow_of_the_colossus_has_a_60fps_performance_mode_on_ps4_pro).",
+       "A modern control scheme (X to jump, circle to roll), items on the d-pad, a clearer stamina bar, a stats screen and a mirrored mode after the ending (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review).",
+       "Plays on PS5 through backward compatibility (VGC, https://www.videogameschronicle.com/news/ps5s-backwards-compatibility-with-ps4-praised-as-phenomenal-by-reviewers)."
+      ],
+      "cons": [
+       "Only 30 frames per second on a standard PS4 (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review).",
+       "Wander's redesigned face looks worse than the original's, and Game Informer found the remake does not improve on the original in every way (Game Informer, https://gameinformer.com/games/shadow_of_the_colossus/b/playstation4/archive/2018/01/30/game-informer-shadow-of-the-colossus-ps4-review)."
+      ],
+      "verdict": "The version to play for most people, ideally on a PS4 Pro or PS5.",
+      "avoid": null
+     },
+     {
+      "name": "Shadow of the Colossus (PS3, Ico & Shadow of the Colossus Collection)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original game and art direction at up to 1080p with a fixed 30 frames per second, ending the PS2 version's frame drops (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection); (Engadget, https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html).",
+       "Team Ico kept the content faithful to the original (Wikiwand, https://www.wikiwand.com/en/articles/The_Ico_&_Shadow_of_the_Colossus_Collection)."
+      ],
+      "cons": [
+       "The original, less conventional controls.",
+       "Needs PS3 hardware."
+      ],
+      "verdict": "For players who want Fumito Ueda's original design and look rather than Bluepoint's reinterpretation.",
+      "avoid": null
+     },
+     {
+      "name": "Shadow of the Colossus (2005, PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release and art."
+      ],
+      "cons": [
+       "The frame rate lurches between 30, 20 and 15 frames per second (Engadget, quoting Eurogamer, https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html)."
+      ],
+      "verdict": "Only for collectors; the PS3 version is the same game, running far better.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 117,
+    "best": {
+     "name": "The Last Guardian (PS4 disc, unpatched, on PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "A boy and Trico, a giant feathered creature, escape a ruined valley together. Trico is the game: you call and guide it, climb on it and solve puzzles that depend on it understanding you, which it does not always do. The game was released only on PS4, but on PS5 its original 1.00 version runs at 60 frames per second; every later patch locks it to 30. Since digital copies download the latest patch automatically, only an unpatched disc gets the 60 frames per second result (Push Square, https://www.pushsquare.com/news/2020/11/the_last_guardian_runs_at_60fps_on_ps5_but_theres_a_catch).",
+    "pros": [
+     "Trico's behaviour makes it one of the most convincing animal companions in games.",
+     "Its climbing and puzzle set pieces are often breathtaking."
+    ],
+    "cons": [
+     "Trico's slow or wrong responses to commands are by design but can drag on.",
+     "Camera and controls are awkward in tight spaces."
+    ],
+    "versions": [
+     {
+      "name": "The Last Guardian (PS4 disc, unpatched, on PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at 60 frames per second, double every other version (Push Square, https://www.pushsquare.com/news/2020/11/the_last_guardian_runs_at_60fps_on_ps5_but_theres_a_catch)."
+      ],
+      "cons": [
+       "Only possible with a physical disc kept offline from updates, which means skipping whatever the patches fix (Push Square, https://www.pushsquare.com/news/2020/11/the_last_guardian_runs_at_60fps_on_ps5_but_theres_a_catch)."
+      ],
+      "verdict": "The best experience if you have the disc and a PS5.",
+      "avoid": null
+     },
+     {
+      "name": "The Last Guardian (PS4, patched or digital)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Easy to get, with all patches installed."
+      ],
+      "cons": [
+       "Locked to 30 frames per second even on PS5 (Push Square, https://www.pushsquare.com/news/2020/11/the_last_guardian_runs_at_60fps_on_ps5_but_theres_a_catch)."
+      ],
+      "verdict": "For digital buyers and PS4 owners, which is most players.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "With only three games, release order costs nothing and shows the series' arc: Ico builds a game around leading a companion, Shadow of the Colossus strips the world down to boss fights and a horse, and The Last Guardian returns to a companion, now an animal with a mind of its own. Shadow of the Colossus is played as the 2018 remake in its original place.",
+    "why": "All three games, oldest first, each in its recommended version.",
+    "games": [
+     {
+      "game_id": 7170,
+      "note": "PS3 collection."
+     },
+     {
+      "game_id": 37094,
+      "note": "The 2018 remake, in Shadow of the Colossus's 2005 place."
+     },
+     {
+      "game_id": 117,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the PS3 collection or its games are still sold digitally on the PS3 store, or streamed through PlayStation Plus Premium, was not checked.",
+   "Whether the Shadow of the Colossus remake runs its 60 frames per second mode on PS5 by default was not confirmed; only PS4 Pro modes are sourced.",
+   "Which bugs the Last Guardian patches fix, and so what playing the unpatched disc gives up, was not checked."
+  ]
+ }
+]
