@@ -23,7 +23,7 @@ PERSONAL = re.compile(r"\byou own\b|\byour (copy|copies|library|collection|wii|s
 
 
 def guide_files():
-    return sorted(p for p in ROOT.glob("*.json") if p.name != "franchise_data.json")
+    return sorted(p for p in ROOT.glob("*.json") if p.name not in {"franchise_data.json", "audits.json"})
 
 
 def check(g, name):
