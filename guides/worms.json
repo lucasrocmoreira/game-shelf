@@ -1,0 +1,1512 @@
+[
+ {
+  "id": 22,
+  "franchise": "Worms",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Worms is Team17's turn-based artillery series: teams of cartoon worms take turns on a destructible landscape, aiming bazookas, grenades, exploding sheep and holy hand grenades while wind, the ninja rope and a turn timer decide everything. It began as Andy Davidson's Amiga project and became Worms (1995) (https://wikiwand.com/en/articles/Worms_(1995_video_game)), then peaked with the PC games Worms 2 and Worms Armageddon (1999), which is still updated and still the reference. After World Party (2001), the series tried 3D (Worms 3D, Worms 4: Mayhem), handheld games (Open Warfare 1 and 2), and a long run of download titles that remade the 2D formula: Worms 2: Armageddon and its PC port Reloaded, Revolution, Clan Wars and its console port Battlegrounds, and W.M.D (2016). Spin-offs range from the puzzle game Worms Blast to the real-time Worms Rumble (2020). The newest turn-based game, Worms Across Worlds (2025), is an Apple Arcade exclusive, and Digital Eclipse's Worms Armageddon: Anniversary Edition (2024) brought Armageddon and several older versions to current consoles (https://www.nintendolife.com/reviews/switch-eshop/worms-armageddon-anniversary-edition). Because most entries are revisions of one design, two or three games cover the series well.",
+  "evolution": [
+   {
+    "period": "1995-1997",
+    "title": "Amiga roots",
+    "text": "Worms launched on the Amiga in November 1995 and was ported to nearly every system of the time; the PC expansion Reinforcements and the combined Worms United added a campaign and custom levels (https://wikiwand.com/en/articles/Worms_(1995_video_game)). The Amiga-only Director's Cut (1997) introduced the Holy Hand Grenade and a level editor but sold about 5,000 copies (https://en.wikipedia.org/wiki/Worms:_The_Director%27s_Cut)."
+   },
+   {
+    "period": "1997-2001",
+    "title": "The PC classics",
+    "text": "Worms 2 (1997) moved to Windows with cartoon art and weapon editing (https://www.gog.com/en/game/worms_2). Worms Armageddon (1999) perfected it and was ported to N64, PS1, Dreamcast and Game Boy Color, with cuts to fire weapons on PS1 and Dreamcast (https://worms.fandom.com/wiki/Worms_Armageddon). World Party (2001) added missions, Wormpot and a focus on online play (https://www.wikiwand.com/en/articles/Worms_World_Party)."
+   },
+   {
+    "period": "2003-2011",
+    "title": "3D detour and handhelds",
+    "text": "Worms 3D and Worms 4: Mayhem took the series into three dimensions, later gathered in Worms Ultimate Mayhem (2011) (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem). On DS and PSP, Open Warfare (2006) was weak but Open Warfare 2 (2007) was one of the best-reviewed Worms games (https://nintendoworldreport.com/review/14514/worms-open-warfare-2-nintendo-ds); A Space Oddity (Wii) and Battle Islands (PSP, Wii) were minor (https://www.gamespot.com/reviews/worms-a-space-oddity-review/1900-6188634/)(https://en.wikipedia-on-ipfs.org/wiki/Worms%3A_Battle_Islands)."
+   },
+   {
+    "period": "2009-2016",
+    "title": "The download era",
+    "text": "Worms 2: Armageddon (2009, Xbox Live Arcade) and its PC port Worms Reloaded rebuilt the 2D game in HD (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon). Revolution (2012) added classes, dynamic water and physics objects (https://www.engadget.com/2012/10/22/worms-revolution-review/), Clan Wars (2013) refined it on PC (https://www.denofgeek.com/games/worms-clan-wars-pc-review) and Battlegrounds (2014) ported that to PS4 and Xbox One (https://www.windowscentral.com/worms-battlegrounds-review). Phones got their own Worms 3 and Worms 4 (https://www.pocketgamer.com/worms-3/review/)(https://toucharcade.com/2015/09/17/worms-4-review-scorched-earthworm/). W.M.D (2016) went back to pure 2D with vehicles, buildings and crafting (https://www.pcgamer.com/worms-wmd-finally-gets-worms-back-to-its-2d-roots)."
+   },
+   {
+    "period": "2020-2026",
+    "title": "Spin-offs, Armageddon's revival and Apple Arcade",
+    "text": "Worms Rumble (2020) tried a 32-player real-time format (https://www.playstation.com/en-gb/games/worms-rumble/). Worms Armageddon got a large free PC update (3.8) in 2020 (https://www.gamesradar.com/21-years-after-release-worms-armageddon-gets-370-fixes-and-61-new-features), then the console Anniversary Edition in 2024, which gained the SNES, Mega Drive and GBA games in 2025 (https://www.gematsu.com/2025/06/worms-armageddon-anniversary-edition-backworms-compatible-update-now-available-adds-three-new-games). Worms Across Worlds arrived on Apple Arcade in August 2025 (https://www.pocketgamer.com/worms-across-worlds/coming-soon). In August 2026 Team17 announced Worms: Galactic Tactics, a 3D tactical roguelike by Absolutely Games for PS5, Xbox Series, Switch 2 and PC due in 2027, and said another new Worms game is in development (https://www.gematsu.com/2026/08/worms-galactic-tactics-announced-for-ps5-xbox-series-switch-2-and-pc)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 948,
+   "why": "Worms Armageddon is the series at its best, and every later 2D game is measured against it. Play the Steam or GOG version, kept current by community update 3.8 and later patches (https://www.gamesradar.com/21-years-after-release-worms-armageddon-gets-370-fixes-and-61-new-features), or the Anniversary Edition on a console (https://www.nintendolife.com/reviews/switch-eshop/worms-armageddon-anniversary-edition). If you like it, W.M.D is the modern game to play next."
+  },
+  "games": [
+   {
+    "game_id": 9331,
+    "best": {
+     "name": "Worms United (GOG, PC)",
+     "platforms": [
+      "Steam",
+      "DOS"
+     ]
+    },
+    "why": "Andy Davidson's Amiga hobby project, begun in 1990 as Artillery, became Team17's Worms in November 1995: teams of worms take turns firing bazookas, grenades and sheep across a destructible, randomly generated island (https://wikiwand.com/en/articles/Worms_(1995_video_game)). It was ported to almost everything of its day (PC, Mac, PlayStation, Saturn, Mega Drive, SNES, Game Boy, Jaguar), and the PC expansion Reinforcements added a single-player campaign, custom levels and sound packs; the base game and expansion were combined as Worms United (https://wikiwand.com/en/articles/Worms_(1995_video_game)). Worms United on GOG is the most complete version you can still buy, and it is cheap (https://www.gog.com/en/game/worms_united). It is mostly of historical interest now: Worms 2 and Armageddon do everything it does with better controls.",
+    "pros": [
+     "The randomly generated islands and fully destructible terrain that every later game builds on are already here.",
+     "Reinforcements, included in Worms United, adds a single-player campaign and custom level support that the console ports lack (https://wikiwand.com/en/articles/Worms_(1995_video_game))."
+    ],
+    "cons": [
+     "The weapon list is short and the ninja rope and many staple tools of later games are missing or rough, so going back after Armageddon feels limited.",
+     "Single-player against the computer is thin; it is a game for several people on one machine."
+    ],
+    "versions": [
+     {
+      "name": "Worms United (GOG, PC)",
+      "platforms": [
+       "Steam",
+       "DOS"
+      ],
+      "best": true,
+      "pros": [
+       "Base game plus the Reinforcements expansion, running in DOSBox, with the manual and soundtrack, for a few dollars (https://www.gog.com/en/game/worms_united).",
+       "Reinforcements' single-player campaign and custom levels are only in the PC releases (https://wikiwand.com/en/articles/Worms_(1995_video_game))."
+      ],
+      "cons": [
+       "Runs in DOSBox on Windows only, with local multiplayer (https://www.gog.com/en/game/worms_united)."
+      ],
+      "verdict": "The pick for anyone who wants to see where the series started: the fullest version, still on sale.",
+      "avoid": null
+     },
+     {
+      "name": "Worms (SNES and Mega Drive, in Worms Armageddon: Anniversary Edition)",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The June 2025 Backworms Compatible update added both 16-bit versions to the Anniversary Edition for free (https://www.gematsu.com/2025/06/worms-armageddon-anniversary-edition-backworms-compatible-update-now-available-adds-three-new-games).",
+       "Played on a modern console with a controller, next to Armageddon itself."
+      ],
+      "cons": [
+       "16-bit cartridge ports of a game designed for a mouse; they lack the Reinforcements additions."
+      ],
+      "verdict": "A curiosity for console players who buy the Anniversary Edition anyway.",
+      "avoid": null
+     },
+     {
+      "name": "Worms (PS1 emulation on PS4 and PS5)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The PlayStation version was added to the PS Store in 2023, running under emulation on PS4 and PS5 (https://wikiwand.com/en/articles/Worms_(1995_video_game))."
+      ],
+      "cons": [
+       "No trophies, and it is the plain 1995 game without Reinforcements (https://wikiwand.com/en/articles/Worms_(1995_video_game))."
+      ],
+      "verdict": "Convenient on a PlayStation, especially through the subscription catalog, but not the version to seek out.",
+      "avoid": null
+     },
+     {
+      "name": "Worms (Amiga, Saturn, Jaguar, Game Boy and other originals)",
+      "platforms": [
+       "Amiga",
+       "Saturn",
+       "Other",
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The Amiga original is the version the game was made for; the Jaguar release from Telegames in 1998 was the last Atari-licensed Jaguar game (https://wikiwand.com/en/articles/Worms_(1995_video_game))."
+      ],
+      "cons": [
+       "The Saturn version is a straight port of the PlayStation one (https://wikiwand.com/en/articles/Worms_(1995_video_game)), and none of these add anything over Worms United."
+      ],
+      "verdict": "For collectors of the hardware only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Sony Computer Entertainment of America had a policy against 2D games, so Team17 had to negotiate to get the PlayStation version released in North America; a Virtual Boy port was cancelled weeks into development (https://wikiwand.com/en/articles/Worms_(1995_video_game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 154748,
+    "best": {
+     "name": "Worms: The Director's Cut (Amiga AGA)",
+     "platforms": [
+      "Amiga"
+     ]
+    },
+    "why": "An Amiga-only reworking of the first game, released in 1997 for AGA machines (A1200 and A4000), programmed by Andy Davidson and published by Ocean (https://en.wikipedia.org/wiki/Worms:_The_Director%27s_Cut). It adds 14 weapons, including the first Holy Hand Grenade, cavern levels, a Graffiti Mode level editor, up to 300 colours with parallax scrolling and more options for weapons, time limits and landscapes; Amiga Format gave it 90% and CU Amiga 91% (https://en.wikipedia.org/wiki/Worms:_The_Director%27s_Cut). It came out at the very end of the Amiga's life and sold about 5,000 copies (https://en.wikipedia.org/wiki/Worms:_The_Director%27s_Cut). It is the best version of the first game, but it was never ported or sold digitally, so it needs an AGA Amiga or an emulator of one.",
+    "pros": [
+     "The Holy Hand Grenade and other weapons that became series staples debut here (https://en.wikipedia.org/wiki/Worms:_The_Director%27s_Cut).",
+     "Graffiti Mode lets you draw your own battlefields with few restrictions (https://en.wikipedia.org/wiki/Worms:_The_Director%27s_Cut)."
+    ],
+    "cons": [
+     "Requires an AGA Amiga; it does not run on an A500 or A600 (https://en.wikipedia.org/wiki/Worms:_The_Director%27s_Cut).",
+     "Worms 2 arrived on PC the same year and Armageddon two years later, so its additions were soon available in more polished games."
+    ],
+    "versions": [
+     {
+      "name": "Worms: The Director's Cut (Amiga AGA)",
+      "platforms": [
+       "Amiga"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "With only around 5,000 copies sold, it is one of the rarest Team17 games (https://en.wikipedia.org/wiki/Worms:_The_Director%27s_Cut)."
+    ],
+    "requires": "An AGA-chipset Amiga (A1200 or A4000) or an emulator configured as one."
+   },
+   {
+    "game_id": 947,
+    "best": {
+     "name": "Worms 2 (PC, GOG, with Worms 2 Plus patch)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms 2 (1997) moved the series to Windows with cartoon-style animation, randomly generated terrain, a level editor and tools for adding speech banks and editing weapons (https://www.gog.com/en/game/worms_2). It is the bridge between the first game and Armageddon, which reuses its look and much of its arsenal. It had only one release, on PC, and GOG still sells it (https://www.gog.com/en/game/worms_2). Install the community Worms 2 Plus patch, which GOG recommends: it applies the last official patch, adds borderless windowed mode, fixes sound problems and restores online and LAN play (https://www.gamingonlinux.com/2022/04/play-worms-2-on-linux-with-the-worms-2-plus-patch/page=1/).",
+    "pros": [
+     "Its weapon editor lets you change how individual weapons behave, something later games only partly brought back (https://www.gog.com/en/game/worms_2).",
+     "Established the cartoon art style and voice banks that Armageddon and World Party kept."
+    ],
+    "cons": [
+     "Without a fan patch, GOG's version offers only hotseat multiplayer and has launch problems on Windows 7 and later (https://www.gog.com/en/game/worms_2).",
+     "Armageddon, released two years later, has more weapons, missions and a far larger online community, so Worms 2 is mostly worth it for history."
+    ],
+    "versions": [
+     {
+      "name": "Worms 2 (PC, GOG, with Worms 2 Plus patch)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; patch it before playing.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Install Worms 2 Plus from its GitHub page before your first game; it also sets the game up for Linux and Steam Deck under Wine (https://www.gamingonlinux.com/2022/04/play-worms-2-on-linux-with-the-worms-2-plus-patch/page=1/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 948,
+    "best": {
+     "name": "Worms Armageddon (Steam, GOG; PC with update 3.8)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms Armageddon (1999) is the game most players mean when they say Worms: the Worms 2 engine with a bigger arsenal, 40+ single-player missions, training drills and deathmatch against the computer (https://store.playstation.com/en-ca/concept/10004899). The PC version has had more than two decades of free updates; community programmers Deadcode and CyberShadow took over maintenance after patch 3.0, adding support for Windows XP to 11, any screen resolution, auto-saved replays and up to 48 worms per match (https://worms.fandom.com/wiki/Worms_Armageddon). Version 3.8 in July 2020 brought 370 fixes and 61 new features, including 70 new scheme options, smoother frame rate, windowed mode and CPU players online (https://www.gamesradar.com/21-years-after-release-worms-armageddon-gets-370-fixes-and-61-new-features)(https://www.pcgamer.com/au/worms-armageddon-has-been-updated-21-years-after-it-launched). That patched PC version on Steam or GOG is the best way to play. On consoles, Digital Eclipse's Anniversary Edition (2024) is the one to get.",
+    "pros": [
+     "The ninja rope, super sheep, banana bomb and holy hand grenade at their most balanced; this is the version the competitive community still plays.",
+     "The PC version's scheme options, from rope races to RubberWorm physics, make it many games in one (https://www.pcgamer.com/au/worms-armageddon-has-been-updated-21-years-after-it-launched).",
+     "The missions and training drills teach techniques that carry over to every later 2D Worms game."
+    ],
+    "cons": [
+     "The missions get very hard and the AI cheats with near-perfect shots on its higher settings.",
+     "Its 1999 interface explains almost nothing; the best tricks are learned from other players."
+    ],
+    "versions": [
+     {
+      "name": "Worms Armageddon (Steam, GOG; PC with update 3.8)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Auto-updates to the latest community patch on Steam; the GOG build is almost identical (https://worms.fandom.com/wiki/Worms_Armageddon).",
+       "3.8 added 70 scheme options, smoother animation, windowed mode and streaming options (https://www.pcgamer.com/au/worms-armageddon-has-been-updated-21-years-after-it-launched); replays are auto-saved and any monitor resolution works (https://worms.fandom.com/wiki/Worms_Armageddon).",
+       "WormNET online play and the full range of customization that only the PC version has (https://worms.fandom.com/wiki/Worms_Armageddon)."
+      ],
+      "cons": [
+       "Some sound banks and team flags from the boxed release are missing from the Steam and GOG builds (https://worms.fandom.com/wiki/Worms_Armageddon).",
+       "Built for keyboard and mouse; controller play needs your own mapping."
+      ],
+      "verdict": "The definitive version for anyone with a PC or Steam Deck, and the only one with an active online scene.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Armageddon: Anniversary Edition (Switch, PS5, PS4, Xbox Series, Xbox One)",
+      "platforms": [
+       "Switch",
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Released on 26 September 2024 by Digital Eclipse with a War Stories documentary timeline, rewind, screen filters and the original manual (https://www.nintendolife.com/reviews/switch-eshop/worms-armageddon-anniversary-edition); Nintendo Life gave it 9/10.",
+       "The free Backworms Compatible update (June 2025) added Worms for SNES and Mega Drive and Worms World Party for GBA, plus a cheat to unlock everything (https://www.gematsu.com/2025/06/worms-armageddon-anniversary-edition-backworms-compatible-update-now-available-adds-three-new-games).",
+       "Also includes the Game Boy Color version (https://www.thexboxhub.com/worms-armageddon-anniversary-edition-review/)."
+      ],
+      "cons": [
+       "Online lobbies were sparse at launch and the price is high for a 1999 game (https://www.thexboxhub.com/worms-armageddon-anniversary-edition-review/).",
+       "Nintendo Life found the girder controls poorly explained; readers reported no button remapping and no zoom (https://www.nintendolife.com/reviews/switch-eshop/worms-armageddon-anniversary-edition).",
+       "Not on PC: the Steam page still sells the old version and PC owners did not get the update (https://steamdeckhq.com/news/worms-armageddon-backworms-compatible-update/)."
+      ],
+      "verdict": "The best choice on a console, especially Switch for couch play, and the only place to get several old Worms versions together.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Armageddon (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the fire physics the PS1 and Dreamcast lost, and one controller can be passed among four players (https://worms.fandom.com/wiki/Worms_Armageddon)(https://n-europe.com/features/all-n64-games-305-worms-armageddon).",
+       "N64 Magazine called it the best version of its day for its solo missions (https://n-europe.com/features/all-n64-games-305-worms-armageddon)."
+      ],
+      "cons": [
+       "Missing the Petrol Bomb, Napalm Strike and Longbow (https://worms.fandom.com/wiki/Worms_Armageddon); no zoom for long-range aiming and lower-quality graphics than the PC (https://n-europe.com/features/all-n64-games-305-worms-armageddon)."
+      ],
+      "verdict": "The best of the 1999 console ports, worth it only if you play on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Armageddon (PS1, and PS1 emulation on PS4/PS5)",
+      "platforms": [
+       "PS1",
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "The PS Store re-release adds rewind, quick save, video filters and up-rendering and is included with PS Plus Premium (https://store.playstation.com/en-ca/concept/10004899)."
+      ],
+      "cons": [
+       "No fire physics: the Petrol Bomb, Napalm Strike, Flame Thrower and Longbow are cut (https://worms.fandom.com/wiki/Worms_Armageddon)."
+      ],
+      "verdict": "Only if it is already in your PlayStation subscription; the Anniversary Edition is the better PlayStation version.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Armageddon (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "Same 4-player local game on a Sega controller (https://worms.fandom.com/wiki/Worms_Armageddon)."
+      ],
+      "cons": [
+       "Shares the PS1's missing fire physics and the four cut weapons (https://worms.fandom.com/wiki/Worms_Armageddon)."
+      ],
+      "verdict": "A collector's version; nothing about it beats the N64.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Armageddon (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, and now included in the Anniversary Edition (https://www.thexboxhub.com/worms-armageddon-anniversary-edition-review/)."
+      ],
+      "cons": [
+       "A cut-down game with a short weapon list and reworked Air Strike, Banana Bomb and Armageddon (https://worms.fandom.com/wiki/Worms_Armageddon)."
+      ],
+      "verdict": "Nostalgia only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On PC, the Steam version updates itself; if you have an old disc, install the latest community update to get the same features (https://worms.fandom.com/wiki/Worms_Armageddon).",
+     "The Anniversary Edition's Boggy B cheat in the options unlocks all content immediately if you just want the bonus games (https://www.gematsu.com/2025/06/worms-armageddon-anniversary-edition-backworms-compatible-update-now-available-adds-three-new-games).",
+     "Do the training drills (especially ninja rope and super sheep) before the harder missions; the missions assume you can use them."
+    ],
+    "fun_facts": [
+     "The 3.8 update arrived 21 years after release and made fan mods such as RubberWorm a permanent part of the game (https://www.pcgamer.com/au/worms-armageddon-has-been-updated-21-years-after-it-launched)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 6294,
+    "best": {
+     "name": "Worms World Party Remastered (Steam, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms World Party (2001) is Armageddon with a new front end, multiplayer missions (including two-player co-op), and the Wormpot slot machine that mixes over 1,000 rule variations; online play was its main selling point (https://www.gog.com/en/game/worms_world_party_remastered)(https://www.wikiwand.com/en/articles/Worms_World_Party). Critics at the time found it too close to Armageddon (https://www.wikiwand.com/en/articles/Worms_World_Party). It came to PC, Dreamcast (where Sega asked Team17 for an online version), Game Boy Advance, N-Gage and Pocket PC (https://www.wikiwand.com/en/articles/Worms_World_Party). The 2015 Remastered edition on Steam and GOG is the version to get: 1080p at 60fps, new sound effects, controller support, achievements and leaderboards (https://gamingbolt.com/worms-world-party-remastered-review). Even so, Armageddon on PC is the better-supported game, and many players skip straight to it.",
+    "pros": [
+     "Wormpot's random rule combinations make quick party games different every time (https://www.gog.com/en/game/worms_world_party_remastered).",
+     "Co-op missions for two players are something Armageddon does not have (https://www.gog.com/en/game/worms_world_party_remastered)."
+    ],
+    "cons": [
+     "Gameplay is Armageddon's almost unchanged, so owning both is redundant for most people.",
+     "GOG buyers recommend Armageddon over it because Armageddon's community patches have gone further (https://www.gog.com/en/game/worms_world_party_remastered)."
+    ],
+    "versions": [
+     {
+      "name": "Worms World Party Remastered (Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "1080p at 60fps, updated backgrounds and smoother animation, controller support, cloud saves and online play for up to six (https://gamingbolt.com/worms-world-party-remastered-review)."
+      ],
+      "cons": [
+       "GamingBolt found little new content (https://gamingbolt.com/worms-world-party-remastered-review); GOG users report weaker new sound effects, renamed or removed teams and voice packs, no windowed mode and manual port forwarding for online (https://www.gog.com/en/game/worms_world_party_remastered)."
+      ],
+      "verdict": "The version to buy if you want World Party's missions and Wormpot on a modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "Worms World Party (GBA, in Worms Armageddon: Anniversary Edition)",
+      "platforms": [
+       "GBA",
+       "Switch",
+       "PS5",
+       "PS4",
+       "Xbox Series",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Added free to the Anniversary Edition in June 2025, so it can be played on current consoles (https://www.gematsu.com/2025/06/worms-armageddon-anniversary-edition-backworms-compatible-update-now-available-adds-three-new-games)."
+      ],
+      "cons": [
+       "A handheld cut-down of the PC game on a small screen."
+      ],
+      "verdict": "A bonus inside the Anniversary Edition, not a reason to buy it.",
+      "avoid": null
+     },
+     {
+      "name": "Worms World Party (PC, 2001)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release with the original sound effects and team content."
+      ],
+      "cons": [
+       "Superseded by the Remastered edition and no longer sold."
+      ],
+      "verdict": "Only if you prefer the original audio and have the disc.",
+      "avoid": null
+     },
+     {
+      "name": "Worms World Party (Dreamcast, N-Gage, Pocket PC)",
+      "platforms": [
+       "Dreamcast",
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "The Dreamcast version was built for online play at Sega's request (https://www.wikiwand.com/en/articles/Worms_World_Party)."
+      ],
+      "cons": [
+       "Critics singled out the Dreamcast single-player mode, and its online issues (https://www.wikiwand.com/en/articles/Worms_World_Party); the online services of these platforms should not be counted on."
+      ],
+      "verdict": "Collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1047,
+    "best": {
+     "name": "Worms Ultimate Mayhem (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms 3D (2003) moved the turn-based formula into full 3D landscapes. Its single-player campaign survives in Worms Ultimate Mayhem (2011), an HD compilation of Worms 3D and Worms 4: Mayhem (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem), which is the way to play it now. The 3D games are an interesting side branch, but aiming and moving the camera in three dimensions makes them slower and fussier than the 2D games, and the series went back to 2D for good.",
+    "pros": [
+     "Destructible 3D islands make the familiar weapons feel new, such as lobbing grenades into craters you can walk around."
+    ],
+    "cons": [
+     "Slow aiming and a camera that often works against you, problems that carried through to Ultimate Mayhem (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+    ],
+    "versions": [
+     {
+      "name": "Worms Ultimate Mayhem (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Combines Worms 3D (2003) and Worms 4: Mayhem (2005) in one HD package with 60 single-player missions, a story mode and a challenge mode with par times (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem).",
+       "The Steam version is still sold, with the Deluxe Edition adding the Customization, Multiplayer and Single Player packs, and still lists online play for up to 4 players (https://store.steampowered.com/app/70600/)."
+      ],
+      "cons": [
+       "Push Square found almost nothing new for anyone who played the originals, plus a camera that works against you and frame drops during big explosions (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "verdict": "The way to play the 3D era today: both campaigns in one cheap package on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Ultimate Mayhem Deluxe Edition (GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "DRM-free with all three DLC packs, plus achievements, cloud saves and controller support (https://www.gog.com/game/worms_ultimate_mayhem_deluxe_edition)."
+      ],
+      "cons": [
+       "Local multiplayer only: GOG states the DRM-free version has no online play, and buyers report LAN support is gone too (https://www.gog.com/game/worms_ultimate_mayhem_deluxe_edition)."
+      ],
+      "verdict": "Fine if you only play solo or on one couch; otherwise take the Steam version.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Ultimate Mayhem (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same HD compilation with trophies and up to four players locally or online (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "cons": [
+       "Slow controller aiming and long walks across big maps; the hot-seat mode lets anyone holding the pad take another player's turn (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "verdict": "Only if you already play on a PS3; the PC release is easier to get.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 3D (PC, PS2, Xbox, GameCube)",
+      "platforms": [
+       "Steam",
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with Worms 3D's own multiplayer modes."
+      ],
+      "cons": [
+       "Lower resolution and older controls than Ultimate Mayhem, which includes its campaign."
+      ],
+      "verdict": "Only for owners of the original disc.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: Worms 4: Mayhem refines the same 3D design, and both campaigns are in Ultimate Mayhem, so play that instead.",
+    "requires": null
+   },
+   {
+    "game_id": 6244,
+    "best": {
+     "name": "Worms Ultimate Mayhem (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms 4: Mayhem (2005) is the better of the two 3D Worms games, with a story campaign and a weapon factory for building custom weapons. Worms Ultimate Mayhem (2011) re-released it in HD together with Worms 3D's campaign: 60 single-player missions, story and challenge modes and online versus (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem). Ultimate Mayhem on Steam is the version to play; it costs little and still lists online play (https://store.steampowered.com/app/70600/).",
+    "pros": [
+     "Custom weapons built in the weapon factory, plus cosmetic unlocks bought with coins from single-player (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem).",
+     "The most complete take on 3D Worms."
+    ],
+    "cons": [
+     "Movement across large 3D maps is slow and aiming most weapons is fiddly (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem).",
+     "The 2D games are better at the quick, readable shots that make Worms fun with friends."
+    ],
+    "versions": [
+     {
+      "name": "Worms Ultimate Mayhem (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Combines Worms 3D (2003) and Worms 4: Mayhem (2005) in one HD package with 60 single-player missions, a story mode and a challenge mode with par times (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem).",
+       "The Steam version is still sold, with the Deluxe Edition adding the Customization, Multiplayer and Single Player packs, and still lists online play for up to 4 players (https://store.steampowered.com/app/70600/)."
+      ],
+      "cons": [
+       "Push Square found almost nothing new for anyone who played the originals, plus a camera that works against you and frame drops during big explosions (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "verdict": "The way to play the 3D era today: both campaigns in one cheap package on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Ultimate Mayhem Deluxe Edition (GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "DRM-free with all three DLC packs, plus achievements, cloud saves and controller support (https://www.gog.com/game/worms_ultimate_mayhem_deluxe_edition)."
+      ],
+      "cons": [
+       "Local multiplayer only: GOG states the DRM-free version has no online play, and buyers report LAN support is gone too (https://www.gog.com/game/worms_ultimate_mayhem_deluxe_edition)."
+      ],
+      "verdict": "Fine if you only play solo or on one couch; otherwise take the Steam version.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Ultimate Mayhem (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same HD compilation with trophies and up to four players locally or online (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "cons": [
+       "Slow controller aiming and long walks across big maps; the hot-seat mode lets anyone holding the pad take another player's turn (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "verdict": "Only if you already play on a PS3; the PC release is easier to get.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 4: Mayhem (PC, PS2, Xbox)",
+      "platforms": [
+       "Steam",
+       "PS2",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Has none of Worms 3D's campaign and lower resolution; replaced on stores by Ultimate Mayhem."
+      ],
+      "verdict": "Only for owners of the original disc.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 9333,
+    "best": {
+     "name": "Worms Ultimate Mayhem (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms Ultimate Mayhem (2011) is an HD compilation of Worms 3D and Worms 4: Mayhem rather than a new game: Push Square found nothing new for anyone who played the originals, but called it still solid, 7/10 (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem). See the Worms 4: Mayhem entry for the comparison: this is the version to play of both 3D games, on Steam for online play (https://store.steampowered.com/app/70600/).",
+    "pros": [
+     "Both 3D campaigns in one package, with 60 missions and cosmetic unlocks (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+    ],
+    "cons": [
+     "Bland, washed-out environments and frame drops during big explosions (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+    ],
+    "versions": [
+     {
+      "name": "Worms Ultimate Mayhem (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Combines Worms 3D (2003) and Worms 4: Mayhem (2005) in one HD package with 60 single-player missions, a story mode and a challenge mode with par times (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem).",
+       "The Steam version is still sold, with the Deluxe Edition adding the Customization, Multiplayer and Single Player packs, and still lists online play for up to 4 players (https://store.steampowered.com/app/70600/)."
+      ],
+      "cons": [
+       "Push Square found almost nothing new for anyone who played the originals, plus a camera that works against you and frame drops during big explosions (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "verdict": "The way to play the 3D era today: both campaigns in one cheap package on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Ultimate Mayhem Deluxe Edition (GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "DRM-free with all three DLC packs, plus achievements, cloud saves and controller support (https://www.gog.com/game/worms_ultimate_mayhem_deluxe_edition)."
+      ],
+      "cons": [
+       "Local multiplayer only: GOG states the DRM-free version has no online play, and buyers report LAN support is gone too (https://www.gog.com/game/worms_ultimate_mayhem_deluxe_edition)."
+      ],
+      "verdict": "Fine if you only play solo or on one couch; otherwise take the Steam version.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Ultimate Mayhem (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same HD compilation with trophies and up to four players locally or online (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "cons": [
+       "Slow controller aiming and long walks across big maps; the hot-seat mode lets anyone holding the pad take another player's turn (https://www.pushsquare.com/reviews/psn/worms_ultimate_mayhem)."
+      ],
+      "verdict": "Only if you already play on a PS3; the PC release is easier to get.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 4: Mayhem and Worms 3D (original releases)",
+      "platforms": [
+       "Steam",
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The originals, for those who own them."
+      ],
+      "cons": [
+       "Lower resolution, and you need two games to get what this has."
+      ],
+      "verdict": "Not worth seeking out over this compilation.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 18313,
+    "best": {
+     "name": "Worms: Open Warfare (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Worms: Open Warfare (2006) brought 2D Worms to DS and PSP. GameSpot recommended the PSP version and could not recommend the DS one: the PSP's wide screen suits the wide levels, its shoulder buttons zoom, and only it lets you create whole new teams, while the DS has chunky sprites, stilted movement and constant switching between stylus and buttons (https://www.gamespot.com/reviews/worms-open-warfare-review/1900-6147213/). Both have few modes and a camera too tight to judge shots (https://www.gamespot.com/reviews/worms-open-warfare-review/1900-6147213/). Open Warfare 2, a year later, improved nearly every part of it (https://nintendoworldreport.com/review/14514/worms-open-warfare-2-nintendo-ds).",
+    "pros": [
+     "Over 20 weapons and the core 2D game on a handheld (https://www.gamespot.com/reviews/worms-open-warfare-review/1900-6147213/)."
+    ],
+    "cons": [
+     "A stingy set of modes, bouncy weapon physics and a tight camera that causes accidental team kills (https://www.gamespot.com/reviews/worms-open-warfare-review/1900-6147213/)."
+    ],
+    "versions": [
+     {
+      "name": "Worms: Open Warfare (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "Crisper widescreen graphics, shoulder-button zoom and fuller team and game customisation (https://www.gamespot.com/reviews/worms-open-warfare-review/1900-6147213/)."
+      ],
+      "cons": [
+       "The same thin mode selection as the DS (https://www.gamespot.com/reviews/worms-open-warfare-review/1900-6147213/)."
+      ],
+      "verdict": "The better version, if you play it at all.",
+      "avoid": null
+     },
+     {
+      "name": "Worms: Open Warfare (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Fits in a DS collection."
+      ],
+      "cons": [
+       "Pixelated sprites, limited zoom by dragging a minimap, stilted movement and worms snagging on terrain (https://www.gamespot.com/reviews/worms-open-warfare-review/1900-6147213/)."
+      ],
+      "verdict": "Skip it in favour of Open Warfare 2 on DS.",
+      "avoid": "GameSpot found the DS version not recommendable (https://www.gamespot.com/reviews/worms-open-warfare-review/1900-6147213/)."
+     }
+    ],
+    "skip": "Superseded by Open Warfare 2 on the same systems.",
+    "requires": null
+   },
+   {
+    "game_id": 18314,
+    "best": {
+     "name": "Worms: Open Warfare 2 (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Worms: Open Warfare 2 (2007) is the handheld Worms to play. It added a campaign with themed backdrops and boss fights, puzzle levels, over 30 weapon types, a level editor, an unlock shop and online play (https://www.gamespot.com/worms-open-warfare-2/reviews/worms-open-warfare-2-review-6179676/). On DS, developer Two Tribes rebuilt the engine from scratch, fixed the ninja rope and used the touch screen and microphone; Nintendo World Report gave it 9.5 and called it the definitive Worms experience (https://nintendoworldreport.com/review/14514/worms-open-warfare-2-nintendo-ds). GameSpot preferred the PSP's wider screen, which suits the levels, and its voice chat and clan support (https://www.gamespot.com/worms-open-warfare-2/reviews/worms-open-warfare-2-review-6179676/).",
+    "pros": [
+     "A big content jump over Open Warfare: campaign, puzzles, level editor and the return of classic weapons (https://www.gamespot.com/worms-open-warfare-2/reviews/worms-open-warfare-2-review-6179676/).",
+     "The ninja rope works properly, unlike in the first game (https://nintendoworldreport.com/review/14514/worms-open-warfare-2-nintendo-ds)."
+    ],
+    "cons": [
+     "GameSpot found it does little to attract new players beyond what the series already offered (https://www.gamespot.com/worms-open-warfare-2/reviews/worms-open-warfare-2-review-6179676/).",
+     "Its online modes relied on Nintendo's and Sony's handheld services of the time and should not be counted on now."
+    ],
+    "versions": [
+     {
+      "name": "Worms: Open Warfare 2 (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "The wide screen shows more of each level; adds a time attack mode, voice chat and clan support (https://www.gamespot.com/worms-open-warfare-2/reviews/worms-open-warfare-2-review-6179676/)."
+      ],
+      "cons": [
+       "Lacks the DS version's touch-screen and microphone minigames (https://www.gamespot.com/worms-open-warfare-2/reviews/worms-open-warfare-2-review-6179676/)."
+      ],
+      "verdict": "The pick for reading long shots across the map, which is most of Worms.",
+      "avoid": null
+     },
+     {
+      "name": "Worms: Open Warfare 2 (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Touch and microphone controls are accurate; three 'laboratory' minigames are exclusive; single-card and multi-card local play (https://www.gamespot.com/worms-open-warfare-2/reviews/worms-open-warfare-2-review-6179676/)(https://nintendoworldreport.com/review/14514/worms-open-warfare-2-nintendo-ds)."
+      ],
+      "cons": [
+       "The small screen makes long shots hard and feels confining (https://www.gamespot.com/worms-open-warfare-2/reviews/worms-open-warfare-2-review-6179676/); quiet audio on DS Lite (https://nintendoworldreport.com/review/14514/worms-open-warfare-2-nintendo-ds)."
+      ],
+      "verdict": "An equally good choice on a DS or 3DS; pick whichever handheld you have.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5290,
+    "best": {
+     "name": "Worms: A Space Oddity (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Worms: A Space Oddity (2008) is a Wii-only game built around the Wii Remote: you steer a rocket to its target and thrust the remote to set off an atom pack (https://www.gamespot.com/reviews/worms-a-space-oddity-review/1900-6188634/). GameSpot found plenty of fun in local multiplayer but criticised the small arsenal of 10 weapons and seven tools, the lack of online play and awkward camera panning (https://www.gamespot.com/reviews/worms-a-space-oddity-review/1900-6188634/).",
+    "pros": [
+     "Motion-steered weapons are unique to this entry (https://www.gamespot.com/reviews/worms-a-space-oddity-review/1900-6188634/)."
+    ],
+    "cons": [
+     "Only 17 weapons and tools, no online play, and the camera pans unevenly (https://www.gamespot.com/reviews/worms-a-space-oddity-review/1900-6188634/)."
+    ],
+    "versions": [
+     {
+      "name": "Worms: A Space Oddity (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "A thin Wii-only entry; Armageddon or W.M.D give more for local play.",
+    "requires": null
+   },
+   {
+    "game_id": 20480,
+    "best": {
+     "name": "Worms Reloaded (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms 2: Armageddon (2009) is the 2D series reborn in HD for Xbox Live Arcade, with Armageddon's arsenal and a long single-player campaign; the PC port, Worms Reloaded (2010), adds custom landscapes from image files, mouse and keyboard support and the Bodycount mode (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)(https://www.gamespot.com/reviews/worms-reloaded-review/1900-6274660/). Reloaded on Steam is the version to play; on consoles, the Xbox 360 version reviewed better than PS3 (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon). Later 2D games (Revolution, Clan Wars, W.M.D) build on this one.",
+    "pros": [
+     "Brought the classic 2D game to download consoles with an Armageddon Battle Pack of weapons, forts and deathmatches (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon).",
+     "Clean, readable HD 2D: the last game of this style before Revolution's 3D-rendered look."
+    ],
+    "cons": [
+     "Mostly a modern remake of Armageddon's ideas; veterans of the 1999 game will find few surprises."
+    ],
+    "versions": [
+     {
+      "name": "Worms Reloaded (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The PC port of Worms 2: Armageddon (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon), adding custom landscapes made from image files, a mouse and keyboard option and the Bodycount mode that was DLC on Xbox 360 (https://www.gamespot.com/reviews/worms-reloaded-review/1900-6274660/)."
+      ],
+      "cons": [
+       "GameSpot called it near-identical to the Xbox 360 game, so owners of that version need not buy it (https://www.gamespot.com/reviews/worms-reloaded-review/1900-6274660/)."
+      ],
+      "verdict": "The best version: the same game with the extra mode and keyboard and mouse.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 2: Armageddon (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Scored 84 on Metacritic, well above the PS3 version (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)."
+      ],
+      "cons": [
+       "Bodycount and extra content are paid DLC."
+      ],
+      "verdict": "Good if you play on an Xbox 360; it launched first, on 1 July 2009.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 2: Armageddon (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Exclusive Sony hats such as a Sackboy and a Helghast mask (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)."
+      ],
+      "cons": [
+       "Rated lower (76 on Metacritic), and its Battle Pack once had a bug that cut its landscapes, since fixed (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)."
+      ],
+      "verdict": "Only for PS3 players.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 2: Armageddon (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Touch version for phones (iOS in 2010, Android in 2013) (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)."
+      ],
+      "cons": [
+       "Touch aiming on a small screen is less precise than a pad or mouse."
+      ],
+      "verdict": "For phone play only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1017,
+    "best": {
+     "name": "Worms Reloaded (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms Reloaded (2010) is the PC port of Worms 2: Armageddon (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon). GameSpot called it near-identical to the Xbox 360 game but one of the best Worms yet, adding custom levels made from images, mouse and keyboard controls and Bodycount mode (https://www.gamespot.com/reviews/worms-reloaded-review/1900-6274660/). See the Worms 2: Armageddon entry for the full comparison: this is the version to play.",
+    "pros": [
+     "Draw a black-and-white image and it becomes a battlefield (https://www.gamespot.com/reviews/worms-reloaded-review/1900-6274660/)."
+    ],
+    "cons": [
+     "Owners of Worms 2: Armageddon get very little new (https://www.gamespot.com/reviews/worms-reloaded-review/1900-6274660/)."
+    ],
+    "versions": [
+     {
+      "name": "Worms Reloaded (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The PC port of Worms 2: Armageddon (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon), adding custom landscapes made from image files, a mouse and keyboard option and the Bodycount mode that was DLC on Xbox 360 (https://www.gamespot.com/reviews/worms-reloaded-review/1900-6274660/)."
+      ],
+      "cons": [
+       "GameSpot called it near-identical to the Xbox 360 game, so owners of that version need not buy it (https://www.gamespot.com/reviews/worms-reloaded-review/1900-6274660/)."
+      ],
+      "verdict": "The best version: the same game with the extra mode and keyboard and mouse.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 2: Armageddon (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Scored 84 on Metacritic, well above the PS3 version (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)."
+      ],
+      "cons": [
+       "Bodycount and extra content are paid DLC."
+      ],
+      "verdict": "Good if you play on an Xbox 360; it launched first, on 1 July 2009.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 2: Armageddon (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Exclusive Sony hats such as a Sackboy and a Helghast mask (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)."
+      ],
+      "cons": [
+       "Rated lower (76 on Metacritic), and its Battle Pack once had a bug that cut its landscapes, since fixed (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)."
+      ],
+      "verdict": "Only for PS3 players.",
+      "avoid": null
+     },
+     {
+      "name": "Worms 2: Armageddon (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Touch version for phones (iOS in 2010, Android in 2013) (https://en.wikipedia-on-ipfs.org/wiki/Worms_2%3A_Armageddon)."
+      ],
+      "cons": [
+       "Touch aiming on a small screen is less precise than a pad or mouse."
+      ],
+      "verdict": "For phone play only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5291,
+    "best": {
+     "name": "Worms: Battle Islands (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Worms: Battle Islands (2010) adds a Tactics Mode where your team builds up an island base and unlocks abilities, plus 30 single-player and 30 puzzle scenarios (https://www.nintendoworldreport.com/review/24760/worms-battle-islands-wii). The PSP version reviewed reasonably (72 on Metacritic) and the Wii version poorly (58) (https://en.wikipedia-on-ipfs.org/wiki/Worms%3A_Battle_Islands).",
+    "pros": [
+     "60 campaign and puzzle scenarios on a handheld (https://www.nintendoworldreport.com/review/24760/worms-battle-islands-wii)."
+    ],
+    "cons": [
+     "Tactics Mode's base-building amounts to picking abilities from a menu (https://www.nintendoworldreport.com/review/24760/worms-battle-islands-wii)."
+    ],
+    "versions": [
+     {
+      "name": "Worms: Battle Islands (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "Better received than the Wii version: 72 on Metacritic and 7/10 from GameSpot (https://en.wikipedia-on-ipfs.org/wiki/Worms%3A_Battle_Islands)."
+      ],
+      "cons": [
+       "Open Warfare 2 on the same system is the stronger game."
+      ],
+      "verdict": "The version to choose if you want it.",
+      "avoid": null
+     },
+     {
+      "name": "Worms: Battle Islands (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Wii Remote controls with or without motion (https://www.nintendoworldreport.com/review/24760/worms-battle-islands-wii)."
+      ],
+      "cons": [
+       "Sloppy presentation, repetitive voices, no Classic Controller support and hard-to-find online matches; Nintendo World Report gave it 5 (https://www.nintendoworldreport.com/review/24760/worms-battle-islands-wii)."
+      ],
+      "verdict": "Skip.",
+      "avoid": "Nintendo World Report called it a neutered, half-baked version (https://www.nintendoworldreport.com/review/24760/worms-battle-islands-wii)."
+     }
+    ],
+    "skip": "A middling handheld entry; Open Warfare 2 is the PSP Worms to play.",
+    "requires": null
+   },
+   {
+    "game_id": 9334,
+    "best": {
+     "name": "Worms Revolution (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms Revolution (2012) renders the battlefield in 3D while keeping 2D play, and adds four worm classes (Soldier, Scout, Scientist, Heavy), dynamic water that floods low ground and physics objects such as exploding or gas-releasing props (https://www.engadget.com/2012/10/22/worms-revolution-review/). It has 32 campaign and 20 puzzle missions (https://www.gog.com/en/game/worms_revolution). Engadget found multiplayer as good as ever but the classes rarely changed how battles go (https://www.engadget.com/2012/10/22/worms-revolution-review/). Worms Clan Wars (2013) refined the same design on PC, so most players can skip Revolution for it or for W.M.D.",
+    "pros": [
+     "Water you can pour, flood and knock worms into, unlike the instant-death sea of every earlier game (https://www.engadget.com/2012/10/22/worms-revolution-review/)."
+    ],
+    "cons": [
+     "Single-player modes feel like filler between multiplayer matches (https://www.engadget.com/2012/10/22/worms-revolution-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Worms Revolution (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Keeps the online play that the GOG version lacks (https://www.gog.com/en/game/worms_revolution)."
+      ],
+      "cons": [
+       "The same game as on consoles; Clan Wars improves it."
+      ],
+      "verdict": "The version to buy if you want Revolution specifically.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Revolution (GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "DRM-free and cheap (https://www.gog.com/en/game/worms_revolution)."
+      ],
+      "cons": [
+       "Local multiplayer only: no online play (https://www.gog.com/en/game/worms_revolution)."
+      ],
+      "verdict": "Solo or couch players only.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Revolution (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Stable online matches at launch (https://www.engadget.com/2012/10/22/worms-revolution-review/)."
+      ],
+      "cons": [
+       "No advantage over PC."
+      ],
+      "verdict": "Fine on those consoles.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Revolution Extreme (PS Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Includes all three DLC packs, including the RPG-style Medieval Tales (https://pushsquare.com/reviews/psnvita/worms_revolution_extreme)."
+      ],
+      "cons": [
+       "Underused touch screen, tiny sticks that make aiming hard and occasional slowdown; Push Square gave it 5/10 (https://pushsquare.com/reviews/psnvita/worms_revolution_extreme)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "An uninspiring port with poor aiming controls (https://pushsquare.com/reviews/psnvita/worms_revolution_extreme)."
+     }
+    ],
+    "skip": "Clan Wars on PC and W.M.D everywhere refine this design; Revolution is only for completists.",
+    "requires": null
+   },
+   {
+    "game_id": 7082,
+    "best": {
+     "name": "Worms Clan Wars (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Worms Clan Wars (2013) is Revolution's engine with a voiced story campaign (Katherine Parkinson plays Tara Pinkle), better weapon balance, more distinct classes and an online clan mode with promotion and relegation between leagues (https://www.denofgeek.com/games/worms-clan-wars-pc-review). Den of Geek called it a strong candidate for the best game in the series but not a revolution, 3/5 (https://www.denofgeek.com/games/worms-clan-wars-pc-review). It is PC only (Windows, macOS, Linux) and still sold on Steam (https://store.steampowered.com/app/233840); Worms Battlegrounds is its console version.",
+    "pros": [
+     "Clans with emblems and league play, and better balance than Revolution (https://www.denofgeek.com/games/worms-clan-wars-pc-review)."
+    ],
+    "cons": [
+     "The campaign is a glorified training mode with weak AI, and worms still snag on scenery (https://www.denofgeek.com/games/worms-clan-wars-pc-review)."
+    ],
+    "versions": [
+     {
+      "name": "Worms Clan Wars (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Windows, macOS and Linux versions, with WormNET lobbies and clan leagues listed on the store (https://store.steampowered.com/app/233840)."
+      ],
+      "cons": [
+       "The Linux version has no controller support (https://store.steampowered.com/app/233840)."
+      ],
+      "verdict": "The PC version of this design; on consoles see Battlegrounds.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Battlegrounds (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "An enhanced console port with more content, checkpoints and four players on one controller (https://www.windowscentral.com/worms-battlegrounds-review)."
+      ],
+      "cons": [
+       "Long load times and a high launch price (https://www.windowscentral.com/worms-battlegrounds-review)."
+      ],
+      "verdict": "For console players.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 8967,
+    "best": {
+     "name": "Worms Battlegrounds (Xbox One)",
+     "platforms": [
+      "Xbox One"
+     ]
+    },
+    "why": "Worms Battlegrounds (2014, PS4 and Xbox One) is an enhanced port of Clan Wars on Revolution's engine, with classes, dynamic water, a voiced museum-heist campaign with checkpoints, and clans online (https://www.windowscentral.com/worms-battlegrounds-review). Reviews were mixed: 70 on Xbox One and 62 on PS4 at Metacritic (https://mdwiki.org/wiki/Worms_Battlegrounds). Worms W.M.D replaced it on the same consoles two years later.",
+    "pros": [
+     "More content than Clan Wars and easy local play with four players sharing one controller (https://www.windowscentral.com/worms-battlegrounds-review)."
+    ],
+    "cons": [
+     "Long loads, awkward default button layout, and custom maps cannot be shared online (https://www.windowscentral.com/worms-battlegrounds-review)."
+    ],
+    "versions": [
+     {
+      "name": "Worms Battlegrounds (Xbox One)",
+      "platforms": [
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "The better-reviewed version: 70 on Metacritic (https://mdwiki.org/wiki/Worms_Battlegrounds)."
+      ],
+      "cons": [
+       "Windows Central found it does not push the hardware and loads slowly (https://www.windowscentral.com/worms-battlegrounds-review)."
+      ],
+      "verdict": "The version to pick if you play it.",
+      "avoid": null
+     },
+     {
+      "name": "Worms Battlegrounds (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "Lower critic average, 62 on Metacritic (https://mdwiki.org/wiki/Worms_Battlegrounds)."
+      ],
+      "verdict": "Fine on PS4, but W.M.D is the better PS4 Worms.",
+      "avoid": null
+     }
+    ],
+    "skip": "W.M.D is the better 2D Worms on the same consoles.",
+    "requires": null
+   },
+   {
+    "game_id": 23410,
+    "best": {
+     "name": "Worms 3 (iOS, Android)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "Worms 3 (2013) was the first Worms built from the ground up for touch screens, on iOS and Android, with four worm classes, a card system that lets you play up to three buffs or tricks per turn, a survival mode and online and same-device multiplayer (https://www.pocketgamer.com/worms-3/review/). Pocket Gamer gave it 4/5 but called it more of the same with erratic AI (https://www.pocketgamer.com/worms-3/review/).",
+    "pros": [
+     "Cards such as ignoring fall damage or making the ground slippery add a layer the console games lack (https://www.pocketgamer.com/worms-3/review/)."
+    ],
+    "cons": [
+     "Little innovation, and the computer opponent's AI is erratic (https://www.pocketgamer.com/worms-3/review/)."
+    ],
+    "versions": [
+     {
+      "name": "Worms 3 (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "A phone-only entry; console and PC players lose nothing by skipping it.",
+    "requires": null
+   },
+   {
+    "game_id": 59763,
+    "best": {
+     "name": "Worms 4 (iOS, Android)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "Worms 4 (2015) is a premium phone game for iOS and Android with a five-world campaign of short missions, weapon upgrades and chests bought with in-game or real currency (https://toucharcade.com/2015/09/17/worms-4-review-scorched-earthworm/)(https://mdwiki.org/wiki/Worms_4_(Mobile)). TouchArcade gave it 4/5 but noted that turn-based online play from Worms 3 was removed in favour of real-time only, with few players and Facebook required to play friends (https://toucharcade.com/2015/09/17/worms-4-review-scorched-earthworm/). It is still on the App Store for $4.99, last updated in January 2016 (https://apps.apple.com/us/app/-/id981535263).",
+    "pros": [
+     "80 short missions with their own rules and modifiers (https://toucharcade.com/2015/09/17/worms-4-review-scorched-earthworm/)."
+    ],
+    "cons": [
+     "Free-to-play style chests and currency in a paid game, no custom maps and no instant replays (https://toucharcade.com/2015/09/17/worms-4-review-scorched-earthworm/)."
+    ],
+    "versions": [
+     {
+      "name": "Worms 4 (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; not updated since 2016.",
+      "avoid": null
+     }
+    ],
+    "skip": "Not to be confused with Worms 4: Mayhem; a phone-only entry with in-app purchases that adds nothing essential.",
+    "requires": null
+   },
+   {
+    "game_id": 19696,
+    "best": {
+     "name": "Worms W.M.D (Steam, PS4, Xbox One)",
+     "platforms": [
+      "Steam",
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Worms W.M.D (2016) returns to fully 2D, hand-painted art, drops Revolution's classes and water physics, and adds three things: drivable vehicles (tanks, helicopters, mechs), buildings whose interiors hide worms until you enter, and weapon crafting from parts found in crates (https://www.pcgamer.com/worms-wmd-finally-gets-worms-back-to-its-2d-roots)(https://nintendolife.com/reviews/switch-eshop/worms_w_m_d). It is the best Worms since Armageddon for most players and the easiest to play today, on PC, PS4, Xbox One and Switch. The Switch release (23 November 2017) includes the All-Stars costumes and adds wireless play across consoles (https://nintendolife.com/reviews/switch-eshop/worms_w_m_d).",
+    "pros": [
+     "Buildings and vehicles change how you approach a map without breaking the classic weapons (https://nintendolife.com/reviews/switch-eshop/worms_w_m_d).",
+     "Crafting turns crates into upgraded weapons, which adds depth (https://nintendolife.com/reviews/switch-eshop/worms_w_m_d)."
+    ],
+    "cons": [
+     "Crafting and vehicles make it harder to learn, and jagged terrain traps worms when the turn timer is running (https://nintendolife.com/reviews/switch-eshop/worms_w_m_d).",
+     "PC Gamer thought vehicles undermine the jetpack and ninja rope (https://www.pcgamer.com/worms-wmd-finally-gets-worms-back-to-its-2d-roots)."
+    ],
+    "versions": [
+     {
+      "name": "Worms W.M.D (Steam, PS4, Xbox One)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse and keyboard aiming on PC, and the same game on PlayStation and Xbox without the Switch's shared-stick controls.",
+       "The PC version is also sold DRM-free on GOG in the Worms series bundle (https://www.gog.com/en/game/worms_2)."
+      ],
+      "cons": [
+       "Does not include the Switch's timed-exclusive extras at launch."
+      ],
+      "verdict": "The version to pick on a TV or PC.",
+      "avoid": null
+     },
+     {
+      "name": "Worms W.M.D (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the All-Stars outfits and the Wormhole stage, and supports up to six players across several Switches or passing a single Joy-Con (https://nintendolife.com/reviews/switch-eshop/worms_w_m_d)."
+      ],
+      "cons": [
+       "Movement and aiming share one stick, and Nintendo Life found no private online lobbies; 7/10 (https://nintendolife.com/reviews/switch-eshop/worms_w_m_d)."
+      ],
+      "verdict": "The best handheld and couch version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Crafted weapons take a full turn to finish, so start crafting early in a match (https://nintendolife.com/reviews/switch-eshop/worms_w_m_d).",
+     "Vehicles can be destroyed with the worm inside; they are a risk, not a safe space (https://nintendolife.com/reviews/switch-eshop/worms_w_m_d)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 135554,
+    "best": {
+     "name": "Worms Rumble (PS5, PS4, Steam)",
+     "platforms": [
+      "PS5",
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "Worms Rumble (2020) is a real-time, online-only arena shooter for up to 32 players with Deathmatch and Last Worm Standing modes, cross-platform play and seasonal events (https://www.playstation.com/en-gb/games/worms-rumble/). It launched on 1 December 2020 on PS4 and PS5 (with PS Plus required online) and on PC through Steam (https://store.steampowered.com/app/1186040/Worms_Rumble/). It keeps the weapons and humour but none of the turn-based tactics.",
+    "pros": [
+     "A fast, readable 2D arena shooter with the series' arsenal."
+    ],
+    "cons": [
+     "Online only with no offline modes, so it lives or dies on its player count (https://www.playstation.com/en-gb/games/worms-rumble/)."
+    ],
+    "versions": [
+     {
+      "name": "Worms Rumble (PS5, PS4, Steam)",
+      "platforms": [
+       "PS5",
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Platforms share one cross-platform pool; any of them will do.",
+      "avoid": null
+     }
+    ],
+    "skip": "A real-time spin-off that drops the turn-based strategy the series is about; it needs a live online player base.",
+    "requires": null
+   },
+   {
+    "game_id": 355849,
+    "best": {
+     "name": "Worms Across Worlds (Apple Arcade: iPhone, iPad, Mac, Apple TV)",
+     "platforms": [
+      "Mobile",
+      "Other"
+     ]
+    },
+    "why": "Worms Across Worlds (2025) is Team17's newest turn-based Worms, an Apple Arcade exclusive released in August 2025: a 12-chapter, 100-mission campaign across the multiverse against Professor Worminkle, playable solo or in couch co-op, plus quick matches against AI and local team battles for up to four (https://www.pocketgamer.com/worms-across-worlds/coming-soon)(https://apps.apple.com/us/app/-/id6475792950). It runs on iPhone, iPad, Mac and Apple TV and supports PlayStation, Xbox and MFi controllers (https://apps.apple.com/us/app/-/id6475792950).",
+    "pros": [
+     "A full turn-based campaign of over 100 missions with couch co-op, something few recent Worms games offer (https://apps.apple.com/us/app/-/id6475792950).",
+     "Controller support and Apple TV play make it a living-room game, not just a phone one (https://apps.apple.com/us/app/-/id6475792950)."
+    ],
+    "cons": [
+     "Requires an Apple Arcade subscription and Apple hardware (https://apps.apple.com/us/app/-/id6475792950).",
+     "No online versus play is listed, only local multiplayer and AI matches."
+    ],
+    "versions": [
+     {
+      "name": "Worms Across Worlds (Apple Arcade: iPhone, iPad, Mac, Apple TV)",
+      "platforms": [
+       "Mobile",
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "An Apple Arcade subscription and an Apple device."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "essentials",
+    "label": "The essentials",
+    "why": "The handful of games that cover what the series does, best first and then the major variations, each in its recommended version.",
+    "games": [
+     {
+      "game_id": 948,
+      "note": "PC with update 3.8, or the Anniversary Edition on console"
+     },
+     {
+      "game_id": 19696,
+      "note": "The modern 2D game, with vehicles, buildings and crafting"
+     },
+     {
+      "game_id": 18314,
+      "note": "For a handheld; PSP or DS"
+     },
+     {
+      "game_id": 20480,
+      "note": "As Worms Reloaded on PC"
+     },
+     {
+      "game_id": 6244,
+      "note": "As Worms Ultimate Mayhem, which also holds Worms 3D's campaign"
+     },
+     {
+      "game_id": 355849,
+      "note": "If you have Apple Arcade"
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Worms is a series of revisions of one design rather than a story or a chain of new mechanics, so release order mostly means replaying the same game with small changes, and the 1995 original and the Amiga-only Director's Cut are harder to play than Armageddon without offering anything it lacks. Armageddon first shows the formula at its best; W.M.D is the biggest real change to it in the modern era (vehicles, buildings, crafting); Open Warfare 2 is the best portable version; Reloaded shows the HD remake of the classic game; Ultimate Mayhem covers the 3D detour; Across Worlds is the newest turn-based campaign. Players who care about history can use the release order instead."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The turn-based games worth playing, oldest first, each in its recommended version. Near-duplicates (World Party, Revolution, Battlegrounds, Worms Reloaded as a separate game) and skippable entries are left out.",
+    "games": [
+     {
+      "game_id": 9331,
+      "note": "As Worms United on GOG"
+     },
+     {
+      "game_id": 154748,
+      "note": "Optional: Amiga AGA only"
+     },
+     {
+      "game_id": 947,
+      "note": "With the Worms 2 Plus patch"
+     },
+     {
+      "game_id": 948,
+      "note": null
+     },
+     {
+      "game_id": 6244,
+      "note": "As Worms Ultimate Mayhem, which includes Worms 3D's campaign"
+     },
+     {
+      "game_id": 18314,
+      "note": null
+     },
+     {
+      "game_id": 20480,
+      "note": "As Worms Reloaded on PC"
+     },
+     {
+      "game_id": 7082,
+      "note": "PC; on consoles its port is Battlegrounds"
+     },
+     {
+      "game_id": 19696,
+      "note": null
+     },
+     {
+      "game_id": 355849,
+      "note": "Apple Arcade"
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Every 2D game rewards the same skills: learn to judge wind for the bazooka, use the ninja rope for movement, and keep worms away from the water's edge. Armageddon's training drills teach all three."
+  ],
+  "fun_facts": [
+   "The series began in 1990 as a hobby project called Artillery by Andy Davidson, who worked in a computer shop; Team17's Martyn Brown offered to publish it after seeing it at ECTS 1994 (https://wikiwand.com/en/articles/Worms_(1995_video_game))."
+  ],
+  "uncertain": [
+   "The original platform lists for Worms 3D (PC, PS2, Xbox, GameCube), Worms 4: Mayhem (PC, PS2, Xbox) and Worms Ultimate Mayhem's Xbox 360 release are from general knowledge; the sources read confirm only PSN and Steam releases of Ultimate Mayhem.",
+   "Whether Worms Reloaded, Worms Revolution and Worms 2 are still sold on Steam today was not checked (Worms 2 and Revolution are on GOG; Clan Wars and Ultimate Mayhem are on Steam).",
+   "Whether the Anniversary Edition of Worms Armageddon is built on the PC 3.8 code or emulates a console version was not confirmed; reviews call it a faithful revamp. Reader reports of missing N64 music, no button remapping and no private lobbies were not confirmed by reviewers.",
+   "Worms Rumble's current server status, and whether its Switch and Xbox versions exist, were not confirmed; the PlayStation page still lists it with 32-player online play. The Steam (PC) release is cited from a store link seen in search results, not a fetched page.",
+   "The status of online play on the Dreamcast versions, Open Warfare 2 (Nintendo Wi-Fi Connection, PSP), Battle Islands and Worms 2: Armageddon on Xbox 360 (the 360 store) was not researched; the guide only says not to count on it.",
+   "Whether Worms 3 is still on the App Store and Google Play was not confirmed (the App Store page failed to load).",
+   "Worms W.M.D's mobile version and any later updates to the console versions (for example whether the All-Stars content reached PS4, Xbox and PC) were not researched within the search budget. The choice of the PC/PS4/Xbox version over Switch rests on control differences reported by Nintendo Life, not on a direct comparison.",
+   "Whether Worms United is also sold on Steam was not checked; the guide relies on the GOG listing.",
+   "The Director's Cut's inclusion on the A500 Mini comes from a 2021 announcement cited by Wikipedia; whether it actually runs there (the A500 Mini emulates AGA machines too) was not confirmed. Wikipedia pages for Worms (1995), Ultimate Mayhem and the series could not be fetched directly; mirrors (Wikiwand, IPFS) were used.",
+   "Worms Blast (2002), Worms Crazy Golf (2011), Worms Forts: Under Siege and Worms Pinball were not researched within the search budget and have no entries.",
+   "Worms: Galactic Tactics (2027) and the other unnamed new Worms game are not out yet and are not in the game list."
+  ]
+ }
+]
