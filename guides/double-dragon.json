@@ -1,0 +1,1232 @@
+[
+ {
+  "id": 928,
+  "franchise": "Double Dragon",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Double Dragon is Technos Japan's beat 'em up series about the brothers Billy and Jimmy Lee, started by the 1987 arcade game that defined two-player street brawlers. The series has always split by platform: the arcade games (Double Dragon, II: The Revenge and the outsourced 3: The Rosetta Stone) and their NES counterparts share names but often not designs, and the NES Double Dragon II and III are separate games rather than ports. Super Double Dragon (SNES) closed the classic run, followed by Rare's crossover Battletoads/Double Dragon, two fighting game spin-offs (the cartoon-based Double Dragon V and Technos' 1995 Neo Geo game based on the film), and the 2003 GBA remake Double Dragon Advance. Since then the name has passed through remakes and reboots of very mixed quality: WayForward's Double Dragon Neon (2012), the poorly received Double Dragon II: Wander of the Dragons (2013), Arc System Works' retro-style Double Dragon IV (2017), Secret Base's roguelite Double Dragon Gaiden (2023) and Yuke's 3D Double Dragon Revive (2025). Arc System Works now publishes the series and its re-releases.",
+  "evolution": [
+   {
+    "period": "1987-1991",
+    "title": "Technos in the arcade and on the NES",
+    "text": "The arcade Double Dragon (1987) spread to almost every system, with ports so different they are close to separate games: the NES version dropped co-op for alternating play and a level-up system, while the Master System kept co-op and the arcade layout (Stone Age Gamer, https://stoneagegamer.com/blog/8-bit-brawl-double-dragon-nes-vs-master-system). Double Dragon II followed in arcades in 1988, but the NES Double Dragon II (1989) was a new design with co-op, cutscenes and nine stages (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions). For Double Dragon 3, Technos handed the arcade game to East Technology, whose US version sold power-ups for real coins, while the NES Double Dragon III was developed in parallel as a separate game (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
+   },
+   {
+    "period": "1992-1995",
+    "title": "16-bit, crossovers and fighting games",
+    "text": "Super Double Dragon (1992) was rushed out with cut content, though its Japanese version, Return of Double Dragon, is more complete (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/). Rare's Battletoads/Double Dragon (1993) put the brothers alongside its toads (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon). The series then turned to one-on-one fighting: Double Dragon V (1994), based on the cartoon and made by Leland with little Technos involvement (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls), and Technos' own Neo Geo Double Dragon (1995), a spin-off of the live-action film (Fighters Generation, https://www.fightersgeneration.com/games/doubledragon.html)."
+   },
+   {
+    "period": "2003-2014",
+    "title": "Remakes and Neon",
+    "text": "Double Dragon Advance (2003) remade the first game on GBA with eight stages and a much larger moveset (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/). Mobile and download remakes followed: Brizo Interactive's 2009 Zeebo remake and its 2011 iPhone version (Generation Amiga, https://www.generationamiga.com/2026/10/24/double-dragon-zeebo-md-brings-the-2009-remake-to-sega-mega-drive/; Pocket Gamer, https://www.pocketgamer.com/double-dragon/retro-beat-em-up-double-dragon-gets-enhanced-remake-for-iphone), and DotEmu's Double Dragon Trilogy of the three arcade games in 2013 (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone). WayForward's Double Dragon Neon (2012) rebooted the series as an 1980s parody with mixtapes and Jake Kaufman's music (Nintendo World Report, https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review), while Gravity's 3D remake Double Dragon II: Wander of the Dragons (2013) was widely panned (GameZone, https://gamezone.com/reviews/review-double-dragon-ii-wander-of-the-dragons-or-how-to-completely-screw-up-a-remake)."
+   },
+   {
+    "period": "2017-2026",
+    "title": "Arc System Works",
+    "text": "Arc System Works revived the 8-bit style with Double Dragon IV (2017), which reviewed poorly (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/double_dragon_4), and re-released the Technos catalogue: the NES trilogy in the Double Dragon & Kunio-kun Retro Brawler Bundle (Nintendo World Report, https://www.nintendoworldreport.com/review/52918/double-dragon-n-kunio-kun-retro-brawler-bundle-switch-review), and in November 2023 Super Double Dragon and Double Dragon Advance on Switch, PS4, Xbox and Steam, plus the Switch-only physical Double Dragon Collection (Gematsu, https://www.gematsu.com/2023/07/double-dragon-collection-announced-for-switch-super-double-dragon-and-double-dragon-advance-coming-to-ps4-xbox-one-switch-and-pc). Secret Base's tag-team roguelite Double Dragon Gaiden (2023) was the best-received new entry in years (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons); Yuke's Double Dragon Revive (October 2025) was a middling 3D reboot (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-revive). Battletoads/Double Dragon finally returned on Switch Online in September 2024 (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 6384,
+   "why": "Double Dragon Advance is the first game's story and stages in their best form: eight stages, a full moveset with blocks and counters, and easy two-player co-op, sold cheaply on Switch, PlayStation, Xbox and Steam. It shows what Double Dragon is without the slowdown and stiffness of the 1987 arcade game."
+  },
+  "games": [
+   {
+    "game_id": 6787,
+    "best": {
+     "name": "Double Dragon Advance (Switch, PS4, Xbox, Steam)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Technos Japan's 1987 arcade game is the template for the side-scrolling beat 'em up: Billy and Jimmy Lee fight through four missions to rescue Marian, punching, kicking and elbowing gangs and taking their weapons. Almost every console of its day got a port, and the ports differ so much that they are close to separate games. The NES version swaps the two-player campaign for alternating play, adds a level-up system that unlocks moves and puts its two-player mode into a separate versus fighter; the Master System version keeps simultaneous co-op and the arcade's four missions (Stone Age Gamer, https://stoneagegamer.com/blog/8-bit-brawl-double-dragon-nes-vs-master-system). The faithful way to play the arcade game today is Hamster's Arcade Archives release, which also keeps the arcade's slowdown when a fourth enemy appears (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon). The best way to play Double Dragon, though, is its 2003 remake Double Dragon Advance: the same story and opening stages, doubled to eight stages, with a much larger moveset and co-op, now sold on every current platform (see its own entry). Play the arcade original afterwards, through Arcade Archives, if you want to see where it started.",
+    "pros": [
+     "The original co-op brawler: two players on one screen against the same gang.",
+     "Enemies can be grabbed, kneed and thrown, and their weapons taken, which set the vocabulary for the genre.",
+     "Short enough to finish in one sitting."
+    ],
+    "cons": [
+     "The arcade version slows to a crawl with four enemies on screen (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon).",
+     "Little enemy variety and an elbow-and-kick game that is easy to break (HonestGamers, https://www.honestgamers.com/13774/switch/arcade-archives-double-dragon/review.html).",
+     "Every 8-bit port cuts or changes something important, so there is no single complete 1980s version."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon Advance (Switch, PS4, Xbox, Steam)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A remake rather than a port: eight stages instead of four, new moves such as the spin kick, dashing tackle, counter block and rising knee, weapons from Super Double Dragon including nunchaku, and remixed music (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/).",
+       "Sold today on Switch, PS4, Xbox One, Xbox Series and Steam (Gematsu, https://www.gematsu.com/2023/07/double-dragon-collection-announced-for-switch-super-double-dragon-and-double-dragon-advance-coming-to-ps4-xbox-one-switch-and-pc), with simultaneous local co-op and a Survival mode."
+      ],
+      "cons": [
+       "Not the 1987 game: layouts, music and the moveset are reworked, and some stages borrow from later games.",
+       "Still-image cutscenes between stages and scratchy GBA-era audio (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/)."
+      ],
+      "verdict": "The best way to play Double Dragon: it keeps the original's story and early stages and fixes nearly everything that aged.",
+      "avoid": null
+     },
+     {
+      "name": "Arcade Archives Double Dragon (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The arcade original with free credits, two-player co-op, scanline options, adjustable lives and difficulty, plus a one-credit Hi Score mode and a five-minute Caravan score attack with online leaderboards (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon).",
+       "The only current way to play the real 1987 arcade game that is confirmed on sale."
+      ],
+      "cons": [
+       "Faithful slowdown: it crawls when four enemies are on screen (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon).",
+       "Nintendo Life saw occasional audio distortion, fixed by entering and leaving the settings, and the default zoom cuts off the life bars until changed (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon; HonestGamers, https://www.honestgamers.com/13774/switch/arcade-archives-double-dragon/review.html).",
+       "HonestGamers gave it 2/5 and preferred the NES version's flow (https://www.honestgamers.com/13774/switch/arcade-archives-double-dragon/review.html)."
+      ],
+      "verdict": "For players who want the 1987 arcade game as it was, especially in co-op, after playing Advance.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (NES)",
+      "platforms": [
+       "NES",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "More varied stages than the arcade, including a conveyor-belt room, caves and a rooftop finale, plus a two-player versus fighting mode (Stone Age Gamer, https://stoneagegamer.com/blog/8-bit-brawl-double-dragon-nes-vs-master-system).",
+       "The better soundtrack and sound effects of the two 8-bit versions; Stone Age Gamer calls it the better overall product (https://stoneagegamer.com/blog/8-bit-brawl-double-dragon-nes-vs-master-system).",
+       "On Switch Online since September 2018 (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube) and in the Double Dragon & Kunio-kun Retro Brawler Bundle, which adds online play, bug fixes and flicker removal (Nintendo World Report, https://www.nintendoworldreport.com/review/52918/double-dragon-n-kunio-kun-retro-brawler-bundle-switch-review)."
+      ],
+      "cons": [
+       "No two-player campaign: players alternate, and the versus mode is the only simultaneous two-player option (Stone Age Gamer, https://stoneagegamer.com/blog/8-bit-brawl-double-dragon-nes-vs-master-system).",
+       "Moves are locked behind a level-up system, so the start of the game has a thin moveset.",
+       "Only two enemies can be on screen at once (Nintendo World Report, https://www.nintendoworldreport.com/review/52918/double-dragon-n-kunio-kun-retro-brawler-bundle-switch-review)."
+      ],
+      "verdict": "Worth a look as a different, single-player take on the game, easiest through Switch Online.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (Master System)",
+      "platforms": [
+       "Master System"
+      ],
+      "best": false,
+      "pros": [
+       "Simultaneous two-player co-op through four missions that follow the arcade closely, with a fuller two-player ending (Stone Age Gamer, https://stoneagegamer.com/blog/8-bit-brawl-double-dragon-nes-vs-master-system).",
+       "More detailed character sprites than the NES version and every move available from the start (Stone Age Gamer, https://stoneagegamer.com/blog/8-bit-brawl-double-dragon-nes-vs-master-system)."
+      ],
+      "cons": [
+       "Worse flicker than the NES version, enemies gang up unfairly, moves are hard to execute consistently, and near-infinite continues remove the challenge (Stone Age Gamer, https://stoneagegamer.com/blog/8-bit-brawl-double-dragon-nes-vs-master-system).",
+       "No modern re-release was found."
+      ],
+      "verdict": "The best 8-bit version for co-op on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (Genesis, Game Boy, Lynx and home computers)",
+      "platforms": [
+       "Genesis",
+       "Game Boy",
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "The Genesis version looks close to the arcade; the Game Boy version is based on the NES game with different levels, all moves from the start and a link-cable versus mode (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+      ],
+      "cons": [
+       "The Game Boy and Lynx versions are one-player only, the Lynx keeps only four enemy types, and the Genesis drops Jick (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions).",
+       "The computer ports vary from rough (Amstrad CPC, Atari ST and Amiga palette-swapped enemies) to cut-down (UK Commodore 64: one player, one weapon) (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+      ],
+      "verdict": "Curiosities for fans of those systems; none beats the versions above.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (Xbox 360, Xbox Live Arcade, 2007)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Arcade emulation with an optional mode of redrawn HD graphics and remixed music, plus online multiplayer (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+      ],
+      "cons": [
+       "Delisted in 2009 (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon/Versions)."
+      ],
+      "verdict": "Only for those who already have it; it cannot be bought.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (Zeebo and iOS remake by Brizo Interactive)",
+      "platforms": [
+       "Other",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "A 2009 remake with six missions and new stages and music (Generation Amiga, https://www.generationamiga.com/2026/10/24/double-dragon-zeebo-md-brings-the-2009-remake-to-sega-mega-drive/); see its own entry."
+      ],
+      "cons": [
+       "The Zeebo version is effectively lost (Time Extension, https://www.timeextension.com/news/2024/05/zeebo-emulator-makes-lost-double-dragon-and-crash-bandicoot-games-playable-again)."
+      ],
+      "verdict": "Not a practical option today.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Arcade Archives, free credits are added with a button press, and the Caravan mode is a five-minute score attack: useful for learning the game without losing your place (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon).",
+     "In the arcade game, spear traps in the enemy base drain lives quickly and the final boss's gun kills in one hit; continuing resets your score (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 6790,
+    "best": {
+     "name": "Double Dragon II: The Revenge (NES, on Switch)",
+     "platforms": [
+      "Switch",
+      "NES"
+     ]
+    },
+    "why": "Two different games share this name. The 1988 arcade Double Dragon II is a revision of the first game with new enemies, stages and a directional attack system, The NES Double Dragon II, released in 1989, is effectively a separate and better game: unlike the NES first game it has a full two-player co-op campaign, with friendly fire that can be switched on or off, nine stages (some new, some taken from the arcade), comic-style cutscenes with text, three difficulty settings, a different final boss and a different ending (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions). It is the easiest classic Double Dragon to play today: it has been on Switch Online since June 2019 (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), and it is also in the Double Dragon & Kunio-kun Retro Brawler Bundle with online play and flicker removal (Nintendo World Report, https://www.nintendoworldreport.com/review/52918/double-dragon-n-kunio-kun-retro-brawler-bundle-switch-review). Pick whichever of those you can reach; the game is the same.",
+    "pros": [
+     "The NES version is the first home Double Dragon with proper two-player co-op.",
+     "A mix of new and arcade stages gives it more variety than the first NES game.",
+     "Cutscenes give the 8-bit series its strongest story."
+    ],
+    "cons": [
+     "The arcade game it is named after is a modest revision of the first one, so the name promises a different game from the one most people played."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon II: The Revenge (NES, on Switch)",
+      "platforms": [
+       "Switch",
+       "NES"
+      ],
+      "best": true,
+      "pros": [
+       "Two-player co-op with selectable friendly fire, nine stages, cutscenes and three difficulty levels (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions).",
+       "On Switch Online (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube), in the Retro Brawler Bundle with online play, bug fixes and no flicker (Nintendo World Report, https://www.nintendoworldreport.com/review/52918/double-dragon-n-kunio-kun-retro-brawler-bundle-switch-review), and in the physical Double Dragon Collection (Arc System Works, https://arcsystemworks.jp/dd_collection/en)."
+      ],
+      "cons": [
+       "No Machine Gun Willy, who is absent from the NES version (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions)."
+      ],
+      "verdict": "The version to play: the most complete and best-designed classic Double Dragon, cheap or included in a subscription.",
+      "avoid": null
+     },
+     {
+      "name": "Arcade Archives Double Dragon II: The Revenge (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The 1988 arcade game with adjustable difficulty, cabinet display settings and online leaderboards; Switch release June 2018 (Hamster, https://hamster.co.jp/american_hamster/arcadearchives/switch/ddII.htm).",
+       "The arcade original's stages and enemies."
+      ],
+      "cons": [
+       "A revision of the first arcade game, with the same structure, so it feels like a sequel in content rather than design.",
+       "No cutscenes and fewer stages than the NES game."
+      ],
+      "verdict": "For arcade purists and score chasers once the NES version is done.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon II (PC Engine CD)",
+      "platforms": [
+       "TurboGrafx-16"
+      ],
+      "best": false,
+      "pros": [
+       "Uses the NES stages with altered layouts, animated and fully voiced cutscenes, arcade weapons such as the shovel and iron ball, and brings back Willy (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions)."
+      ],
+      "cons": [
+       "Japan-only CD release with no modern re-release found."
+      ],
+      "verdict": "An interesting import for PC Engine owners; not easy to reach otherwise.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon II (Mega Drive)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Follows the arcade stages, with some changed layouts (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions)."
+      ],
+      "cons": [
+       "Drops the enemy Jeff and the jumping side kick (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions)."
+      ],
+      "verdict": "A weaker home version of the arcade game; Arcade Archives replaces it.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon II: Wander of the Dragons (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "A 2013 3D remake; see its own entry."
+      ],
+      "cons": [
+       "Clumsy eight-direction combat, poor frame rate and no online play (GameZone, https://gamezone.com/reviews/review-double-dragon-ii-wander-of-the-dragons-or-how-to-completely-screw-up-a-remake)."
+      ],
+      "verdict": "Not worth playing.",
+      "avoid": "A poorly made remake: play the NES version instead."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Set friendly fire off in two-player games unless you want the extra challenge; the NES version has an option for it (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 10194,
+    "best": {
+     "name": "Double Dragon 3: The Rosetta Stone (Arcade, Double Dragon Trilogy)",
+     "platforms": [
+      "Arcade",
+      "Steam",
+      "Mobile"
+     ]
+    },
+    "why": "The 1990 arcade Double Dragon 3 was the first in the series not made by Technos: it was contracted to East Technology. It sends the Lee brothers around the world after three Rosetta Stones, and in the US version shops in some stages sold power-ups, weapons and extra characters for real coins inserted into the cabinet; the Japanese version removed the shops after playtesting and used a normal character select (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone). Home ports followed for computers, Game Boy and Genesis (the last two as Double Dragon 3: The Arcade Game), and DotEmu's Double Dragon Trilogy (2013, iOS, Android and Steam) bundled the three arcade games, but only with the overseas version of this one (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone). It is the low point of the arcade trilogy and fine to skip.",
+    "pros": [
+     "Computer and Video Games praised its more realistic art style (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
+    ],
+    "cons": [
+     "The US shop system asked for real money to buy power-ups and characters (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone).",
+     "Made by a different studio than the first two, and it shows in the stiffer combat."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon 3: The Rosetta Stone (Arcade, Double Dragon Trilogy)",
+      "platforms": [
+       "Arcade",
+       "Steam",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "The arcade game itself, in the 2013 Double Dragon Trilogy for iOS, Android and Steam alongside the first two arcade games (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
+      ],
+      "cons": [
+       "Trilogy only includes the overseas version with the coin shops, not the Japanese version that removed them (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
+      ],
+      "verdict": "The only modern way found to play it; check that Trilogy is still on sale before buying.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon 3: The Arcade Game (Genesis, Game Boy) and computer ports",
+      "platforms": [
+       "Genesis",
+       "Game Boy",
+       "Amiga",
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Ports by The Sales Curve (computers, Game Boy) and Software Creations (Genesis); some magazines rated the ZX Spectrum version highly (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
+      ],
+      "cons": [
+       "Cut-down conversions of a weak arcade game, with no modern re-release found."
+      ],
+      "verdict": "Only for collectors of those systems.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest of the arcade trilogy, made by an outside studio, and best remembered for charging real money in its shops. The NES Double Dragon III is a separate game.",
+    "fun_facts": [
+     "Despite its reputation it earned well: in the US it averaged $188.25 per cabinet per week in late 1990 (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 79335,
+    "best": {
+     "name": "Double Dragon III: The Sacred Stones (NES, on Switch)",
+     "platforms": [
+      "Switch",
+      "NES"
+     ]
+    },
+    "why": "The NES Double Dragon III (1991) was made alongside the arcade Double Dragon 3, not ported from it (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone). It is a hard, careful game: Chin, a kung fu master, and Ranzou, a ninja with a sword and shuriken, join after you beat them as bosses; you can switch characters when one is low, but a character who dies is gone for the rest of the game, levels have no health pickups, and continues only appear in the last two levels (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes). It is not on Switch Online (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube); the practical way to play it is the Double Dragon & Kunio-kun Retro Brawler Bundle, which adds online co-op and fixes flicker (Nintendo World Report, https://www.nintendoworldreport.com/review/52918/double-dragon-n-kunio-kun-retro-brawler-bundle-switch-review), or the physical Double Dragon Collection (Arc System Works, https://arcsystemworks.jp/dd_collection/en).",
+    "pros": [
+     "Four characters with different strengths, and a two-player springboard kick (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes).",
+     "Enemies attack in pairs and coordinate, so it plays as a test of skill rather than a button masher (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes)."
+    ],
+    "cons": [
+     "No extra lives, no health pickups and pits that kill instantly; Nintendo World Report calls it very hard in single player (https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes; https://www.nintendoworldreport.com/review/52918/double-dragon-n-kunio-kun-retro-brawler-bundle-switch-review).",
+     "Awkward jumps over gaps, flicker and forgettable music (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon III: The Sacred Stones (NES, on Switch)",
+      "platforms": [
+       "Switch",
+       "NES"
+      ],
+      "best": true,
+      "pros": [
+       "In the Retro Brawler Bundle with online play, bug fixes and flicker removal (Nintendo World Report, https://www.nintendoworldreport.com/review/52918/double-dragon-n-kunio-kun-retro-brawler-bundle-switch-review), and in Double Dragon Collection (Arc System Works, https://arcsystemworks.jp/dd_collection/en)."
+      ],
+      "cons": [
+       "Not on Switch Online, unlike the first two NES games (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "verdict": "The way to play it today, ideally with a second player.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon III: The Sacred Stones (NES, Wii U and 3DS Virtual Console)",
+      "platforms": [
+       "NES",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The original game, with remappable controls on Wii U (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes)."
+      ],
+      "cons": [
+       "The Wii U and 3DS eShops closed in 2023, so it can no longer be bought there."
+      ],
+      "verdict": "Only for those who already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: a fair but very hard game that sits between the much better NES Double Dragon II and Super Double Dragon. Play it if you finish those and want a challenge.",
+    "tips": [
+     "Nunchaku can only be used a few times per stage; save them for bosses (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes).",
+     "Switch characters before one is about to die: a character lost on a stage stays lost for the rest of the game (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/double_dragon_iii_the_sacred_stones_nes)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 9929,
+    "best": {
+     "name": "Super Double Dragon (Switch, PS4, Xbox, Steam, 2023 re-release)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Technos' only SNES Double Dragon (1992) was rushed: cutscenes and content were cut, and the story is barely there. What remains is fast, tactical co-op brawling: a guard button that parries and lets you throw smaller enemies mid-attack, and a dragon meter that, fully charged, knocks enemies down in one blow (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/). The Japanese version, Return of Double Dragon, is the better one: more useful weapon drops, a multi-hit spin kick, smarter enemies, selectable difficulty and continues, and an extended final stage with better music (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/). The 2023 re-release includes both versions, a region select, save states and a double-speed option that removes the original's slowdown without changing the music (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/), on Switch, PS4, Xbox One, Xbox Series and Steam (Gematsu, https://www.gematsu.com/2023/07/double-dragon-collection-announced-for-switch-super-double-dragon-and-double-dragon-advance-coming-to-ps4-xbox-one-switch-and-pc). Play the Japanese version there.",
+    "pros": [
+     "Guard, counters and throws make it the most technical classic Double Dragon (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/).",
+     "Simultaneous two-player co-op on 16-bit hardware with large sprites."
+    ],
+    "cons": [
+     "Almost no story, because content was cut, and no boss music (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/).",
+     "The US version has spongy enemies and little enemy variety (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Super Double Dragon (Switch, PS4, Xbox, Steam, 2023 re-release)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes both the US Super Double Dragon and the Japanese Return of Double Dragon, with region select, screen and scanline options and save states (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/).",
+       "A double-speed option removes the slowdown of the original while leaving the music unchanged (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/).",
+       "Cheap digital release on five platforms (Gematsu, https://www.gematsu.com/2023/07/double-dragon-collection-announced-for-switch-super-double-dragon-and-double-dragon-advance-coming-to-ps4-xbox-one-switch-and-pc)."
+      ],
+      "cons": [
+       "The game's cut content is not restored."
+      ],
+      "verdict": "The version to play, set to the Japanese region.",
+      "avoid": null
+     },
+     {
+      "name": "Super Double Dragon (Switch, in Double Dragon Collection)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same game in a physical six-game box, with play speed up to twice normal and five wallpapers (Arc System Works, https://arcsystemworks.jp/dd_collection/en)."
+      ],
+      "cons": [
+       "Switch only."
+      ],
+      "verdict": "Equal choice for those who want a cartridge.",
+      "avoid": null
+     },
+     {
+      "name": "Super Double Dragon (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "Has the slowdown that the re-release's speed option removes, and the US cartridge is the weaker version (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/)."
+      ],
+      "verdict": "For SNES collectors; the Japanese Super Famicom cartridge is the better of the two.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Learn the guard button early: it catches punches and kicks and lets you throw smaller enemies (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/).",
+     "Charge the dragon meter fully before attacking to knock enemies down in one hit (Seafoam Gaming, https://seafoamgaming.com/2023/11/20/super-double-dragon-switch-eshop-review/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 7776,
+    "best": {
+     "name": "Battletoads/Double Dragon (SNES, Nintendo Switch Online)",
+     "platforms": [
+      "Switch",
+      "SNES"
+     ]
+    },
+    "why": "A 1993 crossover made by Rare, not Technos: the Battletoads and the Lee brothers team up, with music by David Wise (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon). The NES version was the lead one; the SNES and Genesis versions play the same with two-button controls, and the Game Boy version is one player only and loses the 3D effects (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon). It was not included in Rare Replay, and its only re-release is the SNES version, added to Nintendo Switch Online in September 2024 (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon; Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube). That makes the SNES version the practical pick, even though critics at the time thought it added little to the NES game.",
+    "pros": [
+     "Rare's production values, including 3D scrolling effects unusual for its time (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon).",
+     "Two-player co-op, praised in reviews at the time (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+    ],
+    "cons": [
+     "Reviewers at the time criticised cheap deaths and uneven difficulty (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon).",
+     "Much more a Battletoads game than a Double Dragon game; the Lee brothers feel like guests."
+    ],
+    "versions": [
+     {
+      "name": "Battletoads/Double Dragon (SNES, Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "The only re-release, on Nintendo Switch Online since September 2024 (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "GameFan rated the SNES version above the Genesis one (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "cons": [
+       "Plays the same as the NES game, and some reviewers called it too similar to the 8-bit version (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "verdict": "The one to play: legal, current, and complete.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads/Double Dragon (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The lead version, praised for 3D scrolling effects unusual on the NES; Nintendo Power ranked it the second-best NES game of 1993 (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "cons": [
+       "No modern re-release."
+      ],
+      "verdict": "For NES hardware owners; on equal footing with the SNES game in content.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads/Double Dragon (Genesis)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Same game with two-button controls (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "cons": [
+       "Critics saw little graphical improvement over the NES (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "verdict": "Only for Genesis collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads/Double Dragon (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Follows the NES game closely on a handheld (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "cons": [
+       "One player only, cramped view and no 3D effects; reviews were lukewarm (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "verdict": "Skip in favour of the SNES version.",
+      "avoid": "Loses co-op, which is the point of the game."
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "It was left out of the 2015 Rare Replay compilation and stayed unreleased for over 30 years until its Switch Online debut (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 4475,
+    "best": {
+     "name": "Double Dragon V: The Shadow Falls (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "A one-on-one fighting game (1994) based on the Double Dragon cartoon, made by Leland Interactive Media for Tradewest, with Technos barely involved beyond licensing (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls). GamePro called the SNES version an unoriginal but competent Street Fighter II clone. The Genesis version supports the six-button pad but was reviewed worse, and the Jaguar version cut three fighters and used the keypad for kicks (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls). No re-release was found.",
+    "pros": [
+     "Characters and stages from the cartoon, which no other game uses."
+    ],
+    "cons": [
+     "A generic Street Fighter II imitation with hard-to-perform special moves (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon V: The Shadow Falls (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "The best-reviewed version, aggregated at 53% (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls)."
+      ],
+      "cons": [
+       "Still a mediocre fighting game."
+      ],
+      "verdict": "If you play it at all.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon V: The Shadow Falls (Genesis)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Supports the six-button controller (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls)."
+      ],
+      "cons": [
+       "GamePro suggested turning the sound effects off (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls)."
+      ],
+      "verdict": "Equal alternative with a six-button pad.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon V: The Shadow Falls (Jaguar)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Slightly improved backgrounds (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls)."
+      ],
+      "cons": [
+       "Removes Blade, Trigger Happy and Icepick and maps kicks to the keypad, making special moves hard to perform (Wikipedia, https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "The worst version: cut roster and awkward keypad kicks."
+     }
+    ],
+    "skip": "A weak licensed fighting game that has nothing to do with the beat 'em up series beyond the name.",
+    "requires": null
+   },
+   {
+    "game_id": 138806,
+    "best": {
+     "name": "Double Dragon (Neo Geo)",
+     "platforms": [
+      "Neo Geo"
+     ]
+    },
+    "why": "Technos' own 1995 fighting game for the Neo Geo, a spin-off of the 1994 live-action film that also borrows from the original games. It has around ten fighters, four attack buttons whose effect depends on position, a Charge super meter that fills faster at low health, and lets Billy and Jimmy change costume mid-fight (Fighters Generation, https://www.fightersgeneration.com/games/doubledragon.html). It came out in arcades in March 1995, on Neo Geo CD that June, and on PlayStation in 1996 with an Overdrive speed mode and a Tiny 3D mode; the PS1 version was re-released on the US PlayStation Network in 2014 (Fighters Generation, https://www.fightersgeneration.com/games/doubledragon.html). It is a far better fighter than Double Dragon V, and the best of the series' fighting games.",
+    "pros": [
+     "A super meter that rewards comebacks by filling faster at low health (Fighters Generation, https://www.fightersgeneration.com/games/doubledragon.html).",
+     "Large, well-animated Neo Geo sprites from Technos' last years."
+    ],
+    "cons": [
+     "A fighting game, so it shares only characters with the brawlers."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon (Neo Geo)",
+      "platforms": [
+       "Neo Geo"
+      ],
+      "best": true,
+      "pros": [
+       "The original arcade and Neo Geo release (Fighters Generation, https://www.fightersgeneration.com/games/doubledragon.html)."
+      ],
+      "cons": [
+       "Original hardware is expensive; see the note on modern releases in the uncertain list."
+      ],
+      "verdict": "The reference version.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (Neo Geo CD)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Same game, released June 1995 (Fighters Generation, https://www.fightersgeneration.com/games/doubledragon.html)."
+      ],
+      "cons": [
+       "CD loading on a platform few own."
+      ],
+      "verdict": "For Neo Geo CD owners.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (PlayStation)",
+      "platforms": [
+       "PS1",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Adds an Overdrive mode with slightly faster play and a Tiny 3D mode; re-released on PSN in the US in 2014 (Fighters Generation, https://www.fightersgeneration.com/games/doubledragon.html)."
+      ],
+      "cons": [
+       "Minor visual changes to backgrounds and characters (Fighters Generation, https://www.fightersgeneration.com/games/doubledragon.html)."
+      ],
+      "verdict": "A good alternative for its extra modes, if you can reach it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6384,
+    "best": {
+     "name": "Double Dragon Advance (Switch, PS4, Xbox, Steam)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2003 Game Boy Advance remake of the first Double Dragon, and the best way to play it. It keeps the original's story and opening areas, doubles the game to eight stages with remixed locations from across the series, adds a dash, spin kick, dashing tackle, counter block and rising knee, brings in weapons such as nunchaku from Super Double Dragon, and remixes the music (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/). Arc System Works re-released it digitally in November 2023 on Switch, PS4, Xbox One, Xbox Series and Steam, the first official re-release in about 20 years (Gematsu, https://www.gematsu.com/2023/07/double-dragon-collection-announced-for-switch-super-double-dragon-and-double-dragon-advance-coming-to-ps4-xbox-one-switch-and-pc), with simple local co-op (the GBA needed a link cable), a new Survival mode and a solo mode that swaps between the brothers (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/). Seafoam Gaming gave the Switch release 9/10. For the comparison with the 1987 arcade game and its ports, see the Double Dragon entry.",
+    "pros": [
+     "The largest moveset of any classic Double Dragon, with blocks and counters that make crowds manageable.",
+     "Eight stages, twice the arcade game, with a strong penultimate boss theme (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/)."
+    ],
+    "cons": [
+     "Still-image cutscenes and some disjointed parts; several remixed tracks are weaker than the originals (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon Advance (Switch, PS4, Xbox, Steam)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Arc System Works' 2023 digital re-release, the first official release in about 20 years, sold on Switch, PS4, Xbox One, Xbox Series and Steam for a low price (Gematsu, https://www.gematsu.com/2023/07/double-dragon-collection-announced-for-switch-super-double-dragon-and-double-dragon-advance-coming-to-ps4-xbox-one-switch-and-pc).",
+       "Adds a Survival mode, a one-player option that lets you swap between the two brothers, and local co-op that replaces the GBA link cable (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/).",
+       "Same wrapper as the Super Double Dragon re-release, with an option that slightly improves the compressed GBA audio (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/)."
+      ],
+      "cons": [
+       "The audio is still somewhat scratchy because of the original GBA compression (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/).",
+       "Co-op is local only in the sources checked; no online play is mentioned."
+      ],
+      "verdict": "The pick for almost everyone: the best version of the first game's story and stages, easy to buy and with two-player co-op on one screen.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon Advance (Switch, in Double Dragon Collection)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Physical Switch box (November 2023) with six games: Super Double Dragon, Double Dragon Advance, Double Dragon, Double Dragon II, Double Dragon III and Double Dragon IV (Arc System Works, https://arcsystemworks.jp/dd_collection/en).",
+       "Adds five side-screen wallpapers for Advance (Arc System Works, https://arcsystemworks.jp/dd_collection/en)."
+      ],
+      "cons": [
+       "Switch only, and it bundles weaker games (IV, III) that many players will not want."
+      ],
+      "verdict": "For anyone who wants Advance and Super Double Dragon on a cartridge, or the whole Technos 8-bit and 16-bit run in one box.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon Advance (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2003 release, identical game content."
+      ],
+      "cons": [
+       "Two-player co-op needs two systems, two cartridges and a link cable, which the re-release replaces with simple local co-op (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/).",
+       "Original cartridges are no longer cheap, and the modern release costs less."
+      ],
+      "verdict": "For GBA collectors and original hardware players; otherwise the modern release is the same game with easier co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Arcade Archives Double Dragon (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The 1987 arcade original that Advance remakes, with co-op and score modes (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon)."
+      ],
+      "cons": [
+       "Four stages, a smaller moveset and heavy slowdown with four enemies (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_double_dragon)."
+      ],
+      "verdict": "To see the original after Advance.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 175799,
+    "best": {
+     "name": "Double Dragon (Zeebo, 2009)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "A 2009 remake of the first game by Brizo Interactive, published by Tectoy for the Zeebo, a download-only console sold mainly in Brazil and Mexico. It turns the arcade's four missions into six, with three new stages, new music and more elaborate combos (Generation Amiga, https://www.generationamiga.com/2026/10/24/double-dragon-zeebo-md-brings-the-2009-remake-to-sega-mega-drive/). Brizo also made an enhanced iPhone remake announced in 2011 with new art, remixed music, new enemies and bosses, unlockable characters and Bluetooth co-op (Pocket Gamer, https://www.pocketgamer.com/double-dragon/retro-beat-em-up-double-dragon-gets-enhanced-remake-for-iphone). With the Zeebo service gone, the Zeebo version was considered lost until an emulator made it playable again in 2024 (Time Extension, https://www.timeextension.com/news/2024/05/zeebo-emulator-makes-lost-double-dragon-and-crash-bandicoot-games-playable-again), and in October 2026 an unofficial pay-what-you-want Mega Drive conversion appeared (Generation Amiga, https://www.generationamiga.com/2026/10/24/double-dragon-zeebo-md-brings-the-2009-remake-to-sega-mega-drive/). Double Dragon Advance is the better and far easier remake to play.",
+    "pros": [
+     "New stages and music on top of the arcade layout (Generation Amiga, https://www.generationamiga.com/2026/10/24/double-dragon-zeebo-md-brings-the-2009-remake-to-sega-mega-drive/)."
+    ],
+    "cons": [
+     "No official way to buy or play it today."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon (Zeebo, 2009)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [
+       "The original form of this remake (Generation Amiga, https://www.generationamiga.com/2026/10/24/double-dragon-zeebo-md-brings-the-2009-remake-to-sega-mega-drive/)."
+      ],
+      "cons": [
+       "Tied to a dead download-only console (Time Extension, https://www.timeextension.com/news/2024/05/zeebo-emulator-makes-lost-double-dragon-and-crash-bandicoot-games-playable-again)."
+      ],
+      "verdict": "Historical interest only.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon (iOS, Brizo Interactive, 2011)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "New art, remixed music, new attacks, enemies and bosses, achievements, unlockable characters and Bluetooth co-op (Pocket Gamer, https://www.pocketgamer.com/double-dragon/retro-beat-em-up-double-dragon-gets-enhanced-remake-for-iphone)."
+      ],
+      "cons": [
+       "Touch controls for a beat 'em up, and no confirmation that it is still sold."
+      ],
+      "verdict": "Not a practical option.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon Advance (Switch, PS4, Xbox, Steam)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "A larger, better-reviewed remake of the same game, sold on current platforms (Seafoam Gaming, https://seafoamgaming.com/2023/11/28/double-dragon-advance-switch-eshop-review/; Gematsu, https://www.gematsu.com/2023/07/double-dragon-collection-announced-for-switch-super-double-dragon-and-double-dragon-advance-coming-to-ps4-xbox-one-switch-and-pc)."
+      ],
+      "cons": [
+       "A different remake, not this one."
+      ],
+      "verdict": "Play this instead.",
+      "avoid": null
+     }
+    ],
+    "skip": "An obscure regional remake that cannot be bought; Double Dragon Advance does the same job better.",
+    "requires": null
+   },
+   {
+    "game_id": 5968,
+    "best": {
+     "name": "Double Dragon Neon (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "WayForward's 2012 reboot plays the 1980s for laughs: Billy and Jimmy fight through a neon-lit, cartoonish 1980s world, with Jake Kaufman's soundtrack, a mixtape system that equips stat boosts and special moves (duplicates make them stronger), high-fives that trigger buffs, and co-op revives (Nintendo World Report, https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review). It launched on PS3 and Xbox 360 in September 2012 and reached Steam in February 2014 (Gematsu, https://gematsu.com/2020/12/double-dragon-neon-coming-to-switch-on-december-21) with online co-op added by Abstraction Games (Softpedia, https://games.softpedia.com/blog/Double-Dragon-Neon-Brings-a-Hefty-Dose-of-80s-Nostalgia-to-Steam-424844.shtml). The Switch version from Majesco followed in December 2020 (Gematsu, https://gematsu.com/2020/12/double-dragon-neon-coming-to-switch-on-december-21); Nintendo World Report scored it 7/10 and mentions only local co-op (https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review). The Steam version is the pick for its online co-op; play it with a partner either way, because it is hard alone.",
+    "pros": [
+     "Jake Kaufman's soundtrack is the series' best (Nintendo World Report, https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review).",
+     "Co-op is the highlight, with high-five buffs and revives (Nintendo World Report, https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review)."
+    ],
+    "cons": [
+     "Solo play is frustrating; even weak enemies hit hard and bosses become wars of attrition (Nintendo World Report, https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review).",
+     "Grinding completed stages for mixtapes, Mythril and money becomes a chore, and the dodge has a tight window (Nintendo World Report, https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon Neon (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Online co-op added for the PC version by Abstraction Games (Softpedia, https://games.softpedia.com/blog/Double-Dragon-Neon-Brings-a-Hefty-Dose-of-80s-Nostalgia-to-Steam-424844.shtml)."
+      ],
+      "cons": [
+       "Store availability as of December 2026 could not be confirmed."
+      ],
+      "verdict": "The version to play, for online co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon Neon (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Released December 2020; portable, clean visuals and local co-op (Nintendo World Report, https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review)."
+      ],
+      "cons": [
+       "Nintendo World Report mentions only local co-op (https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review)."
+      ],
+      "verdict": "Best for local co-op on one console.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon Neon (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2012 release (Gematsu, https://gematsu.com/2020/12/double-dragon-neon-coming-to-switch-on-december-21)."
+      ],
+      "cons": [
+       "Last-generation hardware; the later versions are easier to reach."
+      ],
+      "verdict": "Only if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Raise your mixtape limit with Mythril and collect duplicate tapes to power them up; in solo play strong mixtapes are close to essential (Nintendo World Report, https://www.nintendoworldreport.com/review/55986/double-dragon-neon-switch-eshop-review).",
+     "Learn the dodge early: its timing window is short, and evasion matters more than blocking here."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 21001,
+    "best": {
+     "name": "Double Dragon II: Wander of the Dragons (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "A 2013 Xbox Live Arcade remake of the arcade Double Dragon II by the developer Gravity, in 3D. GameZone called it an insult to the franchise: an eight-direction combat system that whiffs constantly while enemies hit from every angle, weak moves, fifteen repetitive stages, poor frame rate, bland music and no online play beyond leaderboards (GameZone, https://gamezone.com/reviews/review-double-dragon-ii-wander-of-the-dragons-or-how-to-completely-screw-up-a-remake). Play the NES Double Dragon II instead; see that entry for the comparison.",
+    "pros": [
+     "Local co-op, survival and versus modes."
+    ],
+    "cons": [
+     "Combat that misses because of slow turning and eight-direction facing (GameZone, https://gamezone.com/reviews/review-double-dragon-ii-wander-of-the-dragons-or-how-to-completely-screw-up-a-remake).",
+     "Dated graphics and poor frame rate (GameZone, https://gamezone.com/reviews/review-double-dragon-ii-wander-of-the-dragons-or-how-to-completely-screw-up-a-remake)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon II: Wander of the Dragons (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The only release of this remake."
+      ],
+      "cons": [
+       "No online co-op (GameZone, https://gamezone.com/reviews/review-double-dragon-ii-wander-of-the-dragons-or-how-to-completely-screw-up-a-remake)."
+      ],
+      "verdict": "Only for completists.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon II: The Revenge (NES, on Switch)",
+      "platforms": [
+       "Switch",
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The game to play instead: co-op, nine stages and cutscenes, on Switch Online (StrategyWiki, https://strategywiki.org/wiki/Double_Dragon_II:_The_Revenge/Versions; Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "cons": [
+       "A different game from the arcade original this remake follows."
+      ],
+      "verdict": "Play this instead.",
+      "avoid": null
+     }
+    ],
+    "skip": "One of the worst-reviewed games in the series; the NES Double Dragon II is the version of this game to play.",
+    "requires": null
+   },
+   {
+    "game_id": 26621,
+    "best": {
+     "name": "Double Dragon IV (Switch, PS4, Steam)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "Arc System Works' 2017 sequel to the NES games, made in their 8-bit style, with co-op, a duel mode and a Tower mode, and characters unlocked in the story usable in duel mode (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/double_dragon_4). Nintendo Life gave it 4/10: unblockable enemy attacks that knock you into loops, crowded screens, rotating platforms and vanishing girders, and jerky scrolling (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/double_dragon_4). It is also in the physical Double Dragon Collection (Arc System Works, https://arcsystemworks.jp/dd_collection/en).",
+    "pros": [
+     "Looks like an extra NES Double Dragon, for players who want more of that style.",
+     "Extra Duel and Tower modes and unlockable characters (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/double_dragon_4)."
+    ],
+    "cons": [
+     "Frustrating hit detection and knockdown loops (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/double_dragon_4).",
+     "Jerky scrolling and annoying platforming (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/double_dragon_4)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon IV (Switch, PS4, Steam)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The same game on each platform; also included in Double Dragon Collection on Switch.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak imitation of the NES games; the NES Double Dragon II does everything it tries to do better.",
+    "requires": null
+   },
+   {
+    "game_id": 248358,
+    "best": {
+     "name": "Double Dragon Gaiden: Rise of the Dragons (PS5, PS4, other consoles)",
+     "platforms": [
+      "PS5",
+      "PS4"
+     ]
+    },
+    "why": "Secret Base's 2023 game (published by Maximum Games) reworks the series as a tag-team brawler with roguelite structure: pick two of four starting fighters (nine more unlock), swap between them with a full super gauge, spend cash on moves and upgrades or to buy back in after dying, and choose mission order, which scales the difficulty. Custom settings trade enemy count and strength against extra lives (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons). Nintendo Life gave the Switch version 7/10 and noted long loading times and minor frame drops in handheld mode (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons), so a PlayStation version (or another non-Switch version) is the safer choice for a game this busy.",
+    "pros": [
+     "Thirteen playable characters with different range, power and specials (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons).",
+     "Difficulty settings let you trade enemy numbers and strength for extra lives (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons)."
+    ],
+    "cons": [
+     "Hits lack impact, dash sits on a shoulder button and grabs rarely lead to throws (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons).",
+     "Local co-op only; dizzy status reverses your controls (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon Gaiden: Rise of the Dragons (PS5, PS4, other consoles)",
+      "platforms": [
+       "PS5",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Avoids the Switch version's handheld frame drops."
+      ],
+      "cons": [
+       "No confirmed list of differences between console versions was found."
+      ],
+      "verdict": "The safer choice for a fast game with crowds.",
+      "avoid": null
+     },
+     {
+      "name": "Double Dragon Gaiden: Rise of the Dragons (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable play and local co-op on one console."
+      ],
+      "cons": [
+       "Long loading times and minor frame drops in handheld mode (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons)."
+      ],
+      "verdict": "Fine for Switch-only players who want it portable.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Use the custom difficulty settings: fewer, weaker enemies buy extra lives, which helps a first run (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-gaiden-rise-of-the-dragons)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 308051,
+    "best": {
+     "name": "Double Dragon Revive (PS5, Xbox Series, PS4, Xbox One, Steam, Switch)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "PS4",
+      "Xbox One",
+      "Steam",
+      "Switch"
+     ]
+    },
+    "why": "Arc System Works' October 2025 reboot, developed by Yuke's, is a 3D-plane brawler with environmental attacks, a screen-clearing special built from combos, voiced anime cutscenes, stage rankings and an Extra missions mode, with local and online two-player co-op (no drop-in online) (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-revive). It released on PS5, Xbox Series, PS4, Xbox One and PC (VGChartz, https://www.vgchartz.com/article/463408/double-dragon-revive-releases-october-23-2025-for-ps5-xbox-series-xs-ps4-xbox-one-and-pc/) and on Switch (Gematsu, https://www.gematsu.com/2025/06/double-dragon-revive-adds-switch-version-showcase-trailer). Nintendo Life gave it 6/10, citing stiff movement and animation, weak level design including a forced platforming stage, off-screen enemy attacks and a very small online player base (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-revive).",
+    "pros": [
+     "Online co-op, which most of the series lacks (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-revive).",
+     "Environmental attacks such as knocking enemies into cars (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-revive)."
+    ],
+    "cons": [
+     "Rigid movement and stiff animation (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-revive).",
+     "Small online community and no drop-in online play (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/double-dragon-revive)."
+    ],
+    "versions": [
+     {
+      "name": "Double Dragon Revive (PS5, Xbox Series, PS4, Xbox One, Steam, Switch)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "PS4",
+       "Xbox One",
+       "Steam",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "No confirmed differences between platforms were found; pick by your system.",
+      "avoid": null
+     }
+    ],
+    "skip": "A middling reboot; Double Dragon Gaiden and Double Dragon Neon are better modern takes.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order (curated)",
+    "preferred": true,
+    "preferred_why": "The good Double Dragon games are few and short, so release order costs little and shows the genre growing: Advance gives you the first game's story with a modern moveset, the NES Double Dragon II adds cutscenes and platforming to co-op, Super Double Dragon adds guarding and counters, Battletoads/Double Dragon shows Rare's take, and Neon and Gaiden show two very different modern reinventions. Advance takes the 1987 game's slot because it is the better way to play that game. The arcade Double Dragon 3, NES Double Dragon III, V, IV, Wander of the Dragons and Revive are left out as weak or optional.",
+    "why": "Oldest first, using each game's recommended version, with the remake Advance in the first game's place.",
+    "games": [
+     {
+      "game_id": 6384,
+      "note": "Played in place of the 1987 Double Dragon: the same story and opening stages, rebuilt and doubled. Try the arcade original afterwards through Arcade Archives if you are curious."
+     },
+     {
+      "game_id": 6790,
+      "note": "The NES version, a separate and better game than the arcade Double Dragon II."
+     },
+     {
+      "game_id": 9929,
+      "note": "Set the region to Japan (Return of Double Dragon) in the 2023 re-release."
+     },
+     {
+      "game_id": 7776,
+      "note": "Rare's crossover, SNES version on Switch Online."
+     },
+     {
+      "game_id": 138806,
+      "note": "Optional: the Neo Geo fighting game, for fighting game players."
+     },
+     {
+      "game_id": 5968,
+      "note": "Best with a second player."
+     },
+     {
+      "game_id": 248358,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Short newcomer route",
+    "why": "Four games that cover the series' best ideas in a few evenings, all easy to buy or included in Switch Online.",
+    "games": [
+     {
+      "game_id": 6384,
+      "note": null
+     },
+     {
+      "game_id": 6790,
+      "note": "NES version."
+     },
+     {
+      "game_id": 9929,
+      "note": "Japanese region."
+     },
+     {
+      "game_id": 248358,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Most of these games are built for two players; several (Neon, the NES Double Dragon III) are much harder alone.",
+   "Many games share a name with a different game on another platform: check whether a 'Double Dragon II' or 'III' is the arcade or the NES game before buying."
+  ],
+  "fun_facts": [
+   "Battletoads/Double Dragon, Double Dragon V and the arcade Double Dragon 3 were all made outside Technos, by Rare, Leland Interactive Media and East Technology respectively (https://en.wikipedia.org/wiki/Battletoads/Double_Dragon; https://en.wikipedia.org/wiki/Double_Dragon_V:_The_Shadow_Falls; https://en.wikipedia.org/wiki/Double_Dragon_3:_The_Rosetta_Stone)."
+  ],
+  "uncertain": [
+   "Game 201322 ('Double Dragon', 1992, spin-off) could not be identified within the search budget (possibly the Genesis or another 1992 port), so it has no entry.",
+   "Game 175799 ('Double Dragon', 2009) is taken to be Brizo Interactive's Zeebo remake; whether the 2011 iOS remake is the same game is assumed, not confirmed.",
+   "Which versions of Double Dragon, II and III are in the Switch Double Dragon Collection: sources say only 'English versions', presumably the NES games.",
+   "Whether Double Dragon Advance was released on Wii U Virtual Console was not confirmed.",
+   "Whether the Retro Brawler Bundle is also on PS4 and Steam, and whether it and Double Dragon Trilogy are still sold in December 2026, was not confirmed.",
+   "Whether Double Dragon Neon is still sold on Steam, PS3 or Xbox 360 stores in December 2026, and whether the Switch version has online co-op, was not confirmed.",
+   "Whether the 1995 Neo Geo Double Dragon has an ACA NEOGEO (Hamster) re-release on current consoles was not confirmed.",
+   "Double Dragon Gaiden is believed to also be on Xbox and PC, and Double Dragon IV on Steam, but this was not confirmed in the sources read. No Switch 2 Edition of Revive or Gaiden was found.",
+   "Whether an Arcade Archives release of Double Dragon 3 exists was not checked within the search budget.",
+   "The Famicom version of Double Dragon III reportedly differs from the US NES version in difficulty; not researched."
+  ]
+ }
+]
