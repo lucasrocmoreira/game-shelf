@@ -1,0 +1,964 @@
+[
+ {
+  "id": -284,
+  "franchise": "Guitar Hero",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Guitar Hero is the rhythm game series that put plastic guitars in living rooms: coloured notes scroll down a highway and you hold the matching fret buttons and strum in time with rock songs. Harmonix made the first two games and the Encore expansion for RedOctane (2005 to 2007); Activision then handed the series to Neversoft, with Vicarious Visions and Budcat Creations porting it to Wii and PS2. Guitar Hero III (2007) was the commercial peak, World Tour (2008) added drums and vocals to answer Rock Band, and a flood of band games, spin-offs and the turntable-based DJ Hero games followed until Activision closed the business unit in February 2011. FreeStyleGames rebooted it in 2015 as Guitar Hero Live, with a new six-button guitar and an online music channel that was switched off in 2018. None of the games has ever been re-released digitally, their downloadable songs were withdrawn from sale on 31 March 2014, and none of the Xbox 360 games runs on Xbox One, so every game today means original hardware, original discs and original instruments.",
+  "evolution": [
+   {
+    "period": "2005-2007",
+    "title": "Harmonix and the PS2",
+    "text": "Guitar Hero (2005) launched on PS2 only, with a three-quarter-size Gibson SG controller and a setlist that was mostly covers credited as made famous by the original artists (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_%28video_game%29). Guitar Hero II followed on PS2 in 2006 and on Xbox 360 in 2007 with ten extra songs and downloadable tracks (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II). Encore: Rocks the 80s (2007) was Harmonix's last Guitar Hero game before it moved on to Rock Band (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Encore:_Rocks_the_80s)."
+   },
+   {
+    "period": "2007-2008",
+    "title": "Neversoft, Legends of Rock and World Tour",
+    "text": "Neversoft's Guitar Hero III: Legends of Rock (2007) arrived on every major platform with online play on the HD consoles and Wii, master recordings and a notoriously steep difficulty (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock). Guitar Hero: Aerosmith (2008) was the first band game. Guitar Hero World Tour (2008) added drums, vocals and a Music Studio, and was the first in the series to sell downloadable songs on Wii (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour)."
+   },
+   {
+    "period": "2009-2011",
+    "title": "Peak output and collapse",
+    "text": "2009 brought Guitar Hero: Metallica, Smash Hits, Guitar Hero 5, Band Hero, Van Halen and FreeStyleGames' DJ Hero. Guitar Hero 5 let songs from earlier games and their downloads be imported, building one library across games (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5). Sales fell sharply; after Warriors of Rock and DJ Hero 2 in 2010, Activision shut down the Guitar Hero business unit in February 2011 (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock)."
+   },
+   {
+    "period": "2014-present",
+    "title": "Live, and what is left",
+    "text": "Classic Guitar Hero downloadable songs were removed from sale on Xbox 360 and PS3 on 31 March 2014, although purchased songs can still be downloaded again (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq). Nintendo Wi-Fi Connection, which the Wii games used online, closed on 20 May 2014 (The Next Web, https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today). Guitar Hero Live (2015) restarted the series with a six-button guitar and the GHTV streaming channel, which closed on 1 December 2018 and left the game with its 42 on-disc songs (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live). The Xbox 360 store closed in July 2024 (Xbox Wire, https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/), and no Guitar Hero, Band Hero or DJ Hero game is on the Xbox One backward compatibility list (Wikipedia, https://en.wikipedia.org/wiki/List_of_Xbox_360_games_compatible_with_Xbox_One)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1285,
+   "why": "Guitar Hero is where the controls, the star power system and the five difficulty levels come from, and its easy early tiers teach the game better than any later entry. Newcomers who only want one game should look at the newcomer order instead, starting with Guitar Hero II on Xbox 360."
+  },
+  "games": [
+   {
+    "game_id": 1285,
+    "best": {
+     "name": "Guitar Hero (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "The game that started it: 47 songs, 30 of them covers of rock standards such as Iron Man credited as made famous by the original band, and 17 master recordings from indie groups, most formed by Harmonix staff (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_%28video_game%29). It came out only on PS2 and has never been ported or re-released, so the PS2 disc with an SG controller is the only version.",
+    "pros": [
+     "The gentlest difficulty curve in the series; Easy and Medium are well judged for a first-time player.",
+     "The SG controller, a three-quarter-size replica with five frets, a strum bar and a whammy bar, defined how the series felt (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_%28video_game%29)."
+    ],
+    "cons": [
+     "Mostly covers rather than the original recordings, which later games replaced with master tracks.",
+     "Fewer songs and fewer modes than Guitar Hero II, which redoes everything here better."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It sold about 1.53 million copies by December 2007 and won IGN's Best Music Game and Best Gaming Peripheral awards (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_%28video_game%29)."
+    ],
+    "requires": "A PS2 guitar controller (a DualShock 2 works but misses the point)."
+   },
+   {
+    "game_id": 2670,
+    "best": {
+     "name": "Guitar Hero II (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "Harmonix's sequel refined everything: better hammer-on and pull-off detection, a practice mode, a co-op mode with bass or rhythm guitar, and 64 songs on the PS2 disc (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II). Many players consider it the series' best-balanced setlist and difficulty curve. The Xbox 360 version, released five months after the PS2 one, is the better version: it has 10 exclusive songs on top of the 64, a reorganised setlist with a smoother difficulty progression, slightly improved graphics, 50 achievements and leaderboards, and it was the only version with downloadable songs (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II). Those downloads were withdrawn from sale on 31 March 2014 (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq), and the game does not run on Xbox One (Wikipedia, https://en.wikipedia.org/wiki/List_of_Xbox_360_games_compatible_with_Xbox_One), so it needs an Xbox 360 and an Xbox 360 guitar.",
+    "pros": [
+     "Harmonix's best Guitar Hero setlist and difficulty curve, demanding on Expert without the note walls of Guitar Hero III.",
+     "Practice mode with slowed-down sections makes the hard songs learnable (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II)."
+    ],
+    "cons": [
+     "Still largely covers, not master recordings.",
+     "Guitar and bass only; no drums or vocals."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero II (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "74 songs instead of 64, with a reworked setlist order and smoother difficulty progression (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II).",
+       "Achievements, online leaderboards and slightly better graphics; the only version that had downloadable songs (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II)."
+      ],
+      "cons": [
+       "Downloadable songs can no longer be bought (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq).",
+       "Not backward compatible on Xbox One or Series consoles (Wikipedia, https://en.wikipedia.org/wiki/List_of_Xbox_360_games_compatible_with_Xbox_One).",
+       "In Europe it was first sold only bundled with a wired Gibson X-plorer guitar (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II)."
+      ],
+      "verdict": "The version to play: more songs and a better-ordered career.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero II (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The 64 core songs, and the same disc works with the original Guitar Hero's SG controller (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II)."
+      ],
+      "cons": [
+       "Ten fewer songs, no downloads, no leaderboards, and the PAL version lacks the bonus videos (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_II)."
+      ],
+      "verdict": "Fine for PS2 owners, especially alongside Guitar Hero and Encore on the same guitar.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "A guitar controller for the platform."
+   },
+   {
+    "game_id": 2676,
+    "best": {
+     "name": "Guitar Hero Encore: Rocks the 80s (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A PS2-only expansion: 30 songs, nearly all from the 1980s and 25 of them covers, on a game that plays almost exactly like Guitar Hero II with new 80s-themed venues and outfits (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Encore:_Rocks_the_80s). It was criticised as a full-priced expansion pack, and GameSpot called it a quick and dirty cash-in (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Encore:_Rocks_the_80s). There is only one version.",
+    "pros": [
+     "A themed setlist that suits fans of 80s hard rock and new wave."
+    ],
+    "cons": [
+     "Only 30 songs, no bonus tracks and no new features over Guitar Hero II (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Encore:_Rocks_the_80s)."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero Encore: Rocks the 80s (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A small expansion to Guitar Hero II; play it only if the 80s setlist appeals.",
+    "tips": [],
+    "fun_facts": [
+     "Its one non-80s song, Because, It's Midnite, is by Limozeen, the fictional band from the Homestar Runner web cartoon (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Encore:_Rocks_the_80s)."
+    ],
+    "requires": "A PS2 guitar controller."
+   },
+   {
+    "game_id": 2671,
+    "best": {
+     "name": "Guitar Hero III: Legends of Rock (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "Neversoft's first game and the best-selling Guitar Hero: mostly master recordings, a career with boss battles against Slash, Tom Morello and Lou the Devil, and online play. It is also the hardest game in the series, with walls of notes that GameSpy said made Medium feel like Hard without the orange button (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock). The PS3 and Xbox 360 versions are equivalent and the best: online play, downloadable songs and HD output. The PS2 version has no online play, the Wii version shipped with mono-only sound and never got downloadable songs, and the PC and Mac version was criticised for lag and slowdown even on fast machines (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock). Downloads for PS3 and Xbox 360 were delisted on 31 March 2014 (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock), so all versions are now limited to the disc's songs unless you already own the downloads.",
+    "pros": [
+     "A deep setlist of master recordings, from Slayer to The Rolling Stones, and Through the Fire and Flames as the series' most famous final challenge.",
+     "Wireless Les Paul controllers on PS3, Xbox 360 and Wii (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+    ],
+    "cons": [
+     "Note charts are dense and the difficulty jumps sharply, which led later games to tone it down (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock).",
+     "Boss battles with attack power-ups are a weak substitute for songs."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero III: Legends of Rock (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Online Face Off, Pro Face Off and Battle modes, and downloadable songs that can still be downloaded again if already bought (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock); (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq).",
+       "HD output."
+      ],
+      "cons": [
+       "Downloads can no longer be bought (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock).",
+       "The Xbox 360 version does not run on Xbox One (Wikipedia, https://en.wikipedia.org/wiki/List_of_Xbox_360_games_compatible_with_Xbox_One); the PS3 guitar needs its USB dongle for wireless play (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+      ],
+      "verdict": "The version to play, on whichever of the two consoles you have instruments for.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero III: Legends of Rock (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The guitar holds a Wii Remote, which adds rumble and plays sound effects through its speaker; online play was supported (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+      ],
+      "cons": [
+       "Launch discs output mono sound only despite advertising Dolby Pro Logic II; Activision offered replacement discs in North America and Europe (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock).",
+       "Never got downloadable songs, because of the Wii's memory limits (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+      ],
+      "verdict": "Acceptable on a replacement disc with stereo sound; check which disc you have.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero III: Legends of Rock (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The full on-disc setlist and career."
+      ],
+      "cons": [
+       "No online play, which GameSpy called the short end of the stick (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock).",
+       "Standard definition, and the bundled Kramer guitar needs a dongle (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+      ],
+      "verdict": "For PS2 setups only.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero III: Legends of Rock (PC/Mac)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Came bundled with a USB Gibson X-plorer guitar (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+      ],
+      "cons": [
+       "High system requirements, with lag and slowdown even on high-end PCs of the time (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+      ],
+      "verdict": "Avoid; lag is fatal in a rhythm game.",
+      "avoid": "Reviewers found it laggy and slow even on powerful hardware."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "If the career becomes a wall on Medium or Hard, drop a difficulty: this game's charts are denser than the games before and after it (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+    ],
+    "fun_facts": [
+     "The Wii mono-sound case ended in a class-action settlement that gave free Les Paul faceplates to customers who had asked for a replacement disc (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock)."
+    ],
+    "requires": "A guitar controller for the platform."
+   },
+   {
+    "game_id": 2673,
+    "best": {
+     "name": "Guitar Hero: Aerosmith (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "The first band-centred Guitar Hero: 41 songs, 29 by Aerosmith and 12 by other bands, built on Guitar Hero III (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith). Reviewers found it shorter and easier than earlier games, with little difficulty progression, and its appeal depends on liking the band (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith). Neversoft made the PS3 and Xbox 360 versions, Vicarious Visions the Wii one, Budcat the PS2 one and Aspyr the PC and Mac one (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith). The Neversoft versions are the ones to pick; the Xbox 360 version was patched to accept Rock Band guitars.",
+    "pros": [
+     "A tour through Aerosmith's career with the band's own recordings."
+    ],
+    "cons": [
+     "Short and easy, with few demanding songs (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith).",
+     "Leaves out some of the band's best-known ballads (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith)."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero: Aerosmith (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Neversoft's own versions, in HD; the Xbox 360 version was patched to support Rock Band guitars (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith)."
+      ],
+      "cons": [
+       "Guitar Hero II and World Tour downloads do not work in it (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "verdict": "The version to pick for fans of the band.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero: Aerosmith (Wii, PS2 or PC/Mac)",
+      "platforms": [
+       "Wii",
+       "PS2",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The same setlist; the PS2 version accepts PS3 and Xbox 360 Guitar Hero and Rock Band guitars (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith)."
+      ],
+      "cons": [
+       "Ports by other studios; the PS2 version is standard definition."
+      ],
+      "verdict": "Only if that is the hardware you have.",
+      "avoid": null
+     }
+    ],
+    "skip": "A short, easy band game for Aerosmith fans; Guitar Hero: Metallica does the idea far better.",
+    "tips": [],
+    "fun_facts": [
+     "It sold more than 3.6 million copies by April 2010 despite its mixed reviews (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith)."
+    ],
+    "requires": "A guitar controller for the platform."
+   },
+   {
+    "game_id": 2669,
+    "best": {
+     "name": "Guitar Hero World Tour (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "World Tour turned Guitar Hero into a full band game, with drums, vocals and a Music Studio for composing songs that could be shared online through GHTunes (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour). Its drum kit has two raised cymbals and a kick pedal, and its downloadable songs carried forward: 152 of its 158 downloads can be imported into Guitar Hero 5 and Band Hero (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour). The PS3 and Xbox 360 versions are the best: both work with earlier Guitar Hero guitars and Rock Band instruments (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq). The Wii version was the first in the series to sell downloads on Wii but accepts only Guitar Hero guitars beyond its own instruments; the PS2 version uses pre-rendered venues and has no online song sharing (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour). Activision's multiplayer servers for World Tour have been shut down (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq). Guitar Hero 5 plays the same songs better, so World Tour now matters mainly as the source of the instruments.",
+    "pros": [
+     "The first Guitar Hero with drums and vocals, and a drum kit with cymbals that later games keep using.",
+     "Its songs and downloads can be imported into Guitar Hero 5 and Warriors of Rock (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour)."
+    ],
+    "cons": [
+     "Guitar Hero 5 improved the band format a year later with drop-in play and any instrument combination (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5).",
+     "Its online features, including song sharing and multiplayer, are gone (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero World Tour (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Work with all earlier Guitar Hero guitars on the same console and with Rock Band instruments (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq).",
+       "Purchased downloads can still be downloaded again (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "cons": [
+       "Rock Band drum kits show only four lanes and lack cymbals (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq).",
+       "The PS3 version shipped with in-game advertising (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero World Tour (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Mii Freestyle mode, a drum kit made wireless by the Wii Remote, and the first Wii Guitar Hero with downloadable songs, stored on an SD card (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour)."
+      ],
+      "cons": [
+       "Accepts only earlier Guitar Hero guitars, not Rock Band instruments (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq).",
+       "Its online features ran on Nintendo Wi-Fi Connection, closed since May 2014 (The Next Web, https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+      ],
+      "verdict": "A good Wii version, held back by the dead online service.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero World Tour (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Works with wired PS3 and Xbox 360 instruments and the original Rock Band instruments (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour)."
+      ],
+      "cons": [
+       "Pre-rendered venues, semi-transparent notes instead of the purple sustain line, and no online sharing of created songs (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour)."
+      ],
+      "verdict": "The weakest console version.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero World Tour (PC/Mac)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Works with PS3 instruments, and with Xbox 360 instruments through a wireless receiver, unofficially (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "cons": [
+       "Released by Aspyr in July 2009, months after the console versions (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_World_Tour)."
+      ],
+      "verdict": "Only for PC players with compatible instruments.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Guitar, drum kit and microphone for the full band; a guitar alone is enough for the career."
+   },
+   {
+    "game_id": 2674,
+    "best": {
+     "name": "Guitar Hero: Metallica (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "The band game done right: 49 master recordings, 28 by Metallica and 21 by bands they chose, on the World Tour engine with full band support and an Expert+ drum mode for a second bass pedal (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica). Critics found its difficulty better balanced than Guitar Hero III. Neversoft's PS3 and Xbox 360 versions are the ones to play; IGN called Budcat's PS2 version the weakest, with stuttering note highways and poor video compression, and the Wii version also suffers compressed video (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica). One catch: the PS2 and Wii discs include three Death Magnetic songs that were downloads on the HD consoles (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica), and those downloads can no longer be bought (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq). 39 of its songs can be imported into Warriors of Rock (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica).",
+    "pros": [
+     "One of the best setlists in the series, with a difficulty curve that suits every level (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica).",
+     "Expert+ drums with double bass for players who want One or Battery as Lars Ulrich plays them."
+    ],
+    "cons": [
+     "Fewer songs than World Tour at the same launch price, and a cartoon career story (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica)."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero: Metallica (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Neversoft's versions, without the PS2 version's stutter or the Wii's compressed video (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica).",
+       "39 songs can be imported into Warriors of Rock (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica)."
+      ],
+      "cons": [
+       "Three Death Magnetic songs that the PS2 and Wii discs include were downloads here, no longer sold (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica); (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero: Metallica (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Broken, Beat and Scarred, Cyanide and My Apocalypse are on the disc (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica)."
+      ],
+      "cons": [
+       "Compressed video and extras that are hard to view (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica)."
+      ],
+      "verdict": "A fair alternative with the three extra songs built in.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero: Metallica (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Includes the three Death Magnetic songs on the disc (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica)."
+      ],
+      "cons": [
+       "Stuttering on the note highway, poor video compression and unreadable tour and lyric sheets; IGN called it the weakest version (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica)."
+      ],
+      "verdict": "Avoid; stutter on the highway undermines a rhythm game.",
+      "avoid": "IGN reported stuttering on the note highway."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "The longest song is the Mercyful Fate medley, at about 11 minutes (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica)."
+    ],
+    "requires": "A guitar controller; a World Tour drum kit, plus a second pedal for Expert+, for drums."
+   },
+   {
+    "game_id": 2677,
+    "best": {
+     "name": "Guitar Hero: Smash Hits (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "Beenox's compilation of 48 songs from Guitar Hero, II, Encore, III and Aerosmith, now as master recordings (except two re-recordings and two live tracks) and charted for a full band on the World Tour engine (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits). It is the only way to play many Harmonix-era songs with drums and vocals, and the only way to hear them as original recordings. IGN said the PS2 version's graphics stutter was crippling, so the PS3 and Xbox 360 versions are the ones to buy (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits). 21 songs could be exported to Guitar Hero 5 and Band Hero for a fee (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits).",
+    "pros": [
+     "Classic Guitar Hero songs as master recordings with full band parts (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits)."
+    ],
+    "cons": [
+     "A full-price game that IGN called a clear example of milking the series, with some mixing problems and slider notes that make some hard passages easier (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits)."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero: Smash Hits (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "No PS2 stutter, and the 21 exportable songs can carry into Guitar Hero 5 and Band Hero (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits)."
+      ],
+      "cons": [
+       "Whether the export fee can still be paid now that downloads are delisted is unclear."
+      ],
+      "verdict": "The version to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero: Smash Hits (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "The same setlist and full band support (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits)."
+      ],
+      "cons": [
+       "Standard definition."
+      ],
+      "verdict": "Fine for Wii setups.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero: Smash Hits (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on the original hardware of most of these songs' first games."
+      ],
+      "cons": [
+       "Graphics stutter makes notes hard to hit even after recalibration (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "IGN found its stutter crippling."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Killer Queen's piano intro is tapped out on lead guitar (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Smash_Hits)."
+    ],
+    "requires": "A guitar controller; World Tour instruments for the full band."
+   },
+   {
+    "game_id": 2672,
+    "best": {
+     "name": "Guitar Hero 5 (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "The most refined band game in the series. Players can drop in and out mid-song, bands can be any mix of instruments (even four guitars), Party Play starts music straight away, and the RockFest modes mix up scoring for up to four local or eight online players (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5). It can also import World Tour downloads for free (all but six Jimi Hendrix songs) and songs from World Tour, Smash Hits and Band Hero for a fee, which made it the hub of a library (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5). The PS3, Xbox 360 and Wii versions have feature parity, and the Wii adds Mii Freestyle and a Nintendo DS Roadie Battle mode; the PS2 version by Budcat has none of drop-in play, online, downloads, RockFest or Challenges (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5). The PS3 and Xbox 360 versions get the nod for HD output and for downloads that can still be re-downloaded if already owned (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq).",
+    "pros": [
+     "Drop-in, drop-out play with any instrument combination makes it the best Guitar Hero for parties (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5).",
+     "Song challenges in the career give each track a goal beyond its star rating."
+    ],
+    "cons": [
+     "A broad, eclectic setlist with less hard rock than earlier games.",
+     "Imports and downloads depend on content that can no longer be bought (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero 5 (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The full feature set in HD; Xbox Live Avatars can be used as characters (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5).",
+       "Previously bought downloads and imports can still be downloaded again (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "cons": [
+       "The Xbox 360 version does not run on Xbox One (Wikipedia, https://en.wikipedia.org/wiki/List_of_Xbox_360_games_compatible_with_Xbox_One)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero 5 (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Feature parity with the HD versions, plus Mii Freestyle and Roadie Battle, where a Nintendo DS player sabotages the other team (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5)."
+      ],
+      "cons": [
+       "Online features ran on Nintendo Wi-Fi Connection, closed since May 2014 (The Next Web, https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today).",
+       "Standard definition."
+      ],
+      "verdict": "A strong alternative, especially for Roadie Battle with a DS.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero 5 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The on-disc setlist on PS2."
+      ],
+      "cons": [
+       "No drop-in play, online, downloads, RockFest or Challenges, and no multitap, so at most two guitars, one drum kit and one microphone (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_5)."
+      ],
+      "verdict": "Avoid; it removes what makes Guitar Hero 5 good.",
+      "avoid": "Missing the drop-in play and party features that define the game."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Guitar Hero or Rock Band instruments for the platform."
+   },
+   {
+    "game_id": 2679,
+    "best": {
+     "name": "DJ Hero (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "FreeStyleGames' spin-off swaps the guitar for a turntable controller with three stream buttons, a crossfader, an effects dial and a Euphoria button, and plays mash-ups made for the game, such as Jay-Z and Eminem mixes (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero). Ten mixes can be played alongside a guitarist. Critics praised the new style of play, the controller and the soundtrack, and criticised the multiplayer and the freestyle samples (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero). FreeStyleGames made the PS3 and Xbox 360 versions and Exient helped with Wii and PS2 (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero). The Wii version is well regarded, with a 9/10 from Worthplaying, though it has no quick play or practice mode (Worthplaying, https://worthplaying.com/article/2009/11/9/reviews/70052-wii-review-dj-hero). With no documented differences in content, the PS3 and Xbox 360 versions are recommended for HD output and for re-downloading owned mixes.",
+    "pros": [
+     "A genuinely different rhythm game with a well-made controller that flips for left-handed players (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero).",
+     "Mash-ups made for the game rather than licensed singles."
+    ],
+    "cons": [
+     "The crossfader has no centre detent and scratching on the inner button is imprecise (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero).",
+     "DJ Hero 2 improves almost every part of it."
+    ],
+    "versions": [
+     {
+      "name": "DJ Hero (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "FreeStyleGames' own versions in HD; owned downloads can still be downloaded again (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "cons": [
+       "Downloads such as the David Guetta mixes can no longer be bought (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "verdict": "The version to pick.",
+      "avoid": null
+     },
+     {
+      "name": "DJ Hero (Wii or PS2)",
+      "platforms": [
+       "Wii",
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The same turntable game, rated highly on Wii (Worthplaying, https://worthplaying.com/article/2009/11/9/reviews/70052-wii-review-dj-hero)."
+      ],
+      "cons": [
+       "The Wii version lacks quick play and practice modes (Worthplaying, https://worthplaying.com/article/2009/11/9/reviews/70052-wii-review-dj-hero); standard definition."
+      ],
+      "verdict": "Fine if it is the turntable you have.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It won Best Soundtrack at the 2009 Spike Video Game Awards, and Activision called it the highest-grossing new franchise of 2009 in North America (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero)."
+    ],
+    "requires": "The DJ Hero turntable controller."
+   },
+   {
+    "game_id": 2629,
+    "best": {
+     "name": "Guitar Hero: Warriors of Rock (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "The last Neversoft game and the end of the original series. Its Quest mode, narrated by Gene Simmons, has players recruit eight characters to fight the Beast, with Rush's 2112 as its widely praised centrepiece; the rest of the mode was found uneven, and the on-disc setlist of 93 songs leans hard toward metal (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock). Its strength is as the final library: downloads from World Tour, Guitar Hero 5, Smash Hits and Band Hero work in it, and 39 Guitar Hero: Metallica songs could be imported (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock). The Wii version scored highest with critics thanks to its Nintendo DS Roadie Battle mode (Metacritic 77, against 74 on PS3 and 72 on Xbox 360) (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock), but the PS3 and Xbox 360 versions remain the better choice today, because previously bought downloads can still be downloaded again there (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq) while the Wii's online services are closed.",
+    "pros": [
+     "Quickplay+ adds challenges to every song, and was often called the best mode (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock).",
+     "The 2112 segment and Megadeth's Sudden Death finale are highlights (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock)."
+    ],
+    "cons": [
+     "An uneven soundtrack aimed at long-time fans (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock).",
+     "Quest mode's narration and pacing were criticised (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock)."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero: Warriors of Rock (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "The biggest playable library in the series for anyone who already owns downloads, which can still be re-downloaded (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "cons": [
+       "Some players received faulty discs at launch, which Activision replaced (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock).",
+       "Not on the Xbox One backward compatibility list (Wikipedia, https://en.wikipedia.org/wiki/List_of_Xbox_360_games_compatible_with_Xbox_One)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero: Warriors of Rock (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Roadie Battle for up to four Nintendo DS players, which made it the best-reviewed version (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock)."
+      ],
+      "cons": [
+       "Online and downloads depended on Nintendo Wi-Fi Connection, closed in May 2014 (The Next Web, https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+      ],
+      "verdict": "Worth choosing for local play with DS owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Early copies came with Soundgarden's Telephantasm compilation, whose new song Black Rain was on the disc (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero:_Warriors_of_Rock)."
+    ],
+    "requires": "Guitar Hero or Rock Band instruments for the platform."
+   },
+   {
+    "game_id": 2680,
+    "best": {
+     "name": "DJ Hero 2 (PS3/Xbox 360)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "The better DJ Hero. Freestyle sections let you crossfade, scratch and sample freely with samples matched to each mix, vocals let a third player sing or rap, and the Empire career gives the setlists structure with boss battles across six venues (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero_2). It uses the same turntable and drops the first game's DJ vs Guitar mode. It came out on PS3, Xbox 360 and Wii; Nintendo Life gave the Wii version 9/10 and noted it was the first Wii instalment with a microphone, but it lost guitar support (Nintendo Life, https://www.nintendolife.com/games/wii/dj_hero_2/review). A free add-on made the first game's downloads playable in it (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero_2). The PS3 and Xbox 360 versions are recommended for HD output and re-downloadable content.",
+    "pros": [
+     "Freestyle sections give more expression than the first game (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero_2).",
+     "A more varied soundtrack and a structured career."
+    ],
+    "cons": [
+     "Vocals are the weakest part (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero_2)."
+    ],
+    "versions": [
+     {
+      "name": "DJ Hero 2 (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "HD output; owned downloads, including DJ Hero's, can still be downloaded again (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq)."
+      ],
+      "cons": [
+       "An Xbox 360 glitch at launch needed a patch (Wikipedia, https://en.wikipedia.org/wiki/DJ_Hero_2)."
+      ],
+      "verdict": "The version to pick.",
+      "avoid": null
+     },
+     {
+      "name": "DJ Hero 2 (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Rated 9/10 by Nintendo Life, with microphone support new to the Wii series (Nintendo Life, https://www.nintendolife.com/games/wii/dj_hero_2/review)."
+      ],
+      "cons": [
+       "Standard definition, and its online services are closed (The Next Web, https://thenextweb.com/news/nintendo-will-close-online-play-wi-fi-connection-service-ds-wii-today)."
+      ],
+      "verdict": "A good alternative for Wii turntable owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "The DJ Hero turntable controller."
+   },
+   {
+    "game_id": 9741,
+    "best": {
+     "name": "Guitar Hero Live (PS4/Xbox One)",
+     "platforms": [
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "FreeStyleGames' 2015 reboot replaced the five-fret guitar with a six-button one (two rows of three) and the cartoon bands with first-person video of real crowds. Its main attraction was GHTV, a streamed music video channel of hundreds of songs, which closed on 1 December 2018 and cut the game from 484 songs to the 42 on the disc; the iOS version, which streamed everything, was delisted (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live). It released on PS3, PS4, Xbox 360, Xbox One and Wii U, the Wii U version getting the best reviews, and it is not compatible with songs or instruments from earlier Guitar Hero games (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live). The guitar works only with the dongle for its own console family: a PS3 dongle does not work on PS4 or the reverse (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live). PS4 or Xbox One is the practical choice, since no version has any content the others lack.",
+    "pros": [
+     "The six-button layout gives chord shapes a real feel of fingering, and suits newcomers and experts differently from five frets.",
+     "Full-motion video crowds that cheer or turn on you depending on your play."
+    ],
+    "cons": [
+     "Only 42 songs remain since GHTV closed (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live).",
+     "Incompatible with every earlier Guitar Hero instrument and song (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+    ],
+    "versions": [
+     {
+      "name": "Guitar Hero Live (PS4/Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "On the most recent hardware the game shipped for, with the same 42 on-disc songs as every version (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+      ],
+      "cons": [
+       "Needs a Guitar Hero Live guitar with the matching dongle (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+      ],
+      "verdict": "The practical choice for the on-disc mode.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero Live (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The best-reviewed version, with a Metacritic score of 84 (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+      ],
+      "cons": [
+       "The same 42 songs since GHTV closed (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+      ],
+      "verdict": "Equal to the others today; pick it if it is the console you have.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero Live (PS3/Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The same on-disc songs (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+      ],
+      "cons": [
+       "A PS3 guitar dongle does not work on PS4 and the reverse, so instruments are tied to the console generation (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+      ],
+      "verdict": "Only if that console is what you have.",
+      "avoid": null
+     },
+     {
+      "name": "Guitar Hero Live (iOS)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Played with touch controls or a Bluetooth guitar (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+      ],
+      "cons": [
+       "Streamed every song from GHTV's servers and was delisted when they closed (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+      ],
+      "verdict": "No longer playable.",
+      "avoid": "Depended on the closed GHTV servers."
+     }
+    ],
+    "skip": "With GHTV closed in 2018, only 42 songs remain, and the game shares no instruments or songs with the rest of the series.",
+    "tips": [],
+    "fun_facts": [
+     "After a class action over the GHTV shutdown, Activision offered refunds in 2019 to people who had bought the game between December 2017 and January 2019 (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+    ],
+    "requires": "A Guitar Hero Live six-button guitar with the dongle for that console."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "There is no story, but release order shows how the instrument and the charts evolved. Guitar Hero teaches the basics on easy tiers; Guitar Hero II adds practice mode and Harmonix's best difficulty curve; Guitar Hero III switches to master recordings and pushes difficulty to its limit; Guitar Hero: Metallica brings drums and vocals with a better-balanced curve on the World Tour engine; Guitar Hero 5 perfects the band format with drop-in play; Warriors of Rock gathers everything into one library. DJ Hero and DJ Hero 2 are a separate instrument and can be slotted in anywhere. World Tour is left out because Guitar Hero 5 plays its songs and downloads better.",
+    "why": "The games worth playing, oldest first, each in its recommended version.",
+    "games": [
+     {
+      "game_id": 1285,
+      "note": "PS2."
+     },
+     {
+      "game_id": 2670,
+      "note": "Xbox 360, for the ten extra songs."
+     },
+     {
+      "game_id": 2671,
+      "note": "PS3 or Xbox 360."
+     },
+     {
+      "game_id": 2674,
+      "note": "A band game, but the best of them."
+     },
+     {
+      "game_id": 2672,
+      "note": null
+     },
+     {
+      "game_id": 2679,
+      "note": "Needs the turntable."
+     },
+     {
+      "game_id": 2629,
+      "note": null
+     },
+     {
+      "game_id": 2680,
+      "note": "Needs the turntable."
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Three games for a newcomer",
+    "why": "For someone with one console and limited space for plastic instruments: the best guitar-only game, the best band game and the best setlist.",
+    "games": [
+     {
+      "game_id": 2670,
+      "note": "Xbox 360; guitar only."
+     },
+     {
+      "game_id": 2672,
+      "note": "The best for groups."
+     },
+     {
+      "game_id": 2674,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "No Guitar Hero game has been re-released digitally, and downloadable songs for the classic games were withdrawn on 31 March 2014; owned songs can still be downloaded again on PS3 and Xbox 360 (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq). Buy discs and instruments for one console family and stick with it.",
+   "Xbox 360 Guitar Hero games do not run on Xbox One or Xbox Series consoles (Wikipedia, https://en.wikipedia.org/wiki/List_of_Xbox_360_games_compatible_with_Xbox_One), so an Xbox 360 is required.",
+   "World Tour, Guitar Hero 5 and Warriors of Rock guitars and drums work across those games on the same console, and the PS3 and Xbox 360 versions also accept Rock Band instruments; Guitar Hero Live's guitar works with nothing else (Activision Support, https://support.activision.com/articles/guitar-hero-classic-faq); (Wikipedia, https://en.wikipedia.org/wiki/Guitar_Hero_Live)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the import fees for Smash Hits, Band Hero and World Tour songs into Guitar Hero 5 and Warriors of Rock can still be paid on PS3 and Xbox 360 was not confirmed.",
+   "Whether Wii downloads for World Tour, Guitar Hero 5 and Warriors of Rock can still be downloaded again was not confirmed; the Wii's online service closed in May 2014.",
+   "Whether Guitar Hero Live and its guitar work on PS5 or Xbox Series consoles, and whether the game is still sold digitally, were not confirmed (the Xbox store page could not be checked).",
+   "Concrete differences between the PS3/Xbox 360 and Wii/PS2 versions of DJ Hero and DJ Hero 2 were not found beyond what is listed.",
+   "Whether the PS2 Guitar Hero games run on backward-compatible PS3 models with PS2 guitars was not checked.",
+   "Band Hero, Van Halen, the DS On Tour games, Guitar Hero Arcade, Mobile and Carabiner were left out as minor."
+  ]
+ }
+]
