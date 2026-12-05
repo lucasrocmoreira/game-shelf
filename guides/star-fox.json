@@ -1,0 +1,883 @@
+[
+ {
+  "format": 2,
+  "id": 771,
+  "franchise": "Star Fox",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "summary": "Nintendo's space-combat series about Fox McCloud's mercenary team defending the Lylat system from Andross. Its core is the rail shooter: Star Fox (1993) on SNES, the shelved Star Fox 2 (finished in 1995, released in 2017), and Star Fox 64 (1997), which the series has retold three times since: Star Fox 64 3D on 3DS, the Wii U's Star Fox Zero and the 2026 Switch 2 remake simply called Star Fox. Around that core sit experiments: Rare's Zelda-like Star Fox Adventures, Namco's on-foot Star Fox: Assault, the stylus-controlled strategy game Star Fox Command, the tower-defence spin-off Star Fox Guard, and a guest role in Ubisoft's Starlink. Stories are loosely linked: Star Fox 64, Adventures, Assault and Command form one timeline, while the SNES games and Zero stand apart.",
+  "evolution": [
+   {
+    "period": "1993-1995",
+    "title": "Super FX polygons",
+    "text": "Argonaut and Nintendo built Star Fox around the Super FX chip, the first cartridge to use it (https://www.nintendolife.com/reviews/2009/09/star_fox_retro). Star Fox 2 added a strategy map and the walker, but was shelved near completion as the N64 approached (https://www.nintendolife.com/news/2022/09/star-fox-2-made-its-debut-on-the-snes-classic-console-five-years-ago)."
+   },
+   {
+    "period": "1997",
+    "title": "The template",
+    "text": "Star Fox 64 set the form the series keeps returning to: branching routes, voiced radio chatter and the Rumble Pak bundled in the box (https://nintendolife.com/reviews/n64/star-fox-64)."
+   },
+   {
+    "period": "2002-2006",
+    "title": "Other studios, other genres",
+    "text": "Rare turned its Dinosaur Planet into Star Fox Adventures (https://www.gamesradar.com/games/action/star-fox-adventures-finally-hits-switch-2-today-and-im-willing-myself-to-believe-the-zelda-like-is-as-good-as-i-thought-it-was-when-i-was-12/), Namco made the mostly on-foot Assault (https://www.nintendolife.com/reviews/2010/09/star_fox_assault_retro), and Q-Games made the stylus-only DS game Command (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds)."
+   },
+   {
+    "period": "2011-2018",
+    "title": "Retellings and a lost game found",
+    "text": "Star Fox 64 3D remade the N64 game for 3DS (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review). Star Fox Zero and Star Fox Guard, made with PlatinumGames, built the Wii U pair around the GamePad (https://kotaku.com/star-fox-guard-the-kotaku-review-1772030176; https://www.gamespot.com/reviews/star-fox-zero-review/1900-6416412/). Star Fox 2 finally came out on the SNES Classic in 2017 (https://www.nintendolife.com/news/2022/09/star-fox-2-made-its-debut-on-the-snes-classic-console-five-years-ago), and Fox guest-starred in the Switch version of Starlink (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas)."
+   },
+   {
+    "period": "2019-2026",
+    "title": "Subscriptions and a full remake",
+    "text": "Switch Online added Star Fox 2 in 2019 (https://www.videogameschronicle.com/news/nintendo-adds-star-fox-2-to-switch-online-library) and Star Fox 64 with the N64 library in 2021 (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work). In June 2026 the Switch 2 remake Star Fox rebuilt Star Fox 64 (https://nintendolife.com/reviews/nintendo-switch-2/star-fox), and in September 2026 Star Fox Adventures joined the GameCube library on Switch 2 (https://www.videogameschronicle.com/news/star-fox-adventures-is-coming-to-switch-2s-gamecube-collection-today/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 8581,
+   "why": "The release order starts with the 1993 SNES game: about an hour per route, and the slow frame rate makes it a short history lesson rather than a slog. Players who only want one Star Fox should go straight to the 2026 remake of Star Fox 64, the series at its best."
+  },
+  "games": [
+   {
+    "game_id": 8581,
+    "best": {
+     "name": "Star Fox (Nintendo Switch Online, SNES)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 1993 original, called Starwing in Europe for licensing reasons, was the first game with Nintendo's Super FX chip, which let Argonaut Software build a polygon rail shooter on the SNES (https://www.nintendolife.com/reviews/2009/09/star_fox_retro). Fox and his three wingmen fly the Arwing through three routes of rising difficulty toward Andross, and the hardest route brings different boss forms (https://www.nintendolife.com/reviews/2009/09/star_fox_retro). It runs at a very low frame rate by modern standards (https://kotaku.com/star-fox-hack-boosts-its-notoriously-choppy-framerate-1848062643), and its flat-shaded polygons look primitive, but the speed of the levels and the music still carry it. Play it on Switch Online, where rewind helps on the third route.",
+    "pros": [
+     "Three routes give a real difficulty choice, and the third has extra boss forms (https://www.nintendolife.com/reviews/2009/09/star_fox_retro).",
+     "Hidden areas, such as the black hole in the asteroid fields, reward experimenting (https://www.nintendolife.com/reviews/2009/09/star_fox_retro)."
+    ],
+    "cons": [
+     "The frame rate is famously choppy, which makes dodging harder than it should be (https://kotaku.com/star-fox-hack-boosts-its-notoriously-choppy-framerate-1848062643).",
+     "Boost, brake and barrel roll timing takes practice, and the early 3D terrain is bland (https://www.nintendolife.com/reviews/2009/09/star_fox_retro)."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox (Nintendo Switch Online, SNES)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the SNES library of the base Switch Online tier, with hold-ZL+ZR rewind (https://www.nintendo.com/us/store/products/super-nintendo-entertainment-system-nintendo-classics-switch/).",
+       "Playable on Switch and Switch 2, with suspend points between sessions."
+      ],
+      "cons": [
+       "Needs a Switch Online membership; not sold on its own."
+      ],
+      "verdict": "The pick: the original game, with rewind for the hard route.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox / Starwing (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original Super FX cartridge (https://www.nintendolife.com/reviews/2009/09/star_fox_retro)."
+      ],
+      "cons": [
+       "The European Starwing cartridge is a 50Hz PAL release.",
+       "No saving; each route is played in one sitting."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox (SNES Classic Edition)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Included on Nintendo's 2017 mini console, which also unlocks Star Fox 2 (https://www.nintendolife.com/news/2022/09/star-fox-2-made-its-debut-on-the-snes-classic-console-five-years-ago)."
+      ],
+      "cons": [
+       "Discontinued hardware; the same game as on Switch Online without its online play."
+      ],
+      "verdict": "Fine if the mini console is already at hand.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "fun_facts": [
+     "The game was renamed Starwing in Europe because of a licensing issue over the name (https://www.nintendolife.com/reviews/2009/09/star_fox_retro)."
+    ]
+   },
+   {
+    "game_id": 2591,
+    "best": {
+     "name": "Star Fox (2026 remake, Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The 1997 N64 game is the series' template: seven missions per run picked from branching routes across the Lylat system, wingmen who need saving, full English voice acting for the radio chatter, and the Rumble Pak in the box (https://nintendolife.com/reviews/n64/star-fox-64). It exists as the N64 original (Lylat Wars in Europe), Virtual Console releases on Wii and Wii U, the 2011 3DS remake Star Fox 64 3D, a Switch Online N64 release, and the 2026 Switch 2 remake simply called Star Fox. The 2026 remake by Velan Studios is the best version: it keeps the same routes and unlock conditions (https://www.nintendolife.com/guides/star-fox-walkthrough-routes-map-alternate-paths-switch-2) while running at 60fps (https://multiplayer.it/notizie/star-fox-promosso-da-digital-foundry-e-uno-dei-giochi-visivamente-piu-belli-su-nintendo-switch-2.html), adding co-op, difficulty levels and modern controls, and it scored 9/10 at both Nintendo Life and Nintendo World Report (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review). Pick the N64 game on Switch Online instead if exact 1997 behaviour matters more than presentation.",
+    "pros": [
+     "Branching routes make each run different, and finding the hard route to the true ending is the long-term goal.",
+     "Voiced radio chatter from Falco, Peppy and Slippy gives the short campaign a lot of personality.",
+     "Arwing, Landmaster and Blue-Marine stages, plus all-range dogfights against Star Wolf."
+    ],
+    "cons": [
+     "One run takes about an hour; the value is in replaying for routes and medals.",
+     "The Blue-Marine stage (Aquas) is weaker than the Arwing stages."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox (2026 remake, Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "A full rebuild of every stage rather than a touch-up: Nintendo Life calls it a ground-up reimagining of each locale, with new cutscenes, a new prologue showing Pigma's betrayal of James McCloud and a new voice cast (https://nintendolife.com/reviews/nintendo-switch-2/star-fox).",
+       "Digital Foundry measured a locked 60fps at around 1080p with very fast loading (https://multiplayer.it/notizie/star-fox-promosso-da-digital-foundry-e-uno-dei-giochi-visivamente-piu-belli-su-nintendo-switch-2.html); the N64 original runs far lower and choppier.",
+       "Modern options: third-person or cockpit view, simplified or classic button layouts, motion aiming, Joy-Con 2 mouse controls and support for the Switch Online N64 controller (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://www.nintendo.com/us/store/products/star-fox-switch-2/).",
+       "Easy, Normal and Expert difficulties, a Challenge Mode with stage objectives that unlocks Holoviewer lore logs, and a map that shows what each alternate route needs (https://www.nintendo.com/us/store/products/star-fox-switch-2/; https://nintendolife.com/reviews/nintendo-switch-2/star-fox).",
+       "A second player can join the whole campaign on the guns, and Battle Mode is online four-against-four; a free update on 29 September 2026 added four-player split-screen and the Katina, Sector X and Venom arenas (https://www.nintendo.com/us/store/products/star-fox-switch-2/; https://www.videogameschronicle.com/news/star-fox-is-getting-a-free-update-with-4-player-split-screen-and-more/).",
+       "The routes and branching structure are kept: the same 15 stages and the same unlock conditions as the N64 game (https://www.nintendolife.com/guides/star-fox-walkthrough-routes-map-alternate-paths-switch-2)."
+      ],
+      "cons": [
+       "Reviewers call it Star Fox 64 again with a story just as brief; it adds no new campaign stages (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://wccftech.com/review/star-fox-switch-2-review-buttery-60fps-faithful-remake/).",
+       "Small design changes trip up veterans: boss weak points flash less, some layouts such as Corneria are busier, the Blue-Marine and Landmaster handle differently, and the credits only roll after the true ending (https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review).",
+       "Switch 2 only, and online Battle Mode needs a Switch Online membership (https://www.nintendo.com/us/store/products/star-fox-switch-2/)."
+      ],
+      "verdict": "The pick for almost everyone: the same routes and set pieces at 60fps, with checkpoints, difficulty levels, co-op and a modern presentation.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 (Nintendo Switch Online + Expansion Pack, N64)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The untouched 1997 game, with its original voice cast and exact boss patterns, in the N64 library of the Expansion Pack tier (https://www.inverse.com/gaming/best-n64-games-switch-star-fox-64).",
+       "In Europe, Nintendo said the N64 library runs as 60Hz English versions, so the slower 50Hz Lylat Wars release is not forced on PAL players (https://www.nintendolife.com/news/2021/10/nintendo-switch-online-n64-games-will-be-60hz-in-europe-after-all).",
+       "Rumble works with Nintendo's wireless N64 controller for Switch, which Nintendo advertised with Star Fox 64 in mind (https://www.inverse.com/gaming/best-n64-games-switch-star-fox-64)."
+      ],
+      "cons": [
+       "Players reported frame-rate problems with Star Fox 64 when the N64 library launched in October 2021 (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work).",
+       "Default button mapping on a Switch pad is confusing and not explained in the game (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work)."
+      ],
+      "verdict": "For purists who want the 1997 game exactly as it was, ideally with the N64 controller for Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 3D (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Redone graphics and stereoscopic 3D without a noticeable frame-rate drop, much sharper than the N64 game (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "Two versions of the campaign: '3DS mode', with a sturdier ship and less aggressive enemies and optional gyro steering, and 'N64 mode', which keeps the original challenge (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review).",
+       "Four-player Battle Mode with new items, playable with one cartridge through Download Play, with the 3DS camera showing each player's face (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/)."
+      ],
+      "cons": [
+       "No online play and no new missions (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "Gyro steering only works well with the 3D effect off and was called a curiosity by GameSpot (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "The 3DS eShop has closed, so today it is a cartridge-only purchase."
+      ],
+      "verdict": "Still the best handheld version on older hardware, and its 3DS mode was the easiest way into the game until 2026.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 / Lylat Wars (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, sold with the Rumble Pak, whose feedback became part of the game's identity (https://nintendolife.com/reviews/n64/star-fox-64).",
+       "The PAL release, Lylat Wars, has an option to replace the English voices with Lylat 'babble' (https://nintendolife.com/reviews/n64/star-fox-64)."
+      ],
+      "cons": [
+       "PAL Lylat Wars runs at 50Hz, the slower speed Nintendo avoided for Europe on Switch Online (https://www.nintendolife.com/news/2021/10/nintendo-switch-online-n64-games-will-be-60hz-in-europe-after-all).",
+       "Second-hand only, at collector prices for a boxed copy with the Rumble Pak."
+      ],
+      "verdict": "For collectors with the hardware and a Rumble Pak.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 (Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "A faithful emulation of the N64 game with a solid frame rate, according to a Wii review (https://www.digitallydownloaded.net/?p=51000)."
+      ],
+      "cons": [
+       "No longer sold, as the Wii Shop and Wii U eShop have closed; playable only where already downloaded."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The route to the true ending: Corneria (save Falco, then fly under all the stone arches to follow him through the waterfall), Sector Y (more than 100 hits), Aquas, Zoness (destroy every searchlight), Sector Z (protect the Great Fox from every missile), Area 6, then Venom 2 and the fight with Star Wolf before the real Andross. The same route works in the N64 game and the 2026 remake (https://www.videogameschronicle.com/guide/star-fox-true-ending-route/).",
+     "In the 2026 remake, red arrows on the map mark alternate exits; once unlocked, you can still choose the normal exit, and every cleared stage can be replayed on its own (https://www.nintendolife.com/guides/star-fox-walkthrough-routes-map-alternate-paths-switch-2).",
+     "In the 2026 remake, Expert difficulty unlocks after earning every medal (https://www.nintendo.com/us/store/products/star-fox-switch-2/)."
+    ],
+    "fun_facts": [
+     "European N64 copies were called Lylat Wars and offered a 'Lylat babble' option instead of English voices (https://nintendolife.com/reviews/n64/star-fox-64)."
+    ]
+   },
+   {
+    "game_id": 2686,
+    "best": {
+     "name": "Star Fox Adventures (Nintendo Classics: GameCube, Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Rare's last Nintendo game began as an original project called Dinosaur Planet and was turned into a Star Fox game at Shigeru Miyamoto's suggestion (https://www.gamesradar.com/games/action/star-fox-adventures-finally-hits-switch-2-today-and-im-willing-myself-to-believe-the-zelda-like-is-as-good-as-i-thought-it-was-when-i-was-12/). The result is a Zelda-style action-adventure on foot with a staff, puzzles and dungeons on Dinosaur Planet, with only short Arwing sections, so it divides series fans (https://www.gamesradar.com/games/action/star-fox-adventures-finally-hits-switch-2-today-and-im-willing-myself-to-believe-the-zelda-like-is-as-good-as-i-thought-it-was-when-i-was-12/). It was one of the best-looking GameCube games. Since 9 September 2026 it has been in the GameCube library on Switch 2, which needs the Expansion Pack (https://www.videogameschronicle.com/news/star-fox-adventures-is-coming-to-switch-2s-gamecube-collection-today/), and Nintendo Life reports a widescreen option there (https://www.nintendolife.com/news/2026/09/psa-you-can-play-star-fox-adventures-in-widescreen-mode-on-switch-2).",
+    "pros": [
+     "Detailed fur, water and lighting that were showpieces on GameCube.",
+     "A full adventure of dungeons, staff upgrades and puzzles, far longer than any other Star Fox."
+    ],
+    "cons": [
+     "Very little flying; the Arwing sections are short links between areas.",
+     "Long-standing criticism from series fans that it is a Star Fox game in name only (https://www.gamesradar.com/games/action/star-fox-adventures-finally-hits-switch-2-today-and-im-willing-myself-to-believe-the-zelda-like-is-as-good-as-i-thought-it-was-when-i-was-12/)."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox Adventures (Nintendo Classics: GameCube, Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Added to the GameCube library on Switch 2 on 9 September 2026 (https://www.videogameschronicle.com/news/star-fox-adventures-is-coming-to-switch-2s-gamecube-collection-today/).",
+       "Can be played in widescreen (https://www.nintendolife.com/news/2026/09/psa-you-can-play-star-fox-adventures-in-widescreen-mode-on-switch-2)."
+      ],
+      "cons": [
+       "Switch 2 only, and needs the Switch Online + Expansion Pack tier (https://www.videogameschronicle.com/news/star-fox-adventures-is-coming-to-switch-2s-gamecube-collection-today/)."
+      ],
+      "verdict": "The pick: the GameCube game on current hardware, with no need for the old disc or console.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox Adventures (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original disc; also plays on the original Wii, which runs GameCube games."
+      ],
+      "cons": [
+       "Second-hand only, and limited to 480i/480p output."
+      ],
+      "verdict": "For collectors with a GameCube or early Wii.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Nintendo Switch 2 and the Switch Online + Expansion Pack membership for the recommended version."
+   },
+   {
+    "game_id": 3243,
+    "best": {
+     "name": "Star Fox: Assault (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "Namco's 2005 sequel puts Fox back in the Arwing, but only three of its ten missions are on-rails flying; the rest are third-person shooting on foot and in the Landmaster (https://www.nintendolife.com/reviews/2010/09/star_fox_assault_retro). The Arwing stages are good and the four-player battle mode, with configurable weapons and vehicles, is fun with friends, but the on-foot aiming is clumsy (https://www.nintendolife.com/reviews/2010/09/star_fox_assault_retro). It only exists on GameCube.",
+    "pros": [
+     "The Arwing missions handle well, and the Landmaster sections are the best of the ground stages (https://www.nintendolife.com/reviews/2010/09/star_fox_assault_retro).",
+     "Four-player split-screen battles with rules, stages, weapons and vehicles to set (https://www.nintendolife.com/reviews/2010/09/star_fox_assault_retro)."
+    ],
+    "cons": [
+     "Most missions are on foot, with cumbersome aiming and weak level design (https://www.nintendolife.com/reviews/2010/09/star_fox_assault_retro).",
+     "Short: ten missions (https://www.nintendolife.com/reviews/2010/09/star_fox_assault_retro)."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox: Assault (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; it also runs on the original Wii, which plays GameCube discs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Earning a silver medal on every mission unlocks Namco's arcade shooter Xevious (https://www.nintendolife.com/reviews/2010/09/star_fox_assault_retro)."
+    ]
+   },
+   {
+    "game_id": 20556,
+    "best": {
+     "name": "Star Fox Command (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Q-Games' 2006 DS game revives Star Fox 2's ideas: you draw flight paths for your ships on a strategy map, then fight in all-range battles flown entirely with the stylus (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds). The story branches into several paths and endings (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds). The touch controls and occasional difficulty spikes put many off (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds). Play it on the DS cartridge: the Wii U Virtual Console release lost the multiplayer and the stylus controls fit the GamePad badly.",
+    "pros": [
+     "Branching story with several endings encourages replays (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds).",
+     "Drawing flight paths for several ships on the map adds planning between dogfights (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds)."
+    ],
+    "cons": [
+     "Stylus-only controls, including the barrel roll, feel finicky (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds).",
+     "The strategy layer is poorly explained, and the voice acting of 64 is replaced by gibberish sounds (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds)."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox Command (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "The original two-screen layout the controls were designed for.",
+       "Keeps the multiplayer mode, which the Wii U release dropped (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds)."
+      ],
+      "cons": [
+       "Second-hand cartridge only; also plays on a 3DS."
+      ],
+      "verdict": "The pick: the game as designed, on a DS or 3DS.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox Command (Virtual Console, Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released on the Wii U eShop in 2015 (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds)."
+      ],
+      "cons": [
+       "No multiplayer; the GamePad sometimes misread stylus inputs, and the image looks pixelated and dull on a TV (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds).",
+       "The Wii U eShop has closed, so only existing downloads remain."
+      ],
+      "verdict": "Superseded by the DS cartridge.",
+      "avoid": "Lost multiplayer and handles the touch-only controls worse than a DS (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_command_ds)."
+     }
+    ],
+    "skip": null,
+    "requires": "A DS or 3DS; the whole game is played with the stylus."
+   },
+   {
+    "game_id": 6890,
+    "best": {
+     "name": "Star Fox (2026 remake, Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The 2011 3DS remake of Star Fox 64 keeps the N64 game's missions and routes and adds new graphics, stereoscopic 3D, a gentler '3DS mode' with optional gyro steering next to the original 'N64 mode', and a local Battle Mode for four over Download Play (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/). It adds no new missions and no online play (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review). The full comparison is in the Star Fox 64 entry: the 2026 Switch 2 remake now does everything this version did better, so play that unless a 3DS is the only option.",
+    "pros": [
+     "The choice between an easier 3DS mode and the original N64 balance (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review).",
+     "Clean, sharp visuals with a subtle 3D effect (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review)."
+    ],
+    "cons": [
+     "No new missions and no online play (https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+     "Gyro steering is a novelty (https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/)."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox (2026 remake, Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "A full rebuild of every stage rather than a touch-up: Nintendo Life calls it a ground-up reimagining of each locale, with new cutscenes, a new prologue showing Pigma's betrayal of James McCloud and a new voice cast (https://nintendolife.com/reviews/nintendo-switch-2/star-fox).",
+       "Digital Foundry measured a locked 60fps at around 1080p with very fast loading (https://multiplayer.it/notizie/star-fox-promosso-da-digital-foundry-e-uno-dei-giochi-visivamente-piu-belli-su-nintendo-switch-2.html); the N64 original runs far lower and choppier.",
+       "Modern options: third-person or cockpit view, simplified or classic button layouts, motion aiming, Joy-Con 2 mouse controls and support for the Switch Online N64 controller (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://www.nintendo.com/us/store/products/star-fox-switch-2/).",
+       "Easy, Normal and Expert difficulties, a Challenge Mode with stage objectives that unlocks Holoviewer lore logs, and a map that shows what each alternate route needs (https://www.nintendo.com/us/store/products/star-fox-switch-2/; https://nintendolife.com/reviews/nintendo-switch-2/star-fox).",
+       "A second player can join the whole campaign on the guns, and Battle Mode is online four-against-four; a free update on 29 September 2026 added four-player split-screen and the Katina, Sector X and Venom arenas (https://www.nintendo.com/us/store/products/star-fox-switch-2/; https://www.videogameschronicle.com/news/star-fox-is-getting-a-free-update-with-4-player-split-screen-and-more/).",
+       "The routes and branching structure are kept: the same 15 stages and the same unlock conditions as the N64 game (https://www.nintendolife.com/guides/star-fox-walkthrough-routes-map-alternate-paths-switch-2)."
+      ],
+      "cons": [
+       "Reviewers call it Star Fox 64 again with a story just as brief; it adds no new campaign stages (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://wccftech.com/review/star-fox-switch-2-review-buttery-60fps-faithful-remake/).",
+       "Small design changes trip up veterans: boss weak points flash less, some layouts such as Corneria are busier, the Blue-Marine and Landmaster handle differently, and the credits only roll after the true ending (https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review).",
+       "Switch 2 only, and online Battle Mode needs a Switch Online membership (https://www.nintendo.com/us/store/products/star-fox-switch-2/)."
+      ],
+      "verdict": "The pick for almost everyone: the same routes and set pieces at 60fps, with checkpoints, difficulty levels, co-op and a modern presentation.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 (Nintendo Switch Online + Expansion Pack, N64)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The untouched 1997 game, with its original voice cast and exact boss patterns, in the N64 library of the Expansion Pack tier (https://www.inverse.com/gaming/best-n64-games-switch-star-fox-64).",
+       "In Europe, Nintendo said the N64 library runs as 60Hz English versions, so the slower 50Hz Lylat Wars release is not forced on PAL players (https://www.nintendolife.com/news/2021/10/nintendo-switch-online-n64-games-will-be-60hz-in-europe-after-all).",
+       "Rumble works with Nintendo's wireless N64 controller for Switch, which Nintendo advertised with Star Fox 64 in mind (https://www.inverse.com/gaming/best-n64-games-switch-star-fox-64)."
+      ],
+      "cons": [
+       "Players reported frame-rate problems with Star Fox 64 when the N64 library launched in October 2021 (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work).",
+       "Default button mapping on a Switch pad is confusing and not explained in the game (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work)."
+      ],
+      "verdict": "For purists who want the 1997 game exactly as it was, ideally with the N64 controller for Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 3D (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Redone graphics and stereoscopic 3D without a noticeable frame-rate drop, much sharper than the N64 game (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "Two versions of the campaign: '3DS mode', with a sturdier ship and less aggressive enemies and optional gyro steering, and 'N64 mode', which keeps the original challenge (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review).",
+       "Four-player Battle Mode with new items, playable with one cartridge through Download Play, with the 3DS camera showing each player's face (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/)."
+      ],
+      "cons": [
+       "No online play and no new missions (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "Gyro steering only works well with the 3D effect off and was called a curiosity by GameSpot (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "The 3DS eShop has closed, so today it is a cartridge-only purchase."
+      ],
+      "verdict": "Still the best handheld version on older hardware, and its 3DS mode was the easiest way into the game until 2026.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 / Lylat Wars (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, sold with the Rumble Pak, whose feedback became part of the game's identity (https://nintendolife.com/reviews/n64/star-fox-64).",
+       "The PAL release, Lylat Wars, has an option to replace the English voices with Lylat 'babble' (https://nintendolife.com/reviews/n64/star-fox-64)."
+      ],
+      "cons": [
+       "PAL Lylat Wars runs at 50Hz, the slower speed Nintendo avoided for Europe on Switch Online (https://www.nintendolife.com/news/2021/10/nintendo-switch-online-n64-games-will-be-60hz-in-europe-after-all).",
+       "Second-hand only, at collector prices for a boxed copy with the Rumble Pak."
+      ],
+      "verdict": "For collectors with the hardware and a Rumble Pak.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 (Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "A faithful emulation of the N64 game with a solid frame rate, according to a Wii review (https://www.digitallydownloaded.net/?p=51000)."
+      ],
+      "cons": [
+       "No longer sold, as the Wii Shop and Wii U eShop have closed; playable only where already downloaded."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": "Superseded by the 2026 Star Fox remake on Switch 2, which covers the same campaign at 60fps with more options; worth it only as the handheld version on a 3DS.",
+    "requires": null
+   },
+   {
+    "game_id": 19687,
+    "best": {
+     "name": "Star Fox Guard (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "A tower-defence spin-off first shown as Project Guard at E3 2014 and made by Nintendo with PlatinumGames (https://kotaku.com/star-fox-guard-the-kotaku-review-1772030176). Slippy's uncle Grippy hires you to defend his mining bases: you watch twelve security cameras on the TV, switch between them on the GamePad map and shoot robots before they reach the core (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_guard). It has 100 stages and a mode for building and sharing attack waves (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_guard). It came as a second disc with boxed Star Fox Zero and was also sold on the eShop (https://kotaku.com/star-fox-guard-the-kotaku-review-1772030176). Nintendo Life liked it more than Zero, but it is a Wii U-only curiosity.",
+    "pros": [
+     "A good use of the GamePad: twelve camera feeds on the TV, a map in your hands (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_guard).",
+     "100 stages, half of them harder extras (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_guard; https://kotaku.com/star-fox-guard-the-kotaku-review-1772030176)."
+    ],
+    "cons": [
+     "Little variety, and watching twelve small feeds is tiring in long sessions (https://www.nintendolife.com/reviews/wiiu-eshop/star_fox_guard).",
+     "Not really a Star Fox game beyond the setting."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox Guard (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; it came on a second disc with boxed Star Fox Zero (https://kotaku.com/star-fox-guard-the-kotaku-review-1772030176).",
+      "avoid": null
+     }
+    ],
+    "skip": "A Wii U-only spin-off built around the GamePad; fine to skip unless a Wii U is at hand.",
+    "requires": "Wii U with its GamePad."
+   },
+   {
+    "game_id": 11196,
+    "best": {
+     "name": "Star Fox Zero (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "Nintendo and PlatinumGames' 2016 Wii U game retells Star Fox 64 again, with familiar stages, the Walker transformation from Star Fox 2, a Gyrowing helicopter and a Landmaster that turns into a jet (https://www.gamespot.com/reviews/star-fox-zero-review/1900-6416412/; https://www.nintendolife.com/reviews/wiiu/star_fox_zero). Its defining feature is the control scheme: you fly with the sticks while aiming by moving the GamePad, which shows a separate cockpit view, and the third-person reticle on the TV is unreliable (https://www.gamespot.com/reviews/star-fox-zero-review/1900-6416412/). Some players click with it; many did not. It exists only on Wii U, so most readers are better served by the 2026 remake of Star Fox 64.",
+    "pros": [
+     "Aiming independently of the ship's direction allows strafing runs that no other Star Fox does (https://www.gamespot.com/reviews/star-fox-zero-review/1900-6416412/).",
+     "Fox and Falco amiibo unlock a retro Arwing modelled on Star Fox 2 and a black Arwing (https://www.nintendolife.com/reviews/wiiu/star_fox_zero)."
+    ],
+    "cons": [
+     "Steep learning curve, constant switching between TV and GamePad (https://www.gamespot.com/reviews/star-fox-zero-review/1900-6416412/; https://www.nintendolife.com/reviews/wiiu/star_fox_zero).",
+     "Mostly a retread of Star Fox 64's stages and bosses, and short (https://www.gamespot.com/reviews/star-fox-zero-review/1900-6416412/; https://www.nintendolife.com/reviews/wiiu/star_fox_zero).",
+     "Co-op only splits flying and shooting, and the second player's laser is weak (https://www.nintendolife.com/reviews/wiiu/star_fox_zero)."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox Zero (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version. Retail copies came with Star Fox Guard on a second disc (https://kotaku.com/star-fox-guard-the-kotaku-review-1772030176).",
+      "avoid": null
+     }
+    ],
+    "skip": "Wii U only, and its GamePad controls divide players; its story is another retelling of Star Fox 64, which the 2026 remake covers better.",
+    "requires": "Wii U with its GamePad (gyro aiming is part of the design).",
+    "tips": [
+     "The minus button swaps which screen shows the cockpit view, and Y re-centres the crosshair (https://www.nintendolife.com/reviews/wiiu/star_fox_zero)."
+    ]
+   },
+   {
+    "game_id": 9674,
+    "best": {
+     "name": "Star Fox 2 (Nintendo Switch Online, SNES)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Argonaut's sequel was nearly finished by 1995 but shelved as Nintendo moved to the N64 (https://www.nintendolife.com/news/2022/09/star-fox-2-made-its-debut-on-the-snes-classic-console-five-years-ago). It finally came out on the SNES Classic Edition in 2017 and on Switch Online on 12 December 2019 (https://www.nintendolife.com/news/2022/09/star-fox-2-made-its-debut-on-the-snes-classic-console-five-years-ago; https://www.videogameschronicle.com/news/nintendo-adds-star-fox-2-to-switch-online-library). Instead of fixed routes, you move ships around a real-time strategy map of the Lylat system, intercepting missiles and carriers before Corneria's damage meter reaches 100 percent, and your Arwing can turn into a walker (https://www.nintendolife.com/reviews/snes/star_fox_2). Six pilots are playable, including newcomers Miyu and Fay (https://gamesradar.com/star-fox-2-review). A normal run lasts about 45 minutes and the frame rate is often jerky (https://www.nintendolife.com/reviews/snes/star_fox_2). Its ideas reappeared in Star Fox 64, Command and Zero.",
+    "pros": [
+     "A strategy layer that makes each run play out differently (https://www.nintendolife.com/reviews/snes/star_fox_2).",
+     "Walker mode, upgradable blasters and hidden medals (https://www.nintendolife.com/reviews/snes/star_fox_2)."
+    ],
+    "cons": [
+     "Short on Normal; Hard mode is where the challenge is (https://www.nintendolife.com/reviews/snes/star_fox_2).",
+     "Choppy frame rate and a small play window (https://www.nintendolife.com/reviews/snes/star_fox_2; https://gamesradar.com/star-fox-2-review).",
+     "Loses the tight set pieces of the first game (https://www.nintendolife.com/reviews/snes/star_fox_2)."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox 2 (Nintendo Switch Online, SNES)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Available from the start, with no unlock, since 12 December 2019 (https://www.videogameschronicle.com/news/nintendo-adds-star-fox-2-to-switch-online-library).",
+       "Rewind with ZL+ZR (https://www.nintendo.com/us/store/products/super-nintendo-entertainment-system-nintendo-classics-switch/)."
+      ],
+      "cons": [
+       "Needs a Switch Online membership."
+      ],
+      "verdict": "The pick: the easiest way to play it today.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 2 (SNES Classic Edition)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Its first official release, in 2017, with a digital manual (https://www.nintendolife.com/news/2022/09/star-fox-2-made-its-debut-on-the-snes-classic-console-five-years-ago)."
+      ],
+      "cons": [
+       "Has to be unlocked by playing the first Star Fox on the mini console first.",
+       "The console is discontinued."
+      ],
+      "verdict": "Fine if the mini console is already at hand.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "fun_facts": [
+     "It stayed unreleased for 22 years: finished in 1995, it came out only on the SNES Classic in 2017 (https://www.nintendolife.com/news/2022/09/star-fox-2-made-its-debut-on-the-snes-classic-console-five-years-ago)."
+    ]
+   },
+   {
+    "game_id": 317065,
+    "best": {
+     "name": "Starlink: Battle for Atlas (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Ubisoft's 2018 open-world space game is built around toy ships that clip onto the controller, though it can also be played fully digitally (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas). It is not a Star Fox game, but the Switch version adds Fox McCloud, his Arwing and exclusive missions in which the team chases Wolf, with its own cutscenes and music arrangements (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas; https://nintendoworldreport.com/review/48652/starlink-battle-for-atlas-switch-review). The planets are fun to fly across, but the loop of outposts and bosses repeats after about 15 hours (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas).",
+    "pros": [
+     "Seamless flight from space to planet surfaces, and modular ships and weapons (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas).",
+     "On Switch, a well-handled Star Fox crossover (https://nintendoworldreport.com/review/48652/starlink-battle-for-atlas-switch-review)."
+    ],
+    "cons": [
+     "Repetitive mission loop and a clichéd story (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas).",
+     "Difficulty that nudges players toward buying more ships (https://nintendoworldreport.com/review/48652/starlink-battle-for-atlas-switch-review)."
+    ],
+    "versions": [
+     {
+      "name": "Starlink: Battle for Atlas (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The only version with Fox McCloud, the Arwing and the Star Fox missions (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas).",
+       "The Deluxe digital edition unlocks all six ships, seven pilots and twelve weapons from the start, and digital play works in handheld mode (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas).",
+       "Split-screen co-op in docked mode (https://nintendoworldreport.com/review/48652/starlink-battle-for-atlas-switch-review)."
+      ],
+      "cons": [
+       "Visual compromises against the other consoles: lower-detail areas and rough edges on some assets (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas).",
+       "Toy play needs docked or tabletop mode, and the physical starter pack unlocks only two pilots and two ships (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas).",
+       "Split-screen resolution drops noticeably, and player two is tethered to player one (https://nintendoworldreport.com/review/48652/starlink-battle-for-atlas-switch-review)."
+      ],
+      "verdict": "The pick for Star Fox fans: the content that ties it to this series is here only.",
+      "avoid": null
+     },
+     {
+      "name": "Starlink: Battle for Atlas (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Better-looking than the Switch version (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas)."
+      ],
+      "cons": [
+       "No Star Fox content (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas)."
+      ],
+      "verdict": "Only for players who don't care about the Star Fox link.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Skip the toys: the digital editions, Deluxe above all, unlock more ships and weapons than the physical starter pack and work in handheld mode (https://nintendolife.com/reviews/nintendo-switch/starlink_battle_for_atlas)."
+    ]
+   },
+   {
+    "game_id": 400709,
+    "best": {
+     "name": "Star Fox (2026 remake, Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "The Switch 2 remake of Star Fox 64, released on 25 June 2026 and developed by Velan Studios for Nintendo (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review). It keeps the N64 game's stages, routes and unlock conditions (https://www.nintendolife.com/guides/star-fox-walkthrough-routes-map-alternate-paths-switch-2) but rebuilds every location, rewrites and re-voices the story with a new prologue, reinterprets Fox, Slippy and Star Wolf closer to later games, and adds a Challenge Mode, a Holoviewer of lore logs, campaign co-op and online Battle Mode (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review; https://www.nintendo.com/us/store/products/star-fox-switch-2/). Digital Foundry found a steady 60fps at around 1080p (https://multiplayer.it/notizie/star-fox-promosso-da-digital-foundry-e-uno-dei-giochi-visivamente-piu-belli-su-nintendo-switch-2.html). Reviewers praised it but called it a safe remake (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://wccftech.com/review/star-fox-switch-2-review-buttery-60fps-faithful-remake/). It is the recommended way to play Star Fox 64; the full comparison with the N64, Virtual Console, Switch Online and 3DS versions is in the Star Fox 64 entry and repeated here.",
+    "pros": [
+     "Stages and bosses rebuilt with a lot of detail, such as a burning Corneria, at 60fps (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://multiplayer.it/notizie/star-fox-promosso-da-digital-foundry-e-uno-dei-giochi-visivamente-piu-belli-su-nintendo-switch-2.html).",
+     "A voice cast and new cutscenes that make the bad-ending route a deliberate story choice (https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review; https://nintendolife.com/reviews/nintendo-switch-2/star-fox).",
+     "Co-op for the whole campaign and Battle Mode online and, since the 29 September 2026 update, in split-screen (https://www.nintendo.com/us/store/products/star-fox-switch-2/; https://www.videogameschronicle.com/news/star-fox-is-getting-a-free-update-with-4-player-split-screen-and-more/)."
+    ],
+    "cons": [
+     "Still a short campaign over the same stages; no new missions (https://nintendolife.com/reviews/nintendo-switch-2/star-fox).",
+     "Challenges sit in a separate mode, and online Battle Mode has little progression (https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review)."
+    ],
+    "versions": [
+     {
+      "name": "Star Fox (2026 remake, Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "A full rebuild of every stage rather than a touch-up: Nintendo Life calls it a ground-up reimagining of each locale, with new cutscenes, a new prologue showing Pigma's betrayal of James McCloud and a new voice cast (https://nintendolife.com/reviews/nintendo-switch-2/star-fox).",
+       "Digital Foundry measured a locked 60fps at around 1080p with very fast loading (https://multiplayer.it/notizie/star-fox-promosso-da-digital-foundry-e-uno-dei-giochi-visivamente-piu-belli-su-nintendo-switch-2.html); the N64 original runs far lower and choppier.",
+       "Modern options: third-person or cockpit view, simplified or classic button layouts, motion aiming, Joy-Con 2 mouse controls and support for the Switch Online N64 controller (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://www.nintendo.com/us/store/products/star-fox-switch-2/).",
+       "Easy, Normal and Expert difficulties, a Challenge Mode with stage objectives that unlocks Holoviewer lore logs, and a map that shows what each alternate route needs (https://www.nintendo.com/us/store/products/star-fox-switch-2/; https://nintendolife.com/reviews/nintendo-switch-2/star-fox).",
+       "A second player can join the whole campaign on the guns, and Battle Mode is online four-against-four; a free update on 29 September 2026 added four-player split-screen and the Katina, Sector X and Venom arenas (https://www.nintendo.com/us/store/products/star-fox-switch-2/; https://www.videogameschronicle.com/news/star-fox-is-getting-a-free-update-with-4-player-split-screen-and-more/).",
+       "The routes and branching structure are kept: the same 15 stages and the same unlock conditions as the N64 game (https://www.nintendolife.com/guides/star-fox-walkthrough-routes-map-alternate-paths-switch-2)."
+      ],
+      "cons": [
+       "Reviewers call it Star Fox 64 again with a story just as brief; it adds no new campaign stages (https://nintendolife.com/reviews/nintendo-switch-2/star-fox; https://wccftech.com/review/star-fox-switch-2-review-buttery-60fps-faithful-remake/).",
+       "Small design changes trip up veterans: boss weak points flash less, some layouts such as Corneria are busier, the Blue-Marine and Landmaster handle differently, and the credits only roll after the true ending (https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review).",
+       "Switch 2 only, and online Battle Mode needs a Switch Online membership (https://www.nintendo.com/us/store/products/star-fox-switch-2/)."
+      ],
+      "verdict": "The pick for almost everyone: the same routes and set pieces at 60fps, with checkpoints, difficulty levels, co-op and a modern presentation.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 (Nintendo Switch Online + Expansion Pack, N64)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The untouched 1997 game, with its original voice cast and exact boss patterns, in the N64 library of the Expansion Pack tier (https://www.inverse.com/gaming/best-n64-games-switch-star-fox-64).",
+       "In Europe, Nintendo said the N64 library runs as 60Hz English versions, so the slower 50Hz Lylat Wars release is not forced on PAL players (https://www.nintendolife.com/news/2021/10/nintendo-switch-online-n64-games-will-be-60hz-in-europe-after-all).",
+       "Rumble works with Nintendo's wireless N64 controller for Switch, which Nintendo advertised with Star Fox 64 in mind (https://www.inverse.com/gaming/best-n64-games-switch-star-fox-64)."
+      ],
+      "cons": [
+       "Players reported frame-rate problems with Star Fox 64 when the N64 library launched in October 2021 (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work).",
+       "Default button mapping on a Switch pad is confusing and not explained in the game (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work)."
+      ],
+      "verdict": "For purists who want the 1997 game exactly as it was, ideally with the N64 controller for Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 3D (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Redone graphics and stereoscopic 3D without a noticeable frame-rate drop, much sharper than the N64 game (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "Two versions of the campaign: '3DS mode', with a sturdier ship and less aggressive enemies and optional gyro steering, and 'N64 mode', which keeps the original challenge (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review).",
+       "Four-player Battle Mode with new items, playable with one cartridge through Download Play, with the 3DS camera showing each player's face (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/)."
+      ],
+      "cons": [
+       "No online play and no new missions (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "Gyro steering only works well with the 3D effect off and was called a curiosity by GameSpot (https://www.nintendolife.com/games/3ds/star_fox_64_3d/review; https://gamespot.com/reviews/star-fox-64-3d-review/1900-6333301/).",
+       "The 3DS eShop has closed, so today it is a cartridge-only purchase."
+      ],
+      "verdict": "Still the best handheld version on older hardware, and its 3DS mode was the easiest way into the game until 2026.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 / Lylat Wars (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge, sold with the Rumble Pak, whose feedback became part of the game's identity (https://nintendolife.com/reviews/n64/star-fox-64).",
+       "The PAL release, Lylat Wars, has an option to replace the English voices with Lylat 'babble' (https://nintendolife.com/reviews/n64/star-fox-64)."
+      ],
+      "cons": [
+       "PAL Lylat Wars runs at 50Hz, the slower speed Nintendo avoided for Europe on Switch Online (https://www.nintendolife.com/news/2021/10/nintendo-switch-online-n64-games-will-be-60hz-in-europe-after-all).",
+       "Second-hand only, at collector prices for a boxed copy with the Rumble Pak."
+      ],
+      "verdict": "For collectors with the hardware and a Rumble Pak.",
+      "avoid": null
+     },
+     {
+      "name": "Star Fox 64 (Virtual Console: Wii, Wii U)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "A faithful emulation of the N64 game with a solid frame rate, according to a Wii review (https://www.digitallydownloaded.net/?p=51000)."
+      ],
+      "cons": [
+       "No longer sold, as the Wii Shop and Wii U eShop have closed; playable only where already downloaded."
+      ],
+      "verdict": "Superseded by Switch Online.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Nintendo Switch 2. Online Battle Mode needs a Switch Online membership.",
+    "tips": [
+     "A free demo on the eShop contains the tutorial and the Meteo stage (https://www.nintendo.com/us/store/products/star-fox-switch-2/).",
+     "For the true ending (the credits only roll after it), follow the hard route: Corneria, Sector Y, Aquas, Zoness, Sector Z, Area 6, Venom 2 (https://www.videogameschronicle.com/guide/star-fox-true-ending-route/; https://www.nintendoworldreport.com/review/76194/star-fox-switch-2-review)."
+    ]
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first, each in its recommended version. Star Fox 64 is played as its 2026 remake. Zero and Guard are left out (Wii U only and divisive), as is the superseded 3DS remake.",
+    "games": [
+     {
+      "game_id": 8581,
+      "note": null
+     },
+     {
+      "game_id": 400709,
+      "note": "The 2026 remake, played in Star Fox 64's place."
+     },
+     {
+      "game_id": 2686,
+      "note": "An adventure game rather than a shooter."
+     },
+     {
+      "game_id": 3243,
+      "note": "Optional: mostly on foot."
+     },
+     {
+      "game_id": 20556,
+      "note": "Optional: stylus-only strategy shooter."
+     },
+     {
+      "game_id": 9674,
+      "note": "Made in 1995 but released in 2017; it also works right after the first Star Fox."
+     },
+     {
+      "game_id": 317065,
+      "note": "Optional spin-off; Switch version only."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Star Fox is a short series where each game is a few hours or less, so playing in order costs little and shows how the design grew: the SNES game introduces routes and wingmen, the Star Fox 64 remake perfects them with voices, all-range dogfights and branching paths, and the later games then try other genres (adventure, on-foot shooting, touch strategy) on top of that base. Star Fox 2 sits at its 2017 release date; players curious about the series' history can move it right after the first Star Fox, which it was built to follow."
+   },
+   {
+    "kind": "story",
+    "label": "Story order (main timeline)",
+    "why": "Star Fox 64 (or its remakes), Adventures, Assault and Command follow one continuity in that order. The SNES games and Zero are separate retellings.",
+    "games": [
+     {
+      "game_id": 400709,
+      "note": "Star Fox 64, in its 2026 remake."
+     },
+     {
+      "game_id": 2686,
+      "note": null
+     },
+     {
+      "game_id": 3243,
+      "note": null
+     },
+     {
+      "game_id": 20556,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Every game from Star Fox 64 on hides its best content behind alternate routes and medals; a single run is short by design (https://www.nintendolife.com/guides/star-fox-walkthrough-routes-map-alternate-paths-switch-2)."
+  ],
+  "fun_facts": [
+   "Star Fox 2's walker came back in Star Fox Zero, and Zero's Fox amiibo unlocks an Arwing modelled on Star Fox 2's ship (https://www.nintendolife.com/reviews/wiiu/star_fox_zero)."
+  ],
+  "uncertain": [
+   "The exact unlock condition for Star Fox 2 on the SNES Classic: reader comments on Nintendo Life say it is clearing the first stage of Star Fox, but no article confirmed it (https://www.nintendolife.com/news/2022/09/star-fox-2-made-its-debut-on-the-snes-classic-console-five-years-ago).",
+   "No comparison of frame rate or input lag between the Switch Online SNES emulation of Star Fox and real hardware was found.",
+   "Whether Star Fox 64 on Switch Online offers the European Lylat Wars as a PAL option; Nintendo only said select N64 games would (https://www.nintendolife.com/news/2021/10/nintendo-switch-online-n64-games-will-be-60hz-in-europe-after-all). Whether rumble works with standard Switch and Switch 2 controllers (not only the N64 controller) was not confirmed, nor whether the Wii Virtual Console version supported rumble.",
+   "Whether Star Fox: Assault or Star Fox Command are on Switch Online was not checked against the latest lists; neither was found announced.",
+   "The Star Fox Adventures widescreen option on Switch 2 is taken from a Nintendo Life headline whose article could not be loaded (https://www.nintendolife.com/news/2026/09/psa-you-can-play-star-fox-adventures-in-widescreen-mode-on-switch-2).",
+   "Whether Star Fox Guard's online My Squad sharing still works after Nintendo's Wii U online closures, and whether Starlink is still sold digitally on Switch, were not confirmed.",
+   "The 2026 remake's launch price differs between sources (Nintendo's US store link shows $49.99, retailers listed $59.99), so it is not stated (https://www.nintendo.com/us/store/products/star-fox-switch-2/; https://nintendolife.com/reviews/nintendo-switch-2/star-fox). Digital Foundry's resolution figure for handheld play was not found.",
+   "Whether Star Fox 64 3D's Battle Mode keeps the N64 game's Landmaster and on-foot fighters was not confirmed."
+  ]
+ }
+]
