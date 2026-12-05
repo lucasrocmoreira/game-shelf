@@ -1,0 +1,636 @@
+[
+ {
+  "id": -2536090,
+  "franchise": "Batman: Arkham",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "summary": "The Batman: Arkham series is Rocksteady Studios' run of Batman action games, Asylum (2009), City (2011) and Knight (2015), plus Warner Bros. Games Montréal's prequel Origins (2013) and its 2D spin-off Blackgate. Each mixes freeflow melee combat, stealth Predator rooms and detective work in a growing setting: an island asylum, a prison district, then all of Gotham. Two VR games, Rocksteady's short Arkham VR and Camouflaj's full-length Arkham Shadow, and Rocksteady's 2024 Suicide Squad: Kill the Justice League extend the same continuity. Asylum and City have since been remastered on PS4 and Xbox One, and the three Rocksteady games were ported to Switch.",
+  "evolution": [
+   {
+    "period": "2009-2011",
+    "title": "Asylum and City",
+    "text": "Asylum set the template on one island, and City opened it up into a district with dozens of side stories. Both are best on PC since their 2013 Steam update removed Games for Windows Live (PCGamingWiki, https://community.pcgamingwiki.com/blog/news/gfwl-and-securom-removed-from-batman-arkham-games-owners-upgraded-to-goty-editions-r100/)."
+   },
+   {
+    "period": "2013-2014",
+    "title": "Origins and Blackgate",
+    "text": "Warner Bros. Games Montréal made a Christmas Eve prequel with multiplayer, retired after 2016 (PC Gamer, https://pcgamer.com/arkham-origins-players-have-restored-its-multiplayer-mode-years-after-it-went-offline), and Armature made a 2D handheld spin-off later expanded as a Deluxe Edition (Nintendo World Report, https://www.nintendoworldreport.com/review/37172/batman-akham-origins-blackgate-deluxe-edition-review)."
+   },
+   {
+    "period": "2015-2016",
+    "title": "Knight and the remasters",
+    "text": "Arkham Knight added the Batmobile, with a PC launch so broken it was pulled from sale (GameSpot, https://www.gamespot.com/articles/batman-arkham-knight-pc-available-again-by-end-of-/1100-6431086/). Return to Arkham then rebuilt Asylum and City in Unreal Engine 4 for PS4 and Xbox One with mixed results (GamingBolt, https://gamingbolt.com/batman-arkham-city-and-arkham-asylum-tech-analysis-ps4-vs-ps3-vs-pc-graphics-comparison)."
+   },
+   {
+    "period": "2016-2025",
+    "title": "VR, Switch and the end",
+    "text": "Arkham VR and Arkham Shadow brought the series to headsets (Road to VR, https://roadtovr.com/batman-arkham-vr-coming-to-htc-vive-and-oculus-rift-april-25th/); (Road to VR, https://roadtovr.com/batman-arkham-shadow-vr-review-meta-quest-3s/). The 2023 Switch trilogy struggled badly with Knight (Nintendo Life, on Digital Foundry's analysis, https://nintendolife.com/news/2023/12/video-digital-foundrys-technical-analysis-of-batman-arkham-trilogy), and Suicide Squad ended its seasons in January 2025 with an offline mode (Push Square, https://www.pushsquare.com/news/2024/12/suicide-squad-season-4-will-be-its-last-offline-mode-coming-tomorrow)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 500,
+   "why": "Arkham Asylum introduces every system in the series on a small, tightly designed island, and the later games assume you know them."
+  },
+  "format": 2,
+  "games": [
+   {
+    "game_id": 500,
+    "best": {
+     "name": "Batman: Arkham Asylum Game of the Year Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Rocksteady's 2009 game locks Batman inside Arkham Asylum on the night the Joker takes it over. It set the template for the series: rhythmic freeflow combat, Predator rooms where Batman picks off armed guards from gargoyles, Detective Vision, and a compact island that opens up as gadgets are found. It has been released four ways. The PS3, Xbox 360 and PC originals of 2009 run on Unreal Engine 3; the console versions run below HD resolution (GamingBolt, https://gamingbolt.com/batman-arkham-city-and-arkham-asylum-tech-analysis-ps4-vs-ps3-vs-pc-graphics-comparison). In 2013 the PC versions dropped Games for Windows Live and SecuROM, and every Steam owner was upgraded to the Game of the Year Edition (PCGamingWiki, https://community.pcgamingwiki.com/blog/news/gfwl-and-securom-removed-from-batman-arkham-games-owners-upgraded-to-goty-editions-r100/). Batman: Return to Arkham (2016, PS4 and Xbox One) rebuilt it in Unreal Engine 4 at a native 1080p and a locked 30 frames per second with frame pacing problems, with better shadows and lighting but a yellow colour grade and a less detailed Joker that many prefer the original without (GamingBolt, https://gamingbolt.com/batman-arkham-city-and-arkham-asylum-tech-analysis-ps4-vs-ps3-vs-pc-graphics-comparison); Push Square felt the new lighting ruined the original's moody look (Push Square, https://www.pushsquare.com/reviews/ps4/batman_return_to_arkham). The 2023 Switch version in Batman: Arkham Trilogy runs at 1080p docked and 720p handheld but often sits in the mid-20s frame rates (Nintendo Life, on Digital Foundry's analysis, https://nintendolife.com/news/2023/12/video-digital-foundrys-technical-analysis-of-batman-arkham-trilogy). The PC version is the pick: the original art direction, all the content and no 30 frames per second limit.",
+    "pros": [
+     "Arkham Asylum's tight, interconnected map is the best-paced level design in the series.",
+     "The Scarecrow sequences are some of the most memorable set pieces in superhero games."
+    ],
+    "cons": [
+     "The final boss fight against a hulked-up Joker is a letdown after the rest of the game.",
+     "Boss fights in general lean on repeated patterns."
+    ],
+    "versions": [
+     {
+      "name": "Batman: Arkham Asylum Game of the Year Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The original art and lighting, with Games for Windows Live and SecuROM removed in 2013 (PCGamingWiki, https://community.pcgamingwiki.com/blog/news/gfwl-and-securom-removed-from-batman-arkham-games-owners-upgraded-to-goty-editions-r100/).",
+       "The only version without a 30 frames per second target."
+      ],
+      "cons": [
+       "Existing PC saves were invalidated when Games for Windows Live was removed in 2013 (PCGamingWiki, https://community.pcgamingwiki.com/blog/news/gfwl-and-securom-removed-from-batman-arkham-games-owners-upgraded-to-goty-editions-r100/)."
+      ],
+      "verdict": "The version to play on any modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Return to Arkham (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Native 1080p, new shadows, ambient occlusion and better effects (GamingBolt, https://gamingbolt.com/batman-arkham-city-and-arkham-asylum-tech-analysis-ps4-vs-ps3-vs-pc-graphics-comparison).",
+       "Includes all the DLC challenge content (Push Square, https://www.pushsquare.com/reviews/ps4/batman_return_to_arkham)."
+      ],
+      "cons": [
+       "Locked 30 frames per second with uneven frame pacing (GamingBolt, https://gamingbolt.com/batman-arkham-city-and-arkham-asylum-tech-analysis-ps4-vs-ps3-vs-pc-graphics-comparison).",
+       "A yellow filter and new lighting change the original mood; Push Square scored it 7 out of 10 for this (Push Square, https://www.pushsquare.com/reviews/ps4/batman_return_to_arkham)."
+      ],
+      "verdict": "The best console option, and plays on PS5 and Xbox Series through backward compatibility, if the changed look does not bother you.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham Asylum (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original look on console."
+      ],
+      "cons": [
+       "Below HD resolution (GamingBolt, https://gamingbolt.com/batman-arkham-city-and-arkham-asylum-tech-analysis-ps4-vs-ps3-vs-pc-graphics-comparison)."
+      ],
+      "verdict": "Only for players with that hardware and no PC.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham Asylum (Switch, Batman: Arkham Trilogy)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable; Nintendo Life found it a solid port and the best of the three in the collection (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/batman-arkham-trilogy)."
+      ],
+      "cons": [
+       "Often in the mid-20s frame rate, with stutters and texture pop-in (Nintendo Life, on Digital Foundry's analysis, https://nintendolife.com/news/2023/12/video-digital-foundrys-technical-analysis-of-batman-arkham-trilogy); (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/batman-arkham-trilogy)."
+      ],
+      "verdict": "For handheld play only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 501,
+    "best": {
+     "name": "Batman: Arkham City Game of the Year Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Arkham City (2011) moves the formula into a walled-off district of Gotham turned prison, with gliding and grappling across rooftops, dozens of side stories from Batman's rogues, and Catwoman playable in her own story segments. It is the most varied game in the series. Versions: the 2011 PS3, Xbox 360 and PC releases, followed by Game of the Year editions with the DLC; the 2012 Wii U Armored Edition, which adds all the DLC, a GamePad Batcomputer and a B.A.T. mode but has distracting slowdown in cinematics (Nintendo Life, https://www.nintendolife.com/reviews/wiiu/batman_arkham_city_armoured_edition); Return to Arkham on PS4 and Xbox One, which has an unlocked frame rate that swings between about 20 and 60 and averages 30 to 35 on PS4, and a dynamic resolution (Game Rant, https://gamerant.com/batman-arkham-city-remaster-unlocked-frame-rate/); and the 2023 Switch version, which holds 30 frames per second more consistently than the other two Switch ports at 1080p docked (Nintendo Life, on Digital Foundry's analysis, https://nintendolife.com/news/2023/12/video-digital-foundrys-technical-analysis-of-batman-arkham-trilogy). The PC Game of the Year Edition keeps the original art, includes the DLC, and runs without the remaster's uneven frame rate.",
+    "pros": [
+     "The open city is dense with side missions and Riddler puzzles that reward knowing every gadget.",
+     "Combat reaches its peak variety here, with more enemy types than Asylum and without Knight's Batmobile fights."
+    ],
+    "cons": [
+     "Catwoman's segments are cut into the main story in a way that interrupts it.",
+     "The final hours rush several villains' stories."
+    ],
+    "versions": [
+     {
+      "name": "Batman: Arkham City Game of the Year Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Games for Windows Live removed and all Steam owners upgraded to the Game of the Year Edition (PCGamingWiki, https://community.pcgamingwiki.com/blog/news/gfwl-and-securom-removed-from-batman-arkham-games-owners-upgraded-to-goty-editions-r100/).",
+       "Original art direction."
+      ],
+      "cons": [
+       "Old saves from the Games for Windows Live era do not carry over (PCGamingWiki, https://community.pcgamingwiki.com/blog/news/gfwl-and-securom-removed-from-batman-arkham-games-owners-upgraded-to-goty-editions-r100/)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Return to Arkham (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Includes all DLC, including the Catwoman content and Nightwing's challenge maps (Push Square, https://www.pushsquare.com/reviews/ps4/batman_return_to_arkham).",
+       "Runs better on PS4 than on Xbox One, which has the lower resolution (Game Rant, https://gamerant.com/batman-arkham-city-remaster-unlocked-frame-rate/)."
+      ],
+      "cons": [
+       "Unlocked frame rate between about 20 and 60, averaging 30 to 35 on PS4 (Game Rant, https://gamerant.com/batman-arkham-city-remaster-unlocked-frame-rate/).",
+       "Lighting changes are subtler than in Asylum, but the remaster still does not look clearly better (GamingBolt, https://gamingbolt.com/batman-arkham-city-and-arkham-asylum-tech-analysis-ps4-vs-ps3-vs-pc-graphics-comparison); (Push Square, https://www.pushsquare.com/reviews/ps4/batman_return_to_arkham)."
+      ],
+      "verdict": "The console choice, playable on PS5 and Xbox Series.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham City Armored Edition (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "All previous DLC, a GamePad Batcomputer for map and gadgets, and the B.A.T. mode that supercharges the suit (Nintendo Life, https://www.nintendolife.com/reviews/wiiu/batman_arkham_city_armoured_edition)."
+      ],
+      "cons": [
+       "Noticeable slowdown, mostly in cinematic sequences (Nintendo Life, https://www.nintendolife.com/reviews/wiiu/batman_arkham_city_armoured_edition)."
+      ],
+      "verdict": "Only for Wii U collectors; the GamePad features are nice but not essential.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham City (Switch, Batman: Arkham Trilogy)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The best-running game in the Switch collection: 1080p docked, 720p handheld and a more consistent 30 frames per second (Nintendo Life, on Digital Foundry's analysis, https://nintendolife.com/news/2023/12/video-digital-foundrys-technical-analysis-of-batman-arkham-trilogy).",
+       "All DLC included (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/batman-arkham-trilogy)."
+      ],
+      "cons": [
+       "Stutters, texture issues and occasional dips (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/batman-arkham-trilogy)."
+      ],
+      "verdict": "A playable handheld option.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham City (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original release; Game of the Year editions add the DLC."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than the PC version."
+      ],
+      "verdict": "Only for owners of that hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2003,
+    "best": {
+     "name": "Batman: Arkham Origins (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A prequel made by Warner Bros. Games Montréal rather than Rocksteady: on Christmas Eve, early in his career, Batman faces eight assassins hired by Black Mask, and meets the Joker for the first time. It reuses Arkham City's map and systems, adds crime scene reconstruction, and has the series' best boss fights, notably Deathstroke. It came out on PS3, Xbox 360, PC and Wii U in 2013. Its online multiplayer was retired after an announcement in late 2016; on PC, fans have restored it with a mod (PC Gamer, https://pcgamer.com/arkham-origins-players-have-restored-its-multiplayer-mode-years-after-it-went-offline). The Wii U version never had the multiplayer mode (VideoGamer, https://www.videogamer.com/news/batman-arkham-origins-multiplayer-dropped-from-wii-u-version) and its Cold, Cold Heart story DLC was cancelled (Nintendo World Report, https://www.nintendoworldreport.com/news/36448/batman-arkham-origins-dlc-no-longer-coming-to-wii-u). It is not part of Return to Arkham or the Switch trilogy, so the PC version, with all its DLC and the fan-restored multiplayer, is the one to get.",
+    "pros": [
+     "Boss fights such as Deathstroke and Firefly are the strongest in the series.",
+     "The young, angrier Batman and the first meeting with the Joker give it the best story of the prequels."
+    ],
+    "cons": [
+     "The open world is a snowy reuse of Arkham City's map with little new.",
+     "A different studio's first Arkham game, and it plays it safe: few new gadgets or systems beyond crime scene reconstruction."
+    ],
+    "versions": [
+     {
+      "name": "Batman: Arkham Origins (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The Cold, Cold Heart story DLC is available.",
+       "Multiplayer can be revived with a fan mod (PC Gamer, https://pcgamer.com/arkham-origins-players-have-restored-its-multiplayer-mode-years-after-it-went-offline)."
+      ],
+      "cons": [
+       "Official multiplayer is gone (PC Gamer, https://pcgamer.com/arkham-origins-players-have-restored-its-multiplayer-mode-years-after-it-went-offline)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham Origins (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as PC, including story DLC."
+      ],
+      "cons": [
+       "Official multiplayer ended (PC Gamer, https://pcgamer.com/arkham-origins-players-have-restored-its-multiplayer-mode-years-after-it-went-offline).",
+       "No native version on later consoles."
+      ],
+      "verdict": "For last-generation console players.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham Origins (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "GamePad map and gadget menu."
+      ],
+      "cons": [
+       "No multiplayer mode (VideoGamer, https://www.videogamer.com/news/batman-arkham-origins-multiplayer-dropped-from-wii-u-version).",
+       "The Cold, Cold Heart story DLC was cancelled for Wii U (Nintendo World Report, https://www.nintendoworldreport.com/news/36448/batman-arkham-origins-dlc-no-longer-coming-to-wii-u)."
+      ],
+      "verdict": "Avoid unless only a Wii U is available.",
+      "avoid": "Missing the story DLC and multiplayer that every other version had."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 7689,
+    "best": {
+     "name": "Batman: Arkham Origins Blackgate - Deluxe Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A 2.5D side-scrolling Metroidvania by Armature Studio, set three months after Origins, in which Batman retakes Blackgate Prison from the Joker, Penguin and Black Mask. It came out on 3DS and PS Vita in October 2013, then as a Deluxe Edition for Wii U, PS3, Xbox 360 and PC in April 2014, with what was reported as an improved map and new Batsuits with different stat boosts (Nintendo World Report, https://www.nintendoworldreport.com/review/37172/batman-akham-origins-blackgate-deluxe-edition-review). Even then, Nintendo World Report found the map hard to read, with zoom but no rotation and poor elevation cues (Nintendo World Report, https://www.nintendoworldreport.com/review/37172/batman-akham-origins-blackgate-deluxe-edition-review). The Deluxe Edition is the better version, on a big screen.",
+    "pros": [
+     "The Arkham combat and gadgets translate well to a 2D plane."
+    ],
+    "cons": [
+     "A confusing map in a game built on backtracking (Nintendo World Report, https://www.nintendoworldreport.com/review/37172/batman-akham-origins-blackgate-deluxe-edition-review).",
+     "Motion-comic cutscenes look cheap on a large screen (Nintendo World Report, https://www.nintendoworldreport.com/review/37172/batman-akham-origins-blackgate-deluxe-edition-review)."
+    ],
+    "versions": [
+     {
+      "name": "Batman: Arkham Origins Blackgate - Deluxe Edition (PC)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360",
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [
+       "Reportedly improved map and new Batsuits (Nintendo World Report, https://www.nintendoworldreport.com/review/37172/batman-akham-origins-blackgate-deluxe-edition-review)."
+      ],
+      "cons": [
+       "Still a hard-to-read map (Nintendo World Report, https://www.nintendoworldreport.com/review/37172/batman-akham-origins-blackgate-deluxe-edition-review)."
+      ],
+      "verdict": "The version to play if you play it at all.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham Origins Blackgate (3DS, PS Vita)",
+      "platforms": [
+       "3DS",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Lacks the Deluxe Edition's map changes and extra suits (Nintendo World Report, https://www.nintendoworldreport.com/review/37172/batman-akham-origins-blackgate-deluxe-edition-review)."
+      ],
+      "verdict": "Only for handheld collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak side game with a frustrating map; its story barely matters to the series.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5503,
+    "best": {
+     "name": "Batman: Arkham Knight (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Rocksteady's 2015 finale gives Batman all of Gotham and the Batmobile, which doubles as a tank. Scarecrow and the mysterious Arkham Knight take the city, and the story leans on the Joker's lingering presence in Batman's head. The PS4 and Xbox One versions run at 30 frames per second; neither has a native PS5 or Xbox Series version, and on Xbox Series X the backward-compatible game runs at around 900p and 30 (Softonic, https://en.softonic.com/articles/batman-arkham-knight-still-has-no-ps5-or-xbox-series-x-s-remaster-recent-buzz-is-false). The PC launch was so broken that Warner Bros. pulled it from sale in June 2015 (GameSpot, https://www.gamespot.com/articles/batman-arkham-knight-pc-available-again-by-end-of-/1100-6431086/); after patches it returned in October, and PC Gamer found it held 60 frames per second on a GTX 970 with 16GB of RAM, though systems with less than 12GB still hitched badly (PC Gamer, https://pcgamer.com/did-they-fix-batman-arkham-knight). Any current gaming PC clears that bar, so the PC version is now the only way past 30 frames per second. The 2023 Switch port is one of the worst on the system: 810p docked, often 20 to 25 frames per second, with freezes and crashes (Nintendo Life, on Digital Foundry's analysis, https://nintendolife.com/news/2023/12/video-digital-foundrys-technical-analysis-of-batman-arkham-trilogy); Nintendo Life called it unplayable (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/batman-arkham-trilogy). A Switch 2 improves it to a mostly locked 30, but with the same low resolution and muddy textures (Kotaku, https://kotaku.com/switch-2-batman-arkham-knight-30-fps-boost-performance-1851783702).",
+    "pros": [
+     "Gotham is the most detailed city in the series, and gliding across it is at its best here.",
+     "Predator and combat encounters are at their most complex, with many enemy types at once."
+    ],
+    "cons": [
+     "The Batmobile is forced into too many tank battles and puzzles.",
+     "The full ending requires finishing every Most Wanted mission, including all 243 Riddler challenges (Gamepressure, https://www.gamepressure.com/batmanarkhamknight/additional-endings-knightfall-protocol/za7a0b)."
+    ],
+    "versions": [
+     {
+      "name": "Batman: Arkham Knight (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at 60 frames per second and above on current hardware; the 2015 problems came from RAM and multi-GPU issues that a modern PC avoids (PC Gamer, https://pcgamer.com/did-they-fix-batman-arkham-knight)."
+      ],
+      "cons": [
+       "Launched broken and was pulled from sale for months (GameSpot, https://www.gamespot.com/articles/batman-arkham-knight-pc-available-again-by-end-of-/1100-6431086/); SLI and CrossFire setups still had problems after the fixes (PC Gamer, https://pcgamer.com/did-they-fix-batman-arkham-knight)."
+      ],
+      "verdict": "The version to play on a modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham Knight (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Stable and complete on console; plays on PS5 and Xbox Series."
+      ],
+      "cons": [
+       "30 frames per second, with no native current-generation version; about 900p and 30 on Xbox Series X (Softonic, https://en.softonic.com/articles/batman-arkham-knight-still-has-no-ps5-or-xbox-series-x-s-remaster-recent-buzz-is-false)."
+      ],
+      "verdict": "The choice for console players.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham Knight (Switch, Batman: Arkham Trilogy)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "On Switch 2 it reaches a mostly locked 30 frames per second without a patch (Kotaku, https://kotaku.com/switch-2-batman-arkham-knight-30-fps-boost-performance-1851783702)."
+      ],
+      "cons": [
+       "On Switch: 810p docked and 540p handheld, 20 to 25 frames per second while gliding and lower in the Batmobile, with freezes and crashes (Nintendo Life, on Digital Foundry's analysis, https://nintendolife.com/news/2023/12/video-digital-foundrys-technical-analysis-of-batman-arkham-trilogy).",
+       "Low resolution and muddy textures even on Switch 2 (Kotaku, https://kotaku.com/switch-2-batman-arkham-knight-30-fps-boost-performance-1851783702)."
+      ],
+      "verdict": "Only on Switch 2, and only if no other platform is available.",
+      "avoid": "On the original Switch it is one of the worst ports on the system (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/batman-arkham-trilogy)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "To see the full ending, complete all Most Wanted side missions, including Riddler's Revenge with all 243 riddles; seven completed Most Wanted missions unlock a partial ending (Gamepressure, https://www.gamepressure.com/batmanarkhamknight/additional-endings-knightfall-protocol/za7a0b)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 19563,
+    "best": {
+     "name": "Batman: Arkham VR (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A short virtual reality detective story by Rocksteady: you stand in Batman's suit, use his gadgets and examine crime scenes, with no combat. It came out on PlayStation VR in 2016 and on PC for Vive and Rift in April 2017 at the same price of 20 dollars, with full motion controller support (Road to VR, https://roadtovr.com/batman-arkham-vr-coming-to-htc-vive-and-oculus-rift-april-25th/). It lasts about an hour (Engadget, https://www.engadget.com/batman-arkham-shadow-is-the-first-big-exclusive-vr-game-for-the-quest-3-154210616.html). The PC version gets better tracking than PSVR's Move controllers, whose batarang throws were forgiving because of their inaccuracy (Road to VR, https://roadtovr.com/batman-arkham-vr-coming-to-htc-vive-and-oculus-rift-april-25th/).",
+    "pros": [
+     "Looking down at your own Batsuit and gauntlets sells the fantasy in a way the main games cannot."
+    ],
+    "cons": [
+     "Only about an hour long (Engadget, https://www.engadget.com/batman-arkham-shadow-is-the-first-big-exclusive-vr-game-for-the-quest-3-154210616.html).",
+     "No combat or freedom of movement; it is closer to an interactive story."
+    ],
+    "versions": [
+     {
+      "name": "Batman: Arkham VR (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Full motion controller support on Vive and Rift (Road to VR, https://roadtovr.com/batman-arkham-vr-coming-to-htc-vive-and-oculus-rift-april-25th/)."
+      ],
+      "cons": [
+       "Needs a PC VR headset."
+      ],
+      "verdict": "The best way to play.",
+      "avoid": null
+     },
+     {
+      "name": "Batman: Arkham VR (PS4, PlayStation VR)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "PS Move tracking is less accurate (Road to VR, https://roadtovr.com/batman-arkham-vr-coming-to-htc-vive-and-oculus-rift-april-25th/)."
+      ],
+      "verdict": "Fine if you have a PSVR.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "A VR headset (PC VR or PlayStation VR)."
+   },
+   {
+    "game_id": 299736,
+    "best": {
+     "name": "Batman: Arkham Shadow (Meta Quest 3)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "Camouflaj's full Arkham game in virtual reality, released on 21 October 2024 exclusively for Meta Quest 3 and 3S (Road to VR, https://roadtovr.com/batman-arkham-shadow-vr-review-meta-quest-3s/); Engadget described it as fully exclusive to Meta's newest headset when it was announced (Engadget, https://www.engadget.com/batman-arkham-shadow-is-the-first-big-exclusive-vr-game-for-the-quest-3-154210616.html). It tells a new story in the series' canon featuring the rat-controlling villain Ratcatcher (Engadget, https://www.engadget.com/batman-arkham-shadow-is-the-first-big-exclusive-vr-game-for-the-quest-3-154210616.html). Combat uses your own punches, which also lunge you toward enemies, Predator rooms work with shadows and a cape glide, and Detective Vision returns; Road to VR's 10.5-hour run scored it 8.5 out of 10 (Road to VR, https://roadtovr.com/batman-arkham-shadow-vr-review-meta-quest-3s/).",
+    "pros": [
+     "The closest VR has come to a full Arkham game, with combat, Predator rooms and detective work (Road to VR, https://roadtovr.com/batman-arkham-shadow-vr-review-meta-quest-3s/)."
+    ],
+    "cons": [
+     "Slow narrative pacing and familiar Bruce Wayne origin material (Road to VR, https://roadtovr.com/batman-arkham-shadow-vr-review-meta-quest-3s/).",
+     "No teleport movement, which can be hard on players prone to motion sickness (Road to VR, https://roadtovr.com/batman-arkham-shadow-vr-review-meta-quest-3s/)."
+    ],
+    "versions": [
+     {
+      "name": "Batman: Arkham Shadow (Meta Quest 3)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "A Meta Quest 3 or Quest 3S headset (Road to VR, https://roadtovr.com/batman-arkham-shadow-vr-review-meta-quest-3s/)."
+   },
+   {
+    "game_id": 136627,
+    "best": {
+     "name": "Suicide Squad: Kill the Justice League (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Rocksteady's 2024 live-service shooter, set in the Arkham continuity after Arkham Knight: Harley Quinn, Deadshot, Captain Boomerang and King Shark hunt a brainwashed Justice League in Metropolis. It was poorly received. Season 4, in January 2025, was its final content update; an offline mode added on 10 December 2024 lets the whole game, including the post-launch content, be played without a connection, using an offline profile based on your online one, and Warner Bros. said at the time it had no plans to shut the servers (Push Square, https://www.pushsquare.com/news/2024/12/suicide-squad-season-4-will-be-its-last-offline-mode-coming-tomorrow). It is complete and playable offline today, but only worth it for players who want to see how the Arkham story ends.",
+    "pros": [
+     "Traversal as the four squad members is fast and distinct."
+    ],
+    "cons": [
+     "Repetitive live-service missions against the same enemies.",
+     "Its treatment of the Arkham Batman disappointed many players of the earlier games."
+    ],
+    "versions": [
+     {
+      "name": "Suicide Squad: Kill the Justice League (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Offline mode since 10 December 2024 and all seasonal content included (Push Square, https://www.pushsquare.com/news/2024/12/suicide-squad-season-4-will-be-its-last-offline-mode-coming-tomorrow)."
+      ],
+      "cons": [],
+      "verdict": "The same game on all three platforms.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak live-service shooter; only for completists who want the end of the Arkham continuity.",
+    "tips": [
+     "Update the game to a version with the offline mode and create the offline profile while online, so progress carries over (Push Square, https://www.pushsquare.com/news/2024/12/suicide-squad-season-4-will-be-its-last-offline-mode-coming-tomorrow)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Each game builds directly on the last: Asylum teaches combat, Predator rooms and Detective Vision in a small space, City expands them into an open district, Origins is a prequel that assumes you know both, and Knight adds the Batmobile and closes Rocksteady's story, which only lands after the earlier Joker stories. Arkham Shadow, if you have a Quest 3, plays best after the console games, once you know the systems it translates to VR.",
+    "why": "The games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 500,
+      "note": "PC Game of the Year Edition."
+     },
+     {
+      "game_id": 501,
+      "note": "PC Game of the Year Edition."
+     },
+     {
+      "game_id": 2003,
+      "note": null
+     },
+     {
+      "game_id": 5503,
+      "note": "PC, or PS4 on PS5 for console players."
+     },
+     {
+      "game_id": 299736,
+      "note": "Needs a Meta Quest 3 or 3S."
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "The main games by in-story chronology: Origins and Blackgate are prequels set before Asylum.",
+    "games": [
+     {
+      "game_id": 2003,
+      "note": "Christmas Eve, early in Batman's career."
+     },
+     {
+      "game_id": 7689,
+      "note": "Three months after Origins; optional."
+     },
+     {
+      "game_id": 500,
+      "note": null
+     },
+     {
+      "game_id": 501,
+      "note": null
+     },
+     {
+      "game_id": 5503,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "How Asylum and City in Batman: Arkham Trilogy run on Switch 2 was not checked; only Arkham Knight's Switch 2 results are sourced.",
+   "Arkham Knight's PS5 resolution and frame rate through backward compatibility were not confirmed; only Xbox Series X figures were found.",
+   "PCGamingWiki's Arkham Knight page could not be loaded, so current PC issues (stutter, frame rate cap options) rest on PC Gamer's 2015 retest.",
+   "Whether a PS4 Pro patch for Return to Arkham improved or worsened the remaster was not checked.",
+   "Whether Arkham Origins is playable on Xbox One or Xbox Series through backward compatibility was not checked.",
+   "Where Arkham VR and Arkham Shadow sit in the story chronology was not confirmed, so they are left out of the story order.",
+   "Which Knight editions include the Season Pass story DLC on each platform was not checked."
+  ]
+ }
+]
