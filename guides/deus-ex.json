@@ -1,0 +1,625 @@
+[
+ {
+  "id": -9,
+  "franchise": "Deus Ex",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Deus Ex is a series of first-person immersive sims about human augmentation and conspiracies, where most goals can be reached through combat, stealth, hacking or talking. Ion Storm made the first two: Deus Ex (2000) with JC Denton and its sequel Invisible War (2003), set twenty years later. Eidos Montreal revived the series under Square Enix with two prequels starring Adam Jensen, Human Revolution (2011, reissued as the Director's Cut in 2013 with The Missing Link expansion built in) and Mankind Divided (2016), which ends on a cliffhanger that was never resolved. Around them sit the mobile spin-offs The Fall and Deus Ex Go and the online mode Breach. An official Deus Ex Remastered by Aspyr was announced for 2026 but has been delayed indefinitely (https://www.pcgamer.com/games/action/the-deus-ex-remaster-that-everyone-thinks-looks-awful-is-delayed-theres-no-new-release-date-and-preorders-are-being-refunded/).",
+  "evolution": [
+   {
+    "period": "2000-2003",
+    "title": "Ion Storm's originals",
+    "text": "Warren Spector's team at Ion Storm Austin released Deus Ex on PC in June 2000, followed by a Mac version and the reworked PS2 port The Conspiracy in March 2002, which cut and redesigned parts of levels to fit the console's memory (https://strategywiki.org/wiki/Deus_Ex/Versions; https://www.pcgamer.com/games/fps/the-secret-stand-out-of-sonys-state-of-play-was-the-bizarre-resurrection-of-deus-exs-ps2-version). Invisible War (2003) was designed for the original Xbox and PC at once, and its small, heavily split levels show those memory limits (https://www.pcgamer.com/games/rpg/playing-deus-ex-invisible-war-like-it-always-should-have-been/; https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game/)."
+   },
+   {
+    "period": "2011-2013",
+    "title": "Eidos Montreal's prequel",
+    "text": "Human Revolution moved the series to a prequel with Adam Jensen and a gold-tinted art style. The Missing Link followed as DLC, and in October 2013 the Director's Cut reworked the boss fights, folded in The Missing Link, toned down the tint and added Wii U GamePad features (https://www.pcgamer.com/uk/deus-ex-human-revolution-directors-cut-is-out-today/; https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut). The mobile spin-off The Fall launched on iOS in 2013 and was later given a widely criticised PC port (https://gameinformer.com/games/deus_ex_the_fall/b/ios/archive/2013/07/18/deus-ex-the-fall-review; https://www.thegamer.com/deus-ex-the-fall-terrible-pc-port/)."
+   },
+   {
+    "period": "2016-2023",
+    "title": "Mankind Divided and the shutdowns",
+    "text": "Mankind Divided (2016) moved Jensen to Prague, sold story DLC through a season pass, and added the online Breach mode, which became a free standalone game in January 2017 with optional paid Chipsets (https://www.gog.com/en/game/deus_ex_mankind_divided_deluxe_edition?page=7; https://www.pcgamer.com/deus-ex-breach-and-the-mankind-divided-vr-experience-are-free-on-steam-now). Its ending set up a sequel that did not follow. Square Enix Montreal's puzzle game Deus Ex Go was delisted on December 1, 2022 and shut down on January 4, 2023 (https://www.engadget.com/deus-ex-go-other-square-enix-mobile-games-shutting-down-060206000.html)."
+   },
+   {
+    "period": "2015-2026",
+    "title": "Mods and a stalled remaster",
+    "text": "PC modders kept the first game current with the Deus Ex Community Update, GMDX and the map overhaul Revision (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/; https://steamdb.info/patchnotes/7527391), and Invisible War with Visible Upgrade (https://www.pcgamer.com/games/rpg/playing-deus-ex-invisible-war-like-it-always-should-have-been/). The PS2 version was re-released on PS4 and PS5 in 2025 (https://www.pcgamer.com/games/fps/the-secret-stand-out-of-sonys-state-of-play-was-the-bizarre-resurrection-of-deus-exs-ps2-version; https://store.playstation.com/en-us/concept/10013576). Aspyr and Eidos Montreal announced Deus Ex Remastered in September 2025 for PC, PS5, Xbox Series and Switch with a February 5, 2026 date (https://www.gematsu.com/2025/09/deus-ex-remastered-announced-for-ps5-xbox-series-switch-and-pc), delayed it in December 2025 after criticism of its visuals and refunded preorders (https://www.pcgamer.com/games/action/the-deus-ex-remaster-that-everyone-thinks-looks-awful-is-delayed-theres-no-new-release-date-and-preorders-are-being-refunded/); in September 2026 it was still in development with no release date (https://www.generationamiga.com/2026/09/10/deus-ex-remastered-is-still-in-the-works-after-its-indefinite-delay/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 41,
+   "why": "Deus Ex (2000) is the origin of the series' world and its design, and its events and endings are what Invisible War continues and what the prequels build towards. Play the Game of the Year Edition on PC with the Community Update or GMDX (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/). If the 2000-era aiming and animation are too much, Human Revolution Director's Cut is a self-contained prequel that works as a starting point too."
+  },
+  "games": [
+   {
+    "game_id": 41,
+    "best": {
+     "name": "Deus Ex: Game of the Year Edition (PC, with community fixes)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Ion Storm's Deus Ex puts JC Denton, a newly augmented agent of the anti-terrorist agency UNATCO, into a near-future world of plague, riots and secret societies, and lets nearly every problem be solved by force, stealth, hacking, lockpicking or conversation. Its levels in New York, Hong Kong, Paris and Area 51 are built with several routes each, and the choices about who to trust carry through the whole game. It first came out on PC in June 2000, with a Mac version in July 2000 and a reworked PS2 port, Deus Ex: The Conspiracy, in March 2002 (https://strategywiki.org/wiki/Deus_Ex/Versions). The PC Game of the Year Edition on Steam or GOG is the version to play: it is the full game, it often sells for under a dollar, and a mature community has fixed what has aged. On its own the old interface does not scale well and the game tops out at 1600x1200, so PC Gamer recommends adding one of three packages: the Deus Ex Community Update for a mostly vanilla game with engine and bug fixes, GMDX for new renderers, higher-resolution art and light gameplay changes, or Deus Ex: Revision for a full overhaul with larger maps (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/). An official Deus Ex Remastered by Aspyr was announced in September 2025 for PC, PS5, Xbox Series and Switch with a February 5, 2026 date (https://www.gematsu.com/2025/09/deus-ex-remastered-announced-for-ps5-xbox-series-switch-and-pc), then delayed indefinitely in December 2025 with all preorders refunded after criticism of its look (https://www.pcgamer.com/games/action/the-deus-ex-remaster-that-everyone-thinks-looks-awful-is-delayed-theres-no-new-release-date-and-preorders-are-being-refunded/); as of September 2026 it was still in development with no new date (https://www.generationamiga.com/2026/09/10/deus-ex-remastered-is-still-in-the-works-after-its-indefinite-delay/), so it is not an option today.",
+    "pros": [
+     "Most objectives have at least three ways in, and the skill and augmentation choices genuinely change which ones are open to you.",
+     "The conspiracy plot pulls in UNATCO, the Illuminati, Majestic 12 and the Templars and ends on a three-way choice about how the world should be run.",
+     "Side characters react to how you handled earlier missions, including whether you killed people you were told to spare."
+    ],
+    "cons": [
+     "Low skill levels make early gunplay frustrating: aim wobbles badly until you put points into a weapon skill.",
+     "Stiff animation and voice acting that range from memorable to unintentionally funny.",
+     "The unmodded PC version needs work on modern monitors: no proper widescreen interface and a 1600x1200 cap (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/)."
+    ],
+    "versions": [
+     {
+      "name": "Deus Ex: Game of the Year Edition (PC, with community fixes)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The complete original levels, unlike the PS2 port, which cut and split maps to fit the console's memory (https://www.pcgamer.com/games/fps/the-secret-stand-out-of-sonys-state-of-play-was-the-bizarre-resurrection-of-deus-exs-ps2-version).",
+       "Very cheap and sold on both Steam and GOG; the GOG release adds cloud saves (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/).",
+       "Pick how much change you want: the Community Update keeps the game vanilla with engine-level fixes, GMDX adds DirectX 9/10 renderers, HDTP and New Vision art, mantling and smarter AI, and Revision rebuilds the maps (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/).",
+       "PC Gamer recommends the DirectX 9 or 10 renderers for modern hardware (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/)."
+      ],
+      "cons": [
+       "Without a fix pack the interface does not scale to modern resolutions (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/).",
+       "Needs a few minutes of setup; none of the fixes are built into the store version."
+      ],
+      "verdict": "The version for almost everyone. Install the Community Update for a first run that plays as designed, or GMDX if you want a cleaner look and some quality-of-life changes.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: Revision (PC, free mod release)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Remakes the maps with larger, more explorable areas (Area 51 is about four times larger), a new soundtrack, custom difficulty and challenge modes, plus Shifter, Biomod and Human Revolution rulesets (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/).",
+       "Update 1.6.3 (October 2021) added an option to use the vanilla maps (https://steamdb.info/patchnotes/7527391)."
+      ],
+      "cons": [
+       "The developer called 1.6.3 possibly the final update (https://steamdb.info/patchnotes/7527391).",
+       "The bigger maps change level flow, so a first run is no longer the game critics reviewed in 2000."
+      ],
+      "verdict": "Best as a second playthrough after the original. It needs the base game on Steam or GOG.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: The Conspiracy (PS2, PS4, PS5)",
+      "platforms": [
+       "PS2",
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Replaces the in-engine cutscenes with CG ones and uses a fully orchestral main theme (https://www.pcgamer.com/games/fps/the-secret-stand-out-of-sonys-state-of-play-was-the-bizarre-resurrection-of-deus-exs-ps2-version).",
+       "Playable on PS4 and PS5 through the PlayStation Store and PlayStation Plus, re-released in 2025 (https://store.playstation.com/en-us/concept/10013576; https://www.pcgamer.com/games/fps/the-secret-stand-out-of-sonys-state-of-play-was-the-bizarre-resurrection-of-deus-exs-ps2-version).",
+       "Interface and controls redesigned for a gamepad (https://strategywiki.org/wiki/Deus_Ex/Versions)."
+      ],
+      "cons": [
+       "Levels are cut down and broken up by extra loading screens because of the PS2's memory (https://www.pcgamer.com/games/fps/the-secret-stand-out-of-sonys-state-of-play-was-the-bizarre-resurrection-of-deus-exs-ps2-version; https://strategywiki.org/wiki/Deus_Ex/Versions).",
+       "Keypad and computer codes are entered automatically, location-based damage is replaced by one health bar, and the quick inventory bar is gone (https://www.pcgamer.com/games/fps/the-secret-stand-out-of-sonys-state-of-play-was-the-bizarre-resurrection-of-deus-exs-ps2-version).",
+       "Heavy auto-aim and lower-quality graphics than the PC version (https://strategywiki.org/wiki/Deus_Ex/Versions)."
+      ],
+      "verdict": "Only for players with no PC at all. It is the same story, but a simplified and chopped-up version of the levels.",
+      "avoid": "Cut and split maps and removed systems make it a weaker version of the game the PC release offers for very little money."
+     },
+     {
+      "name": "Deus Ex (Mac, 2000)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Nearly identical to the PC version at launch, with the same interface (https://strategywiki.org/wiki/Deus_Ex/Versions)."
+      ],
+      "cons": [
+       "A Classic Mac OS release that does not run on modern Macs, and it lacks the Game of the Year Edition's extras."
+      ],
+      "verdict": "Of historical interest only; Mac users today are better served by the PC version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "If you have an old CD copy rather than the store version, patch it to version 1.112fm before adding mods (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/).",
+     "Run the game once without mods to check that it starts, then add only one of the big packages (Community Update, GMDX or Revision); PC Gamer presents them as alternatives (https://www.pcgamer.com/uk/deus-ex-goty-mods-setup-guide/).",
+     "Put early skill points into one weapon skill you plan to use: at Untrained level the reticle wanders so much that firefights feel broken."
+    ],
+    "fun_facts": [
+     "The PS2 version got a fully orchestral arrangement of the main theme and an improved model for JC Denton's neck (https://www.pcgamer.com/games/fps/the-secret-stand-out-of-sonys-state-of-play-was-the-bizarre-resurrection-of-deus-exs-ps2-version)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 42,
+    "best": {
+     "name": "Deus Ex: Invisible War (PC, with Visible Upgrade)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Invisible War is set about twenty years after the first game and follows Alex D, a trainee who escapes an attack on Chicago and is courted by several factions that grew out of the first game's endings. It was built for both the original Xbox and PC, and its levels were cut into small slices with frequent loading to fit the Xbox's memory (https://www.pcgamer.com/games/rpg/playing-deus-ex-invisible-war-like-it-always-should-have-been/); the developers even kept cutting its coffee-shop rivalry side plot for level space (https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game/). It is a smaller, simpler game than Deus Ex, but it continues that story directly. On PC with the fan-made Visible Upgrade mod, loading screens take seconds and the game runs at any resolution (https://www.pcgamer.com/games/rpg/playing-deus-ex-invisible-war-like-it-always-should-have-been/), which makes the small-level structure far less of a problem. The original Xbox version is more stable but has longer loads and was never made backward compatible on later Xbox systems (https://dookiecakes.blogspot.com/2024/12/deus-ex-invisible-war-on-pc-and-xbox.html).",
+    "pros": [
+     "Several factions (including the WTO and the Order) ask you to do jobs that contradict each other, and you can betray any of them up to the end.",
+     "The Queequeg's and Pequod's coffee-chain rivalry is a side story about two cafe chains that fans remember warmly (https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game/).",
+     "Continues the first game's endings and brings back several of its characters."
+    ],
+    "cons": [
+     "Levels are small and split by loading screens, because of Xbox memory limits (https://www.pcgamer.com/games/rpg/playing-deus-ex-invisible-war-like-it-always-should-have-been/).",
+     "Shorter and less dense than the first game; many fans treat it as a lesser sequel."
+    ],
+    "versions": [
+     {
+      "name": "Deus Ex: Invisible War (PC, with Visible Upgrade)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "With Visible Upgrade the loading screens fly by and you can play at any resolution; it also adds an option for the glowing eyes seen in the trailer (https://www.pcgamer.com/games/rpg/playing-deus-ex-invisible-war-like-it-always-should-have-been/).",
+       "Loads much faster than the Xbox version even before mods (https://dookiecakes.blogspot.com/2024/12/deus-ex-invisible-war-on-pc-and-xbox.html)."
+      ],
+      "cons": [
+       "Less stable than the Xbox version without fixes: occasional crashes, odd physics, and it can force a 1600x1200 desktop and a 30Hz refresh rate on some systems (https://dookiecakes.blogspot.com/2024/12/deus-ex-invisible-war-on-pc-and-xbox.html)."
+      ],
+      "verdict": "The way to play it today, but install Visible Upgrade before starting.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: Invisible War (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Described by players who have used both as the most stable version (https://dookiecakes.blogspot.com/2024/12/deus-ex-invisible-war-on-pc-and-xbox.html)."
+      ],
+      "cons": [
+       "Longer loads, and a short freeze each time a spider-bot is thrown (https://dookiecakes.blogspot.com/2024/12/deus-ex-invisible-war-on-pc-and-xbox.html).",
+       "Only runs on the original Xbox: it was never added to Xbox 360 or Xbox One backward compatibility (https://dookiecakes.blogspot.com/2024/12/deus-ex-invisible-war-on-pc-and-xbox.html)."
+      ],
+      "verdict": "Only for collectors with an original Xbox.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Install the Visible Upgrade mod first; the stock PC build can leave your desktop at a low resolution and refresh rate after it closes (https://dookiecakes.blogspot.com/2024/12/deus-ex-invisible-war-on-pc-and-xbox.html; https://www.pcgamer.com/games/rpg/playing-deus-ex-invisible-war-like-it-always-should-have-been/)."
+    ],
+    "fun_facts": [
+     "Lead writer Sheldon Pacotti said the coffee-shop plot was repeatedly nearly cut for lack of level space, and in many levels the shops ended up as a single counter in a corner (https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 43,
+    "best": {
+     "name": "Deus Ex: Human Revolution Director's Cut (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Eidos Montreal's Human Revolution is a prequel set decades before Deus Ex, following Adam Jensen, a security chief at Sarif Industries who is heavily augmented after an attack on the company. It keeps the series' many-routes design across hubs in Detroit and Hengsha, with hacking, vents, takedowns and dialogue battles, and adds a cover system. Its original 2011 release was criticised for boss fights that forced combat on stealth builds. The Director's Cut (October 2013) reworks those bosses with new areas, hackable turrets and doors so some can be won without firing a shot, integrates the Missing Link expansion into the story, adds developer commentary and a making-of film, and tones down the yellow tint (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut; https://www.pcgamer.com/uk/deus-ex-human-revolution-directors-cut-is-out-today/). It came out on PC, PS3, Xbox 360 and Wii U, where the GamePad shows the map and handles inventory and touch hacking (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut; https://www.engadget.com/2013-10-22-review-deus-ex-human-revolution-directors-cut-wii-u.html). On PC it is the complete version and is the one to pick.",
+    "pros": [
+     "Detroit and Hengsha hubs are full of side quests, apartments to break into and alternate routes.",
+     "Dialogue battles, such as the early confrontation with a hostage taker, play like boss fights you win by reading people.",
+     "Non-lethal and stealthy play is rewarded with extra XP (https://www.pcgamer.com/deus-ex-human-revolution-augmentation-guide)."
+    ],
+    "cons": [
+     "Even in the Director's Cut the first boss fight ends with a lethal cutscene regardless of your choices (https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015).",
+     "The Missing Link mission placed before the final act hurts the pacing (https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015)."
+    ],
+    "versions": [
+     {
+      "name": "Deus Ex: Human Revolution Director's Cut (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Reworked boss arenas with multiple non-combat approaches (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut).",
+       "The Missing Link is part of the campaign, plus commentary, a making-of video and less of the yellow filter (https://www.pcgamer.com/uk/deus-ex-human-revolution-directors-cut-is-out-today/).",
+       "Nicer textures than the original release (https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015)."
+      ],
+      "cons": [
+       "Some players report PC bugs that the original's patches had fixed; this comes from reader comments, not a review (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut)."
+      ],
+      "verdict": "The complete version and the default pick.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: Human Revolution Director's Cut (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The GamePad holds the map, radar, inventory and augmentation menus, and hacking becomes a touch-screen minigame (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut; https://www.engadget.com/2013-10-22-review-deus-ex-human-revolution-directors-cut-wii-u.html)."
+      ],
+      "cons": [
+       "Wii U hardware and a console that is no longer sold new."
+      ],
+      "verdict": "The best console version for Wii U players who like the second-screen interface.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: Human Revolution Director's Cut (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same reworked bosses and integrated Missing Link as the PC version."
+      ],
+      "cons": [
+       "The second-screen features need a PS Vita on PS3 or a tablet with SmartGlass on Xbox 360 (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut)."
+      ],
+      "verdict": "Fine on old consoles, but the PC version is better.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: Human Revolution (original, PC, PS3, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the stronger gold tint and the original pacing without the Missing Link inserted before the finale (https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015)."
+      ],
+      "cons": [
+       "Combat-only boss fights that punish stealth builds, which the Director's Cut fixed (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut)."
+      ],
+      "verdict": "Only for players who specifically want the 2011 release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Put early points into Hacking Capture rather than Hacking Analyse, and expect to be caught if the detection chance on a node is above about 40% (https://www.pcgamer.com/deus-ex-human-revolution-augmentation-guide).",
+     "Social Enhancer unlocks dialogue options in the conversation battles that you cannot get otherwise (https://www.pcgamer.com/deus-ex-human-revolution-augmentation-guide).",
+     "Upgrade energy recharge speed before buying more energy cells (https://www.pcgamer.com/deus-ex-human-revolution-augmentation-guide).",
+     "Non-lethal one-hit takedowns, finishing without alarms and finding secret areas give the most XP (https://www.pcgamer.com/deus-ex-human-revolution-augmentation-guide)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 9533,
+    "best": {
+     "name": "Deus Ex: Human Revolution Director's Cut (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The Missing Link (2011) is a story expansion for Human Revolution that fills a gap in the main campaign: Jensen wakes up captured, stripped of his augmentations, aboard a freighter, and has to rebuild his abilities while escaping. It is a tightly built stealth mission. It was first sold as downloadable content, and the Director's Cut later put it directly into the main story just before the final act (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut; https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015). That makes the Director's Cut the simplest way to play it, though PCGamesN felt its placement there hurts the pacing of the ending (https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015).",
+    "pros": [
+     "One of the strongest stealth levels in the game (https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015).",
+     "Starting without augmentations forces you to think differently about routes you would otherwise bypass."
+    ],
+    "cons": [
+     "Placed inside the Director's Cut, it interrupts the build-up to the finale (https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015)."
+    ],
+    "versions": [
+     {
+      "name": "Deus Ex: Human Revolution Director's Cut (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Included and placed where it happens in the story (https://www.shacknews.com/article/81762/whats-new-in-deus-ex-human-revolution-the-directors-cut)."
+      ],
+      "cons": [
+       "Breaks the momentum before the last act (https://pcgamesn.com/deus-ex-human-revolution-directors-cut/looking-back-what-its-like-to-play-deus-ex-human-revolution-in-2015)."
+      ],
+      "verdict": "The way to get it, together with the full game.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: Human Revolution - The Missing Link (DLC, 2011)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Played separately from the campaign, so the main game's ending keeps its original pacing."
+      ],
+      "cons": [
+       "Needs the original 2011 release of Human Revolution, with its weaker boss fights."
+      ],
+      "verdict": "Only for players sticking with the 2011 version instead of the Director's Cut.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5591,
+    "best": {
+     "name": "Deus Ex: The Fall (Mobile)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "The Fall is a smaller Deus Ex made for mobile devices, set in 2027 (https://store.steampowered.com/app/258180/Deus_Ex_The_Fall) and following the mercenary Ben Saxon in Panama City. It was first released on iOS in 2013 (https://gameinformer.com/games/deus_ex_the_fall/b/ios/archive/2013/07/18/deus-ex-the-fall-review), designed for touch controls, and was later ported to PC on Steam. The PC port is widely called poor: sluggish mouse look, a clumsy cover system, leftover touch prompts, low-detail models and reused art (https://www.destructoid.com/pc-port-report-deus-ex-the-fall/; https://www.thegamer.com/deus-ex-the-fall-terrible-pc-port/). The story barely connects to the main games (https://www.thegamer.com/deus-ex-the-fall-terrible-pc-port/). If you play it at all, the touch version it was designed for suits it better (https://www.destructoid.com/pc-port-report-deus-ex-the-fall/).",
+    "pros": [
+     "Keeps the series' basics (augmentations, hacking, alternate routes) in a short game.",
+     "Plays better with touch controls than with a mouse and keyboard (https://www.destructoid.com/pc-port-report-deus-ex-the-fall/)."
+    ],
+    "cons": [
+     "Small, empty levels and weak, exploitable AI (https://www.thegamer.com/deus-ex-the-fall-terrible-pc-port/).",
+     "The plot does not meaningfully connect to the main series (https://www.thegamer.com/deus-ex-the-fall-terrible-pc-port/)."
+    ],
+    "versions": [
+     {
+      "name": "Deus Ex: The Fall (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "The controls it was designed for (https://www.destructoid.com/pc-port-report-deus-ex-the-fall/)."
+      ],
+      "cons": [
+       "Whether it is still sold and runs on current iOS and Android versions could not be confirmed."
+      ],
+      "verdict": "The intended version, if you can still get it running.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: The Fall (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Still sold on Steam and cheap."
+      ],
+      "cons": [
+       "Sluggish mouse look, controls unlike Human Revolution, and touch-gesture prompts left on screen (https://www.destructoid.com/pc-port-report-deus-ex-the-fall/).",
+       "Real-money purchases were removed but a laggy in-game store remains (https://www.thegamer.com/deus-ex-the-fall-terrible-pc-port/)."
+      ],
+      "verdict": "Only for completists; use a controller, which helps a bit.",
+      "avoid": "A low-effort port that keeps mobile visuals and touch prompts (https://www.thegamer.com/deus-ex-the-fall-terrible-pc-port/)."
+     }
+    ],
+    "skip": "A short mobile side story that adds nothing the main games need and is weak on PC. Fine to skip.",
+    "tips": [
+     "On PC, turn mouse sensitivity well up or use a controller (https://www.destructoid.com/pc-port-report-deus-ex-the-fall/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 19601,
+    "best": {
+     "name": "Deus Ex Go (Mobile)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "Deus Ex Go was Square Enix Montreal's turn-based puzzle game in the style of its Hitman Go and Lara Croft Go: each level is a board where you move Jensen node by node, hacking and avoiding guards. It was removed from the App Store and Google Play on December 1, 2022 and stopped working for everyone, including existing owners, on January 4, 2023, after Embracer took over the studio; it had no other port (https://www.engadget.com/deus-ex-go-other-square-enix-mobile-games-shutting-down-060206000.html; https://www.pocketgamer.com/deus-ex-go/delistment/). It cannot be played legally today.",
+    "pros": [
+     "Short, clean puzzle levels that turn the series' hacking and stealth into turn-based rules."
+    ],
+    "cons": [
+     "Unplayable since January 4, 2023 (https://www.engadget.com/deus-ex-go-other-square-enix-mobile-games-shutting-down-060206000.html).",
+     "In-game purchases were not refunded at shutdown (https://www.engadget.com/deus-ex-go-other-square-enix-mobile-games-shutting-down-060206000.html)."
+    ],
+    "versions": [
+     {
+      "name": "Deus Ex Go (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release, now shut down.",
+      "avoid": null
+     }
+    ],
+    "skip": "No longer obtainable or playable: delisted in December 2022 and shut down in January 2023 (https://www.pocketgamer.com/deus-ex-go/delistment/).",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 9498,
+    "best": {
+     "name": "Deus Ex: Mankind Divided (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Mankind Divided picks up after Human Revolution, with augmented people segregated and Jensen working for an Interpol task force in Prague. It refines Human Revolution's systems, and its Prague hub, remixed at night and with a new district later, is dense with stories and secret routes, but it is the only major hub and the story ends abruptly, setting up a sequel that never came (https://www.pcgamer.com/deus-ex-mankind-divided-review; https://wccftech.com/review/deus-mankind-divided-review-totally-asked/). It came out on PC, PS4 and Xbox One in 2016 (https://store.playstation.com/concept/200943). Two story DLCs followed: System Rift and A Criminal Past, sold in the season pass and included in the Digital Deluxe Edition with the Desperate Measures mission (https://www.gog.com/en/game/deus_ex_mankind_divided_deluxe_edition?page=7). The PC version is the pick for its higher settings and the DRM-free GOG option (https://www.gog.com/en/game/deus_ex_mankind_divided_deluxe_edition?page=7), though at launch it needed settings turned down to run well (https://wccftech.com/review/deus-mankind-divided-review-totally-asked/).",
+    "pros": [
+     "Prague is a dense hub full of buildings to break into, stashes and sewer shortcuts (https://www.pcgamer.com/deus-ex-mankind-divided-guide/).",
+     "Side quests are long and well written and carry much of the story (https://www.pcgamer.com/deus-ex-mankind-divided-guide/).",
+     "Augmentation upgrades and new experimental augs widen the range of approaches over Human Revolution."
+    ],
+    "cons": [
+     "Only one real city hub, and the story's final act feels rushed and ends abruptly (https://www.pcgamer.com/deus-ex-mankind-divided-review).",
+     "Optional real-money purchases (sold as in-game items) remain listed on console stores (https://store.playstation.com/concept/200943).",
+     "The Breach mode needs an online connection (https://www.trueachievements.com/game/Deus-Ex-Mankind-Divided/walkthrough/13)."
+    ],
+    "versions": [
+     {
+      "name": "Deus Ex: Mankind Divided (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The GOG release is DRM-free and needs no online connection for the campaign (https://www.gog.com/en/game/deus_ex_mankind_divided_deluxe_edition?page=7).",
+       "Digital Deluxe bundles the System Rift and A Criminal Past DLC (https://www.gog.com/en/game/deus_ex_mankind_divided_deluxe_edition?page=7)."
+      ],
+      "cons": [
+       "Performance was weak on 2016 hardware; reviewers had to lower settings (https://wccftech.com/review/deus-mankind-divided-review-totally-asked/)."
+      ],
+      "verdict": "The best version, ideally the edition with both story DLCs.",
+      "avoid": null
+     },
+     {
+      "name": "Deus Ex: Mankind Divided (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Still sold on the PlayStation Store and playable on PS5 through backward compatibility (https://store.playstation.com/concept/200943)."
+      ],
+      "cons": [
+       "No native PS5 or Xbox Series version, so it runs at last-generation settings.",
+       "Store page lists optional in-game purchases (https://store.playstation.com/concept/200943)."
+      ],
+      "verdict": "Good enough if you play on a console, but the PC version looks and runs better on current hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Remote Hacking is the most useful augmentation in the game, and Klipspringer Jump, Social Enhancer and Optimized Musculature open up many routes early (https://www.pcgamer.com/deus-ex-mankind-divided-guide/).",
+     "Read every email and pocket secretary: they hold passwords and hidden routes, and some desks hide buttons for secret doors (https://www.pcgamer.com/deus-ex-mankind-divided-guide/).",
+     "Do the side quests in Prague; they give much of the XP and the best story content (https://www.pcgamer.com/deus-ex-mankind-divided-guide/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 30494,
+    "best": {
+     "name": "Deus Ex: Breach (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Breach is a stylised arcade mode in which you play a hacker running short, speedrun-friendly stealth levels inside a virtual data network. It shipped as a mode of Mankind Divided and became a free standalone game on Steam in January 2017, with leaderboards, booster packs and optional real-money Chipsets (https://www.pcgamer.com/deus-ex-breach-and-the-mankind-divided-vr-experience-are-free-on-steam-now; https://www.techradar.com/news/gaming/deus-ex-mankind-divided-review-1326902). It needs an online connection (https://www.trueachievements.com/game/Deus-Ex-Mankind-Divided/walkthrough/13), and players on the Steam forums reported in 2025 that its servers were down (https://steamcommunity.com/app/337000/discussions/0/4357871582655433323), so it may no longer work at all.",
+    "pros": [
+     "Short, replayable challenge levels that isolate Mankind Divided's movement and stealth (https://www.techradar.com/news/gaming/deus-ex-mankind-divided-review-1326902)."
+    ],
+    "cons": [
+     "Built around booster packs and optional paid Chipsets (https://www.pcgamer.com/deus-ex-breach-and-the-mankind-divided-vr-experience-are-free-on-steam-now).",
+     "Lacks the main game's story and world (https://www.techradar.com/news/gaming/deus-ex-mankind-divided-review-1326902).",
+     "Requires an online connection that players report is gone (https://steamcommunity.com/app/337000/discussions/0/4357871582655433323)."
+    ],
+    "versions": [
+     {
+      "name": "Deus Ex: Breach (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Free standalone release that does not need Mankind Divided."
+      ],
+      "cons": [
+       "Online-dependent (https://www.trueachievements.com/game/Deus-Ex-Mankind-Divided/walkthrough/13)."
+      ],
+      "verdict": "The standalone form of the mode, if it still connects.",
+      "avoid": null
+     },
+     {
+      "name": "Breach mode in Deus Ex: Mankind Divided (PC, PS4, Xbox One)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Included with the main game."
+      ],
+      "cons": [
+       "Same online requirement and loot-box style packs (https://www.trueachievements.com/game/Deus-Ex-Mankind-Divided/walkthrough/13; https://steamcommunity.com/app/337000/discussions/0/4357871582655433323)."
+      ],
+      "verdict": "Same content as the standalone game.",
+      "avoid": null
+     }
+    ],
+    "skip": "A free-to-play side mode with paid boosts, likely dead online. Nothing in it matters to the story.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The main games worth playing, oldest first. The Missing Link is played inside the Human Revolution Director's Cut, and the mobile and online spin-offs are left out.",
+    "games": [
+     {
+      "game_id": 41,
+      "note": "PC Game of the Year Edition with a community fix pack."
+     },
+     {
+      "game_id": 42,
+      "note": "Weaker, but it continues the first game's endings. Install Visible Upgrade."
+     },
+     {
+      "game_id": 43,
+      "note": "Director's Cut, which includes The Missing Link."
+     },
+     {
+      "game_id": 9498,
+      "note": "Then System Rift and A Criminal Past."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Deus Ex sets up the world, factions and conspiracy that everything else refers to, and its level design is the series' benchmark. Invisible War follows its endings directly and is easier to forgive right after it. Human Revolution then reads as a prequel full of foreshadowing for the first game, with modern controls, a cover system and hub cities, and Mankind Divided refines that design. Playing the prequels first would make the 2000 game's aiming and interface much harder to return to."
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Chronological order of events. The two Jensen prequels come decades before JC Denton's story, and Invisible War is set about twenty years after Deus Ex.",
+    "games": [
+     {
+      "game_id": 43,
+      "note": "Director's Cut; The Missing Link takes place during it."
+     },
+     {
+      "game_id": 9498,
+      "note": null
+     },
+     {
+      "game_id": 41,
+      "note": null
+     },
+     {
+      "game_id": 42,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "The status of Deus Ex Remastered after September 2026 could not be checked within the search budget; as of the latest source it had no release date.",
+   "Whether the Breach servers (standalone and in Mankind Divided) are definitely offline rests only on Steam forum reports from 2025, not an official announcement.",
+   "Whether Deus Ex: The Fall is still sold on iOS and Android, and its exact PC and Android release dates, were not confirmed.",
+   "Whether the original 2011 Human Revolution is still sold alongside the Director's Cut on Steam was not checked, nor the reported PC bugs in the Director's Cut (they come from reader comments).",
+   "The Missing Link DLC's original platforms are given from general knowledge (it was DLC for the 2011 release); not separately sourced.",
+   "Mankind Divided microtransactions are sourced only to the PlayStation Store's 'in-game purchases optional' label; the exact items (Praxis kits) were not confirmed.",
+   "The newest Deus Ex Community Update release and any GMDX updates after 2022 were not researched; PC Gamer's setup guide is from May 2022.",
+   "PCGamingWiki and Wikipedia pages could not be fetched in this session."
+  ]
+ }
+]
