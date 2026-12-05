@@ -1,0 +1,1114 @@
+[
+ {
+  "id": 1036,
+  "franchise": "Battlefield",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Battlefield is DICE's large-scale multiplayer shooter series, published by EA: big maps, infantry and vehicles together, and team play around capturing objectives. It started as a PC series (1942, Vietnam, Battlefield 2, 2142), branched into console-first games (Modern Combat, the two Bad Company games, the download-only 1943), then merged both lines with Battlefield 3 in 2011. Since then each numbered game has come to PC and consoles at once, with Hardline as a police-themed side entry. Because the series lives on its servers, the real question for every game is not only which version looks best but which version can still be played online in 2026: the PC games of the GameSpy era survive only through fan projects, the Bad Company games and 1943 lost their servers in 2023, and every Xbox 360 and PS3 version has been offline since November 2024.",
+  "evolution": [
+   {
+    "period": "2002-2006",
+    "title": "The PC era",
+    "text": "Battlefield 1942 set the template: conquest of control points by teams who can jump into any tank, plane or boat on the map. Vietnam, Battlefield 2 and 2142 refined it on PC with squads, commanders and ranks. All four relied on GameSpy, and their official online services closed when GameSpy shut down at the end of June 2014 (PC Gamer, https://pcgamer.com/ea-gamespy-shutdown-update); fan-run master servers keep them alive (PC Gamer, https://pcgamer.com/player-community-working-on-keeping-battlefield-2-battlefield-1942-online)."
+   },
+   {
+    "period": "2005-2010",
+    "title": "Consoles and Bad Company",
+    "text": "Battlefield 2: Modern Combat was the first console-first entry. Bad Company (2008) moved the series to Frostbite destruction and added a story campaign with a squad of misfits, and Bad Company 2 (2010) brought that formula back to PC with more players there (Shacknews, https://www.shacknews.com/article/61412/battlefield-bad-company-2-pc). The download-only 1943 was a pared-down 1942 for Xbox 360 and PS3. EA delisted both Bad Company games and 1943 in April 2023 and turned their servers off on 8 December 2023 (GameSpot, https://gamespot.com/articles/ea-is-delisting-several-battlefield-games-in-april-servers-shutting-down/1100-6512537/)."
+   },
+   {
+    "period": "2011-2018",
+    "title": "The big numbered games",
+    "text": "Battlefield 3 and 4 reunited the PC and console lines, with 64 players on PC (and later PS4 and Xbox One) but 24 on PS3 and Xbox 360 (Push Square, https://www.pushsquare.com/news/2011/07/dice_discusses_multiplayer_differences_between_console_and_pc_versions_of_battlefield_3); (Game Informer, https://gameinformer.com/games/battlefield_4/b/pc/archive/2013/06/18/everything-we-know-about-battlefield-4-multiplayer). Visceral's Hardline took a cops-and-robbers detour, then DICE went back in time for Battlefield 1 (World War I) and Battlefield V (World War II). The Xbox 360 and PS3 versions of 3, 4 and Hardline went offline on 7 November 2024 (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month)."
+   },
+   {
+    "period": "2021-present",
+    "title": "2042 and Battlefield 6",
+    "text": "Battlefield 2042 dropped the campaign, went to 128 players on current hardware and had a difficult launch; its seasonal updates ended with Season 7 in 2024 (Push Square, https://pushsquare.com/news/2024/04/battlefield-2042-support-to-end-with-season-7-as-next-game-ramps-up). Battlefield 6 followed on 10 October 2025 for PS5, Xbox Series and PC only, with a campaign again and a revived Portal mode (EA, https://news.ea.com/press-releases/press-releases-details/2025/Battlefield-6---the-Ultimate-All-Out-Warfare-Experience-Launches-Today/default.aspx)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 343,
+   "why": "Battlefield 3 on PC is the oldest game in the series that still has official servers, full 64-player matches and a modern feel, so it shows the classic formula before 4, 1, V, 2042 and 6 each change it."
+  },
+  "games": [
+   {
+    "game_id": 240,
+    "best": {
+     "name": "Battlefield 1942 (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "The game that defined the series: World War II battles on maps such as Wake Island and El Alamein, where both teams fight over control points and anyone can take a tank, plane, ship or jeep. It is a PC game (with a later Mac port), so the only choice is the PC version, ideally with its two expansions, The Road to Rome and Secret Weapons of WW2. Official online play ended with the GameSpy shutdown in June 2014 (EA, https://www.ea.com/news/update-on-ea-titles-hosted-on-gamespy); PC Gamer noted at the time that GameRanger already supported the game (PC Gamer, https://pcgamer.com/ea-gamespy-shutdown-update), and the bf1942.sk community set up a replacement master server (PC Gamer, https://pcgamer.com/player-community-working-on-keeping-battlefield-2-battlefield-1942-online).",
+    "pros": [
+     "Combined arms on a scale nothing else offered in 2002: carriers, bombers and tanks on the same map.",
+     "Wake Island and its siblings are still the reference maps the series keeps remaking."
+    ],
+    "cons": [
+     "Infantry gunplay is crude by later standards.",
+     "Bots are the only offline opponents, and online play now depends on fan servers."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 1942 (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; get it with both expansions and use a community server browser for online play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 335,
+    "best": {
+     "name": "Battlefield Vietnam (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "The 1942 formula moved to the Vietnam War, with helicopters, jungle maps and a licensed 1960s soundtrack playable from vehicle radios. Released only on PC, it lost its official servers in the June 2014 GameSpy shutdown along with the other early PC games (PC Gamer, https://pcgamer.com/ea-gamespy-shutdown-update). It sits between 1942 and Battlefield 2 and is the least essential of the PC-era games today.",
+    "pros": [
+     "Helicopter transport and asymmetric US and Viet Cong forces give it a different rhythm from 1942.",
+     "The in-vehicle radio music is still one of the series' most memorable touches."
+    ],
+    "cons": [
+     "Mostly a reskin and refinement of 1942 rather than a new design.",
+     "Smaller fan community than 1942 or Battlefield 2."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield Vietnam (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 277,
+    "best": {
+     "name": "Battlefield 2 (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "The modern-warfare PC entry that added squads, squad leaders, a commander with artillery and scans, persistent ranks and unlocks: much of what later Battlefields still do. It was only released on PC (with the Special Forces expansion). EA's official servers closed at the end of June 2014 (EA, https://www.ea.com/news/update-on-ea-titles-hosted-on-gamespy), but the community BF2Hub client restores online play (ModDB, https://www.moddb.com/downloads/bf2hub-client-setup), and the Project Reality mod moved to its own master server so it kept running after GameSpy (PC Gamer, https://www.pcgamer.com/project-reality-bf2-update-ensures-life-after-battlefield-2s-gamespy-shutdown). Battlefield 2: Modern Combat on consoles is a different game, not a port.",
+    "pros": [
+     "Squad and commander play gave public matches real teamwork for the first time in the series.",
+     "Its long modding life, especially Project Reality, means it is still played today."
+    ],
+    "cons": [
+     "Online play needs a fan client and some setup.",
+     "Launch-era balance and bugs were rough, and the ranking grind was long."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 2 (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; play it online through BF2Hub or the Project Reality mod.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Install the BF2Hub client to see community servers and keep stats, since the original GameSpy server browser no longer works (ModDB, https://www.moddb.com/downloads/bf2hub-client-setup)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 348,
+    "best": {
+     "name": "Battlefield 2: Modern Combat (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "Despite the name, a separate console game with its own single-player campaign, where you can instantly 'hotswap' into any soldier of your side in view. It came out on PS2 and Xbox in October 2005 and on Xbox 360 in April 2006, the 360 version with improved graphics and online features (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_2:_Modern_Combat). Online play is gone everywhere: Xbox in April 2010, Xbox 360 in August 2011 and PS2 when GameSpy closed in June 2014, though fans run PS2 servers (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_2:_Modern_Combat). With only the campaign left, the Xbox 360 version is the one to pick for its better presentation.",
+    "pros": [
+     "Hotswapping between soldiers in the campaign is a clever idea the series never reused.",
+     "The first proof that Battlefield could work on a console."
+    ],
+    "cons": [
+     "The multiplayer, the main draw at release, is offline on every official server.",
+     "Small maps and low player counts next to the PC games of the same year."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 2: Modern Combat (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Improved graphics and online features over the PS2 and Xbox versions (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_2:_Modern_Combat)."
+      ],
+      "cons": [
+       "Its online play shut down in August 2011, the earliest of the three versions except Xbox (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_2:_Modern_Combat)."
+      ],
+      "verdict": "The version to play the campaign on.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 2: Modern Combat (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Fan-made servers still allow online play (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_2:_Modern_Combat)."
+      ],
+      "cons": [
+       "Standard-definition, last-generation presentation."
+      ],
+      "verdict": "For anyone who wants to try the multiplayer through fan servers.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 2: Modern Combat (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the PS2 version."
+      ],
+      "cons": [
+       "Online play ended with the original Xbox Live in April 2010 (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_2:_Modern_Combat)."
+      ],
+      "verdict": "No reason to choose it over the Xbox 360 version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Its multiplayer is gone and the short campaign is a curiosity; only for series completists.",
+    "tips": [],
+    "fun_facts": [
+     "A PSP version by EA Bright Light was announced in 2005 and cancelled (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_2:_Modern_Combat)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 349,
+    "best": {
+     "name": "Battlefield 2142 (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "Battlefield 2 moved to a future ice-age war, with walkers, hover tanks and the Titan mode, in which teams attack each other's flying capital ships. It was released on PC (and Mac), and its official servers closed with GameSpy in June 2014 along with the Northern Strike expansion (PC Gamer, https://pcgamer.com/ea-gamespy-shutdown-update). Fans restored online play, servers, leaderboards and ranks through the free Revive project in 2016 (GamePressure, https://www.gamepressure.com/newsroom/battlefield-2142-back-online-thanks-to-a-fan-project/z9342).",
+    "pros": [
+     "Titan mode, boarding and destroying the enemy's flying ship from inside, is unique in the series.",
+     "Battlefield 2's squad and commander structure with a stronger unlock system."
+    ],
+    "cons": [
+     "Launched with in-game advertising and a heavy unlock grind that angered players at the time.",
+     "Online play depends entirely on the fan project."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 2142 (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; use the Revive project for online play.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 473,
+    "best": {
+     "name": "Battlefield: Bad Company (Xbox 360, on Xbox One or Xbox Series)",
+     "platforms": [
+      "Xbox 360",
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "The first Battlefield built for consoles, released on PS3 and Xbox 360 only (Wikipedia, https://en.wikipedia.org/wiki/Battlefield:_Bad_Company). It introduced Frostbite destruction and a comic single-player campaign about four misfit soldiers chasing mercenary gold. Multiplayer, 24 players and at launch only the Gold Rush mode, went offline on 8 December 2023, and the game was delisted in April 2023 (Wikipedia, https://en.wikipedia.org/wiki/Battlefield:_Bad_Company); the campaign stays playable (GameSpot, https://gamespot.com/articles/ea-is-delisting-several-battlefield-games-in-april-servers-shutting-down/1100-6512537/). The Xbox 360 version has been backward compatible on Xbox One since August 2017 (Windows Central, https://www.windowscentral.com/battlefield-bad-company-hits-xbox-one-backward-compatible-list), which makes it the easiest way to play the campaign on current hardware.",
+    "pros": [
+     "Walls and houses that crumble under fire changed how the series plays.",
+     "A funny, likeable squad in a series usually short on character."
+    ],
+    "cons": [
+     "The multiplayer that made its name is gone.",
+     "The campaign is linear and its AI is weak."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield: Bad Company (Xbox 360, on Xbox One or Xbox Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Runs on Xbox One and later through backward compatibility (Windows Central, https://www.windowscentral.com/battlefield-bad-company-hits-xbox-one-backward-compatible-list)."
+      ],
+      "cons": [
+       "Multiplayer offline since December 2023 (Wikipedia, https://en.wikipedia.org/wiki/Battlefield:_Bad_Company)."
+      ],
+      "verdict": "The version to pick for the campaign today.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield: Bad Company (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same game and campaign."
+      ],
+      "cons": [
+       "Needs PS3 hardware; it does not run on PS4 or PS5."
+      ],
+      "verdict": "Fine for PS3 owners; otherwise take the Xbox version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Five weapons were locked behind the 'Find All Five' promotion, earned through pre-orders, EA's veteran program or the demo; players objected, and most codes were later released to everyone (Wikipedia, https://en.wikipedia.org/wiki/Battlefield:_Bad_Company)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 351,
+    "best": {
+     "name": "Battlefield 1943 (Xbox 360)",
+     "platforms": [
+      "Xbox 360"
+     ]
+    },
+    "why": "A download-only remake of 1942's core for Xbox 360 and PS3, July 2009: three Pacific maps (Wake Island, Guadalcanal, Iwo Jima), 24 players and Bad Company's destruction, with a fourth map, Coral Sea, unlocked once the community reached 43 million kills (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_1943). A PC version was promised but cancelled in 2011 to focus on Battlefield 3 (Engadget, https://www.engadget.com/2011-02-03-battlefield-1943-bad-company-2-onslaught-canceled-on-pc.html). It was delisted on 28 April 2023 and its servers closed on 8 December 2023; being online-only, it can no longer be played at all (GameSpot, https://gamespot.com/articles/ea-is-delisting-several-battlefield-games-in-april-servers-shutting-down/1100-6512537/).",
+    "pros": [
+     "A tight, cheap distillation of 1942's planes, tanks and island assaults."
+    ],
+    "cons": [
+     "Only three or four maps.",
+     "Unplayable since its servers shut down."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 1943 (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Released a day before the PS3 version (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_1943)."
+      ],
+      "cons": [
+       "Online-only and offline since December 2023 (GameSpot, https://gamespot.com/articles/ea-is-delisting-several-battlefield-games-in-april-servers-shutting-down/1100-6512537/)."
+      ],
+      "verdict": "Nominally the pick, but neither console version can be played today.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 1943 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Sony promised a copy with every PS3 disc of Battlefield 3; it was left off the disc, but EA honoured the pre-order offer (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_1943)."
+      ],
+      "cons": [
+       "Online-only and offline since December 2023."
+      ],
+      "verdict": "Same situation as the Xbox 360 version.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 1943 (PC, cancelled)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "DICE had talked about raising the player count for PC (Shacknews, https://shacknews.com/article/58354/dice-defends-later-pc-release)."
+      ],
+      "cons": [
+       "Never released; cancelled in February 2011 (Engadget, https://www.engadget.com/2011-02-03-battlefield-1943-bad-company-2-onslaught-canceled-on-pc.html)."
+      ],
+      "verdict": "Does not exist.",
+      "avoid": "Never shipped."
+     }
+    ],
+    "skip": "Online-only, and its servers closed on 8 December 2023, so it cannot be played; Battlefield 1942 is the playable version of these maps.",
+    "tips": [],
+    "fun_facts": [
+     "Coral Sea, the fourth map, was unlocked by players worldwide reaching 43 million kills together (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_1943)."
+    ],
+    "requires": "Online connection (servers closed)"
+   },
+   {
+    "game_id": 352,
+    "best": {
+     "name": "Battlefield: Bad Company 2 (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "Many players' favourite Battlefield: Rush mode on destructible maps, four tight classes, and a second Bad Company campaign. It came out on PC, PS3 and Xbox 360 in 2010 (plus a separate, much smaller iOS and Android game) (Wikipedia, https://en.wikipedia.org/wiki/Battlefield:_Bad_Company_2). The PC version had 32 players against 24 on consoles, DirectX 11 support, dedicated rentable servers and joystick support (Shacknews, https://www.shacknews.com/article/61412/battlefield-bad-company-2-pc). The Vietnam expansion added Vietnam-era maps, weapons and class changes and was praised as 'how DLC should be done' (PC Gamer, https://www.pcgamer.com/battlefield-bad-company-vietnam-review). Everything changed in 2023: the game was delisted on 28 April and its servers closed on 8 December, leaving only the campaign (GameSpot, https://gamespot.com/articles/ea-is-delisting-several-battlefield-games-in-april-servers-shutting-down/1100-6512537/). For that campaign the PC version, with its higher resolution and frame rate, is the pick; the Xbox 360 version is backward compatible on Xbox One (Game Informer, https://gameinformer.com/b/news/archive/2017/01/10/bad-company-2-battlefield-3-and-dragon-age-origin-get-backward-compatibility-on-xbox-one).",
+    "pros": [
+     "Rush on maps like Arica Harbor and Port Valdez is the series at its most focused.",
+     "The campaign is the best of the series' early story modes."
+    ],
+    "cons": [
+     "No official multiplayer since December 2023, which was most of the game.",
+     "Delisted, so it can only be bought second-hand."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield: Bad Company 2 (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "32 players instead of 24, DirectX 11 lighting, dedicated servers and joystick support (Shacknews, https://www.shacknews.com/article/61412/battlefield-bad-company-2-pc).",
+       "Vietnam launched three days earlier than on consoles (Wikipedia, https://en.wikipedia.org/wiki/Battlefield:_Bad_Company_2)."
+      ],
+      "cons": [
+       "Official servers closed in December 2023, and the digital version is delisted (GameSpot, https://gamespot.com/articles/ea-is-delisting-several-battlefield-games-in-april-servers-shutting-down/1100-6512537/)."
+      ],
+      "verdict": "The best way to play the campaign today, as it was for multiplayer at release.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield: Bad Company 2 (Xbox 360, on Xbox One or Xbox Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Backward compatible on Xbox One since January 2017 (Game Informer, https://gameinformer.com/b/news/archive/2017/01/10/bad-company-2-battlefield-3-and-dragon-age-origin-get-backward-compatibility-on-xbox-one)."
+      ],
+      "cons": [
+       "24 players at most, back when multiplayer worked (Shacknews, https://www.shacknews.com/article/61412/battlefield-bad-company-2-pc)."
+      ],
+      "verdict": "The console choice for the campaign.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield: Bad Company 2 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Same campaign as the other versions."
+      ],
+      "cons": [
+       "Needs PS3 hardware, with the same 24-player limit as the Xbox 360 version."
+      ],
+      "verdict": "Only for PS3 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield: Bad Company 2 (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "A separate, much smaller game sharing the name, not a port."
+      ],
+      "verdict": "Not a substitute for the real game.",
+      "avoid": "A different, cut-down game."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 343,
+    "best": {
+     "name": "Battlefield 3 (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "DICE's return to the full-scale numbered series, on Frostbite 2, with 64-player Conquest, jets and a cinematic campaign. The versions are far apart. PC runs at 1080p and 60 frames per second against 720p and 30 on PS3 and Xbox 360 (MCV, https://mcvuk.com/?p=109840), and holds 64 players against 24 on consoles, whose maps are also somewhat smaller (Push Square, https://www.pushsquare.com/news/2011/07/dice_discusses_multiplayer_differences_between_console_and_pc_versions_of_battlefield_3). On Xbox 360, skipping the optional 2GB HD texture install leaves the game looking dated (GamesRadar, https://www.gamesradar.com/battlefield-3s-textures-and-without-xbox-360-install). Console online play ended on 7 November 2024 and the console versions were delisted on 31 July 2024 (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month), so PC is now the only version with multiplayer as well as the best-looking one.",
+    "pros": [
+     "64-player Conquest with jets on maps like Caspian Border is the series' modern template.",
+     "Sound design and lighting that still hold up."
+    ],
+    "cons": [
+     "The campaign is a linear, scripted corridor shooter and the weakest part.",
+     "Bright flashlights and laser sights were a long-running annoyance in multiplayer."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 3 (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "1080p and 60 frames per second against 720p and 30 on consoles (MCV, https://mcvuk.com/?p=109840).",
+       "64 players instead of 24, on the full-size maps (Push Square, https://www.pushsquare.com/news/2011/07/dice_discusses_multiplayer_differences_between_console_and_pc_versions_of_battlefield_3).",
+       "Not affected by the 2024 console shutdown (Insider Gaming, https://insider-gaming.com/best-battlefield-game-ever-going-offline/)."
+      ],
+      "cons": [
+       "Needs the EA app; its servers may eventually close too (Insider Gaming, https://insider-gaming.com/best-battlefield-game-ever-going-offline/)."
+      ],
+      "verdict": "The only version with online play today and the best in every way.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 3 (Xbox 360, on Xbox One or Xbox Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Backward compatible on Xbox One since January 2017 (Game Informer, https://gameinformer.com/b/news/archive/2017/01/10/bad-company-2-battlefield-3-and-dragon-age-origin-get-backward-compatibility-on-xbox-one)."
+      ],
+      "cons": [
+       "Looks dated without the 2GB HD texture install (GamesRadar, https://www.gamesradar.com/battlefield-3s-textures-and-without-xbox-360-install).",
+       "Online play ended on 7 November 2024 (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month)."
+      ],
+      "verdict": "Campaign only now; install the HD textures.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 3 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Came with a Battlefield 1943 offer for pre-orders (Wikipedia, https://en.wikipedia.org/wiki/Battlefield_1943)."
+      ],
+      "cons": [
+       "720p and 30 frames per second, 24 players (MCV, https://mcvuk.com/?p=109840).",
+       "Online play ended on 7 November 2024 (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month)."
+      ],
+      "verdict": "Campaign only now, and only for PS3 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1979,
+    "best": {
+     "name": "Battlefield 4 (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "Battlefield 3's design with 'Levolution' set pieces (a collapsing skyscraper, a flooding dam), commander mode and the best post-launch map support in the series; after a buggy launch it became a long-running favourite. It launched on five platforms. PC, PS4 and Xbox One run 64 players at a target of 60 frames per second, while PS3 and Xbox 360 had 24 players at 30 (Game Informer, https://gameinformer.com/games/battlefield_4/b/pc/archive/2013/06/18/everything-we-know-about-battlefield-4-multiplayer). Digital Foundry measured 900p on PS4 against 720p on Xbox One, with the PS4 ahead on several fronts (Push Square, https://www.pushsquare.com/news/2013/10/battlefield_4_commands_next_gen_advantage_on_ps4). The PS3 and Xbox 360 versions went offline on 7 November 2024 (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month), while the PS4, Xbox One and PC versions were unaffected by the later Hardline shutdown (OpenCritic, https://opencritic.com/news/32376/its-officially-the-end-of-an-era-for-battlefield). PC offers the highest resolution and frame rate with full servers.",
+    "pros": [
+     "Large, varied maps and a deep weapon and gadget set, refined over years of patches.",
+     "Still has active official servers on PC, PS4 and Xbox One."
+    ],
+    "cons": [
+     "The campaign is short and forgettable.",
+     "The launch was so buggy that it took months of fixes to settle."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 4 (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "64 players and 60 frames per second or more, without the console resolution limits (Game Informer, https://gameinformer.com/games/battlefield_4/b/pc/archive/2013/06/18/everything-we-know-about-battlefield-4-multiplayer)."
+      ],
+      "cons": [
+       "Needs the EA app and a reasonably modern PC to hold high frame rates."
+      ],
+      "verdict": "The best version, and the one with the healthiest server list.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 4 (PS4, on PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "900p against 720p on Xbox One, and ahead of it in Digital Foundry's comparison (Push Square, https://www.pushsquare.com/news/2013/10/battlefield_4_commands_next_gen_advantage_on_ps4).",
+       "64 players at a 60 frames per second target (Game Informer, https://gameinformer.com/games/battlefield_4/b/pc/archive/2013/06/18/everything-we-know-about-battlefield-4-multiplayer)."
+      ],
+      "cons": [
+       "Below PC in resolution and image quality."
+      ],
+      "verdict": "The console choice, playable on PS5 through backward compatibility.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 4 (Xbox One, on Xbox Series)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Same 64-player game as on PS4 (Game Informer, https://gameinformer.com/games/battlefield_4/b/pc/archive/2013/06/18/everything-we-know-about-battlefield-4-multiplayer)."
+      ],
+      "cons": [
+       "Ran at 720p at launch (Push Square, https://www.pushsquare.com/news/2013/10/battlefield_4_commands_next_gen_advantage_on_ps4)."
+      ],
+      "verdict": "Fine for Xbox players.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 4 (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The same campaign."
+      ],
+      "cons": [
+       "24 players at 30 frames per second (Game Informer, https://gameinformer.com/games/battlefield_4/b/pc/archive/2013/06/18/everything-we-know-about-battlefield-4-multiplayer).",
+       "Delisted in July 2024 and offline since 7 November 2024 (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month)."
+      ],
+      "verdict": "Campaign only; any newer version is better.",
+      "avoid": "No multiplayer any more, and a cut-down version of the game even when it had."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 7081,
+    "best": {
+     "name": "Battlefield Hardline (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "Visceral Games' police-versus-criminals spin-off: heists, hacking and car chases instead of military conquest, with a TV-style episodic campaign that rewards arresting suspects over shooting them. It came out on PC, PS4, Xbox One, PS3 and Xbox 360. The PS3 and Xbox 360 versions went offline on 7 November 2024 (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month), and the PS4 and Xbox One versions were delisted on 22 May 2026 and lost online play on 22 June 2026, leaving PC as the only version with multiplayer (Pure Xbox, https://www.purexbox.com/news/2026/03/ea-announces-server-shutdown-and-delisting-plans-for-battlefield-hardline-on-xbox); (OpenCritic, https://opencritic.com/news/32376/its-officially-the-end-of-an-era-for-battlefield).",
+    "pros": [
+     "Heist and Hotwire modes play unlike anything else in the series.",
+     "The campaign's non-lethal arrests give it a stealthy, different feel."
+    ],
+    "cons": [
+     "Smaller maps and lighter vehicles make it feel less like Battlefield.",
+     "The PC community is now small (OpenCritic, https://opencritic.com/news/32376/its-officially-the-end-of-an-era-for-battlefield)."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield Hardline (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "The only version still online after June 2026 (Pure Xbox, https://www.purexbox.com/news/2026/03/ea-announces-server-shutdown-and-delisting-plans-for-battlefield-hardline-on-xbox)."
+      ],
+      "cons": [
+       "Few players left (OpenCritic, https://opencritic.com/news/32376/its-officially-the-end-of-an-era-for-battlefield)."
+      ],
+      "verdict": "The version to pick for anything beyond the campaign.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield Hardline (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The campaign remains playable (Pure Xbox, https://www.purexbox.com/news/2026/03/ea-announces-server-shutdown-and-delisting-plans-for-battlefield-hardline-on-xbox)."
+      ],
+      "cons": [
+       "Delisted on 22 May 2026, with online play ended on 22 June 2026 (Pure Xbox, https://www.purexbox.com/news/2026/03/ea-announces-server-shutdown-and-delisting-plans-for-battlefield-hardline-on-xbox)."
+      ],
+      "verdict": "Campaign only, for those with a copy.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield Hardline (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The same campaign."
+      ],
+      "cons": [
+       "Delisted in July 2024 and offline since 7 November 2024 (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month)."
+      ],
+      "verdict": "No reason to choose it.",
+      "avoid": "Older hardware version with no online play."
+     }
+    ],
+    "skip": "A competent but off-brand detour; worth it mainly for curious campaign players and the remaining PC Heist players.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 18320,
+    "best": {
+     "name": "Battlefield 1 (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "World War I with behemoths (airships, armoured trains, dreadnoughts), Operations mode linking maps into a front-line campaign, and War Stories, a set of short single-player episodes. It came to PC, PS4 and Xbox One only, all with 64 players. On consoles the PS4 Pro version matters: dynamic resolution up to 1656p and a much steadier 60 frames per second than a standard PS4 at 1000p (Push Square, https://www.pushsquare.com/news/2016/11/battlefield_1_fifa_17_both_shine_brightly_on_ps4_pro). Its servers were not affected by the 2026 Hardline shutdown (OpenCritic, https://opencritic.com/news/32376/its-officially-the-end-of-an-era-for-battlefield). PC is the best version for frame rate and image quality.",
+    "pros": [
+     "Atmosphere and sound that make it the best-looking and best-sounding game in the series for many.",
+     "Operations and the War Stories campaign are both well made."
+    ],
+    "cons": [
+     "Weapons rely heavily on random bullet spread, which frustrated competitive players.",
+     "Behemoths reward the losing team in a way that can drag matches out."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 1 (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "Free of the console resolution limits and able to run well above 60 frames per second."
+      ],
+      "cons": [
+       "Needs the EA app."
+      ],
+      "verdict": "The best version.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 1 (PS4, on PS4 Pro or PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "On PS4 Pro, up to 1656p and steadier 60 frames per second than on PS4 (Push Square, https://www.pushsquare.com/news/2016/11/battlefield_1_fifa_17_both_shine_brightly_on_ps4_pro)."
+      ],
+      "cons": [
+       "A standard PS4 runs at 1000p with more frame rate drops (Push Square, https://www.pushsquare.com/news/2016/11/battlefield_1_fifa_17_both_shine_brightly_on_ps4_pro)."
+      ],
+      "verdict": "The console choice, best on PS4 Pro or PS5.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 1 (Xbox One, on Xbox Series)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Same 64-player game, playable on Xbox Series through backward compatibility."
+      ],
+      "cons": [
+       "Not compared in detail for this guide."
+      ],
+      "verdict": "Fine for Xbox players.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 83728,
+    "best": {
+     "name": "Battlefield V (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "World War II again, with fortification building, a stronger attrition system, Grand Operations and later the Pacific maps. It launched incomplete and support ended earlier than planned, but its gunplay and movement are among the series' best. It came to PC, PS4 and Xbox One. On newer consoles the Xbox version improved most: FPS Boost gives a 120 frames per second mode at 1080p on Xbox Series X, and the standard mode runs at 60 near 4K, while the PS5 runs the PS4 Pro version at 60 with dynamic resolution up to 1800p and barely improves on PS4 Pro (TwistedVoxel, citing VGTech, https://twistedvoxel.com/battlefield-v-runs-at-1080p-at-120-fps-4k-at-60-fps-on-xsx-but-fails-to-benefit-from-ps5/). PC still offers the most.",
+    "pros": [
+     "Tight gunplay, fast movement and squad revives that later games built on.",
+     "Pacific maps (Iwo Jima, Wake Island) arrived late but are highlights."
+    ],
+    "cons": [
+     "Content came slowly, and the roadmap was cut short.",
+     "The War Stories campaign is thinner than Battlefield 1's."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield V (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "The highest resolution and frame rates."
+      ],
+      "cons": [
+       "Needs a strong PC for high frame rates."
+      ],
+      "verdict": "The best version.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield V (Xbox One, on Xbox Series X)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "FPS Boost: a 120 frames per second mode at 1080p, or 60 near 4K (TwistedVoxel, https://twistedvoxel.com/battlefield-v-runs-at-1080p-at-120-fps-4k-at-60-fps-on-xsx-but-fails-to-benefit-from-ps5/)."
+      ],
+      "cons": [
+       "On a base Xbox One it runs far below this."
+      ],
+      "verdict": "The best console version.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield V (PS4, on PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "60 frames per second with dynamic resolution up to 1800p on PS5 (TwistedVoxel, https://twistedvoxel.com/battlefield-v-runs-at-1080p-at-120-fps-4k-at-60-fps-on-xsx-but-fails-to-benefit-from-ps5/)."
+      ],
+      "cons": [
+       "No 120 frames per second mode, and only a small gain over PS4 Pro (TwistedVoxel, https://twistedvoxel.com/battlefield-v-runs-at-1080p-at-120-fps-4k-at-60-fps-on-xsx-but-fails-to-benefit-from-ps5/)."
+      ],
+      "verdict": "Fine, but behind the Xbox Series X version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 125166,
+    "best": {
+     "name": "Battlefield 2042 (PC, PS5, Xbox Series)",
+     "platforms": [
+      "PC",
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "A near-future, multiplayer-only Battlefield with 128-player maps, named Specialists instead of classes, the extraction mode Hazard Zone and Portal, a toolkit for custom modes with maps from older games. It launched badly, was rebuilt over seven seasons and is now well regarded by many; new seasons ended with Season 7, while servers and events continue (Push Square, https://pushsquare.com/news/2024/04/battlefield-2042-support-to-end-with-season-7-as-next-game-ramps-up). The generations differ sharply: PC, PS5 and Xbox Series have 128 players in All-Out Warfare and Portal, while PS4 and Xbox One are capped at 64 on smaller maps, Hazard Zone drops from 32 to 24, and last-gen players cannot play with current-gen ones (Windows Central, https://www.windowscentral.com/battlefield-2042-last-gen-vs-next-gen-consoles-whats-difference).",
+    "pros": [
+     "Portal's classic maps and rule sets are the most flexible mode the series has had.",
+     "Post-launch work turned the game into a solid large-scale shooter."
+    ],
+    "cons": [
+     "No campaign.",
+     "Many 128-player maps feel empty in places, and launch content was thin."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 2042 (PC, PS5, Xbox Series)",
+      "platforms": [
+       "PC",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "128 players, full-size maps and better visuals (Windows Central, https://www.windowscentral.com/battlefield-2042-last-gen-vs-next-gen-consoles-whats-difference)."
+      ],
+      "cons": [
+       "No new seasons after Season 7 (Push Square, https://pushsquare.com/news/2024/04/battlefield-2042-support-to-end-with-season-7-as-next-game-ramps-up)."
+      ],
+      "verdict": "The version to play; the cross-gen bundle on consoles includes the last-gen version too.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 2042 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Denser 64-player matches on smaller maps, which some prefer."
+      ],
+      "cons": [
+       "64-player cap, smaller maps, 24-player Hazard Zone, and separate lobbies from current-gen and PC players (Windows Central, https://www.windowscentral.com/battlefield-2042-last-gen-vs-next-gen-consoles-whats-difference)."
+      ],
+      "verdict": "Only for players still on last-generation consoles.",
+      "avoid": "A reduced version of the game in its defining feature, player count."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Online connection"
+   },
+   {
+    "game_id": 317407,
+    "best": {
+     "name": "Battlefield 6 (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "Released on 10 October 2025 for PS5, Xbox Series and PC (Steam, EA app, Epic), with a nine-mission campaign following the Dagger 13 Marine squad, classic classes again and a revamped Portal (EA, https://news.ea.com/press-releases/press-releases-details/2025/Battlefield-6---the-Ultimate-All-Out-Warfare-Experience-Launches-Today/default.aspx). It skipped PS4 and Xbox One. Digital Foundry found it performs well on all current consoles: on Xbox Series X the 60 frames per second mode runs between 1296p and 1440p and a 120Hz mode averages about 90 (best with VRR), and even the Series S holds close to 60 at 864p to 1008p (Pure Xbox, https://www.purexbox.com/news/2025/10/digital-foundry-delivers-its-verdict-on-the-xbox-versions-of-battlefield-6). PC goes furthest in frame rate and resolution, but requires Secure Boot enabled for EA's Javelin anti-cheat and has no Steam Deck support (EA, https://www.ea.com/games/battlefield/battlefield-6/faq).",
+    "pros": [
+     "A return to the Battlefield 3 and 4 style: four classes, heavy destruction and tight Conquest and Breakthrough.",
+     "A single-player campaign again, after 2042 dropped it."
+    ],
+    "cons": [
+     "The campaign is short.",
+     "Needs an internet connection to play, even for updates (EA, https://www.ea.com/games/battlefield/battlefield-6/faq)."
+    ],
+    "versions": [
+     {
+      "name": "Battlefield 6 (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "Highest frame rates and resolutions on capable hardware; sold on Steam, the EA app and Epic (EA, https://news.ea.com/press-releases/press-releases-details/2025/Battlefield-6---the-Ultimate-All-Out-Warfare-Experience-Launches-Today/default.aspx)."
+      ],
+      "cons": [
+       "Secure Boot must be enabled, and there is no Steam Deck support (EA, https://www.ea.com/games/battlefield/battlefield-6/faq)."
+      ],
+      "verdict": "The best version for anyone with a gaming PC that can enable Secure Boot.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 6 (PS5, Xbox Series X)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "A 60 frames per second mode between 1296p and 1440p on Series X, plus a 120Hz mode averaging around 90 (Pure Xbox, https://www.purexbox.com/news/2025/10/digital-foundry-delivers-its-verdict-on-the-xbox-versions-of-battlefield-6).",
+       "Crossplay with an option to avoid PC players (EA, https://www.ea.com/games/battlefield/battlefield-6/faq)."
+      ],
+      "cons": [
+       "The 120Hz mode tears constantly without a VRR display (Pure Xbox, https://www.purexbox.com/news/2025/10/digital-foundry-delivers-its-verdict-on-the-xbox-versions-of-battlefield-6)."
+      ],
+      "verdict": "The console choice; nearly as good, with no anti-cheat setup.",
+      "avoid": null
+     },
+     {
+      "name": "Battlefield 6 (Xbox Series S)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Still holds close to 60 frames per second (Pure Xbox, https://www.purexbox.com/news/2025/10/digital-foundry-delivers-its-verdict-on-the-xbox-versions-of-battlefield-6)."
+      ],
+      "cons": [
+       "864p to 1008p, a visibly softer image (Pure Xbox, https://www.purexbox.com/news/2025/10/digital-foundry-delivers-its-verdict-on-the-xbox-versions-of-battlefield-6)."
+      ],
+      "verdict": "A good budget option.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Consoles can turn off crossplay with PC, though matchmaking may ignore it when wait times run long (EA, https://www.ea.com/games/battlefield/battlefield-6/faq)."
+    ],
+    "fun_facts": [],
+    "requires": "Online connection; on PC, Secure Boot enabled"
+   }
+  ],
+  "orders": [
+   {
+    "kind": "online",
+    "label": "Still online, oldest first",
+    "preferred": true,
+    "preferred_why": "Battlefield is a multiplayer series, and the full release order runs into games whose official servers are gone: the PC games of 2002-2006 need fan clients, while Bad Company 1 and 2 and 1943 have been offline since December 2023. Starting at Battlefield 3 keeps release order's logic among the games that work as intended today. Battlefield 3 sets the modern template with 64-player Conquest and jets; 4 adds Levolution, commander mode and the best map support; 1 moves to World War I with behemoths and Operations; V brings fortifications and faster movement; 2042 doubles the player count and adds Portal; and 6 pulls the best of 3, 4 and V back together with a campaign.",
+    "why": "Every game with active official servers, in release order, each in its best version.",
+    "games": [
+     {
+      "game_id": 343,
+      "note": "PC; the console versions are offline."
+     },
+     {
+      "game_id": 1979,
+      "note": null
+     },
+     {
+      "game_id": 18320,
+      "note": null
+     },
+     {
+      "game_id": 83728,
+      "note": null
+     },
+     {
+      "game_id": 125166,
+      "note": "Current-gen or PC, for 128 players."
+     },
+     {
+      "game_id": 317407,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first. Modern Combat, 1943 and Hardline are left out; the early PC games need community servers, and the Bad Company games are campaign-only now.",
+    "games": [
+     {
+      "game_id": 240,
+      "note": "Community servers."
+     },
+     {
+      "game_id": 335,
+      "note": null
+     },
+     {
+      "game_id": 277,
+      "note": "BF2Hub for online play."
+     },
+     {
+      "game_id": 349,
+      "note": "Revive project for online play."
+     },
+     {
+      "game_id": 473,
+      "note": "Campaign only."
+     },
+     {
+      "game_id": 352,
+      "note": "Campaign only."
+     },
+     {
+      "game_id": 343,
+      "note": null
+     },
+     {
+      "game_id": 1979,
+      "note": null
+     },
+     {
+      "game_id": 18320,
+      "note": null
+     },
+     {
+      "game_id": 83728,
+      "note": null
+     },
+     {
+      "game_id": 125166,
+      "note": null
+     },
+     {
+      "game_id": 317407,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "campaign",
+    "label": "Campaigns only",
+    "why": "For single-player players: the games with a story campaign worth playing, in release order. Bad Company and Bad Company 2 share their cast; the rest are standalone.",
+    "games": [
+     {
+      "game_id": 473,
+      "note": null
+     },
+     {
+      "game_id": 352,
+      "note": null
+     },
+     {
+      "game_id": 343,
+      "note": null
+     },
+     {
+      "game_id": 1979,
+      "note": null
+     },
+     {
+      "game_id": 18320,
+      "note": "War Stories."
+     },
+     {
+      "game_id": 83728,
+      "note": "War Stories."
+     },
+     {
+      "game_id": 317407,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Before buying an older Battlefield for its multiplayer, check that its servers are still up on that platform: EA has closed the Xbox 360 and PS3 versions of every game (TechRadar, https://techradar.com/gaming/consoles-pc/ea-is-delisting-battlefield-3-4-and-hardline-on-older-platforms-at-the-end-of-the-month) and the Bad Company games and 1943 everywhere (GameSpot, https://gamespot.com/articles/ea-is-delisting-several-battlefield-games-in-april-servers-shutting-down/1100-6512537/)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether Battlefield 1942, Vietnam, 2 and 2142 are sold on any digital store today was not checked; they appear not to be.",
+   "Whether Battlefield 2: Modern Combat is backward compatible on Xbox One was not confirmed.",
+   "Differences between the PS3 and Xbox 360 versions of Battlefield 3 (beyond the 360's HD texture install) and of the Bad Company games were not checked.",
+   "Whether fan projects have restored Bad Company 2 PC multiplayer was not checked.",
+   "Xbox One X and Xbox Series enhancements for Battlefield 1 and 4, and PS5 Pro enhancements for Battlefield 6, were not confirmed.",
+   "Battlefield Heroes and Battlefield Play4Free (free-to-play spin-offs, both shut down years ago) are not covered."
+  ]
+ }
+]
