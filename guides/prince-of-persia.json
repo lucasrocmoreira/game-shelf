@@ -1,0 +1,1101 @@
+[
+ {
+  "id": 495,
+  "franchise": "Prince of Persia",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Prince of Persia began as Jordan Mechner's 1989 cinematic platformer, where a nameless prince escapes a dungeon against a one-hour clock, and has been rebooted several times since. It has four separate story arcs. The original games (1989 and Prince of Persia 2, 1993) are 2D and trap-driven; Prince of Persia 3D (1999) was a failed move to 3D. Ubisoft's Sands of Time trilogy (2003 to 2005), with a time-rewinding dagger, is the series' best-known arc, and The Forgotten Sands (2010) fills a gap inside it. Prince of Persia (2008) is a standalone cel-shaded reboot. The Lost Crown (2024) returned to 2D as a Metroidvania with a new hero, Sargon, and The Rogue Prince of Persia (2025) is a roguelite spin-off. The remake of The Sands of Time was cancelled in January 2026.",
+  "evolution": [
+   {
+    "period": "1989-1993",
+    "title": "Mechner's cinematic platformers",
+    "text": "Prince of Persia launched on the Apple II and spread to nearly every computer and console of the early 1990s, from the Amiga and DOS to the Game Boy, with CD versions adding voiced cutscenes (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989)). The SNES version by Arsys Software went further, adding levels and bosses (Time Extension, https://www.timeextension.com/features/like-a-completely-new-game-the-untold-story-behind-prince-of-persias-impressive-snes-port). Prince of Persia 2: The Shadow and the Flame (1993) expanded the formula on DOS and Mac, with a cut-down SNES port in 1996 (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame)."
+   },
+   {
+    "period": "1999-2000",
+    "title": "The 3D stumble",
+    "text": "Prince of Persia 3D (Windows, 1999) and its Dreamcast port Arabian Nights (2000) moved to full 3D with a poor camera and clumsy combat, and are now seen as the series' low point (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_3D; Kotaku, https://kotaku.com/the-ugly-duckling-of-the-prince-of-persia-series-453101309)."
+   },
+   {
+    "period": "2003-2005",
+    "title": "The Sands of Time trilogy",
+    "text": "Ubisoft Montreal rebooted the series with The Sands of Time, whose rewinding dagger made long acrobatic routes fair. Warrior Within (2004) turned darker and more combat-heavy, and The Two Thrones (2005) closed the arc with stealth speed kills and the Dark Prince (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/). PSP versions followed as Revelations and Rival Swords (GamesRadar+, https://www.gamesradar.com/prince-of-persia-revelations-review/; GameSpot, https://www.gamespot.com/reviews/prince-of-persia-rival-swords-review/1900-6168796/). The trilogy was remastered in 720p on PS3 in 2010 and 2011 (VideoGamer, https://www.videogamer.com/reviews/prince-of-persia-trilogy-review)."
+   },
+   {
+    "period": "2007-2010",
+    "title": "Remakes and reboots",
+    "text": "Gameloft remade the original as Prince of Persia Classic for Xbox Live Arcade and PSN (Wikiwand, https://www.wikiwand.com/en/articles/Prince_of_Persia_Classic). Prince of Persia (2008) was a cel-shaded reboot with its Epilogue DLC on consoles only (Engadget, https://www.engadget.com/2009/02/03/prince-of-persia-epilogue-dlc-not-coming-to-pc/). The Forgotten Sands (2010) returned to the Sands of Time prince in HD, with different Wii, PSP and DS games under the same name (Nintendo Life, https://www.nintendolife.com/games/wii/prince_of_persia_the_forgotten_sands/review)."
+   },
+   {
+    "period": "2020-2026",
+    "title": "Remake troubles and a 2D revival",
+    "text": "A Sands of Time remake was announced in 2020, delayed repeatedly and rebooted at another studio (PC Gamer, https://www.pcgamer.com/games/action/repeatedly-delayed-prince-of-persia-the-sands-of-time-remake-is-now-set-for-release-in-2026-and-no-longer-has-remake-in-the-title), then cancelled on 21 January 2026 (Gematsu, https://www.gematsu.com/2026/01/ubisoft-cancels-prince-of-persia-the-sands-of-time-remake-and-more). Meanwhile The Lost Crown (2024) was well received on every platform and gained a DLC chapter and Apple versions (Ubisoft, https://news.ubisoft.com/en-us/article/nrQzJW8HhE2XSTZE32ziS/prince-of-persia-the-lost-crown-mask-of-darkness-dlc-out-now; MacStories, https://www.macstories.net/reviews/prince-of-persia-the-lost-crown-arrives-on-iphone-and-ipad/), and The Rogue Prince of Persia left early access in August 2025 (Worthplaying, https://worthplaying.com/article/2025/8/20/news/147332-the-rogue-prince-of-persia-launches-v10-on-ps5-xbox-series-xs-and-pc-today-comes-to-nintendo-switch2-later-this-year-trailer). In August 2026 GOG added The Sands of Time to its preservation programme with widescreen and other fixes (GOG, https://www.gog.com/pressroom/prince-of-persia-the-sands-of-time-joins-the-gog-preservation-program/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 2472,
+   "why": "The 1989 original is short and shows the trap-driven design everything else builds on; the SNES version adds content and is the most polished. If the old controls are a wall, start with The Sands of Time instead (see the newcomer order); it begins a separate story and assumes nothing."
+  },
+  "games": [
+   {
+    "game_id": 2472,
+    "best": {
+     "name": "Prince of Persia (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "Jordan Mechner's 1989 Apple II game gives you one hour to escape the Sultan's dungeons and save the princess from the vizier Jaffar. Its rotoscoped animation made every jump, grab and sword thrust feel physical, and its traps (loose floors, spikes, slicing gates) taught the series' core idea: platforming as careful puzzle solving. It was ported to almost every system of the time (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989)). The SNES version, developed by Arsys Software in Japan, is the pick: it keeps the original's structure but adds seven levels, new bosses and traps, redrawn graphics and a two-hour limit (Time Extension, https://www.timeextension.com/features/like-a-completely-new-game-the-untold-story-behind-prince-of-persias-impressive-snes-port). Purists who want the exact original design should play the DOS version, which also appears as an unlock in The Sands of Time.",
+    "pros": [
+     "The one-hour limit turns the whole game into a single tense run.",
+     "Animation that still looks natural, and deaths that teach you each trap.",
+     "Sword fights that are simple but tense because one bad step means a fall."
+    ],
+    "cons": [
+     "Precise, deliberate controls that feel slow next to modern platformers.",
+     "Trial and error: many traps can only be learned by dying to them."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "A reworked version rather than a straight port: twenty levels instead of thirteen, with extra rooms and alternate routes in the original stages (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989)).",
+       "New bosses, including the six-armed Ashura, plus new traps, enemies and an expanded map, and the time limit doubled from one hour to 120 minutes to fit the extra content (Time Extension, https://www.timeextension.com/features/like-a-completely-new-game-the-untold-story-behind-prince-of-persias-impressive-snes-port).",
+       "Redrawn graphics and animation that Time Extension's sources praised as 'spruced up', with 'stunning backgrounds' (Time Extension, https://www.timeextension.com/features/like-a-completely-new-game-the-untold-story-behind-prince-of-persias-impressive-snes-port)."
+      ],
+      "cons": [
+       "Some of the more graphic death animations were toned down at Nintendo's request (Time Extension, https://www.timeextension.com/features/like-a-completely-new-game-the-untold-story-behind-prince-of-persias-impressive-snes-port); the Japanese release kept a torture scene and pentagram artwork that the Western one dropped (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989)).",
+       "Longer and harder to finish in one sitting, which changes the tight one-hour design of the original.",
+       "Cartridge only; no official modern re-release was confirmed within this research."
+      ],
+      "verdict": "The richest version of the game and the one to pick if you want the most content and the best 16-bit presentation.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia (DOS / Apple II / Amiga)",
+      "platforms": [
+       "DOS",
+       "Other",
+       "Amiga"
+      ],
+      "best": false,
+      "pros": [
+       "Jordan Mechner's original design: thirteen levels and the one-hour limit that makes every mistake count (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989)).",
+       "Completing The Sands of Time unlocks the original Prince of Persia on the 2003 platforms that support it, so many players already have a copy without knowing it (GameSpot, https://www.gamespot.com/articles/prince-of-persia-the-sands-of-time-walkthrough/1100-6085301/)."
+      ],
+      "cons": [
+       "Keyboard controls and low-resolution graphics on the early computer versions.",
+       "No bosses or extra levels compared with the SNES version."
+      ],
+      "verdict": "For purists who want the game exactly as designed. The Apple II is the original; the DOS VGA release is the easiest to run today through DOSBox.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia (Sega CD / Turbo Duo / Mac)",
+      "platforms": [
+       "Sega CD",
+       "TurboGrafx-16",
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "The CD versions add animated cutscenes with voice tracks and a CD audio soundtrack, with graphics based on the colour Macintosh version (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989))."
+      ],
+      "cons": [
+       "Same thirteen-level structure as the computer originals, without the SNES additions."
+      ],
+      "verdict": "A curiosity for CD-hardware collectors who want the story told with cutscenes and CD music.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia (Genesis / Master System / NES / Game Boy)",
+      "platforms": [
+       "Genesis",
+       "Master System",
+       "NES",
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Widely available on their systems; the Game Boy Color version (1999) made it portable (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989))."
+      ],
+      "cons": [
+       "Simpler adaptations of the computer game without the SNES extras or the CD cutscenes.",
+       "The small Game Boy screen shows less of each room, which matters in a game about reading traps ahead of you."
+      ],
+      "verdict": "Only if this is the hardware you have; the SNES and computer versions are better choices.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia Classic (Xbox 360 / PS3)",
+      "platforms": [
+       "Xbox 360",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Gameloft's 2007 remake: same basic dungeon structure, rebuilt in the visual style of The Sands of Time with smoother animation (Wikiwand, https://www.wikiwand.com/en/articles/Prince_of_Persia_Classic).",
+       "New moves such as rolling, wall jumping and backflips, plus extra game modes (Wikiwand, https://www.wikiwand.com/en/articles/Prince_of_Persia_Classic)."
+      ],
+      "cons": [
+       "The added moves and redesigned visuals change the original's deliberate, weighty feel.",
+       "A digital-only download for Xbox Live Arcade and PSN; whether it can still be bought was not confirmed (see uncertain)."
+      ],
+      "verdict": "For anyone who finds the 1989 controls too stiff: the same idea with modern controls. See its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Walk (hold the walk button) near ledges and suspicious floor tiles; running into a loose tile or off a ledge is the most common death.",
+     "Time keeps running while you are on menus or dead, so treat the clock as a resource from the first level."
+    ],
+    "fun_facts": [
+     "The SNES port's producer at SystemSoft pushed for original additions rather than a straight conversion, which is why it has bosses the computer game never had (Time Extension, https://www.timeextension.com/features/like-a-completely-new-game-the-untold-story-behind-prince-of-persias-impressive-snes-port).",
+     "An unofficial SAM Coupe version was programmed with graphics copied pixel by pixel from the Amiga release (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3164,
+    "best": {
+     "name": "Prince of Persia 2: The Shadow and the Flame (DOS)",
+     "platforms": [
+      "DOS"
+     ]
+    },
+    "why": "The 1993 sequel picks up after the first game: Jaffar returns, takes the prince's place at court and drives him out, sending him across rooftops, caves, ruins and a temple. It keeps the same rotoscoped, trap-driven design with more varied settings and larger sword fights. It is a harder, longer game than the first and less often recommended today. The DOS version is the practical pick: it is the original release and runs well in DOSBox. The Mac version has sharper 640x480 graphics, and the SNES port cuts several levels, including the last one (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame).",
+    "pros": [
+     "More varied locations than the first game's dungeons and palace.",
+     "Same tense, deliberate platforming and swordplay, with more enemies at once."
+    ],
+    "cons": [
+     "Fights against several enemies at once expose how simple the combat system is.",
+     "Long, punishing stretches and a time limit make it harder to enjoy than the first game."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia 2: The Shadow and the Flame (DOS)",
+      "platforms": [
+       "DOS"
+      ],
+      "best": true,
+      "pros": [
+       "The original 1993 release with every level (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame).",
+       "Runs easily in DOSBox on any modern computer."
+      ],
+      "cons": [
+       "Low-resolution 320x200 graphics compared with the Mac version (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame)."
+      ],
+      "verdict": "The version to play: complete and easy to run.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia 2: The Shadow and the Flame (Mac)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "High-resolution 640x480 graphics (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame)."
+      ],
+      "cons": [
+       "Needs an old Mac or a classic Mac OS emulator, which is much more work than DOSBox."
+      ],
+      "verdict": "For anyone with classic Mac hardware who wants the sharpest graphics.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia 2: The Shadow and the Flame (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Plays on a console with a pad."
+      ],
+      "cons": [
+       "Titus's 1996 port has missing features and lacks several levels, including the last one (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame).",
+       "GamePro criticised its black character outlines and weak sound effects (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame)."
+      ],
+      "verdict": "Avoid unless you collect SNES games.",
+      "avoid": "Several levels, including the final one, are cut (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame)."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Expect to replay sections: the game is long for its time limit, so learn a level's route before trying to save time."
+    ],
+    "fun_facts": [
+     "Ubisoft Pune made an iOS and Android remake in 2013, which was later removed from Google Play (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3165,
+    "best": {
+     "name": "Prince of Persia 3D (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 1999 attempt to take the series into 3D, made by Red Orb for Windows and ported to Dreamcast in 2000 as Prince of Persia: Arabian Nights (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_3D). The prince is well animated, but the camera, controls and combat are clumsy, and Kotaku called it 'drab and clunky', with little of what made the series popular (Kotaku, https://kotaku.com/the-ugly-duckling-of-the-prince-of-persia-series-453101309). Jordan Mechner and retrospectives rate it one of the weakest entries (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_3D). The PC original scored a little better with critics than the Dreamcast port and is the version to try if you want to see it; it does not appear to be sold digitally.",
+    "pros": [
+     "Fluid animation for the prince that IGN praised at the time (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_3D)."
+    ],
+    "cons": [
+     "A camera that struggles in tight 3D spaces, and combat Kotaku would rather not discuss (Kotaku, https://kotaku.com/the-ugly-duckling-of-the-prince-of-persia-series-453101309).",
+     "Plays like a slow Tomb Raider imitation more than a Prince of Persia game."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia 3D (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The original release; GameRankings average 64% against the Dreamcast's 61% (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_3D)."
+      ],
+      "cons": [
+       "Not sold on GOG: the game sits on GOG's request list rather than in its store (GOG, https://www.gog.com/dreamlist/game/prince-of-persia-3d). Windows 98-era 3D can need fixes on modern systems."
+      ],
+      "verdict": "The version to try, for series historians only.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: Arabian Nights (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": false,
+      "pros": [
+       "Console port by Avalanche Software, easier to run on its original hardware (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_3D)."
+      ],
+      "cons": [
+       "Metacritic 58/100 and GamePro rated it below Tomb Raider: The Last Revelation (Wikipedia, https://en.wikipedia.org/wiki/Prince_of_Persia_3D)."
+      ],
+      "verdict": "Only for Dreamcast collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A clumsy 3D transition that the series itself moved past; The Sands of Time does everything it tried, far better.",
+    "requires": null
+   },
+   {
+    "game_id": 836,
+    "best": {
+     "name": "Prince of Persia: The Sands of Time (PC, GOG 2026 update)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2003 reboot by Ubisoft Montreal. A young prince unleashes the Sands of Time in a Maharajah's palace and has to undo it, helped and hindered by the princess Farah. The Dagger of Time lets you rewind mistakes, which turned the series' trial-and-error deaths into a few seconds of rewind and made long acrobatic routes over the palace possible. The narration, framed as the prince telling the story, is one of the best-loved in the genre. The best version is now the PC release on GOG: on 18 August 2026 GOG added it to its preservation programme with widescreen and ultrawide support, adjustable camera scaling, frame rate locking and an in-game settings overlay, without changing the game (GOG, https://www.gog.com/pressroom/prince-of-persia-the-sands-of-time-joins-the-gog-preservation-program/; Digital Citizen, https://www.digitalcitizen.life/prince-of-persia-the-sands-of-time-gets-major-modern-pc-fixes-for-widescreen-physics-and-frame-timing/). The PS3 Trilogy HD release is the best console option. The long-delayed remake was cancelled in January 2026 (Gematsu, https://www.gematsu.com/2026/01/ubisoft-cancels-prince-of-persia-the-sands-of-time-remake-and-more).",
+    "pros": [
+     "Rewinding time makes difficult platforming fair without removing the challenge.",
+     "The palace is one continuous place you can see yourself crossing.",
+     "Farah and the prince's relationship and the storybook narration give it real character."
+    ],
+    "cons": [
+     "Combat against waves of sand creatures is repetitive and the weakest part.",
+     "The camera can fight you in tight rooms."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia: The Sands of Time (PC, GOG 2026 update)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Widescreen and ultrawide support with camera scaling that keeps the vertical framing, so the game shows more of the scene instead of stretching 4:3 (GOG, https://www.gog.com/pressroom/prince-of-persia-the-sands-of-time-joins-the-gog-preservation-program/).",
+       "Frame rate locking, mouse confinement for multi-monitor setups and an in-game overlay for field of view and other settings (GOG, https://www.gog.com/pressroom/prince-of-persia-the-sands-of-time-joins-the-gog-preservation-program/).",
+       "The fixes work as a wrapper between the game and modern hardware; the high frame rates that used to break the physics are capped by default (Digital Citizen, https://www.digitalcitizen.life/prince-of-persia-the-sands-of-time-gets-major-modern-pc-fixes-for-widescreen-physics-and-frame-timing/)."
+      ],
+      "cons": [
+       "The underlying game, including its pre-rendered cutscenes and textures, is unchanged from 2003.",
+       "Controller support on the old PC build was not confirmed as improved by the update."
+      ],
+      "verdict": "The pick for anyone with a PC: the original game, made to run properly on modern screens.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia Trilogy HD (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "720p, updated textures, normal maps and anti-aliasing, and stereoscopic 3D support (VideoGamer, https://www.videogamer.com/reviews/prince-of-persia-trilogy-review).",
+       "Collects The Sands of Time, Warrior Within and The Two Thrones on one disc, with trophies for each game (PlayStation LifeStyle, https://www.playstationlifestyle.net/2011/05/04/ps3-review-prince-of-persia-trilogy-hd/3/)."
+      ],
+      "cons": [
+       "The upgrade is real but does not make an enormous difference, and there are infrequent sound glitches (PlayStation LifeStyle, https://www.playstationlifestyle.net/2011/05/04/ps3-review-prince-of-persia-trilogy-hd/3/).",
+       "4:3-era design and camera unchanged; PS3 hardware only."
+      ],
+      "verdict": "The best console version, and the easiest way to own the whole trilogy in HD.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Sands of Time (PC, other stores)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Same base game as the GOG release."
+      ],
+      "cons": [
+       "Without the GOG update it has long needed workarounds to run well and to fix widescreen on modern Windows (PC Gamer, https://www.pcgamer.com/how-to-run-prince-of-persia-sands-of-time-on-windows-78/); widescreen fix mods stretch or misplace the HUD in some cases."
+      ],
+      "verdict": "Only if you are prepared to apply community fixes; otherwise buy the GOG version.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Sands of Time (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The sharpest of the original 2003 console versions on its own hardware."
+      ],
+      "cons": [
+       "Its return to the Xbox store as a backward-compatible game was only seen briefly in April 2026 before it was delisted again (Pure Xbox, https://www.purexbox.com/news/2026/04/xbox-relists-multiple-backwards-compatible-games-and-then-quickly-delists-them; GamingBible, https://www.gamingbible.com/news/platform/xbox/prince-of-persia-makes-sudden-xbox-return-after-remake-cancellation-459927-20260406)."
+      ],
+      "verdict": "A good disc-based option on original Xbox hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Sands of Time (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Linking the Game Boy Advance game unlocks the original Prince of Persia (Prince of Persia Wiki, https://princeofpersia.fandom.com/wiki/Prince_of_Persia_(1989))."
+      ],
+      "cons": [
+       "Worthplaying found the music and voices unclear and too quiet on GameCube (Worthplaying, https://www.worthplaying.com/article/2003/12/19/reviews/14325-gamecube-review-prince-of-persia-the-sands-of-time/)."
+      ],
+      "verdict": "For GameCube owners, especially those with the GBA game and link cable.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Sands of Time (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The most widely sold version, cheap on disc."
+      ],
+      "cons": [
+       "Lowest resolution of the original versions; the PS3 Trilogy HD release is the same game in HD."
+      ],
+      "verdict": "Only if a PS2 is all you have.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Collect sand clouds with the dagger to refill and enlarge your sand tanks, and step into sand vortexes to save (GameSpot, https://www.gamespot.com/articles/prince-of-persia-the-sands-of-time-walkthrough/1100-6085301/).",
+     "Look for hidden passages to magic fountains: each one permanently lengthens your life bar, and they are easy to miss (GameSpot, https://www.gamespot.com/articles/prince-of-persia-the-sands-of-time-walkthrough/1100-6085301/).",
+     "In combat, vault over the weaker sand creatures and use wall rebound attacks on the blue-clad ones that block vaults (GameSpot, https://www.gamespot.com/articles/prince-of-persia-the-sands-of-time-walkthrough/1100-6085301/).",
+     "Finishing the game unlocks the original 1989 Prince of Persia (GameSpot, https://www.gamespot.com/articles/prince-of-persia-the-sands-of-time-walkthrough/1100-6085301/)."
+    ],
+    "fun_facts": [
+     "Ubisoft's remake, announced in 2020, was delayed several times, rebooted, renamed without 'remake' and dated for 2026 (PC Gamer, https://www.pcgamer.com/games/action/repeatedly-delayed-prince-of-persia-the-sands-of-time-remake-is-now-set-for-release-in-2026-and-no-longer-has-remake-in-the-title), then cancelled on 21 January 2026 as one of six projects that did not meet Ubisoft's new criteria (Gematsu, https://www.gematsu.com/2026/01/ubisoft-cancels-prince-of-persia-the-sands-of-time-remake-and-more).",
+     "The remake team posted a farewell message after the cancellation (Pure Xbox, https://www.purexbox.com/news/2026/01/prince-of-persia-remake-team-shares-final-message-following-games-cancellation)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 837,
+    "best": {
+     "name": "Prince of Persia Trilogy HD (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The 2004 sequel is the opposite in tone to The Sands of Time: the prince, hunted by the Dahaka for undoing the timeline, travels to the Island of Time to stop the Sands being created. It is darker and angrier, with a heavy metal soundtrack, a much deeper free-form combat system and a clever structure that moves you between the island's past and present. Its platforming and level design are as good as the first game's, but the tone and the amount of fighting divide fans. The PS3 Trilogy HD version is the pick: 720p, cleaner textures and trophies on top of the original game (VideoGamer, https://www.videogamer.com/reviews/prince-of-persia-trilogy-review), with no fiddling. The PC version can be better with community fixes, but needs them (ModDB, https://www.moddb.com/downloads/warrior-within-fix-compilation).",
+    "pros": [
+     "Free-form combat with throws, wall attacks and dual weapons is much deeper than in The Sands of Time.",
+     "The past and present versions of the same rooms make the island feel like one puzzle.",
+     "The Dahaka chases are memorable set pieces."
+    ],
+    "cons": [
+     "The grim tone and rock soundtrack lose the first game's charm.",
+     "More combat than climbing in places, and the alternate ending depends on collectables that are easy to miss."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia Trilogy HD (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "720p with updated textures, normal maps and anti-aliasing (VideoGamer, https://www.videogamer.com/reviews/prince-of-persia-trilogy-review).",
+       "Part of the three-game collection, with its own trophy list (PlayStation LifeStyle, https://www.playstationlifestyle.net/2011/05/04/ps3-review-prince-of-persia-trilogy-hd/3/)."
+      ],
+      "cons": [
+       "Infrequent sound glitches and the original camera (PlayStation LifeStyle, https://www.playstationlifestyle.net/2011/05/04/ps3-review-prince-of-persia-trilogy-hd/3/)."
+      ],
+      "verdict": "The simplest way to play the game well today.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: Warrior Within (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Can run at high resolutions with keyboard and mouse or a pad."
+      ],
+      "cons": [
+       "Needs community fix packs for widescreen and stability on modern systems (ModDB, https://www.moddb.com/downloads/warrior-within-fix-compilation); it was not part of GOG's 2026 preservation update (GOG, https://www.gog.com/pressroom/prince-of-persia-the-sands-of-time-joins-the-gog-preservation-program/)."
+      ],
+      "verdict": "For PC players willing to apply fixes; otherwise use the PS3 version.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: Warrior Within (PS2 / Xbox / GameCube)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2004 releases, cheap on disc."
+      ],
+      "cons": [
+       "Standard definition only; the PS3 remaster is the same game in HD."
+      ],
+      "verdict": "Only on original hardware, with Xbox the usual choice among them.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia Revelations (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Portable and described as a director's cut of Warrior Within (GamesRadar+, https://www.gamesradar.com/prince-of-persia-revelations-review/).",
+       "Surprisingly decent controls for the hardware (GamesRadar+, https://www.gamesradar.com/prince-of-persia-revelations-review/)."
+      ],
+      "cons": [
+       "Clunky camera control with the PSP's limited buttons, strange sound bugs, and all of the original's bugs (GamesRadar+, https://www.gamesradar.com/prince-of-persia-revelations-review/)."
+      ],
+      "verdict": "Only if you must play it on a handheld.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Seek out all the life upgrades: the true ending, with the Water Sword and the final Dahaka fight, depends on collecting them before the end.",
+     "Experiment with the combat system early; throws and wall attacks make the larger fights much quicker."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 2437,
+    "best": {
+     "name": "Prince of Persia Trilogy HD (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "The 2005 finale of the Sands of Time trilogy brings the prince home to Babylon, which is burning, and splits him in two: the prince and the Dark Prince, a voice in his head and a second form with a whip-like daggertail. It finds a middle ground between the first two games' tones and adds speed kills, quick stealth takedowns (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/). The PS3 Trilogy HD version is the pick for a clean HD version on console; PlayStation LifeStyle found The Two Thrones the least changed of the three but with virtually no new glitches (PlayStation LifeStyle, https://www.playstationlifestyle.net/2011/05/04/ps3-review-prince-of-persia-trilogy-hd/3/). Among the 2005 versions, GameSpot noted that the PS2 version slows down and the Xbox version loads fastest (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/).",
+    "pros": [
+     "Speed kills shorten fights and are fun to set up (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/).",
+     "The return of Farah and the narration ties the trilogy together.",
+     "Babylon's rooftops and streets make a varied final setting."
+    ],
+    "cons": [
+     "Chariot races are unforgiving: one small mistake means death (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/).",
+     "The Dark Prince loses health constantly, which makes his timed platforming sections stressful (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/)."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia Trilogy HD (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "720p, updated textures and anti-aliasing (VideoGamer, https://www.videogamer.com/reviews/prince-of-persia-trilogy-review).",
+       "Unlockable cheat weapons, art galleries and video galleries after the ending, and trophies (PlayStation LifeStyle, https://www.playstationlifestyle.net/2011/05/04/ps3-review-prince-of-persia-trilogy-hd/3/)."
+      ],
+      "cons": [
+       "The HD upgrade is the least noticeable of the three games (PlayStation LifeStyle, https://www.playstationlifestyle.net/2011/05/04/ps3-review-prince-of-persia-trilogy-hd/3/)."
+      ],
+      "verdict": "The pick for a clean, finished console version.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Two Thrones (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Fastest loading of the 2005 console versions (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/)."
+      ],
+      "cons": [
+       "Standard definition."
+      ],
+      "verdict": "The best of the original releases on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Two Thrones (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Higher resolutions possible with fixes."
+      ],
+      "cons": [
+       "Widescreen and modern-system support depend on community fixes (WSGF, https://www.wsgf.org/dr/prince-persia-two-thrones/en); it was not part of GOG's 2026 update for The Sands of Time (GOG, https://www.gog.com/pressroom/prince-of-persia-the-sands-of-time-joins-the-gog-preservation-program/)."
+      ],
+      "verdict": "For PC players happy to mod; otherwise use the PS3 version.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Two Thrones (PS2 / GameCube)",
+      "platforms": [
+       "PS2",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Cheap on disc."
+      ],
+      "cons": [
+       "The PS2 version suffers occasional slowdown (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/)."
+      ],
+      "verdict": "Only on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: Rival Swords (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Adds sand portals with more story, three extra chariot races and ad hoc multiplayer (GameSpot, https://www.gamespot.com/reviews/prince-of-persia-rival-swords-review/1900-6168796/)."
+      ],
+      "cons": [
+       "Very low-resolution textures, texture seams, flicker, slowdown, music cutting out and loading pauses (GameSpot, https://www.gamespot.com/reviews/prince-of-persia-rival-swords-review/1900-6168796/)."
+      ],
+      "verdict": "For handheld players who want the extra story bits; expect a rough port.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: Rival Swords (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Motion controls on a Nintendo console."
+      ],
+      "cons": [
+       "Lacks the PSP version's extras, which GameSpot called perplexing (GameSpot, https://www.gamespot.com/reviews/prince-of-persia-rival-swords-review/1900-6168796/)."
+      ],
+      "verdict": "No reason to choose it over the other versions.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Bank sand charges before chariot races so you can rewind the mistakes that would otherwise end the race (GameSpot, https://gamespot.com/reviews/prince-of-persia-the-two-thrones-review/1900-6140690/).",
+     "Use speed kills whenever an enemy is unaware of you; they avoid most of the long fights."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 21797,
+    "best": {
+     "name": "Prince of Persia (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "Prince of Persia Classic is Gameloft's 2007 remake of the 1989 game for Xbox Live Arcade, later released on PSN and mobile (Wikiwand, https://www.wikiwand.com/en/articles/Prince_of_Persia_Classic). It keeps the dungeon-escape structure but rebuilds it in the look of The Sands of Time and adds rolls, wall jumps, backflips and the ability to briefly stop time in combat. It is a good modernisation, but the original game is still the better experience: the full comparison is in the Prince of Persia (1989) entry, which recommends the SNES version for the most content and the DOS original for purists. Pick Classic if the 1989 controls put you off.",
+    "pros": [
+     "Modern controls and smoother animation make the original layout easier to approach.",
+     "Extra game modes on top of the main escape (Wikiwand, https://www.wikiwand.com/en/articles/Prince_of_Persia_Classic)."
+    ],
+    "cons": [
+     "The 3D-rendered Sands of Time look loses the clean readability of the pixel art.",
+     "New acrobatics make some of the original's trap puzzles less demanding."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Original game expanded to twenty levels with new bosses and a two-hour limit (Time Extension, https://www.timeextension.com/features/like-a-completely-new-game-the-untold-story-behind-prince-of-persias-impressive-snes-port)."
+      ],
+      "cons": [
+       "Older controls; cartridge only."
+      ],
+      "verdict": "The best way to play this game overall; see the Prince of Persia (1989) entry.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia Classic (Xbox 360 / PS3)",
+      "platforms": [
+       "Xbox 360",
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Sands of Time-style visuals, new moves and extra modes (Wikiwand, https://www.wikiwand.com/en/articles/Prince_of_Persia_Classic)."
+      ],
+      "cons": [
+       "Changes the feel of the original design; digital-only and possibly no longer sold."
+      ],
+      "verdict": "For players who want the 1989 adventure with modern controls.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia Classic (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Portable version of the remake (Wikiwand, https://www.wikiwand.com/en/articles/Prince_of_Persia_Classic)."
+      ],
+      "cons": [
+       "Touch controls are a poor fit for a game built on exact positioning; store availability not confirmed."
+      ],
+      "verdict": "Only if you want it on a phone and can still find it.",
+      "avoid": null
+     }
+    ],
+    "skip": "The original (best on SNES) covers the same game better; Classic is only for players who cannot get on with the 1989 controls.",
+    "requires": null
+   },
+   {
+    "game_id": 2438,
+    "best": {
+     "name": "Prince of Persia (2008) (PS3 / Xbox 360, with Epilogue)",
+     "platforms": [
+      "PS3",
+      "Xbox 360"
+     ]
+    },
+    "why": "A 2008 reboot unrelated to the Sands of Time story: a wandering rogue and the princess Elika try to stop the god Ahriman escaping, healing a corrupted land area by area. It has a cel-shaded storybook look, an open structure and a companion who saves you from every fall, so there is no death and no rewind. The relationship between the two leads and the ending are its highlights. The console versions are the pick, because the Epilogue DLC, which continues the story after the ending, came out for PS3 and Xbox 360 only; Ubisoft cited business reasons for not releasing it on PC (Engadget, https://www.engadget.com/2009/02/03/prince-of-persia-epilogue-dlc-not-coming-to-pc/).",
+    "pros": [
+     "A painted, cel-shaded art style that has aged well.",
+     "The banter and bond between the prince and Elika carry the game.",
+     "Flowing, combo-based acrobatics across large open areas."
+    ],
+    "cons": [
+     "Elika's rescues remove almost all tension from the platforming.",
+     "Repeated boss fights and the light-seed collecting make the second half drag."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia (2008) (PS3 / Xbox 360, with Epilogue)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": true,
+      "pros": [
+       "Can add the Epilogue DLC, which continues the story after the ending and was released for consoles only (Engadget, https://www.engadget.com/2009/02/03/prince-of-persia-epilogue-dlc-not-coming-to-pc/)."
+      ],
+      "cons": [
+       "The DLC's continued digital availability on the old console stores was not confirmed."
+      ],
+      "verdict": "The pick: the full story, including the Epilogue.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia (2008) (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Higher resolutions and frame rates on modern hardware; the easiest version to buy today."
+      ],
+      "cons": [
+       "No Epilogue DLC, ever: Ubisoft cited business reasons (Engadget, https://www.engadget.com/2009/02/03/prince-of-persia-epilogue-dlc-not-coming-to-pc/)."
+      ],
+      "verdict": "Fine if you are happy to stop at the original ending.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 2468,
+    "best": {
+     "name": "Prince of Persia: The Forgotten Sands (PS3 / Xbox 360 / PC)",
+     "platforms": [
+      "PS3",
+      "Xbox 360",
+      "Steam"
+     ]
+    },
+    "why": "Released in 2010 alongside the film, The Forgotten Sands returns to the Sands of Time prince and fills the seven-year gap between The Sands of Time and Warrior Within. The HD versions add elemental powers such as freezing water into poles and walls, and are a solid, short return to the trilogy's style. The Wii, PSP and DS games share the name but are different games: the Wii version was designed for the machine rather than ported, with its own story, Remote-based sword combat and one-button jump assists (Nintendo Life, https://www.nintendolife.com/games/wii/prince_of_persia_the_forgotten_sands/review). Pick the PS3, Xbox 360 or PC version for the game that fits between the trilogy's chapters.",
+    "pros": [
+     "Freezing water to build your own path is a good new platforming idea.",
+     "Returns to the Sands of Time prince and his acrobatics."
+    ],
+    "cons": [
+     "Short, with large but shallow fights against crowds of weak enemies.",
+     "Adds little to the trilogy's story."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia: The Forgotten Sands (PS3 / Xbox 360 / PC)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The main version, with the water-freezing and elemental powers and the story that sits between the trilogy's games."
+      ],
+      "cons": [
+       "Shorter and simpler than the trilogy; versions among the three were not compared in this research."
+      ],
+      "verdict": "The pick for anyone following the Sands of Time story.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Forgotten Sands (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "A separate game designed for Wii with its own story and good-looking textures (Nintendo Life, https://www.nintendolife.com/games/wii/prince_of_persia_the_forgotten_sands/review).",
+       "Some players prefer its story to the HD game's."
+      ],
+      "cons": [
+       "Remote-as-sword combat that lacks fluidity, ledge snapping that is a mixed blessing, occasional camera problems; Nintendo Life scored it 6/10 (Nintendo Life, https://www.nintendolife.com/games/wii/prince_of_persia_the_forgotten_sands/review)."
+      ],
+      "verdict": "A curiosity for Wii owners; not a substitute for the HD game.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Forgotten Sands (PSP / DS)",
+      "platforms": [
+       "PSP",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable side stories under the same name."
+      ],
+      "cons": [
+       "Different, simpler games than the HD version; not researched in detail here."
+      ],
+      "verdict": "Only for completists.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 252476,
+    "best": {
+     "name": "Prince of Persia: The Lost Crown (PS5 / Xbox Series / PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Ubisoft Montpellier's 2024 2D Metroidvania stars Sargon, a warrior of the Immortals, searching Mount Qaf for a kidnapped prince. It brings the series back to side-on platforming with fast, parry-based combat, time powers that let you leave a shadow to return to, and a big interconnected map. Every version runs at 60fps or better (Ubisoft, https://www.ubisoft.com/en-us/game/prince-of-persia/the-lost-crown), but the current consoles and PC target 120fps (Nintendo Life, https://www.nintendolife.com/news/2024/01/prince-of-persia-the-lost-crown-switch-frame-rate-resolution-and-accessibility-revealed) and include the Mask of Darkness story DLC, released in September 2024 (Ubisoft, https://news.ubisoft.com/en-us/article/nrQzJW8HhE2XSTZE32ziS/prince-of-persia-the-lost-crown-mask-of-darkness-dlc-out-now). The Switch version is a good, smooth alternative; the Apple versions lack the DLC (MacStories, https://www.macstories.net/reviews/prince-of-persia-the-lost-crown-arrives-on-iphone-and-ipad/).",
+    "pros": [
+     "Tight, demanding combat built around parries and combos.",
+     "Memory shards: screenshots you pin to the map, a useful idea for remembering places to return to.",
+     "Extensive assist and guidance options make it accessible without stripping the challenge for others."
+    ],
+    "cons": [
+     "The story and characters are thin next to the gameplay.",
+     "Some late-game platforming gauntlets are very demanding."
+    ],
+    "versions": [
+     {
+      "name": "Prince of Persia: The Lost Crown (PS5 / Xbox Series / PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Targets 120fps on the current consoles (Nintendo Life, https://www.nintendolife.com/news/2024/01/prince-of-persia-the-lost-crown-switch-frame-rate-resolution-and-accessibility-revealed).",
+       "The Mask of Darkness DLC adds a 4 to 6 hour story chapter with four new biomes, and the Complete Edition bundles it (Ubisoft, https://www.ubisoft.com/en-us/game/prince-of-persia/the-lost-crown).",
+       "On Steam since 8 August 2024, as well as Ubisoft Connect and Epic (Ubisoft, https://www.ubisoft.com/en-us/game/prince-of-persia/the-lost-crown/news-updates/1ceNBJWWBuAYmcguFJ7bPe/prince-of-persia-the-lost-crown-out-now-on-steam-dlc-release-date-revealed)."
+      ],
+      "cons": [
+       "The extra frame rate matters less than in a shooter, so the Switch version is close in practice."
+      ],
+      "verdict": "The pick for most players: the smoothest version with the DLC.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Lost Crown (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "60fps in both handheld and docked modes, at 720p and 1080p (Nintendo Life, https://www.nintendolife.com/news/2024/01/prince-of-persia-the-lost-crown-switch-frame-rate-resolution-and-accessibility-revealed).",
+       "The DLC is available, and the game suits short handheld sessions."
+      ],
+      "cons": [
+       "Lower resolution and half the frame rate target of PS5, Xbox Series and PC."
+      ],
+      "verdict": "A very good handheld version; pick it if you prefer to play portably.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Lost Crown (PS4 / Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same game and DLC on last-generation hardware."
+      ],
+      "cons": [
+       "Lower performance targets than the current consoles."
+      ],
+      "verdict": "Fine if that is the console you have.",
+      "avoid": null
+     },
+     {
+      "name": "Prince of Persia: The Lost Crown (Mac / iPhone / iPad)",
+      "platforms": [
+       "Other",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Free to download on iPhone and iPad with a free tutorial, then the full game as one purchase, plus mobile options for auto-parry, auto-healing and slowing time in combat (MacStories, https://www.macstories.net/reviews/prince-of-persia-the-lost-crown-arrives-on-iphone-and-ipad/).",
+       "Also offered through Apple Arcade (Ubisoft, https://www.ubisoft.com/en-us/game/prince-of-persia/the-lost-crown)."
+      ],
+      "cons": [
+       "None of the Apple versions include the DLC; the Mac version cost more than the PC and console versions and is capped at 60fps (MacStories, https://www.macstories.net/reviews/prince-of-persia-the-lost-crown-arrives-on-iphone-and-ipad/).",
+       "Touch controls are a poor fit; MacStories recommends a controller (MacStories, https://www.macstories.net/reviews/prince-of-persia-the-lost-crown-arrives-on-iphone-and-ipad/)."
+      ],
+      "verdict": "Only if an Apple device is your only option; use a controller.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Learn the parry early: the yellow parry deals heavy damage and strips some enemy powers (GamesRadar+, https://gamesradar.com/prince-of-persia-lost-crown-tips).",
+     "Use memory shards as map markers for places you cannot reach yet, and delete them once done (GamesRadar+, https://gamesradar.com/prince-of-persia-lost-crown-tips).",
+     "Do the training courses: they teach new uses for your powers and pay Time Crystals the first time (GamesRadar+, https://gamesradar.com/prince-of-persia-lost-crown-tips).",
+     "Fariba in the Haven sells hints and map reveals for crystals when you are stuck (GamesRadar+, https://gamesradar.com/prince-of-persia-lost-crown-tips)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 296843,
+    "best": {
+     "name": "The Rogue Prince of Persia (PC / PS5 / Xbox Series)",
+     "platforms": [
+      "Steam",
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "A 2D roguelite by Evil Empire, co-developers of Dead Cells: the prince relives the Hun invasion of Ctesiphon again and again, using wall runs and acrobatic combat. It spent over a year in early access and reached version 1.0 on 20 August 2025 on PC, PS5 and Xbox Series, with reworked art, new biomes, weapons and trinkets and deeper meta progression; it also launched on Xbox Game Pass (Worthplaying, https://worthplaying.com/article/2025/8/20/news/147332-the-rogue-prince-of-persia-launches-v10-on-ps5-xbox-series-xs-and-pc-today-comes-to-nintendo-switch2-later-this-year-trailer). The PC and current-console versions are the same 1.0 release.",
+    "pros": [
+     "Fast movement built around wall running, which suits the series' acrobatic identity.",
+     "The 1.0 release reworked the art direction and colour palette after early-access feedback (Worthplaying, https://worthplaying.com/article/2025/8/20/news/147332-the-rogue-prince-of-persia-launches-v10-on-ps5-xbox-series-xs-and-pc-today-comes-to-nintendo-switch2-later-this-year-trailer)."
+    ],
+    "cons": [
+     "Short runs and repetition by design; not a story-led Prince of Persia.",
+     "The story still had a hard stop at 1.0, with more promised later (Worthplaying, https://worthplaying.com/article/2025/8/20/news/147332-the-rogue-prince-of-persia-launches-v10-on-ps5-xbox-series-xs-and-pc-today-comes-to-nintendo-switch2-later-this-year-trailer)."
+    ],
+    "versions": [
+     {
+      "name": "The Rogue Prince of Persia (PC / PS5 / Xbox Series)",
+      "platforms": [
+       "Steam",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Version 1.0 on Steam, Ubisoft Connect, Epic, PS5 and Xbox Series, and included in Game Pass and Ubisoft+ (Worthplaying, https://worthplaying.com/article/2025/8/20/news/147332-the-rogue-prince-of-persia-launches-v10-on-ps5-xbox-series-xs-and-pc-today-comes-to-nintendo-switch2-later-this-year-trailer)."
+      ],
+      "cons": [],
+      "verdict": "Any of these platforms; pick the one you prefer to play on.",
+      "avoid": null
+     },
+     {
+      "name": "The Rogue Prince of Persia (Switch / Switch 2)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Announced for later in 2025 (Worthplaying, https://worthplaying.com/article/2025/8/20/news/147332-the-rogue-prince-of-persia-launches-v10-on-ps5-xbox-series-xs-and-pc-today-comes-to-nintendo-switch2-later-this-year-trailer)."
+      ],
+      "cons": [
+       "Release and performance not confirmed in this research."
+      ],
+      "verdict": "Check reviews of the Switch versions before buying.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order (curated)",
+    "preferred": true,
+    "preferred_why": "The arcs are separate, so release order costs nothing in story, and it shows each step clearly: the 1989 game and its sequel establish deliberate, deadly platforming; The Sands of Time adds the rewind that removed the punishment; Warrior Within and The Two Thrones deepen combat and add stealth; the 2008 reboot tries a deathless, open design; The Forgotten Sands returns to the trilogy's prince; and The Lost Crown and The Rogue Prince bring the series back to 2D with modern combat. Playing the newer games first would make the originals feel much harsher.",
+    "why": "The games worth playing, oldest first, each in its recommended version.",
+    "games": [
+     {
+      "game_id": 2472,
+      "note": "SNES version for the most content; DOS for the exact original."
+     },
+     {
+      "game_id": 3164,
+      "note": "Optional and hard; for players who loved the first game."
+     },
+     {
+      "game_id": 836,
+      "note": "PC via GOG, or PS3 Trilogy HD."
+     },
+     {
+      "game_id": 837,
+      "note": null
+     },
+     {
+      "game_id": 2437,
+      "note": null
+     },
+     {
+      "game_id": 2438,
+      "note": "Standalone reboot; console version for the Epilogue DLC."
+     },
+     {
+      "game_id": 2468,
+      "note": "The PS3 / Xbox 360 / PC game, not the Wii or handheld ones."
+     },
+     {
+      "game_id": 252476,
+      "note": null
+     },
+     {
+      "game_id": 296843,
+      "note": "Spin-off roguelite."
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Sands of Time story order",
+    "why": "The only arc spread over several games. The Forgotten Sands is set between The Sands of Time and Warrior Within (Nintendo Life, https://www.nintendolife.com/games/wii/prince_of_persia_the_forgotten_sands/review). The other games are standalone stories.",
+    "games": [
+     {
+      "game_id": 836,
+      "note": null
+     },
+     {
+      "game_id": 2468,
+      "note": "Set in the gap before Warrior Within; can also be played last, as it was released."
+     },
+     {
+      "game_id": 837,
+      "note": null
+     },
+     {
+      "game_id": 2437,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Newcomer order",
+    "why": "For players who want the strongest games first and may not get on with 1989 controls.",
+    "games": [
+     {
+      "game_id": 836,
+      "note": null
+     },
+     {
+      "game_id": 252476,
+      "note": null
+     },
+     {
+      "game_id": 837,
+      "note": null
+     },
+     {
+      "game_id": 2437,
+      "note": null
+     },
+     {
+      "game_id": 2438,
+      "note": null
+     },
+     {
+      "game_id": 2472,
+      "note": "Once you know the series, the original is a short, rewarding look back."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The PS3 Prince of Persia Trilogy HD disc is the simplest single purchase for the whole Sands of Time trilogy in HD."
+  ],
+  "fun_facts": [
+   "The cancelled Sands of Time remake lost the word 'remake' from its title shortly before it was dated for 2026 (PC Gamer, https://www.pcgamer.com/games/action/repeatedly-delayed-prince-of-persia-the-sands-of-time-remake-is-now-set-for-release-in-2026-and-no-longer-has-remake-in-the-title)."
+  ],
+  "uncertain": [
+   "Whether Prince of Persia Classic is still sold on the Xbox 360 or PS3 stores and on mobile was not confirmed; it may be delisted.",
+   "Whether the Sands of Time original Xbox game actually returned to the Xbox store as a backward-compatible title later in 2026 was not confirmed: it was listed and delisted again in April 2026.",
+   "Which Prince of Persia games are currently sold on Steam and the Ubisoft Store was not checked page by page; GOG is confirmed for The Sands of Time only.",
+   "Whether the original 1989 Prince of Persia or the SNES version is on any modern store or subscription (Nintendo Switch Online, GOG) was not researched within the search budget.",
+   "The exact unlock method for the original Prince of Persia differs between Sands of Time versions (completion on some, the GBA link on GameCube); per-platform details were not confirmed.",
+   "Differences between the PS3, Xbox 360 and PC versions of The Forgotten Sands and Prince of Persia (2008), and the PSP and DS Forgotten Sands games, were not researched within the search budget.",
+   "Warrior Within and The Two Thrones PC state on modern systems is based on fix pages, not a full PCGamingWiki check; the ModDB fix page could not be read.",
+   "The Lost Crown on Android and on Switch 2 (as an upgraded or backward-compatible version) was not confirmed. The year of the iPhone and iPad release was not pinned down.",
+   "The Rogue Prince of Persia's Switch and Switch 2 versions were announced for late 2025; their release and performance were not confirmed.",
+   "Whether the 2008 Epilogue DLC can still be bought on the PS3 and Xbox 360 stores was not confirmed.",
+   "The Warrior Within tip about life upgrades and the alternate ending is from general knowledge of the game, not a fetched guide."
+  ]
+ }
+]
