@@ -1,0 +1,821 @@
+[
+ {
+  "id": -33,
+  "franchise": "Age of Empires",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Age of Empires is Microsoft's real-time strategy series: you gather resources with villagers, advance through historical ages and build armies to defeat rivals. Four numbered games cover antiquity (I), the Middle Ages (II and IV) and the colonial era (III), and Age of Mythology applies the same rules to Greek, Egyptian and Norse myth. Every PC game from 1997 to 2005 now has a Definitive Edition or remake that replaces the original, and these, along with Age of Empires IV, are all still expanded. Around them sit two turn-based DS games, a revived free-to-play online game and two mobile games.",
+  "evolution": [
+   {
+    "period": "1997-2005",
+    "title": "Ensemble Studios",
+    "text": "Ensemble Studios made the first game, Age of Empires II, Age of Mythology and Age of Empires III for Windows. Age II added scouts and garrisoning to the first game's economy (ageofempires.com, https://www.ageofempires.com/news/tips-tricks-play-aoe-de/), Mythology swapped history for pantheons and god powers, and Age III added the Home City deck of shipments. Konami even ported Age II to PS2 in 2001 (The Cutting Room Floor, https://www.tcrf.net/Age_of_Empires_II:_The_Age_of_Kings_(PlayStation_2))."
+   },
+   {
+    "period": "2006-2014",
+    "title": "Handhelds and free-to-play",
+    "text": "The series turned to the DS with two turn-based games, The Age of Kings in 2006 (GameSpot, https://www.gamespot.com/reviews/age-of-empires-the-age-of-kings-review/1900-6144202/) and Mythologies, then to free-to-play: Age of Empires Online launched in 2011 and closed in 2014 (Neowin, https://www.neowin.net/news/a-quick-look-back-at-age-of-empires-online-including-the-current-fan-run-revival/), and Castle Siege ran from 2014 to 2019 (Windows Central, https://www.windowscentral.com/age-empires-castle-siege-shut-down-may-2019). Age II HD (2013) and the Age of Mythology Extended Edition (2014) brought the PC games to Steam (Steam, https://store.steampowered.com/app/221380); (PC Gamer, https://www.pcgamer.com/au/age-of-mythology-extended-edition-review)."
+   },
+   {
+    "period": "2018-2026",
+    "title": "Definitive Editions, Age IV and consoles",
+    "text": "Microsoft's World's Edge remastered the classics: the first game in 2018 (Xbox Wire, https://news.xbox.com/en-us/2018/02/20/age-empires-definitive-edition-now-available-worldwide-windows-10-pcs/), Age II in 2019 and Age III in 2020 (Xbox Wire, https://news.xbox.com/en-us/2020/10/15/age-of-empires-iii-definitive-edition-out-now-worldwide/), followed by Age of Empires IV in 2021 and Age of Mythology: Retold in 2024 (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions). From 2023 they moved to consoles, first Xbox and then PS5 (Windows Central, https://www.windowscentral.com/gaming/pc-gaming/review-age-of-empires-2-definitive-edition-by-some-miracle-controls-amazingly-well-on-xbox); (PlayStation, https://www.playstation.com/en-bg/games/age-of-empires-iv/), and they keep getting expansions; a mobile game followed in 2024 (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-empires-mobile-is-launching-later-this-year-heres-when-you-can-play-it). As of July 2026 no new standalone game had been announced (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 289,
+   "why": "Release order starts with the first game's Definitive Edition: it has the fewest systems, so each later game's additions (scouts and garrisoning in II, god powers in Mythology, the Home City in III, asymmetric civilizations in IV) read as clear steps forward."
+  },
+  "games": [
+   {
+    "game_id": 289,
+    "best": {
+     "name": "Age of Empires: Definitive Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The first game set the series' template: gather food, wood, gold and stone with villagers, advance through ages from the Stone Age to the Iron Age, and fight with ancient armies across campaigns drawn from early history. Its Definitive Edition, released for Windows 10 on 20 February 2018 and on Steam on 19 August 2019, includes the Rise of Rome expansion, 16 civilizations and 10 campaigns, with remastered graphics up to 4K (Xbox Wire, https://news.xbox.com/en-us/2018/02/20/age-empires-definitive-edition-now-available-worldwide-windows-10-pcs/); (Steam, https://store.steampowered.com/app/1017900/). It adds unit queuing, tooltips and a much more capable AI, and keeps a classic graphics mode, but Windows Central found the pathfinding still poor (Windows Central, https://www.windowscentral.com/age-empires-definitive-edition-review). The original rules are also playable inside Age of Empires II: Definitive Edition through the Return of Rome expansion (2023), which brings the 16 civilizations into the newer engine with gates, formations and trade carts (Xbox Wire, https://news.xbox.com/en-us/?p=193025). The standalone Definitive Edition stays the pick because it has the full original campaigns, while Return of Rome launched with three new ones.",
+    "pros": [
+     "The simplest game in the series, so it teaches the economy loop with fewer systems to track.",
+     "Ancient civilizations and campaigns that no later main game covers."
+    ],
+    "cons": [
+     "No scout unit at the start and no garrisoning, so early scouting and raids are clumsier than in Age II (ageofempires.com, https://www.ageofempires.com/news/tips-tricks-play-aoe-de/).",
+     "Units still bump into each other and controls feel clunky in places, even in the remaster (Windows Central, https://www.windowscentral.com/age-empires-definitive-edition-review)."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires: Definitive Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes Rise of Rome, 16 civilizations and 10 campaigns, with graphics remastered up to 4K (Xbox Wire, https://news.xbox.com/en-us/2018/02/20/age-empires-definitive-edition-now-available-worldwide-windows-10-pcs/).",
+       "Unit queuing, tooltips, age-up indicators and a stronger AI; a classic mode switches back to the original graphics (Windows Central, https://www.windowscentral.com/age-empires-definitive-edition-review).",
+       "Still sold on Steam for $19.99, with cross-platform online play for eight players and a scenario builder (Steam, https://store.steampowered.com/app/1017900/)."
+      ],
+      "cons": [
+       "Pathfinding remains poor (Windows Central, https://www.windowscentral.com/age-empires-definitive-edition-review).",
+       "The new soundtrack is a separate $9.99 purchase on Steam (Steam, https://store.steampowered.com/app/1017900/)."
+      ],
+      "verdict": "The way to play the first game and its full original campaigns.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires II: Definitive Edition, Return of Rome expansion (Steam, Xbox Series, PS5)",
+      "platforms": [
+       "Steam",
+       "Xbox Series",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Runs the first game's rules in Age II's engine, adding gates, formations, trade carts and spectator mode, plus a new civilization, the Lac Viet (Xbox Wire, https://news.xbox.com/en-us/?p=193025).",
+       "The only way to play the first game's civilizations on a console: it is sold on Xbox and as PS5 DLC (PlayStation Store, https://store.playstation.com/product/UP6312-PPSA18654_00-0722404351762758)."
+      ],
+      "cons": [
+       "Launched with three new campaigns (Sargon of Akkad, Pyrrhus of Epirus, Trajan) rather than the original ones (Xbox Wire, https://news.xbox.com/en-us/?p=193025).",
+       "Costs $14.99 on top of Age II: Definitive Edition."
+      ],
+      "verdict": "For anyone who already owns Age II: Definitive Edition, or wants the first game's civilizations on Xbox or PS5.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires and Rise of Rome (1997 PC original)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "No current store listing for the original release was found; the Definitive Edition replaced it.",
+       "No unit queue and the original AI, both improved in the remaster."
+      ],
+      "verdict": "Only for those who want the exact 1997 game; the Definitive Edition keeps a classic graphics mode instead.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "With no scout unit, send one of the three starting villagers to explore straight away (ageofempires.com, https://www.ageofempires.com/news/tips-tricks-play-aoe-de/).",
+     "Food goes to the Granary, while wood, gold and stone go to the Storage Pit; the Town Center accepts everything (ageofempires.com, https://www.ageofempires.com/news/tips-tricks-play-aoe-de/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 327,
+    "best": {
+     "name": "Age of Empires II: Definitive Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The Age of Kings moved the series to the Middle Ages and is the game that defined it: more civilizations with unique units, scouts, garrisoning and a deep, still-played competitive scene. Age of Empires II: Definitive Edition (PC, 14 November 2019) bundles all earlier content, including The Conquerors and the HD-era expansions, and adds The Last Khans (Windows Central, https://www.windowscentral.com/gaming/pc-gaming/review-age-of-empires-2-definitive-edition-by-some-miracle-controls-amazingly-well-on-xbox); it launched on Game Pass too (GameSpot, https://gamespot.com/articles/age-of-empires-2-definitive-edition-is-out-now-and/1100-6471454/). It has kept growing: Return of Rome, The Mountain Royals, The Three Kingdoms, Chronicles packs and, in 2026, The Last Chieftains, a macOS version on Steam by Feral Interactive (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/) and The Viking Sagas, with Danes, Saxons, Varangians and Harald Hardrada scenarios, which is now out (GameSpace, https://gamespace.com/all-articles/news/age-of-empires-ii-definitive-edition-the-viking-sagas-live-now/). On Xbox (31 January 2023) and PS5 (6 May 2025) it gained a controller scheme that Windows Central found surprisingly good (Windows Central, https://www.windowscentral.com/gaming/pc-gaming/review-age-of-empires-2-definitive-edition-by-some-miracle-controls-amazingly-well-on-xbox); (PlayStation, https://www.playstation.com/en-gb/games/age-of-empires-ii/). The PC version wins for mouse and keyboard, the largest player base for its competitive scene and day-one access to the full expansion list; the console versions are good alternatives.",
+    "pros": [
+     "The series' high point: dozens of civilizations, each with unique units and technologies, on the same core rules.",
+     "Still actively expanded in 2026, with new civilizations and campaigns (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/)."
+    ],
+    "cons": [
+     "The volume of civilizations and DLC is daunting for a newcomer.",
+     "Campaign missions vary a lot in quality and difficulty across the many add-ons."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires II: Definitive Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All earlier content plus The Last Khans in one package (Windows Central, https://www.windowscentral.com/gaming/pc-gaming/review-age-of-empires-2-definitive-edition-by-some-miracle-controls-amazingly-well-on-xbox).",
+       "Mouse and keyboard, the control scheme the game was designed for.",
+       "A Mac version on Steam by Feral Interactive arrived in May 2026 (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/)."
+      ],
+      "cons": [
+       "No controller scheme on PC: the Xbox villager wheels are console-only (Tom's Guide, https://www.tomsguide.com/features/age-of-empires-ii-xbox-controller)."
+      ],
+      "verdict": "The version for almost everyone, and the one competitive players use.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires II: Definitive Edition (Xbox Series, Xbox One)",
+      "platforms": [
+       "Xbox Series",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "A controller layout built for the game: a villager priorities wheel on the right stick that lets the AI manage gathering, a command wheel on the right trigger and D-pad shortcuts to idle villagers and armies (Windows Central, https://www.windowscentral.com/gaming/pc-gaming/review-age-of-empires-2-definitive-edition-by-some-miracle-controls-amazingly-well-on-xbox).",
+       "Crossplay with PC (switchable off), native mouse and keyboard, and Xbox Cloud Gaming (Neowin, https://www.neowin.net/news/age-of-empires-ii-is-now-out-on-xbox-consoles-featuring-pc-crossplay/).",
+       "On Game Pass (Windows Central, https://www.windowscentral.com/gaming/pc-gaming/review-age-of-empires-2-definitive-edition-by-some-miracle-controls-amazingly-well-on-xbox)."
+      ],
+      "cons": [
+       "Some pathing and selection issues remain with a controller (Windows Central, https://www.windowscentral.com/gaming/pc-gaming/review-age-of-empires-2-definitive-edition-by-some-miracle-controls-amazingly-well-on-xbox)."
+      ],
+      "verdict": "The best way to play from a sofa, and the cheapest way in through Game Pass.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires II: Definitive Edition (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Same controller-focused design as on Xbox, with DualSense vibration, button remapping and stick sensitivity settings (PlayStation, https://www.playstation.com/en-gb/games/age-of-empires-ii/).",
+       "A Premium Edition bundles The Three Kingdoms, Chronicles: Battle for Greece, The Mountain Royals, Return of Rome and Victors and Vanquished (PlayStation, https://www.playstation.com/en-gb/games/age-of-empires-ii/)."
+      ],
+      "cons": [
+       "Online play needs PS Plus, and crossplay needs a Microsoft account (PlayStation, https://www.playstation.com/en-gb/games/age-of-empires-ii/).",
+       "Arrived last, in May 2025."
+      ],
+      "verdict": "For PlayStation players; pick the Premium Edition if you want the campaigns.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires II HD (Steam, 2013)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Still purchasable for $19.99, with The Forgotten, The African Kingdoms and Rise of the Rajas as DLC (Steam, https://store.steampowered.com/app/221380)."
+      ],
+      "cons": [
+       "Retired: Steam lists it as 'Age of Empires II (Retired)' and it will not be updated further (Steam, https://store.steampowered.com/app/221380).",
+       "Older graphics and none of the Definitive Edition's later civilizations."
+      ],
+      "verdict": "None: the Definitive Edition replaced it.",
+      "avoid": "Retired and no longer updated; it costs the same as the Definitive Edition, which includes everything it has."
+     },
+     {
+      "name": "Age of Empires II: The Age of Kings and The Conquerors (1999 PC original)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Superseded twice, by HD and the Definitive Edition, and not sold digitally.",
+       "Its original online service is long gone."
+      ],
+      "verdict": "Only for collectors of the original discs.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires II: The Age of Kings (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "A rare console RTS port of its time, published by Konami in November 2001 (The Cutting Room Floor, https://www.tcrf.net/Age_of_Empires_II:_The_Age_of_Kings_(PlayStation_2))."
+      ],
+      "cons": [
+       "Based on the base game; the PS5 Definitive Edition now offers far more on PlayStation."
+      ],
+      "verdict": "A curiosity for PS2 collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Keep the Town Center producing villagers without pause; an idle Town Center is the most common beginner mistake (Windows Central, https://www.windowscentral.com/age-empires-ii-definitive-edition-beginners-guide).",
+     "Take sheep, boar and deer before berries, since meat gives more food per trip (Windows Central, https://www.windowscentral.com/age-empires-ii-definitive-edition-beginners-guide).",
+     "On PC, H selects the Town Center; on Xbox and PS5 the D-pad cycles through idle villagers and units (Windows Central, https://www.windowscentral.com/age-empires-ii-definitive-edition-beginners-guide)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 324,
+    "best": {
+     "name": "Age of Mythology: Retold (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Age of Mythology swaps history for myth: Greek, Egyptian and Norse pantheons, with heroes, myth units such as minotaurs and god powers that call down lightning or meteors, on top of the Age II economy. Age of Mythology: Retold (2024) is the clear pick: it reworks god powers so they can be reused, adds attack-move and better pathfinding, rebuilds the visuals and includes the Atlanteans from The Titans (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review); (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions). The 2014 Extended Edition was a light refresh that PC Gamer called 'not a total remake' (PC Gamer, https://www.pcgamer.com/au/age-of-mythology-extended-edition-review). Retold has its own game_id and entry, which repeats this comparison.",
+    "pros": [
+     "Myth units and god powers make battles far more varied than in the historical games.",
+     "Each pantheon plays very differently, from the Norse building with soldiers to the Atlanteans' mobile villagers."
+    ],
+    "cons": [
+     "The campaign story and cutscenes were never the strong part, even in Retold.",
+     "More systems to learn than Age II, which makes it a busier first RTS."
+    ],
+    "versions": [
+     {
+      "name": "Age of Mythology: Retold (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "God powers can be used more than once, at a rising Favor cost and with cooldowns, so they become a regular tactical tool (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions); (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review).",
+       "Attack-move, better pathfinding, Wonders with passive bonuses, a reworked Norse economy and a full visual overhaul (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review).",
+       "Includes the Atlanteans from The Titans at launch, and supports controllers on PC, mods and an official editor (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions).",
+       "Expansions keep coming: Immortal Pillars (Chinese pantheon and the Arena of the Gods mode), Heavenly Spear (Japanese pantheon) and an Aztec pantheon announced for 2026 (Gematsu, https://www.gematsu.com/2025/02/age-of-mythology-retold-coming-to-ps5-on-march-4-alongside-dlc-immortal-pillars); (PlayStation Store, https://store.playstation.com/product/UP6312-PPSA18653_00-0361548255511651); (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/)."
+      ],
+      "cons": [
+       "Cutscenes, portraits and voice acting are still weak (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review).",
+       "The Chinese, which the Extended Edition had, are now a paid expansion."
+      ],
+      "verdict": "The version to play on PC: everything the original did, with modern controls and ongoing support.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Mythology: Retold (Xbox Series, PS5)",
+      "platforms": [
+       "Xbox Series",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Xbox Series X|S with the PC version in September 2024, and on PS5 on 4 March 2025 (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions); (Gematsu, https://www.gematsu.com/2025/02/age-of-mythology-retold-coming-to-ps5-on-march-4-alongside-dlc-immortal-pillars).",
+       "Since the PS5 launch, updates arrive on every platform at once and all platforms can play together (Gematsu, https://www.gematsu.com/2025/02/age-of-mythology-retold-coming-to-ps5-on-march-4-alongside-dlc-immortal-pillars)."
+      ],
+      "cons": [
+       "A controller is workable but slower than a mouse in large battles."
+      ],
+      "verdict": "For console players; the content matches PC.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Mythology: Extended Edition (Steam, 2014)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original game with The Titans and the Golden Gift campaign, Steam Workshop and better water and effects (PC Gamer, https://www.pcgamer.com/au/age-of-mythology-extended-edition-review).",
+       "Its separate Tale of the Dragon expansion added the Chinese."
+      ],
+      "cons": [
+       "Not a remake: character models stay dated, the AI is predictable, and PC Gamer found the price steep (PC Gamer, https://www.pcgamer.com/au/age-of-mythology-extended-edition-review).",
+       "Single-use god powers and no attack-move, both changed in Retold."
+      ],
+      "verdict": "Only for those who want the 2002 rules and balance as they were.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Mythology and The Titans (2002 PC original)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Superseded by both the Extended Edition and Retold; not sold digitally."
+      ],
+      "verdict": "Only for collectors of the original discs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Keep rebalancing villagers between resources and never leave them idle; scout early for relics and new Town Center sites (VideoGamer, https://www.videogamer.com/guides/age-of-mythology-retold-beginner-guide-tips-and-tricks).",
+     "In Retold god powers recharge, so use them in fights rather than saving them for one perfect moment."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 222803,
+    "best": {
+     "name": "Age of Mythology: Retold (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2024 remake of Age of Mythology, and the version this guide recommends for it. It rebuilds the game in modern form, with reusable god powers, attack-move, better pathfinding, the Atlanteans included and new pantheons sold as expansions: Chinese in Immortal Pillars, Japanese in Heavenly Spear and Aztec announced for 2026 (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review); (Gematsu, https://www.gematsu.com/2025/02/age-of-mythology-retold-coming-to-ps5-on-march-4-alongside-dlc-immortal-pillars); (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/). PC is the pick for mouse control; the Xbox Series and PS5 versions have the same content and cross-platform play. See the Age of Mythology entry for the full comparison.",
+    "pros": [
+     "Controller support on PC, a first for the series, plus text and colour accessibility options and a menu narrator (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions).",
+     "Arena of the Gods, added with Immortal Pillars, offers 35 mythic skirmishes solo or in co-op (Gematsu, https://www.gematsu.com/2025/02/age-of-mythology-retold-coming-to-ps5-on-march-4-alongside-dlc-immortal-pillars)."
+    ],
+    "cons": [
+     "Cutscenes, portraits and voice acting lag behind the rest of the remake (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review).",
+     "The full pantheon list now costs several expansions."
+    ],
+    "versions": [
+     {
+      "name": "Age of Mythology: Retold (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "God powers can be used more than once, at a rising Favor cost and with cooldowns, so they become a regular tactical tool (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions); (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review).",
+       "Attack-move, better pathfinding, Wonders with passive bonuses, a reworked Norse economy and a full visual overhaul (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review).",
+       "Includes the Atlanteans from The Titans at launch, and supports controllers on PC, mods and an official editor (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions).",
+       "Expansions keep coming: Immortal Pillars (Chinese pantheon and the Arena of the Gods mode), Heavenly Spear (Japanese pantheon) and an Aztec pantheon announced for 2026 (Gematsu, https://www.gematsu.com/2025/02/age-of-mythology-retold-coming-to-ps5-on-march-4-alongside-dlc-immortal-pillars); (PlayStation Store, https://store.playstation.com/product/UP6312-PPSA18653_00-0361548255511651); (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/)."
+      ],
+      "cons": [
+       "Cutscenes, portraits and voice acting are still weak (PC Gamer, https://pcgamer.com/games/rts/age-of-mythology-retold-review).",
+       "The Chinese, which the Extended Edition had, are now a paid expansion."
+      ],
+      "verdict": "The version to play on PC: everything the original did, with modern controls and ongoing support.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Mythology: Retold (Xbox Series, PS5)",
+      "platforms": [
+       "Xbox Series",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Released on Xbox Series X|S with the PC version in September 2024, and on PS5 on 4 March 2025 (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-mythology-retold-review-a-wonderful-remake-that-lays-the-foundation-for-years-of-expansions); (Gematsu, https://www.gematsu.com/2025/02/age-of-mythology-retold-coming-to-ps5-on-march-4-alongside-dlc-immortal-pillars).",
+       "Since the PS5 launch, updates arrive on every platform at once and all platforms can play together (Gematsu, https://www.gematsu.com/2025/02/age-of-mythology-retold-coming-to-ps5-on-march-4-alongside-dlc-immortal-pillars)."
+      ],
+      "cons": [
+       "A controller is workable but slower than a mouse in large battles."
+      ],
+      "verdict": "For console players; the content matches PC.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Mythology: Extended Edition (Steam, 2014)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original game with The Titans and the Golden Gift campaign, Steam Workshop and better water and effects (PC Gamer, https://www.pcgamer.com/au/age-of-mythology-extended-edition-review).",
+       "Its separate Tale of the Dragon expansion added the Chinese."
+      ],
+      "cons": [
+       "Not a remake: character models stay dated, the AI is predictable, and PC Gamer found the price steep (PC Gamer, https://www.pcgamer.com/au/age-of-mythology-extended-edition-review).",
+       "Single-use god powers and no attack-move, both changed in Retold."
+      ],
+      "verdict": "Only for those who want the 2002 rules and balance as they were.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Mythology and The Titans (2002 PC original)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Superseded by both the Extended Edition and Retold; not sold digitally."
+      ],
+      "verdict": "Only for collectors of the original discs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 299,
+    "best": {
+     "name": "Age of Empires III: Definitive Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Age of Empires III covers the colonial era, from roughly 1500 to the 1800s, and adds the Home City: a home capital that sends shipments of units and resources as you earn experience, chosen from a deck of cards. The Definitive Edition (15 October 2020) includes The WarChiefs and The Asian Dynasties, adds the Swedes and Inca, Historical Battles and The Art of War challenges (Xbox Wire, https://news.xbox.com/en-us/2020/10/15/age-of-empires-iii-definitive-edition-out-now-worldwide/); (PC Gamer, https://www.pcgamer.com/age-of-empires-iii-definitive-edition-doesnt-feel-very-definitive). It also reworks the Native American civilizations with Indigenous consultants: the Sioux and Iroquois became the Lakota and Haudenosaunee, magical abilities and the shaman were removed, and the Shadow campaign was rewritten (ageofempires.com, https://ageofempires.com/news/International-Day-of-the-Worlds-Indigenous-Peoples). The original Complete Collection was delisted on 8 October 2024 and its online play ended on 30 October 2024 (Age of Empires support, https://support.ageofempires.com/hc/en-us/articles/31707207512084-Age-of-Empires-III-2007-Multiplayer-Services-Shut-Down), so the Definitive Edition is the only version still sold and supported. PC Gamer found it the least necessary of the three remasters, with a smaller graphical jump (PC Gamer, https://www.pcgamer.com/age-of-empires-iii-definitive-edition-doesnt-feel-very-definitive), but there is no longer a real choice.",
+    "pros": [
+     "The Home City deck gives each match a layer of planning the other games lack.",
+     "Still expanded: The Baltic Powers was scheduled for September 2026 (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/)."
+    ],
+    "cons": [
+     "The Home City and card system make it the hardest main game to pick up.",
+     "Less popular than Age II, so online matches are easier to find there."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires III: Definitive Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Both expansions included, plus the Swedes, Inca, Historical Battles and The Art of War (PC Gamer, https://www.pcgamer.com/age-of-empires-iii-definitive-edition-doesnt-feel-very-definitive).",
+       "Rewritten and re-recorded Native American content made with Lakota and Haudenosaunee consultants (ageofempires.com, https://ageofempires.com/news/International-Day-of-the-Worlds-Indigenous-Peoples).",
+       "Still sold and supported on Steam and the Windows Store, with a free Steam trial (Age of Empires support, https://support.ageofempires.com/hc/en-us/articles/31707207512084-Age-of-Empires-III-2007-Multiplayer-Services-Shut-Down)."
+      ],
+      "cons": [
+       "A smaller visual upgrade than the other remasters, and PC Gamer found the HUD less intuitive than the original's (PC Gamer, https://www.pcgamer.com/age-of-empires-iii-definitive-edition-doesnt-feel-very-definitive)."
+      ],
+      "verdict": "The only version still sold and the one to play.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires III: Complete Collection (2005 to 2007 PC releases)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original art, UI and Native American content as first released."
+      ],
+      "cons": [
+       "Removed from sale on 8 October 2024 (Age of Empires support, https://support.ageofempires.com/hc/en-us/articles/31707207512084-Age-of-Empires-III-2007-Multiplayer-Services-Shut-Down).",
+       "Online play broke when the ESO service ended in September 2021, needed a manual patch, then shut down for good on 30 October 2024; campaign and skirmish still work (Steam, https://store.steampowered.com/app/105450); (ageofempires.com, https://www.ageofempires.com/news/age-iii-cc-manual-patch/); (Age of Empires support, https://support.ageofempires.com/hc/en-us/articles/31707207512084-Age-of-Empires-III-2007-Multiplayer-Services-Shut-Down)."
+      ],
+      "verdict": "Only for owners who want the original version offline.",
+      "avoid": "No longer sold and no online play; the Definitive Edition includes all its content."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Spend Home City shipments as soon as they arrive; early villager shipments speed up your economy (Windows Central, https://www.windowscentral.com/age-empires-iii-definitive-edition-beginner-strategy).",
+     "Hunt herds and mine gold before building plantations, and push animals toward your Town Center (Windows Central, https://www.windowscentral.com/age-empires-iii-definitive-edition-beginner-strategy)."
+    ],
+    "fun_facts": [
+     "The Lakota Home City in the Definitive Edition shows a real heirloom grinding stone and a hand-painted Thunderbird drum lent by Lakota elder Cedric Good House (ageofempires.com, https://ageofempires.com/news/International-Day-of-the-Worlds-Indigenous-Peoples).",
+     "In the Definitive Edition the Fire Pit became the Community Plaza and its dances became ceremonies (TechRadar, https://www.techradar.com/news/how-age-of-empires-iii-deals-with-its-own-complicated-history)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 24273,
+    "best": {
+     "name": "Age of Empires: The Age of Kings (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "Not a port of Age II but a turn-based strategy game in the style of Advance Wars, with five civilizations (Franks, Japanese, Mongols, Saracens, Britons), five campaigns including Joan of Arc and Genghis Khan, and local and pass-and-play multiplayer (GameSpot, https://www.gamespot.com/reviews/age-of-empires-the-age-of-kings-review/1900-6144202/). GameSpot scored it 8.2 and found it a good fit for the DS, though large battles slow down. It had a single release.",
+    "pros": [
+     "A well-reviewed turn-based take that suits a handheld better than real-time play (GameSpot, https://www.gamespot.com/reviews/age-of-empires-the-age-of-kings-review/1900-6144202/).",
+     "Familiar Age II civilizations and heroes on a small screen."
+    ],
+    "cons": [
+     "Large battles drag and the screen gets cluttered (GameSpot, https://www.gamespot.com/reviews/age-of-empires-the-age-of-kings-review/1900-6144202/).",
+     "No map editor, and only available as a used cartridge."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires: The Age of Kings (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 21221,
+    "best": {
+     "name": "Age of Empires: Mythologies (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A turn-based follow-up to the DS Age of Kings, built on Age of Mythology's pantheons and god powers. GamesRadar was lukewarm, saying it let them down in too many ways (GamesRadar, https://gamesradar.com/age-of-empires-mythologies-review), though its aggregate score is higher. It had a single release; play it after the DS Age of Kings if that one clicked.",
+    "pros": [
+     "Brings myth units and god powers to the turn-based handheld format."
+    ],
+    "cons": [
+     "Reviewers were split, and GamesRadar found too many shortcomings (GamesRadar, https://gamesradar.com/age-of-empires-mythologies-review).",
+     "Only on a used DS cartridge."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires: Mythologies (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5571,
+    "best": {
+     "name": "Age of Empires Online: Project Celeste (PC)",
+     "platforms": [
+      "PC"
+     ]
+    },
+    "why": "A free-to-play, persistent take on the series with a cartoon look and a capital city you upgrade between missions. It launched on 10 August 2011, Microsoft stopped adding content in 2013, and the servers shut down in July 2014 (Neowin, https://www.neowin.net/news/a-quick-look-back-at-age-of-empires-online-including-the-current-fan-run-revival/). The fan-run Project Celeste revived it: it is completely free, has no paid content packs and runs under Microsoft's Game Content Usage Rules without being endorsed by Microsoft (Neowin, https://www.neowin.net/news/a-quick-look-back-at-age-of-empires-online-including-the-current-fan-run-revival/). That is the only way to play it today.",
+    "pros": [
+     "Project Celeste removes the original's paid content packs (Neowin, https://www.neowin.net/news/a-quick-look-back-at-age-of-empires-online-including-the-current-fan-run-revival/)."
+    ],
+    "cons": [
+     "Depends on a fan project with no official support.",
+     "The free-to-play structure and grind still shape its progression."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires Online: Project Celeste (PC)",
+      "platforms": [
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "Playable today, free, with all content open (Neowin, https://www.neowin.net/news/a-quick-look-back-at-age-of-empires-online-including-the-current-fan-run-revival/)."
+      ],
+      "cons": [
+       "Unofficial: Microsoft does not endorse it and it could end at any time."
+      ],
+      "verdict": "The only way to play it now.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires Online (2011 original)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Servers shut down in July 2014, so it no longer runs (Neowin, https://www.neowin.net/news/a-quick-look-back-at-age-of-empires-online-including-the-current-fan-run-revival/)."
+      ],
+      "verdict": "None.",
+      "avoid": "The official servers are gone."
+     }
+    ],
+    "skip": "An interesting curiosity with a weak score (68); the Definitive Editions cover the same ground better.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 8575,
+    "best": {
+     "name": "Age of Empires: Castle Siege (Windows, Mobile)",
+     "platforms": [
+      "PC",
+      "Mobile"
+     ]
+    },
+    "why": "A free-to-play castle-defence game for Windows and phones, released in September 2014. Matchmaking ended and it was removed from download on 13 May 2019 (Windows Central, https://www.windowscentral.com/age-empires-castle-siege-shut-down-may-2019), so it can no longer be played.",
+    "pros": [],
+    "cons": [
+     "Shut down in May 2019 (Windows Central, https://www.windowscentral.com/age-empires-castle-siege-shut-down-may-2019)."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires: Castle Siege (Windows, Mobile)",
+      "platforms": [
+       "PC",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Unplayable since 2019.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shut down in 2019 and unplayable; it was also a minor free-to-play spin-off.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 55029,
+    "best": {
+     "name": "Age of Empires IV: Anniversary Edition (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Age of Empires IV returns to the Middle Ages of Age II with asymmetric civilizations, landmarks that replace generic age-up buildings, and campaigns built around documentary-style historical films. It launched on PC in 2021, reached Xbox Series X|S and Xbox One on 22 August 2023 with mouse and keyboard support and Game Pass (Xbox Wire, https://news.xbox.com/en-us/2023/08/22/age-of-empires-iv-console-edition/), and PS5 on 4 November 2025 with full controller support (PlayStation, https://www.playstation.com/en-bg/games/age-of-empires-iv/). Expansions: The Sultans Ascend (2023, Japanese and Byzantines plus four variant civilizations), Knights of Cross and Rose (2025), Dynasties of the East (2025, with The Crucible mode), Yue Fei's Legacy (May 2026, the Jin Dynasty) (Age of Empires support, https://support.ageofempires.com/hc/en-us/articles/18699125259540-Age-of-Empires-IV-Expansions-FAQ), and Raiders of the North (29 October 2026, Vikings and Scots) (Notebookcheck, https://www.notebookcheck.net/Age-of-Empires-4-Raiders-of-the-North-is-set-for-October-29.1432160.0.html); (Gematsu, https://www.gematsu.com/2026/06/age-of-empires-iv-anniversary-edition-expansion-raiders-of-the-north-announced). Content is the same on every platform, so the pick comes down to input: PC for mouse and keyboard and the competitive scene.",
+    "pros": [
+     "Asymmetric civilizations and landmarks make each faction play differently from the first minute.",
+     "The campaigns' live-action historical films are a strong way to learn the period."
+    ],
+    "cons": [
+     "The base game launched with fewer civilizations than Age II now has, so much of the variety is paid DLC.",
+     "No expansion is included in Game Pass (Age of Empires support, https://support.ageofempires.com/hc/en-us/articles/18699125259540-Age-of-Empires-IV-Expansions-FAQ)."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires IV: Anniversary Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse and keyboard, which the genre is built around.",
+       "Every expansion, including Raiders of the North on 29 October 2026 (Notebookcheck, https://www.notebookcheck.net/Age-of-Empires-4-Raiders-of-the-North-is-set-for-October-29.1432160.0.html)."
+      ],
+      "cons": [
+       "Needs a capable PC for large late-game battles."
+      ],
+      "verdict": "The version for most players.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires IV: Anniversary Edition (Xbox Series, Xbox One)",
+      "platforms": [
+       "Xbox Series",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Supports mouse and keyboard as well as a controller, and is on Game Pass (Xbox Wire, https://news.xbox.com/en-us/2023/08/22/age-of-empires-iv-console-edition/)."
+      ],
+      "cons": [
+       "Xbox One hardware is far older than the PC and Series versions; its performance was not checked here."
+      ],
+      "verdict": "For Xbox players, especially through Game Pass; prefer Series X|S over Xbox One.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires IV: Anniversary Edition (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Full controller support with DualSense vibration, Deluxe and Premium editions that bundle the expansions, and cross-platform play (PlayStation, https://www.playstation.com/en-bg/games/age-of-empires-iv/)."
+      ],
+      "cons": [
+       "Online play needs PS Plus and crossplay needs a Microsoft account (PlayStation, https://www.playstation.com/en-bg/games/age-of-empires-iv/).",
+       "Arrived four years after PC."
+      ],
+      "verdict": "For PlayStation players; the Premium Edition is the simplest way to get the expansions.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 280839,
+    "best": {
+     "name": "Age of Empires Mobile (Mobile)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "A free-to-play mobile strategy game built by Tencent's studio, launched worldwide on 17 October 2024 (Windows Central, https://www.windowscentral.com/gaming/xbox/age-of-empires-mobile-is-launching-later-this-year-heres-when-you-can-play-it). Critics on Metacritic called it microtransaction-heavy, with scores of 55 and 30 (Metacritic, https://legacy.prod.metacritic.com/game/ios/age-of-empires-mobile). A PC Edition with crossplay arrived in 2026 (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/).",
+    "pros": [
+     "Familiar civilizations and units in a format built for short phone sessions."
+    ],
+    "cons": [
+     "Built around microtransactions, and reviewed poorly (Metacritic, https://legacy.prod.metacritic.com/game/ios/age-of-empires-mobile)."
+    ],
+    "versions": [
+     {
+      "name": "Age of Empires Mobile (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "The format the game was designed for: touch controls and short sessions."
+      ],
+      "cons": [],
+      "verdict": "The version to try, if you try it at all.",
+      "avoid": null
+     },
+     {
+      "name": "Age of Empires Mobile: PC Edition (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Crossplay with the mobile game, on Steam and the Microsoft Store (ageofempires.com, https://ageofempires.com/news/celebrating-age-in-2026-where-were-at-and-where-were-going/)."
+      ],
+      "cons": [
+       "The same free-to-play design on a platform with the full Definitive Editions."
+      ],
+      "verdict": "Only for players continuing a mobile account on PC.",
+      "avoid": null
+     }
+    ],
+    "skip": "A microtransaction-driven mobile game with weak reviews (54); every main game is a better use of time.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order, main line and best spin-offs",
+    "preferred": true,
+    "preferred_why": "Each main game builds on the last: the first teaches the gather-and-advance loop with few extras; Age II adds scouts, garrisoning, unique units and many more civilizations; Age of Mythology layers myth units and god powers on that base; Age III adds the Home City deck; Age IV makes every civilization play differently. All of them are played in their Definitive Edition or remake, which removes the worst rough edges while keeping the order meaningful. The DS games are optional handheld detours.",
+    "why": "The games worth playing, oldest first, each in its recommended version.",
+    "games": [
+     {
+      "game_id": 289,
+      "note": "Definitive Edition."
+     },
+     {
+      "game_id": 327,
+      "note": "Definitive Edition."
+     },
+     {
+      "game_id": 222803,
+      "note": "Play Age of Mythology as Retold, in the original's 2002 place."
+     },
+     {
+      "game_id": 299,
+      "note": "Definitive Edition."
+     },
+     {
+      "game_id": 24273,
+      "note": "Optional: turn-based, on DS."
+     },
+     {
+      "game_id": 55029,
+      "note": "Anniversary Edition."
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Quick start for RTS newcomers",
+    "why": "If you only want the best of the series, start with Age II, the most played and most supported game, then try Mythology and Age IV, which change the formula the most.",
+    "games": [
+     {
+      "game_id": 327,
+      "note": "Definitive Edition."
+     },
+     {
+      "game_id": 222803,
+      "note": null
+     },
+     {
+      "game_id": 55029,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Release years and Mac ports of the original 1997 to 2005 PC games, and what the 2001 PS2 port of Age II changed, were not confirmed from sources.",
+   "Whether Age of Mythology: Extended Edition is still sold on Steam could not be confirmed; a September 2024 fan forum post expected it to be retired, without an official date.",
+   "Age of Empires IV's Xbox One performance and its first-time PC release date were not checked.",
+   "Whether The Baltic Powers for Age III released on its planned September 2026 date was not confirmed; the source is the July 2026 roadmap. The Viking Sagas' exact release date for Age II was not checked, only that it is out.",
+   "Age of Empires Mobile's developer is taken from a Metacritic review that credits Tencent; its own Metacritic page showed no aggregate score.",
+   "Age of Empires: Mythologies' developer, platform variants and reception beyond GamesRadar were not checked."
+  ]
+ }
+]
