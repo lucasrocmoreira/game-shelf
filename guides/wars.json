@@ -1,0 +1,766 @@
+[
+ {
+  "id": 3106,
+  "franchise": "Wars",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Nintendo's turn-based war games, developed mostly by Intelligent Systems (the Fire Emblem studio): two armies build tanks, planes and ships from factories on a grid map and fight to capture the enemy HQ. The series began in Japan as Famicom Wars in 1988 and stayed Japan-only through its Game Boy and Super Famicom entries, then reached the West in 2001 as Advance Wars on Game Boy Advance, which added commanding officers (COs) with special powers and a full story campaign. Three more Advance Wars games followed (Black Hole Rising, Dual Strike, Days of Ruin), plus two real-time action spin-offs, Battalion Wars 1 and 2, made by the British studio Kuju. Today the easy way in is Advance Wars 1+2: Re-Boot Camp (Switch, 2023), a WayForward remake of the first two GBA games; the DS games and the Japan-only originals are only playable on their original hardware.",
+  "evolution": [
+   {
+    "period": "1988-1998",
+    "title": "Famicom Wars and its Japan-only sequels",
+    "text": "Famicom Wars launched the series in Japan on 12 August 1988 (Wikiwand, https://wikiwand.com/en/Wars_(series)). Game Boy Wars took the formula portable in 1991, and Super Famicom Wars (1998), sold through the Nintendo Power rewritable cartridge service, added fog of war, two new armies, 24 unit types and four-player battles (Wikipedia, https://en.wikipedia.org/wiki/Super_Famicom_Wars). None of these was released in English."
+   },
+   {
+    "period": "1998-2001",
+    "title": "Hudson's Game Boy Wars",
+    "text": "Game Boy Wars 2 and 3 came out on Game Boy and Game Boy Color in Japan only; Hudson Soft is credited among the series' developers (Wikiwand, https://wikiwand.com/en/Wars_(series)). They are a separate, more simulation-like branch that Advance Wars did not build on."
+   },
+   {
+    "period": "2001-2008",
+    "title": "Advance Wars goes worldwide",
+    "text": "Advance Wars (2001) was the first entry released outside Japan, and its Japanese release was delayed after the September 11 attacks; Japan only got the two GBA games together as Game Boy Wars Advance 1+2 in November 2004 (Wikiwand, https://wikiwand.com/en/Wars_(series)). Black Hole Rising (2003) added Super CO Powers, Dual Strike (2005) moved to DS with two fronts and tag teams, and Days of Ruin (2008) rebooted the setting with a darker tone. Its Japanese release was cancelled and only appeared as a download in 2013 (https://wikiwand.com/en/Wars_(series))."
+   },
+   {
+    "period": "2005-2007",
+    "title": "Battalion Wars",
+    "text": "Kuju Entertainment turned the series into a third-person real-time strategy game on GameCube (2005); in Japan it was called Totsugeki!! Famicom Wars (Wikiwand, https://wikiwand.com/en/Wars_(series)). Battalion Wars 2 followed on Wii in 2007, developed by Headstrong Games, Kuju's renamed studio (Nintendo Life, https://www.nintendolife.com/games/wii/battalion_wars_2)."
+   },
+   {
+    "period": "2014-2016",
+    "title": "Wii U re-releases",
+    "text": "Advance Wars (April 2014 in Europe), Black Hole Rising (2015) and Dual Strike (2016) were sold on the Wii U eShop (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba; https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba; https://www.nintendolife.com/games/ds/advance_wars_dual_strike/review). That shop has since closed to new purchases."
+   },
+   {
+    "period": "2019-2026",
+    "title": "Re-Boot Camp and Switch Online",
+    "text": "Famicom Wars joined the Japanese Switch Online NES library on 12 December 2019 (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube). Advance Wars 1+2: Re-Boot Camp, announced at E3 2021 and delayed twice, including an indefinite delay after the Russian invasion of Ukraine, finally released on 21 April 2023 (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp). It runs on Switch 2 through backward compatibility, with no Switch 2 Edition (Nintendo, https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/). No other Wars game has appeared on Switch Online's Western libraries or GameCube Nintendo Classics as of late 2026."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1691,
+   "why": "Advance Wars, played as the first campaign of Re-Boot Camp on Switch, is the gentlest and best-explained way in: the campaign opens with Field Training, introduces units and COs one at a time, and the remake adds a turn reset and skippable animations. Black Hole Rising is in the same package, so the next step is already there. The Japan-only games before it are untranslated and hard to get, and nothing in the later games depends on them."
+  },
+  "games": [
+   {
+    "game_id": 72131,
+    "best": {
+     "name": "Famicom Wars (Nintendo Switch Online, Japan)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Intelligent Systems' 1988 Famicom game set the template every later Wars game uses: Red Star and Blue Moon armies, a grid map, cities and factories to capture, and rock-paper-scissors unit matchups, with the goal of taking the enemy HQ. There are no commanding officers with powers and no fog of war, so it is a pure, slow-paced head-to-head game. The only modern way to play it is the Japanese Switch Online NES library, where it has been since 12 December 2019 (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+    "pros": [
+     "The original form of the series' rules, readable with little Japanese since most of the game is menus and maps.",
+     "A historical curiosity: the game the whole series is named after."
+    ],
+    "cons": [
+     "No COs, no fog and few unit types; Super Famicom Wars and Advance Wars build on it in every way.",
+     "Never released in English."
+    ],
+    "versions": [
+     {
+      "name": "Famicom Wars (Nintendo Switch Online, Japan)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Listed in the Japanese NES library since 12 December 2019, marked Japan only (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube; NIWA, https://niwanetwork.org/wiki/List_of_Nintendo_Switch_Online_games).",
+       "Suspend points and rewind make the long matches easier to break up."
+      ],
+      "cons": [
+       "Not in the Western NES library, so it needs a Japanese Nintendo Account and membership.",
+       "Japanese text only."
+      ],
+      "verdict": "The pick: the original game on current hardware, for anyone curious enough to set up a Japanese account.",
+      "avoid": null
+     },
+     {
+      "name": "Famicom Wars (Famicom)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "Needs a Famicom or a converter; Japanese text."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A historical starting point that every later game improves on; play it only out of curiosity, after the Advance Wars games.",
+    "requires": "Japanese text; on Switch it is only in the Japanese Switch Online library."
+   },
+   {
+    "game_id": 1687,
+    "best": {
+     "name": "Game Boy Wars (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "The 1991 portable version of Famicom Wars, in monochrome on a small screen. It keeps the Famicom game's structure of capture-and-build battles on a set of maps. It was never released outside Japan and has not been re-released on Switch Online (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+    "pros": [
+     "A complete Wars game that fits on a Game Boy."
+    ],
+    "cons": [
+     "A small monochrome view of maps designed around a bigger screen.",
+     "Japanese only, with no modern re-release."
+    ],
+    "versions": [
+     {
+      "name": "Game Boy Wars (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release you can buy; a Japanese cartridge.",
+      "avoid": null
+     }
+    ],
+    "skip": "The lowest-rated entry and fully superseded by Super Famicom Wars and the Advance Wars games.",
+    "requires": "Japanese text."
+   },
+   {
+    "game_id": 38320,
+    "best": {
+     "name": "Super Famicom Wars (Super Famicom)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "Released on 1 May 1998 for the series' tenth anniversary, only through Nintendo Power, Nintendo's Japanese service that wrote games onto rewritable cartridges in shops (Wikipedia, https://en.wikipedia.org/wiki/Super_Famicom_Wars). It is the most complete pre-Advance game: 24 unit types (up from 16), fog of war (called Reconnaissance Mode), two new armies (Green Earth and Yellow Comet), a 17-map campaign, four-player battles and seven generals that mostly change how the computer plays, the seed of Advance Wars' COs (https://en.wikipedia.org/wiki/Super_Famicom_Wars). There has never been an official English release; a fan translation by Optiroc came out in December 2017 (Nintendo Life, https://www.nintendolife.com/news/2017/12/super_famicom_wars_and_princess_minerva_translated_to_english).",
+    "pros": [
+     "Fog of war and four-army battles appear here for the first time (Wikipedia, https://en.wikipedia.org/wiki/Super_Famicom_Wars).",
+     "44 maps in total, many first broadcast on the Satellaview service (Nintendo Life, https://www.nintendolife.com/news/2017/12/super_famicom_wars_and_princess_minerva_translated_to_english).",
+     "Faster computer turns than the earlier games (Wikipedia, https://en.wikipedia.org/wiki/Super_Famicom_Wars)."
+    ],
+    "cons": [
+     "Generals lack the active powers that define Advance Wars.",
+     "Japanese only, with no current official re-release outside Japan."
+    ],
+    "versions": [
+     {
+      "name": "Super Famicom Wars (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "The original game; the only form the English fan translation patch applies to (Nintendo Life, https://www.nintendolife.com/news/2017/12/super_famicom_wars_and_princess_minerva_translated_to_english)."
+      ],
+      "cons": [
+       "Originally sold only through Nintendo Power in Japan, so any copy is an import (Wikipedia, https://en.wikipedia.org/wiki/Super_Famicom_Wars)."
+      ],
+      "verdict": "The pick, ideally with the fan translation for English speakers.",
+      "avoid": null
+     },
+     {
+      "name": "Super Famicom Wars (Virtual Console: Wii, Wii U, 3DS, Japan)",
+      "platforms": [
+       "Wii",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Official Japanese downloads on Wii (2010), Wii U (2013) and 3DS (2016) (Wikipedia, https://en.wikipedia.org/wiki/Super_Famicom_Wars)."
+      ],
+      "cons": [
+       "Japanese eShops only, no English, and these shops no longer sell games."
+      ],
+      "verdict": "Only if already bought on a Japanese account.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Japanese text, or the fan translation patch."
+   },
+   {
+    "game_id": 1689,
+    "best": {
+     "name": "Game Boy Wars 2 (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "A 1998 Japan-only Game Boy sequel from the Hudson Soft branch of the series, which treated Game Boy Wars as its own line next to Intelligent Systems' games (Wikiwand, https://wikiwand.com/en/Wars_(series)). It has no English release and no modern re-release (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+    "pros": [
+     "More Wars on Game Boy for players who have exhausted everything else."
+    ],
+    "cons": [
+     "Japanese only and hard to find; its design did not carry into Advance Wars."
+    ],
+    "versions": [
+     {
+      "name": "Game Boy Wars 2 (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "A Japan-only side branch with no score in our data and no influence on the games available in English.",
+    "requires": "Japanese text."
+   },
+   {
+    "game_id": 1690,
+    "best": {
+     "name": "Game Boy Wars 3 (Game Boy Color)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "Hudson's 2001 Game Boy Color sequel, released in Japan shortly before Advance Wars arrived in the West. It is the last of the Hudson Game Boy Wars games (Wikiwand, https://wikiwand.com/en/Wars_(series)) and, like them, was never translated or re-released (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+    "pros": [
+     "Colour graphics, unlike the earlier Game Boy games."
+    ],
+    "cons": [
+     "Japanese only; Advance Wars, released the same year, is the better and translated game."
+    ],
+    "versions": [
+     {
+      "name": "Game Boy Wars 3 (Game Boy Color)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "A Japan-only side branch; play Advance Wars instead.",
+    "requires": "Japanese text."
+   },
+   {
+    "game_id": 1691,
+    "best": {
+     "name": "Advance Wars 1+2: Re-Boot Camp (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2001 GBA game that brought the series to the West and the one most players mean by Advance Wars. Orange Star's officers Andy, Max and Sami, guided by Nell, fight a campaign against Blue Moon, Yellow Comet and Green Earth that turns out to be stirred up by Black Hole. It added the series' signature: COs whose passive bonuses and charged CO Powers change how each army plays, alongside fog of war, a War Room of challenge maps and a map designer. Nintendo Life calls the balance its strength even with fewer COs and units than the sequels (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba). Re-Boot Camp is the version to play now: the same campaign with new art, online play and quality-of-life additions. The GBA original remains the purist's pick.",
+    "pros": [
+     "A long tutorial-led campaign that teaches each unit and CO in turn.",
+     "Tight balance between COs, which Nintendo Life rates above the busier sequels (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba)."
+    ],
+    "cons": [
+     "The early campaign moves slowly for players who already know strategy games.",
+     "Some later missions lean on the computer having far more units than you."
+    ],
+    "versions": [
+     {
+      "name": "Advance Wars 1+2: Re-Boot Camp (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Full remake by WayForward with new 3D toy-like art and animated CO Power scenes (Nintendo World Report, https://nintendoworldreport.com/review/63616/advance-wars-12-re-boot-camp-switch-review).",
+       "Adds a turn reset in the pause menu and the option to skip or fast-forward battle animations (Game Rant, https://gamerant.com/advance-wars-1-plus-2-reboot-camp-beginner-mistakes/; Advance Wars Wiki, https://advancewars.fandom.com/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp).",
+       "Online versus and a map editor with online sharing, plus local versus for up to four (Nintendo, https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/).",
+       "Keeps the first game's own rules in its campaign: Super CO Powers and Neotanks stay in the Black Hole Rising campaign (Advance Wars Wiki, https://advancewars.fandom.com/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp).",
+       "Includes Black Hole Rising in the same package, and runs on Switch 2 with behaviour consistent with Switch (Nintendo, https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/)."
+      ],
+      "cons": [
+       "Online play is 1v1 only and only between Switch friends, with no matchmaking (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp).",
+       "Nintendo World Report found the re-recorded soundtrack dull and the interface slightly cumbersome (https://nintendoworldreport.com/review/63616/advance-wars-12-re-boot-camp-switch-review).",
+       "No Switch 2 Edition or enhancements (Nintendo, https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/)."
+      ],
+      "verdict": "The pick for almost everyone: the same campaign on current hardware, with a turn reset and both games in one box.",
+      "avoid": null
+     },
+     {
+      "name": "Advance Wars (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Intelligent Systems' original pixel art and chiptune soundtrack, which Nintendo Life singles out as part of its charm (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba).",
+       "Link-cable multiplayer on original hardware."
+      ],
+      "cons": [
+       "No online play or turn reset.",
+       "Not on the Switch Online GBA library (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "verdict": "For purists who prefer the sprite art and music.",
+      "avoid": null
+     },
+     {
+      "name": "Advance Wars (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The GBA game on a TV with restore points, smoothing and screen-size options; Nintendo Life gave it 9/10 (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba).",
+       "Off-TV GamePad play lets two people hide their moves from each other in pass-and-play (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba)."
+      ],
+      "cons": [
+       "No replacement for link-cable play and no online (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba).",
+       "The Wii U eShop no longer sells games."
+      ],
+      "verdict": "Fine if already owned; superseded by Re-Boot Camp.",
+      "avoid": null
+     },
+     {
+      "name": "Game Boy Wars Advance 1+2 (GBA, Japan)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Both GBA games on one cartridge, released in Japan on 25 November 2004 (Wikiwand, https://wikiwand.com/en/Wars_(series))."
+      ],
+      "cons": [
+       "Japanese text; only minor differences, mostly in CO portraits (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising)."
+      ],
+      "verdict": "For Japanese-language collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The pause menu in Re-Boot Camp has a turn reset that the game does not point out: use it to undo a turn that walked into an ambush, especially in fog (Game Rant, https://gamerant.com/advance-wars-1-plus-2-reboot-camp-beginner-mistakes/).",
+     "Hold B over an enemy to see its attack range before moving next to it, and check the damage percentage the cursor shows, which already accounts for terrain (Game Rant, https://gamerant.com/advance-wars-1-plus-2-reboot-camp-beginner-mistakes/).",
+     "If a mission goes badly, surrendering restarts it and Nell then gives a hint specific to that map (Game Rant, https://gamerant.com/advance-wars-1-plus-2-reboot-camp-beginner-mistakes/).",
+     "Park a unit on a captured enemy factory: it stops production there, and leaving it empty lets the enemy build again (Game Rant, https://gamerant.com/advance-wars-1-plus-2-reboot-camp-beginner-mistakes/)."
+    ],
+    "fun_facts": [
+     "It came out in North America on 10 September 2001, and its Japanese release was delayed after the attacks the next day; Japan only got it in 2004, bundled with the sequel (Wikiwand, https://wikiwand.com/en/Wars_(series)).",
+     "Its success in the West is often credited with convincing Nintendo to localise Intelligent Systems' Fire Emblem (Wikiwand, https://wikiwand.com/en/Wars_(series))."
+    ]
+   },
+   {
+    "game_id": 1692,
+    "best": {
+     "name": "Advance Wars 1+2: Re-Boot Camp (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2003 sequel continues the story as Black Hole invades the continent, and the campaign lets you play all four allied armies across a non-linear map of regions. It adds Super CO Powers, a bigger and slower-charging second power for every CO, eight new COs, the Neotank, missile silos and pipelines, and Black Hole structures such as the Black Cannon that turn missions into puzzles (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising). Critics loved it (Metacritic 89) while noting it feels like an expansion of the first game (https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising). Re-Boot Camp includes it as its second campaign, and that is the version to play.",
+    "pros": [
+     "Super CO Powers add a real decision about when to spend the meter (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba).",
+     "Rebalanced COs, which Nintendo Life argues make it the better-balanced game of the two (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba).",
+     "A harder Advance Campaign for players who finish the first run (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba)."
+    ],
+    "cons": [
+     "Only one new unit, the Neotank (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba).",
+     "Black Hole's COs cannot be used in the campaign (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba)."
+    ],
+    "versions": [
+     {
+      "name": "Advance Wars 1+2: Re-Boot Camp (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The Black Hole Rising campaign remade with new art and animated CO Powers (Nintendo World Report, https://nintendoworldreport.com/review/63616/advance-wars-12-re-boot-camp-switch-review).",
+       "Versus mode, offline or online, lets you pick either game's ruleset (Advance Wars Wiki, https://advancewars.fandom.com/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp).",
+       "Turn reset, skippable animations, online 1v1 and a shareable map editor (Game Rant, https://gamerant.com/advance-wars-1-plus-2-reboot-camp-beginner-mistakes/; Nintendo, https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/)."
+      ],
+      "cons": [
+       "Online play is friends-only with no matchmaking (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp).",
+       "Loses the GBA soundtrack's original arrangements; NWR found the new score forgettable (https://nintendoworldreport.com/review/63616/advance-wars-12-re-boot-camp-switch-review)."
+      ],
+      "verdict": "The pick: the second campaign of the same package, with modern conveniences.",
+      "avoid": null
+     },
+     {
+      "name": "Advance Wars 2: Black Hole Rising (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original sprite art and music.",
+       "The Hard Campaign and every mode exactly as designed (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising)."
+      ],
+      "cons": [
+       "No online play or turn reset.",
+       "Not on the Switch Online GBA library (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "verdict": "For purists and GBA collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Advance Wars 2: Black Hole Rising (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released in Europe and North America in 2015 (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising); Nintendo Life gave it 9/10 (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba)."
+      ],
+      "cons": [
+       "Link Mode is useless on Wii U; versus is pass-and-play only (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba).",
+       "No longer sold."
+      ],
+      "verdict": "Fine if already owned.",
+      "avoid": null
+     },
+     {
+      "name": "Game Boy Wars Advance 1+2 (GBA, Japan)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The only Japanese release of the game, bundled with the first (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising)."
+      ],
+      "cons": [
+       "Japanese text, with minor graphical differences in CO portraits (https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising)."
+      ],
+      "verdict": "For collectors of Japanese releases.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "fun_facts": [
+     "Its original Japanese standalone release was cancelled even though the game was made in Japan (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising).",
+     "Eurogamer called it a classic but also 'so obviously a £35 mission pack' (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising)."
+    ]
+   },
+   {
+    "game_id": 1693,
+    "best": {
+     "name": "Advance Wars: Dual Strike (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2005 DS game is the biggest of the classic-style Advance Wars games. Some battles run on two fronts at once, one per screen, where winning on the second front helps the first; Tag Battles let two COs swap at the end of a turn and fire a combined Super Power; and it adds Megatanks, Stealth Fighters, a Survival mode and a real-time Combat mode (Nintendo Life, https://www.nintendolife.com/games/ds/advance_wars_dual_strike/review). The 28-mission campaign climbs steadily in difficulty. The original DS cartridge is the version to play.",
+    "pros": [
+     "Tag Battles and dual fronts add new layers without changing the core rules (Nintendo Life, https://www.nintendolife.com/games/ds/advance_wars_dual_strike/review).",
+     "Touch controls speed up play (https://www.nintendolife.com/games/ds/advance_wars_dual_strike/review).",
+     "A large set of modes: War Room, Survival, Combat and versus."
+    ],
+    "cons": [
+     "Allies interrupt battles with chatter, and Combat mode is the weakest extra (Nintendo Life, https://www.nintendolife.com/games/ds/advance_wars_dual_strike/review)."
+    ],
+    "versions": [
+     {
+      "name": "Advance Wars: Dual Strike (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "Both screens are visible at once, as the dual-front battles were designed.",
+       "Multi-card wireless play for up to eight players, which the Wii U version lacks (Nintendo Life, https://www.nintendolife.com/games/ds/advance_wars_dual_strike/review)."
+      ],
+      "cons": [
+       "Needs a DS or 3DS; there is no Switch release."
+      ],
+      "verdict": "The pick: the game as designed, with full multiplayer.",
+      "avoid": null
+     },
+     {
+      "name": "Advance Wars: Dual Strike (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Released on the Wii U eShop on 3 March 2016 in Europe and 1 December 2016 in North America (Nintendo Life, https://www.nintendolife.com/games/ds/advance_wars_dual_strike/review; Game Informer, https://gameinformer.com/b/news/archive/2016/12/01/advance-wars-dual-strike-now-for-virtual-console-on-wii-u)."
+      ],
+      "cons": [
+       "The large-screen layout puts the main action on the GamePad, and side-by-side TV layouts split the artwork awkwardly; moving out of GamePad range drops the connection (Nintendo Life, https://www.nintendolife.com/games/ds/advance_wars_dual_strike/review).",
+       "No multiplayer beyond pass-and-play, and the shop no longer sells games."
+      ],
+      "verdict": "Playable if already owned, but the DS is better.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3797,
+    "best": {
+     "name": "Battalion Wars (GameCube)",
+     "platforms": [
+      "GameCube"
+     ]
+    },
+    "why": "Kuju Entertainment's 2005 GameCube spin-off keeps the Wars look and unit types but turns them into a third-person action and real-time strategy game: you control one unit directly while ordering squads of infantry, tanks and aircraft around a 3D battlefield (Wikiwand, https://wikiwand.com/en/Wars_(series)). In Japan it was sold as Totsugeki!! Famicom Wars. It has a single release and is not part of the GameCube library on Switch 2 (Mario Wiki, https://www.mariowiki.com/Nintendo_GameCube_-_Nintendo_Classics).",
+    "pros": [
+     "Rock-paper-scissors unit matchups from Advance Wars work well in real time.",
+     "A cartoonish war-story tone that suits the series."
+    ],
+    "cons": [
+     "Squad commands get clumsy when several unit types are on screen.",
+     "Little in common with the turn-based main games beyond the units."
+    ],
+    "versions": [
+     {
+      "name": "Battalion Wars (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; also plays on early Wii consoles with GameCube support.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 4708,
+    "best": {
+     "name": "Battalion Wars 2 (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The 2007 Wii sequel by Headstrong Games (Nintendo Life, https://www.nintendolife.com/games/wii/battalion_wars_2) adds naval units and a campaign across three theatres of war, with the Wii Remote pointing the camera and the Nunchuk stick moving your unit (Nintendo UK, https://www.nintendo.com/en-gb/Games/Wii/Battalion-Wars-II-280594.html). Its best feature was online play (Skirmish, Assault and Co-op modes), which ended when Nintendo Wi-Fi Connection shut down on 20 May 2014 (https://www.nintendo.com/en-gb/Games/Wii/Battalion-Wars-II-280594.html). GamesRadar praised the battles and multiplayer but found the controls break down in large firefights (https://www.gamesradar.com/au/battalion-wars-2-review/).",
+    "pros": [
+     "Naval units and gesture controls such as tilting to dodge or steer aircraft (Nintendo UK, https://www.nintendo.com/en-gb/Games/Wii/Battalion-Wars-II-280594.html).",
+     "Hectic, varied battles (GamesRadar, https://www.gamesradar.com/au/battalion-wars-2-review/)."
+    ],
+    "cons": [
+     "The online modes that made it stand out are gone (Nintendo UK, https://www.nintendo.com/en-gb/Games/Wii/Battalion-Wars-II-280594.html).",
+     "Controls struggle in big fights, and unit group icons cannot be selected with the pointer (GamesRadar, https://www.gamesradar.com/au/battalion-wars-2-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Battalion Wars 2 (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Released 29 October 2007 in North America, 15 February 2008 in Europe and 15 May 2008 in Japan (Nintendo Life, https://www.nintendolife.com/games/wii/battalion_wars_2)."
+      ],
+      "cons": [
+       "Online play no longer works."
+      ],
+      "verdict": "The only release; the disc also runs on Wii U.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Wii Remote and Nunchuk."
+   },
+   {
+    "game_id": 1694,
+    "best": {
+     "name": "Advance Wars: Days of Ruin (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "The 2008 DS game resets the series in a ruined world after a meteor strike, with a darker tone, new characters, and a leaner ruleset: COs are weaker and only take effect near their own unit, and new units such as bikes, flares and the anti-tank change the matchups. Players who loved the earlier cast and bright style may miss them. It was released internationally in 2008 but cancelled in Japan, where it only appeared as a download in 2013 (Wikiwand, https://wikiwand.com/en/Wars_(series)). Europe got it as Advance Wars: Dark Conflict, with a different translation.",
+    "pros": [
+     "A tighter, more tactical ruleset that relies less on CO powers.",
+     "A serious story that stands apart from the rest of the series (Wikiwand, https://wikiwand.com/en/Wars_(series))."
+    ],
+    "cons": [
+     "Fewer COs, and a grim tone that will not suit players who loved the earlier games' cast.",
+     "Its online play ended with Nintendo Wi-Fi Connection in May 2014 (Nintendo UK, https://www.nintendo.com/en-gb/Games/Wii/Battalion-Wars-II-280594.html)."
+    ],
+    "versions": [
+     {
+      "name": "Advance Wars: Days of Ruin (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [
+       "The North American release; its translation takes more liberties than the European one, which some players prefer for its personality (TCRF, https://tcrf.net/Advance_Wars:_Days_of_Ruin/English_Translation_Differences)."
+      ],
+      "cons": [
+       "Needs a DS or 3DS; no Switch release."
+      ],
+      "verdict": "The pick for most English speakers; the gameplay matches Dark Conflict.",
+      "avoid": null
+     },
+     {
+      "name": "Advance Wars: Dark Conflict (DS, Europe)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "A separate British English translation that takes fewer liberties than the American one, with its own names, such as Briefing Room for the War Room (TCRF, https://tcrf.net/Advance_Wars:_Days_of_Ruin/English_Translation_Differences)."
+      ],
+      "cons": [
+       "Same game otherwise; the choice is only about script and names."
+      ],
+      "verdict": "Equally good; pick it if you prefer a less liberal script.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 152360,
+    "best": {
+     "name": "Advance Wars 1+2: Re-Boot Camp (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "WayForward's 2023 remake of the two GBA games for Switch, built in Unity (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp). Both campaigns are intact, with the story only lightly changed, a new 3D toy-soldier art style, voiced lines and animated CO Powers (Nintendo World Report, https://nintendoworldreport.com/review/63616/advance-wars-12-re-boot-camp-switch-review). The first campaign keeps its own rules, with Super CO Powers and Neotanks only in Black Hole Rising, and versus mode lets you pick either ruleset (Advance Wars Wiki, https://advancewars.fandom.com/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp). It adds a turn reset, online 1v1 and a map editor. Its weak spots are friends-only online and a less memorable soundtrack. It scored 83 on Metacritic (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp). See the Advance Wars and Black Hole Rising entries for the full comparison with the GBA and Wii U versions: in both, Re-Boot Camp is the recommended version.",
+    "pros": [
+     "Two full campaigns plus War Room, versus and a Design Room in one package (Nintendo, https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/).",
+     "A turn reset and skippable animations make long missions far less punishing (Game Rant, https://gamerant.com/advance-wars-1-plus-2-reboot-camp-beginner-mistakes/)."
+    ],
+    "cons": [
+     "Online is 1v1 among friends only, with no matchmaking (Wikipedia, https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp).",
+     "Few gameplay changes; NWR notes it brings no major twists to the originals (https://nintendoworldreport.com/review/63616/advance-wars-12-re-boot-camp-switch-review)."
+    ],
+    "versions": [
+     {
+      "name": "Advance Wars 1+2: Re-Boot Camp (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Released 21 April 2023; local play for up to four on one system or by local wireless (Nintendo, https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/).",
+       "Runs on Switch 2 with behaviour consistent with Switch (https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/)."
+      ],
+      "cons": [
+       "Online needs a Switch Online membership (Nintendo, https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/).",
+       "No Switch 2 Edition or upgrades."
+      ],
+      "verdict": "The pick: the easiest and most convenient way to play both games today.",
+      "avoid": null
+     },
+     {
+      "name": "Advance Wars and Advance Wars 2: Black Hole Rising (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "The original sprite art and music; Nintendo Life rated both 9/10 on their Wii U re-release (https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba; https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_2_black_hole_rising_gba)."
+      ],
+      "cons": [
+       "No online, no turn reset, and not on Switch Online (Game Informer, https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube)."
+      ],
+      "verdict": "For players who prefer the original presentation.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "English releases in release order",
+    "why": "The Advance Wars games oldest first, each in its recommended version, with the Battalion Wars spin-offs as optional side trips. The Japan-only originals are left out.",
+    "games": [
+     {
+      "game_id": 1691,
+      "note": "Play it as the first campaign of Re-Boot Camp."
+     },
+     {
+      "game_id": 1692,
+      "note": "The second campaign of Re-Boot Camp."
+     },
+     {
+      "game_id": 1693,
+      "note": null
+     },
+     {
+      "game_id": 3797,
+      "note": "Optional real-time spin-off."
+     },
+     {
+      "game_id": 4708,
+      "note": "Optional; online modes no longer work."
+     },
+     {
+      "game_id": 1694,
+      "note": "A darker reboot; Dark Conflict in Europe."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "This is release order with the five Japan-only games removed, because they were never translated and are hard to play today: Famicom Wars is only in the Japanese Switch Online library, and the others need import cartridges. Nothing in the Advance Wars games depends on them. From there, release order works well: Advance Wars teaches the rules and CO powers, Black Hole Rising adds Super CO Powers and a bigger campaign, Dual Strike adds tag teams and two-front battles, and Days of Ruin strips the rules back to a leaner, harder game, which lands best once you know what it removes. The Battalion Wars games are a different genre and can be skipped without losing anything."
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "Every game worth playing, oldest first, including the Japan-only Famicom and Super Famicom games for those willing to deal with Japanese text. The Game Boy Wars games are left out as fine to skip.",
+    "games": [
+     {
+      "game_id": 72131,
+      "note": "Japanese only; Switch Online Japan."
+     },
+     {
+      "game_id": 38320,
+      "note": "Japanese only; fan translation available."
+     },
+     {
+      "game_id": 1691,
+      "note": "As Re-Boot Camp."
+     },
+     {
+      "game_id": 1692,
+      "note": "As Re-Boot Camp."
+     },
+     {
+      "game_id": 1693,
+      "note": null
+     },
+     {
+      "game_id": 3797,
+      "note": "Optional spin-off."
+     },
+     {
+      "game_id": 4708,
+      "note": "Optional spin-off."
+     },
+     {
+      "game_id": 1694,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Turn battle animations off once you know the units: missions go much faster, and every version from the GBA original to Re-Boot Camp allows it (Nintendo Life, https://www.nintendolife.com/reviews/wiiu-eshop/advance_wars_gba; Game Rant, https://gamerant.com/advance-wars-1-plus-2-reboot-camp-beginner-mistakes/)."
+  ],
+  "fun_facts": [
+   "Battalion Wars and its sequel were sold in Japan under the Famicom Wars name, as Totsugeki!! Famicom Wars and Totsugeki!! Famicom Wars VS (Wikiwand, https://wikiwand.com/en/Wars_(series); MobyGames, https://www.mobygames.com/game/31216/)."
+  ],
+  "uncertain": [
+   "Super Famicom Wars on Switch Online: neither Game Informer's full list nor the NIWA and Mario Wiki lists show it in any region, and no official English release was found; a Japan-only addition could have been missed.",
+   "Game Boy Wars 1-3 details (Hudson's role in 2 and 3, Game Boy Wars Turbo, any 3DS Virtual Console releases) could not be checked because Hardcore Gaming 101 was offline; descriptions are kept general.",
+   "Whether Re-Boot Camp cut any GBA content (for example the first game's Advance Campaign or Black Hole Rising's Hard Campaign, the Sound Room, or Battle Maps items) could not be confirmed either way.",
+   "Days of Ruin on Wii U Virtual Console and the exact form of its 2013 Japanese download were not confirmed; the Nintendo UK and Wikipedia pages for it could not be fetched.",
+   "TCRF only says the American Days of Ruin script takes more liberties than the European one; specific name differences were not checked.",
+   "Days of Ruin's rule changes (CO zones, new units) and Battalion Wars 1 details come from general knowledge, not a checked source.",
+   "Whether Battalion Wars 2 was re-released as a Wii U download was not confirmed.",
+   "No IGN tips guide for the series was found in search; tips come from Game Rant."
+  ]
+ }
+]
