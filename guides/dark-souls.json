@@ -1,0 +1,795 @@
+[
+ {
+  "id": 1124,
+  "franchise": "Dark Souls",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "FromSoftware's 'Soulsborne' family: Demon's Souls (2009), the Dark Souls trilogy (2011-2016), Bloodborne (2015), Sekiro: Shadows Die Twice (2019) and Elden Ring (2022), plus the co-op spin-off Elden Ring Nightreign (2025). Only the three Dark Souls games share a world and a story; the others are separate settings built on the same design: hard, deliberate melee combat, checkpoints (bonfires, lanterns, Sites of Grace) that respawn enemies, a currency you drop on death and can recover once, story told through item descriptions, and asynchronous online play (messages, bloodstains, summons and invasions). Each game changes the formula: Bloodborne rewards aggression, Sekiro drops levels and co-op for parrying and posture, and Elden Ring opens the world up. Picking a version matters most for the older games: Demon's Souls has a full PS5 remake, Dark Souls and Dark Souls II have remasters that change frame rate, online play and (for Dark Souls II) enemy placement, and Bloodborne is still a 30fps PS4 game.",
+  "evolution": [
+   {
+    "period": "2009-2011",
+    "title": "Demon's Souls and Dark Souls",
+    "text": "Demon's Souls on PS3 set the template: five worlds reached from a hub (the Nexus), World Tendency that shifts each area between lighter and darker states, and online messages and invasions. Dark Souls (2011, PS3 and Xbox 360, then PC as the Prepare to Die Edition in 2012) replaced the hub with one interconnected world built around bonfires. Its PC port ran at a locked 30fps (PC Gamer, https://www.pcgamer.com/heres-whats-changing-in-dark-souls-remastered)."
+   },
+   {
+    "period": "2014-2016",
+    "title": "Sequels and Bloodborne",
+    "text": "Dark Souls II (2014) was reissued a year later as Scholar of the First Sin, with all three DLCs and, on PS4, Xbox One and DirectX 11 PC, a full revamp of enemy and item placement (Dark Souls Wiki, https://darksouls.fandom.com/wiki/Dark_Souls_II:_Scholar_of_the_First_Sin). Bloodborne (2015, PS4 only) moved to a Victorian gothic city and faster, aggressive combat built around regaining health by striking back. Dark Souls III (2016) closed the trilogy with faster combat in the Bloodborne mould."
+   },
+   {
+    "period": "2018-2020",
+    "title": "Remasters, Sekiro and the Demon's Souls remake",
+    "text": "Dark Souls Remastered (2018) brought 60fps, six-player online and dedicated servers to PS4, Xbox One and PC, and a 30fps version to Switch (Fextralife, https://darksouls.wiki.fextralife.com/Dark+Souls+Remaster). Sekiro (2019) dropped character builds and multiplayer for a single shinobi, a grappling hook and parry-based combat. Bluepoint's Demon's Souls remake launched with the PS5 in 2020, rebuilding the game's visuals while keeping its level design and enemy logic (GameSpot, https://gamespot.com/articles/demons-souls-ps5-fractured-mode-respec-world-tendency-details/1100-6483887)."
+   },
+   {
+    "period": "2022-2026",
+    "title": "Elden Ring, server troubles and new platforms",
+    "text": "In early 2022 the PC servers of the whole series went offline after a security exploit; Dark Souls III and Scholar of the First Sin returned later that year, but the Prepare to Die Edition was declared offline for good (PC Gamer, https://www.pcgamer.com/dark-souls-2-scholar-of-the-first-sin-is-back-online-but-original-dark-souls-is-offline-forever). Elden Ring (2022) turned the formula into an open world with a horse and stealth, and its Shadow of the Erdtree expansion followed in 2024. Elden Ring Nightreign (May 2025) is a three-player co-op spin-off, extended by The Forsaken Hollows DLC in December 2025 (Bandai Namco, https://www.bandainamcoent.com/news/elden-ring-nightreign-the-forsaken-hollows-dlc-now-available-on-consoles-and-pc). Elden Ring reached Switch 2 as the Tarnished Edition on 28 August 2026 (Nintendo Life, https://www.nintendolife.com/news/2026/09/video-digital-foundry-delivers-its-tech-review-for-elden-ring-on-switch-2)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 5619,
+   "why": "Start where FromSoftware did, with Demon's Souls, played as Bluepoint's 2020 PS5 remake. It is the shortest and most compact of the big games: five worlds reached from one hub, so a hard area can be left for another. The remake keeps the original level design and enemy behaviour but adds eight-way rolling, fast loading and a modern look, so it is the easiest way into the oldest design (GameSpot, https://gamespot.com/articles/demons-souls-ps5-fractured-mode-respec-world-tendency-details/1100-6483887). Without a PS5, start with Dark Souls Remastered instead; the series lost nothing that the later games depend on."
+  },
+  "games": [
+   {
+    "game_id": 5619,
+    "best": {
+     "name": "Demon's Souls (2020 remake, PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "The 2009 game that started the series. A knight enters the fog-bound kingdom of Boletaria and fights through five worlds (a castle, a mine, a prison, a swamp and a shrine of storms), each reached from the Nexus hub through an Archstone. Its systems are the series' roughest: dying in body form halves maximum health, World Tendency shifts each world lighter or darker depending on how you play, and healing comes from grass rather than a refilling flask. The PS5 remake by Bluepoint is the version to play: same level design, enemy logic and bosses, rebuilt visuals and audio, faster loading and better rolling. The PS3 original's online servers are gone, which removes the messages and bloodstains that defined it.",
+    "pros": [
+     "Five separate worlds, each with its own mood, and the freedom to switch between them when stuck.",
+     "Boss fights are often puzzles more than duels (Tower Knight, Storm King, Old Monk).",
+     "Short for the series: the most compact of the main games."
+    ],
+    "cons": [
+     "World Tendency is opaque and can lock content for the playthrough.",
+     "Healing grass instead of a refilling flask encourages farming.",
+     "Some bosses are much easier than the areas before them."
+    ],
+    "versions": [
+     {
+      "name": "Demon's Souls (2020 remake, PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Two modes: Cinematic at native 4K and a locked 30fps, Performance at 1440p upscaled to 4K and an almost locked 60fps (Wccftech, citing VG Tech, https://wccftech.com/demons-souls-performance-almost-perfect-60fps/).",
+       "Eight-way rolling instead of four, a reworked camera (the old one is an option), unique attack animations per weapon type and a classic visual filter (GameSpot, https://gamespot.com/articles/demons-souls-ps5-fractured-mode-respec-world-tendency-details/1100-6483887).",
+       "Loading from the Nexus is near-instant and the long wait after death is gone; online play goes up from 4 to 6 players (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake).",
+       "New Fractured Mode mirrors every map, plus new armour, weapons, a photo mode and character storage at the Nexus (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake).",
+       "Online play still works, unlike the PS3 original."
+      ],
+      "cons": [
+       "New item burden limit: healing grass can no longer be stockpiled in the hundreds (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake).",
+       "The brighter, more realistic colour palette and grander gothic architecture replace the original's sparse sepia look, which some prefer (GameSpot, https://www.gamespot.com/articles/how-the-demons-souls-remake-on-ps5-compares-to-the/1100-6478793/).",
+       "No sixth Archstone or other new areas; AI and boss logic are unchanged (GameSpot, https://gamespot.com/articles/demons-souls-ps5-fractured-mode-respec-world-tendency-details/1100-6483887).",
+       "PS5 only."
+      ],
+      "verdict": "The version almost everyone should play, in Performance mode: the same game, much better to control and with working online.",
+      "avoid": null
+     },
+     {
+      "name": "Demon's Souls (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original art direction and atmosphere, with sparse corridors and muted sepia colour (GameSpot, https://www.gamespot.com/articles/how-the-demons-souls-remake-on-ps5-compares-to-the/1100-6478793/).",
+       "No item burden limit, so healing grass can be hoarded (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake)."
+      ],
+      "cons": [
+       "Official online servers were shut down in 2018: no messages, bloodstains, co-op or invasions.",
+       "Four-way rolling and long loading after each death (GameSpot, https://gamespot.com/articles/demons-souls-ps5-fractured-mode-respec-world-tendency-details/1100-6483887; Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake).",
+       "Only on a PS3 disc or the old PS3 store; it never came to PS4 or PS5."
+      ],
+      "verdict": "For players who want the original art direction and have a PS3; the game itself is the same.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Fractured Mode (the mirrored world) is bought at the statue under the two upper Archstones for 25,000 souls; it is a novelty for a second run, not a first (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake).",
+     "In the remake, Ceramic Coins needed for a secret door only appear when a world is at Pure White or Pure Black Tendency, in different places for each (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake).",
+     "Stronger grass weighs more in the remake, so carry a mix rather than a stack of the heaviest kind (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake)."
+    ],
+    "fun_facts": [
+     "Bluepoint partly reverted the remake's Flamelurker design towards the original after fans criticised the first reveal (GameSpot, https://gamespot.com/articles/demons-souls-ps5-fractured-mode-respec-world-tendency-details/1100-6483887)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 134606,
+    "best": {
+     "name": "Demon's Souls (2020 remake, PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "Bluepoint's ground-up remake of Demon's Souls, a PS5 launch game. The full comparison is in the Demon's Souls entry; in short, the remake is the better way to play. It keeps the 2009 level design, enemy logic and bosses, and adds a Performance mode at an almost locked 60fps (Wccftech, https://wccftech.com/demons-souls-performance-almost-perfect-60fps/), eight-way rolling, near-instant loading, six-player online and Fractured Mode (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake). The PS3 original is worth it only for its art direction, since its servers closed in 2018. The remake's one gameplay change that some dislike is the new item burden limit on healing grass.",
+    "pros": [
+     "One of the best-looking PS5 games, with new 3D audio and haptic feedback on parries and blocks (GameSpot, https://gamespot.com/articles/demons-souls-ps5-fractured-mode-respec-world-tendency-details/1100-6483887).",
+     "Faithful: the old camera and a classic filter are options, and the original cast's lines were re-recorded."
+    ],
+    "cons": [
+     "Adds no new areas: the cut sixth Archstone stays cut.",
+     "The new look is more conventional than the original's bleak sepia art."
+    ],
+    "versions": [
+     {
+      "name": "Demon's Souls (2020 remake, PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "60fps Performance mode, modern controls, fast loading, working online with up to 6 players (Fextralife, https://demonssouls.wiki.fextralife.com/Demon's+Souls+Remake)."
+      ],
+      "cons": [
+       "Item burden limit; a less distinctive art style than the original (GameSpot, https://www.gamespot.com/articles/how-the-demons-souls-remake-on-ps5-compares-to-the/1100-6478793/)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Demon's Souls (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Original art direction; unlimited grass."
+      ],
+      "cons": [
+       "Offline only since the 2018 server shutdown; four-way roll and long loading."
+      ],
+      "verdict": "A historical curiosity for PS3 owners; see the Demon's Souls entry for the full comparison.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 2155,
+    "best": {
+     "name": "Dark Souls Remastered (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The game that made the series famous. An undead prisoner leaves the Northern Undead Asylum for Lordran, a world whose areas loop back into each other through shortcuts, from Firelink Shrine down to Blighttown and up to Anor Londo. The first half is among the best level design in games; the second half, after the Lordvessel, is rougher, with weaker areas such as Lost Izalith. Play Dark Souls Remastered on PS4, Xbox One or PC: it runs at 60fps instead of 30, raises online play to six players on dedicated servers, and includes the Artorias of the Abyss DLC (Fextralife, https://darksouls.wiki.fextralife.com/Dark+Souls+Remaster). The Switch version is the portable option at 30fps.",
+    "pros": [
+     "An interconnected world: opening a shortcut back to Firelink Shrine is one of the series' great moments.",
+     "Artorias of the Abyss adds some of the series' best bosses (Artorias, Manus, Kalameet).",
+     "Covenants and invasions give online play real stakes."
+    ],
+    "cons": [
+     "The late-game areas (Lost Izalith, Demon Ruins) and the Bed of Chaos boss are visibly unfinished.",
+     "Fast travel only unlocks halfway through, so early backtracking is all on foot."
+    ],
+    "versions": [
+     {
+      "name": "Dark Souls Remastered (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "60fps at 1080p, upscaled 4K on PS4 Pro and Xbox One X, native 4K on PC; the original ran at 720p and 30fps (Fextralife, https://darksouls.wiki.fextralife.com/Dark+Souls+Remaster).",
+       "Online raised from 4 to 6 players on dedicated servers, with password matchmaking, the Dried Finger sold early in Undead Burg, covenants switchable at bonfires and the option to use several consumables at once (PC Gamer, https://www.pcgamer.com/heres-whats-changing-in-dark-souls-remastered).",
+       "Artorias of the Abyss included (Fextralife, https://darksouls.wiki.fextralife.com/Dark+Souls+Remaster).",
+       "The PC servers, offline from early 2022, came back after about nine months (PC Gamer, https://pcgamer.com/after-9-whole-months-dark-souls-remastered-is-finally-online-again)."
+      ],
+      "cons": [
+       "Lighting changes are not to every taste; the Switch version keeps the original lighting and textures instead (Nintendo Life, https://www.nintendolife.com/news/2018/10/video_dark_souls_on_switch_has_more_in_common_with_last_gens_original_than_this_years_remaster).",
+       "Estus is halved for summoned phantoms and only Estus heals in PvP, which changes old co-op habits (PC Gamer, https://www.pcgamer.com/heres-whats-changing-in-dark-souls-remastered)."
+      ],
+      "verdict": "The version to play, on any of the three platforms.",
+      "avoid": null
+     },
+     {
+      "name": "Dark Souls Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, released 19 October 2018 (Fextralife, https://darksouls.wiki.fextralife.com/Dark+Souls+Remaster).",
+       "1080p docked and 720p handheld, both above the original's resolution, and smoother than the PS3 and 360 versions; keeps the original's lighting and textures (Nintendo Life, https://www.nintendolife.com/news/2018/10/video_dark_souls_on_switch_has_more_in_common_with_last_gens_original_than_this_years_remaster)."
+      ],
+      "cons": [
+       "30fps, half the frame rate of the other remasters (Fextralife, https://darksouls.wiki.fextralife.com/Dark+Souls+Remaster).",
+       "Lacks the remaster's improved lighting, grass and bonfire shadows (Nintendo Life, https://www.nintendolife.com/news/2018/10/video_dark_souls_on_switch_has_more_in_common_with_last_gens_original_than_this_years_remaster)."
+      ],
+      "verdict": "For handheld play; otherwise take the 60fps versions.",
+      "avoid": null
+     },
+     {
+      "name": "Dark Souls: Prepare to Die Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2012 PC release with Artorias of the Abyss, and a long history of fan fixes."
+      ],
+      "cons": [
+       "Locked to 30fps (PC Gamer, https://www.pcgamer.com/heres-whats-changing-in-dark-souls-remastered).",
+       "Its servers went down in 2022 and FromSoftware said they will not return because of the aging system (GameSpot, https://gamespot.com/articles/dark-souls-prepare-to-die-servers-pc-will-be-staying-offline/1100-6508597/; PC Gamer, https://www.pcgamer.com/dark-souls-2-scholar-of-the-first-sin-is-back-online-but-original-dark-souls-is-offline-forever)."
+      ],
+      "verdict": "Only for players who want the unaltered PC original and accept playing offline.",
+      "avoid": "No official online play since 2022 and a 30fps lock; Remastered is better in every way that matters."
+     },
+     {
+      "name": "Dark Souls (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The 2011 original with its original lighting."
+      ],
+      "cons": [
+       "720p and 30fps, with four-player online (Fextralife, https://darksouls.wiki.fextralife.com/Dark+Souls+Remaster).",
+       "Artorias of the Abyss was not on the original disc."
+      ],
+      "verdict": "Only for collectors; Remastered, or the Switch version, plays better.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Lighting a bonfire does not set your respawn point; resting at it does (Push Square, https://www.pushsquare.com/news/2018/05/guide_19_things_we_wish_we_knew_before_starting_dark_souls_remastered).",
+     "Spending humanity to kindle a bonfire makes it refill 10 Estus instead of 5; worth doing before hard areas (Push Square, https://www.pushsquare.com/news/2018/05/guide_19_things_we_wish_we_knew_before_starting_dark_souls_remastered).",
+     "Staying hollow avoids invasions; reverse hollowing before a boss when you want to summon help such as Solaire (Push Square, https://www.pushsquare.com/news/2018/05/guide_19_things_we_wish_we_knew_before_starting_dark_souls_remastered).",
+     "NPC questline rewards are often handed out back at Firelink Shrine, so check in there after big events (Push Square, https://www.pushsquare.com/news/2018/05/guide_19_things_we_wish_we_knew_before_starting_dark_souls_remastered)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 2368,
+    "best": {
+     "name": "Dark Souls II: Scholar of the First Sin (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The odd one out of the trilogy, made by a different director team. A cursed undead comes to Drangleic, a world reached from the hub of Majula through branching paths rather than one interconnected map. It has the widest build variety and the most content of the trilogy, including three DLC 'Crowns' that are among its best areas, but also enemy swarms, a stamina-hungry adaptability stat, and dying shrinks maximum health until you use a Human Effigy. Play Scholar of the First Sin on PS4, Xbox One or PC: it bundles all three DLCs, runs at 60fps and revamps enemy and item placement (Dark Souls Wiki, https://darksouls.fandom.com/wiki/Dark_Souls_II:_Scholar_of_the_First_Sin). The PS3 and Xbox 360 release of Scholar only has the smaller changes.",
+    "pros": [
+     "The most build variety and the biggest amount of content in the trilogy.",
+     "The three Crown DLCs (Sunken King, Old Iron King, Ivory King) are some of its strongest areas.",
+     "Majula is one of the series' best hubs."
+    ],
+    "cons": [
+     "Branching paths connect less cleverly than Dark Souls' world.",
+     "Many bosses are armoured knights with similar move sets.",
+     "Enemies in groups and ganks are more common than in the other games."
+    ],
+    "versions": [
+     {
+      "name": "Dark Souls II: Scholar of the First Sin (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All three DLCs, new NPCs including Aldia, balance changes and expanded item descriptions (Dark Souls Wiki, https://darksouls.fandom.com/wiki/Dark_Souls_II:_Scholar_of_the_First_Sin).",
+       "Only on these platforms: a full revamp of enemy and item placement, the Forlorn hunting the player, and six-player online (Dark Souls Wiki, https://darksouls.fandom.com/wiki/Dark_Souls_II:_Scholar_of_the_First_Sin).",
+       "Native 1080p and a 60fps target on PS4 and Xbox One; PS4 holds it better than Xbox One, which drops 6 to 10fps in some areas (GamingBolt, https://gamingbolt.com/dark-souls-2-scholar-of-the-first-sin-visual-analysis-ps4-vs-xbox-one-vs-pc).",
+       "The DirectX 11 PC version's servers returned on 25 October 2022 (PC Gamer, https://www.pcgamer.com/dark-souls-2-scholar-of-the-first-sin-is-back-online-but-original-dark-souls-is-offline-forever)."
+      ],
+      "cons": [
+       "New placements add enemies such as Heide Knights in Heide's Tower and bring some late enemies forward, which makes some areas harder (GamesRadar+, https://gamesradar.com/dark-souls-2-scholar-first-sin-review).",
+       "The Shaded Woods lose their fog, and the new lighting is whiter and darker in places than the original's gold tones (GamesRadar+, https://gamesradar.com/dark-souls-2-scholar-first-sin-review; GamingBolt, https://gamingbolt.com/dark-souls-2-scholar-of-the-first-sin-visual-analysis-ps4-vs-xbox-one-vs-pc)."
+      ],
+      "verdict": "The version to play: all the content and the reworked game, at 60fps. On console, PS4 performs better than Xbox One; on PC it needs only modest hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Dark Souls II: Scholar of the First Sin (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Bundles the three DLCs, Aldia and the balance changes (Dark Souls Wiki, https://darksouls.fandom.com/wiki/Dark_Souls_II:_Scholar_of_the_First_Sin)."
+      ],
+      "cons": [
+       "Lacks the enemy placement revamp: the revamp and six-player sessions are listed only for PS4, Xbox One and DirectX 11 PC (Dark Souls Wiki, https://darksouls.fandom.com/wiki/Dark_Souls_II:_Scholar_of_the_First_Sin).",
+       "Last-generation frame rate and resolution."
+      ],
+      "verdict": "A complete package for old hardware, but not the full Scholar.",
+      "avoid": null
+     },
+     {
+      "name": "Dark Souls II (original, PS3, Xbox 360, PC DirectX 9)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2014 enemy layout and gold-toned lighting, which some prefer to Scholar's changes (GamingBolt, https://gamingbolt.com/dark-souls-2-scholar-of-the-first-sin-visual-analysis-ps4-vs-xbox-one-vs-pc).",
+       "Was patched with Scholar's shared additions such as Aldia (Dark Souls Wiki, https://darksouls.fandom.com/wiki/Dark_Souls_II:_Scholar_of_the_First_Sin)."
+      ],
+      "cons": [
+       "The DLCs are separate purchases.",
+       "The PC DirectX 9 version was still offline in October 2022, after Scholar's servers returned (PC Gamer, https://www.pcgamer.com/dark-souls-2-scholar-of-the-first-sin-is-back-online-but-original-dark-souls-is-offline-forever)."
+      ],
+      "verdict": "Only for players who specifically want the original placements; Scholar is the better buy.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 7334,
+    "best": {
+     "name": "Bloodborne (PS4)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Hidetaka Miyazaki's gothic detour: a Hunter arrives in the plague city of Yharnam during the night of the Hunt, and the Victorian horror slowly turns into cosmic horror. The combat is the fastest of the Souls games before Sekiro: shields are nearly useless, a gun in the off hand parries, and the Rally system restores lost health if you hit back quickly, so it pushes aggression where Dark Souls rewards caution. The Old Hunters expansion is essential. There is one version, on PS4, and as of December 2026 no official PS5 patch, remaster or PC port: it runs at an inconsistent 30fps on both PS4 and PS5, with dips into the low-to-mid 20s on PS4 in busy areas (TechRadar, https://techradar.com/features/bloodborne-is-in-desperate-need-of-a-ps5-optimization-patch). 60fps exists only through unofficial mods and emulation that require tampering with the console and give up online play (GamingBible, https://www.gamingbible.com/news/bloodborne-free-60fps-ps5-version-077427-20260504; https://www.gamingbible.com/news/bloodborne-120-fps-update-194214-20260619). Play it anyway: the frame rate is the only weak point of one of the series' best games.",
+    "pros": [
+     "Fast, aggressive combat with trick weapons that change form mid-combo.",
+     "Yharnam is one of the series' most memorable settings, and the shift into cosmic horror is handled well.",
+     "The Old Hunters DLC has some of FromSoftware's best bosses."
+    ],
+    "cons": [
+     "Stuck at an inconsistent 30fps with uneven frame pacing, even on PS5 (TechRadar, https://techradar.com/features/bloodborne-is-in-desperate-need-of-a-ps5-optimization-patch).",
+     "Blood Vials are farmed rather than refilled, which can stall progress early.",
+     "Randomised Chalice Dungeons are long and repetitive outside a few unique bosses."
+    ],
+    "versions": [
+     {
+      "name": "Bloodborne (PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; it plays the same on PS5 through backward compatibility. Get a release that includes The Old Hunters.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "PlayStation 4 or PlayStation 5; there is no official PC or other version."
+   },
+   {
+    "game_id": 11133,
+    "best": {
+     "name": "Dark Souls III (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The trilogy's conclusion: an Unkindled rises to return the Lords of Cinder to their thrones as the Age of Fire dies. It brings Bloodborne's speed to Dark Souls, adds weapon arts and an FP bar, and has the trilogy's strongest boss line-up (Nameless King, Soul of Cinder, and Gael and Midir in the DLCs). The world is more linear than Dark Souls' and leans on callbacks to the first game. The two DLCs, Ashes of Ariandel and The Ringed City, are worth getting together. PC is the safest pick for 60fps; Xbox Series consoles reach 60fps through FPS Boost, but still at the Xbox One's 900p (GameSpot, https://gamespot.com/articles/dark-souls-3-now-runs-at-60-fps-on-xbox-series-x-s-but-resolution-is-still-locked-to-900p/1100-6493701/).",
+    "pros": [
+     "The trilogy's best bosses, including both DLC final bosses.",
+     "Faster combat that keeps Dark Souls' weight.",
+     "An ending that ties together threads from the first two games."
+    ],
+    "cons": [
+     "A more linear world with fewer shortcuts than Dark Souls.",
+     "Leans heavily on nostalgia for the first game.",
+     "Builds converge: the many weapons play more alike than in Dark Souls II."
+    ],
+    "versions": [
+     {
+      "name": "Dark Souls III (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "60fps at whatever resolution the hardware allows.",
+       "Servers back since about August 2022 after the early-2022 outage (PC Gamer, https://www.pcgamer.com/dark-souls-2-scholar-of-the-first-sin-is-back-online-but-original-dark-souls-is-offline-forever)."
+      ],
+      "cons": [
+       "Was offline for months in 2022 after a security exploit (PC Gamer, https://www.pcgamer.com/dark-souls-2-scholar-of-the-first-sin-is-back-online-but-original-dark-souls-is-offline-forever)."
+      ],
+      "verdict": "The best version: 60fps without relying on a console's backward compatibility.",
+      "avoid": null
+     },
+     {
+      "name": "Dark Souls III (Xbox One, played on Xbox Series)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "FPS Boost since July 2021 runs it at 60fps on Xbox Series X and S (GameSpot, https://gamespot.com/articles/dark-souls-3-now-runs-at-60-fps-on-xbox-series-x-s-but-resolution-is-still-locked-to-900p/1100-6493701/)."
+      ],
+      "cons": [
+       "Resolution stays at the Xbox One's 900p, and on an Xbox One it is locked to 30fps (GameSpot, https://gamespot.com/articles/dark-souls-3-now-runs-at-60-fps-on-xbox-series-x-s-but-resolution-is-still-locked-to-900p/1100-6493701/)."
+      ],
+      "verdict": "A good console option on Xbox Series; avoid playing it on an Xbox One.",
+      "avoid": null
+     },
+     {
+      "name": "Dark Souls III (PS4, played on PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Reported to reach up to 60fps on PS5 through backward compatibility (GamesRadar+, https://www.gamesradar.com/ps5-backwards-compatibility-boosts-sekiro-and-dark-souls-3-to-60fps)."
+      ],
+      "cons": [
+       "Reports disagree: GameSpot wrote that it kept a 30fps lock on PS5 (GameSpot, https://gamespot.com/articles/dark-souls-3-now-runs-at-60-fps-on-xbox-series-x-s-but-resolution-is-still-locked-to-900p/1100-6493701/).",
+       "No native PS5 version."
+      ],
+      "verdict": "Fine on PS5 for PlayStation players; check the frame rate in the first area.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 76882,
+    "best": {
+     "name": "Sekiro: Shadows Die Twice (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The furthest departure from the formula: a fixed protagonist, Wolf, in a fantasy Sengoku-era Japan, with no character builds, no armour, no co-op and no invasions. Combat is a duel of deflections: perfect parries break an enemy's posture for a killing blow, while a grappling hook and stealth open up the levels. It is the strictest game in the series because levelling cannot make a boss easier, but the most rewarding once deflecting clicks. On consoles the frame rate is unlocked and uneven on last-generation hardware: 35 to 50fps on PS4 Pro and 35 to 42fps on Xbox One X, with no 30fps cap option (GamingBolt, https://gamingbolt.com/sekiro-shadows-die-twice-plays-best-on-pc-but-what-about-ps4-pro-and-xbox-one-x). PC holds 60fps, and the PS4 version on PS5 also reaches a smooth 60fps.",
+    "pros": [
+     "Deflect-based sword fights, at their best against Genichiro, Owl and Isshin.",
+     "The grappling hook makes levels vertical and fast to cross.",
+     "Prosthetic tools and combat arts add variety without builds."
+    ],
+    "cons": [
+     "No co-op summons: every boss must be learned solo.",
+     "Some mini-bosses repeat, such as several Headless and Shichimen Warriors.",
+     "Little room to adapt a playstyle: you play the game its way."
+    ],
+    "versions": [
+     {
+      "name": "Sekiro: Shadows Die Twice (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "A locked 60fps on capable hardware (GamingBolt, https://gamingbolt.com/sekiro-shadows-die-twice-plays-best-on-pc-but-what-about-ps4-pro-and-xbox-one-x)."
+      ],
+      "cons": [
+       "No official support for frame rates above 60 (GamingBolt, https://gamingbolt.com/sekiro-shadows-die-twice-plays-best-on-pc-but-what-about-ps4-pro-and-xbox-one-x)."
+      ],
+      "verdict": "The best version, and the one to choose on a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "Sekiro: Shadows Die Twice (PS4, played on PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "On PS5 it runs at a smooth 60fps at 1800p checkerboard, per Digital Foundry (PSU, https://www.psu.com/news/sekiro-shadows-die-twice-looks-to-60-fps-on-ps5-at-1800p/)."
+      ],
+      "cons": [
+       "On PS4 Pro the unlocked frame rate sits between 35 and 50fps (GamingBolt, https://gamingbolt.com/sekiro-shadows-die-twice-plays-best-on-pc-but-what-about-ps4-pro-and-xbox-one-x)."
+      ],
+      "verdict": "As good as PC in practice when played on a PS5; uneven on a PS4.",
+      "avoid": null
+     },
+     {
+      "name": "Sekiro: Shadows Die Twice (Xbox One)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Native 3200x1800 on Xbox One X (GamingBolt, https://gamingbolt.com/sekiro-shadows-die-twice-plays-best-on-pc-but-what-about-ps4-pro-and-xbox-one-x).",
+       "Sold as the GOTY Edition, with the Reflection of Strength and Gauntlet of Strength boss challenge modes, Remnants (player messages and recordings) and three cosmetic skins (Xbox Store, https://www.xbox.com/en-US/games/store/p/BQD5WRRP2D6Q)."
+      ],
+      "cons": [
+       "35 to 42fps on Xbox One X (GamingBolt, https://gamingbolt.com/sekiro-shadows-die-twice-plays-best-on-pc-but-what-about-ps4-pro-and-xbox-one-x); the store lists it as Xbox One X Enhanced, with no Series X|S optimisation or FPS Boost label (Xbox Store, https://www.xbox.com/en-US/games/store/p/BQD5WRRP2D6Q)."
+      ],
+      "verdict": "Playable on Xbox Series thanks to the unlocked frame rate, but PC or PS5 is the safer choice for a game this timing-based.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 119133,
+    "best": {
+     "name": "Elden Ring (PS5, Xbox Series)",
+     "platforms": [
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "FromSoftware's biggest game, with world-building by George R. R. Martin: a Tarnished crosses the Lands Between to become Elden Lord. The open world, a spectral horse (Torrent), stealth, spirit summons and jumping change the pacing: a boss that is too hard can be left for later while you explore elsewhere, which makes it the most approachable game in the series without making it easy. Legacy dungeons such as Stormveil Castle and Leyndell keep the tightly built level design of the older games. The 2024 expansion Shadow of the Erdtree is one of the largest DLCs in the genre. Performance is imperfect everywhere: no platform holds a locked 60fps, even the PS5 Pro (GamesRadar+, https://www.gamesradar.com/games/action-rpg/elden-ring-remains-undefeated-the-ps5-pro-cant-play-it-at-a-stable-60-fps-either). The PS5 and Xbox Series versions in performance mode, ideally with a variable refresh rate display, are the most consistent choice; a strong PC goes further but stuttered at launch.",
+    "pros": [
+     "An open world full of hidden dungeons, bosses and secrets, explored at your own pace.",
+     "Spirit Ashes and freedom to go elsewhere make it the best entry point for many newcomers.",
+     "Legacy dungeons are as good as the series' best areas, and Shadow of the Erdtree adds a second world."
+    ],
+    "cons": [
+     "Many minor bosses and catacombs are reused across the map.",
+     "The late game spikes in difficulty, with some bosses (Malenia) far harder than the rest.",
+     "Quests are easy to break or miss without a guide."
+    ],
+    "versions": [
+     {
+      "name": "Elden Ring (PS5, Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Performance and quality modes; on PS5 Pro, Digital Foundry rated performance mode the best console experience, staying above the 48fps VRR floor (GamesRadar+, https://www.gamesradar.com/games/action-rpg/elden-ring-remains-undefeated-the-ps5-pro-cant-play-it-at-a-stable-60-fps-either).",
+       "Variable refresh rate smooths the frame rate on PS5 and Series X|S (Notebookcheck, https://www.notebookcheck.net/Elden-Ring-falls-foul-to-frame-rate-jitters-on-PlayStation-5-Xbox-Series-X-and-PC-but-there-are-workarounds.604503.0.html)."
+      ],
+      "cons": [
+       "At launch, performance mode fluctuated between 45 and 60fps and quality mode between 30 and 60fps (Push Square, citing Digital Foundry, https://www.pushsquare.com/news/2022/02/playing-elden-rings-ps4-version-on-ps5-might-be-your-best-bet-for-a-stable-framerate).",
+       "Never a locked 60fps, even on PS5 Pro."
+      ],
+      "verdict": "The default pick: performance mode, with VRR if the TV supports it.",
+      "avoid": null
+     },
+     {
+      "name": "Elden Ring (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Higher resolution and settings than any console on strong hardware."
+      ],
+      "cons": [
+       "Officially capped at 60fps, with 250ms stutters when new content loads and drops into the 40s at launch (Notebookcheck, https://www.notebookcheck.net/Elden-Ring-falls-foul-to-frame-rate-jitters-on-PlayStation-5-Xbox-Series-X-and-PC-but-there-are-workarounds.604503.0.html)."
+      ],
+      "verdict": "For players with a powerful PC and a G-Sync or FreeSync monitor, which smooths the stutter.",
+      "avoid": null
+     },
+     {
+      "name": "Elden Ring (PS4 version, played on PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Digital Foundry found the PS4 version on PS5 the most stable option at launch, a smooth 60fps (Push Square, https://www.pushsquare.com/news/2022/02/playing-elden-rings-ps4-version-on-ps5-might-be-your-best-bet-for-a-stable-framerate)."
+      ],
+      "cons": [
+       "Last-generation resolution and detail (Push Square, https://www.pushsquare.com/news/2022/02/playing-elden-rings-ps4-version-on-ps5-might-be-your-best-bet-for-a-stable-framerate)."
+      ],
+      "verdict": "For PS5 players who value a steady frame rate over image quality.",
+      "avoid": null
+     },
+     {
+      "name": "Elden Ring: Tarnished Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, released 28 August 2026, with Shadow of the Erdtree included plus new armour and horse skins (Nintendo Life, https://www.nintendolife.com/news/2026/09/video-digital-foundry-delivers-its-tech-review-for-elden-ring-on-switch-2; TheSixthAxis, https://www.thesixthaxis.com/2026/08/26/elden-ring-tarnished-edition-switch-2-review-squeezing-of-the-erdtree/).",
+       "Includes the Tarnished Pack content (two new starting classes, armour sets, horse armour), which is sold separately on other platforms (GamesRadar+, https://www.gamesradar.com/games/action-rpg/new-elden-ring-dlc-and-nintendo-switch-2-tarnished-edition-finally-get-a-release-date/).",
+       "Better frame rate, resolution and much faster loading than PS4, per Digital Foundry (Nintendo Life, https://www.nintendolife.com/news/2026/09/video-digital-foundry-delivers-its-tech-review-for-elden-ring-on-switch-2)."
+      ],
+      "cons": [
+       "Capped at 40fps but typically 30 to 35fps; dynamic 720p to 1080p docked and 432p to 864p handheld, with no graphics modes (Nintendo Life, https://www.nintendolife.com/news/2026/09/video-digital-foundry-delivers-its-tech-review-for-elden-ring-on-switch-2).",
+       "Pop-in, aliasing and lighting glitches such as shadows disappearing while riding (TheSixthAxis, https://www.thesixthaxis.com/2026/08/26/elden-ring-tarnished-edition-switch-2-review-squeezing-of-the-erdtree/)."
+      ],
+      "verdict": "The portable choice, and a complete package; below PS5 and Series X in visuals and frame rate.",
+      "avoid": null
+     },
+     {
+      "name": "Elden Ring (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The full game and Shadow of the Erdtree on last-generation hardware."
+      ],
+      "cons": [
+       "On PS4: lower frame rate, resolution and slower loading than the Switch 2 version, per Digital Foundry (Nintendo Life, https://www.nintendolife.com/news/2026/09/video-digital-foundry-delivers-its-tech-review-for-elden-ring-on-switch-2)."
+      ],
+      "verdict": "Only on a last-generation console; the PS4 version is better played on a PS5.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Do the short tutorial cave at the start: it teaches mechanics the game never explains again (Game Informer, https://gameinformer.com/guide/2022/02/25/elden-ring-beginners-guide-9-essential-tips-for-new-players).",
+     "Rest at the Church of Elleh at night to meet the NPC who gives the Spirit Calling Bell, and buy the Crafting Kit from the merchant there (Game Informer, https://gameinformer.com/guide/2022/02/25/elden-ring-beginners-guide-9-essential-tips-for-new-players).",
+     "Golden Seeds add flask charges and Sacred Tears make each flask heal more; collect both as you explore (Game Informer, https://gameinformer.com/guide/2022/02/25/elden-ring-beginners-guide-9-essential-tips-for-new-players).",
+     "If an enemy (like the Tree Sentinel at the start) is too strong, ride past it and come back later; the open world is designed for that (Game Informer, https://gameinformer.com/guide/2022/02/25/elden-ring-beginners-guide-9-essential-tips-for-new-players)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 325591,
+    "best": {
+     "name": "Elden Ring Nightreign (PS5, Xbox Series, PC, PS4)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam",
+      "PS4"
+     ]
+    },
+    "why": "A co-op roguelike spin-off released on 30 May 2025 (Pure Xbox, https://www.purexbox.com/news/2025/11/elden-ring-nightreign-spin-off-is-getting-an-xbox-expansion-by-march-2026). Three Nightfarers with fixed classes drop into Limveld, a compressed map built from Elden Ring parts, and race to level up over two in-game days as a closing circle shrinks the map, before a Nightlord boss on day three. Each run lasts under an hour. The Forsaken Hollows DLC (4 December 2025) adds two Nightfarers (Scholar and Undertaker), two third-day bosses, new field bosses and a new 'shifting earth' that reshapes the map (Bandai Namco, https://www.bandainamcoent.com/news/elden-ring-nightreign-the-forsaken-hollows-dlc-now-available-on-consoles-and-pc). Optional for the series: it is built for a group of friends, and best played after Elden Ring.",
+    "pros": [
+     "Short, intense runs that reuse Elden Ring's combat with faster movement.",
+     "Bosses drawn from across FromSoftware's history make it a celebration of the series."
+    ],
+    "cons": [
+     "Designed for three players; solo and random matchmaking are weaker ways to play.",
+     "One recurring map and repeating bosses wear thin faster than a main game."
+    ],
+    "versions": [
+     {
+      "name": "Elden Ring Nightreign (PS5, Xbox Series, PC, PS4)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "One release across PS4, PS5, Xbox Series and PC, with The Forsaken Hollows on all four (Bandai Namco, https://www.bandainamcoent.com/news/elden-ring-nightreign-the-forsaken-hollows-dlc-now-available-on-consoles-and-pc). Pick the platform your co-op partners use.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Online play: the game is designed around three-player co-op."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order (curated)",
+    "why": "The main games oldest first, in their recommended versions: Demon's Souls is played as the 2020 PS5 remake in its original's place, Dark Souls as Remastered and Dark Souls II as Scholar of the First Sin. Nightreign is listed last as an optional co-op extra.",
+    "games": [
+     {
+      "game_id": 5619,
+      "note": "Play the 2020 PS5 remake. Without a PS5, start with Dark Souls Remastered."
+     },
+     {
+      "game_id": 2155,
+      "note": "Dark Souls Remastered, with Artorias of the Abyss."
+     },
+     {
+      "game_id": 2368,
+      "note": "Scholar of the First Sin on PS4, Xbox One or PC."
+     },
+     {
+      "game_id": 7334,
+      "note": "PS4 or PS5; include The Old Hunters."
+     },
+     {
+      "game_id": 11133,
+      "note": "With both DLCs."
+     },
+     {
+      "game_id": 76882,
+      "note": null
+     },
+     {
+      "game_id": 119133,
+      "note": "Shadow of the Erdtree after the main game; it needs a late-game character."
+     },
+     {
+      "game_id": 325591,
+      "note": "Optional, best with two friends."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Each game in this series smooths the rough edges of the one before, so release order turns those changes into progress instead of losses. Demon's Souls has healing grass, World Tendency and a hub; Dark Souls adds the refilling Estus Flask and one interconnected world; Dark Souls II adds build variety and more freedom to travel; Bloodborne speeds combat up and punishes passive play; Dark Souls III joins that speed to Dark Souls' weight; Sekiro strips everything back to parrying; Elden Ring adds an open world, a horse, spirit summons and the freedom to leave any boss for later. Going back from Elden Ring's conveniences to Demon's Souls or Dark Souls II is hard, while going forward feels natural. The Dark Souls trilogy also tells one story, best followed in order. If a PS5 is not available, start with Dark Souls Remastered and treat Demon's Souls and Bloodborne as optional."
+   },
+   {
+    "kind": "newcomer",
+    "label": "Newcomer order",
+    "why": "For players who are unsure they will enjoy the genre and want the gentlest way in. Elden Ring's open world lets a stuck player go elsewhere and its Spirit Ashes help in boss fights, so it teaches the rules with more room for error; then the Dark Souls trilogy in story order (with Bloodborne between the second and third for a change of pace), Sekiro once deflecting and pattern-reading feel natural, and the rough older games last. The downside is that Demon's Souls and Dark Souls II feel stiffer after Elden Ring.",
+    "games": [
+     {
+      "game_id": 119133,
+      "note": "Play the base game first; the DLC is for the end."
+     },
+     {
+      "game_id": 2155,
+      "note": "Dark Souls Remastered."
+     },
+     {
+      "game_id": 7334,
+      "note": null
+     },
+     {
+      "game_id": 11133,
+      "note": null
+     },
+     {
+      "game_id": 76882,
+      "note": "The hardest to learn: no summons and no levelling your way past a boss."
+     },
+     {
+      "game_id": 5619,
+      "note": "The PS5 remake."
+     },
+     {
+      "game_id": 2368,
+      "note": "Scholar of the First Sin; play it before Dark Souls III if following the trilogy's story matters more."
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Dark Souls trilogy",
+    "why": "Only the three Dark Souls games share a world and a story, each set long after the last; Demon's Souls, Bloodborne, Sekiro and Elden Ring are standalone settings and can be played in any order around them.",
+    "games": [
+     {
+      "game_id": 2155,
+      "note": null
+     },
+     {
+      "game_id": 2368,
+      "note": null
+     },
+     {
+      "game_id": 11133,
+      "note": "Its ending and The Ringed City close the trilogy."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Online servers have failed before: in early 2022 every PC Souls game went offline, and some versions (Dark Souls: Prepare to Die Edition, Demon's Souls on PS3) will never return, so prefer versions with working servers if co-op and messages matter (PC Gamer, https://www.pcgamer.com/dark-souls-2-scholar-of-the-first-sin-is-back-online-but-original-dark-souls-is-offline-forever)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "No official Bloodborne PS5 patch, remaster or PC port was found as of the June 2026 reports (GamingBible); news between June and December 2026 was not checked within the search budget.",
+   "Dark Souls III on PS5: GamesRadar+ reports a boost to 60fps through backward compatibility, while GameSpot says it kept a 30fps lock; which is right (and in which mode) was not settled.",
+   "Sekiro on Xbox Series X|S: the frame rate is unlocked on consoles, but no measurement of how close it gets to 60fps on Series hardware was found, and no FPS Boost listing appears on the Xbox store.",
+   "Whether the Sekiro GOTY Edition's extras (Gauntlet and Reflection of Strength, Remnants) also came to the standard edition as a free update was not confirmed.",
+   "The exact 2018 date of the Demon's Souls PS3 server shutdown was not confirmed from a fetched source (the Wikipedia page could not be fetched).",
+   "Online status of Dark Souls on PS3 and Xbox 360, and of the original Dark Souls II DirectX 9 PC version after October 2022, was not confirmed.",
+   "Whether Dark Souls: Prepare to Die Edition is still sold on Steam was not checked.",
+   "Elden Ring's PC stutter and console frame rates are from launch (2022) and PS5 Pro (2024) testing; later patches may have improved them. PS4 and Xbox One performance figures were not researched.",
+   "Elden Ring Nightreign's platform list follows Bandai Namco's DLC announcement (PS4, PS5, Xbox Series, PC); whether an Xbox One or Switch 2 version exists was not confirmed, and its per-platform performance was not researched.",
+   "IGN guide pages did not come up in searches; tips come from Game Informer, Push Square and Fextralife instead. No sourced tips were gathered for Bloodborne, Dark Souls II, Dark Souls III or Sekiro."
+  ]
+ }
+]
