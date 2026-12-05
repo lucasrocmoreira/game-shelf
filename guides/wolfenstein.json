@@ -1,0 +1,690 @@
+[
+ {
+  "id": 1277,
+  "franchise": "Wolfenstein",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "Wolfenstein is the series about escaping, infiltrating and finally overthrowing a Nazi regime, and it has changed owners and genres more than almost any other. It began as Silas Warner's top-down stealth games for Muse Software on the Apple II (Castle Wolfenstein, 1981, and Beyond Castle Wolfenstein, 1984). id Software turned the name into the first-person shooter that defined the genre, Wolfenstein 3D (1992), followed by the prequel Spear of Destiny. Two Activision-era reboots followed: Return to Castle Wolfenstein (2001) with its free multiplayer offshoot Enemy Territory, and Raven's Wolfenstein (2009). Since 2014 MachineGames has told a separate, story-heavy arc set in an alternate history where Germany won the war: The New Order, the prequel The Old Blood, The New Colossus, the co-op spin-off Youngblood and the VR side game Cyberpilot. The arcs share B.J. Blazkowicz but not a plot, so each era can be played on its own.",
+  "evolution": [
+   {
+    "period": "1981-1985",
+    "title": "Muse Software's stealth games",
+    "text": "Silas Warner's Castle Wolfenstein (Apple II, 1981) is a top-down escape from a randomly generated 60-room castle, notable for guards who shout digitised German phrases. It was ported to Atari 8-bit and Commodore 64 in 1983 and to DOS by 1984 (Eli Software Encyclopedia, https://elisoftware.org/wiki/Castle_Wolfenstein). Beyond Castle Wolfenstein (1984, Apple II, Atari 8-bit, C64, later PC) swapped grenades for a dagger and set the player to plant a bomb outside Hitler's meeting room (Eli Software Encyclopedia, https://elisoftware.org/wiki/Beyond_Castle_Wolfenstein)."
+   },
+   {
+    "period": "1992-1995",
+    "title": "id Software invents the modern shooter",
+    "text": "id's Wolfenstein 3D (1992) borrowed the name and setting and became the template for the first-person shooter; Spear of Destiny, a prequel, followed on 18 September 1992 (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein). Two Spear of Destiny mission packs came from FormGen in 1994 (Wolfenstein Wiki, https://wolfenstein.fandom.com/wiki/Mission_pack). Console ports followed, the best known being the censored SNES version and the reworked Jaguar version. In Germany the game was indexed in 1994 for its violence, and a 1998 court ruling set the rule that kept Nazi symbols out of German games for twenty years (GAMEPRESSURE, https://www.gamepressure.com/newsroom/swastikas-and-other-nazi-symbols-are-no-longer-censored-in-german/z95a3)."
+   },
+   {
+    "period": "2001-2003",
+    "title": "Return to Castle Wolfenstein and Enemy Territory",
+    "text": "Gray Matter's Return to Castle Wolfenstein (2001) rebooted the series with occult enemies and, almost by accident, a class-based multiplayer mode designed at Nerve (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein). The 2003 console versions added an Egyptian prologue (GameSpot, https://www.gamespot.com/xbox/action/returntocastlewtow/news_6024593.html). Splash Damage's planned single-player expansion became Enemy Territory, a free standalone multiplayer game (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein)."
+   },
+   {
+    "period": "2009",
+    "title": "Raven's Wolfenstein",
+    "text": "Raven Software's Wolfenstein (PC, PS3, Xbox 360) continued the Return to Castle storyline. It was pulled from Steam on 5 May 2014, two weeks before The New Order launched, and has not been sold digitally since (Delisted Games, https://delistedgames.com/wolfenstein-2009/)."
+   },
+   {
+    "period": "2014-2019",
+    "title": "MachineGames' alternate history",
+    "text": "After ZeniMax bought id Software, the Swedish studio MachineGames rebuilt the series around story and character: The New Order (2014), the standalone prequel The Old Blood (2015), The New Colossus (2017, ported to Switch in 2018 by Panic Button), and in 2019 the co-op Youngblood and the VR spin-off Cyberpilot. Youngblood was the first Wolfenstein sold uncensored in Germany, after the USK changed its rules in 2018 (PC Gamer, https://www.pcgamer.com/wolfenstein-youngblood-will-be-uncensored-in-germany)."
+   },
+   {
+    "period": "2022-2026",
+    "title": "Revived servers and remaster rumours",
+    "text": "Bethesda put up official Enemy Territory servers again in 2022, and the game is free on Steam (PC Gamer, https://www.pcgamer.com/au/bethesda-revives-dedicated-servers-for-20-year-old-fps-in-rare-instance-of-a-corporation-being-cool/). In July 2026 Wolfenstein (2009)'s Steam page gained Steam Deck compatibility and lost its release date, fuelling talk of a remaster at QuakeCon 2026 (GamesRadar+, https://www.gamesradar.com/games/fps/12-years-after-being-delisted-wolfenstein-2009-could-be-getting-a-surprise-remaster-at-quakecon-2026-fans-speculate-after-sudden-changes-to-the-fpss-steam-page/); this guide could not confirm that one was released."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 284,
+   "why": "Wolfenstein 3D is short, cheap and still the root of everything the series does: fast movement, secret walls, Nazis and a mechanical Hitler. Play the PC original from Steam or GOG, which comes with Spear of Destiny. An afternoon with it makes Return to Castle Wolfenstein and the MachineGames games read as the evolution they are. Readers who only want the modern story can start with The New Order instead; its arc does not depend on the older games."
+  },
+  "games": [
+   {
+    "game_id": 2727,
+    "best": {"name": "Castle Wolfenstein (Apple II)", "platforms": ["Other"]},
+    "why": "Silas Warner's 1981 Apple II game is the series' origin: a top-down escape from a castle of randomly generated rooms, where you find uniforms, unlock chests and dodge guards who bark digitised German, an early milestone for speech in games (Eli Software Encyclopedia, https://elisoftware.org/wiki/Castle_Wolfenstein). It is a historical piece rather than something to play for fun today, and it is not sold on any modern store. The Apple II original is the version to try; the Internet Archive has it as a browser-emulated item (Internet Archive, https://archive.org/details/Castle_Wolfenstein_1981_Muse).",
+    "pros": [
+     "The stealth premise of the whole series starts here: disguises, searching chests and avoiding fights you cannot win.",
+     "Randomly generated castle layouts make each attempt different."
+    ],
+    "cons": [
+     "The Apple II original took 35 to 60 seconds to build each castle, and opening chests is slow (Eli Software Encyclopedia, https://elisoftware.org/wiki/Castle_Wolfenstein).",
+     "Not sold anywhere today; only original disks or emulation."
+    ],
+    "versions": [
+     {
+      "name": "Castle Wolfenstein (Apple II)",
+      "platforms": ["Other"],
+      "best": true,
+      "pros": [
+       "The original, with the digitised speech the game is remembered for (Eli Software Encyclopedia, https://elisoftware.org/wiki/Castle_Wolfenstein).",
+       "Playable as an emulated item on the Internet Archive, though the item is marked access-restricted (https://archive.org/details/Castle_Wolfenstein_1981_Muse)."
+      ],
+      "cons": ["Long load times between castles."],
+      "verdict": "The one to try for history's sake.",
+      "avoid": null
+     },
+     {
+      "name": "Castle Wolfenstein (Atari 8-bit, Commodore 64, DOS)",
+      "platforms": ["Atari", "Commodore 64", "DOS"],
+      "best": false,
+      "pros": ["Muse's own ports from 1983 (Atari, C64) and 1984 (DOS), later reissued by Main Street Publishing in 1986 (Eli Software Encyclopedia, https://elisoftware.org/wiki/Castle_Wolfenstein)."],
+      "cons": ["The source does not say whether the ports kept the speech; this guide could not confirm how they compare."],
+      "verdict": "Only for owners of those machines.",
+      "avoid": null
+     }
+    ],
+    "skip": "A landmark of stealth games but slow and opaque today, with no story link to the later games; read about it, try it in an emulator if curious, then move on.",
+    "fun_facts": [
+     "The guards shout 'Achtung!', 'Schweinhund!' and 'Halt!' in digitised speech, rare for a 1981 home computer game (Eli Software Encyclopedia, https://elisoftware.org/wiki/Castle_Wolfenstein)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3032,
+    "best": {"name": "Beyond Castle Wolfenstein (Apple II)", "platforms": ["Other"]},
+    "why": "The 1984 sequel moves from escape to assassination: you work through a Berlin bunker with colour-coded passes, bribe guards with money you find, and plant a bomb outside Hitler's meeting room before getting out within ten minutes, a plot loosely based on the 20 July 1944 attempt. A dagger replaces the first game's grenades to push stealth (Eli Software Encyclopedia, https://elisoftware.org/wiki/Beyond_Castle_Wolfenstein). The Apple II, Atari 8-bit and C64 versions were developed together; the Apple II is the original and the safest choice.",
+    "pros": [
+     "Passes and bribes make it a real stealth game, more than its predecessor.",
+     "The timed bomb finale gives it a clear goal."
+    ],
+    "cons": [
+     "Like the first game, it is slow and cryptic by modern standards.",
+     "No modern release."
+    ],
+    "versions": [
+     {
+      "name": "Beyond Castle Wolfenstein (Apple II)",
+      "platforms": ["Other"],
+      "best": true,
+      "pros": ["The first release, from 1984 (Eli Software Encyclopedia, https://elisoftware.org/wiki/Beyond_Castle_Wolfenstein)."],
+      "cons": ["Only playable on original hardware or in emulation."],
+      "verdict": "The reference version.",
+      "avoid": null
+     },
+     {
+      "name": "Beyond Castle Wolfenstein (Atari 8-bit, Commodore 64, PC)",
+      "platforms": ["Atari", "Commodore 64", "DOS"],
+      "best": false,
+      "pros": ["Atari and C64 versions arrived the same year; a PC version followed in 1985 or 1986 (Eli Software Encyclopedia, https://elisoftware.org/wiki/Beyond_Castle_Wolfenstein)."],
+      "cons": ["The Atari version had slow loading and graphics that looked too close to the Apple II original (Eli Software Encyclopedia, https://elisoftware.org/wiki/Beyond_Castle_Wolfenstein)."],
+      "verdict": "Fine if that is the machine you have; no clear advantage.",
+      "avoid": null
+     }
+    ],
+    "skip": "Historically interesting, but it scores low today and nothing later depends on it.",
+    "requires": null
+   },
+   {
+    "game_id": 284,
+    "best": {"name": "Wolfenstein 3D (PC, Steam/GOG)", "platforms": ["Steam"]},
+    "why": "id Software's 1992 shooter puts B.J. Blazkowicz in Castle Wolfenstein with a knife and a pistol and lets him fight out through six episodes of about ten levels each, ending with Hitler in a mech suit. It has no vertical aiming and no jumping, and the mazes of blue stone walls can blur together, but the speed, the secret push-walls and the sense of discovery still work (GamesBeat, https://gamesbeat.com/retro-first-person-shooters-nazis-mazes-and-a-giantess-wolfenstein-3d-xbla-review/). The PC version is the one to play: it is complete and uncensored, and the Steam and GOG releases bundle Spear of Destiny (GOG, https://gog.com/forum/general/release_quake_ii_iii_wolfenstein_3d_return_to_castle_wolfenstein_b1348/page20). Of the console ports, the Jaguar version is the most interesting alternative, and the SNES version is heavily censored.",
+    "pros": [
+     "Six episodes of fast, simple shooting that take an evening or two.",
+     "Secret push-walls and treasure reward exploring every corner.",
+     "Each level has a par time, a natural reason to replay (GamesBeat, https://gamesbeat.com/retro-first-person-shooters-nazis-mazes-and-a-giantess-wolfenstein-3d-xbla-review/)."
+    ],
+    "cons": [
+     "No vertical aiming, jumping or quick turn (GamesBeat, https://gamesbeat.com/retro-first-person-shooters-nazis-mazes-and-a-giantess-wolfenstein-3d-xbla-review/).",
+     "Flat, repetitive mazes make later episodes a test of patience."
+    ],
+    "versions": [
+     {
+      "name": "Wolfenstein 3D (PC, Steam/GOG)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "The complete, uncensored original with all six episodes.",
+       "Bundled with Spear of Destiny on GOG and Steam (GOG, https://gog.com/forum/general/release_quake_ii_iii_wolfenstein_3d_return_to_castle_wolfenstein_b1348/page20; Wolfenstein Wiki, https://wolfenstein.fandom.com/wiki/Mission_pack).",
+       "Cheap and still on sale; on PC since 2009 (GameSpot, https://gamespot.com/articles/wolfenstein-3d-hits-xbla-psn-pc/1100-6409110/)."
+      ],
+      "cons": ["Keyboard-era controls; the original game has no mouse-look."],
+      "verdict": "The pick for everyone: the game as designed, with its prequel included.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein 3D (Jaguar)",
+      "platforms": ["Other"],
+      "best": false,
+      "pros": [
+       "Adds a flamethrower and rocket launcher, an automap, saving and no limited lives, with a smooth frame rate and more detailed textures (Arcade Attack, https://www.arcadeattack.co.uk/wolfenstein-3d-jaguar-review).",
+       "Reworked levels that are less confusing than the PC mazes (Arcade Attack, https://www.arcadeattack.co.uk/wolfenstein-3d-jaguar-review)."
+      ],
+      "cons": [
+       "Its levels are derived from the cut-down SNES map set rather than the full PC game (The Cutting Room Floor, https://tcrf.net/Wolfenstein_3D_(Jaguar)).",
+       "Different, shorter MIDI music and enemies lose their death screams (Arcade Attack, https://www.arcadeattack.co.uk/wolfenstein-3d-jaguar-review)."
+      ],
+      "verdict": "The best of the 1990s console ports and worth a look for collectors, but a remix, not the full game.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein 3D (Xbox 360 / PS3)",
+      "platforms": ["Xbox 360", "PS3"],
+      "best": false,
+      "pros": ["A faithful port of the PC game released by Activision in 2009, re-released unchanged by Bethesda in 2013 after the rights moved (Engadget, https://www.engadget.com/2013/05/31/wolfenstein-3d-returns-to-xbla-psn/)."],
+      "cons": ["No gameplay or visual enhancements over the original (GamesBeat, https://gamesbeat.com/retro-first-person-shooters-nazis-mazes-and-a-giantess-wolfenstein-3d-xbla-review/)."],
+      "verdict": "Fine if you want it on a controller on old hardware; the PC version also includes Spear of Destiny.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein 3D (in Return to Castle Wolfenstein: Tides of War, Xbox)",
+      "platforms": ["Xbox"],
+      "best": false,
+      "pros": ["The complete Wolfenstein 3D is included as a bonus on the Xbox version of Return to Castle Wolfenstein (GameSpot, https://www.gamespot.com/xbox/action/returntocastlewtow/news_6024593.html)."],
+      "cons": ["Needs an original Xbox disc and console."],
+      "verdict": "A nice extra for owners of Tides of War, not a reason to buy it.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein 3D (SNES)",
+      "platforms": ["SNES"],
+      "best": false,
+      "pros": ["The only way to play it on a Nintendo console of the time."],
+      "cons": [
+       "Heavily censored: all swastikas removed, Hitler renamed 'Staatmeister' with his moustache shaved, guard dogs replaced by giant rats and German voices redubbed in English (The Cutting Room Floor, https://www.tcrf.net/Wolfenstein_3D_(SNES)).",
+       "Only 30 levels, two of them secret, and about half the bosses, borrowed from Spear of Destiny (The Cutting Room Floor, https://www.tcrf.net/Wolfenstein_3D_(SNES))."
+      ],
+      "verdict": "A curiosity of Nintendo's 1990s content rules.",
+      "avoid": "Censored and cut to half the game; the PC version is complete and cheap."
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "The SNES version's dogs became giant rats and Hitler became 'Staatmeister', clean-shaven (The Cutting Room Floor, https://www.tcrf.net/Wolfenstein_3D_(SNES)).",
+     "In Germany Wolfenstein 3D was indexed in 1994 for its violence, not its symbols; a 1998 court ruling on the game then kept Nazi symbols out of German games until 2018 (GAMEPRESSURE, https://www.gamepressure.com/newsroom/swastikas-and-other-nazi-symbols-are-no-longer-censored-in-german/z95a3)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 6633,
+    "best": {"name": "Spear of Destiny (PC, with Wolfenstein 3D on Steam/GOG)", "platforms": ["Steam"]},
+    "why": "Spear of Destiny (18 September 1992) is a prequel to Wolfenstein 3D on the same engine: B.J. goes after the Spear that pierced Christ's side across 21 levels, with new bosses and an ending in a supernatural realm (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein; Wolfenstein Wiki, https://wolfenstein.fandom.com/wiki/Mission_pack). It plays like a single, longer and harder Wolfenstein 3D episode. The PC version comes free with Wolfenstein 3D on Steam and GOG, so there is no separate choice to make. FormGen's two 1994 mission packs, Return to Danger and Ultimate Challenge, add 21 levels each; they were pulled from both stores when Wolfenstein 3D started bundling Spear, and GOG restored them in 2023 (Wolfenstein Wiki, https://wolfenstein.fandom.com/wiki/Mission_pack).",
+    "pros": [
+     "One continuous 21-level campaign, harder and more varied than most Wolfenstein 3D episodes.",
+     "Comes with Wolfenstein 3D at no extra cost."
+    ],
+    "cons": [
+     "Same engine and limits as Wolfenstein 3D: if the first game wore thin, this will too.",
+     "The mission packs are hard to find outside GOG."
+    ],
+    "versions": [
+     {
+      "name": "Spear of Destiny (PC, with Wolfenstein 3D on Steam/GOG)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": ["Bundled with Wolfenstein 3D (GOG, https://gog.com/forum/general/release_quake_ii_iii_wolfenstein_3d_return_to_castle_wolfenstein_b1348/page20)."],
+      "cons": ["The Steam bundle may not include the mission packs (see uncertain)."],
+      "verdict": "The pick: you get it with Wolfenstein 3D.",
+      "avoid": null
+     },
+     {
+      "name": "Spear of Destiny Mission Packs (Return to Danger, Ultimate Challenge, PC)",
+      "platforms": ["Steam"],
+      "best": false,
+      "pros": ["Two further 21-level campaigns from 1994, originally collected on the Spear of Destiny Super CD; back on GOG since 2023 (Wolfenstein Wiki, https://wolfenstein.fandom.com/wiki/Mission_pack)."],
+      "cons": ["Made by FormGen rather than id, and only for players who want more of the same."],
+      "verdict": "Extra content for those who finished Spear and want more.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 281,
+    "best": {"name": "Return to Castle Wolfenstein (PC, Steam/GOG)", "platforms": ["Steam"]},
+    "why": "Gray Matter's 2001 reboot sends B.J. back to Castle Wolfenstein against Himmler's SS Paranormal Division: rooftop escapes, stealth sections, a village assault and finally undead knights and super-soldiers. It is a full 3D shooter with a strong single-player campaign, and its class-based multiplayer (designed at Nerve, with help from Splash Damage) became a landmark of its own (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein). The PC version is the one sold today, on Steam and on GOG since 2015 (GOG, https://gog.com/forum/general/release_quake_ii_iii_wolfenstein_3d_return_to_castle_wolfenstein_b1348/page20), and plays best with a mouse. The 2003 console versions are reworked rather than straight ports, with an Egyptian prologue the PC never got, which makes Tides of War on Xbox the most complete single-player version if you have the hardware.",
+    "pros": [
+     "Varied campaign that mixes stealth, open firefights and occult horror.",
+     "Strong weapon set, including the Venom gun and Tesla gun.",
+     "Its multiplayer led directly to Enemy Territory."
+    ],
+    "cons": [
+     "Some later levels lean on bullet-sponge undead.",
+     "Stealth sections fail you instantly if an alarm goes off."
+    ],
+    "versions": [
+     {
+      "name": "Return to Castle Wolfenstein (PC, Steam/GOG)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "Still sold on Steam and GOG (GOG, https://gog.com/forum/general/release_quake_ii_iii_wolfenstein_3d_return_to_castle_wolfenstein_b1348/page20; Steam community, https://steamcommunity.com/app/9010/discussions/0/451848855024393617).",
+       "Mouse aiming, which the game was designed for."
+      ],
+      "cons": ["Lacks the Egyptian prologue and extra weapon of the console versions (GameSpot, https://www.gamespot.com/ps2/action/returntocastlewor/news_6024595.html)."],
+      "verdict": "The pick for almost everyone: available, cheap and the version the game was built for.",
+      "avoid": null
+     },
+     {
+      "name": "Return to Castle Wolfenstein: Tides of War (Xbox)",
+      "platforms": ["Xbox"],
+      "best": false,
+      "pros": [
+       "Reworked by Nerve and id with an Egyptian prologue showing B.J.'s first meeting with Agent One (GameSpot, https://www.gamespot.com/xbox/action/returntocastlewtow/news_6024593.html).",
+       "Split-screen co-op for the whole campaign, and the complete Wolfenstein 3D as a bonus (GameSpot, https://www.gamespot.com/xbox/action/returntocastlewtow/news_6024593.html)."
+      ],
+      "cons": [
+       "Its 16-player Xbox Live multiplayer and downloadable maps depended on the original Xbox Live service (GameSpot, https://www.gamespot.com/xbox/action/returntocastlewtow/news_6024593.html), which is long gone.",
+       "Controller aiming in a game designed for a mouse."
+      ],
+      "verdict": "The most complete single-player package, and the one to pick for couch co-op if you have an original Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Return to Castle Wolfenstein: Operation Resurrection (PS2)",
+      "platforms": ["PS2"],
+      "best": false,
+      "pros": [
+       "Has the Egyptian prologue too, plus a holy cross weapon against the undead, rewards for stealth kills and secret points to spend on upgrades (GameSpot, https://www.gamespot.com/ps2/action/returntocastlewor/news_6024595.html).",
+       "A dedicated 180-degree turn button and aim assist for controllers (GameSpot, https://www.gamespot.com/ps2/action/returntocastlewor/news_6024595.html)."
+      ],
+      "cons": ["No multiplayer of any kind, not even split-screen (GameSpot, https://www.gamespot.com/ps2/action/returntocastlewor/news_6024595.html)."],
+      "verdict": "A reasonable PS2 single-player version with its own upgrade system, but Tides of War offers more.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "fun_facts": [
+     "Multiplayer was not in the original plan: id's Todd Hollenshead later said the game almost shipped without it (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein).",
+     "Return to Castle Wolfenstein was indexed in Germany in 2001 for both its violence and its Nazi symbols (GAMEPRESSURE, https://www.gamepressure.com/newsroom/swastikas-and-other-nazi-symbols-are-no-longer-censored-in-german/z95a3), and when GOG released it in 2015 it could not be sold there (GOG, https://gog.com/forum/general/release_quake_ii_iii_wolfenstein_3d_return_to_castle_wolfenstein_b1348/page20)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 2987,
+    "best": {"name": "Wolfenstein: Enemy Territory (PC, Steam, free)", "platforms": ["Steam"]},
+    "why": "Enemy Territory began as Splash Damage's pitch for a single-player expansion to Return to Castle Wolfenstein; Activision asked for multiplayer instead, and it shipped in 2003 as a free, standalone team game (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein). Axis and Allies fight over objective maps with five classes (soldier, medic, engineer, field ops, covert ops), and teamwork matters far more than aim. It is still free on Steam, and in 2022 Bethesda put up official dedicated servers in the US, Europe, Australia and the UK running the six original maps (PC Gamer, https://www.pcgamer.com/au/bethesda-revives-dedicated-servers-for-20-year-old-fps-in-rare-instance-of-a-corporation-being-cool/). Most of the active community uses the open-source ET: Legacy client, which stays compatible with the 2.60b servers and mods (ET: Legacy, https://www.etlegacy.com/about).",
+    "pros": [
+     "Objective maps where engineers, medics and covert ops each have a real job.",
+     "Completely free, and it runs on almost any PC."
+    ],
+    "cons": [
+     "Multiplayer only; bots and offline play are not part of the base game.",
+     "Twenty-plus years of veterans make the first matches rough."
+    ],
+    "versions": [
+     {
+      "name": "Wolfenstein: Enemy Territory (PC, Steam, free)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": ["Official, free, and with Bethesda-hosted servers since 2022 (PC Gamer, https://www.pcgamer.com/au/bethesda-revives-dedicated-servers-for-20-year-old-fps-in-rare-instance-of-a-corporation-being-cool/)."],
+      "cons": ["The 2003 executable shows its age on modern systems."],
+      "verdict": "Start here; switch to ET: Legacy if the community servers you want ask for it.",
+      "avoid": null
+     },
+     {
+      "name": "ET: Legacy (fan client, PC)",
+      "platforms": ["PC", "Linux"],
+      "best": false,
+      "pros": ["Open-source client and server built on Splash Damage's GPL code release, fully compatible with 2.60b and almost every mod (ET: Legacy, https://www.etlegacy.com/about)."],
+      "cons": ["Unofficial; its client does not work with ETPro servers (ET: Legacy, https://www.etlegacy.com/about)."],
+      "verdict": "The modern way to play on community servers, especially on Linux.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Online play: Enemy Territory is a multiplayer-only game."
+   },
+   {
+    "game_id": 569,
+    "best": {"name": "Wolfenstein (PC)", "platforms": ["PC"]},
+    "why": "Raven Software's 2009 game picks up after Return to Castle Wolfenstein: B.J. fights through the occupied town of Isenstadt with a medallion that lets him step into a parallel dimension called the Veil, slow time and raise shields. It has a semi-open hub town and buyable weapon upgrades, and PC Gamer sums up its reputation as 'serviceable' (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein). The catch is availability: it was pulled from Steam on 5 May 2014 and has not been sold digitally since, leaving PC discs and the PS3 and Xbox 360 releases (Delisted Games, https://delistedgames.com/wolfenstein-2009/; GamesRadar+, https://www.gamesradar.com/games/fps/12-years-after-being-delisted-wolfenstein-2009-could-be-getting-a-surprise-remaster-at-quakecon-2026-fans-speculate-after-sudden-changes-to-the-fpss-steam-page/). The PC version, from a disc or an existing Steam purchase, is the one this guide picks; console discs are the easy alternative.",
+    "pros": [
+     "Veil powers add a layer of puzzle-solving and tactics to the shooting.",
+     "Weapon upgrades bought with gold found in Isenstadt."
+    ],
+    "cons": [
+     "Forgettable story and characters next to the MachineGames games that followed.",
+     "Delisted since 2014, so only physical copies are sold."
+    ],
+    "versions": [
+     {
+      "name": "Wolfenstein (PC)",
+      "platforms": ["PC"],
+      "best": true,
+      "pros": [
+       "Mouse aiming and settings that scale on modern hardware.",
+       "Steam purchases made before 2014 still work, and in July 2026 the Steam page gained Steam Deck compatibility (GamesRadar+, https://www.gamesradar.com/games/fps/12-years-after-being-delisted-wolfenstein-2009-could-be-getting-a-surprise-remaster-at-quakecon-2026-fans-speculate-after-sudden-changes-to-the-fpss-steam-page/)."
+      ],
+      "cons": ["Not sold on Steam since 5 May 2014 (Delisted Games, https://delistedgames.com/wolfenstein-2009/)."],
+      "verdict": "The pick for anyone with an old Steam purchase or a PC disc.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein (PS3)",
+      "platforms": ["PS3"],
+      "best": false,
+      "pros": ["Physical copies are the easiest way to buy the game today (GamesRadar+, https://www.gamesradar.com/games/fps/12-years-after-being-delisted-wolfenstein-2009-could-be-getting-a-surprise-remaster-at-quakecon-2026-fans-speculate-after-sudden-changes-to-the-fpss-steam-page/)."],
+      "cons": ["Needs a PS3; the PS5 does not play PS3 discs."],
+      "verdict": "Fine for anyone with a PS3 and no gaming PC.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein (Xbox 360)",
+      "platforms": ["Xbox 360"],
+      "best": false,
+      "pros": ["Also still available on disc (GamesRadar+, https://www.gamesradar.com/games/fps/12-years-after-being-delisted-wolfenstein-2009-could-be-getting-a-surprise-remaster-at-quakecon-2026-fans-speculate-after-sudden-changes-to-the-fpss-steam-page/)."],
+      "cons": ["Needs an Xbox 360 unless it is backward compatible on newer Xboxes (not confirmed here)."],
+      "verdict": "Equivalent to the PS3 disc; pick whichever console you have.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 2031,
+    "best": {"name": "Wolfenstein: The New Order (PC)", "platforms": ["Steam"]},
+    "why": "MachineGames' reboot opens in 1946 with a failed assault on General Deathshead's fortress, then wakes B.J. from a coma in 1960 in a world the Nazis won. It mixes linear shooting and real stealth (silencing commanders stops reinforcements) with a story that takes its characters seriously, and it made Wolfenstein matter again. An early choice between saving Fergus or Wyatt changes some characters, an upgrade and an ability (Gamers Heroes, https://www.gamersheroes.com/game-guides/wolfenstein-new-order-guide-wyatt-fergus/). On PS4 and Xbox One it ran at 1080p and 60fps (GameSpot, https://www.gamespot.com/articles/wolfenstein-the-new-order-is-1080p-60fps-on-xbox-one-and-ps4/1100-6417992/); the PC version goes further with higher resolutions and frame rates on current hardware, and the PS4 version on a PS5 is the best console option.",
+    "pros": [
+     "A story with real characters, tone shifts and quiet moments between the shootouts.",
+     "Each arena can be played loud or quiet, and taking out commanders first changes the fight.",
+     "Dual-wielding almost any gun, and the Laserkraftwerk for cutting through grates (Digital Trends, https://www.digitaltrends.com/gaming/wolfenstein-new-order-guide/)."
+    ],
+    "cons": [
+     "Linear corridors with little reason to replay outside the Fergus/Wyatt choice.",
+     "Picking up items one by one with a button press gets tedious."
+    ],
+    "versions": [
+     {
+      "name": "Wolfenstein: The New Order (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": ["Higher resolutions, frame rates and settings than any console version on current hardware."],
+      "cons": ["Needs a capable GPU to beat the console versions."],
+      "verdict": "The pick for anyone with a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: The New Order (PS4 / Xbox One)",
+      "platforms": ["PS4", "Xbox One"],
+      "best": false,
+      "pros": ["1080p at 60fps on both consoles (GameSpot, https://www.gamespot.com/articles/wolfenstein-the-new-order-is-1080p-60fps-on-xbox-one-and-ps4/1100-6417992/), and both play on PS5 and Xbox Series through backward compatibility."],
+      "cons": ["No dedicated PS5 or Xbox Series version was found."],
+      "verdict": "The console pick; play it on the newest PlayStation or Xbox you have.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: The New Order (PS3 / Xbox 360)",
+      "platforms": ["PS3", "Xbox 360"],
+      "best": false,
+      "pros": ["The same game on older hardware."],
+      "cons": ["GameSpot's 1080p and 60fps figures cover only the newer consoles (https://www.gamespot.com/articles/wolfenstein-the-new-order-is-1080p-60fps-on-xbox-one-and-ps4/1100-6417992/); the last-generation versions were not built to that target."],
+      "verdict": "Only if a PS3 or Xbox 360 is all you have.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: The New Order (German release)",
+      "platforms": ["Steam", "PS4", "Xbox One"],
+      "best": false,
+      "pros": ["The first Wolfenstein officially released in Germany (Destructoid, https://destructoid.com/?p=240001)."],
+      "cons": ["All Nazi references removed (Destructoid, https://destructoid.com/?p=240001)."],
+      "verdict": "Only if no other version is available to you.",
+      "avoid": "Censored for the German market; the international version is the game as made."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Fergus or Wyatt: saving Fergus gives +10 maximum health and the ability to hotwire panels; saving Wyatt gives an armour bonus and lockpicking. The levels and weapons are otherwise largely the same (Gamers Heroes, https://www.gamersheroes.com/game-guides/wolfenstein-new-order-guide-wyatt-fergus/).",
+     "Kill commanders silently before they call reinforcements; it unlocks the first stealth perk (Digital Trends, https://www.digitaltrends.com/gaming/wolfenstein-new-order-guide/).",
+     "Perks unlock by doing things (five silent takedowns unlocks knife throwing, for example) and stay unlocked across your profile, so a second playthrough starts stronger (Digital Trends, https://www.digitaltrends.com/gaming/wolfenstein-new-order-guide/).",
+     "Using health packs at full health overcharges you up to 200, which also counts toward a perk (Digital Trends, https://www.digitaltrends.com/gaming/wolfenstein-new-order-guide/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 9192,
+    "best": {"name": "Wolfenstein: The Old Blood (PC)", "platforms": ["Steam"]},
+    "why": "A standalone prequel to The New Order, sold at a lower price: eight chapters across two linked stories, first B.J. escaping Castle Wolfenstein, then an investigation of occult digs in a nearby town. It adds a bolt-action rifle, a grenade-launching pistol and pipes that work as climbing tools and takedown weapons (PlayStation Store, https://store.playstation.com/concept/205293). It plays like more New Order, with a lighter, more pulpy tone and less story. GamingBolt's comparison found PC best, PS4 a near-locked 1080p60 second, and Xbox One the softest (GamingBolt, https://gamingbolt.com/wolfenstein-the-old-blood-visual-analysis-xbox-one-vs-ps4-vs-pc).",
+    "pros": [
+     "Castle Wolfenstein itself, rebuilt with The New Order's engine and design.",
+     "Shorter and cheaper, a good second dose of the MachineGames formula."
+    ],
+    "cons": [
+     "Thin story compared with The New Order and The New Colossus.",
+     "The second half's zombie sections are weaker than the castle."
+    ],
+    "versions": [
+     {
+      "name": "Wolfenstein: The Old Blood (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": ["Fixed 1080p at 60fps on high-end 2015 hardware, with better anti-aliasing and effects than the consoles (GamingBolt, https://gamingbolt.com/wolfenstein-the-old-blood-visual-analysis-xbox-one-vs-ps4-vs-pc)."],
+      "cons": ["None of note."],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: The Old Blood (PS4)",
+      "platforms": ["PS4"],
+      "best": false,
+      "pros": [
+       "Mostly native 1080p at near-stable 60fps, with better texture streaming than Xbox One (GamingBolt, https://gamingbolt.com/wolfenstein-the-old-blood-visual-analysis-xbox-one-vs-ps4-vs-pc).",
+       "Plays on PS5, and is part of the PlayStation Plus Extra catalogue (PlayStation Store, https://store.playstation.com/concept/205293)."
+      ],
+      "cons": ["Dynamic horizontal resolution in busy scenes (GamingBolt, https://gamingbolt.com/wolfenstein-the-old-blood-visual-analysis-xbox-one-vs-ps4-vs-pc)."],
+      "verdict": "The best console version, and free with PS Plus Extra.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: The Old Blood (Xbox One)",
+      "platforms": ["Xbox One"],
+      "best": false,
+      "pros": ["Near-stable 60fps like the PS4 (GamingBolt, https://gamingbolt.com/wolfenstein-the-old-blood-visual-analysis-xbox-one-vs-ps4-vs-pc)."],
+      "cons": ["Drops resolution more often, with more visible jaggies and late-loading textures (GamingBolt, https://gamingbolt.com/wolfenstein-the-old-blood-visual-analysis-xbox-one-vs-ps4-vs-pc)."],
+      "verdict": "Fine on an Xbox, but the weakest of the three.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 36952,
+    "best": {"name": "Wolfenstein II: The New Colossus (PC)", "platforms": ["Steam"]},
+    "why": "The 1961 sequel takes the resistance to Nazi-occupied America: Roswell, a Manhattan in ruins, a New Orleans ghetto and a submarine hub, the Evas Hammer, between missions. It is the best-written game in the series, angrier and stranger than The New Order, with a timeline choice between Fergus and Wyatt at the start that changes some cutscenes, side missions and your second energy weapon (Game Informer, https://www.gameinformer.com/b/features/archive/2017/10/26/a-spoiler-free-guide-to-the-big-differences-between-wolfenstein-iis-two-timelines.aspx). PC is the best version. Panic Button's 2018 Switch port is a technical feat that keeps every level and sequence at a mostly steady 30fps, but with dynamic resolution between 720p and 640x360 and reduced textures and shadows (Nintendo Life, https://www.nintendolife.com/news/2018/07/video_digital_foundry_gives_panic_buttons_wolfenstein_ii_port_the_tick_of_approval; ComputerBase, https://www.computerbase.de/2018-07/wolfenstein-2-switch-performance/).",
+    "pros": [
+     "Some of the best-staged story scenes in any shooter.",
+     "Enigma codes unlock Uberkommander assassination missions that extend the game after the story (PC Gamer, https://www.pcgamer.com/wolfenstein-2-tips/).",
+     "Contraptions add new ways to move through each level."
+    ],
+    "cons": [
+     "B.J. is fragile early on, and the default difficulty can feel unfair.",
+     "Revisiting old maps for the Uberkommander missions feels like padding."
+    ],
+    "versions": [
+     {
+      "name": "Wolfenstein II: The New Colossus (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": ["Highest resolution and frame rate of any version on a capable PC."],
+      "cons": ["Needs a reasonably modern GPU to beat the console versions."],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein II: The New Colossus (PS4 / Xbox One)",
+      "platforms": ["PS4", "Xbox One"],
+      "best": false,
+      "pros": ["Full-fidelity console versions that also play on PS5 and Xbox Series through backward compatibility."],
+      "cons": ["No dedicated PS5 or Xbox Series version was found."],
+      "verdict": "The console pick.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein II: The New Colossus (Switch)",
+      "platforms": ["Switch"],
+      "best": false,
+      "pros": [
+       "Every level and gameplay sequence intact at a mostly steady 30fps (Nintendo Life, https://www.nintendolife.com/news/2018/07/video_digital_foundry_gives_panic_buttons_wolfenstein_ii_port_the_tick_of_approval).",
+       "Motion aiming on Joy-Con and Pro Controller (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/wolfenstein_ii_the_new_colossus)."
+      ],
+      "cons": [
+       "Dynamic resolution from 720p down to 640x360, with reduced textures, shadows and ambient occlusion (ComputerBase, https://www.computerbase.de/2018-07/wolfenstein-2-switch-performance/).",
+       "Looks very blurry on a big TV; ComputerBase recommends handheld, though Nintendo Life found docked the more robust experience (ComputerBase, https://www.computerbase.de/2018-07/wolfenstein-2-switch-performance/; Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/wolfenstein_ii_the_new_colossus)."
+      ],
+      "verdict": "Worth it for portable play; Nintendo Life scored it 8/10 and called it the best single-player shooter on Switch at the time.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein II: The New Colossus (German release)",
+      "platforms": ["Steam", "PS4", "Xbox One"],
+      "best": false,
+      "pros": ["The rest of the game is unchanged (Kotaku, https://kotaku.com/wolfenstein-2-has-a-strange-workaround-for-germanys-cen-1819985020%20)."],
+      "cons": ["Swastikas replaced by another symbol, and Hitler shown without his moustache (Kotaku, https://kotaku.com/wolfenstein-2-has-a-strange-workaround-for-germanys-cen-1819985020%20)."],
+      "verdict": "Only if the international version is not an option.",
+      "avoid": "Censored, which undercuts a game whose point is confronting this imagery."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Pick Fergus for the first run if undecided; Game Informer recommends it, and Wyatt's timeline is worth a second playthrough (Game Informer, https://www.gameinformer.com/b/features/archive/2017/10/26/a-spoiler-free-guide-to-the-big-differences-between-wolfenstein-iis-two-timelines.aspx).",
+     "Commanders drop Enigma codes; decode them on the Evas Hammer to unlock Uberkommander missions, which can wait until after the story (PC Gamer, https://www.pcgamer.com/wolfenstein-2-tips/).",
+     "Ammo carries between missions, so restock at the Evas Hammer's shooting range before each one (PC Gamer, https://www.pcgamer.com/wolfenstein-2-tips/).",
+     "Throw enemy grenades back and puncture armoured soldiers' gas tanks from behind; both level useful perks (PC Gamer, https://www.pcgamer.com/wolfenstein-2-tips/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 103302,
+    "best": {"name": "Wolfenstein: Cyberpilot (PS VR)", "platforms": ["PS4"]},
+    "why": "A short VR spin-off released alongside Youngblood: you hack and pilot Nazi war machines in occupied Paris. It is a brief novelty rather than a Wolfenstein campaign, and its score reflects that. It came out for PlayStation VR and PC VR; in Germany both a censored version and an uncensored, unlocalised version were sold (Destructoid, https://destructoid.com/?p=240001).",
+    "pros": ["Seeing a Panzerhund from the inside in VR is a novelty."],
+    "cons": ["Short and thin, with little of the series' writing or shooting."],
+    "versions": [
+     {
+      "name": "Wolfenstein: Cyberpilot (PS VR)",
+      "platforms": ["PS4"],
+      "best": true,
+      "pros": ["Runs on a PS4 or PS5 with the original PS VR headset."],
+      "cons": ["Requires the first-generation PS VR, which Sony no longer sells."],
+      "verdict": "For PS VR owners curious about the setting.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: Cyberpilot (PC VR)",
+      "platforms": ["Steam"],
+      "best": false,
+      "pros": ["Works with PC VR headsets."],
+      "cons": ["Same short content as on PS VR."],
+      "verdict": "Equivalent; pick by headset.",
+      "avoid": null
+     }
+    ],
+    "skip": "A short, weak VR side game with nothing that matters to the series' story.",
+    "requires": "A VR headset (PS VR or a PC VR headset)."
+   },
+   {
+    "game_id": 103301,
+    "best": {"name": "Wolfenstein: Youngblood (PC)", "platforms": ["Steam"]},
+    "why": "Youngblood follows B.J.'s twin daughters Jess and Soph through an occupied Paris, built for two-player co-op (with an AI partner solo). It swaps the linear story missions for a hub-based structure with levels, enemy health bars and tougher, armour-typed enemies, which blunts the gunplay, and the story is much thinner without B.J.'s inner monologue (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/wolfenstein_youngblood). Some cosmetics are behind microtransactions (same source). PC is the best version, especially since the January 2020 update added RTX ray-traced reflections and DLSS (PC Gamer, https://www.pcgamer.com/wolfenstein-yougblood-has-rtx-ray-tracing-now). The Switch port mostly runs around 720p and under 30fps (Nintendo Soup, reporting Digital Foundry, https://nintendosoup.com/digital-foundry-analyzes-wolfenstein-youngblood-on-switch-mostly-runs-at-720p-under-30fps/).",
+    "pros": [
+     "Built for co-op from the ground up, with a partner who can revive you.",
+     "Paris hub districts with optional routes and side missions."
+    ],
+    "cons": [
+     "Levelling and health bars turn enemies into bullet sponges if you are under-levelled (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/wolfenstein_youngblood).",
+     "Thin story; the sisters are never fleshed out (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/wolfenstein_youngblood).",
+     "Online play needs a Bethesda account (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/wolfenstein_youngblood)."
+    ],
+    "versions": [
+     {
+      "name": "Wolfenstein: Youngblood (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": ["RTX ray-traced reflections and DLSS since January 2020 (PC Gamer, https://www.pcgamer.com/wolfenstein-yougblood-has-rtx-ray-tracing-now)."],
+      "cons": ["Ray tracing needs an RTX-class GPU."],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: Youngblood (PS4 / Xbox One)",
+      "platforms": ["PS4", "Xbox One"],
+      "best": false,
+      "pros": ["Full-detail console versions that play on PS5 and Xbox Series through backward compatibility."],
+      "cons": ["No ray tracing or DLSS."],
+      "verdict": "The console pick.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: Youngblood (Switch)",
+      "platforms": ["Switch"],
+      "best": false,
+      "pros": ["Online co-op worked well in Nintendo Life's review, with voice chat (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/wolfenstein_youngblood)."],
+      "cons": [
+       "Mostly 720p and under 30fps (Nintendo Soup, https://nintendosoup.com/digital-foundry-analyzes-wolfenstein-youngblood-on-switch-mostly-runs-at-720p-under-30fps/).",
+       "Occasional choppiness and one hard freeze in Nintendo Life's review (https://nintendolife.com/reviews/nintendo-switch/wolfenstein_youngblood)."
+      ],
+      "verdict": "Only if Switch is your only option or you want portable co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Wolfenstein: Youngblood (German release)",
+      "platforms": ["Steam", "PS4", "Xbox One", "Switch"],
+      "best": false,
+      "pros": ["Germany got both a censored version and the uncensored international version, the first Wolfenstein sold uncut there (Destructoid, https://destructoid.com/?p=240001; PC Gamer, https://www.pcgamer.com/wolfenstein-youngblood-will-be-uncensored-in-germany)."],
+      "cons": ["The uncensored German release has no German localisation (Destructoid, https://destructoid.com/?p=240001)."],
+      "verdict": "German buyers should take the uncensored version.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest MachineGames game and a side story to the B.J. arc: worth it mainly with a co-op partner; solo players lose little by stopping at The New Colossus.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order (curated)",
+    "why": "The games worth a reader's time, oldest first, in their recommended versions. The two Muse games (historical, low-scoring), Youngblood and Cyberpilot (both marked skip) are left out; Enemy Territory is optional because it is multiplayer only.",
+    "games": [
+     {"game_id": 284, "note": "PC version on Steam or GOG."},
+     {"game_id": 6633, "note": "Comes with Wolfenstein 3D; a prequel, but play it second."},
+     {"game_id": 281, "note": null},
+     {"game_id": 2987, "note": "Optional: free multiplayer, play any time after Return to Castle Wolfenstein."},
+     {"game_id": 569, "note": "Optional: delisted since 2014, so only on discs or an old Steam purchase."},
+     {"game_id": 2031, "note": "The start of the MachineGames arc; newcomers who only want the modern games can start here."},
+     {"game_id": 9192, "note": "A prequel, but it assumes you know The New Order's characters."},
+     {"game_id": 36952, "note": null}
+    ],
+    "preferred": true,
+    "preferred_why": "Wolfenstein's eras do not share a plot, but release order still shows best how the series grew: Wolfenstein 3D and Spear of Destiny are the bare, fast maze shooter; Return to Castle Wolfenstein adds full 3D, stealth sections and occult enemies; Wolfenstein (2009) adds a hub town, upgrades and Veil powers; and The New Order turns it into a story about people, with stealth that changes each fight, which The Old Blood extends and The New Colossus deepens. Going back from The New Colossus to Wolfenstein 3D is hard; going forward, each step feels like progress. The first two games together take only a few evenings. If time is short, the MachineGames trilogy stands on its own from The New Order."
+   },
+   {
+    "kind": "story",
+    "label": "MachineGames timeline",
+    "why": "The modern arc in story order. The Old Blood is a prequel to The New Order, and Youngblood follows B.J.'s daughters years after The New Colossus. Release order is still better for a first run, because The Old Blood relies on characters The New Order introduces.",
+    "games": [
+     {"game_id": 9192, "note": "Prequel set before The New Order's main story."},
+     {"game_id": 2031, "note": null},
+     {"game_id": 36952, "note": null},
+     {"game_id": 103301, "note": "Optional, best in co-op."},
+     {"game_id": 103302, "note": "Optional VR side story set in the same Paris."}
+    ]
+   }
+  ],
+  "tips": [
+   "German readers: every Wolfenstein before Youngblood was either banned or censored in Germany, with swastikas replaced and Hitler altered; Youngblood and Cyberpilot were the first sold in both a censored and an uncensored version after the USK's 2018 rule change (Destructoid, https://destructoid.com/?p=240001; GAMEPRESSURE, https://www.gamepressure.com/newsroom/swastikas-and-other-nazi-symbols-are-no-longer-censored-in-german/z95a3)."
+  ],
+  "fun_facts": [
+   "Enemy Territory exists because Activision turned down Splash Damage's pitch for a single-player expansion to Return to Castle Wolfenstein and asked for a multiplayer game instead (PC Gamer, https://pcgamer.com/the-history-of-wolfenstein)."
+  ],
+  "uncertain": [
+   "Whether a Wolfenstein (2009) remaster was actually announced or released at or after QuakeCon 2026 could not be confirmed; only the July-August 2026 rumour reports were found. If one exists, it would likely become that game's best version.",
+   "The 3DO, GBA, Mac, Acorn and iOS versions of Wolfenstein 3D were not researched within the search budget and are left out of the comparison.",
+   "Whether the Spear of Destiny mission packs are back on Steam (as on GOG since 2023) was not confirmed.",
+   "Whether the Xbox 360 and PS3 releases of Wolfenstein 3D are still purchasable today was not checked.",
+   "Whether Wolfenstein (2009) on Xbox 360 is backward compatible on Xbox One and Series, and whether its online multiplayer still works, was not confirmed.",
+   "No PS5 or Xbox Series native versions of The New Order, The Old Blood, The New Colossus or Youngblood were found, but this was not exhaustively checked; nor was it checked which of these are currently in Game Pass or PS Plus besides The Old Blood (PS Plus Extra, confirmed).",
+   "Contents of The New Colossus Switch release (whether the Freedom Chronicles DLC is included) were not checked.",
+   "Wikipedia pages could not be fetched; the Wolfenstein 3D comparison relies on The Cutting Room Floor, Arcade Attack, GamesBeat and Engadget.",
+   "IGN guide pages were not found by the searches; tips come from PC Gamer, Digital Trends, Game Informer and Gamers Heroes instead.",
+   "Cyberpilot's platforms (PS VR and PC VR) are stated from general knowledge and the German-release report; no review was checked."
+  ]
+ }
+]
