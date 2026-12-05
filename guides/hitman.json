@@ -1,0 +1,990 @@
+[
+ {
+  "id": 1273,
+  "franchise": "Hitman",
+  "written_by": "Claude",
+  "written_on": "2026-12-05",
+  "format": 2,
+  "summary": "IO Interactive's stealth series about Agent 47, a cloned assassin who works for the International Contract Agency. Each mission is a sandbox: a target, a busy location, and many ways in, from disguises and poison to staged accidents. The series has two halves. The classic games (Codename 47, Silent Assassin, Contracts, Blood Money, 2000-2006) were made for PC and the PS2/Xbox generation, followed by the more linear, story-led Absolution (2012). The modern trilogy (Hitman 2016, Hitman 2 in 2018, Hitman 3 in 2021) was merged in 2023 into one game, Hitman World of Assassination, which is now the only way to buy the three. Around them sit spin-offs: the Sniper Challenge and Sniper Assassin modes, the turn-based puzzle game Hitman Go, and free-to-play mobile sniper games that this guide does not cover. Picking a version matters most for the classic games, which exist as original releases, HD collections and a 2023 mobile and Switch rework of Blood Money.",
+  "evolution": [
+   {
+    "period": "2000-2004",
+    "title": "The PC original and the PS2-era games",
+    "text": "Codename 47 (2000) was PC only and is left out of every console collection; GamingBolt calls it quite different from the rest and weaker (https://gamingbolt.com/hitman-hd-trilogy-review). Silent Assassin (2002) set the template: open levels, a suspicion meter, non-lethal takedowns and an end-of-mission rating that rewards killing only the target (PC Gamer, https://www.pcgamer.com/hitman-2-silent-assassin-was-the-birth-of-everything-that-makes-the-series-great/). It reached PC, PS2 and Xbox on the same day and GameCube in 2003 (MobyGames, https://www.mobygames.com/game/7369/hitman-2-silent-assassin/releases/). Contracts (2004) is a darker game told as feverish flashbacks, reworking several Codename 47 missions."
+   },
+   {
+    "period": "2006",
+    "title": "Blood Money",
+    "text": "Blood Money added staged accidents and a notoriety system that makes 47 easier to recognise after messy jobs, unless you pay to bring it back down (GameSpot, https://gamespot.com/reviews/hitman-blood-money-review/1900-6152030/). It came out on PC, PS2, Xbox and Xbox 360 with the same content, and the 360 version looked best at the time."
+   },
+   {
+    "period": "2012-2014",
+    "title": "Absolution and the first spin-offs",
+    "text": "Absolution (2012) moved to a story about 47 on the run from the Agency, with smaller, more linear levels, a limited Instinct meter and an online Contracts mode. It was preceded by Sniper Challenge, a pre-order bonus on PS3, Xbox 360 and PC (Hitman Wiki, https://hitman.fandom.com/wiki/Hitman:_Sniper_Challenge). The 2013 Hitman HD Trilogy put Silent Assassin, Contracts and Blood Money on PS3 and Xbox 360 at 720p with trophies and Sniper Challenge, and changed nothing else (GamingBolt, https://gamingbolt.com/hitman-hd-trilogy-review). Square Enix Montreal's Hitman Go (2014) turned levels into board-game dioramas."
+   },
+   {
+    "period": "2016-2021",
+    "title": "The World of Assassination trilogy",
+    "text": "Hitman (2016) returned to large sandbox levels and released them as episodes, with live content such as Elusive Targets. Hitman 2 (2018) and Hitman 3 (2021) followed with the same engine and structure, and each could import the previous game's locations. In 2019 the Hitman HD Enhanced Collection brought Blood Money and Absolution to PS4 and Xbox One at up to 4K and 60fps, without Absolution's Contracts mode (Windows Central, https://www.windowscentral.com/should-you-buy-hitman-hd-enhanced-collection-xbox-one). Hitman 3 also launched on Switch as a streamed Cloud Version (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/hitman_3_-_cloud_version)."
+   },
+   {
+    "period": "2023-2026",
+    "title": "One game, more platforms",
+    "text": "On 26 January 2023 Hitman 3 became Hitman World of Assassination, containing all three games, and the standalone Hitman 1 and 2 were taken off sale (IOI, https://ioi.dk/hitman/news/2023/hitman-3-to-become-world-of-assassination). The roguelite Freelancer mode was added the same month (GameSpot, https://gamespot.com/articles/hitman-3-has-officially-been-renamed-adds-new-freelancer-mode/1100-6510886/). Feral Interactive reworked Blood Money as Reprisal for mobile (November 2023) and Switch (January 2024) (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/hitman-blood-money-reprisal). In 2025 World of Assassination reached PS VR2 in March (IOI, https://ioi.dk/hitman/news/2025/hitman-woa-launches-on-ps-vr2) and Switch 2 in June, and Absolution came to mobile and Switch, followed by a Switch 2 Edition on 22 October 2026 (Gematsu, https://www.gematsu.com/2026/10/hitman-absolution-nintendo-switch-2-edition-launches-october-22)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 748,
+   "why": "Silent Assassin (2002) is the first Hitman that plays like the series people love: open levels with several routes to each target, disguises, and a rating that rewards leaving only the target dead. It is old and stiff, but its missions in Sicily, St. Petersburg, Japan and India are the foundation everything later builds on, and each following game fixes something it gets wrong. Codename 47 before it is optional. Readers who only want the modern games can start at Hitman (2016) inside World of Assassination instead; see the second order."
+  },
+  "games": [
+   {
+    "game_id": 1050,
+    "best": {
+     "name": "Hitman: Codename 47 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2000 original introduces Agent 47 waking in an asylum, training, and then working through contracts in Hong Kong, Colombia, Budapest and Rotterdam. The ideas are all here (disguises, piano wire, multiple ways in), but the levels are less open than in later games, and it was never ported to consoles or included in the HD Trilogy, which GamingBolt puts down to it being PC only and weaker than the rest (https://gamingbolt.com/hitman-hd-trilogy-review). The only version is the PC game, sold digitally on GOG and Steam.",
+    "pros": [
+     "The Hong Kong triad missions already let you play rival gangs against each other.",
+     "Shows where the series' disguise and accident systems started."
+    ],
+    "cons": [
+     "Long jungle missions in Colombia lean on shooting more than stealth.",
+     "Contracts later remade several of its missions in a better engine, which takes away much of the reason to play it."
+    ],
+    "versions": [
+     {
+      "name": "Hitman: Codename 47 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version. On modern Windows, players report stutter in Direct3D mode, need DirectX 7 components, and use community fixes for widescreen (Hitman Forum, https://www.hitmanforum.com/t/running-hitman-contracts-and-the-other-classics-on-win10-in-widescreen-properly/1633).",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional history. It is PC only, needs tweaks on modern Windows, and Contracts reuses several of its missions in better form, so the series is best started at Silent Assassin.",
+    "requires": "A Windows PC; expect to apply community fixes for stutter and widescreen.",
+    "tips": [
+     "If the game runs in slow motion or stutters, cap the frame rate to your monitor's refresh rate and reinstall the legacy DirectX runtime; Codename 47 needs DirectX 7 (Hitman Forum, https://www.hitmanforum.com/t/running-hitman-contracts-and-the-other-classics-on-win10-in-widescreen-properly/1633)."
+    ]
+   },
+   {
+    "game_id": 748,
+    "best": {
+     "name": "Hitman 2: Silent Assassin (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "47 has retired to a Sicilian church until the priest who sheltered him is kidnapped, which pulls him back into contract work across Sicily, Russia, Japan, Malaysia, Afghanistan and India. It is the game that defined the series: open sandbox levels, a suspicion meter tied to disguises, sedatives that leave guards unconscious, and a rating where even an unneeded shot can cost you the Silent Assassin rank (PC Gamer, https://www.pcgamer.com/hitman-2-silent-assassin-was-the-birth-of-everything-that-makes-the-series-great/). The PC version, still sold on Steam and GOG (https://store.steampowered.com/app/6850/Hitman_2_Silent_Assassin, https://www.gog.com/en/game/hitman_2_silent_assassin), wins for mouse aiming and free resolution choice; the PS3 HD Trilogy is the easy console option.",
+    "pros": [
+     "The Sicilian villa opening offers several entries, such as posing as a delivery man or taking a sniper rifle from the garage (PC Gamer, https://www.pcgamer.com/hitman-2-silent-assassin-was-the-birth-of-everything-that-makes-the-series-great/).",
+     "21 missions across very different places, with the first ever kill by badly prepared fugu fish."
+    ],
+    "cons": [
+     "The suspicion meter is inconsistent and hard to read (PC Gamer).",
+     "The two Japanese castle missions, a snowy climb past snipers, are widely considered the low point."
+    ],
+    "versions": [
+     {
+      "name": "Hitman 2: Silent Assassin (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse aiming and any resolution the config files allow; players run it at 1440p in Direct3D mode (Hitman Forum, https://www.hitmanforum.com/t/running-hitman-contracts-and-the-other-classics-on-win10-in-widescreen-properly/1633).",
+       "Still sold digitally on Steam and GOG."
+      ],
+      "cons": [
+       "Some systems get periodic stutter or pick the wrong GPU on Windows 10 and need the d3d8to9 wrapper or other fixes (Hitman Forum)."
+      ],
+      "verdict": "The pick if you have a PC and don't mind a little setup.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman HD Trilogy (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Upscaled to 720p with trophies and achievements, bundled with Contracts, Blood Money and Sniper Challenge (GamingBolt, https://gamingbolt.com/hitman-hd-trilogy-review).",
+       "Runs without setup on console."
+      ],
+      "cons": [
+       "No other improvements: the sharper image makes the 2002 textures look worse, and there is no 1080p (GamingBolt)."
+      ],
+      "verdict": "The best console way to play, and good value with the other two games.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman 2: Silent Assassin (PS2, Xbox, GameCube)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The original console releases; PS2 and Xbox launched the same day as PC, GameCube in June 2003 (MobyGames, https://www.mobygames.com/game/7369/hitman-2-silent-assassin/releases/)."
+      ],
+      "cons": [
+       "Standard definition only, and aiming on a pad is clumsier than on PC."
+      ],
+      "verdict": "Only for players with the original hardware; the HD Trilogy is the same game in higher resolution.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Treat the rating seriously from the start: firing even a silenced shot at nothing can cost you Silent Assassin (PC Gamer, https://www.pcgamer.com/hitman-2-silent-assassin-was-the-birth-of-everything-that-makes-the-series-great/).",
+     "Sedated guards wake up later and can raise the alarm, so hide them where nobody will find them (PC Gamer)."
+    ]
+   },
+   {
+    "game_id": 1049,
+    "best": {
+     "name": "Hitman: Contracts (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A wounded 47 bleeds in a Paris hotel room and relives past jobs in fever dreams. That framing lets the game revisit several Codename 47 missions in Silent Assassin's engine next to new ones, such as the Meat King's Party and the Beldingford Manor job, in a rainy, grim style. It plays like a refined Silent Assassin with better sandbox levels but less variety in setting. The PC version wins for the same reasons as Silent Assassin's; the HD Trilogy covers consoles.",
+    "pros": [
+     "Remakes the best ideas from Codename 47 in a much better engine.",
+     "Tighter, more open levels than most of Silent Assassin."
+    ],
+    "cons": [
+     "Short, and several missions are retreads for anyone who played Codename 47.",
+     "The flashback structure means the story barely moves forward."
+    ],
+    "versions": [
+     {
+      "name": "Hitman: Contracts (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse aiming and high resolutions through the config file (Hitman Forum, https://www.hitmanforum.com/t/running-hitman-contracts-and-the-other-classics-on-win10-in-widescreen-properly/1633)."
+      ],
+      "cons": [
+       "The Steam version may fail to save on Professional difficulty unless you create a 'Save' folder in the game directory and run it as administrator (Hitman Forum).",
+       "Same Windows 10 stutter issues as Silent Assassin on some systems."
+      ],
+      "verdict": "The pick on PC, after the save-folder fix.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman HD Trilogy (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "720p, trophies and achievements, no setup (GamingBolt, https://gamingbolt.com/hitman-hd-trilogy-review)."
+      ],
+      "cons": [
+       "Otherwise unchanged; GamingBolt found the upscale made the dated visuals more obvious."
+      ],
+      "verdict": "The console choice.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Contracts (PS2, Xbox)",
+      "platforms": [
+       "PS2",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "The original console releases (MobyGames, https://www.mobygames.com/game/12998?s=platform)."
+      ],
+      "cons": [
+       "Standard definition, and the HD Trilogy has the same content."
+      ],
+      "verdict": "Only for original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "On Steam, create a folder named Save in the install directory before playing on Professional, or progress may not be kept (Hitman Forum, https://www.hitmanforum.com/t/running-hitman-contracts-and-the-other-classics-on-win10-in-widescreen-properly/1633)."
+    ]
+   },
+   {
+    "game_id": 1048,
+    "best": {
+     "name": "Hitman HD Enhanced Collection (PS4, Xbox One)",
+     "platforms": [
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "The high point of the classic games. 47's Agency is being wiped out by a rival organisation while a journalist pieces together his career, and the missions (an opera rehearsal in Paris, a Mississippi paddle steamer, a Vegas wedding, the White House) are the most open of the era. New systems carry straight into the modern trilogy: staged accidents that pay more and rank higher, and notoriety, which builds after sloppy jobs and makes 47 easier to spot until you pay it off (GameSpot, https://gamespot.com/reviews/hitman-blood-money-review/1900-6152030/). It has the most versions of any Hitman game. The 2019 HD Enhanced Collection wins: it runs at up to 4K and 60fps with better lighting on current PlayStation and Xbox hardware.",
+    "pros": [
+     "Staged accidents, like dropping a chandelier on a target, add a cleaner way to kill that later games build on (GameSpot).",
+     "Levels with crowds and several targets, the closest the classic games get to the 2016 design."
+    ],
+    "cons": [
+     "Controls are stiff: crouch is held on the trigger and 47 can stall at windows (Windows Central, https://www.windowscentral.com/should-you-buy-hitman-hd-enhanced-collection-xbox-one).",
+     "Notoriety is a minor system that is easy to ignore by paying it off (GameSpot)."
+    ],
+    "versions": [
+     {
+      "name": "Hitman HD Enhanced Collection (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Released 11 January 2019 with Absolution, up to 4K and a 60fps target, improved lighting and an updated control scheme (GamesRadar+, https://www.gamesradar.com/au/hitman-hd-enhanced-collection-is-a-4k-update-for-the-most-loved-and-most-hated-hitman-games/).",
+       "GamingBolt measured a steady 4K at 60fps and found game balance unchanged (https://gamingbolt.com/hitman-hd-enhanced-collection-review-killers-divided)."
+      ],
+      "cons": [
+       "The control changes are slight; Blood Money still feels dated (Windows Central, https://www.windowscentral.com/should-you-buy-hitman-hd-enhanced-collection-xbox-one).",
+       "Only sold as a bundle with Absolution."
+      ],
+      "verdict": "The pick: the original game, unchanged in design, at the best image quality and frame rate on console.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Blood Money - Reprisal (Switch, Mobile)",
+      "platforms": [
+       "Switch",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Feral's rework adds Instinct mode, a live mini-map with guards and targets, optional gyro aiming and UI tweaks, all toggleable (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/hitman-blood-money-reprisal).",
+       "On iOS and Android since 30 November 2023, with customisable touch controls and support for gamepads or keyboard and mouse (Gematsu, https://www.gematsu.com/2023/11/hitman-blood-money-reprisal-for-ios-and-android-launches-november-30)."
+      ],
+      "cons": [
+       "On Switch it runs at a mostly stable 30fps with freezes of a few seconds when unpausing or entering cutscenes (Nintendo Life).",
+       "The mini-map and Instinct make it easier than the original, which changes how tense the levels feel."
+      ],
+      "verdict": "The best portable way to play, and a gentler entry for newcomers if you leave the new aids on.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman HD Trilogy (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Bundled with Silent Assassin, Contracts and Sniper Challenge; trophies added (GamingBolt, https://gamingbolt.com/hitman-hd-trilogy-review)."
+      ],
+      "cons": [
+       "720p only, and Blood Money was already an HD game on Xbox 360, so it gains least here."
+      ],
+      "verdict": "Fine if you are buying the trilogy for the older games anyway.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Blood Money (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "In 2006 the best-looking and smoothest version, with achievements (GameSpot, https://gamespot.com/reviews/hitman-blood-money-review/1900-6152030/).",
+       "Backward compatible on Xbox One (Windows Central, https://www.windowscentral.com/should-you-buy-hitman-hd-enhanced-collection-xbox-one)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than the Enhanced Collection."
+      ],
+      "verdict": "A cheap option on Xbox if you already have it.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Blood Money (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Mouse controls; GameSpot found it could match the 360 visually on a fast PC (https://gamespot.com/reviews/hitman-blood-money-review/1900-6152030/)."
+      ],
+      "cons": [
+       "Inventory management is clunkier than on console (GameSpot)."
+      ],
+      "verdict": "Good for PC players: the Enhanced Collection was announced for consoles only (PC Gamer, https://pcgamer.com/hitman-blood-money-and-absolution-are-getting-4k-remasters-on-console-for-now).",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Blood Money (PS2, Xbox)",
+      "platforms": [
+       "PS2",
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the other versions, with progressive scan support (GameSpot)."
+      ],
+      "cons": [
+       "The weakest image quality and frame rate."
+      ],
+      "verdict": "Only for original hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Messy missions raise notoriety from Normal difficulty up, making 47 easier to recognise in the next job; pay the fee between missions to reset it (GameSpot, https://gamespot.com/reviews/hitman-blood-money-review/1900-6152030/).",
+     "Accident kills are harder to set up but earn a better rating and more money for weapon upgrades (GameSpot)."
+    ],
+    "fun_facts": [
+     "In Reprisal, Instinct mode only highlights nearby points of interest and cannot track targets at a distance as in the modern games (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/hitman-blood-money-reprisal)."
+    ]
+   },
+   {
+    "game_id": 5567,
+    "best": {
+     "name": "Hitman: Sniper Challenge (PC, with Absolution on Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A small score-attack game that promoted Absolution: 47 has one silenced sniper rifle and a rooftop over a Chicago rave, and has to kill a target and his bodyguards without being noticed while chasing points, 14 challenges and rifle upgrades (Hitman Wiki, https://hitman.fandom.com/wiki/Hitman:_Sniper_Challenge). It is fun for an evening of score chasing. It was never sold on its own for long; it comes bundled, so pick whichever bundle you are buying anyway.",
+    "pros": [
+     "Points, challenges and rifle upgrades give a reason to replay the one map (Hitman Wiki, https://hitman.fandom.com/wiki/Hitman:_Sniper_Challenge)."
+    ],
+    "cons": [
+     "One map and one weapon."
+    ],
+    "versions": [
+     {
+      "name": "Hitman: Sniper Challenge (PC, with Absolution on Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Included with Absolution on Steam (Hitman Wiki, https://hitman.fandom.com/wiki/Hitman:_Sniper_Challenge).",
+       "Mouse aiming suits a game that is all about precise shots."
+      ],
+      "cons": [
+       "Leaderboards on PC need a Square Enix account login (Hitman Wiki)."
+      ],
+      "verdict": "The pick, since it comes free with the recommended version of Absolution.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman HD Trilogy (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Included in the collection (GamingBolt, https://gamingbolt.com/hitman-hd-trilogy-review)."
+      ],
+      "cons": [
+       "Pad aiming only."
+      ],
+      "verdict": "A bonus for anyone buying the HD Trilogy.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Sniper Challenge (PS3, Xbox 360 pre-order release)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original May 2012 release, which could carry an unlockable rifle over to Absolution with a GameStop code (Hitman Wiki, https://hitman.fandom.com/wiki/Hitman:_Sniper_Challenge)."
+      ],
+      "cons": [
+       "Was a pre-order bonus, so not something you can buy today."
+      ],
+      "verdict": "Historical only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 530,
+    "best": {
+     "name": "Hitman: Absolution (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "47 is ordered to kill his handler Diana, refuses to finish the job, and goes on the run with the girl she was protecting, through Chicago and a small South Dakota town. Absolution is the most cinematic Hitman, with strong production and crowd tech, but its levels are often small linear sections and Instinct is a meter you spend (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/hitman-absolution). Its online Contracts mode, where players set targets and conditions for each other, is the seed of the modern trilogy's Contracts. The PC original is the pick because it is the complete package: Contracts mode and Sniper Challenge included. The HD Enhanced Collection looks better on console but launched without Contracts, and the 2026 Switch 2 Edition is the best portable version.",
+    "pros": [
+     "Dense crowds and detailed set pieces, such as the Chinatown market.",
+     "Contracts mode lets players build and share their own hits."
+    ],
+    "cons": [
+     "Many levels are short, linear stretches with fewer ways to approach the target (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/hitman-absolution).",
+     "Disguises are weaker: people wearing the same outfit see through yours, which pushes you to spend Instinct."
+    ],
+    "versions": [
+     {
+      "name": "Hitman: Absolution (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Comes with Sniper Challenge on Steam (Hitman Wiki, https://hitman.fandom.com/wiki/Hitman:_Sniper_Challenge).",
+       "Keeps Contracts mode, which the HD Enhanced Collection launched without."
+      ],
+      "cons": [
+       "No 2019 lighting improvements, which went only to the console collection."
+      ],
+      "verdict": "The pick: the full game with all modes, at whatever resolution your PC handles.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Absolution - Nintendo Switch 2 Edition",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Released 22 October 2026: higher resolution than the Switch version, a Performance preset targeting 60fps in both modes, improved animations and effects, and Joy-Con mouse support (Gematsu, https://www.gematsu.com/2026/10/hitman-absolution-nintendo-switch-2-edition-launches-october-22).",
+       "Contracts mode available from day one (Gematsu)."
+      ],
+      "cons": [
+       "Upgrade from the Switch version is free only for a limited time, then $9.99 (Gematsu)."
+      ],
+      "verdict": "The best way to play Absolution away from a PC.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman HD Enhanced Collection (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Up to 4K and 60fps with better lighting, bundled with Blood Money (GamingBolt, https://gamingbolt.com/hitman-hd-enhanced-collection-review-killers-divided)."
+      ],
+      "cons": [
+       "Contracts mode was missing at launch due to licensing (Windows Central, https://www.windowscentral.com/should-you-buy-hitman-hd-enhanced-collection-xbox-one).",
+       "Some effects produce blinding bloom (GamingBolt)."
+      ],
+      "verdict": "The console pick, and an easy one if you are buying it for Blood Money.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Absolution (Switch, Mobile)",
+      "platforms": [
+       "Switch",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Feral's port came to iOS and Android on 16 October 2025 and Switch on 13 November 2025 (Gematsu, https://www.gematsu.com/2026/10/hitman-absolution-nintendo-switch-2-edition-launches-october-22).",
+       "Contracts mode was added in a free update (Feral, https://www.feralinteractive.com/en/news/back-with-a-vengeance-hitman-absolution-out-now-on-nintendo-switch/)."
+      ],
+      "cons": [
+       "On Switch: 30fps with hitches in crowds and scaled-back textures (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/hitman-absolution)."
+      ],
+      "verdict": "Fine on a Switch 1 or phone; on Switch 2, get the Switch 2 Edition.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman: Absolution (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original console versions with Contracts mode; the 360 version runs on Xbox One (Windows Central, https://www.windowscentral.com/should-you-buy-hitman-hd-enhanced-collection-xbox-one)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than every later version."
+      ],
+      "verdict": "Only if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6073,
+    "best": {
+     "name": "Hitman GO: Definitive Edition (PS4, PS Vita, PC)",
+     "platforms": [
+      "PS4",
+      "PS Vita",
+      "Steam"
+     ]
+    },
+    "why": "Square Enix Montreal turned Hitman into a turn-based puzzle game: 47 and the guards are figures on a board-game diorama, moving one node at a time, and each level has extra goals like finishing in a set number of moves or collecting a briefcase. It is a clever, compact game. The Definitive Edition is the full mobile game with all its add-on content and updated visuals (Engadget, https://www.engadget.com/2016/02/15/hitman-go-ps4-vita-pc-feb-23/).",
+    "pros": [
+     "Each stage is a distinct, beautifully made diorama (Push Square, https://pushsquare.com/reviews/ps4/hitman_go_definitive_edition).",
+     "Side goals give most levels a second or third solution to find."
+    ],
+    "cons": [
+     "The first chapters are very easy and the difficulty ramps slowly (Push Square).",
+     "Some puzzles have one fixed answer, so they become trial and error (Push Square)."
+    ],
+    "versions": [
+     {
+      "name": "Hitman GO: Definitive Edition (PS4, PS Vita, PC)",
+      "platforms": [
+       "PS4",
+       "PS Vita",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All add-on content included, with updated visuals; released 23 February 2016 for about $8 (Engadget, https://www.engadget.com/2016/02/15/hitman-go-ps4-vita-pc-feb-23/).",
+       "Cross-buy and cross-save between PS4 and Vita (Engadget)."
+      ],
+      "cons": [
+       "On PS4 the d-pad sometimes moves 47 the wrong way on certain boards; the stick works (Push Square, https://pushsquare.com/reviews/ps4/hitman_go_definitive_edition)."
+      ],
+      "verdict": "The pick: the complete game in one purchase.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman GO (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The original 2014 release; touch controls suit moving pieces on a board."
+      ],
+      "cons": [
+       "Extra level packs were separate purchases, which the Definitive Edition includes."
+      ],
+      "verdict": "Fine on a phone if you can still find it; otherwise the Definitive Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 11157,
+    "best": {
+     "name": "Hitman World of Assassination (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The 2016 reboot, often called Hitman 1, returns to Blood Money's sandboxes at a much larger scale: a Paris fashion show, the Italian coastal town of Sapienza, Marrakesh, Bangkok, Colorado and Hokkaido, each built to be replayed many times. Mission Stories guide newcomers to set-piece kills, challenges and mastery levels unlock new starting points and gear, and a light story introduces the trilogy's plot about the shadowy Providence. The standalone game and its Game of the Year Edition were taken off sale in January 2023; it is now played only inside Hitman World of Assassination, whose base edition includes the GOTY content (IOI, https://ioi.dk/hitman/news/2023/hitman-3-to-become-world-of-assassination). See the Hitman 3 entry for the platform comparison.",
+    "pros": [
+     "Sapienza is one of the best levels in the series, with dozens of ways to reach two targets.",
+     "Mission Stories teach the sandbox without forcing a route."
+    ],
+    "cons": [
+     "Colorado, a militia camp where almost everyone is armed, is much less fun than the other locations.",
+     "Progress, unlocks and live content depend on IOI's servers."
+    ],
+    "versions": [
+     {
+      "name": "Hitman World of Assassination (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All Hitman 1 locations in the Hitman 3 engine, with unified progression and the Freelancer mode across the trilogy (GameSpot, https://gamespot.com/articles/hitman-3-has-officially-been-renamed-adds-new-freelancer-mode/1100-6510886/)."
+      ],
+      "cons": [
+       "Needs a connection for progression (see the Hitman 3 entry)."
+      ],
+      "verdict": "The pick, and the only one on sale.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman World of Assassination (Switch 2, PS VR2)",
+      "platforms": [
+       "Switch 2",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Portable or in VR; see the Hitman 3 entry for details."
+      ],
+      "cons": [
+       "Unstable frame rate on Switch 2; VR needs a paid add-on (see Hitman 3)."
+      ],
+      "verdict": "For Switch 2 or VR players.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman / Hitman: Game of the Year Edition (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Released as episodes through 2016; the GOTY Edition added the Patient Zero bonus campaign."
+      ],
+      "cons": [
+       "Removed from sale on all platforms in January 2023 (IOI, https://ioi.dk/hitman/news/2023/hitman-3-to-become-world-of-assassination).",
+       "Older engine without Hitman 3's later improvements."
+      ],
+      "verdict": "Superseded; existing owners keep access, and the content is in World of Assassination.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "An internet connection for progression, unlocks and live content.",
+    "tips": [
+     "Play each location's Mission Stories first: they show what the level can do and open areas you would not find otherwise (Push Square, https://www.pushsquare.com/guides/hitman-3-guide-tips-tricks-and-strategies).",
+     "Raising a location's mastery unlocks new starting points and items, so replaying a level is part of the design, not padding."
+    ]
+   },
+   {
+    "game_id": 99073,
+    "best": {
+     "name": "Hitman World of Assassination Deluxe Pack sniper maps (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sniper Assassin is Sniper Challenge's successor from Hitman 2: from a fixed perch, 47 (or a second player in co-op) eliminates a group of targets with a rifle against the clock, earning score for clean, unnoticed kills. It was a pre-order and bonus mode for Hitman 2 and its maps now live in World of Assassination; GameSpot lists the sniper maps in the paid $30 Deluxe Pack (https://gamespot.com/articles/hitman-3-has-officially-been-renamed-adds-new-freelancer-mode/1100-6510886/). A good extra, not a reason to buy on its own.",
+    "pros": [
+     "Short, replayable score attacks with hidden kill tricks on each map."
+    ],
+    "cons": [
+     "Very little content compared with the main game."
+    ],
+    "versions": [
+     {
+      "name": "Hitman World of Assassination Deluxe Pack sniper maps (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Part of the current game with its progression (GameSpot, https://gamespot.com/articles/hitman-3-has-officially-been-renamed-adds-new-freelancer-mode/1100-6510886/)."
+      ],
+      "cons": [
+       "Part of a $30 DLC pack, not the base game."
+      ],
+      "verdict": "The only current way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman 2 Sniper Assassin (PS4, Xbox One, PC, 2018)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, available early to Hitman 2 pre-order customers."
+      ],
+      "cons": [
+       "Tied to the standalone Hitman 2, which is no longer sold (IOI, https://ioi.dk/hitman/news/2023/hitman-3-to-become-world-of-assassination)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 103210,
+    "best": {
+     "name": "Hitman World of Assassination (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Hitman 2 (2018, not to be confused with 2002's Silent Assassin) continues the hunt for Providence with the same design and adds touches like hiding in crowds and foliage, picture-in-picture alerts and a visible weapon-concealment indicator. Its locations are among the trilogy's best: a Miami race track, a Colombian village, Mumbai, a Vermont suburb, an island auction and, with the expansion, New York and the Maldives. The standalone game was taken off sale in January 2023; it now lives inside Hitman World of Assassination, whose base edition includes Hitman 2's standard locations while the expansion locations come in the Deluxe Pack (IOI, https://ioi.dk/hitman/news/2023/hitman-3-to-become-world-of-assassination). See the Hitman 3 entry for the platform comparison.",
+    "pros": [
+     "Miami and Isle of Sgail rank among the series' best sandbox levels.",
+     "Crowds and foliage give more ways to stay hidden than in 2016."
+    ],
+    "cons": [
+     "The story is told through still-image cutscenes instead of full scenes.",
+     "The expansion locations cost extra in World of Assassination."
+    ],
+    "versions": [
+     {
+      "name": "Hitman World of Assassination (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Hitman 2's locations with Hitman 3's lighting, unified progression and Freelancer (GameSpot, https://gamespot.com/articles/hitman-3-has-officially-been-renamed-adds-new-freelancer-mode/1100-6510886/)."
+      ],
+      "cons": [
+       "Expansion locations need the $30 Deluxe Pack (IOI)."
+      ],
+      "verdict": "The pick, and the only one on sale.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman World of Assassination (Switch 2, PS VR2)",
+      "platforms": [
+       "Switch 2",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Portable or in VR; see Hitman 3."
+      ],
+      "cons": [
+       "Unstable frame rate on Switch 2; VR needs a paid add-on."
+      ],
+      "verdict": "For Switch 2 or VR players.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman 2 (PS4, Xbox One, PC, 2018)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Removed from sale in January 2023 (IOI, https://ioi.dk/hitman/news/2023/hitman-3-to-become-world-of-assassination)."
+      ],
+      "verdict": "Superseded; play its levels in World of Assassination.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "An internet connection for progression, unlocks and live content."
+   },
+   {
+    "game_id": 134595,
+    "best": {
+     "name": "Hitman World of Assassination (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Hitman 3 (2021) ends the Providence story with six locations, including a Dubai skyscraper, a murder-mystery manor in Dartmoor where 47 can pose as a detective, a Berlin club, and Chongqing, plus a more linear finale. On 26 January 2023 it was renamed Hitman World of Assassination and became the single home of the whole trilogy: the $70 base game holds Hitman 3 plus the Hitman 1 GOTY and Hitman 2 standard content, and a $30 Deluxe Pack adds the remaining DLC such as Seven Deadly Sins and Hitman 2's expansion (IOI, https://ioi.dk/hitman/news/2023/hitman-3-to-become-world-of-assassination). The update also brought Freelancer, a roguelite mode where 47 hunts a criminal syndicate across the trilogy's maps, building an arsenal he can lose (GameSpot, https://gamespot.com/articles/hitman-3-has-officially-been-renamed-adds-new-freelancer-mode/1100-6510886/). The PS5, Xbox Series and PC versions win: stable performance and every mode. The Switch 2 Signature Edition and PS VR2 support are good alternatives with clear costs.",
+    "pros": [
+     "Dartmoor's detective mission and Dubai's opening are among the best-designed levels in the series.",
+     "Freelancer gives the trilogy's maps lasting replay value after the campaign."
+    ],
+    "cons": [
+     "Six locations is fewer than its predecessors, and the finale is linear.",
+     "Progress, unlocks, Elusive Targets and most modes need IOI's servers."
+    ],
+    "versions": [
+     {
+      "name": "Hitman World of Assassination (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All three games, Freelancer, Contracts, Escalations and Elusive Targets in one install (IOI, https://ioi.dk/hitman/news/2023/hitman-3-to-become-world-of-assassination).",
+       "Hitman 3 owners got the upgrade free on every platform (IOI)."
+      ],
+      "cons": [
+       "Base game is $70, and the Deluxe Pack is another $30 for the remaining DLC (IOI)."
+      ],
+      "verdict": "The pick for almost everyone.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman World of Assassination - Signature Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Native port released 5 June 2025 with the whole trilogy, Freelancer, Elusive Target arcades and the Hitman 2 Expansion and Hitman 3 Deluxe content (IOI, https://ioi.dk/hitman/news/2025/signature-edition-launching-on-nintendo-switch-2).",
+       "Can be played offline, about 720p handheld and 1080p docked (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch-2/hitman-world-of-assassination-signature-edition)."
+      ],
+      "cons": [
+       "Frame rate swings between roughly 20 and 40fps in busy areas; a later patch added a 30fps cap (Nintendo World Report, https://nintendoworldreport.com/review/71387; Nintendo Life).",
+       "Online and offline progress are separate saves, and offline play does not track unlocks or offer the non-story modes (Nintendo World Report)."
+      ],
+      "verdict": "The way to play the trilogy portably; turn on the 30fps cap and stay online.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman World of Assassination with PS VR2",
+      "platforms": [
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Launched 27 March 2025 with the full campaign's 22 locations, dual wielding, motion controls and room-scale play (IOI, https://ioi.dk/hitman/news/2025/hitman-woa-launches-on-ps-vr2).",
+       "A $9.99 VR Access add-on for existing PS5 owners, or a $39.99 Part One VR2 Edition for newcomers (IOI)."
+      ],
+      "cons": [
+       "Needs PS VR2 and a paid add-on; the Part One edition does not include the whole trilogy."
+      ],
+      "verdict": "A fine second playthrough for PS VR2 owners.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman World of Assassination (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The same content as the current-generation version; on PS4 the original PS VR headset was supported (Road to VR, https://www.roadtovr.com/?p=111054)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than PS5 and Xbox Series."
+      ],
+      "verdict": "Fine on older hardware; upgrade if you can.",
+      "avoid": null
+     },
+     {
+      "name": "Hitman 3 - Cloud Version (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on the original Switch by streaming; a free demo tests your connection first (Nintendo Life, https://www.nintendolife.com/reviews/switch-eshop/hitman_3_-_cloud_version)."
+      ],
+      "cons": [
+       "Input lag, image blur and stutter depending on the connection; no offline play at all (Nintendo Life)."
+      ],
+      "verdict": "Only for Switch 1 owners with very good internet; the Switch 2 version replaces it.",
+      "avoid": "A streamed version that depends entirely on your connection and the service staying online."
+     }
+    ],
+    "skip": null,
+    "requires": "An internet connection for progression, unlocks and live content.",
+    "tips": [
+     "On Casual and Professional you can save anywhere, so experiment; Master difficulty allows only one save, so learn a level first (Push Square, https://www.pushsquare.com/guides/hitman-3-guide-tips-tricks-and-strategies).",
+     "Bring the items a plan needs in your loadout, such as poison or a lockpick, instead of searching for them on the map (Push Square).",
+     "On Switch 2, play online: offline progress is stored separately and does not count towards unlocks (Nintendo World Report, https://nintendoworldreport.com/review/71387)."
+    ]
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order (curated)",
+    "why": "The main games from Silent Assassin on, each in its recommended version, plus Hitman Go as an optional detour. Codename 47 is left out (Contracts reworks its best missions), as are Sniper Challenge, Sniper Assassin and the free-to-play mobile sniper games.",
+    "games": [
+     {
+      "game_id": 748,
+      "note": "Codename 47 is optional history; start here."
+     },
+     {
+      "game_id": 1049,
+      "note": null
+     },
+     {
+      "game_id": 1048,
+      "note": "Hitman HD Enhanced Collection on console; Reprisal for portable play."
+     },
+     {
+      "game_id": 530,
+      "note": "A more linear detour; Sniper Challenge comes with it on Steam."
+     },
+     {
+      "game_id": 6073,
+      "note": "Optional puzzle spin-off."
+     },
+     {
+      "game_id": 11157,
+      "note": "Inside Hitman World of Assassination."
+     },
+     {
+      "game_id": 103210,
+      "note": "Inside Hitman World of Assassination."
+     },
+     {
+      "game_id": 134595,
+      "note": "Then Freelancer, which uses the whole trilogy's maps."
+     }
+    ],
+    "preferred": true,
+    "preferred_why": "Each Hitman reworks the same idea and adds tools the next assumes, so going forward feels like steady progress and going backward feels like losing them. Silent Assassin establishes the sandbox and the Silent Assassin rating; Contracts tightens the levels; Blood Money adds accidents, notoriety and crowds; Absolution brings Instinct, crowd tech and player-made Contracts; the World of Assassination trilogy combines it all with huge, replayable levels, Mission Stories and mastery unlocks. Played the other way, the stiff controls and opaque suspicion of the 2000s games are hard to accept after the trilogy. The story also runs in this order, since Contracts' flashbacks frame jobs from before Silent Assassin but take place after it."
+   },
+   {
+    "kind": "newcomer",
+    "label": "Modern first",
+    "why": "For readers who want the best of the series without old controls: the trilogy in World of Assassination, then Blood Money, the one classic game that still feels close to it.",
+    "games": [
+     {
+      "game_id": 11157,
+      "note": "Start with the Hitman 1 locations in World of Assassination."
+     },
+     {
+      "game_id": 103210,
+      "note": null
+     },
+     {
+      "game_id": 134595,
+      "note": null
+     },
+     {
+      "game_id": 1048,
+      "note": "Reprisal's mini-map and Instinct make it an easier step back."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "In every Hitman, the best rating comes from killing only the target and leaving no witnesses or bodies; replaying a level once you know its routes is how the games are meant to be played."
+  ],
+  "fun_facts": [
+   "The two top Sniper Challenge players on the global leaderboard won a trip to visit IO Interactive in Copenhagen (Hitman Wiki, https://hitman.fandom.com/wiki/Hitman:_Sniper_Challenge)."
+  ],
+  "uncertain": [
+   "Current sale status of Codename 47, Silent Assassin, Contracts, Blood Money and Absolution on Steam and GOG was not confirmed: store pages exist, but the fetches were blocked.",
+   "Whether Absolution's Contracts mode was later restored in the HD Enhanced Collection, and whether its online servers still work on PS3, Xbox 360 and PC, was not checked.",
+   "The exact Sniper Assassin maps (Himmelstein, Hantu Port, Siberia) and which ones are in the World of Assassination base game versus the Deluxe Pack were not confirmed; GameSpot only says the sniper maps are in the Deluxe Pack.",
+   "Whether IOI later merged the Switch 2 version's separate online and offline saves was not confirmed; only a 30fps cap patch is reported.",
+   "Whether the Switch Hitman 3 Cloud Version received the World of Assassination upgrade, and whether it is still sold, was not confirmed.",
+   "The claim that Contracts remakes several Codename 47 missions comes from general knowledge of the series; the wiki page could not be fetched.",
+   "Whether the original mobile Hitman GO is still sold on iOS and Android was not checked.",
+   "Whether the Hitman HD Trilogy was sold digitally or is backward compatible on Xbox One was not checked.",
+   "Hitman: Sniper (2015) and Hitman Sniper: The Shadows (2021), free-to-play mobile games, were not researched and have no entries.",
+   "No IGN guide pages for Hitman turned up in searches, so tips come from Push Square, GameSpot, PC Gamer and the Hitman Forum."
+  ]
+ }
+]
