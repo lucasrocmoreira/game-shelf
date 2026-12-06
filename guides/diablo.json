@@ -1,0 +1,533 @@
+[
+ {
+  "format": 2,
+  "id": 2417,
+  "franchise": "Diablo",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Diablo is Blizzard's action role-playing series: you pick a class, descend through randomly generated dungeons, kill large numbers of demons and pick up loot that makes the next fight faster. Diablo (1996) set the template in a single town and a 16-level dungeon; Diablo II (2000) and its Lord of Destruction expansion opened it into four, then five, acts with skill trees and runewords; Diablo III (2012) moved to 3D, and its Reaper of Souls expansion and later patches rebuilt the loot game; Diablo IV (2023) is an always-online open world with seasons and two expansions, Vessel of Hatred (2024) and Lord of Hatred (2026). The stories are loosely connected: the Prime Evils Diablo, Mephisto and Baal return across the games, and Tyrael, Deckard Cain and Lilith carry threads between them. Diablo II lives on as Diablo II: Resurrected (2021), which received its first new class in 25 years in 2026 (https://news.xbox.com/en-us/2026/02/11/the-warlock-comes-to-diablo-ii-resurrected/). The free-to-play mobile and PC spin-off Diablo Immortal (2022) is the weak link.",
+  "evolution": [
+   {
+    "period": "1996-1998",
+    "title": "Tristram and the cathedral",
+    "text": "Diablo was a PC game built around one town and one dungeon. The Hellfire expansion (1997) was made by Synergistic Software, not Blizzard, and added a Monk class and new dungeons (https://wccftech.com/diablo-hellfire-expansion-comes-to-gog/). A PlayStation port in 1998 added couch co-op for two players (https://kotaku.com/the-first-time-diablo-came-to-consoles-1244014345)."
+   },
+   {
+    "period": "2000-2001",
+    "title": "Diablo II and Lord of Destruction",
+    "text": "Diablo II expanded the series into a multi-act journey across Sanctuary with skill trees, mercenaries, the Horadric Cube and Battle.net trading. Lord of Destruction added a fifth act and two classes and became the version everyone played."
+   },
+   {
+    "period": "2012-2018",
+    "title": "Diablo III, from rough launch to Eternal Collection",
+    "text": "Diablo III launched as always-online on PC and many players could not log in at all (Error 37). Blizzard removed its auction houses in March 2014, overhauled drops with Loot 2.0, and added the Crusader, Act V, Adventure mode and seasons with Reaper of Souls (https://www.gamespot.com/articles/how-diablo-3-went-from-disastrous-launch-to-a-hell-of-a-good-time/1100-6503426/). The console versions got a dodge roll, offline play and couch co-op (https://www.pcgamesn.com/diablo/diablo-3-console-slightly-better-pc-version-can-we-have-changes-our-version-please), and the Eternal Collection reached Switch in 2018."
+   },
+   {
+    "period": "2019-2022",
+    "title": "Preservation and a mobile detour",
+    "text": "The original Diablo returned for sale on GOG in 2019 with Hellfire included (https://news.blizzard.com/en-us/article/22887361/diablo-now-available-on-gog-com), Diablo II: Resurrected rebuilt Diablo II's visuals over the original game logic in 2021 (https://www.tweaktown.com/news/77944/diablo-2-remaster-lets-you-swap-to-classic-visuals-at-any-time/index.html), and Diablo Immortal launched on mobile and PC with heavily criticised monetisation (https://www.pcgamer.com/diablo-immortal-is-a-game-designed-to-exploit-your-love-of-diablo)."
+   },
+   {
+    "period": "2023-2026",
+    "title": "Diablo IV and the Hatred saga",
+    "text": "Diablo IV brought back the darker tone of the first two games in an always-online open world. Vessel of Hatred (2024) added the Spiritborn and the jungle of Nahantu (https://pushsquare.com/reviews/ps5/diablo-4-vessel-of-hatred); Lord of Hatred (April 2026) added the Paladin and Warlock and the region of Skovos (https://www.gameinformer.com/review/diablo-iv-lord-of-hatred/embrace-the-hate). In 2026 Diablo II: Resurrected reached Steam with the Reign of the Warlock DLC (https://www.gematsu.com/2026/02/diablo-ii-resurrected-now-available-for-steam-alongside-dlc-reign-of-the-warlock) and Diablo IV reached Switch 2 (https://www.icy-veins.com/d4/news/diablo-iv-arrives-on-nintendo-switch-2-on-september-15/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 125,
+   "why": "Diablo is short, sets up Tristram, Deckard Cain and the hero whose fate opens Diablo II, and its slow, careful dungeon crawling makes every later game's speed and convenience feel earned. Players who cannot get past its tank-like pace can start with Diablo II: Resurrected and lose little story."
+  },
+  "games": [
+   {
+    "game_id": 125,
+    "best": {
+     "name": "Diablo + Hellfire (GOG, PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Diablo (1996) is the root of the series: a hero arrives in Tristram and descends 16 levels through a cathedral, catacombs, caves and Hell to kill Diablo. Three classes, randomly generated levels and item affixes, a gloomy soundtrack and a slow walking pace make it much more of a horror dungeon crawl than its sequels. The only version sold today is on GOG, for $9.99, which includes both the original Battle.net-compatible release and a GOG-enhanced build with audio, resolution and compatibility fixes; the enhanced build plays online only over LAN and peer-to-peer. Blizzard also approved the unofficial Hellfire expansion as a free add-on with every GOG purchase (https://news.blizzard.com/en-us/article/22887361/diablo-now-available-on-gog-com). That is the version to buy. DevilutionX, a fan-made source port, is a popular way to run the same data files with quality-of-life options, but it is unofficial and needs the GOG files to work (https://github.com/glebm/devilutionX). The PlayStation port from 1998 adds couch co-op but looks and runs worse (https://www.gamespot.com/diablo/reviews/diablo-review-2545942/).",
+    "pros": [
+     "The town of Tristram and its 16-level descent make for a tight, self-contained campaign.",
+     "Matt Uelmen's soundtrack and the lighting give it the most oppressive mood in the series."
+    ],
+    "cons": [
+     "Characters walk slowly and there is no run button in the original release.",
+     "Inventory space, identification and town trips make it a lot of busywork by later standards."
+    ],
+    "versions": [
+     {
+      "name": "Diablo + Hellfire (GOG, PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the untouched Battle.net-compatible original and an enhanced build with resolution and refresh-rate scaling and audio fixes (https://news.blizzard.com/en-us/article/22887361/diablo-now-available-on-gog-com).",
+       "Hellfire, with its Monk class and new dungeons, is included at no extra cost (https://wccftech.com/diablo-hellfire-expansion-comes-to-gog/).",
+       "DRM-free, and its data files also work with the DevilutionX source port (https://github.com/glebm/devilutionX)."
+      ],
+      "cons": [
+       "The enhanced build cannot connect to Battle.net; online play there needs the original build (https://news.blizzard.com/en-us/article/22887361/diablo-now-available-on-gog-com).",
+       "Hellfire is not official Blizzard canon and its storyline is non-canonical (https://wccftech.com/diablo-hellfire-expansion-comes-to-gog/)."
+      ],
+      "verdict": "The version to play: legal, cheap and runs on modern Windows.",
+      "avoid": null
+     },
+     {
+      "name": "DevilutionX (fan source port, many platforms)",
+      "platforms": [
+       "Steam",
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Runs Diablo and Hellfire on Linux, macOS, Android, Switch, consoles and handhelds, with bug fixes, widescreen and optional health and XP bars (https://github.com/glebm/devilutionX)."
+      ],
+      "cons": [
+       "Not affiliated with or endorsed by Blizzard, and needs DIABDAT.MPQ from a CD or the GOG installer (https://github.com/glebm/devilutionX)."
+      ],
+      "verdict": "For GOG owners who want to play on another device or with modern conveniences; not a separate purchase.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Two-player couch co-op on one screen (https://kotaku.com/the-first-time-diablo-came-to-consoles-1244014345).",
+       "Quick health and mana buttons and a controller layout that fits the PC's commands onto the pad (https://www.gamespot.com/diablo/reviews/diablo-review-2545942/)."
+      ],
+      "cons": [
+       "Choppy animation, dropped frames, a closer camera and darker or washed-out graphics (https://www.gamespot.com/diablo/reviews/diablo-review-2545942/).",
+       "A save takes ten memory card blocks out of fifteen (https://kotaku.com/the-first-time-diablo-came-to-consoles-1244014345)."
+      ],
+      "verdict": "A curiosity for couch co-op on original hardware; out of print.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo in Diablo III's Darkening of Tristram event",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "A short nostalgic tribute inside Diablo III."
+      ],
+      "cons": [
+       "Not a version of the game: a tribute dungeon in Diablo III's engine and rules, not the original campaign."
+      ],
+      "verdict": "Play it as Diablo III content, not as a substitute for Diablo.",
+      "avoid": "It is an anniversary event, not Diablo."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "On GOG, use the enhanced build for solo play and the original build only if you want Battle.net games (https://news.blizzard.com/en-us/article/22887361/diablo-now-available-on-gog-com)."
+    ]
+   },
+   {
+    "game_id": 126,
+    "best": {
+     "name": "Diablo II: Resurrected with Reign of the Warlock (PC, PS5, Xbox Series)",
+     "platforms": [
+      "Steam",
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "Diablo II (2000) follows a mysterious wanderer, the hero of the first game possessed by Diablo, across deserts, jungles and Hell, with seven classes once the Lord of Destruction expansion (2001) adds a fifth act. Skill trees, mercenaries, runewords and the Horadric Cube made it the game the genre still measures itself against. Diablo II: Resurrected (2021) keeps the original game running underneath and draws new 3D visuals on top, up to 4K and 60 frames per second on console and 144Hz on PC, with a button that switches back to the original graphics at any moment (https://www.tweaktown.com/news/77944/diablo-2-remaster-lets-you-swap-to-classic-visuals-at-any-time/index.html). It adds a shared stash and automatic gold pickup (https://www.techradar.com/reviews/diablo-2-resurrected-review), controller support, offline play, ladder seasons and cross-progression through Battle.net (https://news.blizzard.com/en-us/article/23722094/bringing-the-original-diablo-ii-experience-to-console). In February 2026 Reign of the Warlock added the Warlock class, an endgame overhaul with Terror Zone changes and a Colossal Ancients fight, a loot filter and more stash tabs, and the game came to Steam; the Infernal Edition bundles everything (https://news.xbox.com/en-us/2026/02/11/the-warlock-comes-to-diablo-ii-resurrected/); (https://www.gematsu.com/2026/02/diablo-ii-resurrected-now-available-for-steam-alongside-dlc-reign-of-the-warlock). Resurrected is clearly the version to play; the original only matters for its 800x600 look, which Resurrected can show anyway.",
+    "pros": [
+     "Runewords, the Horadric Cube and deep skill trees give it a loot and build game that still holds up.",
+     "Five acts with very different settings, from the Rogue Encampment to Mount Arreat."
+    ],
+    "cons": [
+     "Skill points are scarce and respecs are limited, so a poorly planned build can stall in later difficulties (https://www.gamespot.com/articles/diablo-2-resurrected-tips-what-you-should-know-before-playing/1100-6496440/).",
+     "Stamina, inventory juggling and dropping your gear on death feel harsh today."
+    ],
+    "versions": [
+     {
+      "name": "Diablo II: Resurrected with Reign of the Warlock (PC, PS5, Xbox Series)",
+      "platforms": [
+       "Steam",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "New visuals up to 4K and 60 frames per second on console, toggleable back to the original look at any time (https://www.tweaktown.com/news/77944/diablo-2-remaster-lets-you-swap-to-classic-visuals-at-any-time/index.html).",
+       "Shared stash and auto gold pickup (https://www.techradar.com/reviews/diablo-2-resurrected-review); offline play and cross-progression (https://news.blizzard.com/en-us/article/23722094/bringing-the-original-diablo-ii-experience-to-console).",
+       "Reign of the Warlock adds an eighth class, a loot filter, gem, material and rune stash tabs and a reworked endgame (https://news.xbox.com/en-us/2026/02/11/the-warlock-comes-to-diablo-ii-resurrected/)."
+      ],
+      "cons": [
+       "The underlying game still runs at 25 frames per second, with the original's bugs and mechanics intact (https://www.tweaktown.com/news/77944/diablo-2-remaster-lets-you-swap-to-classic-visuals-at-any-time/index.html).",
+       "Reign of the Warlock is a $24.99 add-on unless you buy the $39.99 Infernal Edition (https://www.gematsu.com/2026/02/diablo-ii-resurrected-now-available-for-steam-alongside-dlc-reign-of-the-warlock)."
+      ],
+      "verdict": "The version to play; buy the Infernal Edition if starting fresh.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo II: Resurrected (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with the same content, and Reign of the Warlock is sold on the eShop (https://www.nintendolife.com/news/2026/02/diablo-ii-resurrected-announces-new-warlock-class-and-its-available-today)."
+      ],
+      "cons": [
+       "30 frames per second at around 900p docked and 720p handheld, dropping as low as 480p handheld (https://www.nintendolife.com/news/2021/10/digital-foundry-gives-its-verdict-on-diablo-ii-resurrected-on-switch)."
+      ],
+      "verdict": "The portable choice; a competent port by Digital Foundry's measure.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo II: Resurrected (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same game and DLC on last-generation consoles (https://www.gematsu.com/2026/02/diablo-ii-resurrected-now-available-for-steam-alongside-dlc-reign-of-the-warlock)."
+      ],
+      "cons": [
+       "Lower visual targets than the PS5 and Xbox Series versions."
+      ],
+      "verdict": "Fine if that is the console you have; cross-progression lets you move up later.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo II + Lord of Destruction (PC, 2000-2001)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release; Resurrected even accepts its old single-player saves (https://www.techradar.com/reviews/diablo-2-resurrected-review)."
+      ],
+      "cons": [
+       "800x600 at most, no shared stash, manual gold pickup and no controller support; Resurrected's legacy mode already shows these visuals."
+      ],
+      "verdict": "Only for low-end PCs or mods built for the original.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Store gold in the stash and keep spare gear there: when you die you respawn in town without your equipment (https://www.gamespot.com/articles/diablo-2-resurrected-tips-what-you-should-know-before-playing/1100-6496440/).",
+     "Runewords only work in grey (normal) socketed items, and the runes must go in the right order (https://www.gamespot.com/articles/diablo-2-resurrected-tips-what-you-should-know-before-playing/1100-6496440/).",
+     "Hire a mercenary from Kashya in Act I and give them gear; kill Fallen Shamans first, since they revive other Fallen (https://www.gamespot.com/articles/diablo-2-resurrected-tips-what-you-should-know-before-playing/1100-6496440/).",
+     "Offline characters cannot join the ladder, so choose online play from the start if seasons interest you (https://news.blizzard.com/en-us/article/23722094/bringing-the-original-diablo-ii-experience-to-console)."
+    ],
+    "fun_facts": [
+     "Resurrected is a new renderer over the original code: the game logic still ticks at 25 frames per second while the new graphics interpolate between frames (https://www.tweaktown.com/news/77944/diablo-2-remaster-lets-you-swap-to-classic-visuals-at-any-time/index.html).",
+     "The Warlock is the first new Diablo II class since Lord of Destruction in 2001 (https://news.xbox.com/en-us/2026/02/11/the-warlock-comes-to-diablo-ii-resurrected/)."
+    ]
+   },
+   {
+    "game_id": 120,
+    "best": {
+     "name": "Diablo III: Eternal Collection (PS4, Xbox One)",
+     "platforms": [
+      "PS4",
+      "Xbox One"
+     ]
+    },
+    "why": "Diablo III (2012) returns to Sanctuary twenty years after Diablo II, when a falling star lands in New Tristram, and moves the series to 3D with fast, physics-heavy combat and freely swappable skills. Its PC launch was always online, players were locked out by Error 37, and the real-money auction house warped the loot game until Blizzard removed it in March 2014 and rebuilt drops with Loot 2.0; Reaper of Souls then added the Crusader, Act V, Adventure mode and seasons (https://www.gamespot.com/articles/how-diablo-3-went-from-disastrous-launch-to-a-hell-of-a-good-time/1100-6503426/). The Eternal Collection bundles the base game, Reaper of Souls and the Necromancer. The console versions are the better way to play: they add a dodge on the right stick, can be played offline, support couch co-op on one screen and give each player their own loot when playing online (https://www.pcgamesn.com/diablo/diablo-3-console-slightly-better-pc-version-can-we-have-changes-our-version-please). The PS4 and Xbox One editions run best of the console versions; the Switch version runs at 60 frames per second with muddier textures (https://www.gamespot.com/articles/diablo-3-on-switch-is-a-new-and-exciting-way-to-pl/1100-6461252/). Pick PC only if you want mouse controls and play online anyway.",
+    "pros": [
+     "Fast, readable combat with skills that can be swapped freely, so experimenting costs nothing.",
+     "Adventure mode and Greater Rifts give a deep endgame once the campaign is done (https://www.gamespot.com/articles/how-diablo-3-went-from-disastrous-launch-to-a-hell-of-a-good-time/1100-6503426/)."
+    ],
+    "cons": [
+     "The story is told in a brighter, more cartoonish style than the other games, with a weak script.",
+     "The campaign is a long run-up to the real game, which starts in Adventure mode."
+    ],
+    "versions": [
+     {
+      "name": "Diablo III: Eternal Collection (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Base game, Reaper of Souls and Necromancer in one package.",
+       "Offline play, a dodge on the right stick and couch co-op on one screen (https://www.pcgamesn.com/diablo/diablo-3-console-slightly-better-pc-version-can-we-have-changes-our-version-please).",
+       "Fewer junk drops than PC and a separate loot pool for each online player (https://www.pcgamesn.com/diablo/diablo-3-console-slightly-better-pc-version-can-we-have-changes-our-version-please)."
+      ],
+      "cons": [
+       "Delayed spells such as Blizzard and Meteor are harder to aim without a cursor (https://www.pcgamesn.com/diablo/diablo-3-console-slightly-better-pc-version-can-we-have-changes-our-version-please)."
+      ],
+      "verdict": "The version to play, alone or with friends on one couch; it also runs on PS5 and Xbox Series through backward compatibility.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo III: Eternal Collection (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "60 frames per second docked and handheld, at 960p and 720p (https://www.gamespot.com/articles/diablo-3-on-switch-is-a-new-and-exciting-way-to-pl/1100-6461252/).",
+       "Four-player couch co-op, plus local wireless play between Switch systems (https://www.theaureview.com/games/games-review-diablo-iii-eternal-collection-switch-2018-is-an-elegant-deeply-satisfying-couch-co-op-experience/); (https://www.gamespot.com/articles/diablo-3-on-switch-is-a-new-and-exciting-way-to-pl/1100-6461252/).",
+       "Exclusive Ganondorf armour transmogs, a Triforce portrait and a Cucco pet (https://www.gamespot.com/articles/diablo-3-on-switch-is-a-new-and-exciting-way-to-pl/1100-6461252/)."
+      ],
+      "cons": [
+       "Muddier textures than the other versions (https://www.gamespot.com/articles/diablo-3-on-switch-is-a-new-and-exciting-way-to-pl/1100-6461252/).",
+       "Prerendered cutscenes forced surround sound, burying dialogue on stereo setups at the time of review (https://www.theaureview.com/games/games-review-diablo-iii-eternal-collection-switch-2018-is-an-elegant-deeply-satisfying-couch-co-op-experience/)."
+      ],
+      "verdict": "The portable choice, and close to the PS4 version in play.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo III + Reaper of Souls (PC, Battle.net)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Mouse aiming for ground-targeted skills and the largest seasonal community."
+      ],
+      "cons": [
+       "Always online, even alone; at launch this locked players out of single-player (https://www.gamespot.com/articles/how-diablo-3-went-from-disastrous-launch-to-a-hell-of-a-good-time/1100-6503426/).",
+       "No dodge, no couch co-op and more junk loot than console (https://www.pcgamesn.com/diablo/diablo-3-console-slightly-better-pc-version-can-we-have-changes-our-version-please)."
+      ],
+      "verdict": "For mouse-and-keyboard players who will play seasons online.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo III (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Introduced the console dodge, offline play and couch co-op (https://www.pcgamesn.com/diablo/diablo-3-console-slightly-better-pc-version-can-we-have-changes-our-version-please)."
+      ],
+      "cons": [
+       "Older hardware, and superseded by the Eternal Collection on every count."
+      ],
+      "verdict": "Only on old hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Once you finish the campaign, Adventure mode is where the game opens up; seasons give fresh characters and exclusive rewards every few months (https://www.gamespot.com/articles/how-diablo-3-went-from-disastrous-launch-to-a-hell-of-a-good-time/1100-6503426/).",
+     "On console, a character can be copied to a USB stick and played on a friend's system (https://www.pcgamesn.com/diablo/diablo-3-console-slightly-better-pc-version-can-we-have-changes-our-version-please)."
+    ],
+    "fun_facts": [
+     "Blizzard closed both the real-money and gold auction houses on March 18, 2014, saying they undermined loot hunting (https://www.gamespot.com/articles/how-diablo-3-went-from-disastrous-launch-to-a-hell-of-a-good-time/1100-6503426/)."
+    ]
+   },
+   {
+    "game_id": 125165,
+    "best": {
+     "name": "Diablo IV with Lord of Hatred (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Diablo IV (2023) pits the player against Lilith, daughter of Mephisto, across an open, shared world with a darker, grimmer tone close to Diablo II. It is always online on every platform, with seasons, other players in the world and a level-scaling open map. Vessel of Hatred (2024) continued the story into the jungle of Nahantu, added the Spiritborn class, mercenaries and a Dark Citadel raid (https://pushsquare.com/reviews/ps5/diablo-4-vessel-of-hatred). Lord of Hatred (April 28, 2026) concludes the saga against Mephisto in Skovos, adds the Paladin and Warlock, talismans, War Plans endgame playlists and a level cap of 70, and Game Informer scored it 8.5 (https://www.gameinformer.com/review/diablo-iv-lord-of-hatred/embrace-the-hate). The Lord of Hatred Standard Edition includes Vessel of Hatred (https://store.playstation.com/product/UP0002-PPSA02442_00-D4LOHSTANDARD000), so the base game plus Lord of Hatred gets you everything. On PlayStation the game supports two-player couch co-op, cross-play and cross-progression (https://www.playstation.com/en-sg/games/diablo-iv/?$3200px$). PS5, Xbox Series and PC are the versions to pick; the Switch 2 port is portable but limited to 30 or 40 frames per second (https://nintendolife.com/news/2026/09/diablo-iv-switch-2-performance-and-resolution-officially-revealed).",
+    "pros": [
+     "The darkest tone since Diablo II, with a strong campaign and cinematics.",
+     "Two expansions and seasons give it the most classes and endgame of any Diablo, with eight classes after Lord of Hatred."
+    ],
+    "cons": [
+     "Always online, even alone; there is no offline mode on any platform (https://store.playstation.com/product/UP0002-PPSA02442_00-D4LOHSTANDARD000).",
+     "Base classes feel weaker next to the Spiritborn and the newer classes (https://pushsquare.com/reviews/ps5/diablo-4-vessel-of-hatred)."
+    ],
+    "versions": [
+     {
+      "name": "Diablo IV with Lord of Hatred (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Both expansions, with the Spiritborn, Paladin and Warlock (https://www.gameinformer.com/review/diablo-iv-lord-of-hatred/embrace-the-hate); (https://store.playstation.com/product/UP0002-PPSA02442_00-D4LOHSTANDARD000).",
+       "Couch co-op for two on console, cross-play and cross-progression (https://www.playstation.com/en-sg/games/diablo-iv/?$3200px$).",
+       "A PS5 Pro enhanced version (https://store.playstation.com/product/UP0002-PPSA02442_00-D4LOHSTANDARD000)."
+      ],
+      "cons": [
+       "Online required, plus PS Plus for online play on PlayStation (https://store.playstation.com/product/UP0002-PPSA02442_00-D4LOHSTANDARD000)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo IV: Age of Hatred Collection (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The base game with both expansions, playable handheld, released September 15, 2026 (https://www.icy-veins.com/d4/news/diablo-iv-arrives-on-nintendo-switch-2-on-september-15/); (https://nintendoworldreport.com/review/77805/diablo-iv-age-of-hatred-collection-switch-2-review).",
+       "Quality mode at 30 frames per second or Performance mode at 40, at 1080p handheld (https://nintendolife.com/news/2026/09/diablo-iv-switch-2-performance-and-resolution-officially-revealed).",
+       "Progress carries over through Battle.net (https://nintendoworldreport.com/review/77805/diablo-iv-age-of-hatred-collection-switch-2-review)."
+      ],
+      "cons": [
+       "Enemy pop-in and slowed animation in busy fights; the always-online requirement rules out sleep mode (https://nintendoworldreport.com/review/77805/diablo-iv-age-of-hatred-collection-switch-2-review).",
+       "Docked Performance mode needs a 120Hz display (https://nintendolife.com/news/2026/09/diablo-iv-switch-2-performance-and-resolution-officially-revealed)."
+      ],
+      "verdict": "For handheld play; the reviewer found it serviceable rather than the best way to play.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo IV (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Full game, and Lord of Hatred is sold on PS4 too (https://store.playstation.com/product/UP0002-PPSA02442_00-D4LOHSTANDARD000)."
+      ],
+      "cons": [
+       "Older hardware than the PS5 and Xbox Series versions."
+      ],
+      "verdict": "Fine if that is the console you have; cross-progression lets you move up later.",
+      "avoid": null
+     },
+     {
+      "name": "Diablo IV, base game only (2023)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The complete Lilith campaign on its own."
+      ],
+      "cons": [
+       "Five classes only, and the story continues into both expansions (https://www.gameinformer.com/review/diablo-iv-lord-of-hatred/embrace-the-hate)."
+      ],
+      "verdict": "Start here, but buy Lord of Hatred to finish the story.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "A permanent internet connection and a Battle.net account; PS Plus for online play on PlayStation (https://store.playstation.com/product/UP0002-PPSA02442_00-D4LOHSTANDARD000).",
+    "tips": [
+     "Do the priority (white) quests early: they unlock new vendors and the mount; finishing a dungeon unlocks the Occultist faster than reaching level 25 (https://www.gameinformer.com/2023/06/05/diablo-iv-9-spoiler-free-beginner-tips).",
+     "Drink elixirs freely, each gives bonus experience, and raise each region's Renown to level 2 for extra potion capacity (https://www.gameinformer.com/2023/06/05/diablo-iv-9-spoiler-free-beginner-tips).",
+     "Buy Lord of Hatred rather than Vessel of Hatred: its Standard Edition includes the first expansion (https://store.playstation.com/product/UP0002-PPSA02442_00-D4LOHSTANDARD000)."
+    ]
+   },
+   {
+    "game_id": 111651,
+    "best": {
+     "name": "Diablo Immortal (Mobile, PC)",
+     "platforms": [
+      "Mobile",
+      "Steam"
+     ]
+    },
+    "why": "Diablo Immortal (2022) is a free-to-play action role-playing game co-developed with NetEase for phones and PC. The moment-to-moment combat resembles Diablo III, but its endgame revolves around Legendary Gems that drop from Elder Rifts, whose odds are improved with Crests bought for real money, and PC Gamer called its fun parts money extraction devices (https://www.pcgamer.com/diablo-immortal-is-a-game-designed-to-exploit-your-love-of-diablo). The PC version is a mobile port with big buttons, few graphics options and a tight camera (https://www.pcgamer.com/diablo-immortal-is-a-game-designed-to-exploit-your-love-of-diablo). There is one game on both platforms with shared progress; play it on a phone if at all.",
+    "pros": [
+     "Combat that plays like a pocket Diablo III, free to start."
+    ],
+    "cons": [
+     "Endgame progress is built around paid Crests for Elder Rifts (https://www.pcgamer.com/diablo-immortal-is-a-game-designed-to-exploit-your-love-of-diablo).",
+     "Levelling slows sharply after about level 35 to push repeated dungeons and the battle pass (https://www.pcgamer.com/diablo-immortal-is-a-game-designed-to-exploit-your-love-of-diablo)."
+    ],
+    "versions": [
+     {
+      "name": "Diablo Immortal (Mobile, PC)",
+      "platforms": [
+       "Mobile",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "One game on both platforms; the phone is what it was designed for.",
+      "avoid": null
+     }
+    ],
+    "skip": "Its monetisation shapes the whole endgame and it adds little to the main story; the four main games cover everything that matters.",
+    "requires": "A permanent internet connection."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Diablo shows the series at its slowest and most atmospheric and introduces the hero whose fall starts Diablo II. Diablo II: Resurrected adds skill trees, runewords and acts, plus modern conveniences like a shared stash. Diablo III speeds the combat up, frees skill choices and shows what Adventure mode and seasons can do. Diablo IV brings the dark tone back in an open world and ends the Hatred story across its two expansions. Each step removes friction the previous game had, so playing in order makes each change felt.",
+    "why": "The four main games, oldest first.",
+    "games": [
+     {
+      "game_id": 125,
+      "note": "GOG version, with Hellfire as an optional extra."
+     },
+     {
+      "game_id": 126,
+      "note": "Diablo II: Resurrected, with Lord of Destruction included."
+     },
+     {
+      "game_id": 120,
+      "note": "Eternal Collection on console."
+     },
+     {
+      "game_id": 125165,
+      "note": "Play the base game, then Vessel of Hatred and Lord of Hatred."
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Same as release order: each main game is set years after the previous one. Hellfire's storyline is non-canonical.",
+    "games": [
+     {
+      "game_id": 125,
+      "note": null
+     },
+     {
+      "game_id": 126,
+      "note": null
+     },
+     {
+      "game_id": 120,
+      "note": null
+     },
+     {
+      "game_id": 125165,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Diablo II: Resurrected, Diablo III on PC and Diablo IV all need a Battle.net account; Diablo on GOG does not (https://news.blizzard.com/en-us/article/22887361/diablo-now-available-on-gog-com)."
+  ],
+  "fun_facts": [
+   "Hellfire was made by Synergistic Software rather than Blizzard, yet Blizzard approved its inclusion with every GOG copy of Diablo (https://wccftech.com/diablo-hellfire-expansion-comes-to-gog/)."
+  ],
+  "uncertain": [
+   "Whether the original Diablo II and Lord of Destruction are still sold digitally by Blizzard was not checked.",
+   "Whether the PS3 and Xbox 360 versions of Diablo III got Reaper of Souls (Ultimate Evil Edition) and whether they lack the Necromancer was not confirmed.",
+   "Whether Diablo IV on Switch 2 and Xbox supports couch co-op was not confirmed; the PlayStation listing confirms two local players, while Nintendo World Report's profile lists one local player on Switch 2.",
+   "Diablo II: Resurrected couch co-op on console was not confirmed either way.",
+   "Whether Diablo III's Eternal Collection has PS5 or Xbox Series enhancements beyond backward compatibility was not checked.",
+   "The Switch 2 edition of Diablo IV's exact contents and price, and whether Diablo II: Resurrected or Diablo III have Switch 2 Editions, were not confirmed.",
+   "Diablo Immortal's place in the timeline (between Diablo II and III) and its current state were not checked."
+  ]
+ }
+]
