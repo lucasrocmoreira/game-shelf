@@ -1,0 +1,418 @@
+[
+{
+"id": 1386,
+"franchise": "Dead Space",
+"written_by": "Claude",
+"written_on": "2026-12-06",
+"summary": "Dead Space is EA's science-fiction survival horror series, made by Visceral Games (originally EA Redwood Shores). Engineer Isaac Clarke fights Necromorphs, reanimated corpses created by alien Markers, first aboard the mining ship USG Ishimura (Dead Space, 2008), then on the Sprawl space station (Dead Space 2, 2011) and finally on the ice planet Tau Volantis (Dead Space 3, 2013). The core idea never changes: shoot off limbs rather than heads, with tools such as the Plasma Cutter, Stasis and Kinesis, and with all information shown on Isaac's suit rather than on a menu. Two spin-offs fill in the story around the first game: Dead Space: Extraction, a Wii rail shooter later ported to PS3 with Move support, and the motion-comic puzzle game Dead Space: Ignition. After Visceral closed in 2017 the series lay dormant until Motive Studio's 2023 remake of the first game for PS5, Xbox Series and PC, which is now the best way to start.",
+"evolution": [
+{
+"period": "2008-2010",
+"title": "The Ishimura and its prequels",
+"text": "The 2008 original set the template: limb-cutting combat, a diegetic interface and a single derelict ship. Its PC version has a VSync option that halves the frame rate and poor mouse input that needs community fixes (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space). Extraction told the events leading up to it as a Wii rail shooter, later rereleased in HD with PlayStation Move support on PS3 (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review)."
+},
+{
+"period": "2011-2013",
+"title": "Bigger, louder sequels",
+"text": "Dead Space 2 gave Isaac a voice, zero-gravity flight and a city-sized station, plus a versus multiplayer mode whose servers EA closed in 2023 (PC Gamer, https://www.pcgamer.com/electronic-arts-is-closing-the-servers-for-even-more-old-games-including-dead-space-2-crysis-3-and-mirrors-edge-catalyst/). Dead Space 3 leaned into action, drop-in co-op, weapon crafting and paid resource packs (Destructoid, https://www.destructoid.com/reviews/review-dead-space-3/); its Awakened DLC is the series' real ending to date (Digital Trends, https://www.digitaltrends.com/gaming/dead-space-3-awakened-dlc-review/)."
+},
+{
+"period": "2023-today",
+"title": "The remake",
+"text": "Motive's remake of the first game rebuilt the Ishimura in the Frostbite engine, voiced Isaac, added zero-gravity flight, side quests and an alternate ending (PC Gamer, https://www.pcgamer.com/dead-space-remake-new-stuff). The trilogy and Ignition are on Xbox Game Pass Ultimate and EA Play (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/). No remake of Dead Space 2 or 3 has been announced as of December 2026."
+}
+],
+"where_to_start": {
+"game_id": 159119,
+"why": "The 2023 remake tells the first game's story with the sequels' zero-gravity flight and a voiced Isaac, so it leads naturally into Dead Space 2, and it is the most approachable game in the series."
+},
+"format": 2,
+"games": [
+{
+"game_id": 37,
+"best": {"name": "Dead Space (2023 remake, PS5, Xbox Series X)", "platforms": ["PS5", "Xbox Series"]},
+"why": "Isaac Clarke arrives on the planet-cracking ship USG Ishimura to repair it and finds the crew turned into Necromorphs. The 2008 game is a tight, linear survival horror game in the Resident Evil 4 mould, built around cutting off limbs, managing scarce ammunition and a health bar drawn on Isaac's spine. It exists in two forms. The 2008 original came out on PS3, Xbox 360 and PC. The PC version is still sold on Steam, GOG and Origin and included with EA Play on Steam, but its in-game VSync caps the frame rate at half the monitor's refresh rate (30 in windowed mode), mouse input suffers from heavy acceleration that gets worse above 60 frames per second, and the controller has large analog dead zones; PCGamingWiki recommends disabling the in-game VSync, forcing it in the driver and installing a community mouse fix (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space). The console version is on Xbox Game Pass Ultimate and EA Play (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/). Motive's 2023 remake for PS5, Xbox Series and PC rebuilds the whole ship: Isaac now speaks, Elizabeth Cross becomes a full character, zero-gravity sections let you fly freely and their puzzles and boss fights were redesigned for it, a peeling system shows flesh and bone being stripped from enemies, three side quests were added, and twelve Marker fragments unlock an alternate ending on New Game Plus (PC Gamer, https://www.pcgamer.com/dead-space-remake-new-stuff). Digital Foundry found the PS5 version the best console version: a stable 60 frames per second at around 1440p in performance mode, or 4K at 30 in quality mode, after a patch fixed variable rate shading artefacts (Push Square, https://pushsquare.com/news/2023/02/dead-space-ps5-is-best-in-class-according-to-digital-foundry-analysis). Xbox Series X matches PS5, while Series S has no ray tracing and a dynamic 1440p (Wccftech, https://wccftech.com/dead-space-remake-comparison-ps5-pc-xbox/). The PC version looks best but Digital Foundry found it marred by repeatable traversal stutter of up to 150 milliseconds and imperfect shader precompilation (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review). The remake on PS5 or Series X in performance mode is the version to play; the 2008 original is still worth a look for its stranger, lonelier silent Isaac, but it does not need to be played as well.",
+"pros": [
+"The Ishimura is a single, connected ship that you learn deck by deck, with a tram tying it together.",
+"Dismemberment combat turns every weapon into a precision tool and makes the Plasma Cutter one of the best starting guns in the genre.",
+"No menus or HUD outside Isaac's suit and holograms, which keeps the tension unbroken."
+],
+"cons": [
+"Objective structure leans on fetch quests: fix this, refuel that, across the same decks.",
+"Few enemy types compared with the sequels."
+],
+"versions": [
+{
+"name": "Dead Space (2023 remake, PS5, Xbox Series X)",
+"platforms": ["PS5", "Xbox Series"],
+"best": true,
+"pros": [
+"A stable 60 frames per second around 1440p in performance mode on PS5 (Push Square, https://pushsquare.com/news/2023/02/dead-space-ps5-is-best-in-class-according-to-digital-foundry-analysis); Series X matches PS5 (Wccftech, https://wccftech.com/dead-space-remake-comparison-ps5-pc-xbox/).",
+"Voiced Isaac, free zero-gravity flight, redesigned puzzles and bosses, three new side quests and an alternate ending (PC Gamer, https://www.pcgamer.com/dead-space-remake-new-stuff).",
+"Less traversal stutter than the PC version (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review)."
+],
+"cons": [
+"At launch, variable rate shading caused heavy pixelation in dark areas on PS5 until a patch (Push Square, https://pushsquare.com/news/2023/02/dead-space-ps5-is-best-in-class-according-to-digital-foundry-analysis).",
+"Quality mode is limited to 30 frames per second (Push Square, https://pushsquare.com/news/2023/02/dead-space-ps5-is-best-in-class-according-to-digital-foundry-analysis)."
+],
+"verdict": "The version to play, in performance mode.",
+"avoid": null
+},
+{
+"name": "Dead Space (2023 remake, PC)",
+"platforms": ["Steam"],
+"best": false,
+"pros": [
+"The best image quality of all versions, with DLSS preferred over FSR (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review); (Wccftech, https://wccftech.com/dead-space-remake-comparison-ps5-pc-xbox/)."
+],
+"cons": [
+"Traversal stutter at every map boundary, up to 150 milliseconds on a Core i9 12900K, and shader precompilation that misses some shaders (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review).",
+"VRAM flushes at 4K on 10GB cards (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review)."
+],
+"verdict": "Fine on a strong PC if occasional hitches do not bother you; Digital Foundry suggests dynamic resolution and medium lighting and shadows.",
+"avoid": null
+},
+{
+"name": "Dead Space (2023 remake, Xbox Series S)",
+"platforms": ["Xbox Series"],
+"best": false,
+"pros": [
+"The full remake on the cheapest current console."
+],
+"cons": [
+"No ray tracing and a dynamic 1440p with variable rate shading (Wccftech, https://wccftech.com/dead-space-remake-comparison-ps5-pc-xbox/)."
+],
+"verdict": "Acceptable if it is your only current console.",
+"avoid": null
+},
+{
+"name": "Dead Space (2008, PC)",
+"platforms": ["Steam"],
+"best": false,
+"pros": [
+"The original game with a silent Isaac, still sold on Steam, GOG and Origin and included with EA Play on Steam (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space).",
+"Supports widescreen and 4K (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space)."
+],
+"cons": [
+"In-game VSync halves the frame rate, mouse input has strong acceleration that worsens above 60 frames per second, and very high frame rates can break doors, hair physics and zero-gravity landings (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space).",
+"Large analog dead zones on controllers (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space)."
+],
+"verdict": "For players who want the 2008 original: turn off in-game VSync, force it in the driver, cap at 60 and install the mouse fix PCGamingWiki links.",
+"avoid": null
+},
+{
+"name": "Dead Space (2008, PS3, Xbox 360)",
+"platforms": ["PS3", "Xbox 360"],
+"best": false,
+"pros": [
+"No mouse or frame pacing fixes needed; the Xbox 360 version is on Xbox Game Pass Ultimate and EA Play (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/)."
+],
+"cons": [
+"Runs at the lower resolutions of its generation, with none of the remake's additions."
+],
+"verdict": "The easy way to see the original on an Xbox through backward compatibility.",
+"avoid": null
+}
+],
+"skip": null,
+"tips": [
+"Shoot limbs, not heads: Necromorphs keep coming without a head, and Stasis slows them so you can aim for the joints (GamesRadar+, https://www.gamesradar.com/dead-space-tips).",
+"Stomp fallen enemies and check containers marked by lights: green glows are credits and white ones ammo or health (GamesRadar+, https://www.gamesradar.com/dead-space-tips).",
+"Put some upgrade nodes into a second weapon so you have a backup when Plasma Cutter ammo runs low, and sell or store surplus supplies rather than hoarding them (GamesRadar+, https://www.gamesradar.com/dead-space-tips)."
+],
+"fun_facts": [],
+"requires": null
+},
+{
+"game_id": 159119,
+"best": {"name": "Dead Space (2023 remake, PS5, Xbox Series X)", "platforms": ["PS5", "Xbox Series"]},
+"why": "Motive Studio's 2023 remake of the first Dead Space, built in Frostbite for PS5, Xbox Series and PC. It keeps the 2008 story and the Ishimura's layout but makes the ship one seamless space, gives Isaac a voice and a bigger role to Elizabeth Cross, adds free zero-gravity flight with redesigned puzzles and bosses, a peeling system that shows the damage you deal, three side quests, and an alternate ending unlocked by twelve Marker fragments on New Game Plus (PC Gamer, https://www.pcgamer.com/dead-space-remake-new-stuff). See the Dead Space (2008) entry for the full comparison: in short, PS5 and Xbox Series X run at a stable 60 frames per second around 1440p in performance mode (Push Square, https://pushsquare.com/news/2023/02/dead-space-ps5-is-best-in-class-according-to-digital-foundry-analysis), Series S drops ray tracing (Wccftech, https://wccftech.com/dead-space-remake-comparison-ps5-pc-xbox/), and PC looks best but suffers traversal stutter (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review). It replaces the original as the place to start the series.",
+"pros": [
+"The redesigned zero-gravity sections and boss fights are better than the 2008 ones.",
+"Voicing Isaac links the story to Dead Space 2, where he already speaks.",
+"The new side quests flesh out Nicole and the crew without padding the main path."
+],
+"cons": [
+"Fans of the original's silent Isaac lose some of its isolation.",
+"The core fetch-quest structure of 2008 is still there."
+],
+"versions": [
+{
+"name": "Dead Space (2023 remake, PS5, Xbox Series X)",
+"platforms": ["PS5", "Xbox Series"],
+"best": true,
+"pros": [
+"Stable 60 frames per second performance mode (Push Square, https://pushsquare.com/news/2023/02/dead-space-ps5-is-best-in-class-according-to-digital-foundry-analysis); less stutter than PC (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review)."
+],
+"cons": [
+"Lower resolution than PC (Wccftech, https://wccftech.com/dead-space-remake-comparison-ps5-pc-xbox/)."
+],
+"verdict": "The version to play.",
+"avoid": null
+},
+{
+"name": "Dead Space (2023 remake, PC)",
+"platforms": ["Steam"],
+"best": false,
+"pros": [
+"Best image quality and DLSS support (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review)."
+],
+"cons": [
+"Traversal stutter and incomplete shader precompilation (Digital Foundry, https://www.eurogamer.net/digitalfoundry-2023-dead-space-remake-the-pc-df-tech-review)."
+],
+"verdict": "For strong PCs, accepting some hitching.",
+"avoid": null
+},
+{
+"name": "Dead Space (2023 remake, Xbox Series S)",
+"platforms": ["Xbox Series"],
+"best": false,
+"pros": [
+"The full game on the cheapest current console."
+],
+"cons": [
+"No ray tracing, dynamic 1440p (Wccftech, https://wccftech.com/dead-space-remake-comparison-ps5-pc-xbox/)."
+],
+"verdict": "Acceptable if it is your only option.",
+"avoid": null
+},
+{
+"name": "Dead Space (2008, PC, PS3, Xbox 360)",
+"platforms": ["Steam", "PS3", "Xbox 360"],
+"best": false,
+"pros": [
+"The original vision with a silent Isaac; cheap and on EA Play and Game Pass Ultimate (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/)."
+],
+"cons": [
+"PC version needs VSync and mouse fixes (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space); no zero-gravity flight or new content."
+],
+"verdict": "Only as a curiosity after the remake.",
+"avoid": null
+}
+],
+"skip": null,
+"tips": [
+"Use Kinesis to throw Necromorph blades and limbs back at enemies to save ammo, and check whether bodies on the floor are really dead before walking past (GamesRadar+, https://www.gamesradar.com/dead-space-tips).",
+"Collect the twelve Marker fragments on New Game Plus to see the alternate ending (PC Gamer, https://www.pcgamer.com/dead-space-remake-new-stuff)."
+],
+"fun_facts": [],
+"requires": null
+},
+{
+"game_id": 985,
+"best": {"name": "Dead Space: Extraction (PS3)", "platforms": ["PS3"]},
+"why": "A prequel rail shooter by Visceral and Eurocom, first released on Wii in 2009, that shows the outbreak on the Aegis VII colony and the Ishimura before Isaac arrives. You aim and can still dismember enemies, use Stasis and Kinesis, and play with a second player. In 2011 it came to PS3 as a standalone PSN download and, for a limited time, free with the PS3 Dead Space 2 Limited Edition. The PS3 version is an HD update rather than a remaster, with better draw distances, full trophy support and PlayStation Move controls that Push Square found precise; the DualShock works but is only acceptable (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review). It is not part of the Game Pass and EA Play collection (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/), so the PS3 version with a Move controller is the one to look for.",
+"pros": [
+"One of the best-written rail shooters, with a cast that gives the Ishimura's fall a human side.",
+"Co-op and a challenge mode add replay value (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review)."
+],
+"cons": [
+"The on-rails camera shakes deliberately and some players find it tiring.",
+"Only playable on old hardware today."
+],
+"versions": [
+{
+"name": "Dead Space: Extraction (PS3)",
+"platforms": ["PS3"],
+"best": true,
+"pros": [
+"HD resolution, better draw distances, PlayStation Move support and trophies (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review)."
+],
+"cons": [
+"Updated rather than remastered graphics, with occasional glitches (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review).",
+"The DualShock is only an acceptable substitute for Move (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review)."
+],
+"verdict": "The version to play, with a Move controller.",
+"avoid": null
+},
+{
+"name": "Dead Space: Extraction (Wii)",
+"platforms": ["Wii"],
+"best": false,
+"pros": [
+"The original release, with Wii Remote pointer aiming."
+],
+"cons": [
+"Standard definition and shorter draw distance than the PS3 version (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review)."
+],
+"verdict": "Fine if only a Wii (or Wii U) is available.",
+"avoid": null
+}
+],
+"skip": null,
+"tips": [],
+"fun_facts": [],
+"requires": "A pointer controller is strongly recommended: PlayStation Move on PS3, Wii Remote on Wii."
+},
+{
+"game_id": 38,
+"best": {"name": "Dead Space 2 (PC)", "platforms": ["Steam"]},
+"why": "Three years after the Ishimura, Isaac wakes on the Sprawl, a city on a Saturn moon, as the Necromorph outbreak begins, and he now fights his own dementia as well. It is faster and more varied than the first game, with full zero-gravity flight, more spectacular set pieces and a voiced Isaac. It came out on PS3, Xbox 360 and PC in 2011. The PC version is sold on Steam and the EA App, is in EA Play and Game Pass for PC, and runs well, but its in-game VSync caps the game at 30 frames per second, its mouse has negative acceleration and frame-rate-dependent sensitivity, and the Severed story DLC never came to PC (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space_2). The PS3 Limited Edition included Dead Space: Extraction for a limited time (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review). Its versus multiplayer mode has been offline since EA's 2023 server closures (PC Gamer, https://www.pcgamer.com/electronic-arts-is-closing-the-servers-for-even-more-old-games-including-dead-space-2-crysis-3-and-mirrors-edge-catalyst/); PCGamingWiki dates the shutdown to 8 December 2023 on all platforms (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space_2). The Xbox 360 version is on Xbox Game Pass Ultimate and EA Play (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/). The PC version, with in-game VSync off and a frame cap of 60, gives the best image and frame rate; console players should use the Xbox version through backward compatibility.",
+"pros": [
+"The best pacing in the series: quiet dread and huge set pieces alternate without the action taking over.",
+"Zero-gravity flight and the Sprawl's varied districts (a school, a church of Unitology, a return to the Ishimura) keep it fresh.",
+"Isaac's hallucinations of Nicole give the story a personal thread the first game lacked."
+],
+"cons": [
+"A few quick-time events and scripted chases feel out of place.",
+"The final third has more combat arenas and less exploration."
+],
+"versions": [
+{
+"name": "Dead Space 2 (PC)",
+"platforms": ["Steam"],
+"best": true,
+"pros": [
+"Sold on Steam and the EA App, and included with EA Play and Game Pass for PC; single player works without an EA sign-in on Steam (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space_2).",
+"Can run above 30 frames per second once the in-game VSync is turned off (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space_2)."
+],
+"cons": [
+"In-game VSync caps it at 30; high frame rates can break quick-time events and physics; negative mouse acceleration and uneven horizontal and vertical sensitivity (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space_2).",
+"The Severed story DLC is not available on PC (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space_2)."
+],
+"verdict": "The version to play, with a controller and a 60 frames per second cap.",
+"avoid": null
+},
+{
+"name": "Dead Space 2 (Xbox 360)",
+"platforms": ["Xbox 360"],
+"best": false,
+"pros": [
+"On Xbox Game Pass Ultimate and EA Play, so it plays on Xbox One and Series consoles (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/).",
+"Severed was released for consoles, unlike PC (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space_2)."
+],
+"cons": [
+"Locked to its original console performance.",
+"Multiplayer is offline (PC Gamer, https://www.pcgamer.com/electronic-arts-is-closing-the-servers-for-even-more-old-games-including-dead-space-2-crysis-3-and-mirrors-edge-catalyst/)."
+],
+"verdict": "The console choice today.",
+"avoid": null
+},
+{
+"name": "Dead Space 2 (PS3, Limited Edition)",
+"platforms": ["PS3"],
+"best": false,
+"pros": [
+"The Limited Edition came with the HD version of Dead Space: Extraction for a limited time (Push Square, https://www.pushsquare.com/games/ps3/dead_space_extraction/review)."
+],
+"cons": [
+"No PS4 or PS5 version; playable only on PS3.",
+"Multiplayer is offline (PC Gamer, https://www.pcgamer.com/electronic-arts-is-closing-the-servers-for-even-more-old-games-including-dead-space-2-crysis-3-and-mirrors-edge-catalyst/)."
+],
+"verdict": "Worth it as a PS3 package with Extraction included.",
+"avoid": null
+}
+],
+"skip": null,
+"tips": [
+"On PC, turn off the in-game VSync and cap the game at 60 frames per second from the driver, then use a controller or the community mouse fix PCGamingWiki lists (PCGamingWiki, https://www.pcgamingwiki.com/wiki/Dead_Space_2)."
+],
+"fun_facts": [],
+"requires": null
+},
+{
+"game_id": 1216,
+"best": {"name": "Dead Space 3 (PC)", "platforms": ["Steam"]},
+"why": "Isaac and soldier John Carver travel to the frozen planet Tau Volantis to end the Markers for good. Dead Space 3 is the most action-heavy entry: human enemies with guns, forced cover-shooting sections, drop-in co-op with Carver and a deep weapon crafting system built from frames, cores and tips (Destructoid, https://www.destructoid.com/reviews/review-dead-space-3/). The crafting benches also sell resource packs for real money; reviewers found them optional and never necessary, but the prompts are intrusive (Destructoid, https://www.destructoid.com/reviews/review-dead-space-3/); (PC Gamer, https://www.pcgamer.com/review/dead-space-3-review/). Co-op is drop-in, but the game reloads when a partner joins or leaves, and optional co-op missions show one player hallucinations the other cannot see (Destructoid, https://www.destructoid.com/reviews/review-dead-space-3/). The Awakened DLC, three chapters and three to four hours long, continues directly after the ending and has more of the psychological horror the main game lacks (Digital Trends, https://www.digitaltrends.com/gaming/dead-space-3-awakened-dlc-review/). It came out on PS3, Xbox 360 and PC in 2013. PC Gamer found the PC version better looking than consoles and stable, holding 30 frames per second at 1080p on mid-range 2013 hardware that can be unlocked through VSync settings, with extra graphics options; only mouse and keyboard controls are awkward (PC Gamer, https://www.pcgamer.com/review/dead-space-3-review/). The Xbox 360 version is on Game Pass Ultimate and EA Play (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/). Play it on PC with a controller, and buy Awakened.",
+"pros": [
+"Weapon crafting is the deepest gun system in the series and rewards experimentation (Destructoid, https://www.destructoid.com/reviews/review-dead-space-3/).",
+"Tau Volantis and the derelict ships in orbit are some of the series' best environments.",
+"Co-op makes it the only Dead Space to play with a friend."
+],
+"cons": [
+"Human enemies and cover shooting work against the horror (Destructoid, https://www.destructoid.com/reviews/review-dead-space-3/).",
+"Microtransaction prompts at every crafting bench (Destructoid, https://www.destructoid.com/reviews/review-dead-space-3/).",
+"The real ending is in the paid Awakened DLC (Digital Trends, https://www.digitaltrends.com/gaming/dead-space-3-awakened-dlc-review/)."
+],
+"versions": [
+{
+"name": "Dead Space 3 (PC)",
+"platforms": ["Steam"],
+"best": true,
+"pros": [
+"Better looking than the console versions, with options for bloom, SSAO and depth of field, and a frame rate that can be unlocked (PC Gamer, https://www.pcgamer.com/review/dead-space-3-review/)."
+],
+"cons": [
+"Keyboard and mouse controls are awkward; the game is designed for a controller (PC Gamer, https://www.pcgamer.com/review/dead-space-3-review/)."
+],
+"verdict": "The version to play, with a controller.",
+"avoid": null
+},
+{
+"name": "Dead Space 3 (Xbox 360)",
+"platforms": ["Xbox 360"],
+"best": false,
+"pros": [
+"On Xbox Game Pass Ultimate and EA Play, playable on modern Xbox consoles (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/)."
+],
+"cons": [
+"Lower image quality than PC (PC Gamer, https://www.pcgamer.com/review/dead-space-3-review/)."
+],
+"verdict": "The console choice today.",
+"avoid": null
+},
+{
+"name": "Dead Space 3 (PS3)",
+"platforms": ["PS3"],
+"best": false,
+"pros": [
+"The same content as other versions, including Awakened as DLC."
+],
+"cons": [
+"No PS4 or PS5 version; playable only on PS3.",
+"Lower image quality than PC (PC Gamer, https://www.pcgamer.com/review/dead-space-3-review/)."
+],
+"verdict": "Only for PS3-only players.",
+"avoid": null
+}
+],
+"skip": null,
+"tips": [
+"Ignore the resource packs: after one playthrough PC Gamer had enough materials to build almost anything (PC Gamer, https://www.pcgamer.com/review/dead-space-3-review/).",
+"Play solo the first time for the horror, then replay in co-op for Carver's side of the story and the co-op-only missions (Destructoid, https://www.destructoid.com/reviews/review-dead-space-3/).",
+"Play Awakened straight after the credits: it picks up where the game ends (Digital Trends, https://www.digitaltrends.com/gaming/dead-space-3-awakened-dlc-review/)."
+],
+"fun_facts": [],
+"requires": null
+}
+],
+"orders": [
+{
+"kind": "release",
+"label": "Release order",
+"preferred": true,
+"preferred_why": "Dead Space is one continuous story about Isaac Clarke, and each game builds on the last: the remake of the first game teaches limb-cutting, Stasis and Kinesis on one ship, Dead Space 2 adds a voice, full zero-gravity flight and Isaac's breakdown, and Dead Space 3 adds crafting and co-op and closes the story with Awakened. Starting with the 2023 remake rather than the 2008 original is the one exception: it already has the sequels' zero-gravity flight and a speaking Isaac, so the step to Dead Space 2 feels natural, and the PC version of the original needs several fixes.",
+"why": "The games worth playing, oldest first, with the remake in the original's place.",
+"games": [
+{"game_id": 159119, "note": "The 2023 remake, in place of the 2008 original."},
+{"game_id": 38, "note": "PC, or Xbox through Game Pass."},
+{"game_id": 1216, "note": "Include the Awakened DLC."}
+]
+},
+{
+"kind": "story",
+"label": "Story order",
+"why": "Extraction is a prequel that ends as the first game begins, so story order puts it first.",
+"games": [
+{"game_id": 985, "note": "Optional prequel; best with PlayStation Move on PS3."},
+{"game_id": 159119, "note": null},
+{"game_id": 38, "note": null},
+{"game_id": 1216, "note": "With Awakened."}
+]
+}
+],
+"tips": [
+"Dead Space, Dead Space 2, Dead Space 3 and Ignition are on Xbox Game Pass Ultimate and EA Play; Extraction is not (GameSpot, https://www.gamespot.com/articles/dead-space-1-3-and-ignition-are-available-on-xbox-game-pass-and-ea-play/1100-6494330/)."
+],
+"fun_facts": [],
+"uncertain": [
+"Whether Dead Space 3's online co-op still works in December 2026 was not confirmed; only Dead Space 2's multiplayer shutdown was sourced.",
+"Whether Dead Space 1 to 3 get Xbox FPS Boost or any resolution boost on Xbox Series consoles was not checked.",
+"Whether the Severed DLC for Dead Space 2 and Awakened for Dead Space 3 can still be bought on PS3 and Xbox 360 stores today was not checked.",
+"Whether the Dead Space 3 resource pack store still works, or has been removed, was not checked.",
+"Differences between the PS3 and Xbox 360 versions of the 2008 games (resolution, frame rate) were not found in a source.",
+"No IGN tips page for the series was found in search; tips come from GamesRadar+, PCGamingWiki, Destructoid and PC Gamer.",
+"Dead Space: Ignition (2010) has no entry: a low-rated motion-comic puzzle spin-off."
+]
+}
+]
