@@ -1,0 +1,572 @@
+[
+ {
+  "format": 2,
+  "id": 2251,
+  "franchise": "Danganronpa",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Danganronpa is Spike Chunsoft's series of murder-mystery visual novels: students trapped by the robot bear Monokuma must kill to escape, and the survivors find the culprit in fast, minigame-filled class trials. The three main games (Trigger Happy Havoc, Goodbye Despair and Killing Harmony) form one connected run, Ultra Despair Girls is a shooter spin-off set between the first two, and Ultimate Summer Camp is a board-game crossover (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence). A remake of the second game with a new campaign, Danganronpa 2x2, is due in January 2027 (https://www.gematsu.com/2026/09/danganronpa-2x2-launches-january-14-2027).",
+  "evolution": [
+   {
+    "period": "2010-2014",
+    "title": "Hope's Peak",
+    "text": "The PSP originals were Japan-only until NIS America brought the first game to Vita in 2014 (https://strategywiki.org/wiki/Danganronpa:_Trigger_Happy_Havoc)."
+   },
+   {
+    "period": "2014-2017",
+    "title": "Spin-offs and a new start",
+    "text": "Ultra Despair Girls tried action, and Killing Harmony restarted with a new cast and setting (https://news.xbox.com/en-us/2022/09/15/danganronpa-v3-killing-harmony-anniversary-edition-available-now-with-game-pass/)."
+   },
+   {
+    "period": "2017-2022",
+    "title": "Ports everywhere",
+    "text": "Reload on PS4, PC ports, Anniversary Editions on mobile and Xbox (https://www.gematsu.com/2020/05/danganronpa-trigger-happy-havoc-anniversary-edition-now-available-for-ios-android); (https://www.gematsu.com/2022/01/danganronpa-trigger-happy-havoc-anniversary-edition-now-available-for-xbox-one-pc-and-xbox-game-pass), and Danganronpa Decadence on Switch with Ultimate Summer Camp (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence)."
+   },
+   {
+    "period": "2025-2027",
+    "title": "Danganronpa 2x2",
+    "text": "Announced in 2025, the remake of the second game was delayed to 14 January 2027 and adds a second campaign with new cases (https://www.gematsu.com/2025/09/danganronpa-2x2-announced-for-ps5-xbox-series-switch-2-switch-and-pc); (https://www.siliconera.com/danganronpa-2-x-2-delay-announced-at-anime-expo-2026/); (https://www.gematsu.com/2026/09/danganronpa-2x2-launches-january-14-2027)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 7842,
+   "why": "The story runs in order and each game spoils the one before."
+  },
+  "games": [
+   {
+    "game_id": 7842,
+    "best": {
+     "name": "Danganronpa: Trigger Happy Havoc Anniversary Edition (Xbox One, Xbox Series, Windows)",
+     "platforms": [
+      "Xbox One",
+      "Xbox Series",
+      "PC"
+     ]
+    },
+    "why": "Trigger Happy Havoc is a visual novel and murder-mystery adventure: sixteen students are locked in Hope's Peak Academy by Monokuma and can only leave by killing a classmate without being identified in a class trial. You investigate, spend Free Time building bonds, and argue through trials made of fast minigames. It began on PSP in Japan in 2010, reached the West on Vita in 2014, then PC (2016) and PS4 (2017, in the Reload set with the sequel) (https://strategywiki.org/wiki/Danganronpa:_Trigger_Happy_Havoc). The Steam version has English and Japanese voices and Overwhelmingly Positive reviews (https://store.steampowered.com/app/413410). The Anniversary Edition, first on mobile in 2020 with touch controls rebuilt from scratch, a reworked 3D map and three galleries (Free Time events, character sprites and voices, and art book illustrations) (https://www.gematsu.com/2020/05/danganronpa-trigger-happy-havoc-anniversary-edition-now-available-for-ios-android), came to Xbox One and Windows in January 2022 with the same galleries and on Game Pass (https://www.gematsu.com/2022/01/danganronpa-trigger-happy-havoc-anniversary-edition-now-available-for-xbox-one-pc-and-xbox-game-pass). On Switch it is part of Danganronpa Decadence (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence). The Anniversary Edition on Xbox or Windows is the most complete version; the Steam version is the same game without the galleries and is often very cheap.",
+    "pros": [
+     "A cast of memorable, outrageous characters and a strong central mystery.",
+     "Class trials mix logic with rhythm and shooting minigames that keep long arguments moving."
+    ],
+    "cons": [
+     "Hangman's Gambit, the letter minigame, is the weak spot of the trials (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence).",
+     "Low-budget, static presentation outside the trials."
+    ],
+    "versions": [
+     {
+      "name": "Danganronpa: Trigger Happy Havoc Anniversary Edition (Xbox One, Xbox Series, Windows)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series",
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "The three Anniversary galleries, and launched on Game Pass (https://www.gematsu.com/2022/01/danganronpa-trigger-happy-havoc-anniversary-edition-now-available-for-xbox-one-pc-and-xbox-game-pass)."
+      ],
+      "cons": [],
+      "verdict": "The most complete version.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa: Trigger Happy Havoc (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "English and Japanese voices, regularly on sale very cheaply (https://store.steampowered.com/app/413410)."
+      ],
+      "cons": [
+       "No Anniversary galleries."
+      ],
+      "verdict": "The cheapest way to play on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa: Trigger Happy Havoc (Switch, Danganronpa Decadence)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Bundled with the other two main games and Ultimate Summer Camp in Danganronpa Decadence (2021), or sold alone on the eShop (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence)."
+      ],
+      "cons": [
+       "Nintendo Life's review does not cover touch controls or performance, so how it compares technically was not checked."
+      ],
+      "verdict": "The best choice for Switch players.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa: Trigger Happy Havoc Anniversary Edition (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Touch controls rebuilt for phones, plus the galleries (https://www.gematsu.com/2020/05/danganronpa-trigger-happy-havoc-anniversary-edition-now-available-for-ios-android)."
+      ],
+      "cons": [
+       "Small screen for a text-heavy game."
+      ],
+      "verdict": "For phone play.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa 1-2 Reload (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Both games on one disc (https://strategywiki.org/wiki/Danganronpa:_Trigger_Happy_Havoc)."
+      ],
+      "cons": [
+       "No Anniversary extras."
+      ],
+      "verdict": "For PlayStation players.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa: Trigger Happy Havoc (Vita, PSP)",
+      "platforms": [
+       "PS Vita",
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "The original releases; the PSP version is Japanese only (https://strategywiki.org/wiki/Danganronpa:_Trigger_Happy_Havoc)."
+      ],
+      "cons": [
+       "Superseded by every later port."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Free Time is limited; spend it on a few characters you like rather than trying to max everyone in one run (https://gamerant.com/danganronpa-decadence-starter-tips/).",
+     "Play in long sessions and avoid wikis: forgetting evidence makes trials hard, and spoilers are everywhere (https://gamerant.com/danganronpa-decadence-starter-tips/).",
+     "Skills come from Free Time conversations; if trials keep going wrong, equip skills that make the minigames more forgiving (https://twinfinite.net/ps4/danganronpa-1-2-reload-tips-tricks-beginners/3/)."
+    ]
+   },
+   {
+    "game_id": 9694,
+    "best": {
+     "name": "Danganronpa 2: Goodbye Despair Anniversary Edition (Xbox One, Xbox Series, Windows)",
+     "platforms": [
+      "Xbox One",
+      "Xbox Series",
+      "PC"
+     ]
+    },
+    "why": "Goodbye Despair (2012) moves the killing game to the tropical Jabberwock Island with a new class and is widely seen as the best in the series, with sharper trials and a twistier story. It followed the same ports as the first game: PS4 in Reload, PC, a mobile Anniversary Edition in August 2020 (https://www.gematsu.com/2020/08/danganronpa-2-goodbye-despair-anniversary-edition-now-available-for-ios-android), an Xbox One and Windows Anniversary Edition in May 2022 (https://www.animenewsnetwork.com/press-release/2022-05-10/danganronpa-2-goodbye-despair-anniversary-edition-available-for-download-now-for-xbox-one-and-/.185520) and Switch in Decadence (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence). A remake, Danganronpa 2x2, comes out on 14 January 2027 for PS5, Xbox Series, Switch 2, Switch and PC, with updated visuals and quality-of-life changes plus a new 'Slayhem' storyline with new victims and culprits, about as long as the original (https://www.gematsu.com/2025/09/danganronpa-2x2-announced-for-ps5-xbox-series-switch-2-switch-and-pc); (https://www.gematsu.com/2026/09/danganronpa-2x2-launches-january-14-2027); (https://www.pushsquare.com/news/2026/09/goodbye-despair-danganronpa-2x2-brings-the-expanded-sequel-to-ps5-in-january). Until it is out, the Anniversary Edition on Xbox or Windows is the most complete version.",
+    "pros": [
+     "The best mysteries and twists of the trilogy.",
+     "Island setting and Hope Fragments give Free Time more purpose."
+    ],
+    "cons": [
+     "Requires the first game; it spoils and builds on it heavily."
+    ],
+    "versions": [
+     {
+      "name": "Danganronpa 2: Goodbye Despair Anniversary Edition (Xbox One, Xbox Series, Windows)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series",
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "Anniversary extras (https://www.animenewsnetwork.com/press-release/2022-05-10/danganronpa-2-goodbye-despair-anniversary-edition-available-for-download-now-for-xbox-one-and-/.185520)."
+      ],
+      "cons": [],
+      "verdict": "The version to play today.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa 2: Goodbye Despair (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Same game, often cheap on sale."
+      ],
+      "cons": [
+       "No Anniversary extras."
+      ],
+      "verdict": "The cheapest PC option.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa 2: Goodbye Despair (Switch, Danganronpa Decadence)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Bundled with the other two main games and Ultimate Summer Camp in Danganronpa Decadence (2021), or sold alone on the eShop (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence)."
+      ],
+      "cons": [
+       "Nintendo Life's review does not cover touch controls or performance, so how it compares technically was not checked."
+      ],
+      "verdict": "The best choice for Switch players.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa 2: Goodbye Despair Anniversary Edition (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Touch controls and extras (https://www.gematsu.com/2020/08/danganronpa-2-goodbye-despair-anniversary-edition-now-available-for-ios-android)."
+      ],
+      "cons": [
+       "Small screen."
+      ],
+      "verdict": "For phones.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa 1-2 Reload (PS4) and the Vita original",
+      "platforms": [
+       "PS4",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Both games on PS4."
+      ],
+      "cons": [
+       "No Anniversary extras."
+      ],
+      "verdict": "For PlayStation players.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa 2x2 (January 2027)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Switch 2",
+       "Switch",
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "Updated visuals, fully voiced trials, a 3D map option, and a second campaign of new cases (https://www.gematsu.com/2026/09/danganronpa-2x2-launches-january-14-2027); (https://www.siliconera.com/danganronpa-2-x-2-delay-announced-at-anime-expo-2026/)."
+      ],
+      "cons": [
+       "Not released yet."
+      ],
+      "verdict": "Worth waiting for if you have not played it; its Slayhem mode will also suit returning players.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 9708,
+    "best": {
+     "name": "Danganronpa Another Episode: Ultra Despair Girls (PS4, PC)",
+     "platforms": [
+      "PS4",
+      "Steam"
+     ]
+    },
+    "why": "Ultra Despair Girls (2014) is a third-person shooter spin-off starring Komaru Naegi and Toko Fukawa in a city overrun by Monokuma robots, set between the first two games. It was released on Vita and later on PS4 and PC, and is sold on Steam alongside the first game (https://store.steampowered.com/app/413410). It was never ported to Switch (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence). The PS4 or PC version is the one to play.",
+    "pros": [
+     "Fills in story that V3 and the anime assume you know."
+    ],
+    "cons": [
+     "Clumsy shooting and some uncomfortable scenes."
+    ],
+    "versions": [
+     {
+      "name": "Danganronpa Another Episode: Ultra Despair Girls (PS4, PC)",
+      "platforms": [
+       "PS4",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Played on a TV with a full controller."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa Another Episode: Ultra Despair Girls (Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The original, portable."
+      ],
+      "cons": [
+       "Small screen and a Vita-era port of a shooter."
+      ],
+      "verdict": "Only for Vita owners.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional; the mystery games do not need it, though it adds context.",
+    "requires": null
+   },
+   {
+    "game_id": 12579,
+    "best": {
+     "name": "Danganronpa V3: Killing Harmony Anniversary Edition (Xbox One, Xbox Series, Windows)",
+     "platforms": [
+      "Xbox One",
+      "Xbox Series",
+      "PC"
+     ]
+    },
+    "why": "Killing Harmony (2017) starts over with a new cast at the Ultimate Academy for Gifted Juveniles and is the most ambitious and divisive game in the series, with new trial minigames and an ending that splits fans. It launched on Vita and PS4, then PC; the mobile Anniversary Edition (April 2022) rebuilt the controls for touch and added an event gallery while keeping the Ultimate Talent Development Plan board game and Despair Dungeon (https://www.gematsu.com/2021/04/danganronpa-v3-killing-harmony-anniversary-edition-for-ios-android-first-details-screenshots); (https://www.gematsu.com/2022/04/danganronpa-v3-killing-harmony-anniversary-edition-now-available-for-ios-android); the Xbox and Windows Anniversary Edition followed on Game Pass in September 2022 (https://news.xbox.com/en-us/2022/09/15/danganronpa-v3-killing-harmony-anniversary-edition-available-now-with-game-pass/). On Switch it is in Danganronpa Decadence (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence). The Anniversary Edition on Xbox or Windows is the most complete.",
+    "pros": [
+     "The most elaborate cases and trials in the series."
+    ],
+    "cons": [
+     "The ending divides players; play the first two games before it."
+    ],
+    "versions": [
+     {
+      "name": "Danganronpa V3: Killing Harmony Anniversary Edition (Xbox One, Xbox Series, Windows)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series",
+       "PC"
+      ],
+      "best": true,
+      "pros": [
+       "Anniversary extras, on Game Pass at launch (https://news.xbox.com/en-us/2022/09/15/danganronpa-v3-killing-harmony-anniversary-edition-available-now-with-game-pass/)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa V3: Killing Harmony (Steam, PS4)",
+      "platforms": [
+       "Steam",
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The full game with its bonus modes."
+      ],
+      "cons": [
+       "No Anniversary gallery."
+      ],
+      "verdict": "Equivalent for the main game.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa V3: Killing Harmony (Switch, Danganronpa Decadence)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Bundled with the other two main games and Ultimate Summer Camp in Danganronpa Decadence (2021), or sold alone on the eShop (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence)."
+      ],
+      "cons": [
+       "Nintendo Life's review does not cover touch controls or performance, so how it compares technically was not checked."
+      ],
+      "verdict": "The best choice for Switch players.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa V3: Killing Harmony Anniversary Edition (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Touch controls and a gallery (https://www.gematsu.com/2021/04/danganronpa-v3-killing-harmony-anniversary-edition-for-ios-android-first-details-screenshots)."
+      ],
+      "cons": [
+       "Small screen."
+      ],
+      "verdict": "For phones.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa V3: Killing Harmony (Vita)",
+      "platforms": [
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "Portable original."
+      ],
+      "cons": [
+       "Lower resolution."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 152366,
+    "best": {
+     "name": "Danganronpa S: Ultimate Summer Camp (Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Ultimate Summer Camp (2021) expands V3's board-game bonus into a full game: 50-turn board runs on Jabberwock Island and a 200-floor battle tower, with characters from all four games (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence); (https://www.gematsu.com/2022/06/danganronpa-s-ultimate-summer-camp-coming-to-ps4-pc-ios-and-android-on-july-21). It was in Danganronpa Decadence on Switch and sold alone, then came to PS4, PC and mobile in July 2022 (https://www.gematsu.com/2022/06/danganronpa-s-ultimate-summer-camp-coming-to-ps4-pc-ios-and-android-on-july-21). Nintendo Life calls it a grind with gacha drop rates and a real-money vending machine (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence).",
+    "pros": [
+     "Fan service for players who finished the main games."
+    ],
+    "cons": [
+     "Grindy and built on gacha (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence)."
+    ],
+    "versions": [
+     {
+      "name": "Danganronpa S: Ultimate Summer Camp (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Bundled in Danganronpa Decadence (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence)."
+      ],
+      "cons": [],
+      "verdict": "Easiest to get as part of Decadence.",
+      "avoid": null
+     },
+     {
+      "name": "Danganronpa S: Ultimate Summer Camp (PS4, PC, Mobile)",
+      "platforms": [
+       "PS4",
+       "Steam",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Standalone release at $19.99 (https://www.gematsu.com/2022/06/danganronpa-s-ultimate-summer-camp-coming-to-ps4-pc-ios-and-android-on-july-21)."
+      ],
+      "cons": [
+       "Version differences were not checked."
+      ],
+      "verdict": "Only if you want it on its own.",
+      "avoid": null
+     }
+    ],
+    "skip": "A grindy fan-service board game; only for devoted fans.",
+    "requires": null
+   },
+   {
+    "game_id": 198027,
+    "best": {
+     "name": "Kirigiri Sou (Windows, Mac, Japan)",
+     "platforms": [
+      "PC",
+      "Mac"
+     ]
+    },
+    "why": "Kirigiri Sou (2016) is a Japanese visual novel for Windows and Mac about Kyoko Kirigiri, written by the author of the Danganronpa Kirigiri novels, with three routes and eight endings; it was bundled with a Danganronpa 3 anime Blu-ray box in Japan and China only (https://www.wikiwand.com/en/articles/Kirigiri_Sou).",
+    "pros": [],
+    "cons": [
+     "Japanese and Chinese only, and hard to obtain."
+    ],
+    "versions": [
+     {
+      "name": "Kirigiri Sou (Windows, Mac, Japan)",
+      "platforms": [
+       "PC",
+       "Mac"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "Never released in English.",
+    "requires": "Reading Japanese or Chinese.",
+    "fun_facts": [
+     "It doubles as a crossover sequel to Chunsoft's 1992 sound novel Otogirisou (https://www.wikiwand.com/en/articles/Kirigiri_Sou)."
+    ]
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "This is one continuing story, so release order is also the order of reveals: Trigger Happy Havoc sets up Hope's Peak and the trial system, Goodbye Despair refines the trials and builds on its ending, Ultra Despair Girls fills in the time between them, and Killing Harmony plays with everything the earlier games taught you. Each game spoils the ones before it.",
+    "why": "The games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 7842,
+      "note": null
+     },
+     {
+      "game_id": 9694,
+      "note": "Or Danganronpa 2x2 from 2027."
+     },
+     {
+      "game_id": 9708,
+      "note": "Optional."
+     },
+     {
+      "game_id": 12579,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "By when the games take place.",
+    "games": [
+     {
+      "game_id": 7842,
+      "note": null
+     },
+     {
+      "game_id": 9708,
+      "note": "Set between the first two games."
+     },
+     {
+      "game_id": 9694,
+      "note": null
+     },
+     {
+      "game_id": 12579,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Never look anything up on a wiki before finishing a game; spoilers for all three are everywhere (https://gamerant.com/danganronpa-decadence-starter-tips/)."
+  ],
+  "fun_facts": [
+   "Ultimate Summer Camp lets you play Ultra Despair Girls characters on Switch, although that game was never ported there (https://www.nintendolife.com/reviews/nintendo-switch/danganronpa-decadence)."
+  ],
+  "uncertain": [
+   "Vita, PC and PS4 dates for Goodbye Despair, Ultra Despair Girls and Killing Harmony were not checked individually.",
+   "Whether the Anniversary Editions are still on Game Pass in December 2026 was not checked.",
+   "Decadence's touch support and performance on Switch, and how it runs on Switch 2, were not checked.",
+   "Translation differences between versions, censorship and DLC were not checked.",
+   "Cyber Danganronpa VR: The Class Trial was not researched and has no entry.",
+   "Whether Ultra Despair Girls' PS4 and PC versions differ in anything beyond resolution was not checked."
+  ]
+ }
+]
