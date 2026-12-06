@@ -1,0 +1,884 @@
+[
+ {
+  "format": 2,
+  "id": 1811,
+  "franchise": "Contra",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Contra is Konami's run-and-gun series: two soldiers shoot through alien-infested stages with one-hit deaths and collectible weapons. The core is the arcade and 8-bit games (Contra, Super Contra and Super C, Operation C), the 16-bit peak (Contra III and the spin-off Hard Corps), the PS2 revival (Shattered Soldier, Neo Contra), and later revivals by outside studios (Contra 4, ReBirth, Hard Corps: Uprising, Operation Galuga). In Europe many games were censored as Probotector, with robots replacing the heroes (https://www.mobygames.com/game/98429/contra/trivia/). M2's Contra Anniversary Collection covers most of the 1987 to 1994 games, including Japanese versions (https://www.nintendolife.com/news/2019/05/konami_confirms_full_line-up_of_games_included_in_the_contra_anniversary_collection).",
+  "evolution": [
+   {
+    "period": "1987-1991",
+    "title": "Arcade and 8-bit",
+    "text": "The arcade Contra and Super Contra were remade for NES and Famicom, with the Famicom versions richer than the Western ones (https://www.mobygames.com/game/98429/contra/trivia/); Operation C took it to Game Boy (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection)."
+   },
+   {
+    "period": "1992-1994",
+    "title": "16-bit peak",
+    "text": "Contra III and Hard Corps pushed set pieces, bosses and branching paths (https://strategywiki.org/wiki/Contra:_Hard_Corps)."
+   },
+   {
+    "period": "1996-2004",
+    "title": "3D and the PS2 revival",
+    "text": "After two poorly received 3D games, Shattered Soldier and Neo Contra brought back the challenge on PS2 (https://n4g.com/channel/contra-shattered-soldier_ps3)."
+   },
+   {
+    "period": "2007-2011",
+    "title": "Outside studios",
+    "text": "WayForward's Contra 4, M2's ReBirth (https://nintendo.com/en-za/Games/WiiWare/Contra-Rebirth--284853.html) and Arc System Works' Hard Corps: Uprising (https://www.gamereactor.eu/hard-corps-uprising-now-backwards-compatible-on-xbox-one/) returned to 2D."
+   },
+   {
+    "period": "2019-2024",
+    "title": "Collections and a remake",
+    "text": "The Anniversary Collection preserved the classics (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection), Rogue Corps flopped (https://opencritic.com/game/8268/view), and Operation Galuga remade the first game (https://www.konami.com/games/contra/og/us/en/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 4598,
+   "why": "The first game is short and teaches everything; play the Famicom version in the Anniversary Collection."
+  },
+  "games": [
+   {
+    "game_id": 4598,
+    "best": {
+     "name": "Contra, Famicom version (Contra Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Contra (1987) is Konami's two-player run-and-gun: Bill and Lance shoot through jungle, base and alien hive stages with one-hit deaths and the famous Spread gun. The arcade game came first; the NES version made stages linear, removed the time limit and added traps and a new Area 3 boss (https://strategywiki.org/wiki/Contra_(NES)). The Japanese Famicom version has a map screen, cutscenes, blowing trees, falling snow and a longer ending that were cut from the NES release to halve the cartridge data (https://www.mobygames.com/game/98429/contra/trivia/). M2's Contra Anniversary Collection (2019, Switch, PS4, Xbox One, PC) includes the arcade, NES and Famicom versions with flawless emulation, save and load, and an autofire toggle (https://www.nintendolife.com/news/2019/05/konami_confirms_full_line-up_of_games_included_in_the_contra_anniversary_collection); (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection); (https://pushsquare.com/reviews/ps4/contra_anniversary_collection). Hamster's Arcade Archives Contra (Switch and PS4) has the Japanese and overseas arcade versions (https://nintendo.com/games/detail/arcade-archives-contra-switch); (https://store.playstation.com/concept/216044). The 2024 remake, Operation Galuga, is a separate reimagining (https://www.konami.com/games/contra/og/us/en/). The Famicom version in the Anniversary Collection is the best way to play it.",
+    "pros": [
+     "Tight two-player co-op and a perfectly paced 30-minute run.",
+     "The Spread gun and the pseudo-3D base stages are series icons."
+    ],
+    "cons": [
+     "One hit kills, so it is hard without the Konami code."
+    ],
+    "versions": [
+     {
+      "name": "Contra, Famicom version (Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Cutscenes, the map screen and animated backgrounds cut from the NES release (https://www.mobygames.com/game/98429/contra/trivia/); save and load in the collection (https://pushsquare.com/reviews/ps4/contra_anniversary_collection)."
+      ],
+      "cons": [
+       "Autofire can interfere with entering the Konami code (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Contra, NES version (Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The version Western players know, with the Konami code."
+      ],
+      "cons": [
+       "Missing the Famicom cutscenes and effects (https://www.mobygames.com/game/98429/contra/trivia/)."
+      ],
+      "verdict": "Fine, but the Famicom version is strictly better.",
+      "avoid": null
+     },
+     {
+      "name": "Contra, arcade version (Anniversary Collection or Arcade Archives)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with both regional versions in Arcade Archives (https://nintendo.com/games/detail/arcade-archives-contra-switch)."
+      ],
+      "cons": [
+       "Few continues, a time limit, and less varied stages than the NES version (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection); (https://strategywiki.org/wiki/Contra_(NES))."
+      ],
+      "verdict": "For arcade purists.",
+      "avoid": null
+     },
+     {
+      "name": "Probotector (NES, Europe)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Robot heroes for European collectors."
+      ],
+      "cons": [
+       "Censored: heroes and human enemies turned into robots (https://www.mobygames.com/game/98429/contra/trivia/)."
+      ],
+      "verdict": "Only as a curiosity.",
+      "avoid": "Censored version; play the Famicom or NES game."
+     },
+     {
+      "name": "Contra: Operation Galuga (2024)",
+      "platforms": [
+       "Steam",
+       "PS5",
+       "Xbox Series",
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "A full modern remake by WayForward with new stages, four-player Arcade mode, challenges and a perk shop (https://www.konami.com/games/contra/og/us/en/)."
+      ],
+      "cons": [
+       "A reimagining rather than the 1987 game; poor frame rate on Switch (https://www.nintendolife.com/reviews/nintendo-switch/contra-operation-galuga)."
+      ],
+      "verdict": "Play it as a separate game; see its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "On the NES title screen, enter Up, Up, Down, Down, Left, Right, Left, Right, B, A, Start for 30 lives; in two-player, a player out of lives can hold A and B to take one from the other (https://www.gamespot.com/games/contra/cheats/).",
+     "In the pseudo-3D base stages, crouching lets you shoot the low targets; learn which sensors to destroy before the timer runs out (https://almarsguides.com/retro/walkthroughs/nes/games/contra/)."
+    ],
+    "fun_facts": [
+     "To explain the cut cutscenes, the NES manual moved the story to the present-day Amazon and nicknamed the heroes Mad Dog and Scorpion (https://www.mobygames.com/game/98429/contra/trivia/)."
+    ]
+   },
+   {
+    "game_id": 4622,
+    "best": {
+     "name": "Arcade Archives Super Contra (Switch, PS4)",
+     "platforms": [
+      "Switch",
+      "PS4"
+     ]
+    },
+    "why": "Super Contra (1988, arcade) replaces the pseudo-3D base stages with top-down sections; the NES adaptation, Super C (1990, Super Contra in Japan, Probotector II in Europe), is a different game built from the same ideas (https://timeextension.com/news/2024/01/this-weeks-arcade-archives-release-is-super-contra). The arcade game is in the Contra Anniversary Collection, reportedly without its voices, and Hamster's Arcade Archives Super Contra (January 2024, Switch and PS4) is the full arcade game (https://timeextension.com/news/2024/01/this-weeks-arcade-archives-release-is-super-contra). The collection also has Super C and, via update, the Japanese Famicom Super Contra (https://www.nintendolife.com/news/2019/05/konami_confirms_full_line-up_of_games_included_in_the_contra_anniversary_collection). Arcade Archives is the best version of the arcade game; Super C in the collection is the essential home version.",
+    "pros": [
+     "Top-down stages add variety to the side-scrolling.",
+     "Super C on NES is one of the strongest 8-bit shooters."
+    ],
+    "cons": [
+     "The arcade original has a harsh continue limit."
+    ],
+    "versions": [
+     {
+      "name": "Arcade Archives Super Contra (Switch, PS4)",
+      "platforms": [
+       "Switch",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "The complete arcade game with Hamster's options (https://timeextension.com/news/2024/01/this-weeks-arcade-archives-release-is-super-contra)."
+      ],
+      "cons": [],
+      "verdict": "The best version of the arcade game.",
+      "avoid": null
+     },
+     {
+      "name": "Super Contra, arcade (Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Bundled with the rest of the series."
+      ],
+      "cons": [
+       "Reportedly lacks the arcade voices (https://timeextension.com/news/2024/01/this-weeks-arcade-archives-release-is-super-contra)."
+      ],
+      "verdict": "Fine if you have the collection.",
+      "avoid": null
+     },
+     {
+      "name": "Super C (NES, Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The NES adaptation, plus the Japanese Famicom version via update (https://www.nintendolife.com/news/2019/05/konami_confirms_full_line-up_of_games_included_in_the_contra_anniversary_collection)."
+      ],
+      "cons": [
+       "A different game from the arcade original."
+      ],
+      "verdict": "Play it too; it is the better-known version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 11522,
+    "best": {
+     "name": "Operation C (Contra Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Operation C (1991, Game Boy) is an original handheld Contra with five stages and the series' weapons; in Japan it was simply called Contra (https://www.nintendolife.com/news/2019/05/konami_confirms_full_line-up_of_games_included_in_the_contra_anniversary_collection). The Anniversary Collection includes it with black-and-white, yellow dot-matrix and Game Boy Color palettes (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection).",
+    "pros": [
+     "A surprisingly faithful Contra on a small screen."
+    ],
+    "cons": [
+     "Short, with simple bosses."
+    ],
+    "versions": [
+     {
+      "name": "Operation C (Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Palette options and save and load (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection); (https://pushsquare.com/reviews/ps4/contra_anniversary_collection)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Operation C (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Original handheld."
+      ],
+      "cons": [
+       "Monochrome only."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 6351,
+    "best": {
+     "name": "Contra III: The Alien Wars (Contra Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Contra III: The Alien Wars (1992, SNES) is the 16-bit leap: Mode 7 top-down stages, two weapons at once, smart bombs and huge set-piece bosses. The Anniversary Collection includes the SNES game, the PAL Super Probotector with a choice of 50Hz or a 'turbo' 60Hz mode, and the Japanese Contra Spirits via update (https://www.nintendolife.com/news/2019/05/konami_confirms_full_line-up_of_games_included_in_the_contra_anniversary_collection); (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection). Some fans reported emulation errors in Contra III's screen effects in the collection (https://www.shacknews.com/article/112796/contra-anniversary-collection-review-perfunctory-nostalgia-cash-in). The SNES version in the collection is the one to play.",
+    "pros": [
+     "Spectacular bosses and set pieces for the time.",
+     "Carrying two weapons adds strategy."
+    ],
+    "cons": [
+     "The Mode 7 top-down stages are disorienting."
+    ],
+    "versions": [
+     {
+      "name": "Contra III: The Alien Wars (Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Save and load and both regional variants (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection)."
+      ],
+      "cons": [
+       "Fans reported some inaccurate screen effects (https://www.shacknews.com/article/112796/contra-anniversary-collection-review-perfunctory-nostalgia-cash-in)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Contra III: The Alien Wars (SNES cartridge)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Exact original effects."
+      ],
+      "cons": [
+       "Original hardware needed."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Super Probotector: Alien Rebels (SNES, Europe)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "A 60Hz 'turbo' mode in the collection (https://www.nintendolife.com/reviews/switch-eshop/contra_anniversary_collection)."
+      ],
+      "cons": [
+       "Robot sprites like the other Probotector releases (https://www.mobygames.com/game/98429/contra/trivia/)."
+      ],
+      "verdict": "Only for European nostalgia.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 20192,
+    "best": {
+     "name": "Contra: The Hard Corps, Japanese version (Contra Anniversary Collection)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Contra: Hard Corps (1994, Genesis) is the hardest and most inventive classic Contra: four characters with different weapons, branching paths and multiple endings (https://strategywiki.org/wiki/Contra:_Hard_Corps). Its Japanese version gives a three-hit life bar and unlimited continues, the US version kills in one hit with five continues, and the European Probotector replaces the heroes with robots, cuts continues to four and drops one ending (https://tcrf.net/Contra:_Hard_Corps). The Anniversary Collection has the US, European and, via update, Japanese versions (https://www.nintendolife.com/news/2019/05/konami_confirms_full_line-up_of_games_included_in_the_contra_anniversary_collection); Nintendo Switch Online's Genesis app also has it, with rewind (https://inverse.com/gaming/best-games-nintendo-switch-online-sega-genesis-contra-hard-corps); (https://www.gamespot.com/articles/nintendo-switch-online-adds-three-great-genesis-games-plus-splatoon-2s-expansion/1100-6502720/). Some fans reported screen effect errors in the collection's version (https://www.shacknews.com/article/112796/contra-anniversary-collection-review-perfunctory-nostalgia-cash-in). The Japanese version in the Anniversary Collection is the best way to play.",
+    "pros": [
+     "Branching routes and endings reward several runs.",
+     "Constant boss fights with wild designs."
+    ],
+    "cons": [
+     "Brutally hard in the US version."
+    ],
+    "versions": [
+     {
+      "name": "Contra: The Hard Corps, Japanese version (Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Life bar and unlimited continues (https://tcrf.net/Contra:_Hard_Corps)."
+      ],
+      "cons": [
+       "Fans reported some effect errors (https://www.shacknews.com/article/112796/contra-anniversary-collection-review-perfunctory-nostalgia-cash-in)."
+      ],
+      "verdict": "The version to play, especially the first time.",
+      "avoid": null
+     },
+     {
+      "name": "Contra: Hard Corps (Nintendo Switch Online, Genesis app)",
+      "platforms": [
+       "Genesis",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Rewind makes the difficulty manageable (https://inverse.com/gaming/best-games-nintendo-switch-online-sega-genesis-contra-hard-corps)."
+      ],
+      "cons": [
+       "Which regional version is used was not confirmed."
+      ],
+      "verdict": "A good alternative for Switch Online members.",
+      "avoid": null
+     },
+     {
+      "name": "Contra: Hard Corps, US version",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "The original Western release."
+      ],
+      "cons": [
+       "One-hit deaths and five continues (https://tcrf.net/Contra:_Hard_Corps)."
+      ],
+      "verdict": "For experts.",
+      "avoid": null
+     },
+     {
+      "name": "Probotector (Mega Drive, Europe)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Different sprites."
+      ],
+      "cons": [
+       "Robot heroes, fewer continues and a missing ending (https://tcrf.net/Contra:_Hard_Corps)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "Censored and cut."
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Your choices at the end of stage 1 and in stage 5 decide the route and ending; there is also a hidden coliseum route (https://strategywiki.org/wiki/Contra:_Hard_Corps).",
+     "The slide (down-diagonal plus jump) makes you briefly invincible, and dying only costs the weapon you have equipped, so switch to a weak one in risky spots (https://strategywiki.org/wiki/Contra:_Hard_Corps)."
+    ]
+   },
+   {
+    "game_id": 22226,
+    "best": {
+     "name": "Contra: Shattered Soldier (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Contra: Shattered Soldier (2002, PS2) brought the series back with 2.5D graphics, a hit-rate grading system and three weapons from the start. It has not been re-released on modern platforms; a PS2 Classics release on PS3 was reported in 2013, apparently in Japan only (https://n4g.com/channel/contra-shattered-soldier_ps3). The PS2 original is the version to play.",
+    "pros": [
+     "Hard, pattern-based boss rushes that reward mastery."
+    ],
+    "cons": [
+     "The hit-rate grading locks the true ending behind near-perfect play."
+    ],
+    "versions": [
+     {
+      "name": "Contra: Shattered Soldier (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release confirmed for the West.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 20208,
+    "best": {
+     "name": "Neo Contra (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Neo Contra (2004, PS2) switches to an overhead 3D view with lock-on and is shorter and stranger than Shattered Soldier. It has only been released on PS2.",
+    "pros": [
+     "Bold, odd presentation."
+    ],
+    "cons": [
+     "The overhead view loses the series' platforming."
+    ],
+    "versions": [
+     {
+      "name": "Neo Contra (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "An interesting experiment, but the weakest of the PS2 pair.",
+    "requires": null
+   },
+   {
+    "game_id": 9545,
+    "best": {
+     "name": "Contra 4 (DS)",
+     "platforms": [
+      "DS",
+      "3DS"
+     ]
+    },
+    "why": "Contra 4 (2007, DS), by WayForward, is a return to the classic 2D style that stretches the playfield across both DS screens and adds a grappling hook. It has only been released on DS.",
+    "pros": [
+     "A faithful, very hard classic-style Contra with lots of unlockables."
+    ],
+    "cons": [
+     "The gap between the screens can hide bullets."
+    ],
+    "versions": [
+     {
+      "name": "Contra 4 (DS)",
+      "platforms": [
+       "DS",
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 11300,
+    "best": {
+     "name": "Contra ReBirth (Wii, WiiWare)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Contra ReBirth (2009, WiiWare), by M2, is a short, tongue-in-cheek return to the 16-bit style (https://nintendo.com/en-za/Games/WiiWare/Contra-Rebirth--284853.html). It was only on WiiWare, which can no longer be bought from.",
+    "pros": [
+     "Compact, polished and funny."
+    ],
+    "cons": [
+     "Very short and no longer sold."
+    ],
+    "versions": [
+     {
+      "name": "Contra ReBirth (Wii, WiiWare)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 21174,
+    "best": {
+     "name": "Hard Corps: Uprising (Xbox 360, Xbox One, Xbox Series)",
+     "platforms": [
+      "Xbox 360",
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "Hard Corps: Uprising (2011), by Arc System Works, is a prequel to Hard Corps with hand-drawn art and an optional Rising mode that lets you buy upgrades. It was on Xbox Live Arcade and PSN; it became backward compatible on Xbox One in May 2017 (https://www.gamereactor.eu/hard-corps-uprising-now-backwards-compatible-on-xbox-one/) and is still sold on the Xbox store, playable on Xbox One and Series (https://www.xbox.com/games/store/Hard-Corps-Uprising/C30Z07T9Q9CT). The Xbox version is the one to buy today.",
+    "pros": [
+     "Rising mode makes a hard game approachable.",
+     "Beautiful Arc System Works art."
+    ],
+    "cons": [
+     "Long stages with few checkpoints in Arcade mode."
+    ],
+    "versions": [
+     {
+      "name": "Hard Corps: Uprising (Xbox 360, Xbox One, Xbox Series)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Still sold, and backward compatible on current Xbox (https://www.xbox.com/games/store/Hard-Corps-Uprising/C30Z07T9Q9CT); (https://www.gamereactor.eu/hard-corps-uprising-now-backwards-compatible-on-xbox-one/)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Hard Corps: Uprising (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same game."
+      ],
+      "cons": [
+       "Only on PS3; whether it is still sold was not checked."
+      ],
+      "verdict": "Only if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 119385,
+    "best": {
+     "name": "Contra: Rogue Corps (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Contra: Rogue Corps (2019) is a twin-stick shooter with overheating guns and loot that critics disliked: an OpenCritic average of 51 (https://opencritic.com/game/8268/view). Nintendo Life found the Switch version blurry and muddy with clumsy aiming (https://www.nintendolife.com/reviews/nintendo-switch/contra_rogue_corps).",
+    "pros": [],
+    "cons": [
+     "Muddy visuals on Switch and clumsy aiming (https://www.nintendolife.com/reviews/nintendo-switch/contra_rogue_corps)."
+    ],
+    "versions": [
+     {
+      "name": "Contra: Rogue Corps (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Sharper than on Switch."
+      ],
+      "cons": [
+       "Still a weak game."
+      ],
+      "verdict": "If you must.",
+      "avoid": null
+     },
+     {
+      "name": "Contra: Rogue Corps (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Low resolution textures (https://www.nintendolife.com/reviews/nintendo-switch/contra_rogue_corps)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "The weakest version of a weak game."
+     }
+    ],
+    "skip": "The series' low point (https://opencritic.com/game/8268/view).",
+    "requires": null
+   },
+   {
+    "game_id": 266684,
+    "best": {
+     "name": "Contra: Operation Galuga (PC, Steam and GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Contra: Operation Galuga (March 2024), by WayForward, remakes the first game with new stages and characters, an eight-stage Story mode for two, a four-player Arcade mode, 30 challenge missions, stackable weapon upgrades and 'Overloads' that trade a weapon for a special ability (https://www.konami.com/games/contra/og/us/en/); (https://bastion-uk.mynewsdesk.com/pressreleases/contra-operation-galugas-mission-begins-march-12-demo-and-preorders-available-now-3305462). Points buy perks such as an invincible dash or keeping your weapon after death (https://www.nintendolife.com/reviews/nintendo-switch/contra-operation-galuga). On Switch it targets 30 frames per second but runs poorly, with input lag that varies with frame rate and tiny characters in handheld; Nintendo Life recommends the 60 frames per second PC version (https://www.nintendolife.com/reviews/nintendo-switch/contra-operation-galuga). Play it on PC, or on PS5 or Xbox Series.",
+    "pros": [
+     "Perks and difficulty options make it the most approachable Contra.",
+     "Four-player Arcade mode."
+    ],
+    "cons": [
+     "Shorter and less inventive than the best classics."
+    ],
+    "versions": [
+     {
+      "name": "Contra: Operation Galuga (PC, Steam and GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "60 frames per second (https://www.nintendolife.com/reviews/nintendo-switch/contra-operation-galuga)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Contra: Operation Galuga (PS5, Xbox Series, PS4, Xbox One)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same content (https://www.konami.com/games/contra/og/us/en/)."
+      ],
+      "cons": [
+       "Performance on these consoles was not checked."
+      ],
+      "verdict": "A reasonable console option.",
+      "avoid": null
+     },
+     {
+      "name": "Contra: Operation Galuga (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Unstable 30 frames per second, variable input lag and glitches (https://www.nintendolife.com/reviews/nintendo-switch/contra-operation-galuga)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "Its performance problems hurt a game built on precise dodging."
+     },
+     {
+      "name": "Contra, original 1987 versions (Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original design."
+      ],
+      "cons": [
+       "No perks or modern options."
+      ],
+      "verdict": "Play the original too.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 50333,
+    "best": {
+     "name": "Contra Evolution (iOS, Android)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "Contra Evolution is an HD remake of the NES Contra with four characters, keep-your-weapons pickups and bombs; it started on Chinese phones and arcades and reached iOS worldwide in 2013 (https://www.mobygames.com/game/contra-evolution); (https://toucharcade.com/2013/05/31/contra-evolution-remake-of-the-classic-80s-run-n-gun-shooter-is-now-available-worldwide).",
+    "pros": [],
+    "cons": [
+     "Touch controls are a poor fit for a run-and-gun."
+    ],
+    "versions": [
+     {
+      "name": "Contra Evolution (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Extra characters and modern graphics (https://www.mobygames.com/game/contra-evolution)."
+      ],
+      "cons": [
+       "Touch controls."
+      ],
+      "verdict": "Only as a curiosity.",
+      "avoid": null
+     },
+     {
+      "name": "Contra, NES and Famicom versions (Contra Anniversary Collection)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The real game with proper controls."
+      ],
+      "cons": [],
+      "verdict": "Play this instead.",
+      "avoid": null
+     }
+    ],
+    "skip": "A mobile remake; the Famicom original or Operation Galuga are better.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "The games are standalone, but each step adds something: Contra sets the one-hit rules and weapons; Super C adds overhead stages; Contra III adds two weapons and bombs; Hard Corps adds characters, branches and endings; Shattered Soldier turns it into a boss-pattern game; Contra 4 and Uprising look back at the classics; and Operation Galuga's perks and difficulty options feel like a reward after the harsh originals.",
+    "why": "The games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 4598,
+      "note": "Famicom version."
+     },
+     {
+      "game_id": 4622,
+      "note": "And Super C."
+     },
+     {
+      "game_id": 11522,
+      "note": null
+     },
+     {
+      "game_id": 6351,
+      "note": null
+     },
+     {
+      "game_id": 20192,
+      "note": "Japanese version."
+     },
+     {
+      "game_id": 22226,
+      "note": null
+     },
+     {
+      "game_id": 9545,
+      "note": null
+     },
+     {
+      "game_id": 11300,
+      "note": "If you can still play it."
+     },
+     {
+      "game_id": 21174,
+      "note": null
+     },
+     {
+      "game_id": 266684,
+      "note": "On PC or PS5 and Xbox Series."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "In the Anniversary Collection, play the Japanese versions where they exist: the Famicom Contra has more content and the Japanese Hard Corps has a life bar (https://www.mobygames.com/game/98429/contra/trivia/); (https://tcrf.net/Contra:_Hard_Corps)."
+  ],
+  "fun_facts": [
+   "Probotector exists because European releases were censored, turning heroes and human enemies into robots (https://www.mobygames.com/game/98429/contra/trivia/)."
+  ],
+  "uncertain": [
+   "Whether the Anniversary Collection has rewind, and its input lag, were not confirmed; one review mentions save and load.",
+   "Whether Contra III is on Nintendo Switch Online's SNES app, and which regional Hard Corps the Genesis app uses, were not checked; the GBA Contra Advance was not checked.",
+   "Shattered Soldier's PS2 Classics release on PS3 rests on a 2013 headline and may be Japan only; Neo Contra re-releases were not found.",
+   "Contra Evolution's 2011 date in the game list and any PS3 or PC versions were not confirmed.",
+   "Hard Corps: Uprising's PS3 store status was not checked.",
+   "Operation Galuga's PS5 and Xbox Series performance was not checked.",
+   "Contra Force, Legacy of War and C: The Contra Adventure were not researched and have no entries."
+  ]
+ }
+]
