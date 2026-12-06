@@ -1,0 +1,340 @@
+[
+{
+"id": 2675,
+"franchise": "The Last of Us",
+"written_by": "Claude",
+"written_on": "2026-12-06",
+"summary": "The Last of Us is Naughty Dog's post-apocalyptic action-adventure series, set in an America overrun by a fungal infection. The first game (2013) follows smuggler Joel escorting Ellie, a girl immune to the infection, across the country; Left Behind (2014) is a short prequel chapter about Ellie and her friend Riley; and Part II (2020) follows an older Ellie, and Abby, through a cycle of revenge in Seattle. All of them mix tense stealth, scarce-resource crafting and brutal third-person combat with long, character-driven stories. The first game has been released three times: on PS3, as The Last of Us Remastered on PS4 (2014), and as the ground-up remake The Last of Us Part I on PS5 (2022) and PC (2023). Part II got a PS5 Remastered edition in 2024 and a PC port in 2025.",
+"evolution": [
+{
+"period": "2013-2015",
+"title": "PS3 original and Remastered",
+"text": "The PS3 game ran at 720p and 30 frames per second with an online Factions mode whose PS3 servers closed on 3 September 2019 (Push Square, https://www.pushsquare.com/news/2019/09/uncharted_2_3_and_the_last_of_us_ps3_multiplayer_servers_go_offline_tomorrow). The 2014 PS4 Remastered ran at 1080p and 60 frames per second with all DLC, including Left Behind (PlayStation Blog, https://blog.playstation.com/archive/2014/07/16/feels-play-last-us-remastered-1080p60fps), and Left Behind was sold standalone from May 2015 (Push Square, https://www.pushsquare.com/news/2015/05/the_last_of_us_left_behind_breaks_out_on_its_own)."
+},
+{
+"period": "2020",
+"title": "Part II",
+"text": "Part II moved the series to Seattle with larger levels, prone stealth, dodging and a two-protagonist structure, released on PS4."
+},
+{
+"period": "2022-2025",
+"title": "Remakes, remasters and PC",
+"text": "The Last of Us Part I rebuilt the first game with Part II's technology and AI for PS5, without Factions (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/); its March 2023 PC port launched badly (Engadget, https://www.engadget.com/the-last-of-us-part-i-for-pc-is-filled-with-bugs-144036607.html). Part II Remastered added the No Return roguelike mode on PS5 in 2024 (Engadget, https://www.engadget.com/the-last-of-us-part-2-remastered-review-the-roguelike-no-return-mode-steals-the-show-150006382.html), and Nixxes' April 2025 PC port was far better received (PC Gamer, https://www.pcgamer.com/hardware/the-last-of-us-part-2-remastered-pc-performance-analysis-not-perfect-but-a-million-times-better-than-part-1)."
+}
+],
+"where_to_start": {
+"game_id": 204350,
+"why": "Part I is the first game's story with modern controls, AI and accessibility options, and it includes Left Behind, so it covers everything before Part II in one package."
+},
+"format": 2,
+"games": [
+{
+"game_id": 1009,
+"best": {"name": "The Last of Us Part I (PS5)", "platforms": ["PS5"]},
+"why": "Twenty years after a fungal outbreak, Joel is hired to smuggle fourteen-year-old Ellie out of a quarantine zone, and the job becomes a year-long journey across the United States. It is a linear action-adventure where every encounter can be fought, sneaked past or mixed, with very little ammunition and improvised crafting. It has been released four ways. The 2013 PS3 original runs at 720p and 30 frames per second (TechRadar, https://www.techradar.com/news/gaming/consoles/10-ways-the-last-of-us-remastered-is-better-on-ps4-vs-ps3-1259929); its Factions multiplayer servers closed on 3 September 2019 (Push Square, https://www.pushsquare.com/news/2019/09/uncharted_2_3_and_the_last_of_us_ps3_multiplayer_servers_go_offline_tomorrow). The Last of Us Remastered (PS4, 2014) runs at 1080p and 60 frames per second with an option to lock to 30, includes all DLC and Left Behind (PlayStation Blog, https://blog.playstation.com/archive/2014/07/16/feels-play-last-us-remastered-1080p60fps), and keeps Factions; Digital Foundry found better textures and longer view distances but the same PS3 geometry and lighting (GameSpot, https://www.gamespot.com/articles/the-last-of-us-ps4-both-far-exceeds-and-is-restric/1100-6421348/). On PS4 Pro it runs at 1800p and 60 or native 4K at 30 (TweakTown, https://www.tweaktown.com/news/54912/last-remastered-runs-3200x1800-ps4-pro/index.html). The Last of Us Part I (PS5, 2022) is a full remake with every asset rebuilt (Push Square, on Digital Foundry's analysis, https://www.pushsquare.com/news/2022/09/digital-foundry-tech-review-shows-just-how-far-the-last-of-us-part-i-has-come), smarter enemy and companion AI, more responsive aiming, broad accessibility options and permadeath and speedrun modes, but the same level design and no Factions (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/). The PC version of Part I (March 2023) launched with crashes, shader compilation of an hour or more and memory leaks (Engadget, https://www.engadget.com/the-last-of-us-part-i-for-pc-is-filled-with-bugs-144036607.html); patch 1.1.0 in June 2023 fixed much of it and earned Steam Deck Verified status, though Naughty Dog still listed known issues (PC Gamer, https://www.pcgamer.com/latest-the-last-of-us-patch-sorts-performance-issues-and-earns-steam-deck-verified-status). Part I on PS5 is the pick: the best version of the campaign and Left Behind, with no PC caveats. Remastered remains the only current way to play Factions.",
+"pros": [
+"Joel and Ellie's relationship, told mostly through small moments between fights, is the series' strongest writing.",
+"Encounters work as stealth puzzles or desperate firefights, and scarce supplies make every choice matter.",
+"The seasonal structure (summer to spring) gives each part of the journey its own look and mood."
+],
+"cons": [
+"Traversal puzzles lean on the same ladders, planks and pallets for Ellie, who cannot swim.",
+"Combat spaces are more linear and cover-based than Part II's."
+],
+"versions": [
+{
+"name": "The Last of Us Part I (PS5)",
+"platforms": ["PS5"],
+"best": true,
+"pros": [
+"Rebuilt assets, lighting and facial animation, much closer to Part II (Kotaku, on Digital Foundry's analysis, https://kotaku.com/the-last-of-us-part-i-part-ii-ps3-ps4-ps5-digital-found-1849061317).",
+"A solid 60 frames per second performance mode, a 40 frames per second fidelity mode on 120Hz displays (VGC, https://videogameschronicle.com/review/the-last-of-us-part-1) and an unlocked option for VRR displays (Push Square, https://www.pushsquare.com/news/2022/09/digital-foundry-tech-review-shows-just-how-far-the-last-of-us-part-i-has-come).",
+"Smarter enemies and companions, better aiming, wide accessibility options, permadeath and speedrun modes (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/)."
+],
+"cons": [
+"No Factions multiplayer (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/).",
+"Launched at 70 dollars, a steep price for a game already on PS4 (VGC, https://videogameschronicle.com/review/the-last-of-us-part-1)."
+],
+"verdict": "The version to play for the campaign and Left Behind.",
+"avoid": null
+},
+{
+"name": "The Last of Us Part I (PC)",
+"platforms": ["Steam"],
+"best": false,
+"pros": [
+"The same remake, with Steam Deck Verified status since patch 1.1.0, which added CPU and GPU optimisations and a Very Low preset (PC Gamer, https://www.pcgamer.com/latest-the-last-of-us-patch-sorts-performance-issues-and-earns-steam-deck-verified-status)."
+],
+"cons": [
+"A disastrous launch with crashes, very long shader compilation and memory leaks (Engadget, https://www.engadget.com/the-last-of-us-part-i-for-pc-is-filled-with-bugs-144036607.html); heavy VRAM and CPU demands (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/).",
+"Slow shader loading and memory leaks were still on Naughty Dog's known issues list after patch 1.1.0 (PC Gamer, https://www.pcgamer.com/latest-the-last-of-us-patch-sorts-performance-issues-and-earns-steam-deck-verified-status)."
+],
+"verdict": "Fine today on a strong PC or a Steam Deck, but less reliable than PS5.",
+"avoid": null
+},
+{
+"name": "The Last of Us Remastered (PS4)",
+"platforms": ["PS4"],
+"best": false,
+"pros": [
+"1080p and 60 frames per second, all DLC including Left Behind (PlayStation Blog, https://blog.playstation.com/archive/2014/07/16/feels-play-last-us-remastered-1080p60fps); 1800p on PS4 Pro (TweakTown, https://www.tweaktown.com/news/54912/last-remastered-runs-3200x1800-ps4-pro/index.html).",
+"Keeps the Factions multiplayer mode that Part I dropped."
+],
+"cons": [
+"PS3-era geometry and lighting (GameSpot, https://www.gamespot.com/articles/the-last-of-us-ps4-both-far-exceeds-and-is-restric/1100-6421348/); shadow quality was degraded at launch until a day-one patch (Engadget, https://www.engadget.com/2014-07-28-the-last-of-us-remastered-head-to-head.html)."
+],
+"verdict": "The choice for Factions, or for a PS4 without a PS5.",
+"avoid": null
+},
+{
+"name": "The Last of Us (PS3)",
+"platforms": ["PS3"],
+"best": false,
+"pros": [
+"The original release."
+],
+"cons": [
+"720p and 30 frames per second (TechRadar, https://www.techradar.com/news/gaming/consoles/10-ways-the-last-of-us-remastered-is-better-on-ps4-vs-ps3-1259929).",
+"Factions servers closed in 2019 (Push Square, https://www.pushsquare.com/news/2019/09/uncharted_2_3_and_the_last_of_us_ps3_multiplayer_servers_go_offline_tomorrow)."
+],
+"verdict": "Superseded by every later version.",
+"avoid": "Its multiplayer is gone and both later versions run better and include Left Behind."
+}
+],
+"skip": null,
+"tips": [],
+"fun_facts": [],
+"requires": null
+},
+{
+"game_id": 204350,
+"best": {"name": "The Last of Us Part I (PS5)", "platforms": ["PS5"]},
+"why": "Naughty Dog's 2022 remake of The Last of Us, with Left Behind included. The story, script and level layouts are unchanged, but every asset was rebuilt (Push Square, on Digital Foundry's analysis, https://www.pushsquare.com/news/2022/09/digital-foundry-tech-review-shows-just-how-far-the-last-of-us-part-i-has-come), enemies flank and companions stay out of the way, aiming is more responsive, and permadeath, speedrun and many accessibility options were added; Factions is gone (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/). See The Last of Us (2013) for the full comparison with the PS3 and Remastered versions. In short: PS5 is the most reliable way to play it, with 60 frames per second and 40 frames per second fidelity options (VGC, https://videogameschronicle.com/review/the-last-of-us-part-1); the PC version launched broken (Engadget, https://www.engadget.com/the-last-of-us-part-i-for-pc-is-filled-with-bugs-144036607.html) and was largely repaired by patch 1.1.0 in June 2023 (PC Gamer, https://www.pcgamer.com/latest-the-last-of-us-patch-sorts-performance-issues-and-earns-steam-deck-verified-status).",
+"pros": [
+"The definitive version of the first game's campaign, with Left Behind in the same package.",
+"Facial animation makes the quiet scenes, where most of the story happens, land harder (Kotaku, on Digital Foundry's analysis, https://kotaku.com/the-last-of-us-part-i-part-ii-ps3-ps4-ps5-digital-found-1849061317)."
+],
+"cons": [
+"Joel still cannot go prone or dodge, so it plays older than Part II (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/).",
+"No multiplayer (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/)."
+],
+"versions": [
+{
+"name": "The Last of Us Part I (PS5)",
+"platforms": ["PS5"],
+"best": true,
+"pros": [
+"Stable performance mode and a 40 frames per second fidelity mode (VGC, https://videogameschronicle.com/review/the-last-of-us-part-1)."
+],
+"cons": [
+"Full price for a game already playable on PS4 (VGC, https://videogameschronicle.com/review/the-last-of-us-part-1)."
+],
+"verdict": "The version to play.",
+"avoid": null
+},
+{
+"name": "The Last of Us Part I (PC)",
+"platforms": ["Steam"],
+"best": false,
+"pros": [
+"Steam Deck Verified since patch 1.1.0 (PC Gamer, https://www.pcgamer.com/latest-the-last-of-us-patch-sorts-performance-issues-and-earns-steam-deck-verified-status)."
+],
+"cons": [
+"Launch crashes, hour-long shader builds and memory leaks (Engadget, https://www.engadget.com/the-last-of-us-part-i-for-pc-is-filled-with-bugs-144036607.html); some issues still listed after 1.1.0 (PC Gamer, https://www.pcgamer.com/latest-the-last-of-us-patch-sorts-performance-issues-and-earns-steam-deck-verified-status)."
+],
+"verdict": "Playable now, but PS5 is the safer choice.",
+"avoid": null
+},
+{
+"name": "The Last of Us Remastered (PS4)",
+"platforms": ["PS4"],
+"best": false,
+"pros": [
+"Keeps Factions; 1080p and 60 frames per second with all DLC (PlayStation Blog, https://blog.playstation.com/archive/2014/07/16/feels-play-last-us-remastered-1080p60fps)."
+],
+"cons": [
+"PS3-era assets and older AI (GameSpot, https://www.gamespot.com/articles/the-last-of-us-ps4-both-far-exceeds-and-is-restric/1100-6421348/)."
+],
+"verdict": "Only for Factions or PS4-only players.",
+"avoid": null
+}
+],
+"skip": null,
+"tips": [],
+"fun_facts": [],
+"requires": null
+},
+{
+"game_id": 11790,
+"best": {"name": "The Last of Us Part I (PS5)", "platforms": ["PS5"]},
+"why": "A two-to-three-hour chapter that alternates between Ellie's last night with her friend Riley in the Boston quarantine zone before the main game and a desperate search for supplies during the main game's winter section. It has some of the series' best writing and introduces combat where infected and human enemies can be turned on each other. It was first sold as DLC for the PS3 game, then included with all DLC in The Last of Us Remastered on PS4 (PlayStation Blog, https://blog.playstation.com/archive/2014/07/16/feels-play-last-us-remastered-1080p60fps), and from 12 May 2015 as a standalone download on PS3 and PS4 for 9.99 dollars, which does not need the main game and includes a two-hour Factions trial (PlayStation Blog, https://blog.playstation.com/archive/2015/05/01/last-us-left-behind-launches-standalone-download-month); (Push Square, https://www.pushsquare.com/news/2015/05/the_last_of_us_left_behind_breaks_out_on_its_own). The Last of Us Part I includes it on PS5 and PC (Engadget, https://www.engadget.com/the-last-of-us-part-i-for-pc-is-filled-with-bugs-144036607.html). Play it in Part I, after the main story.",
+"pros": [
+"Ellie and Riley's night in the abandoned mall is the series' most tender stretch of storytelling.",
+"Short, focused, and adds context that Part II builds on."
+],
+"cons": [
+"Little combat, and it spoils parts of the main game if played first."
+],
+"versions": [
+{
+"name": "The Last of Us Part I (PS5)",
+"platforms": ["PS5"],
+"best": true,
+"pros": [
+"Rebuilt visuals and Part I's improved AI and accessibility options (GameSpot, https://gamespot.com/reviews/the-last-of-us-part-i-review-desolation-row/1900-6417949/)."
+],
+"cons": [
+"Only sold as part of Part I."
+],
+"verdict": "The version to play, after the main campaign.",
+"avoid": null
+},
+{
+"name": "The Last of Us Part I (PC)",
+"platforms": ["Steam"],
+"best": false,
+"pros": [
+"Included in Part I on PC (Engadget, https://www.engadget.com/the-last-of-us-part-i-for-pc-is-filled-with-bugs-144036607.html)."
+],
+"cons": [
+"Inherits the PC port's launch problems, including a crash in Left Behind's opening cinematic at launch (Engadget, https://www.engadget.com/the-last-of-us-part-i-for-pc-is-filled-with-bugs-144036607.html)."
+],
+"verdict": "For PC players, on a patched install.",
+"avoid": null
+},
+{
+"name": "The Last of Us Remastered (PS4)",
+"platforms": ["PS4"],
+"best": false,
+"pros": [
+"Included with all DLC at 1080p and 60 frames per second (PlayStation Blog, https://blog.playstation.com/archive/2014/07/16/feels-play-last-us-remastered-1080p60fps)."
+],
+"cons": [
+"Original assets and AI."
+],
+"verdict": "Fine if Remastered is your version of the main game.",
+"avoid": null
+},
+{
+"name": "The Last of Us: Left Behind (standalone, PS3, PS4)",
+"platforms": ["PS3", "PS4"],
+"best": false,
+"pros": [
+"Does not need the main game; cheap at 9.99 dollars, with a Factions trial (PlayStation Blog, https://blog.playstation.com/archive/2015/05/01/last-us-left-behind-launches-standalone-download-month)."
+],
+"cons": [
+"Makes little sense without the main game, whose story it assumes (Push Square, https://www.pushsquare.com/news/2015/05/the_last_of_us_left_behind_breaks_out_on_its_own)."
+],
+"verdict": "Only if you want it without buying the full game again.",
+"avoid": null
+}
+],
+"skip": null,
+"tips": [],
+"fun_facts": [],
+"requires": null
+},
+{
+"game_id": 26192,
+"best": {"name": "The Last of Us Part II Remastered (PS5)", "platforms": ["PS5"]},
+"why": "Four years after the first game, Ellie leaves Jackson for Seattle to avenge a death, and the story later shifts to Abby, the woman she is hunting. It is a much bigger game than the first: wider levels, a semi-open downtown area, prone stealth in tall grass, dodging, dogs that track your scent, and a story that deliberately makes you play both sides. Three versions exist. The 2020 PS4 original is the base game. The Last of Us Part II Remastered (PS5, January 2024) adds No Return, a roguelike survival mode Engadget thought worth the upgrade on its own, three unfinished Lost Levels with developer commentary, guitar free play, commentary on the cutscenes, DualSense haptics and adaptive triggers, and a 4K 30 fidelity mode or 1440p 60 performance mode with an unlocked option for VRR; PS4 owners can upgrade for 10 dollars (Engadget, https://www.engadget.com/the-last-of-us-part-2-remastered-review-the-roguelike-no-return-mode-steals-the-show-150006382.html). On PS5 Pro a dedicated mode renders at 1440p and uses PSSR to reach 4K at a near-flawless 60 (Push Square, on Digital Foundry's analysis, https://www.pushsquare.com/news/2024/10/ps5-pro-boost-is-pretty-clear-cut-in-the-last-of-us-2-remastered-comparison-video). The PC version by Nixxes (3 April 2025) has DLSS 3, FSR 3.1 and FSR 4, ultrawide and triple-monitor support, an uncapped frame rate, and an optional PSN sign-in; the same day a free 2.0.0 patch added Bill, Marlene and four maps to No Return on PS5 too (PlayStation Blog, https://blog.playstation.com/?p=403003). PC Gamer found it far better than Part I's PC port, with no stutter or long shader compilation, but with visible LOD pop-in and a heavy CPU load (PC Gamer, https://www.pcgamer.com/hardware/the-last-of-us-part-2-remastered-pc-performance-analysis-not-perfect-but-a-million-times-better-than-part-1). Remastered on PS5 (Pro if possible) is the pick; the PC version is just as complete and the better choice on a strong PC with an ultrawide monitor.",
+"pros": [
+"The best stealth and combat encounters Naughty Dog has made, with large, layered spaces and enemies that call each other by name.",
+"Playing both Ellie and Abby makes the revenge story harder to judge than a single point of view would.",
+"The Seattle downtown section rewards exploration with optional stories, safes and weapon upgrades."
+],
+"cons": [
+"Long and relentlessly bleak; the second half asks a lot of patience before it pays off.",
+"The structure splits the story so that a long stretch replays the same three days from another side."
+],
+"versions": [
+{
+"name": "The Last of Us Part II Remastered (PS5)",
+"platforms": ["PS5"],
+"best": true,
+"pros": [
+"No Return mode, Lost Levels, guitar free play, cutscene commentary and DualSense features; 1440p and 60 frames per second performance mode (Engadget, https://www.engadget.com/the-last-of-us-part-2-remastered-review-the-roguelike-no-return-mode-steals-the-show-150006382.html).",
+"PS5 Pro mode combines 4K-class image quality with 60 frames per second (Push Square, https://www.pushsquare.com/news/2024/10/ps5-pro-boost-is-pretty-clear-cut-in-the-last-of-us-2-remastered-comparison-video).",
+"New No Return characters and maps arrived free with patch 2.0.0 (PlayStation Blog, https://blog.playstation.com/?p=403003)."
+],
+"cons": [
+"The Lost Levels are rough and only five to ten minutes each (Engadget, https://www.engadget.com/the-last-of-us-part-2-remastered-review-the-roguelike-no-return-mode-steals-the-show-150006382.html)."
+],
+"verdict": "The version to play on console; PS4 owners should take the 10 dollar upgrade.",
+"avoid": null
+},
+{
+"name": "The Last of Us Part II Remastered (PC)",
+"platforms": ["Steam"],
+"best": false,
+"pros": [
+"DLSS, FSR 4, frame generation, ultrawide and triple-monitor support, uncapped frame rate and optional PSN sign-in (PlayStation Blog, https://blog.playstation.com/?p=403003).",
+"No stutter or long shader compilation, unlike Part I on PC (PC Gamer, https://www.pcgamer.com/hardware/the-last-of-us-part-2-remastered-pc-performance-analysis-not-perfect-but-a-million-times-better-than-part-1)."
+],
+"cons": [
+"Noticeable LOD pop-in and a heavy CPU and RAM load; the ROG Ally cannot hold 30 at Very Low without upscaling (PC Gamer, https://www.pcgamer.com/hardware/the-last-of-us-part-2-remastered-pc-performance-analysis-not-perfect-but-a-million-times-better-than-part-1)."
+],
+"verdict": "Equal to PS5 on a strong PC, and the only way to play above 60 or on an ultrawide.",
+"avoid": null
+},
+{
+"name": "The Last of Us Part II (PS4)",
+"platforms": ["PS4"],
+"best": false,
+"pros": [
+"The complete story campaign."
+],
+"cons": [
+"No No Return, Lost Levels or DualSense features (Engadget, https://www.engadget.com/the-last-of-us-part-2-remastered-review-the-roguelike-no-return-mode-steals-the-show-150006382.html)."
+],
+"verdict": "Only for PS4 players; on PS5, pay the 10 dollar upgrade instead.",
+"avoid": null
+}
+],
+"skip": null,
+"tips": [
+"Save manually before big encounters: autosaves can trigger mid-fight when health and ammo are low (Kotaku, https://kotaku.com/tips-for-playing-the-last-of-us-part-2-1844088412).",
+"Explore downtown Seattle fully: it holds the secondary holster, many safes and upgrades, and some areas cannot be revisited (Kotaku, https://kotaku.com/tips-for-playing-the-last-of-us-part-2-1844088412).",
+"Tape is the scarcest crafting material, and you can only carry three of each resource, so craft to free up space (Kotaku, https://kotaku.com/tips-for-playing-the-last-of-us-part-2-1844088412).",
+"Difficulty can be tuned per category (enemy aggression, resources, damage) from the in-game menu (Kotaku, https://kotaku.com/tips-for-playing-the-last-of-us-part-2-1844088412)."
+],
+"fun_facts": [],
+"requires": null
+}
+],
+"orders": [
+{
+"kind": "release",
+"label": "Release order",
+"preferred": true,
+"preferred_why": "The series is one continuous story and Part II depends on knowing Joel and Ellie's journey and the first game's ending. Part I replaces the PS3 original and Remastered: it is the same story with controls and AI closer to Part II, so the jump to Part II's dodging, prone stealth and larger levels feels like a step up rather than a different game. Left Behind, included in Part I, is best played straight after the main campaign, as originally released, because it reveals more about Ellie than the main game does and its flashback is meant to be seen with the ending in mind.",
+"why": "The three parts of the story, in release order, using the recommended versions.",
+"games": [
+{"game_id": 204350, "note": "Part I, in place of the 2013 original."},
+{"game_id": 11790, "note": "Included in Part I; play after the main story."},
+{"game_id": 26192, "note": "Part II Remastered."}
+]
+},
+{
+"kind": "story",
+"label": "Story order",
+"why": "Left Behind's flashbacks are set before the first game and its present-day scenes during the first game's winter chapter, but it is designed to be played after the main game, so story order matches release order.",
+"games": [
+{"game_id": 204350, "note": null},
+{"game_id": 11790, "note": "After the main campaign."},
+{"game_id": 26192, "note": null}
+]
+}
+],
+"tips": [],
+"fun_facts": [],
+"uncertain": [
+"Whether Factions in The Last of Us Remastered on PS4 is still online in December 2026 was not confirmed; only the PS3 shutdown in 2019 is sourced.",
+"Part I's exact resolutions per mode on PS5 and its PS5 Pro support were not checked.",
+"The state of Part I on PC after patch 1.1.0 (later patches, current Steam reviews) was not checked.",
+"Part II's resolution and frame rate on PS4 and PS4 Pro, and how the PS4 version runs on PS5, were not checked.",
+"Early reports said Part II on PC would require a PSN account; the PlayStation Blog's later PC features post describes the sign-in as optional, which is what this guide follows.",
+"No IGN tips page was used; the Part II tips come from Kotaku's guide."
+]
+}
+]
