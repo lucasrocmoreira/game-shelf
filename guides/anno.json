@@ -1,0 +1,669 @@
+[
+ {
+  "format": 2,
+  "id": -158,
+  "franchise": "Anno",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Anno is a German city-building and trading series: you settle islands, build production chains and keep a growing population supplied so it climbs to the next social tier. Each game is standalone, with its own era, from the Roman Empire in Anno 117 to the near future in Anno 2205. Max Design made the first, Related Designs and later Ubisoft Blue Byte the rest; Ubisoft publishes it. The four oldest games are sold today as History Editions with modern resolutions and all their expansions (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/), and the two newest also came to PS5 and Xbox Series.",
+  "evolution": [
+   {
+    "period": "1998-2006",
+    "title": "The 2D classics and the move to 3D",
+    "text": "Anno 1602 and 1503 built the formula in 2D; Anno 1701 went 3D with a far friendlier interface. All three are now History Editions (https://www.pcgamer.com/four-classic-anno-games-are-being-updated-and-re-released)."
+   },
+   {
+    "period": "2007-2009",
+    "title": "Two cultures and console spin-offs",
+    "text": "Anno 1404 made trade between Occident and Orient the core of the economy; it and 1701 got simplified Wii and DS versions (https://www.nintendolife.com/games/wii/anno_create_a_new_world/review)."
+   },
+   {
+    "period": "2011-2015",
+    "title": "The future",
+    "text": "Anno 2070 added factions and ecology; Anno 2205 split the game into separate regions, including the Moon (https://www.gamespot.com/reviews/anno-2205-review/1900-6416317/). The browser Anno Online closed in 2018 (https://worthplaying.com/article/2017/12/1/news/106286-anno-online-servers-shutting-down-on-january-31-2018/)."
+   },
+   {
+    "period": "2019-2025",
+    "title": "Anno 1800 and Anno 117",
+    "text": "Anno 1800 combined the best of every earlier game and reached consoles in 2023 (https://www.pushsquare.com/reviews/ps5/anno-1800-console-edition); Anno 117 launched on PC and consoles together (https://www.techradar.com/gaming/anno-117-pax-romana-review)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 662,
+   "why": "Anno 1404 History Edition is cheap, readable and has a campaign that teaches the series' core: two cultures whose goods depend on each other."
+  },
+  "games": [
+   {
+    "game_id": 303,
+    "best": {
+     "name": "Anno 1602 History Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Anno 1602 (1998, released in North America as 1602 A.D.) set the template the whole series still follows: settle islands, link production chains, and move goods by ship so your settlers climb from pioneers to aristocrats. Max Design made it in Austria, and it became one of the best-selling PC games in German-speaking countries. Its interface and pacing are very basic next to later games. In 2020 Ubisoft re-released it in the Anno History Collection as Anno 1602 History Edition, with resolutions up to 4K, the expansion included and old saves still working (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/); (https://www.pcgamer.com/four-classic-anno-games-are-being-updated-and-re-released). The History Edition is the only sensible way to play it, and the game itself is mostly of historical interest.",
+    "pros": [
+     "The purest form of the Anno loop: few goods, short chains, quick to understand."
+    ],
+    "cons": [
+     "Thin diplomacy and combat, and no way to queue or automate much of anything.",
+     "Later games do everything it does with far better information about why a town is unhappy."
+    ],
+    "versions": [
+     {
+      "name": "Anno 1602 History Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at modern resolutions up to 4K, includes the New Islands, New Adventures expansion, and loads saves from the original (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/)."
+      ],
+      "cons": [
+       "Needs a Ubisoft account and Ubisoft Connect, even when bought on Steam."
+      ],
+      "verdict": "The version to play: the only one sold today that runs cleanly on a modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "Anno 1602 (original PC release, 1998)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "No Ubisoft account needed for the disc release."
+      ],
+      "cons": [
+       "Built for old Windows versions and 4:3 or low widescreen resolutions; the History Edition was made to fix exactly this (https://news.ubisoft.com/en-us/article/3LrqBXRLIlqwrgjasfxMwd/anno-history-collection-updates-four-classic-anno-games)."
+      ],
+      "verdict": "Only for collectors with the old discs.",
+      "avoid": null
+     }
+    ],
+    "skip": "The series' blueprint, but every later game does the same thing better; play it only out of curiosity about where Anno began.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 300,
+    "best": {
+     "name": "Anno 1503 History Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Anno 1503 (2002, 1503 A.D.: The New World in North America) takes the 1602 formula to a larger New World with climate zones, native peoples, and more population tiers. It was famous at launch for a promised multiplayer mode that shipped late and broken, and the original never got a working one. The 2020 History Edition adds high resolutions, includes the Treasures, Monsters and Pirates expansion and keeps save compatibility (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/); Ubisoft's developers documented fixes for long-standing bugs in a devblog (https://www.anno-union.com/devblog-anno-1503-history-edition-2/). Play the History Edition.",
+    "pros": [
+     "Climate zones decide which crops grow where, so expansion is a real planning decision.",
+     "A long, demanding campaign for players who like a slow build."
+    ],
+    "cons": [
+     "Steep late-game demands with little feedback, which makes towns collapse without clear cause.",
+     "The military side is clumsy."
+    ],
+    "versions": [
+     {
+      "name": "Anno 1503 History Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at modern resolutions up to 4K, includes the Treasures, Monsters and Pirates expansion, and loads saves from the original (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/)."
+      ],
+      "cons": [
+       "Needs a Ubisoft account and Ubisoft Connect, even when bought on Steam."
+      ],
+      "verdict": "The version to play: the only one sold today that runs cleanly on a modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "Anno 1503 (original PC release, 2002)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "No Ubisoft account needed for the disc release."
+      ],
+      "cons": [
+       "Built for old Windows versions and 4:3 or low widescreen resolutions; the History Edition was made to fix exactly this (https://news.ubisoft.com/en-us/article/3LrqBXRLIlqwrgjasfxMwd/anno-history-collection-updates-four-classic-anno-games)."
+      ],
+      "verdict": "Only for collectors with the old discs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Several goods only grow in certain climate zones; scout islands before settling the next tier's needs."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 8225,
+    "best": {
+     "name": "Anno 1701 History Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Anno 1701 (2006, 1701 A.D. in North America) was the series' first fully 3D game, made by Related Designs and the first with a much friendlier interface: settlers explain their needs, and a queen at home taxes and pressures your colony. It plays in an 18th-century colonial setting. The History Edition (2020) brings resolutions up to 4K, the Sunken Dragon expansion and save compatibility (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/); (https://www.pcgamer.com/four-classic-anno-games-are-being-updated-and-re-released). Choose the History Edition.",
+    "pros": [
+     "A good-looking, readable 3D town builder that still holds up.",
+     "The Queen's demands add tension between your colony and the old world."
+    ],
+    "cons": [
+     "Shallower production chains than 1404 or 1800.",
+     "Combat remains a sideshow."
+    ],
+    "versions": [
+     {
+      "name": "Anno 1701 History Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at modern resolutions up to 4K, includes the Sunken Dragon expansion, and loads saves from the original (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/)."
+      ],
+      "cons": [
+       "Needs a Ubisoft account and Ubisoft Connect, even when bought on Steam."
+      ],
+      "verdict": "The version to play: the only one sold today that runs cleanly on a modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "Anno 1701 (original PC release, 2006)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "No Ubisoft account needed for the disc release."
+      ],
+      "cons": [
+       "Built for old Windows versions and 4:3 or low widescreen resolutions; the History Edition was made to fix exactly this (https://news.ubisoft.com/en-us/article/3LrqBXRLIlqwrgjasfxMwd/anno-history-collection-updates-four-classic-anno-games)."
+      ],
+      "verdict": "Only for collectors with the old discs.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 23077,
+    "best": {
+     "name": "Anno 1701: Dawn of Discovery (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A 2007 handheld adaptation of Anno 1701 for the DS, built around stylus controls and a campaign of short scenarios, with smaller maps and simpler production chains than the PC game (https://www.pocketgamer.com/anno-1701-dawn-of-discovery/review/); (https://www.gamesradar.com/uk/1701-ad-dawn-of-discovery-review/). It had a single release, so the DS cartridge is the only version.",
+    "pros": [
+     "A real Anno on a handheld, with a sensible touch interface.",
+     "Short scenarios suit play in short bursts."
+    ],
+    "cons": [
+     "Small maps and simplified chains make it a lighter game than any PC Anno.",
+     "The DS screens show little of a growing town at once."
+    ],
+    "versions": [
+     {
+      "name": "Anno 1701: Dawn of Discovery (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "A good portable curiosity, but the PC History Edition of Anno 1701 is the fuller game.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 4795,
+    "best": {
+     "name": "Anno: Create a New World (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "The 2009 console version of Anno 1404, released on Wii and DS (https://en.wikipedia.org/wiki/Anno:_Create_A_New_World). It keeps the trade between the Occident and the Orient but slims down the economy, and the Wii version uses the pointer for a mouse-like interface; Nintendo Life rated the Wii version well (https://www.nintendolife.com/games/wii/anno_create_a_new_world/review). The DS version is a separate, smaller design (https://www.pocketgamer.com/anno-create-a-new-world/review/). In North America the Wii and DS games were sold as Dawn of Discovery, the same name Anno 1404 used on PC there, which makes old listings confusing.",
+    "pros": [
+     "The pointer makes it one of the better strategy games on Wii.",
+     "A gentler introduction to 1404's two-culture economy."
+    ],
+    "cons": [
+     "Simplified production next to the PC 1404 it is based on.",
+     "No modern re-release."
+    ],
+    "versions": [
+     {
+      "name": "Anno: Create a New World (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Larger maps and the pointer interface give it the closest feel to the PC game (https://www.nintendolife.com/games/wii/anno_create_a_new_world/review)."
+      ],
+      "cons": [
+       "Standard-definition only."
+      ],
+      "verdict": "The console version to pick, if you want one at all.",
+      "avoid": null
+     },
+     {
+      "name": "Anno: Create a New World (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with touch controls (https://www.pocketgamer.com/anno-create-a-new-world/review/)."
+      ],
+      "cons": [
+       "A smaller game than the Wii version on tiny screens."
+      ],
+      "verdict": "For handheld play only.",
+      "avoid": null
+     },
+     {
+      "name": "Anno 1404 History Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The full game these console versions simplify, with the Venice expansion."
+      ],
+      "cons": [
+       "Needs a PC and mouse."
+      ],
+      "verdict": "Better than either console version for anyone with a PC; see the Anno 1404 entry.",
+      "avoid": null
+     }
+    ],
+    "skip": "Anno 1404 History Edition on PC is the same game in fuller form.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 662,
+    "best": {
+     "name": "Anno 1404 History Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Anno 1404 (2009, Dawn of Discovery in North America) is the game many fans still rank as the best before 1800. Set in a late-medieval Occident that must trade with, and learn from, an Oriental culture to reach its top tier, it was the first Anno to make two interdependent civilisations the heart of the economy. The Venice expansion adds multiplayer, council seats you can buy to take over rival cities, and diplomacy. Blue Byte's History Edition (2020) runs at up to 4K, includes Venice and loads old saves (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/); (https://www.pcgamingwiki.com/wiki/Anno_1404:_History_Edition). It replaced the old version in stores and is the one to play.",
+    "pros": [
+     "The Occident and Orient economies depend on each other, which gives the late game a clear goal.",
+     "Beautiful, readable towns that still look good.",
+     "A strong story campaign that teaches the systems."
+    ],
+    "cons": [
+     "Late-game build-up is slow.",
+     "Naval combat is simple."
+    ],
+    "versions": [
+     {
+      "name": "Anno 1404 History Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Runs at modern resolutions up to 4K, includes the Venice expansion, and loads saves from the original (https://www.savingcontent.com/2020/06/25/anno-history-collection-updates-four-classic-anno-games-with-resolutions-up-to-4k-all-dlc-included-and-save-compatability/)."
+      ],
+      "cons": [
+       "Needs a Ubisoft account and Ubisoft Connect, even when bought on Steam."
+      ],
+      "verdict": "The version to play: the only one sold today that runs cleanly on a modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "Anno 1404 (original PC release, 2009)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "No Ubisoft account needed for the disc release."
+      ],
+      "cons": [
+       "Built for old Windows versions and 4:3 or low widescreen resolutions; the History Edition was made to fix exactly this (https://news.ubisoft.com/en-us/article/3LrqBXRLIlqwrgjasfxMwd/anno-history-collection-updates-four-classic-anno-games)."
+      ],
+      "verdict": "Only for collectors with the old discs.",
+      "avoid": null
+     },
+     {
+      "name": "Anno: Create a New World (Wii, DS)",
+      "platforms": [
+       "Wii",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "A console version with pointer or touch controls (https://www.nintendolife.com/games/wii/anno_create_a_new_world/review)."
+      ],
+      "cons": [
+       "A simplified economy and smaller maps."
+      ],
+      "verdict": "Only for Wii or DS players; it has its own entry.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The Orient's top goods unlock your Occident's highest tier, so start working toward the Orient as soon as the campaign allows."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2959,
+    "best": {
+     "name": "Anno 2070 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Anno 2070 (2011) moved the series to a flooded future with two factions, the eco-minded Eden Initiative and the industrial Global Trust, plus Tech as a third population line. An ecology meter makes pollution a real cost, and the Deep Ocean expansion adds an underwater economy. It shipped with Ubisoft's online features built in (an online world events system and Ark upgrades). In 2022 Ubisoft announced it would decommission online services for many older games, including 2070, which would have cut off some content; the game's developers said they were working to keep it running (https://news.ubisoft.com/en-gb/article/hSeUzlOfqN8ZLYSIw6u34/decommissioning-some-online-services-an-update); (https://www.pcgamer.com/au/ubisoft-is-trying-to-save-anno-2070-from-ubisoft/). The Complete Edition is still sold on Steam (https://store.steampowered.com/app/48240/Anno_2070). It had a single PC release, so that is the version.",
+    "pros": [
+     "Eco and Tycoon play very differently, and mixing them is the late-game puzzle.",
+     "The ecology system ties industry to consequences."
+    ],
+    "cons": [
+     "Some features depend on Ubisoft's online services, which were nearly shut down in 2022.",
+     "The Ark and online events add little for a solo player."
+    ],
+    "versions": [
+     {
+      "name": "Anno 2070 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Ubisoft's 2022 shutdown announcement turned into a rare public effort by a Ubisoft team to keep its own game online (https://gamesradar.com/one-ubisoft-team-is-fighting-to-keep-its-game-online-against-ubisoft)."
+    ],
+    "requires": "A Ubisoft account."
+   },
+   {
+    "game_id": 8111,
+    "best": {
+     "name": "Anno Online (browser)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "A free-to-play browser version of the Anno formula with timers and paid speed-ups. Its servers closed on 31 January 2018, so it can no longer be played (https://worthplaying.com/article/2017/12/1/news/106286-anno-online-servers-shutting-down-on-january-31-2018/).",
+    "pros": [
+     "Free Anno in a browser, while it lasted."
+    ],
+    "cons": [
+     "Built around timers and payments.",
+     "Unplayable since 2018."
+    ],
+    "versions": [
+     {
+      "name": "Anno Online (browser)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Offline since 2018.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shut down in 2018.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 11205,
+    "best": {
+     "name": "Anno 2205 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Anno 2205 (2015) spreads your empire across separate sessions: temperate Earth, the Arctic, and the Moon, each a map of its own linked by trade routes you set up from a menu. GameSpot and PC Gamer found it polished and pretty but simpler: no free-roaming naval war or AI rivals competing for land, combat moved to separate mission maps, and the campaign lacks the competitive pressure of earlier games (https://www.gamespot.com/reviews/anno-2205-review/1900-6416317/); (https://www.pcgamer.com/uk/anno-2205-review). Its multi-session structure fed directly into 1800's Old World and New World. It had a single PC release.",
+    "pros": [
+     "Building on the Moon and in the Arctic, with different needs in each, is a striking change of scenery.",
+     "Easier to get into than 2070."
+    ],
+    "cons": [
+     "No AI rivals on your maps, so there is little pressure.",
+     "Combat lives in separate, shallow mission maps."
+    ],
+    "versions": [
+     {
+      "name": "Anno 2205 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest of the modern games; Anno 1800 does its multi-session idea far better.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "A Ubisoft account."
+   },
+   {
+    "game_id": 55036,
+    "best": {
+     "name": "Anno 1800 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Anno 1800 (2019) is the series' high point for most players: an industrial-revolution economy with workers, artisans and investors, the Old World and a South American New World running in parallel, newspapers, expeditions and an exhibition-style zoo and museum. Years of DLC added an Arctic region, Africa (Enbesa) and more. It launched on PC as an Epic Games Store exclusive (https://pcgamer.com/anno-1800-will-be-an-epic-store-exclusive-but-can-be-pre-purchased-on-steam-until-launch) and later returned to Steam. The Console Edition (2023, PS5 and Xbox Series) adapts it to a controller with radial menus; Push Square found it a successful conversion of a very complex game (https://www.pushsquare.com/reviews/ps5/anno-1800-console-edition). PC remains the best version: mouse control suits a game this dense, and the full run of DLC and the mod loader live there.",
+    "pros": [
+     "The deepest production web in the series, with two worlds feeding each other.",
+     "Expeditions, newspapers and items add texture without slowing the core.",
+     "Enormous post-launch content."
+    ],
+    "cons": [
+     "The complete DLC set is expensive.",
+     "Late-game cities demand a lot of micromanagement of trade routes."
+    ],
+    "versions": [
+     {
+      "name": "Anno 1800 (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse and keyboard control, all DLC, and mod support."
+      ],
+      "cons": [
+       "Needs a Ubisoft account; launched as an Epic exclusive, so older purchases may be on Epic (https://pcgamer.com/anno-1800-will-be-an-epic-store-exclusive-but-can-be-pre-purchased-on-steam-until-launch)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Anno 1800 Console Edition (PS5, Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "A controller interface that reviewers found works well for so complex a game (https://www.pushsquare.com/reviews/ps5/anno-1800-console-edition); (https://butwhytho.net/2023/03/review-anno-1800-console-edition/)."
+      ],
+      "cons": [
+       "Slower to navigate than a mouse in a big late-game city.",
+       "No mods."
+      ],
+      "verdict": "Pick it if you play only on a console.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Unlock the New World early: coffee, rum and other goods there are needed for the artisans and engineers back home.",
+     "Use the statistics screen to find which good is short before building more of everything."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 305246,
+    "best": {
+     "name": "Anno 117: Pax Romana (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Anno 117: Pax Romana (2025) goes back further than any Anno: you govern a province of the Roman Empire, starting in Latium or in Celtic Albion, where you choose between Romanising the locals or embracing their culture. It added a research tree, more flexible road-based building and land battles on the main map. Reviewers praised the look and refinements; TechRadar warned that its simplifications might disappoint returning fans (https://www.techradar.com/gaming/anno-117-pax-romana-review); (https://www.gamesradar.com/games/strategy/anno-117-pax-romana-review). It launched on PC, PS5 and Xbox Series at the same time (https://store.playstation.com/en-ca/concept/10011009); PC is the best way to play a game of this density, while the console versions use an interface derived from 1800's Console Edition.",
+    "pros": [
+     "Albion's choice between Roman and Celtic development changes how a province grows.",
+     "Diagonal building and a research tree loosen the series' rigid grid."
+    ],
+    "cons": [
+     "Some returning players found it simpler than 1800 (https://www.techradar.com/gaming/anno-117-pax-romana-review)."
+    ],
+    "versions": [
+     {
+      "name": "Anno 117: Pax Romana (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse control and the sharpest image."
+      ],
+      "cons": [
+       "Needs a Ubisoft account."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Anno 117: Pax Romana (PS5, Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Released alongside PC, with a controller interface (https://psu.com/reviews/anno-117-pax-roma-ps5-review)."
+      ],
+      "cons": [
+       "Online play on PS5 needs PS Plus (https://store.playstation.com/en-ca/concept/10011009).",
+       "A controller is slower than a mouse in large cities."
+      ],
+      "verdict": "The choice for console-only players.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "The essential Anno games",
+    "preferred": true,
+    "preferred_why": "Every Anno is a standalone game with no shared story, and each one is a revision of the same design: settle, chain production, raise tiers. Played in release order, the early games mostly repeat the loop with clumsier tools. This order picks the four that each change the design in a lasting way: 1404's two interdependent cultures, 2070's factions and ecology, 1800's parallel worlds and huge content, and 117's research tree and freer building.",
+    "why": "The four games that each add something lasting.",
+    "games": [
+     {
+      "game_id": 662,
+      "note": "History Edition."
+     },
+     {
+      "game_id": 2959,
+      "note": null
+     },
+     {
+      "game_id": 55036,
+      "note": null
+     },
+     {
+      "game_id": 305246,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first. Anno 1602 is left out as superseded, and the Wii and DS spin-offs as lighter versions of the PC games.",
+    "games": [
+     {
+      "game_id": 300,
+      "note": "History Edition."
+     },
+     {
+      "game_id": 8225,
+      "note": "History Edition."
+     },
+     {
+      "game_id": 662,
+      "note": "History Edition."
+     },
+     {
+      "game_id": 2959,
+      "note": null
+     },
+     {
+      "game_id": 55036,
+      "note": null
+     },
+     {
+      "game_id": 305246,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The History Editions, 2070, 2205, 1800 and 117 all need a Ubisoft account, even when bought on Steam."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "No review page could be read in this run; the History Edition changes rest on news headlines and Ubisoft's announcement (resolutions up to 4K, all DLC, save compatibility). Whether Anno 1404 History Edition kept online multiplayer, and how the other History Editions handle multiplayer, was not confirmed.",
+   "Whether the History Editions replaced every older digital release (GOG, older Steam listings), and whether earlier owners got them free, was not confirmed.",
+   "Whether Anno 2070's online features still work in December 2026, after Ubisoft's 2022 decommissioning plans, was not confirmed.",
+   "The date Anno 1800 returned to Steam, and whether the 1800 Console Edition received all the PC DLC, were not checked.",
+   "Console performance of Anno 117 and of the 1800 Console Edition was not measured by any source read; their versions are compared on controls only.",
+   "The North American naming of the Wii and DS games (Dawn of Discovery) and which studio developed them were not cross-checked beyond Wikipedia and review listings."
+  ]
+ }
+]
