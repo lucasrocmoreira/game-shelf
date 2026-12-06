@@ -1,0 +1,671 @@
+[
+ {
+  "format": 2,
+  "id": 1567,
+  "franchise": "Yoshi",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Nintendo's Yoshi series began with puzzle spin-offs (Yoshi, Yoshi's Cookie) and became a platformer line with Super Mario World 2: Yoshi's Island (1995), whose egg-throwing and flutter jump define every main game since (https://www.mariowiki.com/Super_Mario_World_2). Later games split between direct Yoshi's Island sequels (DS, New Island) and Good-Feel's crafted-material games (Woolly World, Crafted World, and the 2026 Yoshi and the Mysterious Book) (https://www.mariowiki.com/Yoshi_and_the_Mysterious_Book). The games are standalone, gentle on difficulty but deep on collectibles.",
+  "evolution": [
+   {
+    "period": "1991-1993",
+    "title": "Puzzles and a light gun",
+    "text": "Yoshi and Yoshi's Cookie were puzzle games, the SNES Cookie with Pajitnov-designed puzzles (https://www.mariowiki.com/Yoshi%27s_Cookie); Yoshi's Safari was a Super Scope shooter (https://mariowiki.com/Yoshi_puzzles)."
+   },
+   {
+    "period": "1995-2006",
+    "title": "Yoshi's Island and its first sequels",
+    "text": "Yoshi's Island set the template (https://www.mariowiki.com/Super_Mario_World_2) and was remade for GBA with extra stages (https://www.mariowiki.com/Yoshi's_Island:_Super_Mario_Advance_3); Yoshi's Story went storybook on N64, and Yoshi's Island DS added swappable babies (https://www.gematsu.com/2015/04/nintendo-64-and-ds-games-hit-wii-u-today)."
+   },
+   {
+    "period": "2014-2019",
+    "title": "Yarn and cardboard",
+    "text": "After the weak New Island, Good-Feel's Woolly World and Crafted World gave the series a handmade look and co-op (https://www.nintendolife.com/reviews/3ds/poochy_and_yoshis_woolly_world); (https://www.nintendo.com/us/store/products/yoshis-crafted-world-switch/)."
+   },
+   {
+    "period": "2025-2026",
+    "title": "Switch 2",
+    "text": "Yoshi and the Mysterious Book (2026) replaced goal-rushing with creature discovery (https://www.mariowiki.com/Yoshi_and_the_Mysterious_Book), and Switch Online on Switch 2 made the classics easier to play with rewind (https://www.mariowiki.com/Super_Nintendo_Entertainment_System_-_Nintendo_Classics)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1073,
+   "why": "Yoshi's Island is the best game in the series and introduces every idea the later games build on."
+  },
+  "games": [
+   {
+    "game_id": 1073,
+    "best": {
+     "name": "Super Mario World 2: Yoshi's Island (SNES, Nintendo Switch Online)",
+     "platforms": [
+      "SNES",
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Super Mario World 2: Yoshi's Island (1995) is one of the best 2D platformers ever made: Yoshi carries Baby Mario, throws eggs that bounce off walls, and flutters through crayon-drawn levels powered by the Super FX2 chip (https://www.mariowiki.com/Super_Mario_World_2). Two versions matter. The SNES original is on the SNES Classic Edition and has been on Nintendo Switch Online since September 2019 (https://www.mariowiki.com/Super_Mario_World_2); on Switch 2 the SNES app runs at 4K docked and 1080p handheld with hold-to-rewind (https://www.mariowiki.com/Super_Nintendo_Entertainment_System_-_Nintendo_Classics). Yoshi's Island: Super Mario Advance 3 (GBA, 2002) adds six Secret Stages, a new room in 1-8, extra Middle Rings and a redesigned final room in 4-8, but replaces Yoshi's sound effects with voice clips, trims some music and sounds, lightens the palette, removes the Fuzzy dizzy effect and the coloured cloud of Kamek's magic, and makes disguised red coins harder to spot (https://www.mariowiki.com/Yoshi's_Island:_Super_Mario_Advance_3). The GBA version was a 3DS Ambassador download, came to Wii U Virtual Console in 2014, and has been on Switch Online's GBA app since 2023 (https://www.mariowiki.com/Yoshi's_Island:_Super_Mario_Advance_3). The SNES version on Switch Online, ideally on Switch 2, is the best way to play; the GBA version is worth it afterwards for its extra stages.",
+    "pros": [
+     "Egg aiming and the flutter jump make platforming and puzzle solving feel unique.",
+     "Hand-drawn art and effects that still look striking.",
+     "Collecting every star, red coin and flower in a level is a satisfying optional challenge."
+    ],
+    "cons": [
+     "Baby Mario's crying when hit is famously grating.",
+     "The 100-point completion goal can make perfectionists replay levels many times."
+    ],
+    "versions": [
+     {
+      "name": "Super Mario World 2: Yoshi's Island (SNES, Nintendo Switch Online)",
+      "platforms": [
+       "SNES",
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Original sound and effects, rewind, and 4K or 1080p on Switch 2 (https://www.mariowiki.com/Super_Nintendo_Entertainment_System_-_Nintendo_Classics)."
+      ],
+      "cons": [
+       "No GBA extra stages."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Yoshi's Island: Super Mario Advance 3 (GBA, Switch Online, Wii U and 3DS VC)",
+      "platforms": [
+       "GBA",
+       "Switch",
+       "Wii U",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Six new Secret Stages and extra checkpoints (https://www.mariowiki.com/Yoshi's_Island:_Super_Mario_Advance_3)."
+      ],
+      "cons": [
+       "Voice clips replace sound effects, music and effects trimmed, lighter palette and harder-to-spot red coins (https://www.mariowiki.com/Yoshi's_Island:_Super_Mario_Advance_3)."
+      ],
+      "verdict": "For a second playthrough, to see the extra stages.",
+      "avoid": null
+     },
+     {
+      "name": "Super Mario World 2: Yoshi's Island (SNES cartridge or SNES Classic Edition)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original game (https://www.mariowiki.com/Super_Mario_World_2)."
+      ],
+      "cons": [
+       "No rewind or high-resolution output."
+      ],
+      "verdict": "Equivalent if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Many pipes and plants keep producing enemies until your eggs are full, so use them to restock before a tricky section (https://www.mariowiki.com/Super_Mario_World_2).",
+     "Ground pound works on many enemies and posts, and swallowing a fire-breathing enemy lets Yoshi spit fire (https://www.mariowiki.com/Super_Mario_World_2).",
+     "On Switch 2, hold the rewind button from the suspend menu to retry a missed jump without replaying the whole stage (https://www.mariowiki.com/Super_Nintendo_Entertainment_System_-_Nintendo_Classics)."
+    ],
+    "fun_facts": [
+     "Despite the title it is a prequel to Super Mario World (https://www.mariowiki.com/Super_Mario_World_2)."
+    ]
+   },
+   {
+    "game_id": 3213,
+    "best": {
+     "name": "Yoshi's Story (N64, Nintendo Switch Online on Switch 2)",
+     "platforms": [
+      "N64",
+      "Switch 2"
+     ]
+    },
+    "why": "Yoshi's Story (1997, N64) is a short, gentle storybook platformer: you pick from coloured Yoshis and eat fruit to fill a meter in each of six pages, with the challenge in finding melons and favourite fruit rather than surviving. It is on the Nintendo Switch Online N64 app since 2021 (https://www.mariowiki.com/Nintendo_64_–_Nintendo_Classics); early frame rate complaints were not reproduced by Nintendo Life (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work), and the June 2025 update added rewind and a CRT filter on Switch 2 and raised the internal resolution to 900p (https://www.mariowiki.com/Nintendo_64_–_Nintendo_Classics). Switch Online on Switch 2 is the best version.",
+    "pros": [
+     "Pre-rendered, fabric-like art that still looks charming."
+    ],
+    "cons": [
+     "Very short and easy; you see the ending after six levels."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi's Story (N64, Nintendo Switch Online on Switch 2)",
+      "platforms": [
+       "N64",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind, CRT filter and a higher internal resolution (https://www.mariowiki.com/Nintendo_64_–_Nintendo_Classics)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Yoshi's Story (N64, Switch Online on Switch)",
+      "platforms": [
+       "N64",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The same game."
+      ],
+      "cons": [
+       "Launch reports of frame rate problems, not reproduced by Nintendo Life (https://www.nintendolife.com/news/2021/10/nintendo-switch-onlines-n64-games-need-some-work)."
+      ],
+      "verdict": "Fine on a Switch 1.",
+      "avoid": null
+     },
+     {
+      "name": "Yoshi's Story (N64 cartridge)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware."
+      ],
+      "cons": [
+       "Blurry on modern TVs."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 20601,
+    "best": {
+     "name": "Yoshi's Island DS (DS)",
+     "platforms": [
+      "DS",
+      "3DS"
+     ]
+    },
+    "why": "Yoshi's Island DS (2006) is the direct sequel to Yoshi's Island, spreading levels across both screens and adding babies with different powers (Baby Peach floats, Baby DK climbs, Baby Bowser breathes fire). It was released on DS and later on Wii U Virtual Console in April 2015 (https://www.gematsu.com/2015/04/nintendo-64-and-ds-games-hit-wii-u-today). The DS original is the pick; the Wii U version shows both screens on one display, which suits the tall levels less well.",
+    "pros": [
+     "Swapping babies opens up new routes in old levels."
+    ],
+    "cons": [
+     "The gap between the two screens hides hazards."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi's Island DS (DS)",
+      "platforms": [
+       "DS",
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Native two-screen layout."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Yoshi's Island DS (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Played on a TV (https://www.gematsu.com/2015/04/nintendo-64-and-ds-games-hit-wii-u-today)."
+      ],
+      "cons": [
+       "The Wii U eShop is closed to new purchases."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 4591,
+    "best": {
+     "name": "Yoshi's New Island (3DS)",
+     "platforms": [
+      "3DS"
+     ]
+    },
+    "why": "Yoshi's New Island (2014, 3DS) remakes the Yoshi's Island formula with giant eggs and tilt sections, but its pastel art and soundtrack were widely criticised. It had a single release on 3DS with no re-releases (https://mariowiki.com/Yoshi_puzzles).",
+    "pros": [
+     "Giant eggs that smash through scenery."
+    ],
+    "cons": [
+     "Bland level design and music compared with the 1995 game."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi's New Island (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest main game; Yoshi's Island DS is the better follow-up.",
+    "requires": null
+   },
+   {
+    "game_id": 7343,
+    "best": {
+     "name": "Yoshi's Woolly World (Wii U)",
+     "platforms": [
+      "Wii U"
+     ]
+    },
+    "why": "Yoshi's Woolly World (2015, Wii U) by Good-Feel builds everything from yarn: Yoshi unravels platforms, throws yarn balls and collects wonder wools to knit new Yoshis. Poochy & Yoshi's Woolly World (3DS, 2017) adds Poochy runner stages, a Mellow Mode with Poochy Pups, 31 stop-motion shorts, a Yoshi design creator and remixed boss challenges, but drops local co-op and loses much of the yarn detail at a lower resolution; it holds about 60 frames per second on New 3DS (https://www.nintendolife.com/reviews/3ds/poochy_and_yoshis_woolly_world); (https://www.nintendolife.com/news/2017/01/video_lets_see_how_poochy_and_yoshis_woolly_worlds_graphics_stand_up_compared_to_its_wii_u_counterpart). The Wii U original is the better version for its looks and co-op; the 3DS version is for players who want the extras on the go.",
+    "pros": [
+     "Gorgeous textile art and clever level gimmicks in every stage.",
+     "Two-player co-op on Wii U."
+    ],
+    "cons": [
+     "Easy outside of the hidden collectibles."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi's Woolly World (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": true,
+      "pros": [
+       "Full yarn detail and two-player co-op."
+      ],
+      "cons": [
+       "Wii U only, and the eShop is closed."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Poochy & Yoshi's Woolly World (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Poochy stages, Mellow Mode with Poochy Pups, animated shorts and a design creator (https://www.nintendolife.com/reviews/3ds/poochy_and_yoshis_woolly_world)."
+      ],
+      "cons": [
+       "No co-op and a fairly heavy graphical downgrade (https://www.nintendolife.com/reviews/3ds/poochy_and_yoshis_woolly_world); (https://www.nintendolife.com/news/2017/01/video_lets_see_how_poochy_and_yoshis_woolly_worlds_graphics_stand_up_compared_to_its_wii_u_counterpart)."
+      ],
+      "verdict": "For players without a Wii U; best on a New 3DS.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Mellow Mode is always available if a stage is frustrating; on 3DS it adds Poochy Pups that find secrets (https://www.nintendolife.com/reviews/3ds/poochy_and_yoshis_woolly_world)."
+    ]
+   },
+   {
+    "game_id": 37135,
+    "best": {
+     "name": "Yoshi's Crafted World (Switch)",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Yoshi's Crafted World (2019, Switch) is Good-Feel's follow-up, set in a world of cardboard and craft materials where Yoshi can throw eggs into the foreground and background, and each level can be replayed from the flip side. It has drop-in two-player co-op and a Mellow Mode (https://www.nintendo.com/us/store/products/yoshis-crafted-world-switch/). There is one version; it runs on Switch 2 with the same behaviour as on Switch, and its last update (1.0.1, 2019) only fixed bugs (https://www.nintendo.com/us/store/products/yoshis-crafted-world-switch/); (https://en-americas-support.nintendo.com/app/answers/detail/a_id/45096/~/how-to-update-yoshis-crafted-world).",
+    "pros": [
+     "The flip side of each stage shows how the cardboard set is built.",
+     "Co-op and Mellow Mode make it suit younger players (https://www.nintendo.com/us/store/products/yoshis-crafted-world-switch/)."
+    ],
+    "cons": [
+     "Collecting hidden Poochy Pups in flip-side stages is repetitive."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi's Crafted World (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; no Switch 2 Edition exists (https://www.nintendo.com/us/store/products/yoshis-crafted-world-switch/).",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 366883,
+    "best": {
+     "name": "Yoshi and the Mysterious Book (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Yoshi and the Mysterious Book (May 2026, Switch 2) is a new Good-Feel game built in Unreal Engine 5: Bowser Jr. is pulled into Mr. E, a talking encyclopedia, and Yoshi follows, cataloguing the creatures inside to earn stars that open new worlds (https://www.mariowiki.com/Yoshi_and_the_Mysterious_Book). It has an OpenCritic average of 80 with 82% of critics recommending it (https://opencritic.com/game/20221/view); Nintendo Life gave it 6 out of 10, calling it charming but too easy, repetitive, without co-op and soft in handheld mode, with three to four hours of main worlds (https://www.nintendolife.com/reviews/nintendo-switch-2/yoshi-and-the-mysterious-book).",
+    "pros": [
+     "A fresh structure built on discovering creatures rather than reaching the goal (https://www.mariowiki.com/Yoshi_and_the_Mysterious_Book)."
+    ],
+    "cons": [
+     "No co-op, and Yoshi cannot die (https://www.nintendolife.com/reviews/nintendo-switch-2/yoshi-and-the-mysterious-book)."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi and the Mysterious Book (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 18657,
+    "best": {
+     "name": "Yoshi's Cookie (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "Yoshi's Cookie (1992) is a tile puzzle game in which you slide rows and columns of cookies to line up matching types. The NES and Game Boy versions were made by Nintendo R&D1; the SNES version, by Bullet-Proof Software, adds a 100-stage Puzzle Mode designed by Tetris creator Alexey Pajitnov (https://www.mariowiki.com/Yoshi%27s_Cookie). A Japan-only GameCube version in Nintendo Puzzle Collection (2003) supports four players and adds a story mode (https://www.mariowiki.com/Yoshi%27s_Cookie). The Wii Virtual Console release was delisted in 2013 (https://www.mariowiki.com/Yoshi%27s_Cookie). The SNES version is the best.",
+    "pros": [
+     "Quick rounds and a puzzle mode that rewards planning."
+    ],
+    "cons": [
+     "Less depth than Tetris or Dr. Mario."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi's Cookie (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "The 100-stage Puzzle Mode by Alexey Pajitnov (https://www.mariowiki.com/Yoshi%27s_Cookie)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Yoshi's Cookie (NES, Game Boy)",
+      "platforms": [
+       "NES",
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "The original action mode."
+      ],
+      "cons": [
+       "No Puzzle Mode, and no character select in the NES versus mode (https://www.mariowiki.com/Yoshi%27s_Cookie)."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Yoshi no Cookie (Nintendo Puzzle Collection, GameCube, Japan)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Four players and a story mode (https://www.mariowiki.com/Yoshi%27s_Cookie)."
+      ],
+      "cons": [
+       "Japan only, in Japanese."
+      ],
+      "verdict": "For importers who want multiplayer.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "fun_facts": [
+     "It began as an arcade-style puzzle game called Hermetica before Nintendo turned it into a Yoshi game (https://www.mariowiki.com/Yoshi%27s_Cookie)."
+    ]
+   },
+   {
+    "game_id": 11604,
+    "best": {
+     "name": "Yoshi's Safari (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "Yoshi's Safari (1993, SNES) is a light-gun rail shooter for the Super Scope: Mario rides Yoshi through Jewelry Land with Mode 7 scaling (https://mariowiki.com/Yoshi_puzzles). It had a single release.",
+    "pros": [
+     "Fast Mode 7 stages and big bosses."
+    ],
+    "cons": [
+     "Unplayable without the Super Scope and a CRT television."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi's Safari (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "Only for players with a Super Scope and a CRT.",
+    "requires": "The Super Scope light gun and a CRT television."
+   },
+   {
+    "game_id": 18329,
+    "best": {
+     "name": "Yoshi Touch & Go (DS)",
+     "platforms": [
+      "DS",
+      "3DS"
+     ]
+    },
+    "why": "Yoshi Touch & Go (2005, DS) grew out of an E3 2004 tech demo: you draw cloud paths with the stylus to guide Baby Mario down and then Yoshi across the screen, chasing high scores (https://www.mariowiki.com/Yoshi_Touch_&_Go). It came to Wii U Virtual Console in 2015 and 2016 (https://www.mariowiki.com/Yoshi_Touch_&_Go). The DS original is the better fit for a stylus game.",
+    "pros": [
+     "A smart, short score-attack built around the touch screen."
+    ],
+    "cons": [
+     "Very little content beyond chasing scores."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi Touch & Go (DS)",
+      "platforms": [
+       "DS",
+       "3DS"
+      ],
+      "best": true,
+      "pros": [
+       "Played as designed with a stylus."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Yoshi Touch & Go (Wii U Virtual Console)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "Re-released in 2015 (https://www.mariowiki.com/Yoshi_Touch_&_Go)."
+      ],
+      "cons": [
+       "The Wii U eShop is closed to new purchases."
+      ],
+      "verdict": "Only if already bought.",
+      "avoid": null
+     }
+    ],
+    "skip": "A pleasant score-attack curiosity; optional.",
+    "requires": null,
+    "fun_facts": [
+     "Pausing in the Windy Area in Marathon mode plays Kazumi Totaka's hidden tune (https://www.mariowiki.com/Yoshi_Touch_&_Go)."
+    ]
+   },
+   {
+    "game_id": 86264,
+    "best": {
+     "name": "Yoshi (Game Boy, Nintendo Classics)",
+     "platforms": [
+      "Game Boy",
+      "Switch"
+     ]
+    },
+    "why": "Yoshi (1991, NES and Game Boy) is a falling-piece puzzle game in which you swap columns to stack enemies and hatch Yoshis (https://mariowiki.com/Yoshi_puzzles). The Game Boy version is listed on Game Boy Nintendo Classics (https://www.mariowiki.com/Nintendo_64_–_Nintendo_Classics).",
+    "pros": [
+     "Simple and easy to learn."
+    ],
+    "cons": [
+     "Shallow compared with other puzzle games of its time."
+    ],
+    "versions": [
+     {
+      "name": "Yoshi (Game Boy, Nintendo Classics)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Easy to reach today on Switch Online."
+      ],
+      "cons": [
+       "Monochrome."
+      ],
+      "verdict": "The easiest way to try it.",
+      "avoid": null
+     },
+     {
+      "name": "Yoshi (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "Colour graphics."
+      ],
+      "cons": [
+       "Not confirmed on Switch Online."
+      ],
+      "verdict": "Equivalent if you have it.",
+      "avoid": null
+     }
+    ],
+    "skip": "A minor early puzzle game.",
+    "requires": null
+   },
+   {
+    "game_id": 378319,
+    "best": {
+     "name": "Hello, Yoshi! (Switch, Switch 2, Mobile)",
+     "platforms": [
+      "Switch",
+      "Switch 2",
+      "Mobile"
+     ]
+    },
+    "why": "Hello, Yoshi! (2025) is a free toy app for young children in the 'My Mario' line: you poke, stretch and spin Yoshi's face, and he gets sleepy after long sessions to encourage breaks (https://www.mariowiki.com/Hello,_Yoshi!). It is on iOS, Android and Switch, enhanced for Switch 2, and reached the West in April 2026 (https://www.mariowiki.com/Hello,_Yoshi!); (https://www.nintendolife.com/news/2026/04/psa-hello-yoshi-hatches-on-western-switch-eshops-today).",
+    "pros": [],
+    "cons": [
+     "Not a game in the usual sense."
+    ],
+    "versions": [
+     {
+      "name": "Hello, Yoshi! (Switch, Switch 2, Mobile)",
+      "platforms": [
+       "Switch",
+       "Switch 2",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "One free app across platforms.",
+      "avoid": null
+     }
+    ],
+    "skip": "A toy for small children rather than a game.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Yoshi's Island sets the rules (eggs, flutter, the 100-point levels); Yoshi's Story is a short side step; Yoshi's Island DS adds the baby-swapping that deepens the formula; Woolly World and Crafted World rebuild it around materials, co-op and Mellow Mode; and Mysterious Book changes the goal to discovery. Each step makes the next feel like a variation rather than a repeat, and going back to the 1995 game after the modern conveniences is harder. Yoshi's Cookie fits early as a palate cleanser.",
+    "why": "The games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 1073,
+      "note": "SNES version on Switch Online."
+     },
+     {
+      "game_id": 18657,
+      "note": "SNES version; optional."
+     },
+     {
+      "game_id": 3213,
+      "note": null
+     },
+     {
+      "game_id": 20601,
+      "note": null
+     },
+     {
+      "game_id": 7343,
+      "note": "Wii U, or the 3DS version."
+     },
+     {
+      "game_id": 37135,
+      "note": null
+     },
+     {
+      "game_id": 366883,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether Yoshi's Story was on Wii and Wii U Virtual Console, and whether the SNES Yoshi's Island ever reached Wii Virtual Console, was not checked.",
+   "Whether the 900p resolution increase in the N64 app applies on Switch 1 too was not stated.",
+   "Whether Yoshi's Cookie, Yoshi's Safari or the NES Yoshi are on Switch Online was not confirmed; the Game Boy Yoshi's Nintendo Classics date was not checked.",
+   "Whether the original 3DS runs Poochy & Yoshi's Woolly World at a lower frame rate than New 3DS was not confirmed.",
+   "Yoshi Topsy-Turvy (GBA) was not researched beyond its European title and has no entry."
+  ]
+ }
+]
