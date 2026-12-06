@@ -1,0 +1,849 @@
+[
+ {
+  "id": 2854,
+  "franchise": "Five Nights at Freddy's",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "format": 2,
+  "summary": "Five Nights at Freddy's is a horror series about haunted animatronic mascots at a chain of family pizza restaurants. Scott Cawthon made the first seven games alone in Clickteam Fusion between 2014 and 2018: short, mostly static survival games where you watch cameras, close doors and manage power while a story about a string of child murders is told in fragments. Clickteam LLC later ported those seven to PS4, Xbox One and Switch, and remastered the mobile versions (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports); (https://toucharcade.com/2020/03/20/five-nights-at-freddys-sister-location-remastered-update/). Since Help Wanted (2019) the main games have been 3D productions by Steel Wool Studios: two VR collections of reimagined classic nights, the free-roaming Security Breach and Secret of the Mimic. Mega Cat Studios' retro-styled Into the Pit (2024), based on the Fazbear Frights books, is the best-reviewed spin-off (https://www.gamesradar.com/games/horror/with-96-positive-steam-reviews-the-new-five-nights-at-freddys-game-is-being-called-the-best-in-the-horror-series-10-year-history-and-its-easy-to-see-why). The story is deliberately cryptic and its order is debated by fans, so play by release.",
+  "evolution": [
+   {
+    "period": "2014-2015",
+    "title": "The office games",
+    "text": "Five Nights at Freddy's and its three sequels came out within about fifteen months. Each puts you in a room with cameras and limited tools, and each changes the toolset: doors and power in the first, a mask and a music box in the second, one hostile animatronic and failing systems in the third, a bedroom and audio cues in the fourth. Mobile ports followed each one, the early ones cut down (https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_4_(Mobile))."
+   },
+   {
+    "period": "2016-2018",
+    "title": "Branching out",
+    "text": "FNaF World was an RPG spin-off that Cawthon pulled from Steam and re-released for free (https://www.pcgamer.com/five-nights-at-freddys-world-is-back-and-its-free). Sister Location added a voiced guide and varied night tasks, Freddy Fazbear's Pizzeria Simulator mixed a business sim with the horror and closed the original storyline, and Ultimate Custom Night gathered 50 animatronics into one configurable challenge (https://gamingbolt.com/five-nights-at-freddys-mashup-ultimate-custom-night-is-out-now-on-ps4-xbox-one-and-switch)."
+   },
+   {
+    "period": "2019-2021",
+    "title": "Steel Wool and the ports",
+    "text": "Help Wanted rebuilt the classic nights in VR with Steel Wool Studios, and Clickteam LLC brought the seven Cawthon games to PS4, Xbox One and Switch between November 2019 and April 2021 (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports). Security Breach (December 2021) was the first free-roaming 3D entry and launched with performance problems (https://screenrant.com/fnaf-security-breach-updates-bugs-performance-issues/)."
+   },
+   {
+    "period": "2023-2026",
+    "title": "A new run of games",
+    "text": "The free Ruin expansion for Security Breach (https://comicbook.com/gaming/news/fnaf-security-breach-ruin-dlc-free), Help Wanted 2 in VR and later flat mode (https://www.ginx.tv/en/help-wanted-2-switch-xbox-surprise-update), Into the Pit (https://www.gamesradar.com/games/horror/with-96-positive-steam-reviews-the-new-five-nights-at-freddys-game-is-being-called-the-best-in-the-horror-series-10-year-history-and-its-easy-to-see-why) and Secret of the Mimic, which reached Switch and got a VR mode in 2026 (https://finalweapon.net/2026/02/12/five-nights-at-freddys-secret-of-the-mimic-nintendo-switch-and-vr-announced/); (https://www.uploadvr.com/five-nights-at-freddys-secret-of-the-mimic-available-now-on-playstation-vr2/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 8499,
+   "why": "The first game is short, cheap and sets up every rule and character the rest of the series plays with; the later ones assume you know them."
+  },
+  "games": [
+   {
+    "game_id": 8499,
+    "best": {
+     "name": "Five Nights at Freddy's (PC)",
+     "platforms": ["Steam"]
+    },
+    "why": "Five Nights at Freddy's (2014) is a night-guard simulator: you sit in an office, flip through security cameras and close two doors as Freddy, Bonnie, Chica and Foxy move closer, with a power meter that drains faster the more you use. It takes a few hours and lives on its sound and tension rather than its systems. The PC original is the version it was made for and keeps its own title music. The 2019 Clickteam console ports on PS4, Xbox One and Switch add a Survival Kit with Unlimited Power, Fast Nights and a Radar Map, achievements and a working pause, but they replace the stock title music (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports). Nintendo Life found the Switch version ran well but felt iffy docked, and better in handheld mode with the touchscreen (https://www.nintendolife.com/reviews/switch-eshop/five_nights_at_freddys).",
+    "pros": [
+     "Two doors, two lights and a power meter make a tight, readable system that every later game builds on.",
+     "Each animatronic follows its own rule, Foxy most of all, so survival comes from learning them."
+    ],
+    "cons": [
+     "Once you know the patterns the scares lose force and replay value is low (https://www.nintendolife.com/reviews/switch-eshop/five_nights_at_freddys).",
+     "Nights 5 and beyond lean on luck as much as skill."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "The original release with its original music; the console ports replaced the stock title music (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports).",
+       "Mouse control suits the quick camera and door clicks."
+      ],
+      "cons": [
+       "Windows only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's (PS4, Xbox One, Switch)",
+      "platforms": ["PS4", "Xbox One", "Switch"],
+      "best": false,
+      "pros": [
+       "Survival Kit options (Unlimited Power, Fast Nights, Radar Map), achievements on PS4 and Xbox One and a pause button (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports).",
+       "Touchscreen navigation on Switch in handheld mode (https://www.nintendolife.com/reviews/switch-eshop/five_nights_at_freddys)."
+      ],
+      "cons": [
+       "Stock title music replaced (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports).",
+       "Controls feel iffy with a controller when docked (https://www.nintendolife.com/reviews/switch-eshop/five_nights_at_freddys).",
+       "Achievements are disabled when the cheats are on (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "verdict": "A good choice on console, and the Survival Kit helps players who just want to see the story; on Switch, play handheld.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's (iOS, Android)",
+      "platforms": ["Mobile"],
+      "best": false,
+      "pros": [
+       "Touch controls fit the tap-the-camera design, and Clickteam later updated the mobile ports with assets from the Steam versions (https://toucharcade.com/2020/03/20/five-nights-at-freddys-sister-location-remastered-update/)."
+      ],
+      "cons": [
+       "A small screen makes the dark camera feeds harder to read."
+      ],
+      "verdict": "Fine for playing on a phone.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Listen to the phone calls at the start of each night: the first explains the rules, and together they carry much of the story (https://gamerant.com/five-nights-freddys-mistakes-first-playthrough/).",
+     "Check Pirate Cove regularly: Foxy advances faster when you ignore him (https://gamerant.com/five-nights-freddys-mistakes-first-playthrough/).",
+     "Play with headphones, since footsteps and voices tell you where the animatronics are (https://gamerant.com/five-nights-freddys-mistakes-first-playthrough/)."
+    ]
+   },
+   {
+    "game_id": 9195,
+    "best": {
+     "name": "Five Nights at Freddy's 2 (PC)",
+     "platforms": ["Steam"]
+    },
+    "why": "Five Nights at Freddy's 2 (2014) came out a few months after the first game. There are no doors: you wear an empty Freddy head to fool most animatronics, shine a flashlight down the hall, and keep winding a music box remotely so the Puppet stays in its box. It is harder and busier than the first, with more animatronics, and it introduces the minigames that carry the backstory. The versions match the first game's: the PC original, and Clickteam's 2019 console ports, which add the Survival Kit cheats but remove Toy Bonnie's guitar for copyright reasons and replace the title music (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports).",
+    "pros": [
+     "The music box, mask and flashlight make you juggle three threats instead of watching two doors.",
+     "The 8-bit minigames add the first real clues to the backstory."
+    ],
+    "cons": [
+     "With many active animatronics, late nights can feel unfair rather than tense.",
+     "Without doors, there is less room for planning than in the first game."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's 2 (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "Original music and the original Toy Bonnie design (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "cons": [
+       "Windows only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's 2 (PS4, Xbox One, Switch)",
+      "platforms": ["PS4", "Xbox One", "Switch"],
+      "best": false,
+      "pros": [
+       "Survival Kit cheats, achievements and pause, which help on a game this demanding (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "cons": [
+       "Toy Bonnie's guitar is removed or altered, and the title music is replaced (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "verdict": "The console pick; the cheats make it the friendliest version.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's 2 (iOS, Android)",
+      "platforms": ["Mobile"],
+      "best": false,
+      "pros": [
+       "Remastered by Clickteam with Steam-quality assets (https://toucharcade.com/2020/03/20/five-nights-at-freddys-sister-location-remastered-update/)."
+      ],
+      "cons": [
+       "Fast mask and flashlight switching is harder on a touchscreen."
+      ],
+      "verdict": "Fine on a phone.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 9196,
+    "best": {
+     "name": "Five Nights at Freddy's 3 (PC)",
+     "platforms": ["Steam"]
+    },
+    "why": "Five Nights at Freddy's 3 (2015) is set thirty years later in a horror attraction with a single real threat, Springtrap, plus phantom animatronics that cause system failures. You lure Springtrap with audio cues and reboot failing cameras, audio and ventilation. Its minigames decide which ending you get, and they are the key to the story. The PC original is the version to play; the console ports again add cheats and achievements and replace the Good Ending theme (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports).",
+    "pros": [
+     "One hunter you can learn and outwit makes it the most focused game of the four.",
+     "The hidden minigames that unlock the good ending reward close attention."
+    ],
+    "cons": [
+     "The good ending depends on secrets the game gives almost no hint of.",
+     "Phantoms that only slow you down are weaker scares than the main cast."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's 3 (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "Keeps the original Good Ending theme, which the console ports replace (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "cons": [
+       "Windows only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's 3 (PS4, Xbox One, Switch)",
+      "platforms": ["PS4", "Xbox One", "Switch"],
+      "best": false,
+      "pros": [
+       "Achievements on PS4 and Xbox One and a working pause (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "cons": [
+       "Replaced title music and Good Ending theme (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "verdict": "Fine on console.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's 3 (iOS, Android)",
+      "platforms": ["Mobile"],
+      "best": false,
+      "pros": [
+       "Remastered by Clickteam in early 2020 (https://toucharcade.com/2020/03/20/five-nights-at-freddys-sister-location-remastered-update/)."
+      ],
+      "cons": [
+       "The minigame secrets are fiddly to find by touch."
+      ],
+      "verdict": "Fine on a phone.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Look for the hidden secrets in the end-of-night minigames on every night: finding them all is the only way to reach the good ending."
+    ]
+   },
+   {
+    "game_id": 11583,
+    "best": {
+     "name": "Five Nights at Freddy's 4 (PC)",
+     "platforms": ["Steam"]
+    },
+    "why": "Five Nights at Freddy's 4 (2015) moves to a child's bedroom: no cameras, just two doors, a closet and a bed, and you listen at each door for breathing before deciding whether to shut it or shine a flashlight. It is the darkest story in the series and the least loved game, since it depends on hearing faint breathing clearly. The PC version received the free Halloween Edition update with Nightmare Balloon Boy, cheats and challenges; the original 2015 mobile port never got it, and it also cut most end-of-night minigames, shortened animations and made the last nights easier (https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_4_(Mobile)). The console ports followed in 2019 (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports).",
+    "pros": [
+     "The bedroom setting and the minigames between nights tell the most affecting story of the original run.",
+     "Listening rather than watching is a real change of approach."
+    ],
+    "cons": [
+     "Breathing cues are hard to hear without good headphones, which makes deaths feel arbitrary.",
+     "The lowest-rated main game; Wikipedia gives its Metacritic score as 51 (https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s)."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's 4 (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "Full minigames and the Halloween Edition content (https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_4_(Mobile))."
+      ],
+      "cons": [
+       "Windows only."
+      ],
+      "verdict": "The version to play, with headphones.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's 4 (PS4, Xbox One, Switch)",
+      "platforms": ["PS4", "Xbox One", "Switch"],
+      "best": false,
+      "pros": [
+       "Achievements and pause (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "cons": [
+       "Title music replaced (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "verdict": "Fine on console with headphones.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's 4 (iOS, Android)",
+      "platforms": ["Mobile"],
+      "best": false,
+      "pros": [
+       "Clickteam remastered the mobile version in early 2020 (https://toucharcade.com/2020/03/20/five-nights-at-freddys-sister-location-remastered-update/)."
+      ],
+      "cons": [
+       "The original mobile release cut most minigames, shortened animations and lacked the Halloween Edition (https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_4_(Mobile))."
+      ],
+      "verdict": "Only if the current remastered build is the one you get; the 2015 build is a cut-down version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "Headphones: the game is built around hearing breathing at the doors."
+   },
+   {
+    "game_id": 19320,
+    "best": {
+     "name": "Five Nights at Freddy's: Sister Location (PC)",
+     "platforms": ["Steam"]
+    },
+    "why": "Sister Location (2016) changes the formula: each night is a different task given by a voiced guide, HandUnit, and by a voice that may or may not be on your side, from crawling through vents to fixing animatronics in the dark. It introduced Circus Baby and the Funtime animatronics, and a Custom Night was added after launch on PC (https://www.gamenguide.com/articles/80968/20161204/five-nights-at-freddy-s-sister-location-latest-news-update-mobile-version-following-custom-night-dlc-update-soon.htm). The console ports arrived in mid-2020, on Switch first (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports). The mobile version was remastered in 2020 with Steam textures and restored the missing popcorn scenes (https://toucharcade.com/2020/03/20/five-nights-at-freddys-sister-location-remastered-update/).",
+    "pros": [
+     "Varied night tasks and a talking guide make it feel more like an adventure than a survival test.",
+     "The Funtime animatronics and Circus Baby are some of the series' best designs."
+    ],
+    "cons": [
+     "Some nights, such as the Ballora gallery, are long trial-and-error sections.",
+     "The true ending is easy to miss without outside help."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's: Sister Location (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "Includes the post-launch Custom Night (https://www.gamenguide.com/articles/80968/20161204/five-nights-at-freddy-s-sister-location-latest-news-update-mobile-version-following-custom-night-dlc-update-soon.htm)."
+      ],
+      "cons": [
+       "Windows only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Sister Location (PS4, Xbox One, Switch)",
+      "platforms": ["PS4", "Xbox One", "Switch"],
+      "best": false,
+      "pros": [
+       "Achievements and pause; Switch from June 2020, Xbox One and PS4 in July (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "cons": [
+       "Title music replaced (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "verdict": "Fine on console.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Sister Location (iOS, Android)",
+      "platforms": ["Mobile"],
+      "best": false,
+      "pros": [
+       "The 2020 remaster update brought higher-resolution textures and better animations from the Steam version, and restored the popcorn scenes (https://toucharcade.com/2020/03/20/five-nights-at-freddys-sister-location-remastered-update/)."
+      ],
+      "cons": [
+       "The remaster update notes do not mention Custom Night (https://toucharcade.com/2020/03/20/five-nights-at-freddys-sister-location-remastered-update/)."
+      ],
+      "verdict": "Fine on a phone, after the 2020 update.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 76725,
+    "best": {
+     "name": "Freddy Fazbear's Pizzeria Simulator (PC)",
+     "platforms": ["Steam"]
+    },
+    "why": "Freddy Fazbear's Pizzeria Simulator (2017) starts as a joke tycoon game: you buy attractions and decorations for your own pizzeria, then spend each night in an office doing paperwork while salvaged animatronics roam the vents. How much risk you take on, by buying cheap secondhand items, decides which of several endings you get, and the main ending ties off the original storyline. It is the best-scored of Cawthon's games in the data. Consoles got it from October 2020 (PS4 in March 2021) (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports) and phones in 2019 for $2.99 (https://toucharcade.com/2019/08/13/freddy-fazbears-pizzeria-simulator-mobile/).",
+    "pros": [
+     "The business layer gives you real choices that change the endings.",
+     "The salvage interviews are some of the tensest scenes in the series."
+    ],
+    "cons": [
+     "The night office routine, with its slow printer and fans, gets repetitive.",
+     "Its several endings make it easy to miss the important one."
+    ],
+    "versions": [
+     {
+      "name": "Freddy Fazbear's Pizzeria Simulator (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "The original release, with the original music (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "cons": [
+       "Windows only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Freddy Fazbear's Pizzeria Simulator (PS4, Xbox One, Switch)",
+      "platforms": ["PS4", "Xbox One", "Switch"],
+      "best": false,
+      "pros": [
+       "Faster office-turning animation than on PC, and achievements (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "cons": [
+       "Jumpscares in the salvage sections lag on Switch (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "verdict": "Fine on PS4 or Xbox One; the Switch version stutters at the worst moments.",
+      "avoid": null
+     },
+     {
+      "name": "Freddy Fazbear's Pizzeria Simulator (iOS, Android)",
+      "platforms": ["Mobile"],
+      "best": false,
+      "pros": [
+       "The full game for $2.99 (https://toucharcade.com/2019/08/13/freddy-fazbears-pizzeria-simulator-mobile/)."
+      ],
+      "cons": [
+       "Needs at least 2 GB of RAM (https://toucharcade.com/2019/08/13/freddy-fazbears-pizzeria-simulator-mobile/)."
+      ],
+      "verdict": "Fine on a phone.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Your purchases set the ending: risky secondhand attractions bring extra animatronics, and how you handle the salvage interviews matters, so read a spoiler-free ending guide if you want the main conclusion on a first run."
+    ]
+   },
+   {
+    "game_id": 103629,
+    "best": {
+     "name": "Ultimate Custom Night (PC)",
+     "platforms": ["Steam"]
+    },
+    "why": "Ultimate Custom Night (2018) is one long custom night: pick any of 50 animatronics from the first seven games, set each from 0 to 20, and survive in an office with two doors, two vents and two air hoses. It adds 16 themed challenges, voice lines for most characters and unlockable office skins (https://gamingbolt.com/five-nights-at-freddys-mashup-ultimate-custom-night-is-out-now-on-ps4-xbox-one-and-switch). It is a skill test and a celebration of the series rather than a story game, and works best after the others. The console version came in April 2021 at $7.99 (https://gamingbolt.com/five-nights-at-freddys-mashup-ultimate-custom-night-is-out-now-on-ps4-xbox-one-and-switch), with a broken Chica mechanic that triggers a jumpscare when you change cameras (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports). It also reached mobile for $2.99 (https://toucharcade.com/?p=267124).",
+    "pros": [
+     "Fifty characters with their own counters make for a near-endless puzzle.",
+     "The 16 challenges give structure to what could be a sandbox."
+    ],
+    "cons": [
+     "No story beyond voice lines; it means little without the earlier games.",
+     "High settings demand memorising dozens of mechanics at once."
+    ],
+    "versions": [
+     {
+      "name": "Ultimate Custom Night (PC)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [
+       "Free of the console version's Chica bug (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports).",
+       "Mouse control is fastest for juggling the many tools."
+      ],
+      "cons": [
+       "Windows only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Ultimate Custom Night (PS4, Xbox One, Switch)",
+      "platforms": ["PS4", "Xbox One", "Switch"],
+      "best": false,
+      "pros": [
+       "The same 50 animatronics and challenges (https://gamingbolt.com/five-nights-at-freddys-mashup-ultimate-custom-night-is-out-now-on-ps4-xbox-one-and-switch)."
+      ],
+      "cons": [
+       "Chica's mechanic is broken, so she must be handled with the Global Music Box (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+      ],
+      "verdict": "Playable on console, but challenges that include Chica are harder than intended.",
+      "avoid": null
+     },
+     {
+      "name": "Ultimate Custom Night (iOS, Android)",
+      "platforms": ["Mobile"],
+      "best": false,
+      "pros": [
+       "The full roster and challenge mode for $2.99 (https://toucharcade.com/?p=267124)."
+      ],
+      "cons": [
+       "Managing six entrances and many tools on a phone screen is cramped."
+      ],
+      "verdict": "Fine for short sessions on a phone.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 115304,
+    "best": {
+     "name": "Five Nights at Freddy's: Help Wanted - Full Time Edition (PS5, PS VR2)",
+     "platforms": ["PS5"]
+    },
+    "why": "Help Wanted (2019) is Steel Wool Studios' first FNaF game: a VR collection of minigames that rebuilds the nights of the first three games and a version of the fourth, plus repair and vent levels, with a meta-story about the in-universe company that made the games. It launched in VR on PC and PSVR (https://store.steampowered.com/app/732690), got the Curse of Dreadbear Halloween DLC, and in 2020 a non-VR version came to Switch, PS4 and PC (https://gaming-age.com/2020/06/five-nights-at-freddys-help-wanted-review-for-nintendo-switch-ps4-pc/amp/). The flat version is clearly worse: Kotaku found its controls clumsy and the tension gone (https://kotaku.com/switch-isnt-the-best-way-to-play-five-nights-at-freddys-1843733729), and Gaming Age called the Switch controls absurdly sensitive (https://gaming-age.com/2020/06/five-nights-at-freddys-help-wanted-review-for-nintendo-switch-ps4-pc/amp/). The 2023 Full Time Edition on PS5 bundles the game with Curse of Dreadbear and plays in PS VR2 or in standard non-VR modes, with an upgrade path for PS4 owners (https://www.playstation.com/en-au/games/five-nights-at-freddy-s-vr-help-wanted/).",
+    "pros": [
+     "Being physically inside the office makes the classic nights far scarier than on a monitor.",
+     "Many short levels suit VR sessions, and hidden tapes build a new story layer."
+    ],
+    "cons": [
+     "Without VR, many minigames lose their point (https://kotaku.com/switch-isnt-the-best-way-to-play-five-nights-at-freddys-1843733729).",
+     "Some levels are retreads of the originals with little new."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's: Help Wanted - Full Time Edition (PS5, PS VR2)",
+      "platforms": ["PS5"],
+      "best": true,
+      "pros": [
+       "Includes Curse of Dreadbear and offers VR and non-VR modes in one package (https://www.playstation.com/en-au/games/five-nights-at-freddy-s-vr-help-wanted/)."
+      ],
+      "cons": [
+       "VR play needs PS VR2 (https://www.playstation.com/en-au/games/five-nights-at-freddy-s-vr-help-wanted/)."
+      ],
+      "verdict": "The version to play with a PS VR2.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Help Wanted (PC VR)",
+      "platforms": ["Steam"],
+      "best": false,
+      "pros": [
+       "The original VR release on PC headsets (https://store.steampowered.com/app/732690)."
+      ],
+      "cons": [
+       "Older VR release; the PS5 Full Time Edition is the one packaged with Curse of Dreadbear (https://www.playstation.com/en-au/games/five-nights-at-freddy-s-vr-help-wanted/)."
+      ],
+      "verdict": "The pick for PC VR headsets.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Help Wanted (PS4, PSVR)",
+      "platforms": ["PS4"],
+      "best": false,
+      "pros": [
+       "Plays in the original PSVR and in flat mode; Wikipedia lists the PS4 version's Metacritic score as 80 (https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s)."
+      ],
+      "cons": [
+       "Older headset with less precise tracking than PS VR2; PS5 owners can upgrade to the Full Time Edition (https://www.playstation.com/en-au/games/five-nights-at-freddy-s-vr-help-wanted/)."
+      ],
+      "verdict": "Fine with an original PSVR; upgrade on PS5.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Help Wanted (Switch, non-VR)",
+      "platforms": ["Switch"],
+      "best": false,
+      "pros": [
+       "Portable, with free look and hidden collectibles intact (https://kotaku.com/switch-isnt-the-best-way-to-play-five-nights-at-freddys-1843733729)."
+      ],
+      "cons": [
+       "Imprecise thumbstick aiming at tiny buttons and a camera that snaps forward; pressing a button instead of reaching out removes the tension (https://kotaku.com/switch-isnt-the-best-way-to-play-five-nights-at-freddys-1843733729).",
+       "Controls described as absurdly sensitive (https://gaming-age.com/2020/06/five-nights-at-freddys-help-wanted-review-for-nintendo-switch-ps4-pc/amp/)."
+      ],
+      "verdict": "Only if you have no VR headset at all.",
+      "avoid": "Flat mode strips out what makes the game work, and the Switch controls are the weakest version (https://kotaku.com/switch-isnt-the-best-way-to-play-five-nights-at-freddys-1843733729)."
+     }
+    ],
+    "skip": null,
+    "requires": "A VR headset (PS VR2, PSVR or a PC headset) for the intended experience; the non-VR mode is a poor substitute."
+   },
+   {
+    "game_id": 138933,
+    "best": {
+     "name": "Five Nights at Freddy's: Security Breach (PS5, PC)",
+     "platforms": ["PS5", "Steam"]
+    },
+    "why": "Security Breach (2021) is the first free-roaming FNaF: as the boy Gregory you hide and sneak through a huge shopping-mall Pizzaplex overnight, helped by a damaged Glamrock Freddy, while new animatronics and a security guard hunt you. It launched on PS4, PS5 and PC in December 2021 (https://www.familygamingdatabase.com/search/similar/Five+Nights+at+Freddys+Security+Breach) with frame-rate dips, a settings-change bug and lower texture resolution on PS4, which Steel Wool acknowledged after launch (https://screenrant.com/fnaf-security-breach-updates-bugs-performance-issues/). PS5 and capable PCs get ray-traced lighting that PS4 lacks (https://screenrant.com/is-five-nights-at-freddys-security-breach-a-ps5-exclusive/). An Xbox version followed (https://steelwoolstudios.com/announcements/security-breach-xbox-launch-and-studio-updates), then Switch in April 2023 (https://gematsu.com/2023/04/five-nights-at-freddys-security-breach-now-available-for-switch). The free Ruin expansion (July 2023) adds a separate campaign as Cassie in the ruined Pizzaplex (https://comicbook.com/gaming/news/fnaf-security-breach-ruin-dlc-free), and is the stronger, tighter part of the package. Play the patched game on PS5 or a good PC.",
+    "pros": [
+     "The Pizzaplex is a large, detailed place to explore, full of FNaF references.",
+     "Ruin, free, is a more focused horror campaign than the main game (https://comicbook.com/gaming/news/fnaf-security-breach-ruin-dlc-free)."
+    ],
+    "cons": [
+     "Sparse save points and long backtracking make deaths costly.",
+     "Wikipedia gives a Metacritic score of 64; critics liked the setting more than the play (https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s)."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's: Security Breach (PS5, PC)",
+      "platforms": ["PS5", "Steam"],
+      "best": true,
+      "pros": [
+       "Ray-traced lighting on PS5 and supported PC graphics cards (https://screenrant.com/is-five-nights-at-freddys-security-breach-a-ps5-exclusive/).",
+       "Ruin is free here as on every platform (https://comicbook.com/gaming/news/fnaf-security-breach-ruin-dlc-free)."
+      ],
+      "cons": [
+       "Launched with frame-rate dips and a large PC install; later updates added fixes (https://screenrant.com/fnaf-security-breach-updates-bugs-performance-issues/); (https://comicbook.com/gaming/news/fnaf-security-breach-ruin-dlc-free)."
+      ],
+      "verdict": "The version to play, fully patched.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Security Breach (Xbox)",
+      "platforms": ["Xbox One", "Xbox Series"],
+      "best": false,
+      "pros": [
+       "Released later, with Ruin following on Xbox in April 2024 (https://steelwoolstudios.com/announcements/security-breach-xbox-launch-and-studio-updates); (https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s)."
+      ],
+      "cons": [
+       "Not compared against the PS5 version by any source read here."
+      ],
+      "verdict": "Fine on Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Security Breach (PS4)",
+      "platforms": ["PS4"],
+      "best": false,
+      "pros": [
+       "Same content, including the free Ruin expansion (https://comicbook.com/gaming/news/fnaf-security-breach-ruin-dlc-free)."
+      ],
+      "cons": [
+       "Reduced texture resolution and no ray tracing (https://screenrant.com/fnaf-security-breach-updates-bugs-performance-issues/); (https://screenrant.com/is-five-nights-at-freddys-security-breach-a-ps5-exclusive/)."
+      ],
+      "verdict": "Only without a PS5.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Security Breach (Switch)",
+      "platforms": ["Switch"],
+      "best": false,
+      "pros": [
+       "Portable; Pingle Studio squeezed the 79 GB game into an 8 GB build (https://www.gamedeveloper.com/programming/challenges-in-porting-to-nintendo-switch---how-pingle-studio-ported-five-nights-at-freddy-s-security-breach)."
+      ],
+      "cons": [
+       "Loading screens replace the seamless streaming, the arcade machines lost their sound, and the arcade cartoons run at a lower frame rate (https://www.gamedeveloper.com/programming/challenges-in-porting-to-nintendo-switch---how-pingle-studio-ported-five-nights-at-freddy-s-security-breach)."
+      ],
+      "verdict": "The portable option, with visible compromises.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Download the free Ruin expansion and play it after the main game; it continues the story (https://comicbook.com/gaming/news/fnaf-security-breach-ruin-dlc-free)."
+    ],
+    "fun_facts": [
+     "When Security Breach was delayed, Steel Wool released the free side game Security Breach: Fury's Rage as an apology (https://gameranx.com/updates/id/222775/article/fnaf-dev-releases-free-new-game-as-apology-for-security-breach-delay/)."
+    ]
+   },
+   {
+    "game_id": 250627,
+    "best": {
+     "name": "Five Nights at Freddy's: Help Wanted 2 (PS VR2, PC VR)",
+     "platforms": ["PS5", "Steam"]
+    },
+    "why": "Help Wanted 2 (2023) is a second VR collection of minigames, set as more work shifts for the in-universe Fazbear Entertainment and reaching into later games than the first collection. It launched on PS VR2 and SteamVR in December 2023, reached Quest 3 in May 2024 (https://gematsu.com/2024/08/five-nights-at-freddys-help-wanted-2-coming-to-switch-this-holiday), and got a flat mode on PS5 and Steam in June 2024, free to VR owners (https://www.ginx.tv/en/?p=64678). Flat versions came to Switch and Xbox Series in December 2024 (https://www.ginx.tv/en/help-wanted-2-switch-xbox-surprise-update). As with the first game, VR is what it was made for.",
+    "pros": [
+     "VR puts you physically inside settings from later games in the series.",
+     "Flat mode is included free with the VR version on PS5 and Steam (https://www.ginx.tv/en/?p=64678)."
+    ],
+    "cons": [
+     "Still a set of short minigames, some of them slight.",
+     "Assumes you know the earlier games to land its references."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's: Help Wanted 2 (PS VR2, PC VR)",
+      "platforms": ["PS5", "Steam"],
+      "best": true,
+      "pros": [
+       "The launch versions, designed for VR; buying them includes the flat mode on PS5 and Steam (https://www.ginx.tv/en/?p=64678)."
+      ],
+      "cons": [
+       "Needs PS VR2 or a PC headset."
+      ],
+      "verdict": "The version to play with PS VR2 or a PC headset.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Help Wanted 2 (Quest 3)",
+      "platforms": ["Other"],
+      "best": false,
+      "pros": [
+       "Standalone VR without a console or PC (https://gematsu.com/2024/08/five-nights-at-freddys-help-wanted-2-coming-to-switch-this-holiday)."
+      ],
+      "cons": [
+       "Arrived five months after the other VR versions (https://gematsu.com/2024/08/five-nights-at-freddys-help-wanted-2-coming-to-switch-this-holiday)."
+      ],
+      "verdict": "The pick if a Quest 3 is your headset.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Help Wanted 2 (flat: PS5, PC, Switch, Xbox Series)",
+      "platforms": ["PS5", "Steam", "Switch", "Xbox Series"],
+      "best": false,
+      "pros": [
+       "Plays on a normal screen; Switch and Xbox Series got it in December 2024 (https://www.ginx.tv/en/help-wanted-2-switch-xbox-surprise-update)."
+      ],
+      "cons": [
+       "Loses the physical interaction the minigames were built around (https://comicbook.com/gaming/news/fnaf-help-wanted-2-flat-mode/)."
+      ],
+      "verdict": "Only without a VR headset.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "A VR headset for the intended version (PS VR2, a PC headset or Quest 3)."
+   },
+   {
+    "game_id": 283679,
+    "best": {
+     "name": "Five Nights at Freddy's: Into the Pit (PC, PS5, Xbox Series)",
+     "platforms": ["Steam", "PS5", "Xbox Series"]
+    },
+    "why": "Into the Pit (2024) is a 2D pixel-art horror adventure by Mega Cat Studios, based on the first story of the Fazbear Frights anthology: a boy finds that a ball pit at a run-down pizzeria sends him back to 1985, and something follows him home. You explore, solve puzzles and hide from Spring Bonnie across a sequence of days. It launched on Steam in August 2024 with a 96 percent positive rating and was widely called the best game in the series (https://www.gamesradar.com/games/horror/with-96-positive-steam-reviews-the-new-five-nights-at-freddys-game-is-being-called-the-best-in-the-horror-series-10-year-history-and-its-easy-to-see-why); consoles followed in September and Switch on October 31, 2024 (https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s:_Into_the_Pit). It stands alone, so it also works as a first FNaF game.",
+    "pros": [
+     "Retro presentation and puzzle structure give the series a new shape without losing its dread (https://www.gamesradar.com/games/horror/with-96-positive-steam-reviews-the-new-five-nights-at-freddys-game-is-being-called-the-best-in-the-horror-series-10-year-history-and-its-easy-to-see-why).",
+     "A self-contained story that needs no knowledge of the games' lore."
+    ],
+    "cons": [
+     "Spin-off story that does not advance the main games' plot."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's: Into the Pit (PC, PS5, Xbox Series)",
+      "platforms": ["Steam", "PS5", "Xbox Series"],
+      "best": true,
+      "pros": [
+       "Available first on PC, with PS4, PS5, Xbox One and Xbox Series versions (https://www.gamesradar.com/games/horror/with-96-positive-steam-reviews-the-new-five-nights-at-freddys-game-is-being-called-the-best-in-the-horror-series-10-year-history-and-its-easy-to-see-why)."
+      ],
+      "cons": [],
+      "verdict": "Any of these; a 2D game this light runs well on all of them.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Into the Pit (Switch)",
+      "platforms": ["Switch"],
+      "best": false,
+      "pros": [
+       "Pixel art suits a handheld screen."
+      ],
+      "cons": [
+       "Came a month after the other consoles (https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s:_Into_the_Pit)."
+      ],
+      "verdict": "A good portable choice.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 312859,
+    "best": {
+     "name": "Five Nights at Freddy's: Secret of the Mimic (PS5, PC)",
+     "platforms": ["PS5", "Steam"]
+    },
+    "why": "Secret of the Mimic (2025) is Steel Wool's second free-roaming game: you explore an abandoned costume workshop and uncover the origin of the Mimic, an endoskeleton that copies whatever it is dressed in. It is a stealth and puzzle game of about five hours, with tighter environments than Security Breach. It launched on PS5 and PC in June 2025, technically solid, unlike Security Breach (https://www.gaming.net/reviews/five-nights-at-freddys-secret-of-the-mimic-review-ps5-pc/). It is also on Xbox Series, and a Switch version followed, with a physical edition from July 2026 (https://finalweapon.net/2026/02/12/five-nights-at-freddys-secret-of-the-mimic-nintendo-switch-and-vr-announced/). A VR mode reached PS VR2 in April 2026, with SteamVR next and a Quest version in development (https://www.uploadvr.com/five-nights-at-freddys-secret-of-the-mimic-available-now-on-playstation-vr2/).",
+    "pros": [
+     "Claustrophobic workshop spaces and strong sound design (https://www.gaming.net/reviews/five-nights-at-freddys-secret-of-the-mimic-review-ps5-pc/).",
+     "Lore that newcomers can follow (https://www.gaming.net/reviews/five-nights-at-freddys-secret-of-the-mimic-review-ps5-pc/)."
+    ],
+    "cons": [
+     "Predictable AI and repetitive stealth sections (https://www.gaming.net/reviews/five-nights-at-freddys-secret-of-the-mimic-review-ps5-pc/).",
+     "Around five hours for $39.99 (https://www.gaming.net/reviews/five-nights-at-freddys-secret-of-the-mimic-review-ps5-pc/)."
+    ],
+    "versions": [
+     {
+      "name": "Five Nights at Freddy's: Secret of the Mimic (PS5, PC)",
+      "platforms": ["PS5", "Steam"],
+      "best": true,
+      "pros": [
+       "Mostly steady frame rate and rare crashes on both (https://www.gaming.net/reviews/five-nights-at-freddys-secret-of-the-mimic-review-ps5-pc/).",
+       "The PS5 version adds optional PS VR2 play (https://www.uploadvr.com/five-nights-at-freddys-secret-of-the-mimic-available-now-on-playstation-vr2/)."
+      ],
+      "cons": [
+       "The PS VR2 mode launched with known bugs, such as wrong viewpoints in wardrobe hiding spots and missing audio cues (https://www.uploadvr.com/five-nights-at-freddys-secret-of-the-mimic-available-now-on-playstation-vr2/)."
+      ],
+      "verdict": "The version to play, flat; try VR once its launch bugs are patched.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Secret of the Mimic (Xbox Series)",
+      "platforms": ["Xbox Series"],
+      "best": false,
+      "pros": [
+       "Same game on Xbox (https://www.xbox.com/games/store/a/9NNZL425K4HX)."
+      ],
+      "cons": [
+       "No VR option."
+      ],
+      "verdict": "Fine on Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Five Nights at Freddy's: Secret of the Mimic (Switch)",
+      "platforms": ["Switch"],
+      "best": false,
+      "pros": [
+       "Portable, with a physical edition (https://finalweapon.net/2026/02/12/five-nights-at-freddys-secret-of-the-mimic-nintendo-switch-and-vr-announced/)."
+      ],
+      "cons": [
+       "Arrived six months after the other versions (https://nintendosoup.com/five-nights-at-freddys-secret-of-the-mimic-releases-december-16th-2025)."
+      ],
+      "verdict": "The portable option.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 47068,
+    "best": {
+     "name": "FNaF World (PC, Game Jolt)",
+     "platforms": ["Steam"]
+    },
+    "why": "FNaF World (2016) is a turn-based RPG with the animatronics as a cute party, a joke turned into a full game. Cawthon pulled it from Steam within weeks after poor reviews, refunded every buyer, and re-released it free on Game Jolt with a remodelled overworld and other changes (https://www.pcgamer.com/five-nights-at-freddys-world-is-back-and-its-free). It is a curiosity for fans, not part of the horror line.",
+    "pros": [
+     "Free, with a large roster of characters from the first four games."
+    ],
+    "cons": [
+     "Grindy battles and little direction, which is why it was pulled (https://www.pcgamer.com/five-nights-at-freddys-world-is-back-and-its-free)."
+    ],
+    "versions": [
+     {
+      "name": "FNaF World (PC, Game Jolt)",
+      "platforms": ["Steam"],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, free on Game Jolt for Windows.",
+      "avoid": null
+     }
+    ],
+    "skip": "An RPG spin-off for fans of the characters; nothing in the main games depends on it.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "The story is told in fragments that only make sense in the order Cawthon released them, and each game changes the rules of the last. The first game teaches doors and power; FNaF 2 removes doors for a mask and music box; FNaF 3 narrows to one hunter and hides the good ending in minigames; FNaF 4 trades sight for sound; Sister Location turns nights into tasks; Pizzeria Simulator adds a business layer and closes the first arc; Ultimate Custom Night is the victory lap. Help Wanted reframes those nights in VR, and the Steel Wool games and Into the Pit open new threads that reward knowing the old ones. The order of events inside the story is a matter of fan theory, so no story order is given here.",
+    "why": "Every main game worth playing, plus Into the Pit, oldest first.",
+    "games": [
+     {"game_id": 8499, "note": null},
+     {"game_id": 9195, "note": null},
+     {"game_id": 9196, "note": "Hunt for the minigame secrets for the good ending."},
+     {"game_id": 11583, "note": "Use headphones."},
+     {"game_id": 19320, "note": null},
+     {"game_id": 76725, "note": "Ends the original storyline."},
+     {"game_id": 103629, "note": "Optional skill challenge, little story."},
+     {"game_id": 115304, "note": "Best in VR."},
+     {"game_id": 138933, "note": "Patched, with the free Ruin expansion afterwards."},
+     {"game_id": 250627, "note": "Best in VR."},
+     {"game_id": 283679, "note": "Standalone spin-off; also a fine first game."},
+     {"game_id": 312859, "note": null}
+    ]
+   }
+  ],
+  "tips": [
+   "On PS4, Xbox One and Switch, the seven Cawthon games are sold separately by Clickteam LLC at $7.99 each (https://freddy-fazbears-pizza.fandom.com/wiki/Console_Ports)."
+  ],
+  "fun_facts": [
+   "Into the Pit was developed by Mega Cat Studios, a studio known for new games on the NES, SNES and Genesis (https://www.gamesradar.com/games/horror/with-96-positive-steam-reviews-the-new-five-nights-at-freddys-game-is-being-called-the-best-in-the-horror-series-10-year-history-and-its-easy-to-see-why)."
+  ],
+  "uncertain": [
+   "No story order is given: none of the sources read offers an authoritative chronology, and the story_type is loose.",
+   "Whether the current remastered mobile build of FNaF 4 includes the Halloween Edition: the fan wiki says the original mobile port never got it and that a January 2020 Clickteam remaster added it, but it is unclear whether that refers to mobile or console.",
+   "Whether the mobile Sister Location includes Custom Night was not confirmed.",
+   "Whether the PC versions of the classic games also received the console Survival Kit cheats was not checked.",
+   "Contents of the physical Core Collection (Maximum Games, 2021) and the Original Series bundle were not confirmed; neither is described in the guide.",
+   "Whether Curse of Dreadbear is included in the non-VR Switch version of Help Wanted, and the Quest version of Help Wanted, were not checked.",
+   "Into the Pit console and Switch dates and several Metacritic scores come from a Wikipedia fetch whose content looked like the franchise article rather than the Into the Pit article.",
+   "The Xbox version of Security Breach and the Switch version of Into the Pit were not compared against other platforms by any source read.",
+   "Switch 2 Editions: none found for any game in the series, but this was not searched exhaustively.",
+   "The Wikipedia page on Curse of Dreadbear and the Sister Location Wikipedia page could not be fetched (permission not granted)."
+  ]
+ }
+]
