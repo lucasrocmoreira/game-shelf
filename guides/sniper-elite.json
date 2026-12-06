@@ -1,0 +1,661 @@
+[
+ {
+  "id": 5010,
+  "franchise": "Sniper Elite",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Sniper Elite is Rebellion's series of third-person stealth sniping games set in the Second World War, built around ballistics (bullet drop, wind, breathing), masking shots with loud noises, and slow-motion bullet cameras that became the series' famous X-ray kill cam. The first game (2005) and Sniper Elite V2 (2012) are set in Berlin in 1945; Sniper Elite III (North Africa), 4 (Italy), 5 (France) and Resistance (France, alongside 5) move earlier in the war and grow into open sandbox levels with co-op. The Nazi Zombie Army spin-offs, collected and remastered as Zombie Army Trilogy and followed by Zombie Army 4, reuse the shooting for horde co-op. Rebellion has ported most of the series to Switch, and gave Sniper Elite 4 a free PS5 and Xbox Series upgrade.",
+  "evolution": [
+   {
+    "period": "2005-2013",
+    "title": "Berlin, 1945",
+    "text": "The first game set up the slow, fragile sniper fantasy on PC, PS2 and Xbox (GameSpot, https://gamespot.com/reviews/sniper-elite-review/1900-6137108/), with a late Wii port in 2010 (Time Extension, https://www.timeextension.com/games/wii/sniper_elite). Sniper Elite V2 returned to Berlin with the X-ray kill cam, and was remastered in 2019 with all DLC, better lighting and a 60 frames per second mode (Kotaku, https://kotaku.com/sniper-elite-v2-doesnt-hold-up-even-in-pretty-remaster-1834761872)."
+   },
+   {
+    "period": "2013-2017",
+    "title": "Open levels and the zombie spin-offs",
+    "text": "Sniper Elite III's North African maps opened up the level design, at 1080p and 40 to 60 frames per second on PS4 and Xbox One (GamingBolt, https://gamingbolt.com/sniper-elite-3-visual-analysis-ps4-vs-xbox-one-vs-pc-ps3-vs-xbox-360). The PC-only Nazi Zombie Army games were remastered with a new third chapter as Zombie Army Trilogy (GamingBolt, https://gamingbolt.com/?p=226524), and Sniper Elite 4 (2017) brought the series to large Italian sandboxes."
+   },
+   {
+    "period": "2019-2022",
+    "title": "Switch ports and Sniper Elite 5",
+    "text": "Rebellion brought V2 Remastered, III, Zombie Army Trilogy, 4 and Zombie Army 4 to Switch between 2019 and 2022, generally well received (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_4); (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/zombie_army_trilogy). Sniper Elite 4 got a free 4K 60 frames per second update on PS5 and Xbox Series in July 2021 (Gematsu, https://www.gematsu.com/2021/07/sniper-elite-4-enhanced-now-available-for-ps5-xbox-series), and Sniper Elite 5 launched in 2022 at 4K and 60 on current consoles and 30 on PS4 and Xbox One (GamingBolt, https://gamingbolt.com/sniper-elite-5-runs-at-4k-and-60-fps-on-ps5-and-xbox-series-x-1440p-and-60-fps-on-xbox-series-s)."
+   },
+   {
+    "period": "2025-2026",
+    "title": "Resistance",
+    "text": "Sniper Elite: Resistance (30 January 2025) is a smaller follow-up running alongside Sniper Elite 5 in occupied France, launched on Xbox Game Pass (Pure Xbox, https://purexbox.com/news/2025/01/roundup-heres-what-critics-think-of-new-game-pass-title-sniper-elite-resistance)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 3078,
+   "why": "Sniper Elite V2 Remastered is the oldest game that is easy to buy and play today, and it retells the first game's Berlin 1945 premise with the X-ray kill cam the series is known for. Its small, linear levels are a good primer before the open maps of III, 4 and 5."
+  },
+  "format": 2,
+  "games": [
+   {
+    "game_id": 3077,
+    "best": {
+     "name": "Sniper Elite (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Rebellion's 2005 original puts an American OSS sniper in the ruins of Berlin in 1945, racing the Soviets for German atomic secrets. It was ahead of its time on ballistics: GameSpot praised its methodical pace, a long 28-mission campaign, crafty AI that flanks and drags away the wounded, and sound design that helps locate enemies, but criticised its trial-and-error deaths, save limit, scarce healing and blurry, repetitive visuals (GameSpot, https://gamespot.com/reviews/sniper-elite-review/1900-6137108/). It came out on PC, PS2 and Xbox; GameSpot found the Xbox version only slightly better looking than the PS2 one (GameSpot, https://gamespot.com/reviews/sniper-elite-review/1900-6137108/). A Wii version from Reef Entertainment followed in 2010 (Time Extension, https://www.timeextension.com/games/wii/sniper_elite). The PC version runs at higher resolution than the sixth-generation consoles and avoids the Wii's pointer controls, which were not checked.",
+    "pros": [
+     "Bullet drop, wind and breath control made it the most demanding sniper game of its time.",
+     "Enemy AI that flanks and drags wounded comrades to safety (GameSpot, https://gamespot.com/reviews/sniper-elite-review/1900-6137108/)."
+    ],
+    "cons": [
+     "A save limit and trial-and-error deaths make it slow and punishing (GameSpot, https://gamespot.com/reviews/sniper-elite-review/1900-6137108/).",
+     "Many missions end with an anticlimactic walk to an exit (GameSpot, https://gamespot.com/reviews/sniper-elite-review/1900-6137108/)."
+    ],
+    "versions": [
+     {
+      "name": "Sniper Elite (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse aiming suits its precise long-range shooting."
+      ],
+      "cons": [
+       "A 2005 PC game; compatibility with modern Windows was not checked."
+      ],
+      "verdict": "The version to try for players curious about the series' roots.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite (Xbox, PS2)",
+      "platforms": [
+       "Xbox",
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The Xbox version looks slightly better than PS2 (GameSpot, https://gamespot.com/reviews/sniper-elite-review/1900-6137108/)."
+      ],
+      "cons": [
+       "Blurry textures and average graphics (GameSpot, https://gamespot.com/reviews/sniper-elite-review/1900-6137108/)."
+      ],
+      "verdict": "Only for original hardware collectors; Xbox over PS2.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "Released in 2010, five years after the others (Time Extension, https://www.timeextension.com/games/wii/sniper_elite)."
+      ],
+      "cons": [
+       "A late port of a 2005 game; how its pointer aiming works was not confirmed."
+      ],
+      "verdict": "A curiosity for Wii collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "Sniper Elite V2 retells the same Berlin 1945 story with much better controls and checkpoints; the original is mainly of historical interest.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 3078,
+    "best": {
+     "name": "Sniper Elite V2 Remastered (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Sniper Elite V2 (2012) goes back to Berlin in 1945 with a new engine, linear levels and the X-ray kill cam, which follows a bullet through bones and organs and defined the series from then on. Its levels are small and its AI is weak by later standards. Versions: the 2012 PC, PS3 and Xbox 360 originals; a 2013 Wii U port that cuts online multiplayer, co-op, local multiplayer, the DLC, leaderboards and Pro Controller support, scored 5 out of 10 by Nintendo Life (Nintendo Life, https://www.nintendolife.com/reviews/wiiu/sniper_elite_v2); and Sniper Elite V2 Remastered (May 2019) for PS4, Xbox One, PC and Switch, with enhanced textures, new lighting, a frame-by-frame photo mode, and a 60 frames per second mode on PS4 and Xbox One (Kotaku, https://kotaku.com/sniper-elite-v2-doesnt-hold-up-even-in-pretty-remaster-1834761872). The remaster includes all the DLC, co-op and the full multiplayer suite, and on Switch it adds motion aiming and runs smoothly but looks washed out in daylight maps (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/sniper_elite_v2_remastered). The remaster on PS4, Xbox One or PC is the version to play, with the 60 frames per second mode.",
+    "pros": [
+     "The X-ray kill cam started here, and its tight Berlin levels are a quick introduction to sniping and sound masking.",
+     "A short campaign that is fully playable in co-op (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/sniper_elite_v2_remastered)."
+    ],
+    "cons": [
+     "Guards often ignore a comrade shot dead beside them (Kotaku, https://kotaku.com/sniper-elite-v2-doesnt-hold-up-even-in-pretty-remaster-1834761872).",
+     "Levels are more linear than they look, and non-sniper weapons are inaccurate (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/sniper_elite_v2_remastered)."
+    ],
+    "versions": [
+     {
+      "name": "Sniper Elite V2 Remastered (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Enhanced textures and lighting, a photo mode, and a 60 frames per second mode on console (Kotaku, https://kotaku.com/sniper-elite-v2-doesnt-hold-up-even-in-pretty-remaster-1834761872).",
+       "All DLC and the full multiplayer suite (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/sniper_elite_v2_remastered)."
+      ],
+      "cons": [
+       "Still dark, grey and repetitive in setting (Kotaku, https://kotaku.com/sniper-elite-v2-doesnt-hold-up-even-in-pretty-remaster-1834761872)."
+      ],
+      "verdict": "The version to play; it runs on PS5 and Xbox Series.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite V2 Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Motion aiming, all DLC, co-op and multiplayer, and smooth in both modes (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/sniper_elite_v2_remastered)."
+      ],
+      "cons": [
+       "Washed-out daylight maps with blurring and rough edges (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/sniper_elite_v2_remastered)."
+      ],
+      "verdict": "A good handheld option, especially with gyro aiming.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite V2 (2012, PC, PS3, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with co-op and multiplayer."
+      ],
+      "cons": [
+       "Lacks the remaster's lighting, textures, photo mode and bundled DLC (Kotaku, https://kotaku.com/sniper-elite-v2-doesnt-hold-up-even-in-pretty-remaster-1834761872)."
+      ],
+      "verdict": "Superseded by the remaster.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite V2 (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "GamePad map, quick weapon switching and off-screen play (Nintendo Life, https://www.nintendolife.com/reviews/wiiu/sniper_elite_v2)."
+      ],
+      "cons": [
+       "No online play, co-op, local multiplayer or DLC (Nintendo Life, https://www.nintendolife.com/reviews/wiiu/sniper_elite_v2)."
+      ],
+      "verdict": "Not worth it next to any other version.",
+      "avoid": "A stripped port with no multiplayer, co-op or DLC (Nintendo Life, https://www.nintendolife.com/reviews/wiiu/sniper_elite_v2)."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 8366,
+    "best": {
+     "name": "Sniper Elite III (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Sniper Elite III (2014) moves to North Africa in 1942 and replaces V2's corridors with wider maps, multiple routes, relocation after shots and a full co-op campaign. It came out on PC, PS4, Xbox One, PS3 and Xbox 360. GamingBolt measured 1080p on both PS4 and Xbox One, with frame rates swinging between 40 and 60; PS4 was less consistent, and Xbox One had more screen tearing. PS3 and Xbox 360 run in HD a little above 30 frames per second with tearing, while a mid-range PC runs it well above 60 (GamingBolt, https://gamingbolt.com/sniper-elite-3-visual-analysis-ps4-vs-xbox-one-vs-pc-ps3-vs-xbox-360). Digital Foundry found the PS4 close to PC but short of its highest settings (Push Square, https://www.pushsquare.com/news/2014/07/ps4_edition_of_sniper_elite_iii_puts_a_bullet_in_the_console_competition). The Ultimate Edition collects the DLC; its Switch port (1 October 2019) includes all of it, adds gyro aiming, and keeps six multiplayer modes, Survival and the Overwatch co-op missions with barely any slowdown (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_3_ultimate_edition). The PC version is the only one that holds 60 frames per second.",
+    "pros": [
+     "The first open maps in the series, with relocation after every loud shot.",
+     "Plenty of co-op and multiplayer modes, including Overwatch, where one player spots and one snipes (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_3_ultimate_edition)."
+    ],
+    "cons": [
+     "Enemies return to patrol after their comrades are killed, and the AI is silly even on the highest difficulty (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_3_ultimate_edition).",
+     "A weak story."
+    ],
+    "versions": [
+     {
+      "name": "Sniper Elite III (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Well above 60 frames per second on mid-range hardware, and a supersampling option (GamingBolt, https://gamingbolt.com/sniper-elite-3-visual-analysis-ps4-vs-xbox-one-vs-pc-ps3-vs-xbox-360)."
+      ],
+      "cons": [
+       "DLC sold separately unless you buy the Ultimate Edition."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite III (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "1080p, and PS4 close to PC visually (Push Square, https://www.pushsquare.com/news/2014/07/ps4_edition_of_sniper_elite_iii_puts_a_bullet_in_the_console_competition)."
+      ],
+      "cons": [
+       "Frame rate swings between 40 and 60; screen tearing on Xbox One (GamingBolt, https://gamingbolt.com/sniper-elite-3-visual-analysis-ps4-vs-xbox-one-vs-pc-ps3-vs-xbox-360)."
+      ],
+      "verdict": "The console choice.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite III Ultimate Edition (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "All DLC included and gyro aiming, which helps long shots and spotting (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_3_ultimate_edition)."
+      ],
+      "cons": [
+       "Some blurring and jagged edges (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_3_ultimate_edition)."
+      ],
+      "verdict": "The handheld choice, and a good one.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite III (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Nearly identical on both consoles (GamingBolt, https://gamingbolt.com/sniper-elite-3-visual-analysis-ps4-vs-xbox-one-vs-pc-ps3-vs-xbox-360)."
+      ],
+      "cons": [
+       "Just above 30 frames per second with tearing (GamingBolt, https://gamingbolt.com/sniper-elite-3-visual-analysis-ps4-vs-xbox-one-vs-pc-ps3-vs-xbox-360)."
+      ],
+      "verdict": "Only for players with that hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 18366,
+    "best": {
+     "name": "Sniper Elite 4 (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sniper Elite 4 (2017) is set in Italy in 1943 and is where the formula matured: huge sandbox maps with many objectives and routes, smarter AI, traps, and co-op for the whole campaign. It came out on PC, PS4 and Xbox One. On 23 July 2021 Rebellion released a free update for PS5 and Xbox Series owners of the PS4 or Xbox One version, running at 4K and 60 frames per second with shorter loads (Gematsu, https://www.gematsu.com/2021/07/sniper-elite-4-enhanced-now-available-for-ps5-xbox-series); Rebellion said Series S would get it too, without details (GameSpot, https://gamespot.com/articles/sniper-elite-4-ps5-and-xbox-series-x-s-update-out-now/1100-6494316/). The Switch port (17 November 2020) runs well with only a mild downgrade (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_4): up to 1080p docked, close to a locked 30 in handheld with dips into the mid-20s, flatter foliage and shadows, sensitive gyro aiming, multiplayer as a separate download, competitive play cut from twelve to eight players, and no DLC bundled (TheSixthAxis, https://www.thesixthaxis.com/2020/11/18/sniper-elite-4-switch-review-another-impressive-port-that-proves-anything-is-possible/). The PS5, Xbox Series and PC versions are the ones to play.",
+    "pros": [
+     "The Italian maps are the series' best sandbox levels: large, varied and full of routes.",
+     "Improved AI and new traps and lures over Sniper Elite III (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_4)."
+    ],
+    "cons": [
+     "Dull writing and forgettable characters (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_4).",
+     "The loop barely changes from the first map to the last (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_4)."
+    ],
+    "versions": [
+     {
+      "name": "Sniper Elite 4 (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "4K at 60 frames per second and faster loading, free for PS4 and Xbox One owners (Gematsu, https://www.gematsu.com/2021/07/sniper-elite-4-enhanced-now-available-for-ps5-xbox-series)."
+      ],
+      "cons": [
+       "Series S specifics were not given (GameSpot, https://gamespot.com/articles/sniper-elite-4-ps5-and-xbox-series-x-s-update-out-now/1100-6494316/)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite 4 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Upgrades for free on PS5 and Xbox Series (Gematsu, https://www.gematsu.com/2021/07/sniper-elite-4-enhanced-now-available-for-ps5-xbox-series)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than the 2021 update."
+      ],
+      "verdict": "Buy it as the route to the current-generation version.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite 4 (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Strong performance in both modes and a mild downgrade overall (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/sniper_elite_4)."
+      ],
+      "cons": [
+       "Mostly 30 frames per second in handheld with dips, eight-player competitive instead of twelve, and DLC not included (TheSixthAxis, https://www.thesixthaxis.com/2020/11/18/sniper-elite-4-switch-review-another-impressive-port-that-proves-anything-is-possible/)."
+      ],
+      "verdict": "A good handheld port.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 116238,
+    "best": {
+     "name": "Sniper Elite 5 (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Sniper Elite 5 (26 May 2022) moves to Brittany in 1944, ahead of D-Day, with photogrammetry-based maps, climbing, a weapon workbench and Axis Invasion, which lets another player join your campaign as an enemy sniper. It came out on PS4, PS5, Xbox One, Xbox Series and PC. PS5 and Xbox Series X run at up to 4K and 60 frames per second, Series S at 1440p and 60, and PS4 and Xbox One are capped at 30 (GamingBolt, https://gamingbolt.com/sniper-elite-5-runs-at-4k-and-60-fps-on-ps5-and-xbox-series-x-1440p-and-60-fps-on-xbox-series-s). Any current-generation or PC version is the one to play.",
+    "pros": [
+     "Climbing and multiple entry points make the maps more vertical than Sniper Elite 4.",
+     "Axis Invasion adds tension to replays."
+    ],
+    "cons": [
+     "Very close to Sniper Elite 4 in structure and story."
+    ],
+    "versions": [
+     {
+      "name": "Sniper Elite 5 (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Up to 4K at 60 on PS5 and Series X, 1440p at 60 on Series S (GamingBolt, https://gamingbolt.com/sniper-elite-5-runs-at-4k-and-60-fps-on-ps5-and-xbox-series-x-1440p-and-60-fps-on-xbox-series-s)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite 5 (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "Capped at 30 frames per second (GamingBolt, https://gamingbolt.com/sniper-elite-5-runs-at-4k-and-60-fps-on-ps5-and-xbox-series-x-1440p-and-60-fps-on-xbox-series-s)."
+      ],
+      "verdict": "Only for players without a current console or PC.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Leave Axis Invasion off until you know the maps: human invaders have advantages the AI lacks and no objectives of their own (PC Gamer, https://www.pcgamer.com/sniper-elite-5-tips-guide/).",
+     "Fit suppressors and time rifle shots to loud noises such as planes or generators; distant enemies will not react (PC Gamer, https://www.pcgamer.com/sniper-elite-5-tips-guide/).",
+     "If spotted, break line of sight and move away from the red last-known-position marker; enemies search there and eventually return to their posts (PC Gamer, https://www.pcgamer.com/sniper-elite-5-tips-guide/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 314238,
+    "best": {
+     "name": "Sniper Elite: Resistance (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Resistance (30 January 2025) is a smaller follow-up to Sniper Elite 5: eight new levels starring Harry Hawker, working with the French Resistance at the same time as Sniper Elite 5's story, with more weapons and gadgets and Axis Invasion returning (Push Square, https://www.pushsquare.com/reviews/ps5/sniper-elite-resistance). Push Square called it more of the same, with the same UI and collectible types as 5, and scored it 7 out of 10 (Push Square, https://www.pushsquare.com/reviews/ps5/sniper-elite-resistance); critics landed between 6 and 9, with Metacritic at 76 and OpenCritic at 74 (Pure Xbox, https://purexbox.com/news/2025/01/roundup-heres-what-critics-think-of-new-game-pass-title-sniper-elite-resistance). It came out on PS4, PS5, Xbox One, Xbox Series and PC, and launched on Xbox Game Pass (Pure Xbox, https://purexbox.com/news/2025/01/roundup-heres-what-critics-think-of-new-game-pass-title-sniper-elite-resistance); the Xbox store now lists it as a purchase, playable through cloud streaming for Game Pass members, with 4K, HDR and 60 frames per second or more on Xbox Series (Xbox, https://www.xbox.com/en-US/games/store/sniper-elite-resistance/9MXRG5GCRPXZ). Play it on current consoles or PC.",
+    "pros": [
+     "Eight new maps in the Sniper Elite 5 style (Push Square, https://www.pushsquare.com/reviews/ps5/sniper-elite-resistance)."
+    ],
+    "cons": [
+     "Little new over Sniper Elite 5, and clunky gunplay outside sniping (Push Square, https://www.pushsquare.com/reviews/ps5/sniper-elite-resistance).",
+     "Alarms and reinforcements can swarm you in ways that feel unfair (Push Square, https://www.pushsquare.com/reviews/ps5/sniper-elite-resistance)."
+    ],
+    "versions": [
+     {
+      "name": "Sniper Elite: Resistance (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "4K, HDR and 60 frames per second or more on Xbox Series, with Xbox Play Anywhere and cross-play (Xbox, https://www.xbox.com/en-US/games/store/sniper-elite-resistance/9MXRG5GCRPXZ)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Sniper Elite: Resistance (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same content; the PlayStation release is sold as one PS4 and PS5 product (PlayStation Store, https://store.playstation.com/en-us/concept/10008716)."
+      ],
+      "cons": [
+       "Last-generation performance was not checked."
+      ],
+      "verdict": "Only without a current console or PC.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 20871,
+    "best": {
+     "name": "Zombie Army Trilogy (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Zombie Army Trilogy (2015) remasters the two PC-only Sniper Elite: Nazi Zombie Army games of 2013 and adds a new third chapter (GamingBolt, https://gamingbolt.com/?p=226524): fifteen levels of four-player co-op against occult Nazi zombies, using Sniper Elite's shooting. The first two chapters reuse Sniper Elite levels (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/zombie_army_trilogy). On PS4 and Xbox One it runs at 1080p aiming for an unlocked 60, with Xbox One holding it better and tearing during bullet cams (GamingBolt, https://gamingbolt.com/?p=226524). The Switch version (31 March 2020) runs at 1080p docked and 720p handheld at a steady 30, with local wireless and online co-op and motion controls (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/zombie_army_trilogy). The PS4, Xbox One and PC version has the higher frame rate.",
+    "pros": [
+     "Four-player co-op horde shooting with Sniper Elite's ballistics and kill cam."
+    ],
+    "cons": [
+     "Tiring solo, with linear levels and little sniping (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/zombie_army_trilogy)."
+    ],
+    "versions": [
+     {
+      "name": "Zombie Army Trilogy (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "1080p with an unlocked frame rate aiming for 60 (GamingBolt, https://gamingbolt.com/?p=226524)."
+      ],
+      "cons": [
+       "Not locked at 60, with tearing in bullet cams; PS4 drops more often than Xbox One (GamingBolt, https://gamingbolt.com/?p=226524)."
+      ],
+      "verdict": "The version to play, Xbox One over PS4 on console.",
+      "avoid": null
+     },
+     {
+      "name": "Zombie Army Trilogy (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Steady 30 frames per second, local wireless co-op and motion controls (Nintendo Life, https://www.nintendolife.com/reviews/nintendo-switch/zombie_army_trilogy)."
+      ],
+      "cons": [
+       "Half the frame rate target of the other versions."
+      ],
+      "verdict": "Good for handheld co-op.",
+      "avoid": null
+     }
+    ],
+    "skip": "Zombie Army 4 does the same co-op horde shooting with far better levels and progression; this is for fans who want more.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 119234,
+    "best": {
+     "name": "Zombie Army 4: Dead War (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "Zombie Army 4 (February 2020) is a full new campaign for up to four players, with upgradeable weapons, melee takedowns and a horde mode, and is the best of the zombie spin-offs. It came out on PS4, Xbox One and PC. The Switch port (26 April 2022) runs at the lowest settings with half the frame rate of other platforms and a dynamic resolution, but Nintendo Life still scored it 8 out of 10 (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/zombie-army-4-dead-war). The PS4, Xbox One and PC version is the pick.",
+    "pros": [
+     "The most varied and best-designed zombie campaign Rebellion has made.",
+     "Easy drop-in co-op (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/zombie-army-4-dead-war)."
+    ],
+    "cons": [
+     "Janky movement, as in other Rebellion games, and some buggy spawn points (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/zombie-army-4-dead-war)."
+    ],
+    "versions": [
+     {
+      "name": "Zombie Army 4: Dead War (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Twice the Switch version's frame rate and higher settings (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/zombie-army-4-dead-war)."
+      ],
+      "cons": [],
+      "verdict": "The version to play; it runs on PS5 and Xbox Series.",
+      "avoid": null
+     },
+     {
+      "name": "Zombie Army 4: Dead War (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable, with the picture holding up despite dynamic resolution (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/zombie-army-4-dead-war)."
+      ],
+      "cons": [
+       "Lowest settings, half the frame rate, and occasional co-op latency (Nintendo Life, https://nintendolife.com/reviews/nintendo-switch/zombie-army-4-dead-war)."
+      ],
+      "verdict": "A solid handheld option.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Each main game widens the sandbox: V2 Remastered teaches ballistics, sound masking and the kill cam in small Berlin levels; III opens the maps and adds relocation; 4 turns them into large multi-route sandboxes with better AI; 5 adds climbing, the workbench and Axis Invasion; and Resistance is more of 5, best played after it. Playing in this order makes each step up in level size feel earned, and going back from 5 to V2 would feel very cramped. Zombie Army 4 fits after Sniper Elite 4 as a co-op break that shares its engine. The 2005 original is optional, since V2 retells its premise.",
+    "why": "The games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 3078,
+      "note": "The 2019 remaster."
+     },
+     {
+      "game_id": 8366,
+      "note": null
+     },
+     {
+      "game_id": 18366,
+      "note": "PS5, Xbox Series or PC."
+     },
+     {
+      "game_id": 119234,
+      "note": "Optional co-op spin-off."
+     },
+     {
+      "game_id": 116238,
+      "note": null
+     },
+     {
+      "game_id": 314238,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "The main games by when they are set in the war, which runs backwards from release order for most of the series.",
+    "games": [
+     {
+      "game_id": 8366,
+      "note": "North Africa, 1942."
+     },
+     {
+      "game_id": 18366,
+      "note": "Italy, 1943."
+     },
+     {
+      "game_id": 116238,
+      "note": "France, 1944."
+     },
+     {
+      "game_id": 314238,
+      "note": "France, 1944, alongside Sniper Elite 5."
+     },
+     {
+      "game_id": 3078,
+      "note": "Berlin, 1945."
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the 2005 Sniper Elite is still sold on PC stores, and how it runs on modern Windows, was not confirmed; Wikipedia's page could not be loaded.",
+   "How the 2010 Wii version of Sniper Elite controls and compares with the others was not checked.",
+   "\"Sniper Elite 4: Italia\" appears as a PS4 release title on MobyGames (https://www.mobygames.com/game/83671/sniper-elite-4-italia/); it seems to be a regional title for the same game, but no difference in content was confirmed.",
+   "Sniper Elite 4's Xbox Series S resolution after the 2021 update was not confirmed.",
+   "Whether Zombie Army 4 received a native PS5 or Xbox Series update was not confirmed.",
+   "Resistance's PS4 and Xbox One performance, and when it left Xbox Game Pass (the Xbox store now lists it for purchase), were not confirmed.",
+   "No Switch or Switch 2 version of Sniper Elite 5 or Resistance was found, and how the Switch ports run on Switch 2 was not checked.",
+   "Sniper Elite III Ultimate Edition's PS4 and Xbox One release and contents were not checked; only the Switch version is sourced.",
+   "Sniper Elite VR, Zombie Army VR and Nazi Zombie Army 2 (as a standalone) have no entries; they were not researched."
+  ]
+ }
+]
