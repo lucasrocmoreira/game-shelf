@@ -1,0 +1,795 @@
+[
+ {
+  "id": 2154,
+  "franchise": "Gran Turismo",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "format": 2,
+  "summary": "Gran Turismo is Polyphony Digital's driving simulator series for PlayStation, built around a career of licenses, used and new cars, tuning and championships. The main games run from Gran Turismo (1997) and GT2 on PS1, through GT3 and GT4 on PS2, GT5 and GT6 on PS3 and GT Sport on PS4, to Gran Turismo 7 on PS4 and PS5. Between them sit previews (GT4 Prologue, GT5 Prologue), the motor-show Concept editions of GT3, a PSP game and a free introduction to GT7, My First Gran Turismo. None of the PS1 or PS2 games has been remastered; the PS3 and PS4 games have lost their online services (https://tcrf.net/Gran_Turismo_5/Online_Features); (https://gtplanet.net/polyphony-digital-announces-gt6-end-online-services-march-28-2018); (https://www.pushsquare.com/news/2023/09/chequered-flag-for-gran-turismo-sport-as-online-services-shut-down-in-january-2024).",
+  "evolution": [
+   {
+    "period": "1997-1999",
+    "title": "PlayStation",
+    "text": "Gran Turismo set the career template, and GT2 grew it to nearly 650 cars with rally events, at the cost of a completion counter that can never reach 100% (https://en.wikipedia.org/wiki/Gran_Turismo_2)."
+   },
+   {
+    "period": "2001-2004",
+    "title": "PlayStation 2",
+    "text": "GT3 cut the roster to about 180 detailed cars (https://en.wikipedia.org/wiki/Gran_Turismo_3:_A-Spec), the Concept editions added motor-show cars in Japan, Korea and Europe (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept), and GT4 brought a vast historic car list with 480p and 1080i in NTSC regions (https://tcrf.net/Gran_Turismo_4/Regional_Differences)."
+   },
+   {
+    "period": "2007-2013",
+    "title": "PlayStation 3 and PSP",
+    "text": "GT5 Prologue previewed the PS3 game (https://gamespot.com/reviews/gran-turismo-5-prologue-review/1900-6189319/), the PSP game dropped the career (https://www.engadget.com/2009-10-01-review-gran-turismo-psp.html), and GT5 and GT6 grew to over 1,000 cars with online play that closed in 2014 and 2018 (https://tcrf.net/Gran_Turismo_5/Online_Features); (https://gtplanet.net/polyphony-digital-announces-gt6-end-online-services-march-28-2018)."
+   },
+   {
+    "period": "2017-2026",
+    "title": "Online era",
+    "text": "GT Sport centred on online racing and lost it in January 2024 (https://www.pushsquare.com/news/2023/09/chequered-flag-for-gran-turismo-sport-as-online-services-shut-down-in-january-2024); GT7 restored the classic career and keeps receiving updates, including the Sophy AI and the Spec III update (https://www.gtplanet.net/?p=129297); (https://blog.playstation.com/?p=412612)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1594,
+   "why": "The first game sets up the license-and-garage loop the whole series refines; it is short enough to finish before GT2's much larger list."
+  },
+  "games": [
+   {
+    "game_id": 1594,
+    "best": {
+     "name": "Gran Turismo (PS1, North American release)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "Gran Turismo (1997) is the game that turned the PlayStation into a driving-simulator platform: a Simulation (Gran Turismo) mode where you earn licenses, buy used and new Japanese, European and American cars, tune them and climb a ladder of cup races, plus a quick Arcade mode. It only exists on the original PlayStation disc; no remaster or PS Plus Classics release was listed in a 2022 survey of the catalogue (https://racinggames.gg/article/every-racing-game-on-playstation-plus-premium). The real choice is between regions. The Japanese release has an original soundtrack and longer car descriptions, while the Western versions swap in a licensed rock soundtrack, change the dealer lineups (Aston Martin and Chevrolet in place of Subaru and Toyota at the start), adjust prices and add jumps and a faster performance multiplier to Arcade mode (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences). Among the Western versions, the North American one includes license-test demonstrations for every test, and the European one adds a Replay Theatre option and a partial music test (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences). For an English-speaking first run the North American release is the safest pick.",
+    "pros": [
+     "The license tests teach braking points and racing lines that the whole series builds on.",
+     "A used-car market with cheap Japanese hatchbacks makes the early game a real climb."
+    ],
+    "cons": [
+     "The car list is small next to the sequels, and many tracks return in later games.",
+     "No rally or endurance variety beyond the cup ladder; later games add much more to do."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo (PS1, North American release)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "English text and imperial units, license-test demonstrations for every test, licensed soundtrack (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences)"
+      ],
+      "cons": [
+       "Japanese-only cars such as the CR-X del Sol VGi and SiR are gone from the showrooms (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences)"
+      ],
+      "verdict": "The version to play in English.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo (PS1, European release)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Adds a Replay Theatre option on the title screen and a partial music test (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences).",
+       "Metric units."
+      ],
+      "cons": [
+       "Same cut Japanese cars as the US release (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences).",
+       "Whether its 50Hz output changes game speed was not confirmed."
+      ],
+      "verdict": "Fine if that is the copy at hand; no content reason to prefer it.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo (PS1, Japanese release)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Original Japanese soundtrack, three-page car descriptions and the full Japanese dealer lineup (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences)"
+      ],
+      "cons": [
+       "Japanese text throughout; no automatic save loading at startup (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences)"
+      ],
+      "verdict": "For players who read Japanese or want the original soundtrack.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The Arcade mode in Western versions runs faster than the Japanese one, so lap times there do not carry over between regions (https://tcrf.net/Gran_Turismo_(PlayStation)/Regional_Differences)."
+    ]
+   },
+   {
+    "game_id": 1597,
+    "best": {
+     "name": "Gran Turismo 2 (PS1, North American release, version 1.1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "Gran Turismo 2 (1999) scales the first game up to nearly 650 cars and 27 tracks, adds rally events, and splits Arcade and Simulation modes onto two parts of the package (https://en.wikipedia.org/wiki/Gran_Turismo_2). It is still the largest PS1 racing game and, like the first, was never remastered or added to the PS Plus Classics catalogue as of a 2022 survey (https://racinggames.gg/article/every-racing-game-on-playstation-plus-premium). Its known flaw is that 100% completion is impossible: the game counts 223 events, but only 219 can be played, because two races were meant for the European release only and two were disabled (https://en.wikipedia.org/wiki/Gran_Turismo_2). The first North American printing (1.0) has extra bugs, including Endurance races that field cars from other events or over the power limit and a Muscle Car Cup license requirement error that version 1.1 fixed (https://tcrf.net/Bugs:Gran_Turismo_2). A later North American printing is the version to look for; the European release gets the two extra races.",
+    "pros": [
+     "Close to 650 cars, from kei cars to Le Mans prototypes, with a full tuning shop.",
+     "Rally events and many more cup series than the first game."
+    ],
+    "cons": [
+     "100% completion cannot be reached in any version (https://en.wikipedia.org/wiki/Gran_Turismo_2).",
+     "Rally mode is weaker than the circuit racing (https://en.wikipedia.org/wiki/Gran_Turismo_2)."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo 2 (PS1, North American release, version 1.1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Fixes the Muscle Car Cup license error of the first printing (https://tcrf.net/Bugs:Gran_Turismo_2)."
+      ],
+      "cons": [
+       "Lacks the two European-only races (https://en.wikipedia.org/wiki/Gran_Turismo_2).",
+       "Some bugs remain, such as an IB-4 license demo that leaves the track (https://tcrf.net/Bugs:Gran_Turismo_2)."
+      ],
+      "verdict": "The version to play in English if you can identify a later printing.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo 2 (PS1, European release)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Includes two races missing from the other releases (https://en.wikipedia.org/wiki/Gran_Turismo_2)."
+      ],
+      "cons": [
+       "Released later, January 2000 (https://en.wikipedia.org/wiki/Gran_Turismo_2).",
+       "Effect of 50Hz output on speed and frame rate not confirmed."
+      ],
+      "verdict": "A good choice for the extra content; still not 100% completable.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo 2 (PS1, North American release, version 1.0)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Endurance races with mismatched or over-powered AI cars and a wrong license requirement in the Muscle Car Cup (https://tcrf.net/Bugs:Gran_Turismo_2)."
+      ],
+      "verdict": "Playable, but a later printing is better.",
+      "avoid": "The first printing has event bugs that make some races unfair; the 1.1 printing fixes at least one (https://tcrf.net/Bugs:Gran_Turismo_2)."
+     },
+     {
+      "name": "Gran Turismo 2 (PS1, Japanese release)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Japanese original; its version 1.1 fixed the Italian Nationals demo bug (https://tcrf.net/Bugs:Gran_Turismo_2)."
+      ],
+      "cons": [
+       "Japanese text; early printings share the Tahiti Maze AI and garage bugs (https://tcrf.net/Bugs:Gran_Turismo_2)."
+      ],
+      "verdict": "Only for Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Do not chase 100%: the completion counter stops short in every version because four of the counted events cannot be played (https://en.wikipedia.org/wiki/Gran_Turismo_2).",
+     "Avoid filling the Maximum Speed Test record list on early Japanese and American discs: a ninth record can overwrite garage data (https://tcrf.net/Bugs:Gran_Turismo_2)."
+    ]
+   },
+   {
+    "game_id": 1600,
+    "best": {
+     "name": "Gran Turismo 3: A-Spec (PS2, North American release)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Gran Turismo 3: A-Spec (2001) moved the series to PS2 with a much sharper look and cut the roster to about 180 cars over 19 courses, trading quantity for detail (https://en.wikipedia.org/wiki/Gran_Turismo_3:_A-Spec). It is a PS2-only game with no later re-release. The Japanese and North American versions include six unlicensed Formula One cars, while the PAL release has only two (Polyphony 001 and 002) and drops some hidden cars that are in the NTSC code (https://en.wikipedia.org/wiki/Gran_Turismo_3:_A-Spec). A timed test by Spong found no speed difference between a PAL and a Japanese copy (https://spong.com/article/1954/Gran-Turismo-3-PAL-Vs-NTSC-Head-to-Head), so the NTSC-U version wins on content rather than speed.",
+    "pros": [
+     "The jump in presentation made it the PS2's showcase racer.",
+     "A tighter car list where each car is detailed and distinct."
+    ],
+    "cons": [
+     "About 180 cars, far fewer than Gran Turismo 2 (https://en.wikipedia.org/wiki/Gran_Turismo_3:_A-Spec).",
+     "The championship structure is short next to GT4's."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo 3: A-Spec (PS2, North American release)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "All six Formula One cars and the hidden cars in the code (https://en.wikipedia.org/wiki/Gran_Turismo_3:_A-Spec)."
+      ],
+      "cons": [
+       "Simulation Mode name instead of Gran Turismo Mode is the only cosmetic change (https://en.wikipedia.org/wiki/Gran_Turismo_3:_A-Spec)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo 3: A-Spec (PS2, European release)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Same game speed as the Japanese version in a timed test (https://spong.com/article/1954/Gran-Turismo-3-PAL-Vs-NTSC-Head-to-Head)."
+      ],
+      "cons": [
+       "Only two Formula One cars, and hidden cars omitted (https://en.wikipedia.org/wiki/Gran_Turismo_3:_A-Spec)."
+      ],
+      "verdict": "Acceptable, with a few cars fewer.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo 3: A-Spec (PS2, Japanese release)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The full car set, released first (https://en.wikipedia.org/wiki/Gran_Turismo_3:_A-Spec)."
+      ],
+      "cons": [
+       "Japanese text."
+      ],
+      "verdict": "For Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 22061,
+    "best": {
+     "name": "Gran Turismo Concept: 2002 Tokyo-Geneva (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Gran Turismo Concept was a short PS2 release built on GT3 that showcased motor-show concept cars over six tracks. It came out as 2001 Tokyo (Japan and Southeast Asia), 2002 Tokyo-Seoul (South Korea, adding Hyundai) and 2002 Tokyo-Geneva (Europe), and never in North America (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept). Tokyo-Geneva has the most cars, as it includes the Tokyo-Seoul cars plus Geneva show models (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept). It is a curiosity next to GT3 and GT4.",
+    "pros": [
+     "Concept cars that rarely appear elsewhere in the series."
+    ],
+    "cons": [
+     "Only six tracks (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept).",
+     "A short game built on GT3."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo Concept: 2002 Tokyo-Geneva (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The largest car list of the Concept releases (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept)."
+      ],
+      "cons": [
+       "Europe and Southeast Asia only (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept)."
+      ],
+      "verdict": "The Concept edition to get.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo Concept: 2002 Tokyo-Seoul (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Introduced Hyundai to the series (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept)."
+      ],
+      "cons": [
+       "Korea only, and a subset of Tokyo-Geneva's cars (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept)."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo Concept: 2001 Tokyo (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The first edition (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept)."
+      ],
+      "cons": [
+       "The smallest car list; Japan and Southeast Asia only (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept)."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A short spin-off of GT3 with six tracks; GT3 and GT4 cover everything it does.",
+    "requires": null,
+    "fun_facts": [
+     "Finishing Concept awarded a GT3 save with every license and 10,000,000 credits, usable with the 2001 Tokyo and 2002 Tokyo-Geneva PAL versions (https://gran-turismo.fandom.com/wiki/Gran_Turismo_Concept)."
+    ]
+   },
+   {
+    "game_id": 1604,
+    "best": {
+     "name": "Gran Turismo 4 Prologue (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Gran Turismo 4 Prologue (December 2003) was a paid preview of GT4, centred on a driving school of sorts (https://www.gran-turismo.com/gb/products/gt4p). Everything in it is in Gran Turismo 4.",
+    "pros": [
+     "An early look at GT4's physics and tracks."
+    ],
+    "cons": [
+     "A small preview superseded by the full game."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo 4 Prologue (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A preview disc; Gran Turismo 4 contains all of it.",
+    "requires": null
+   },
+   {
+    "game_id": 1601,
+    "best": {
+     "name": "Gran Turismo 4 (PS2, North American release)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Gran Turismo 4 (2004) is the series' high point on PS2: a huge car list spanning a century of road cars, B-Spec mode where you manage an AI driver, and a long event list. The Japanese release came first; the Western versions added thirteen cars (Jaguar XJR-9, Peugeot 905, Chrysler 300C and others) and brands such as Chaparral and Lexus, and give the black Formula GT for 100% completion (https://tcrf.net/Gran_Turismo_4/Regional_Differences). The NTSC versions have 480p and 1080i output; the PAL version disables both, and forcing them makes it run 20% fast because it lacks delta timing (https://tcrf.net/Gran_Turismo_4/Regional_Differences). The North American release also lacks a few region-specific cars (Vauxhall is PAL-only, the Esso Supra is missing) and has the smallest soundtrack, 65 songs against PAL's 97 and Japan's 100 (https://tcrf.net/Gran_Turismo_4/Regional_Differences). Progressive-scan output is the decisive difference, so the North American release is the version to play.",
+    "pros": [
+     "A car list that spans a century of road cars, from early classics to 2000s supercars.",
+     "B-Spec mode lets you run endurance races as a team manager."
+    ],
+    "cons": [
+     "Endurance events of up to 24 hours demand huge time investments.",
+     "AI drivers follow fixed lines and rarely race you."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo 4 (PS2, North American release)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "480p and 1080i output (https://tcrf.net/Gran_Turismo_4/Regional_Differences); (https://wiki.pcsx2.net/GT4).",
+       "Thirteen cars the original Japanese release lacks, and the Formula GT 100% prize (https://tcrf.net/Gran_Turismo_4/Regional_Differences)."
+      ],
+      "cons": [
+       "65 songs, fewer than the other regions; Esso Supra missing (https://tcrf.net/Gran_Turismo_4/Regional_Differences)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo 4 (PS2, European release)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "97-song soundtrack and Vauxhall cars (https://tcrf.net/Gran_Turismo_4/Regional_Differences)."
+      ],
+      "cons": [
+       "No 480p or 1080i, and reports of a blurrier image under emulation (https://tcrf.net/Gran_Turismo_4/Regional_Differences); (https://wiki.pcsx2.net/GT4)."
+      ],
+      "verdict": "Only if the content differences matter more than image quality.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo 4 (PS2, Japanese release)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Car descriptions and a 100-song soundtrack; 16:9 on by default (https://tcrf.net/Gran_Turismo_4/Regional_Differences)."
+      ],
+      "cons": [
+       "Thirteen fewer cars and no Chaparral, Lexus, HPA or Proto Motors; harder emulation (https://tcrf.net/Gran_Turismo_4/Regional_Differences); (https://wiki.pcsx2.net/GT4)."
+      ],
+      "verdict": "For Japanese readers.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Under the PCSX2 emulator, the North American disc has the most positive compatibility reports and the 480p mode that removes interlacing (https://wiki.pcsx2.net/GT4)."
+    ]
+   },
+   {
+    "game_id": 1599,
+    "best": {
+     "name": "Gran Turismo 5 Prologue (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Gran Turismo 5 Prologue (2007) was a paid preview of GT5 with about 70 cars and six tracks, no damage and a basic online mode; GameSpot called it poor value at its price (https://gamespot.com/reviews/gran-turismo-5-prologue-review/1900-6189319/).",
+    "pros": [
+     "The first look at the PS3 physics."
+    ],
+    "cons": [
+     "A small preview superseded by GT5 (https://gamespot.com/reviews/gran-turismo-5-prologue-review/1900-6189319/)."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo 5 Prologue (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A preview; Gran Turismo 5 replaces it.",
+    "requires": null
+   },
+   {
+    "game_id": 20426,
+    "best": {
+     "name": "Gran Turismo (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Gran Turismo for PSP (2009) brings around 800 cars to a handheld but drops the career mode: no license-based progression and no performance upgrades, only small setting adjustments (https://www.engadget.com/2009-10-01-review-gran-turismo-psp.html). Engadget called it one step forward and two steps back (https://www.engadget.com/2009-10-01-review-gran-turismo-psp.html).",
+    "pros": [
+     "A huge car list in a portable game (https://www.engadget.com/2009-10-01-review-gran-turismo-psp.html)."
+    ],
+    "cons": [
+     "No career mode and no parts upgrades (https://www.engadget.com/2009-10-01-review-gran-turismo-psp.html)."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "Without a career mode it offers little beyond free driving; GT4 and GT7 are fuller games.",
+    "requires": null
+   },
+   {
+    "game_id": 1602,
+    "best": {
+     "name": "Gran Turismo 5 XL Edition (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Gran Turismo 5 (2010) brought the series to PS3 with over 1,000 cars, rally, karting, NASCAR and a Course Maker (https://blog.playstation.com/2012/01/06/gran-turismo-5-xl-edition-hits-this-month-for-39-99/). Its online services ended on 30 May 2014, taking with them online lobbies, Seasonal Events, the online dealership, login bonuses and every DLC pack, which can no longer be bought normally (https://tcrf.net/Gran_Turismo_5/Online_Features). The offline career still works. The XL Edition (2012) puts every free update through Spec 2.0 on the disc, so it needs no patching, and came with a voucher for the DLC packs (https://blog.playstation.com/2012/01/06/gran-turismo-5-xl-edition-hits-this-month-for-39-99/), which is the reason to choose it.",
+    "pros": [
+     "A massive car list and many disciplines, from karts to NASCAR.",
+     "More than 70 track layouts on the disc (https://blog.playstation.com/2012/01/06/gran-turismo-5-xl-edition-hits-this-month-for-39-99/)."
+    ],
+    "cons": [
+     "Online features and DLC are gone (https://tcrf.net/Gran_Turismo_5/Online_Features)."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo 5 XL Edition (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Every free update through Spec 2.0 on the disc (https://blog.playstation.com/2012/01/06/gran-turismo-5-xl-edition-hits-this-month-for-39-99/)."
+      ],
+      "cons": [
+       "Whether its DLC voucher can still be redeemed is doubtful now that DLC sales have ended (https://tcrf.net/Gran_Turismo_5/Online_Features)."
+      ],
+      "verdict": "The version to get.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo 5 (PS3, 2010)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The same game once patched."
+      ],
+      "cons": [
+       "Needs updates from Sony's servers to reach Spec 2.0; the online features and DLC are gone (https://tcrf.net/Gran_Turismo_5/Online_Features)."
+      ],
+      "verdict": "Fine if already patched; otherwise the XL Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "The Speed Test mode came in a DLC pack that can no longer be bought (https://tcrf.net/Gran_Turismo_5/Online_Features)."
+    ]
+   },
+   {
+    "game_id": 7316,
+    "best": {
+     "name": "Gran Turismo 6 (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Gran Turismo 6 (2013) refined GT5's physics on PS3. Its DLC stopped being distributed on 31 January 2018 and its online services (Seasonal Events, Community, Open Lobby and Quick Match) ended on 28 March 2018; the offline portions can still be played (https://gtplanet.net/polyphony-digital-announces-gt6-end-online-services-march-28-2018). It was only ever released on PS3.",
+    "pros": [
+     "Better tyre and suspension physics than GT5."
+    ],
+    "cons": [
+     "Seasonal Events and online racing are gone (https://gtplanet.net/polyphony-digital-announces-gt6-end-online-services-march-28-2018).",
+     "Like GT5, it mixes detailed and older low-detail cars."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo 6 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 14363,
+    "best": {
+     "name": "Gran Turismo Sport (PS4)",
+     "platforms": [
+      "PS4"
+     ]
+    },
+    "why": "Gran Turismo Sport (2017) was built around online, FIA-backed Sport mode races, with a small offline campaign. Its online services ended on 31 January 2024, removing Sport mode, Open Lobby, the Community features and online trophies (https://www.pushsquare.com/news/2023/09/chequered-flag-for-gran-turismo-sport-as-online-services-shut-down-in-january-2024). A final update lets the offline game save locally, so missions and the campaign remain playable with previously bought DLC, but shared liveries are removed (https://www.thedrive.com/news/why-gran-turismo-sports-final-update-bodes-well-for-gt7s-preservation). It was delisted from the PS Store around January 2024; owners can still redownload it (https://sg.news.yahoo.com/gran-turismo-sport-gets-delisted-155041997.html).",
+    "pros": [
+     "Its driving school and mission challenges still work offline (https://www.thedrive.com/news/why-gran-turismo-sports-final-update-bodes-well-for-gt7s-preservation)."
+    ],
+    "cons": [
+     "The online Sport mode, the heart of the game, is gone (https://www.pushsquare.com/news/2023/09/chequered-flag-for-gran-turismo-sport-as-online-services-shut-down-in-january-2024).",
+     "A small car list next to GT7."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo Sport (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Offline progress saves locally after the final update (https://www.thedrive.com/news/why-gran-turismo-sports-final-update-bodes-well-for-gt7s-preservation)."
+      ],
+      "cons": [
+       "No longer sold digitally (https://sg.news.yahoo.com/gran-turismo-sport-gets-delisted-155041997.html).",
+       "PS VR support was limited to one-on-one races against the AI (https://uploadvr.com/gran-turismo-7-ps5-pro-patch-ps-vr2)."
+      ],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "With its online Sport mode closed, what remains is a short offline campaign that GT7 covers in far more depth.",
+    "requires": null
+   },
+   {
+    "game_id": 101006,
+    "best": {
+     "name": "Gran Turismo 7 (PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "Gran Turismo 7 (2022) brings back the classic career (used cars, tuning, licenses, a Café that guides you through menu books of events) on top of GT Sport's online racing, and has been updated for years since launch. Spec II (November 2023) added cars, the Lake Louise ice track, a Master License and the GT Sophy AI, which is PS5-only along with four-player split screen (https://www.gtplanet.net/?p=129297). Spec III (December 2025) added cars, Yas Marina and Gilles-Villeneuve, alongside the paid Power Pack of 50 race weekends against Sophy 3.0 (https://blog.playstation.com/?p=412612), and update 1.69 continued in April 2026 (https://blog.playstation.com/?p=417762). PS VR2 support and PS5 Pro enhancements are on PS5 (https://uploadvr.com/gran-turismo-7-ps5-pro-patch-ps-vr2). Note that the game needs an internet connection even for single-player career play; a 2022 outage made it unplayable for about 30 hours (https://www.tomsguide.com/news/gran-turismo-7-maintenance); (https://www.pushsquare.com/news/2021/09/gran_turismo_7s_ps5_ps4_campaign_requires_an_online_connection).",
+    "pros": [
+     "The most complete career in the series, with the Café menu books leading you through car history.",
+     "Years of free updates have added cars, tracks and the Sophy AI (https://www.gtplanet.net/?p=129297); (https://blog.playstation.com/?p=412612)."
+    ],
+    "cons": [
+     "The campaign requires an online connection (https://www.pushsquare.com/news/2021/09/gran_turismo_7s_ps5_ps4_campaign_requires_an_online_connection).",
+     "Credit payouts are tight next to the prices of rare cars."
+    ],
+    "versions": [
+     {
+      "name": "Gran Turismo 7 (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Loads a race in about 1.5 seconds against about 42 on a base PS4 (https://www.pushsquare.com/news/2022/03/gran-turismo-7-load-times-are-dramatically-different-between-ps5-and-ps4).",
+       "GT Sophy races and four-player split screen are PS5-only (https://www.gtplanet.net/?p=129297).",
+       "PS VR2 support and PS5 Pro enhancements (https://uploadvr.com/gran-turismo-7-ps5-pro-patch-ps-vr2)."
+      ],
+      "cons": [
+       "Always-online requirement (https://www.tomsguide.com/news/gran-turismo-7-maintenance)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Gran Turismo 7 (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Same career, cars and updates (Spec II reached PS4 too) (https://www.gtplanet.net/?p=129297)."
+      ],
+      "cons": [
+       "Loads of around 37 to 42 seconds (https://www.pushsquare.com/news/2022/03/gran-turismo-7-load-times-are-dramatically-different-between-ps5-and-ps4).",
+       "No Sophy races or four-player split screen (https://www.gtplanet.net/?p=129297)."
+      ],
+      "verdict": "Only if you do not have a PS5.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": "An internet connection for the career, Café and Livery Editor (https://www.pushsquare.com/news/2021/09/gran_turismo_7s_ps5_ps4_campaign_requires_an_online_connection); PS Plus for online multiplayer (https://www.playstation.com/games/gran-turismo-7/my-first-gran-turismo).",
+    "tips": [
+     "Race the GT Sophy events once Spec II is installed: they can pay up to four times the normal reward (https://www.gtplanet.net/?p=129297).",
+     "Try My First Gran Turismo first if you are new: its cars transfer to GT7 (https://www.playstation.com/games/gran-turismo-7/my-first-gran-turismo)."
+    ]
+   },
+   {
+    "game_id": 324502,
+    "best": {
+     "name": "My First Gran Turismo (PS5)",
+     "platforms": [
+      "PS5"
+     ]
+    },
+    "why": "My First Gran Turismo (December 2024) is a free PS4 and PS5 introduction built on GT7: 18 cars, three tracks, races, time trials and license tests, about two hours of play (https://www.playstation.com/games/gran-turismo-7/my-first-gran-turismo). It needs no internet connection except for leaderboards, and its progress and cars carry over to GT7 (https://www.playstation.com/games/gran-turismo-7/my-first-gran-turismo).",
+    "pros": [
+     "Free, and works offline (https://www.playstation.com/games/gran-turismo-7/my-first-gran-turismo)."
+    ],
+    "cons": [
+     "About two hours of content (https://www.playstation.com/games/gran-turismo-7/my-first-gran-turismo)."
+    ],
+    "versions": [
+     {
+      "name": "My First Gran Turismo (PS5)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "PS5 Pro enhanced, optional PS VR2 (https://www.playstation.com/games/gran-turismo-7/my-first-gran-turismo)."
+      ],
+      "cons": [],
+      "verdict": "The version to play on PS5.",
+      "avoid": null
+     },
+     {
+      "name": "My First Gran Turismo (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The same content (https://www.playstation.com/games/gran-turismo-7/my-first-gran-turismo)."
+      ],
+      "cons": [],
+      "verdict": "For PS4.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Each main game adds something you feel more coming from the one before: GT2 multiplies the cars and adds rally, GT3 makes the jump to detailed PS2 graphics, GT4 adds historic cars and B-Spec, GT5 and GT6 add karts, NASCAR and better physics, and GT7 gathers it all into the Café's guided tour of car history. GT Sport is left out because its online core has closed.",
+    "why": "The main games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 1594,
+      "note": "North American release."
+     },
+     {
+      "game_id": 1597,
+      "note": "Later North American printing; ignore 100%."
+     },
+     {
+      "game_id": 1600,
+      "note": null
+     },
+     {
+      "game_id": 1601,
+      "note": "North American release for 480p."
+     },
+     {
+      "game_id": 1602,
+      "note": "XL Edition; offline only now."
+     },
+     {
+      "game_id": 7316,
+      "note": "Offline only now."
+     },
+     {
+      "game_id": 101006,
+      "note": "PS5; needs internet."
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Modern first",
+    "why": "For players who want to start with today's game: the free introduction, then GT7, then GT4 as the best of the older entries.",
+    "games": [
+     {
+      "game_id": 324502,
+      "note": "Free; cars transfer to GT7."
+     },
+     {
+      "game_id": 101006,
+      "note": null
+     },
+     {
+      "game_id": 1601,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "No Gran Turismo game before GT7 is sold digitally today in a form verified for this guide: the PS1 and PS2 games need original discs, and GT Sport was delisted (https://racinggames.gg/article/every-racing-game-on-playstation-plus-premium); (https://sg.news.yahoo.com/gran-turismo-sport-gets-delisted-155041997.html)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the PAL versions of GT1 and GT2 run at reduced speed or frame rate at 50Hz was not confirmed (a test on GT3 found no speed difference).",
+   "Whether any Gran Turismo game has been added to the PS Plus Classics catalogue since 2022 was not checked beyond a 2022 article.",
+   "Which GT2 North American printings (for example Greatest Hits) correspond to version 1.1 was not confirmed.",
+   "Whether GT7 Arcade mode works offline, and whether the PS VR2 mode covers the whole game, was not confirmed.",
+   "Whether the GT5 XL Edition DLC voucher can still be redeemed after the 2014 shutdown was not confirmed.",
+   "Gran Turismo HD Concept (2006) was not covered: its page could not be fetched. The Wikipedia pages on Gran Turismo Concept and the PSP game could not be fetched either.",
+   "Whether the PSP game is available digitally or on PS Vita today was not checked."
+  ]
+ }
+]
