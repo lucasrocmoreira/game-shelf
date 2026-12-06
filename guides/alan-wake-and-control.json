@@ -1,0 +1,440 @@
+[
+ {
+  "format": 2,
+  "id": -2404486,
+  "franchise": "Alan Wake & Control",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Remedy Entertainment's Alan Wake and Control games share one fictional world, the Remedy Connected Universe. Alan Wake (2010) and its spin-off American Nightmare follow a horror writer whose fiction comes true; Control (2019) takes place in the Federal Bureau of Control, which investigates such events, and its AWE expansion links the two; Alan Wake II (2023) brings both threads together (https://www.creativebloq.com/3d/video-game-design/gamers-are-stunned-by-the-ray-tracing-in-alan-wake-2-the-lake-house); (https://gamespot.com/articles/control-ps5-and-xbox-series-x-s-update-offers-60fps-or-ray-tracing-in-february/1100-6485668/). FBC: Firebreak (2025) is a co-op spin-off that did not sell as hoped (https://www.pcgamer.com/games/fps/remedy-is-unsatisfied-by-poor-sales-of-fbc-firebreak-and-a-tiny-pc-playerbase-but-says-despite-the-rocky-launch-we-believe-we-have-a-solid-game-to-build-on).",
+  "evolution": [
+   {
+    "period": "2010-2012",
+    "title": "Bright Falls",
+    "text": "Alan Wake mixed TV-style episodes with flashlight combat on Xbox 360, followed by the arcade-style American Nightmare and a 2012 PC port (https://store.steampowered.com/app/202750); (https://gameinformer.com/2018/10/25/alan-wake-returns-to-pc-after-microsoft-renegotiates-music-licenses)."
+   },
+   {
+    "period": "2019-2020",
+    "title": "The Oldest House",
+    "text": "Control moved to a telekinetic shooter in a shifting government building; its AWE expansion connected it to Alan Wake (https://pushsquare.com/reviews/ps5/control_ultimate_edition)."
+   },
+   {
+    "period": "2021-2022",
+    "title": "Remaster and current generation",
+    "text": "Control Ultimate Edition reached PS5 and Xbox Series (https://gamespot.com/articles/control-ps5-and-xbox-series-x-s-update-offers-60fps-or-ray-tracing-in-february/1100-6485668/), and Alan Wake Remastered came out, reaching Switch in 2022 (https://www.tomsguide.com/reviews/alan-wake-remastered); (https://nintendolife.com/reviews/switch-eshop/alan-wake-remastered)."
+   },
+   {
+    "period": "2023-2025",
+    "title": "Alan Wake II and Firebreak",
+    "text": "Alan Wake II turned to survival horror and got two expansions (https://www.creativebloq.com/3d/video-game-design/gamers-are-stunned-by-the-ray-tracing-in-alan-wake-2-the-lake-house); FBC: Firebreak followed as a co-op spin-off (https://www.pcgamer.com/games/fps/remedy-is-unsatisfied-by-poor-sales-of-fbc-firebreak-and-a-tiny-pc-playerbase-but-says-despite-the-rocky-launch-we-believe-we-have-a-solid-game-to-build-on)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1062,
+   "why": "Everything that follows builds on Alan Wake, and the remaster includes its two add-ons."
+  },
+  "games": [
+   {
+    "game_id": 1062,
+    "best": {
+     "name": "Alan Wake Remastered (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Alan Wake (2010) is a horror thriller told like a TV series: a bestselling writer searches for his missing wife in the town of Bright Falls, Washington, and finds the pages of a horror novel he does not remember writing coming true. In play it is a third-person shooter where you burn the darkness off possessed Taken with a flashlight before shooting them. It came out on Xbox 360, then on PC in 2012; the PC version was pulled in 2017 when music licences expired and returned in 2018 on Steam and GOG (https://gameinformer.com/2018/10/25/alan-wake-returns-to-pc-after-microsoft-renegotiates-music-licenses); (https://www.gematsu.com/2018/10/alan-wake-relisted-on-steam). Alan Wake Remastered (2021) by d3t rebuilt the character models and lighting at up to 4K, and includes both add-on episodes and a director's commentary (https://resetera.com/threads/digital-foundry-alan-wake-remaster-ps5-vs-xbox-series-x-s-compared-to-xbox-360-original.498834/); (https://www.tomsguide.com/reviews/alan-wake-remastered). It came to Switch in 2022, where it looks closer to the Xbox 360 original (https://purexbox.com/news/2022/10/alan-wakes-nintendo-switch-launch-highlights-the-xbox-360s-brilliance). The remaster on PS5, Xbox Series or PC is the version to play.",
+    "pros": [
+     "Bright Falls' small-town Pacific Northwest atmosphere, with licensed songs closing each episode.",
+     "The flashlight mechanic gives every fight a clear rhythm."
+    ],
+    "cons": [
+     "Combat repeats the same encounters in forests at night for most of the game.",
+     "The story's ending leaves much for the sequel."
+    ],
+    "versions": [
+     {
+      "name": "Alan Wake Remastered (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Rebuilt character models, higher detail and 4K output, compared directly with the Xbox 360 original by Digital Foundry (https://resetera.com/threads/digital-foundry-alan-wake-remaster-ps5-vs-xbox-series-x-s-compared-to-xbox-360-original.498834/); (https://www.notebookcheck.net/Alan-Wake-Remastered-review-video-shows-the-graphical-improvements-on-PS5-and-Xbox-Series-X-S.571810.0.html).",
+       "Includes both story add-ons, The Signal and The Writer, plus a developer commentary (https://www.tomsguide.com/reviews/alan-wake-remastered)."
+      ],
+      "cons": [
+       "On PC it is sold through the Epic Games Store (https://www.epicgames.com/help/alan-wake-remastered-c-36294312/technical-support-c-39065013/alan-wake-remastered-technical-details-a23175464)."
+      ],
+      "verdict": "The version to play: the complete game with the best image quality.",
+      "avoid": null
+     },
+     {
+      "name": "Alan Wake Remastered (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the current-generation remaster."
+      ],
+      "cons": [
+       "Lower resolution than the PS5 and Xbox Series versions."
+      ],
+      "verdict": "Fine on older consoles.",
+      "avoid": null
+     },
+     {
+      "name": "Alan Wake Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The complete remaster in portable form, released in October 2022 (https://nintendolife.com/reviews/switch-eshop/alan-wake-remastered)."
+      ],
+      "cons": [
+       "Pure Xbox's comparison argued it looks closer to the 2010 Xbox 360 game than to the other remaster versions (https://purexbox.com/news/2022/10/alan-wakes-nintendo-switch-launch-highlights-the-xbox-360s-brilliance)."
+      ],
+      "verdict": "Only for playing on the go.",
+      "avoid": null
+     },
+     {
+      "name": "Alan Wake (2012, PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Higher resolutions than the Xbox 360 original, and back on Steam and GOG since 2018 after music licences were renegotiated (https://www.gematsu.com/2018/10/alan-wake-relisted-on-steam); (https://gameinformer.com/2018/10/25/alan-wake-returns-to-pc-after-microsoft-renegotiates-music-licenses); (https://www.pcgamer.com/alan-wake-is-back-on-steam-and-its-on-sale-too)."
+      ],
+      "cons": [
+       "Older character models and textures than the remaster."
+      ],
+      "verdict": "A cheap way to play on PC if you prefer Steam or GOG to the Epic store.",
+      "avoid": null
+     },
+     {
+      "name": "Alan Wake (2010, Xbox 360)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Playable on Xbox One and Xbox Series through backward compatibility (https://www.gamesradar.com/alan-wake-now-backwards-compatible-xbox-one)."
+      ],
+      "cons": [
+       "Low resolution next to the remaster (https://resetera.com/threads/digital-foundry-alan-wake-remaster-ps5-vs-xbox-series-x-s-compared-to-xbox-360-original.498834/).",
+       "The two add-ons were separate downloads."
+      ],
+      "verdict": "Superseded by the remaster.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Manuscript pages scattered through the levels add a lot of the story, some describing events before they happen; look off the main path."
+    ],
+    "fun_facts": [
+     "The PC version disappeared from stores in 2017 because licences for its songs ran out, and returned in 2018 after Microsoft renegotiated them (https://gameinformer.com/2018/10/25/alan-wake-returns-to-pc-after-microsoft-renegotiates-music-licenses)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 2602,
+    "best": {
+     "name": "Alan Wake's American Nightmare (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "A shorter, standalone follow-up released in 2012 on Xbox Live Arcade and PC (https://store.steampowered.com/app/202750). Alan is trapped inside an episode of Night Springs, his in-universe Twilight Zone, and faces his double Mr. Scratch in an Arizona desert town, repeating the same day three times with changes. It is more action-heavy than the first game and adds a wave-based Arcade Action mode (https://www.gamesradar.com/alan-wakes-american-nightmare-review/). It was not included in Alan Wake Remastered, so the PC version on Steam is the best way to play it today.",
+    "pros": [
+     "Mr. Scratch is a memorable villain, and he matters in Alan Wake II.",
+     "The Arcade Action mode is a good score-chasing extra."
+    ],
+    "cons": [
+     "The time loop structure replays the same three areas.",
+     "Less atmosphere than the first game."
+    ],
+    "versions": [
+     {
+      "name": "Alan Wake's American Nightmare (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Still sold on Steam, at higher resolutions than the Xbox 360 release (https://store.steampowered.com/app/202750)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Alan Wake's American Nightmare (Xbox 360)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Still listed on the Microsoft Store and playable on later Xbox consoles (https://www.microsoft.com//p/Alan-Wakes-American-Nightmare/BW08NW03FX4R)."
+      ],
+      "cons": [
+       "Xbox 360 resolution."
+      ],
+      "verdict": "Fine on an Xbox.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 103329,
+    "best": {
+     "name": "Control Ultimate Edition (PS5, Xbox Series)",
+     "platforms": [
+      "PS5",
+      "Xbox Series"
+     ]
+    },
+    "why": "Control (2019) sends Jesse Faden into the Oldest House, the shifting brutalist headquarters of the Federal Bureau of Control, in search of her brother, and makes her Director on her first day. It is a third-person shooter where telekinesis, levitation and a shape-changing Service Weapon combine, in a semi-open building that rewards backtracking. Its 2020 expansions, The Foundation and AWE, are included in the Ultimate Edition; AWE ties it to Alan Wake. The PS5 and Xbox Series versions (2021) let you pick 60fps or ray tracing (https://gamespot.com/articles/control-ps5-and-xbox-series-x-s-update-offers-60fps-or-ray-tracing-in-february/1100-6485668/); (https://pushsquare.com/reviews/ps5/control_ultimate_edition), but publisher 505 Games gave them only to Ultimate Edition buyers, not to owners of the standard PS4 and Xbox One game, which drew criticism (https://techradar.com/news/control-wont-get-the-ps5-or-xbox-series-x-upgrade-treatment-unless-you-buy-its-ultimate-edition); (https://www.destructoid.com/505-games-apologise-but-hold-firm-on-control-next-gen-controversy/). PC has the best ray tracing (https://www.tomsguide.com/news/control-ultimate-edition-on-ps5-looks-incredible-but-its-still-behind-pc); the Switch version is cloud-streamed (https://www.nintendolife.com/reviews/switch-eshop/control_ultimate_edition_-_cloud_version). The Ultimate Edition on PS5 or Xbox Series is the best choice for most, and a high-end PC for those who have one.",
+    "pros": [
+     "Telekinetic combat that tears the scenery apart.",
+     "The Oldest House is one of the most distinctive settings in modern games, and its documents and live-action clips reward reading."
+    ],
+    "cons": [
+     "The map is confusing and checkpoints are far apart.",
+     "Enemy variety is limited."
+    ],
+    "versions": [
+     {
+      "name": "Control Ultimate Edition (PS5, Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Choose between a 60fps performance mode and a 30fps ray tracing mode (https://gamespot.com/articles/control-ps5-and-xbox-series-x-s-update-offers-60fps-or-ray-tracing-in-february/1100-6485668/); (https://pushsquare.com/reviews/ps5/control_ultimate_edition).",
+       "Includes both expansions, The Foundation and AWE."
+      ],
+      "cons": [
+       "Ray tracing is still behind the PC version's (https://www.tomsguide.com/news/control-ultimate-edition-on-ps5-looks-incredible-but-its-still-behind-pc)."
+      ],
+      "verdict": "The version to play for most people.",
+      "avoid": null
+     },
+     {
+      "name": "Control Ultimate Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The fullest ray tracing of any version (https://www.tomsguide.com/news/control-ultimate-edition-on-ps5-looks-incredible-but-its-still-behind-pc)."
+      ],
+      "cons": [
+       "Needs a strong graphics card to run ray tracing at a high frame rate."
+      ],
+      "verdict": "Best on a high-end PC; it can then beat the consoles.",
+      "avoid": null
+     },
+     {
+      "name": "Control (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The same game and expansions."
+      ],
+      "cons": [
+       "Buying the standard edition on last-generation consoles does not unlock the PS5 or Xbox Series version; only the Ultimate Edition does (https://techradar.com/news/control-wont-get-the-ps5-or-xbox-series-x-upgrade-treatment-unless-you-buy-its-ultimate-edition); (https://www.destructoid.com/505-games-apologise-but-hold-firm-on-control-next-gen-controversy/).",
+       "Lower resolution and frame rate than the current-generation versions."
+      ],
+      "verdict": "Buy the Ultimate Edition instead if you might move to a PS5 or Xbox Series.",
+      "avoid": null
+     },
+     {
+      "name": "Control Ultimate Edition: Cloud Version (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Plays the full game on Switch by streaming it from a server (https://www.gematsu.com/2020/10/control-ultimate-edition-cloud-version-now-available-for-switch)."
+      ],
+      "cons": [
+       "Needs a constant, fast internet connection and suffers from streaming latency and compression (https://www.nintendolife.com/reviews/switch-eshop/control_ultimate_edition_-_cloud_version); (https://Gamespot.com/reviews/control-ultimate-edition-cloud-version-review/1900-6417600/)."
+      ],
+      "verdict": "Only if a Switch is your only option.",
+      "avoid": "A streaming version: it cannot be played offline and depends on the service staying online."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Finish the main story before AWE: the expansion assumes you know the ending, and it is the bridge to Alan Wake II."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 185246,
+    "best": {
+     "name": "Alan Wake II (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Alan Wake II (2023) is a survival horror game, a bigger change from the first game's action than the title suggests. Thirteen years after the first game, FBI agent Saga Anderson investigates ritual murders around Bright Falls while Alan tries to write his way out of the Dark Place, a nightmarish New York; you switch between the two. It came out digitally on PS5, Xbox Series and PC, with no last-generation versions. Two expansions followed in 2024: Night Springs, three short episodes, and The Lake House, which ties it closer to Control (https://www.creativebloq.com/3d/video-game-design/gamers-are-stunned-by-the-ray-tracing-in-alan-wake-2-the-lake-house). On base PS5 and Xbox Series the native resolution is low and there is no ray tracing (https://wccftech.com/alan-wake-2-ps5-console-analysis-solid-visual-low-native-resolution-ray-traced-missed/); the PS5 Pro adds a 30fps ray tracing mode and a sharper 60fps mode (https://www.gematsu.com/2024/10/alan-wake-ii-details-ps5-pro-enhancements); (https://www.tweaktown.com/news/100530/alan-wake-2-on-ps5-pro-uses-pssr-to-upscale-from-864p-sub-full-hd-hit-4k-60-fps/index.html); (https://www.tweaktown.com/news/100700/alan-wake-2-with-ray-tracing-will-run-at-30-fps-on-playstation-5-pro/index.html). PC with path tracing looks best (https://www.everyeye.it/notizie/alan-wake-2-come-cava-path-tracing-pc-ce-digital-foundry-681419.html). PC on a strong graphics card is the best version, and PS5 Pro the best console version.",
+    "pros": [
+     "Two connected campaigns with very different styles of horror.",
+     "Live-action sequences and a musical chapter that no other horror game attempts."
+    ],
+    "cons": [
+     "Slow pacing in the first hours.",
+     "Resource-light combat that some fans of the first game miss."
+    ],
+    "versions": [
+     {
+      "name": "Alan Wake II (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Path tracing on high-end graphics cards gives the best lighting of any version (https://www.everyeye.it/notizie/alan-wake-2-come-cava-path-tracing-pc-ce-digital-foundry-681419.html); (https://www.creativebloq.com/3d/video-game-design/gamers-are-stunned-by-the-ray-tracing-in-alan-wake-2-the-lake-house).",
+       "Higher resolutions and frame rates than any console."
+      ],
+      "cons": [
+       "Needs a very powerful PC for path tracing.",
+       "Sold through the Epic Games Store rather than Steam."
+      ],
+      "verdict": "The version to play on a strong PC.",
+      "avoid": null
+     },
+     {
+      "name": "Alan Wake II (PS5 Pro)",
+      "platforms": [
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "A ray tracing quality mode at 30fps and a sharper performance mode at 60fps using PSSR upscaling (https://www.gematsu.com/2024/10/alan-wake-ii-details-ps5-pro-enhancements); (https://www.tweaktown.com/news/100530/alan-wake-2-on-ps5-pro-uses-pssr-to-upscale-from-864p-sub-full-hd-hit-4k-60-fps/index.html); (https://www.tweaktown.com/news/100700/alan-wake-2-with-ray-tracing-will-run-at-30-fps-on-playstation-5-pro/index.html); (https://remedygames.com/article/alan-wake-2-on-playstation-5-pro---behind-the-scenes)."
+      ],
+      "cons": [
+       "Performance mode upscales from around 864p (https://www.tweaktown.com/news/100530/alan-wake-2-on-ps5-pro-uses-pssr-to-upscale-from-864p-sub-full-hd-hit-4k-60-fps/index.html), and its ray tracing falls short of PC's lowest ray tracing settings (https://tech4gamers.com/ps5-pro-ray-tracing-alan-wake-2-worse/)."
+      ],
+      "verdict": "The best console version.",
+      "avoid": null
+     },
+     {
+      "name": "Alan Wake II (PS5, Xbox Series)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Same content, with quality and performance modes."
+      ],
+      "cons": [
+       "Low native resolution and no ray tracing on the base consoles (https://wccftech.com/alan-wake-2-ps5-console-analysis-solid-visual-low-native-resolution-ray-traced-missed/)."
+      ],
+      "verdict": "Good enough, and the art direction still holds up.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play the first game (Remastered includes its add-ons), American Nightmare and Control's AWE expansion first: Alan Wake II builds on all three."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 320144,
+    "best": {
+     "name": "FBC: Firebreak (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "A three-player co-op shooter (2025) set in Control's Oldest House, where Bureau staff clear out paranormal outbreaks such as office floors buried in living sticky notes. Remedy said it was unsatisfied with sales and a small PC player base (https://www.pcgamer.com/games/fps/remedy-is-unsatisfied-by-poor-sales-of-fbc-firebreak-and-a-tiny-pc-playerbase-but-says-despite-the-rocky-launch-we-believe-we-have-a-solid-game-to-build-on), a later overhaul did not reach its targets and led to a profit warning (https://www.pcgamer.com/games/fps/remedy-issues-profit-warning-after-fbc-firebreaks-big-overhaul-fails-to-turn-things-around-despite-improved-player-and-sales-metrics-after-the-update-sales-have-not-reached-remedys-internal-targets), and the studio moved developers to other projects (https://www.pcgamer.com/games/fps/remedy-is-not-satisfied-with-its-q3-results-after-fbc-firebreaks-flop-and-has-moved-development-resources-to-other-games-in-production).",
+    "pros": [
+     "Short, absurd jobs that play with Control's humour."
+    ],
+    "cons": [
+     "Little story, and a thin player base for matchmaking."
+    ],
+    "versions": [
+     {
+      "name": "FBC: Firebreak (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "An optional multiplayer side game with no story weight; the single-player games are the series.",
+    "requires": "Online connection and ideally two friends."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Release order is also story order here, and each game assumes the earlier ones: Alan Wake sets up Bright Falls and the Dark Place, American Nightmare introduces Mr. Scratch, Control explains the Bureau and, through AWE, what happened to Alan, and Alan Wake II pays off all of it.",
+    "why": "The games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 1062,
+      "note": "Remastered, with The Signal and The Writer."
+     },
+     {
+      "game_id": 2602,
+      "note": null
+     },
+     {
+      "game_id": 103329,
+      "note": "Ultimate Edition, including AWE."
+     },
+     {
+      "game_id": 185246,
+      "note": "Then Night Springs and The Lake House."
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [
+   "Remedy said Control has sold 5 million units (https://wccftech.com/remedy-admits-disappointing-sales-fbc-firebreak-control-sold-5-million/)."
+  ],
+  "uncertain": [
+   "Whether Control or Alan Wake II have native Switch 2 versions was not found; only Control's Switch cloud version is confirmed.",
+   "Exact resolution and frame rate of Alan Wake Remastered on each console, and whether the Switch version is still sold, were not confirmed beyond the comparisons cited.",
+   "Xbox Series S performance in Alan Wake II and Control was not checked separately.",
+   "Whether the Steam PC version of Alan Wake (2012) includes The Signal and The Writer was not confirmed.",
+   "Whether the Control Switch cloud service still works in December 2026 was not checked.",
+   "Alan Wake II's physical Deluxe Edition and any Steam release were not researched.",
+   "Whether Alan Wake Remastered has since been released on Steam, rather than only on the Epic Games Store on PC, was not confirmed."
+  ]
+ }
+]
