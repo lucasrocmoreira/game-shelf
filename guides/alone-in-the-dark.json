@@ -1,0 +1,605 @@
+[
+ {
+  "format": 2,
+  "id": 5560,
+  "franchise": "Alone in the Dark",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Alone in the Dark is the series that invented the 3D survival horror template: Infogrames' 1992 game put polygon characters over pre-drawn rooms seen from fixed cameras, years before Resident Evil (https://wikiwand.com/en/Alone_in_the_Dark_(1992_video_game)). Two DOS sequels followed in 1993 and 1994, then The New Nightmare (2001) rebooted it in the Resident Evil style, the 2008 game tried open-world action, Illumination (2015) was a co-op shooter, and Pieces Interactive's 2024 game reimagined the original's mansion. The games are loosely linked by Edward Carnby, the Hartwood family and Lovecraftian monsters rather than one continuous story.",
+  "evolution": [
+   {
+    "period": "1992-1994",
+    "title": "The Infogrames trilogy",
+    "text": "The first game set the template in the Derceto mansion (https://wikiwand.com/en/Alone_in_the_Dark_(1992_video_game)); Alone in the Dark 2 added gangsters and Grace's stealth sections (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2), and 3 moved to a Western ghost town on CD only (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_3)."
+   },
+   {
+    "period": "2001",
+    "title": "The New Nightmare",
+    "text": "Darkworks rebooted the series with two scenarios and flashlight-lit pre-rendered rooms, best on Dreamcast (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+   },
+   {
+    "period": "2008-2015",
+    "title": "Reinventions that missed",
+    "text": "Eden Games' 2008 game tried physics and fire in Central Park, improved in the PS3 Inferno version (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_5); Illumination was a poorly received co-op shooter (https://store.steampowered.com/app/275060)."
+   },
+   {
+    "period": "2023-2024",
+    "title": "The reimagining",
+    "text": "Pieces Interactive returned to Derceto with a free prologue in 2023 and the full game in 2024, before the studio was closed (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game)); (https://www.gameinformer.com/2024/06/17/embracer-shuts-down-developer-of-the-new-alone-in-the-dark)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1956,
+   "why": "The 1992 original is short, still tense, and sold cheaply with its sequels on GOG."
+  },
+  "games": [
+   {
+    "game_id": 1956,
+    "best": {
+     "name": "Alone in the Dark: The Trilogy 1+2+3 (GOG)",
+     "platforms": [
+      "Steam",
+      "DOS"
+     ]
+    },
+    "why": "Frédérick Raynal's 1992 game defined survival horror: 3D polygon characters over pre-drawn backgrounds from fixed camera angles, in a haunted Louisiana mansion inspired by Lovecraft (https://wikiwand.com/en/Alone_in_the_Dark_(1992_video_game)). You pick Edward Carnby or Emily Hartwood and survive Derceto through puzzles, scarce weapons and books that can kill you if read in the wrong place. It was ported to Mac, PC-98, FM Towns, 3DO, Acorn Archimedes and iOS (https://wikiwand.com/en/Alone_in_the_Dark_(1992_video_game)). Today the DOS game is sold on GOG as Alone in the Dark: The Trilogy 1+2+3, DRM-free for Windows and macOS with Jack in the Dark, manuals, the soundtracks and other extras, checked for Windows 10 and 11 in 2025 (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123); Steam sells Alone in the Dark 1 separately and in an anthology with 2, 3 and the 2008 game (https://store.steampowered.com/app/548090). The GOG trilogy is the version to buy. The 2024 game of the same name is a reimagining, not a remake of these puzzles (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game)).",
+    "pros": [
+     "Its fixed cameras and limited resources directly inspired Resident Evil (https://wikiwand.com/en/Alone_in_the_Dark_(1992_video_game)).",
+     "The mansion is full of traps that reward caution and reading."
+    ],
+    "cons": [
+     "Clumsy keyboard controls and fights by today's standards.",
+     "Several ways to make the game unwinnable without knowing it (https://www.gog.com/forum/alone_in_the_dark_series/unwinnable_situations)."
+    ],
+    "versions": [
+     {
+      "name": "Alone in the Dark: The Trilogy 1+2+3 (GOG)",
+      "platforms": [
+       "Steam",
+       "DOS"
+      ],
+      "best": true,
+      "pros": [
+       "DRM-free, with Jack in the Dark, manuals, soundtracks and newspapers, cloud saves and modern Windows compatibility work (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123)."
+      ],
+      "cons": [],
+      "verdict": "The version to buy, with the two sequels in the same package.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark 1 (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Jack in the Dark included as a bonus, and an anthology with the sequels and the 2008 game (https://store.steampowered.com/app/548090)."
+      ],
+      "cons": [
+       "Fewer extras than GOG; the store page even lists the wrong release year (https://store.steampowered.com/app/548090)."
+      ],
+      "verdict": "Fine if you prefer Steam.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark (3DO, PC-98, FM Towns, Mac, iOS)",
+      "platforms": [
+       "Other",
+       "Mac",
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Ports of the same game (https://wikiwand.com/en/Alone_in_the_Dark_(1992_video_game))."
+      ],
+      "cons": [
+       "None is sold today, and their differences were not checked for this guide."
+      ],
+      "verdict": "For collectors only.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark (2024, PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "A modern reimagining with two campaigns (Emily and Carnby) that each have their own cutscenes and levels (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game)); a May 2024 patch added New Game+, a photo mode and Steam Deck support (https://thqnordic.com/news/photo-mode-new-game-and-much-more-a-new-patch-for-alone-in-the-dark-is-now-live)."
+      ],
+      "cons": [
+       "A different game rather than a remake of the 1992 puzzles; Metacritic 63 to 67 (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game))."
+      ],
+      "verdict": "Play it as a separate game, after the original.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "In the opening attic, push the wardrobe in front of the window and the chest onto the trapdoor to keep the first two monsters out (https://strategywiki.org/wiki/Alone_in_the_Dark/Walkthrough).",
+     "Read the library books and parchments only while standing on the pentacle; one book kills you otherwise (https://strategywiki.org/wiki/Alone_in_the_Dark/Walkthrough).",
+     "Take the oil lamp early, never open the front door, and save often in separate slots, because it is possible to lose an item you need (https://strategywiki.org/wiki/Alone_in_the_Dark/Walkthrough); (https://www.gog.com/forum/alone_in_the_dark_series/unwinnable_situations)."
+    ],
+    "fun_facts": [
+     "Raynal drew wireframes over scanned photographs to keep the polygon count low enough for early 1990s PCs (https://www.dreadcentral.com/editorials/490974/the-story-of-alone-in-the-dark-historically-and-lore-ically/)."
+    ]
+   },
+   {
+    "game_id": 51346,
+    "best": {
+     "name": "Jack in the Dark (bonus with the GOG trilogy)",
+     "platforms": [
+      "Steam",
+      "DOS"
+     ]
+    },
+    "why": "Jack in the Dark (1993) is a short promotional puzzle game given away at Christmas 1993 on a single floppy: Grace is locked in a toy shop on Halloween and must save Santa from an evil jack-in-the-box, with no combat (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2). It is a bonus in the GOG trilogy and in Steam's Alone in the Dark 1 (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123); (https://store.steampowered.com/app/548090).",
+    "pros": [
+     "A bite-size introduction to Grace, who returns in Alone in the Dark 2."
+    ],
+    "cons": [
+     "Over in well under an hour."
+    ],
+    "versions": [
+     {
+      "name": "Jack in the Dark (bonus with the GOG trilogy)",
+      "platforms": [
+       "Steam",
+       "DOS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Comes free with the first game on GOG and Steam (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123).",
+      "avoid": null
+     }
+    ],
+    "skip": "A short promotional extra; play it only as a prelude to Alone in the Dark 2.",
+    "requires": null
+   },
+   {
+    "game_id": 1957,
+    "best": {
+     "name": "Alone in the Dark 2 (DOS CD, GOG trilogy)",
+     "platforms": [
+      "Steam",
+      "DOS"
+     ]
+    },
+    "why": "Alone in the Dark 2 (1993) sends Carnby after gangsters and the pirate One-Eyed Jack to rescue Grace, with far more gunfights than the first game and sections where Grace, who cannot fight, sets traps instead (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2). The DOS CD-ROM version adds CD music, speech in several languages, a new Grace section linking the mansion and the ship, and drops copy protection (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2). The 3DO port (1995) is very close to the DOS CD version; the 1996 Saturn and PS1 versions ('Jack Is Back', and 'One-Eyed Jack's Revenge' on PS1 in North America) use textured models and add new FMV (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2). The DOS CD version, sold in the GOG trilogy, is the pick.",
+    "pros": [
+     "The Grace sections are a clever stealth change of pace."
+    ],
+    "cons": [
+     "Too many fights against gangsters for a horror game; less mysterious than the first."
+    ],
+    "versions": [
+     {
+      "name": "Alone in the Dark 2 (DOS CD, GOG trilogy)",
+      "platforms": [
+       "Steam",
+       "DOS"
+      ],
+      "best": true,
+      "pros": [
+       "The CD version's speech, music and extra Grace section (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2); sold DRM-free (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123)."
+      ],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark 2 (DOS floppy)",
+      "platforms": [
+       "DOS"
+      ],
+      "best": false,
+      "pros": [
+       "The original 1993 release."
+      ],
+      "cons": [
+       "No speech, no CD music, no linking Grace section, and copy protection (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2)."
+      ],
+      "verdict": "Superseded by the CD version.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark 2 (3DO)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Very close to the DOS CD version (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2)."
+      ],
+      "cons": [
+       "Not sold today."
+      ],
+      "verdict": "Equivalent, for 3DO owners.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark: One-Eyed Jack's Revenge / Jack Is Back (PS1, Saturn)",
+      "platforms": [
+       "PS1",
+       "Saturn"
+      ],
+      "best": false,
+      "pros": [
+       "Textured models and new FMV scenes (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_2)."
+      ],
+      "cons": [
+       "Not sold today."
+      ],
+      "verdict": "A curiosity for console collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1959,
+    "best": {
+     "name": "Alone in the Dark 3 (DOS, GOG trilogy)",
+     "platforms": [
+      "Steam",
+      "DOS"
+     ]
+    },
+    "why": "Alone in the Dark 3 takes Carnby to the ghost town of Slaughter Gulch in 1925 to find Emily Hartwood (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_3). It was the first in the series released only on CD and only on PC platforms: DOS, then PC-98, and a 1996 Windows and Mac release titled Ghosts in Town; the Mac version has a different English dub, and a 3DO version was cancelled (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_3). The DOS game in the GOG trilogy is the way to play it (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123).",
+    "pros": [
+     "A Western setting gives the series a new look."
+    ],
+    "cons": [
+     "More combat and fewer memorable rooms than the first game."
+    ],
+    "versions": [
+     {
+      "name": "Alone in the Dark 3 (DOS, GOG trilogy)",
+      "platforms": [
+       "Steam",
+       "DOS"
+      ],
+      "best": true,
+      "pros": [
+       "Sold DRM-free with the first two games (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123)."
+      ],
+      "cons": [
+       "A GOG user review says this is a budget UK release with different voices and music (not confirmed)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark 3: Ghosts in Town (Windows, Mac, 1996)",
+      "platforms": [
+       "Steam",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "A native Windows and Mac release; the Mac dub differs (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_3)."
+      ],
+      "cons": [
+       "Not sold today."
+      ],
+      "verdict": "For Mac collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1960,
+    "best": {
+     "name": "Alone in the Dark: The New Nightmare (Dreamcast)",
+     "platforms": [
+      "Dreamcast"
+     ]
+    },
+    "why": "The New Nightmare (2001) rebooted the series in the Resident Evil mould with two scenarios on Shadow Island: Carnby's is combat-heavy, Aline Cedrac's is puzzle-heavy, and they cross at points (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare). Darkworks made the PS1 and Dreamcast versions; Spiral House ported the Dreamcast version to PC and to a Europe-only PS2 release; Pocket Studios made a Game Boy Color version (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare). The Dreamcast version looks much better than the PS1 one, the PC version has lower-quality audio from a sound conversion problem, the PS2 version adds lip sync to cutscenes, and the Game Boy Color version has no FMV, Carnby only and smaller areas (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare). Metacritic gave PS1 77, Dreamcast 75 and PC 66 (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare). Today it is on Steam (since 2013), as a PS1 Classic on PlayStation stores and in PS Plus Premium, and the Game Boy Color version is on Nintendo Classics (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare). The Dreamcast version is the best; the PS1 Classic is the best one sold today.",
+    "pros": [
+     "Two scenarios with different emphasis give it real replay value (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare).",
+     "The flashlight lighting over pre-rendered rooms still looks moody."
+    ],
+    "cons": [
+     "Tank controls and stiff aiming in the PS1-era style."
+    ],
+    "versions": [
+     {
+      "name": "Alone in the Dark: The New Nightmare (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": true,
+      "pros": [
+       "Much better graphics than the PS1 version (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "cons": [
+       "Only on original hardware."
+      ],
+      "verdict": "The best version, if you have a Dreamcast.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark: The New Nightmare (PS1, PS1 Classic and PS Plus Premium)",
+      "platforms": [
+       "PS1",
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "The highest-rated version, and the one sold and streamed on PlayStation today (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "cons": [
+       "Lower visual quality than Dreamcast (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "verdict": "The best version you can buy today.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark: The New Nightmare (PC, Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Sold on Steam since 2013 (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "cons": [
+       "Lower-quality audio from a sound conversion problem; Metacritic 66 (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "verdict": "Only if PC is your only option.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark: The New Nightmare (PS2, Europe)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Adds lip sync to cutscenes (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "cons": [
+       "Europe only, ported by Spiral House (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "verdict": "A European curiosity.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark: The New Nightmare (Game Boy Color)",
+      "platforms": [
+       "Game Boy",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "On Nintendo Classics since 2023 (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "cons": [
+       "No FMV, Carnby only, smaller areas (https://en.wikipedia.org/wiki/Alone_in_the_Dark:_The_New_Nightmare)."
+      ],
+      "verdict": "A cut-down handheld version.",
+      "avoid": "A heavily reduced version of the game."
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 1958,
+    "best": {
+     "name": "Alone in the Dark: Inferno (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Alone in the Dark (2008) moves Carnby to modern Central Park with a fire-and-physics combat system, inventory in his jacket and a TV-style episode structure. Eden Games made the PC, Xbox 360 and PS3 versions; Hydravision made PS2 and Wii versions that are a completely different game with different levels and no free roaming, and were received poorly (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_5). The PS3 version, Inferno (November 2008), adds a full 360-degree camera, a more zoomed-out view, a better inventory, tighter driving and an exclusive sequence in episode 6 (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_5); GameSpot also noted Carnby now jogs and the AI help is improved (https://www.gamespot.com/reviews/alone-in-the-dark-inferno-review/1900-6202045/). Inferno is the best version; the PC version is on Steam (https://store.steampowered.com/app/259170).",
+    "pros": [
+     "Fire spreading through furniture and wood is still impressive.",
+     "Olivier Deriviere's choral score (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_5)."
+    ],
+    "cons": [
+     "Clumsy controls and driving, especially in the original release."
+    ],
+    "versions": [
+     {
+      "name": "Alone in the Dark: Inferno (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Camera, inventory and driving fixes plus an exclusive sequence (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_5); (https://www.gamespot.com/reviews/alone-in-the-dark-inferno-review/1900-6202045/)."
+      ],
+      "cons": [
+       "PS3 only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark (Xbox 360, PC)",
+      "platforms": [
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The PC version is still sold on Steam (https://store.steampowered.com/app/259170)."
+      ],
+      "cons": [
+       "Lacks Inferno's fixes (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_5)."
+      ],
+      "verdict": "Second choice, on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark (PS2, Wii)",
+      "platforms": [
+       "PS2",
+       "Wii"
+      ],
+      "best": false,
+      "pros": [
+       "A separate take with a similar plot."
+      ],
+      "cons": [
+       "A different, poorly received game with no free roaming (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_5)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "A different, weaker game."
+     }
+    ],
+    "skip": "Ambitious but clumsy; optional for the series' fans.",
+    "requires": null,
+    "fun_facts": [
+     "Its score features the choir The Mystery of Bulgarian Voices (https://www.wikiwand.com/en/articles/Alone_in_the_Dark_5)."
+    ]
+   },
+   {
+    "game_id": 7716,
+    "best": {
+     "name": "Alone in the Dark: Illumination (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Alone in the Dark: Illumination (2015, PC) is a four-hero co-op action game by Pure FPS; Steam reviews are Mostly Negative (https://store.steampowered.com/app/275060), and Dread Central called it an uninspired Left 4 Dead knock-off (https://www.dreadcentral.com/editorials/490974/the-story-of-alone-in-the-dark-historically-and-lore-ically/).",
+    "pros": [],
+    "cons": [
+     "Generic co-op shooting with little of the series' horror (https://www.dreadcentral.com/editorials/490974/the-story-of-alone-in-the-dark-historically-and-lore-ically/)."
+    ],
+    "versions": [
+     {
+      "name": "Alone in the Dark: Illumination (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release, still sold (https://store.steampowered.com/app/275060).",
+      "avoid": null
+     }
+    ],
+    "skip": "Poorly received and unrelated in spirit to the rest of the series.",
+    "requires": null
+   },
+   {
+    "game_id": 213237,
+    "best": {
+     "name": "Alone in the Dark (2024, PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Alone in the Dark (2024), by Pieces Interactive, reimagines the 1992 game in Derceto as a psychological horror story directed by Mikael Hedberg (SOMA), with Jodie Comer as Emily and David Harbour as Carnby; each character's campaign has different cutscenes and levels (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game)). It launched in March 2024 on PS5, Xbox Series and PC, scoring 63 to 67 on Metacritic (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game)). A May 2024 patch added New Game+ with tougher enemies and new scares, a photo mode, rebindable camera keys and Steam Deck support (https://thqnordic.com/news/photo-mode-new-game-and-much-more-a-new-patch-for-alone-in-the-dark-is-now-live). Embracer closed Pieces in June 2024 (https://www.gameinformer.com/2024/06/17/embracer-shuts-down-developer-of-the-new-alone-in-the-dark). There is one modern release across platforms; versus the 1992 original, it is a new game rather than a replacement.",
+    "pros": [
+     "Guy Davis's creature designs and a strong 1920s atmosphere (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game)).",
+     "Both campaigns are worth playing for the differences."
+    ],
+    "cons": [
+     "Weak combat; GameSpot gave it 4 out of 10 and IGN 6 (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game))."
+    ],
+    "versions": [
+     {
+      "name": "Alone in the Dark (2024, PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Patched with New Game+ and a photo mode (https://thqnordic.com/news/photo-mode-new-game-and-much-more-a-new-patch-for-alone-in-the-dark-is-now-live); a free prologue, Grace in the Dark, came first (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game))."
+      ],
+      "cons": [
+       "Paid cosmetic add-ons and a commentary mode are sold separately (https://store.steampowered.com/app/1310410)."
+      ],
+      "verdict": "The only version of the reimagining.",
+      "avoid": null
+     },
+     {
+      "name": "Alone in the Dark: The Trilogy 1+2+3 (GOG)",
+      "platforms": [
+       "Steam",
+       "DOS"
+      ],
+      "best": false,
+      "pros": [
+       "The 1992 original, with its puzzle-heavy design (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123)."
+      ],
+      "cons": [
+       "Dated controls."
+      ],
+      "verdict": "Play the original too; they are different games.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Under Options, turn on player guidance and the map highlights if the old-school puzzles feel opaque (https://www.videogamer.com/?p=477864).",
+     "The shotgun is in a Small Parlor cabinet that opens once you have the rubber stamp, fountain pen and dog collar (https://www.videogamer.com/?p=477864).",
+     "Melee weapons break quickly; pick up every one, and play both characters to see all endings (https://www.videogamer.com/?p=477864)."
+    ],
+    "fun_facts": [
+     "Guy Davis, known for his work with Guillermo del Toro, designed the monsters (https://wikiwand.com/en/articles/Alone_in_the_Dark_(2024_video_game))."
+    ]
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "The games share a setting and a hero but no continuous plot, and each one reacts to the one before. The 1992 original teaches the series' slow, trap-filled exploration; 2 adds more combat and Grace's stealth; 3 refines it in a new setting; The New Nightmare shows the series after Resident Evil; and the 2024 reimagining makes most sense once you know the 1992 mansion it rebuilds. The 2008 game and Illumination are optional.",
+    "why": "The games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 1956,
+      "note": "GOG trilogy."
+     },
+     {
+      "game_id": 1957,
+      "note": "CD version."
+     },
+     {
+      "game_id": 1959,
+      "note": null
+     },
+     {
+      "game_id": 1960,
+      "note": "Dreamcast, or the PS1 Classic."
+     },
+     {
+      "game_id": 213237,
+      "note": "A reimagining of the first game."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "The GOG trilogy covers the first three games and Jack in the Dark in one cheap, DRM-free package (https://www.gog.com/game/alone_in_the_dark_the_trilogy_123)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Alone in the Dark 3's year: the game list says 1994, Wikipedia gives 1995 for the DOS release.",
+   "Whether the GOG trilogy uses the CD versions of the first two games, and a GOG user's claim that its Alone in the Dark 3 is a budget UK release with different voices and music, were not confirmed.",
+   "How the 3DO, PC-98, FM Towns and iOS versions of the first game differ was not checked.",
+   "The New Nightmare's PS2 release is marked 'citation needed' on Wikipedia.",
+   "No Digital Foundry analysis of the 2024 game was found, and console version differences were not checked.",
+   "Illumination's Metacritic score was not checked."
+  ]
+ }
+]
