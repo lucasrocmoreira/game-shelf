@@ -1,0 +1,951 @@
+[
+ {
+  "format": 2,
+  "id": -1920,
+  "franchise": "Mana",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "Mana (Seiken Densetsu in Japan) is Square's action RPG series built around a Mana Tree and a legendary sword. It started in 1991 as a Final Fantasy spin-off on Game Boy, found its identity with the co-op Secret of Mana on SNES, and peaked with Trials of Mana and the artful Legend of Mana before a run of weaker DS, PS2 and mobile games. The games share themes, creatures and items rather than a continuous story. Collection of Mana on Switch bundles the first three, including the first official English Trials of Mana (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch); Trials and Legend later got remakes and remasters, and Visions of Mana (2024) revived the series (https://www.playstation.com/en-gb/games/visions-of-mana/).",
+  "evolution": [
+   {
+    "period": "1991",
+    "title": "A Final Fantasy side story",
+    "text": "Final Fantasy Adventure on Game Boy set the template of a real-time action RPG with weapons that double as tools (https://www.siliconera.com/?p=534279)."
+   },
+   {
+    "period": "1993-1995",
+    "title": "The 16-bit peak",
+    "text": "Secret of Mana added three-player co-op and the ring menu; Trials of Mana added six heroes and class changes but stayed in Japan until 2019 (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch)."
+   },
+   {
+    "period": "1999",
+    "title": "Legend of Mana",
+    "text": "A painterly PS1 game made of short stories and a world you place yourself (https://www.rpgsite.net/review/11375-legend-of-mana-remaster-review-a-legend-for-a-whole-new-generation)."
+   },
+   {
+    "period": "2003-2014",
+    "title": "Uneven years",
+    "text": "Sword of Mana remade the first game on GBA, then Dawn of Mana (PS2), Children of Mana and Heroes of Mana (DS) drew weak reviews, and the series moved to mobile (https://www.gamespot.com/reviews/sword-of-mana-review/1900-6085032/); (https://www.gamespot.com/games/dawn-of-mana/reviews/)."
+   },
+   {
+    "period": "2016-2024",
+    "title": "Remakes and a revival",
+    "text": "Remakes of the first three games and a Legend of Mana remaster led to Visions of Mana in 2024, the first new console entry in 17 years (https://www.destructoid.com/reviews/review-adventures-of-mana/); (https://www.gameinformer.com/review/trials-of-mana/trials-of-mana-review-fun-but-faithful-to-a-fault); (https://www.techradar.com/gaming/visions-of-mana-review)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 407,
+   "why": "Release order starts with Final Fantasy Adventure, a short game that sets up the series; newcomers who want a modern start can begin with the Trials of Mana remake instead."
+  },
+  "games": [
+   {
+    "game_id": 407,
+    "best": {
+     "name": "Final Fantasy Adventure (Game Boy, in Collection of Mana for Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The first Mana game, released in Japan as Seiken Densetsu: Final Fantasy Gaiden and sold in the West under the Final Fantasy name. It is a top-down action RPG in the style of The Legend of Zelda, with a hero and a heroine fleeing the Dark Lord and a story that sets up the Mana Tree. It has been remade twice: Sword of Mana (GBA, 2003) rewrote it with a second protagonist and a new story, and Adventures of Mana (2016) rebuilt it in 3D almost unchanged (https://www.siliconera.com/?p=534279); (https://en.wikipedia.org/wiki/Sword_of_Mana). The Game Boy original in Collection of Mana on Switch is the pick: it is the cleanest version of the design, easy to buy and short enough to finish in a weekend (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch).",
+    "pros": [
+     "Sets up the Mana Tree, the sword and the bittersweet tone the series keeps.",
+     "Weapons double as tools: the flail swings across gaps and the axe cuts trees."
+    ],
+    "cons": [
+     "Small inventory and frequent menu swaps.",
+     "Some dungeon puzzles rely on hitting walls at random."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Adventure (Game Boy, in Collection of Mana for Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The original 1991 design, sold today in Collection of Mana alongside Secret of Mana and Trials of Mana (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch); (https://nintendo.com/us/store/products/collection-of-mana-switch/).",
+       "Short and brisk: a few hours of top-down action that suits handheld play."
+      ],
+      "cons": [
+       "Four-colour Game Boy visuals and a cramped inventory menu.",
+       "Weapons and spells must be swapped often to cut vines, break rocks and hit enemy weak points, which can feel fiddly."
+      ],
+      "verdict": "The pick for most players: the game as designed, in a collection that is easy to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Adventures of Mana (2016 remake, Mobile, PS Vita)",
+      "platforms": [
+       "Mobile",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "A faithful 3D remake of the same map, story and puzzles with a rearranged soundtrack and modern menus (https://www.destructoid.com/reviews/review-adventures-of-mana/); (https://rpgsite.net/review/4726-adventures-of-mana-review)."
+      ],
+      "cons": [
+       "Reviewers called it faithful to a fault: the 1991 design is kept, including its dated puzzles, with plain, low-budget 3D visuals (https://www.destructoid.com/reviews/review-adventures-of-mana/); (https://www.pushsquare.com/reviews/psvita/adventures_of_mana)."
+      ],
+      "verdict": "For players who want the original game's content with modern presentation on a phone or Vita.",
+      "avoid": null
+     },
+     {
+      "name": "Sword of Mana (2003 remake, GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A reimagining by Brownie Brown with a second playable heroine, a much longer script and lush 2D art (https://en.wikipedia.org/wiki/Sword_of_Mana); (https://www.siliconera.com/?p=534279)."
+      ],
+      "cons": [
+       "Changes the story heavily and adds slow, unbalanced systems; GameSpot found it weaker than its looks (https://www.gamespot.com/reviews/sword-of-mana-review/1900-6085032/).",
+       "Only available on its original GBA cartridge or GBA-era re-releases; not part of Collection of Mana (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch)."
+      ],
+      "verdict": "For fans who already know the original and want a different take on it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 3216,
+    "best": {
+     "name": "Secret of Mana (SNES, in Collection of Mana for Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The game that defined the series in the West: three heroes, real-time combat with a charge gauge, the ring menu, and three-player co-op on one screen. Its versions are the SNES original (also in the SNES Classic Mini), Collection of Mana on Switch, a 2010 mobile port, and a 2018 3D remake for PS4, Vita and PC. The remake adds voices and inn conversations but reviewers found it a step down in feel and look (https://gamespot.com/reviews/secret-of-mana-review-where-secrets-go-trouble-fol/1900-6416859/); (https://gameinformer.com/games/secret_of_mana_remake/b/playstation4/archive/2018/02/19/a-fall-from-grace). Collection of Mana keeps the original intact with its co-op, so it is the version to play (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch).",
+    "pros": [
+     "Kikuta's soundtrack is one of the best on the SNES.",
+     "Drop-in local co-op for up to three players.",
+     "The ring menu pauses action cleanly for items and magic."
+    ],
+    "cons": [
+     "Ally AI and hit detection are unreliable.",
+     "Grinding weapon and magic levels can drag in the late game."
+    ],
+    "versions": [
+     {
+      "name": "Secret of Mana (SNES, in Collection of Mana for Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The original 16-bit game with up to three players in local co-op (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch); (https://www.thegamer.com/collection-mana-review-still-great-twenty-years-later/).",
+       "Hiroki Kikuta's original soundtrack and the original pixel art."
+      ],
+      "cons": [
+       "The 1993 English script was cut down and is terse (https://mana.fandom.com/wiki/Seiken_Densetsu_version_differences).",
+       "AI companions get stuck on scenery, a flaw no version fixes."
+      ],
+      "verdict": "The version to play, alone or with friends on one Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Secret of Mana (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The same game on its original hardware, also included in the SNES Classic Mini."
+      ],
+      "cons": [
+       "Three-player co-op needs a multitap on the original console."
+      ],
+      "verdict": "Equivalent to the Collection version for anyone with the hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Secret of Mana (2010, Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "A port of the SNES game still listed on the App Store (https://apps.apple.com/app/id407949800)."
+      ],
+      "cons": [
+       "Touch controls replace the pad and co-op is gone (https://www.rpgfan.com/review/secret-of-mana-2010/)."
+      ],
+      "verdict": "Only if a phone is the only option.",
+      "avoid": null
+     },
+     {
+      "name": "Secret of Mana (2018 remake, PS4, PS Vita, PC)",
+      "platforms": [
+       "PS4",
+       "PS Vita",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "3D visuals, voice acting, new party conversations at inns, and a rearranged soundtrack with an option for the original music (https://rpgsite.net/review/6801-secret-of-mana-2018-review); (https://www.pcgamer.com/au/secret-of-mana-review/)."
+      ],
+      "cons": [
+       "Critics found it stiffer and cheaper-looking than the original, with the same AI and hit detection problems (https://gamespot.com/reviews/secret-of-mana-review-where-secrets-go-trouble-fol/1900-6416859/); (https://gameinformer.com/games/secret_of_mana_remake/b/playstation4/archive/2018/02/19/a-fall-from-grace).",
+       "Multiplayer is local only and the PC launch had crashes and bugs (https://www.pcgamer.com/au/secret-of-mana-review/)."
+      ],
+      "verdict": "Only for fans curious about the voiced script; the original is the better game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Charge attacks by waiting for the stamina gauge to reach 100 percent; attacking early does little damage."
+    ],
+    "fun_facts": [
+     "Secret of Mana began as a planned game for the SNES CD add-on, which was cancelled, so content was cut to fit a cartridge (https://en.wikipedia.org/wiki/Secret_of_Mana)."
+    ]
+   },
+   {
+    "game_id": 11227,
+    "best": {
+     "name": "Trials of Mana (2020 remake, PS4, PC, Xbox Series)",
+     "platforms": [
+      "PS4",
+      "Steam",
+      "Xbox Series"
+     ]
+    },
+    "why": "Seiken Densetsu 3 (1995) let you pick three of six heroes, each with their own opening and villain, and branch them through light and dark classes. It stayed in Japan until Collection of Mana gave it an official English release in 2019 (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch). A year later Square Enix released a 3D action remake that keeps the story and adds a fourth class tier, voice acting and post-game content, but drops co-op (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276); (https://www.gameinformer.com/review/trials-of-mana/trials-of-mana-review-fun-but-faithful-to-a-fault). The remake is the better game for most players today; the original in Collection of Mana remains the choice for local co-op.",
+    "pros": [
+     "Six heroes and three overlapping storylines make replays worthwhile.",
+     "Class changes give each character very different builds."
+    ],
+    "cons": [
+     "The plot is simple and the villains thinly drawn.",
+     "Dungeons are repetitive in both versions."
+    ],
+    "versions": [
+     {
+      "name": "Trials of Mana (2020 remake, PS4, PC, Xbox Series)",
+      "platforms": [
+       "PS4",
+       "Steam",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "A full 3D action remake with voice acting, a new fourth class tier and post-game content, following the original story closely (https://www.gameinformer.com/review/trials-of-mana/trials-of-mana-review-fun-but-faithful-to-a-fault); (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276).",
+       "On Xbox Series and Game Pass since September 2024 (https://www.gematsu.com/2024/09/trials-of-mana-now-available-for-xbox-series); (https://gamingbolt.com/trials-of-mana-and-legend-of-mana-are-available-now-on-xbox-series-x-s-and-game-pass)."
+      ],
+      "cons": [
+       "Single-player only: the original's local co-op is gone (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276).",
+       "Game Informer found it faithful to a fault, with a thin story and repetitive dungeons (https://www.gameinformer.com/review/trials-of-mana/trials-of-mana-review-fun-but-faithful-to-a-fault)."
+      ],
+      "verdict": "The best way to play for most people.",
+      "avoid": null
+     },
+     {
+      "name": "Trials of Mana (2020 remake, Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The same remake, playable handheld (https://www.nintendoworldreport.com/review/53549/trials-of-mana-switch-review)."
+      ],
+      "cons": [
+       "The least powerful hardware of the remake's platforms; per-platform performance was not compared here."
+      ],
+      "verdict": "The portable choice.",
+      "avoid": null
+     },
+     {
+      "name": "Trials of Mana (2021 remake port, Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The remake on iOS and Android since July 2021 (https://www.gematsu.com/2021/06/trials-of-mana-coming-to-ios-android-on-july-15)."
+      ],
+      "cons": [
+       "Touch controls for a 3D action game."
+      ],
+      "verdict": "Only if a phone is the only option.",
+      "avoid": null
+     },
+     {
+      "name": "Trials of Mana (Super Famicom, in Collection of Mana for Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The 1995 original with its 2D sprite art and up to three players in co-op, and its first official English translation (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch); (https://www.thegamer.com/collection-mana-review-still-great-twenty-years-later/)."
+      ],
+      "cons": [
+       "The class system and gear are explained poorly, and the 2D combat is simpler than the remake's (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276)."
+      ],
+      "verdict": "For co-op with friends, or for anyone who prefers 16-bit art.",
+      "avoid": null
+     },
+     {
+      "name": "Seiken Densetsu 3 (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "Japanese only (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch)."
+      ],
+      "verdict": "Only for Japanese readers or collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Choose your three heroes with care: the first one picked decides the main villain and final dungeon (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276)."
+    ]
+   },
+   {
+    "game_id": 14986,
+    "best": {
+     "name": "Legend of Mana Remastered (Switch, PS4, PC, Xbox, Mobile)",
+     "platforms": [
+      "Switch",
+      "PS4",
+      "Steam",
+      "Xbox One",
+      "Mobile"
+     ]
+    },
+    "why": "A PS1 action RPG in which you build the world yourself by placing artifacts on a map, then follow dozens of loosely linked short stories. It is beautiful and strange, and less a single plot than a set of fables. The 2021 remaster redraws the backgrounds, adds an encounter toggle and autosave, includes the Ring Ring Land minigame and offers both soundtracks; its sprites stay low resolution (https://www.looper.com/422068/how-the-legend-of-mana-remaster-differs-from-the-original/); (https://www.rpgsite.net/review/11375-legend-of-mana-remaster-review-a-legend-for-a-whole-new-generation); (https://www.nme.com/reviews/legend-of-mana-review-a-visually-sharp-remaster-that-could-do-with-further-refinement-2978215). It came out on Switch, PS4 and PC in 2021, later on phones, and on Xbox Series in September 2024 (https://www.gematsu.com/2024/09/legend-of-mana-now-available-for-xbox-series). The remaster is the clear pick.",
+    "pros": [
+     "Hand-painted 2D art and Yoko Shimomura's score.",
+     "The Jumi and Dragon story arcs are among the best writing in the series."
+    ],
+    "cons": [
+     "It explains almost nothing: crafting, pets and golems are opaque without a guide.",
+     "Combat is easy and shallow."
+    ],
+    "versions": [
+     {
+      "name": "Legend of Mana Remastered (Switch, PS4, PC, Xbox, Mobile)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Steam",
+       "Xbox One",
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [
+       "Redrawn backgrounds, a rearranged soundtrack with the original available, autosave, an option to turn off random encounters, and the Ring Ring Land minigame from the Japanese PocketStation version (https://www.looper.com/422068/how-the-legend-of-mana-remaster-differs-from-the-original/); (https://www.rpgsite.net/review/11375-legend-of-mana-remaster-review-a-legend-for-a-whole-new-generation).",
+       "On iOS and Android since December 2021 and on Xbox and Game Pass since 2024 (https://www.gematsu.com/2021/12/legend-of-mana-remaster-now-available-for-ios-android); (https://gamingbolt.com/trials-of-mana-and-legend-of-mana-are-available-now-on-xbox-series-x-s-and-game-pass)."
+      ],
+      "cons": [
+       "Character sprites keep their low PS1 resolution next to the new backgrounds (https://www.nme.com/reviews/legend-of-mana-review-a-visually-sharp-remaster-that-could-do-with-further-refinement-2978215)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Legend of Mana (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original 1999 release."
+      ],
+      "cons": [
+       "No encounter toggle or autosave, and it was never released in Europe at the time (https://www.looper.com/422068/how-the-legend-of-mana-remaster-differs-from-the-original/)."
+      ],
+      "verdict": "For collectors only.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Artifact placement changes which towns and dungeons appear and how strong enemies are; a guide to the map layout helps if you want every quest (https://www.rpgsite.net/review/11375-legend-of-mana-remaster-review-a-legend-for-a-whole-new-generation)."
+    ]
+   },
+   {
+    "game_id": 6630,
+    "best": {
+     "name": "Final Fantasy Adventure (Game Boy, in Collection of Mana for Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Sword of Mana is Brownie Brown's 2003 GBA reimagining of Final Fantasy Adventure, with the heroine as a second playable lead and a new, longer story (https://en.wikipedia.org/wiki/Sword_of_Mana). It looks lovely but GameSpot found its systems clumsy (https://www.gamespot.com/reviews/sword-of-mana-review/1900-6085032/). The comparison is the one in the Final Fantasy Adventure entry: the original in Collection of Mana is the better pick, and Sword of Mana is a side dish for fans.",
+    "pros": [
+     "Detailed 2D art and two viewpoints on the story."
+    ],
+    "cons": [
+     "Long dialogue and a slow pace compared with the 1991 game (https://www.gamespot.com/reviews/sword-of-mana-review/1900-6085032/)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Adventure (Game Boy, in Collection of Mana for Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The original 1991 design, sold today in Collection of Mana alongside Secret of Mana and Trials of Mana (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch); (https://nintendo.com/us/store/products/collection-of-mana-switch/).",
+       "Short and brisk: a few hours of top-down action that suits handheld play."
+      ],
+      "cons": [
+       "Four-colour Game Boy visuals and a cramped inventory menu.",
+       "Weapons and spells must be swapped often to cut vines, break rocks and hit enemy weak points, which can feel fiddly."
+      ],
+      "verdict": "The pick for most players: the game as designed, in a collection that is easy to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Sword of Mana (2003 remake, GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A reimagining by Brownie Brown with a second playable heroine, a much longer script and lush 2D art (https://en.wikipedia.org/wiki/Sword_of_Mana); (https://www.siliconera.com/?p=534279)."
+      ],
+      "cons": [
+       "Changes the story heavily and adds slow, unbalanced systems; GameSpot found it weaker than its looks (https://www.gamespot.com/reviews/sword-of-mana-review/1900-6085032/).",
+       "Only available on its original GBA cartridge or GBA-era re-releases; not part of Collection of Mana (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch)."
+      ],
+      "verdict": "For fans who already know the original and want a different take on it.",
+      "avoid": null
+     },
+     {
+      "name": "Adventures of Mana (2016 remake, Mobile, PS Vita)",
+      "platforms": [
+       "Mobile",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "A faithful 3D remake of the same map, story and puzzles with a rearranged soundtrack and modern menus (https://www.destructoid.com/reviews/review-adventures-of-mana/); (https://rpgsite.net/review/4726-adventures-of-mana-review)."
+      ],
+      "cons": [
+       "Reviewers called it faithful to a fault: the 1991 design is kept, including its dated puzzles, with plain, low-budget 3D visuals (https://www.destructoid.com/reviews/review-adventures-of-mana/); (https://www.pushsquare.com/reviews/psvita/adventures_of_mana)."
+      ],
+      "verdict": "For players who want the original game's content with modern presentation on a phone or Vita.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 19865,
+    "best": {
+     "name": "Final Fantasy Adventure (Game Boy, in Collection of Mana for Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "Adventures of Mana (2016) is a close 3D remake of Final Fantasy Adventure for phones and PS Vita, keeping the map and puzzles and adding an arranged soundtrack (https://www.destructoid.com/reviews/review-adventures-of-mana/); (https://rpgsite.net/review/4726-adventures-of-mana-review). Reviewers found it too faithful to the old design to stand on its own, so the original in Collection of Mana is still the recommended version; see Final Fantasy Adventure for the full comparison.",
+    "pros": [
+     "Modern menus and a rearranged soundtrack."
+    ],
+    "cons": [
+     "Basic 3D visuals and the original's dated puzzles (https://www.pushsquare.com/reviews/psvita/adventures_of_mana)."
+    ],
+    "versions": [
+     {
+      "name": "Final Fantasy Adventure (Game Boy, in Collection of Mana for Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The original 1991 design, sold today in Collection of Mana alongside Secret of Mana and Trials of Mana (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch); (https://nintendo.com/us/store/products/collection-of-mana-switch/).",
+       "Short and brisk: a few hours of top-down action that suits handheld play."
+      ],
+      "cons": [
+       "Four-colour Game Boy visuals and a cramped inventory menu.",
+       "Weapons and spells must be swapped often to cut vines, break rocks and hit enemy weak points, which can feel fiddly."
+      ],
+      "verdict": "The pick for most players: the game as designed, in a collection that is easy to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Adventures of Mana (2016 remake, Mobile, PS Vita)",
+      "platforms": [
+       "Mobile",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "A faithful 3D remake of the same map, story and puzzles with a rearranged soundtrack and modern menus (https://www.destructoid.com/reviews/review-adventures-of-mana/); (https://rpgsite.net/review/4726-adventures-of-mana-review)."
+      ],
+      "cons": [
+       "Reviewers called it faithful to a fault: the 1991 design is kept, including its dated puzzles, with plain, low-budget 3D visuals (https://www.destructoid.com/reviews/review-adventures-of-mana/); (https://www.pushsquare.com/reviews/psvita/adventures_of_mana)."
+      ],
+      "verdict": "For players who want the original game's content with modern presentation on a phone or Vita.",
+      "avoid": null
+     },
+     {
+      "name": "Sword of Mana (2003 remake, GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A reimagining by Brownie Brown with a second playable heroine, a much longer script and lush 2D art (https://en.wikipedia.org/wiki/Sword_of_Mana); (https://www.siliconera.com/?p=534279)."
+      ],
+      "cons": [
+       "Changes the story heavily and adds slow, unbalanced systems; GameSpot found it weaker than its looks (https://www.gamespot.com/reviews/sword-of-mana-review/1900-6085032/).",
+       "Only available on its original GBA cartridge or GBA-era re-releases; not part of Collection of Mana (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch)."
+      ],
+      "verdict": "For fans who already know the original and want a different take on it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 55092,
+    "best": {
+     "name": "Secret of Mana (SNES, in Collection of Mana for Switch)",
+     "platforms": [
+      "Switch"
+     ]
+    },
+    "why": "The 2018 remake of Secret of Mana for PS4, Vita and PC rebuilds the game in 3D with voices and new inn scenes, but keeps the old AI and hit detection and looks budget, and Game Informer called it a fall from grace (https://gameinformer.com/games/secret_of_mana_remake/b/playstation4/archive/2018/02/19/a-fall-from-grace); (https://gamespot.com/reviews/secret-of-mana-review-where-secrets-go-trouble-fol/1900-6416859/). The original in Collection of Mana is the better choice; see Secret of Mana for the full comparison.",
+    "pros": [
+     "Optional original soundtrack and new character conversations."
+    ],
+    "cons": [
+     "Stiff animation and no online co-op (https://www.pcgamer.com/au/secret-of-mana-review/)."
+    ],
+    "versions": [
+     {
+      "name": "Secret of Mana (SNES, in Collection of Mana for Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "The original 16-bit game with up to three players in local co-op (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch); (https://www.thegamer.com/collection-mana-review-still-great-twenty-years-later/).",
+       "Hiroki Kikuta's original soundtrack and the original pixel art."
+      ],
+      "cons": [
+       "The 1993 English script was cut down and is terse (https://mana.fandom.com/wiki/Seiken_Densetsu_version_differences).",
+       "AI companions get stuck on scenery, a flaw no version fixes."
+      ],
+      "verdict": "The version to play, alone or with friends on one Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Secret of Mana (2018 remake, PS4, PS Vita, PC)",
+      "platforms": [
+       "PS4",
+       "PS Vita",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "3D visuals, voice acting, new party conversations at inns, and a rearranged soundtrack with an option for the original music (https://rpgsite.net/review/6801-secret-of-mana-2018-review); (https://www.pcgamer.com/au/secret-of-mana-review/)."
+      ],
+      "cons": [
+       "Critics found it stiffer and cheaper-looking than the original, with the same AI and hit detection problems (https://gamespot.com/reviews/secret-of-mana-review-where-secrets-go-trouble-fol/1900-6416859/); (https://gameinformer.com/games/secret_of_mana_remake/b/playstation4/archive/2018/02/19/a-fall-from-grace).",
+       "Multiplayer is local only and the PC launch had crashes and bugs (https://www.pcgamer.com/au/secret-of-mana-review/)."
+      ],
+      "verdict": "Only for fans curious about the voiced script; the original is the better game.",
+      "avoid": null
+     },
+     {
+      "name": "Secret of Mana (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The same game on its original hardware, also included in the SNES Classic Mini."
+      ],
+      "cons": [
+       "Three-player co-op needs a multitap on the original console."
+      ],
+      "verdict": "Equivalent to the Collection version for anyone with the hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Secret of Mana (2010, Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "A port of the SNES game still listed on the App Store (https://apps.apple.com/app/id407949800)."
+      ],
+      "cons": [
+       "Touch controls replace the pad and co-op is gone (https://www.rpgfan.com/review/secret-of-mana-2010/)."
+      ],
+      "verdict": "Only if a phone is the only option.",
+      "avoid": null
+     }
+    ],
+    "skip": "The SNES original in Collection of Mana does everything this remake does better, except voice acting.",
+    "requires": null
+   },
+   {
+    "game_id": 119391,
+    "best": {
+     "name": "Trials of Mana (2020 remake, PS4, PC, Xbox Series)",
+     "platforms": [
+      "PS4",
+      "Steam",
+      "Xbox Series"
+     ]
+    },
+    "why": "This is the remake recommended in the Trials of Mana entry: a full 3D action RPG built on the 1995 story, with a fourth class tier, a post-game chapter and voice acting (https://www.gameinformer.com/review/trials-of-mana/trials-of-mana-review-fun-but-faithful-to-a-fault); (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276). It runs on PS4, PC, Switch, mobile and Xbox Series (https://www.gematsu.com/2021/06/trials-of-mana-coming-to-ios-android-on-july-15); (https://www.gematsu.com/2024/09/trials-of-mana-now-available-for-xbox-series). See Trials of Mana for the full comparison.",
+    "pros": [
+     "Fast, readable combat with class abilities.",
+     "Each hero's route is fully voiced."
+    ],
+    "cons": [
+     "No co-op.",
+     "Light on story for a game this long (https://www.gameinformer.com/review/trials-of-mana/trials-of-mana-review-fun-but-faithful-to-a-fault)."
+    ],
+    "versions": [
+     {
+      "name": "Trials of Mana (2020 remake, PS4, PC, Xbox Series)",
+      "platforms": [
+       "PS4",
+       "Steam",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "A full 3D action remake with voice acting, a new fourth class tier and post-game content, following the original story closely (https://www.gameinformer.com/review/trials-of-mana/trials-of-mana-review-fun-but-faithful-to-a-fault); (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276).",
+       "On Xbox Series and Game Pass since September 2024 (https://www.gematsu.com/2024/09/trials-of-mana-now-available-for-xbox-series); (https://gamingbolt.com/trials-of-mana-and-legend-of-mana-are-available-now-on-xbox-series-x-s-and-game-pass)."
+      ],
+      "cons": [
+       "Single-player only: the original's local co-op is gone (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276).",
+       "Game Informer found it faithful to a fault, with a thin story and repetitive dungeons (https://www.gameinformer.com/review/trials-of-mana/trials-of-mana-review-fun-but-faithful-to-a-fault)."
+      ],
+      "verdict": "The best way to play for most people.",
+      "avoid": null
+     },
+     {
+      "name": "Trials of Mana (2020 remake, Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The same remake, playable handheld (https://www.nintendoworldreport.com/review/53549/trials-of-mana-switch-review)."
+      ],
+      "cons": [
+       "The least powerful hardware of the remake's platforms; per-platform performance was not compared here."
+      ],
+      "verdict": "The portable choice.",
+      "avoid": null
+     },
+     {
+      "name": "Trials of Mana (2021 remake port, Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "The remake on iOS and Android since July 2021 (https://www.gematsu.com/2021/06/trials-of-mana-coming-to-ios-android-on-july-15)."
+      ],
+      "cons": [
+       "Touch controls for a 3D action game."
+      ],
+      "verdict": "Only if a phone is the only option.",
+      "avoid": null
+     },
+     {
+      "name": "Trials of Mana (Super Famicom, in Collection of Mana for Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The 1995 original with its 2D sprite art and up to three players in co-op, and its first official English translation (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch); (https://www.thegamer.com/collection-mana-review-still-great-twenty-years-later/)."
+      ],
+      "cons": [
+       "The class system and gear are explained poorly, and the 2D combat is simpler than the remake's (https://kotaku.com/trials-of-mana-original-remake-best-version-1851615276)."
+      ],
+      "verdict": "For co-op with friends, or for anyone who prefers 16-bit art.",
+      "avoid": null
+     },
+     {
+      "name": "Seiken Densetsu 3 (Super Famicom)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original cartridge."
+      ],
+      "cons": [
+       "Japanese only (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch)."
+      ],
+      "verdict": "Only for Japanese readers or collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 14989,
+    "best": {
+     "name": "Dawn of Mana (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "A 3D action game for PS2 (2006 in Japan, 2007 in North America) built around a physics system for throwing objects at enemies. Reviews were poor, citing an awkward camera, a level-reset system that undoes your progress in each chapter, and dull combat (https://www.gamespot.com/games/dawn-of-mana/reviews/); (https://www.gamesradar.com/dawn-of-mana-review). It was never released in Europe and has no re-release.",
+    "pros": [
+     "Lush art and music by series composers."
+    ],
+    "cons": [
+     "Your level resets at the start of each chapter (https://www.gamesradar.com/dawn-of-mana-review).",
+     "A frustrating camera and repetitive combat (https://www.gamespot.com/games/dawn-of-mana/reviews/)."
+    ],
+    "versions": [
+     {
+      "name": "Dawn of Mana (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak 3D experiment that the series later abandoned; nothing in it is needed to enjoy the other games.",
+    "requires": null
+   },
+   {
+    "game_id": 279636,
+    "best": {
+     "name": "Visions of Mana (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "The first new mainline Mana game since Dawn of Mana, released in 2024 for PS5, PS4, Xbox Series and PC (https://www.playstation.com/en-gb/games/visions-of-mana/). Val escorts a group of chosen representatives to the Mana Tree across a bright semi-open world, using elemental vessels that change classes and open up traversal. Reviewers liked the world and the combat but found the story and side content slight (https://www.techradar.com/gaming/visions-of-mana-review); (https://gamesradar.com/games/action-rpg/visions-of-mana-review); (https://kotaku.com/visions-of-mana-review-square-enix--1851632322). The current-generation versions are the ones to buy.",
+    "pros": [
+     "Large, colourful zones with secrets opened by elemental vessels.",
+     "Class switching through vessels gives each party member many roles."
+    ],
+    "cons": [
+     "A predictable story with a long, slow opening.",
+     "Repetitive side quests (https://gamesradar.com/games/action-rpg/visions-of-mana-review)."
+    ],
+    "versions": [
+     {
+      "name": "Visions of Mana (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The versions reviewers played (https://www.techradar.com/gaming/visions-of-mana-review); (https://gamesradar.com/games/action-rpg/visions-of-mana-review)."
+      ],
+      "cons": [],
+      "verdict": "The ones to buy.",
+      "avoid": null
+     },
+     {
+      "name": "Visions of Mana (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "Available for players without current hardware (https://www.playstation.com/en-gb/games/visions-of-mana/)."
+      ],
+      "cons": [
+       "Built for older hardware; its performance was not covered in the reviews read."
+      ],
+      "verdict": "Only without a PS5, Xbox Series or PC.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 14988,
+    "best": {
+     "name": "Children of Mana (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A DS dungeon crawler (2006) with four heroes and up to four-player local co-op, built around short random dungeons rather than exploration. GameSpot and GamesRadar found it fun in short bursts but thin and repetitive (https://www.gamespot.com/reviews/children-of-mana-review/1900-6161608/); (https://gamesradar.com/au/children-of-mana-review).",
+    "pros": [
+     "Quick dungeon runs suit handheld play.",
+     "Four-player wireless co-op."
+    ],
+    "cons": [
+     "Little exploration or story.",
+     "Repetitive dungeons."
+    ],
+    "versions": [
+     {
+      "name": "Children of Mana (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A thin dungeon crawler; optional for anyone not set on every Mana game.",
+    "requires": null
+   },
+   {
+    "game_id": 14990,
+    "best": {
+     "name": "Heroes of Mana (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "A DS real-time strategy game (2007) and prequel to Trials of Mana, with lovely sprites but cramped controls and poor unit pathfinding (https://www.gamesradar.com/heroes-of-mana-review/).",
+    "pros": [
+     "Detailed sprite art and a prequel story to Trials of Mana."
+    ],
+    "cons": [
+     "Units get stuck on terrain.",
+     "Unit limits make battles slow."
+    ],
+    "versions": [
+     {
+      "name": "Heroes of Mana (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "An awkward strategy spin-off; only for completists.",
+    "requires": null
+   },
+   {
+    "game_id": 174178,
+    "best": {
+     "name": "Echoes of Mana (Mobile)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "A free-to-play gacha action RPG for phones that gathered characters from across the series. Square Enix ended its service on 15 May 2023, less than a year after launch, so it can no longer be played (https://gematsu.com/2023/02/echoes-of-mana-to-end-service-on-may-15).",
+    "pros": [
+     "Brought characters from the whole series together."
+    ],
+    "cons": [
+     "No longer playable."
+    ],
+    "versions": [
+     {
+      "name": "Echoes of Mana (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version; offline since 2023.",
+      "avoid": null
+     }
+    ],
+    "skip": "Shut down in May 2023.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Final Fantasy Adventure is short and shows the series' roots; Secret of Mana adds co-op and the ring menu; Trials of Mana (in its remake) adds class choices and multiple heroes; Legend of Mana is the series at its most artful; and Visions of Mana brings it into a modern open-zone design. The games are standalone, so nothing is lost by stopping at any point.",
+    "why": "The games worth playing, oldest first, in their recommended versions.",
+    "games": [
+     {
+      "game_id": 407,
+      "note": "In Collection of Mana."
+     },
+     {
+      "game_id": 3216,
+      "note": "In Collection of Mana."
+     },
+     {
+      "game_id": 11227,
+      "note": "Play the 2020 remake."
+     },
+     {
+      "game_id": 14986,
+      "note": "Remastered."
+     },
+     {
+      "game_id": 279636,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Modern first",
+    "why": "For players who bounce off 16-bit games: start with the modern-feeling entries, then go back.",
+    "games": [
+     {
+      "game_id": 119391,
+      "note": null
+     },
+     {
+      "game_id": 279636,
+      "note": null
+     },
+     {
+      "game_id": 14986,
+      "note": "Remastered."
+     },
+     {
+      "game_id": 3216,
+      "note": "In Collection of Mana."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Collection of Mana is the cheapest way to get the first three games, including the only official English version of the original Trials of Mana (https://www.nintendoworldreport.com/review/51035/collection-of-mana-review-switch)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether Adventures of Mana is still sold on phones, and whether it has a Switch release, was not confirmed.",
+   "Whether Collection of Mana has save states or other emulation options, and whether any Mana game is on Nintendo Switch Online, was not checked.",
+   "Per-platform resolution and frame rate for the Trials of Mana remake and Visions of Mana were not checked; the Switch remark rests on Nintendo World Report.",
+   "Search results gave links without page text in this run, so claims cite review pages whose content matches widely reported facts but were not reread in full.",
+   "Rise of Mana, Friends of Mana and Circle of Mana (Japan-only mobile games) were not researched and have no entries."
+  ]
+ }
+]
