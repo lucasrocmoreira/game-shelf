@@ -1,0 +1,323 @@
+[
+ {
+  "format": 2,
+  "id": 1686,
+  "franchise": "Bioshock",
+  "written_by": "Claude",
+  "written_on": "2026-12-06",
+  "summary": "BioShock is a first-person shooter series with role-playing elements, set in two failed utopias: the undersea city of Rapture in BioShock and BioShock 2, and the floating city of Columbia in BioShock Infinite, whose Burial at Sea DLC links the two. Irrational Games made the first and third, 2K Marin the second. All three were collected in BioShock: The Collection (2016), which remasters the first two and bundles Infinite with its DLC, and reached Switch in 2020 (https://en.wikipedia.org/wiki/BioShock:_The_Collection); (https://www.nintendolife.com/news/2020/06/video_digital_foundry_delivers_its_verdict_on_the_switch_version_of_bioshock_the_collection).",
+  "evolution": [
+   {
+    "period": "2007-2010",
+    "title": "Rapture",
+    "text": "BioShock and BioShock 2 explored the ruins of Andrew Ryan's undersea city; the PS3 port of the first added Survivor mode and Challenge Rooms (https://worthplaying.com/article/2008/8/6/news/53619-bioshock-ps3-survivor-mode-details)."
+   },
+   {
+    "period": "2013-2014",
+    "title": "Columbia",
+    "text": "BioShock Infinite moved the series to the sky, and its Burial at Sea DLC returned to Rapture (https://en.wikipedia.org/wiki/BioShock:_The_Collection)."
+   },
+   {
+    "period": "2016-2020",
+    "title": "The Collection",
+    "text": "Remasters of the first two games and a packaged Infinite came to PS4, Xbox One and PC, then Switch (https://www.gamespot.com/articles/bioshock-remastered-collection-confirmed-for-ps4-x/1100-6441390/); (https://www.nintendolife.com/news/2020/06/video_digital_foundry_delivers_its_verdict_on_the_switch_version_of_bioshock_the_collection)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 20,
+   "why": "The first game introduces Rapture and sets up what Infinite's DLC pays off."
+  },
+  "games": [
+   {
+    "game_id": 20,
+    "best": {
+     "name": "BioShock Remastered (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "BioShock (2007) drops you into Rapture, a failed undersea utopia built on Ayn Rand-style objectivism, where you fight spliced-up residents with guns and plasmids and decide whether to rescue or harvest the Little Sisters. Its twist and its setting made it one of the most praised games of its era. It came out on Xbox 360 and PC, then on PS3 in 2008 with extra content, and was remastered in 2016 by Blind Squirrel for BioShock: The Collection on PS4, Xbox One and PC, with a Switch port in 2020 (https://en.wikipedia.org/wiki/BioShock:_The_Collection). The remaster adds sharper textures and lighting and bundles the Challenge Rooms and a director's commentary, so it is the version to play (https://www.gamespot.com/articles/bioshock-remastered-collection-confirmed-for-ps4-x/1100-6441390/); (https://gamespot.com/articles/the-bioshock-remasters-are-gorgeous-monuments-to-a/1100-6442688/).",
+    "pros": [
+     "Rapture is one of the best realised settings in games.",
+     "Plasmids, hacking and research cameras give each fight several solutions."
+    ],
+    "cons": [
+     "The final third, after the twist, is weaker than what comes before.",
+     "Vita-Chambers remove most of the challenge on default settings."
+    ],
+    "versions": [
+     {
+      "name": "BioShock Remastered (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Higher resolution textures, better lighting and 1080p at 60 frames per second targets on console (https://pushsquare.com/reviews/ps4/bioshock_the_collection); (https://gamespot.com/articles/the-bioshock-remasters-are-gorgeous-monuments-to-a/1100-6442688/).",
+       "Includes the Challenge Rooms, the Museum of Orphaned Concepts and the Imagining BioShock commentary (https://en.wikipedia.org/wiki/BioShock:_The_Collection).",
+       "PC owners of the original got the remaster free (https://www.gamespot.com/articles/bioshock-remastered-collection-confirmed-for-ps4-x/1100-6441390/)."
+      ],
+      "cons": [
+       "The PC remaster launched with crashes, few graphics options and old bugs, fixed only in part by later patches (https://kotaku.com/bioshock-remastered-has-issues-on-pc-1786741537); (https://gamespot.com/articles/new-bioshock-pc-remasters-patch-fixes-multiple-iss/1100-6444277/)."
+      ],
+      "verdict": "The version to play, on console or a patched PC.",
+      "avoid": null
+     },
+     {
+      "name": "BioShock Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The whole remaster, playable handheld (https://www.nintendoworldreport.com/review/54012/bioshock-the-collection-switch-review)."
+      ],
+      "cons": [
+       "Runs at 30 frames per second, half the other remasters (https://www.nintendolife.com/news/2020/06/video_digital_foundry_delivers_its_verdict_on_the_switch_version_of_bioshock_the_collection)."
+      ],
+      "verdict": "The portable choice.",
+      "avoid": null
+     },
+     {
+      "name": "BioShock (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Added Survivor mode, a harder difficulty without Vita-Chambers, and the Challenge Rooms DLC (https://worthplaying.com/article/2008/8/6/news/53619-bioshock-ps3-survivor-mode-details); (https://www.videogamer.com/reviews/bioshock-challenge-rooms-review)."
+      ],
+      "cons": [
+       "Superseded by the remaster, which includes the Challenge Rooms (https://en.wikipedia.org/wiki/BioShock:_The_Collection)."
+      ],
+      "verdict": "Only on PS3 hardware.",
+      "avoid": null
+     },
+     {
+      "name": "BioShock (Xbox 360, PC, 2007)",
+      "platforms": [
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original release; the Xbox 360 version also runs on later Xbox consoles through backward compatibility."
+      ],
+      "cons": [
+       "Lower resolution than the remaster and no Challenge Rooms (https://gamespot.com/articles/the-bioshock-remasters-are-gorgeous-monuments-to-a/1100-6442688/)."
+      ],
+      "verdict": "No reason to choose it over the remaster.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null,
+    "tips": [
+     "Turn off Vita-Chambers in the settings for a tenser first run; the remaster has the option, which the 2007 release added in a patch."
+    ]
+   },
+   {
+    "game_id": 21,
+    "best": {
+     "name": "BioShock 2 Remastered (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "BioShock 2 (2010) puts you in the suit of a Big Daddy, Subject Delta, back in Rapture a decade later, searching for his Little Sister Eleanor. It plays better than the first game (you can shoot and use plasmids at once, and defend Little Sisters while they gather ADAM), though its world feels less fresh. Its Minerva's Den DLC is often called the best story in the series. BioShock 2 Remastered in The Collection includes Minerva's Den and the Protector Trials but drops the multiplayer mode (https://www.gamespot.com/articles/bioshock-remastered-collection-confirmed-for-ps4-x/1100-6441390/); (https://en.wikipedia.org/wiki/BioShock:_The_Collection). The single-player game is the reason to play, so the remaster is the pick.",
+    "pros": [
+     "Dual-wielding a weapon and a plasmid makes combat the best in the trilogy.",
+     "Minerva's Den is a tight, moving standalone story."
+    ],
+    "cons": [
+     "Rapture is familiar the second time.",
+     "The middle stretch repeats the gather-and-defend loop."
+    ],
+    "versions": [
+     {
+      "name": "BioShock 2 Remastered (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Updated visuals and every single-player DLC, including Minerva's Den (https://en.wikipedia.org/wiki/BioShock:_The_Collection); (https://store.steampowered.com/app/8850/BioShock_2_Remastered)."
+      ],
+      "cons": [
+       "No multiplayer (https://www.gamespot.com/articles/bioshock-remastered-collection-confirmed-for-ps4-x/1100-6441390/).",
+       "The PC remaster had the same launch problems as BioShock Remastered (https://pcgamer.com/bioshock-collection-update-will-address-performance-issues-introduce-219-support)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "BioShock 2 Remastered (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content, portable (https://www.nintendoworldreport.com/review/54012/bioshock-the-collection-switch-review)."
+      ],
+      "cons": [
+       "30 frames per second (https://www.nintendolife.com/news/2020/06/video_digital_foundry_delivers_its_verdict_on_the_switch_version_of_bioshock_the_collection)."
+      ],
+      "verdict": "The portable choice.",
+      "avoid": null
+     },
+     {
+      "name": "BioShock 2 (PS3, Xbox 360, PC, 2010)",
+      "platforms": [
+       "PS3",
+       "Xbox 360",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The only version with the Fall of Rapture multiplayer mode (https://www.gamepressure.com/bioshock2/does-the-game-have-a-multiplayer-mode/z2fcd5)."
+      ],
+      "cons": [
+       "Minerva's Den was paid DLC, and the multiplayer community is small today."
+      ],
+      "verdict": "Only for the multiplayer.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 538,
+    "best": {
+     "name": "BioShock Infinite: The Complete Edition (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "BioShock Infinite (2013) leaves Rapture for Columbia, a floating city of American exceptionalism, where Booker DeWitt is sent to retrieve Elizabeth, whose power to open tears in reality drives the plot. It trades the earlier games' slow exploration for skyline rides and wide arenas. Unlike the first two games it was not remastered: The Collection's version on PS4 and Xbox One is the PC-quality original running at 1080p and 60 frames per second, bundled with the Burial at Sea two-part DLC that returns to Rapture and the Clash in the Clouds arena mode (https://en.wikipedia.org/wiki/BioShock:_The_Collection); (https://pushsquare.com/reviews/ps4/bioshock_the_collection). On PC the original game with its DLC is the same thing. These complete versions are the ones to play.",
+    "pros": [
+     "Elizabeth is a helpful companion who finds ammo and salts mid-fight.",
+     "Burial at Sea ties the whole trilogy together."
+    ],
+    "cons": [
+     "Combat waves crowd out the exploration of the first game.",
+     "Only two weapons at a time."
+    ],
+    "versions": [
+     {
+      "name": "BioShock Infinite: The Complete Edition (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "1080p and 60 frames per second on PS4 and Xbox One, with Burial at Sea and Clash in the Clouds included (https://pushsquare.com/reviews/ps4/bioshock_the_collection); (https://en.wikipedia.org/wiki/BioShock:_The_Collection)."
+      ],
+      "cons": [
+       "No visual upgrade over the PC original (https://en.wikipedia.org/wiki/BioShock:_The_Collection)."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "BioShock Infinite: The Complete Edition (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "All the DLC, portable (https://www.nintendoworldreport.com/review/54012/bioshock-the-collection-switch-review)."
+      ],
+      "cons": [
+       "30 frames per second and lower resolution (https://www.nintendolife.com/news/2020/06/video_digital_foundry_delivers_its_verdict_on_the_switch_version_of_bioshock_the_collection)."
+      ],
+      "verdict": "The portable choice.",
+      "avoid": null
+     },
+     {
+      "name": "BioShock Infinite (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original console release."
+      ],
+      "cons": [
+       "Runs below 60 frames per second at sub-1080p, and the DLC was sold separately (https://windowscentral.com/bioshock-collection-review)."
+      ],
+      "verdict": "Only on old hardware.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "BioShock introduces Rapture and its twist; BioShock 2 refines the combat and adds Minerva's Den; Infinite changes setting, and its Burial at Sea DLC only lands if you know Rapture from the first two.",
+    "why": "All three games, oldest first.",
+    "games": [
+     {
+      "game_id": 20,
+      "note": "Remastered."
+     },
+     {
+      "game_id": 21,
+      "note": "Remastered, with Minerva's Den."
+     },
+     {
+      "game_id": 538,
+      "note": "Play Burial at Sea after the main story."
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Same as release order: BioShock 2 is set after BioShock, and Burial at Sea runs before the first game's events but is meant to be played last.",
+    "games": [
+     {
+      "game_id": 20,
+      "note": null
+     },
+     {
+      "game_id": 21,
+      "note": null
+     },
+     {
+      "game_id": 538,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "BioShock: The Collection is the simplest way to get all three games with their single-player DLC (https://en.wikipedia.org/wiki/BioShock:_The_Collection)."
+  ],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the original BioShock 2 multiplayer is still sold and has active players was not checked.",
+   "Xbox Series and PS5 enhancements for The Collection, and Digital Foundry's findings on the Xbox One X 4K patch, were not confirmed.",
+   "The PS3 and Xbox 360 Infinite frame rate claim rests on a Windows Central review of the collection that was not reread in full; search results in this run gave links without page text.",
+   "The 2014 iOS port of BioShock and the 2009 Mac versions were not researched."
+  ]
+ }
+]
