@@ -1,0 +1,846 @@
+[
+ {
+  "format": 2,
+  "id": 2005,
+  "franchise": "SoulCalibur",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "SoulCalibur is Bandai Namco's 3D weapon-based fighting series, made by the internal team Project Soul. It began in 1996 as the arcade game Soul Edge (Soul Blade on PlayStation outside Japan), and every later game is called SoulCalibur. Fighters battle with swords, staves and other weapons over two cursed blades, Soul Edge and Soul Calibur, in a fantasy version of the 16th and 17th centuries, with free eight-way movement and the Guard Impact parry at the heart of the system (https://en.wikipedia.org/wiki/Soul_Edge). The series is known for its single-player modes (Edge Master, Mission Battle, Weapon Master, Chronicles of the Sword, Libra of Souls) and for guest characters such as Link, Spawn, Heihachi, Darth Vader, Yoda, Kratos, Ezio, 2B and Geralt. The numbered games are revisions of one design rather than one continuing adventure, so the choice is mainly about which version is still playable: SoulCalibur VI (2018) on PC and current consoles is the only one easy to buy new, while the Xbox 360 versions of the first two games and SoulCalibur V were delisted (https://www.videogameschronicle.com/news/soul-calibur-5-is-being-permanently-delisted-next-week/), and SoulCalibur III and Broken Destiny returned on PS4 and PS5 as PlayStation classics.",
+  "evolution": [
+   {
+    "period": "1996-1999",
+    "title": "Soul Edge to SoulCalibur",
+    "text": "Soul Edge reached arcades in early 1996 on Namco's System 11 board, with a Ver. II that added Guard Impacts, and its PlayStation port, renamed Soul Blade abroad, added the Edge Master story mode (https://en.wikipedia.org/wiki/Soul_Edge). SoulCalibur (1998 arcade, 1999 Dreamcast) introduced eight-way run, and its Dreamcast version, with Mission Battle and a museum of unlockables, became one of the best-reviewed fighting games of its time (https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)."
+   },
+   {
+    "period": "2002-2005",
+    "title": "Guests and campaigns",
+    "text": "SoulCalibur II gave each console its own guest (Heihachi on PS2, Spawn on Xbox, Link on GameCube) and added the Weapon Master campaign (https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/). SoulCalibur III (2005) went PS2-first with a character creator, Tales of Souls and the strategy mode Chronicles of the Sword (https://wikiwand.com/en/articles/Soulcalibur_III)."
+   },
+   {
+    "period": "2007-2014",
+    "title": "HD era",
+    "text": "SoulCalibur IV (2008) brought the series to PS3 and Xbox 360 with Darth Vader and Yoda as console-exclusive guests (https://www.gamesradar.com/au/star-wars-characters-invade-soulcalibur-iv/). Broken Destiny (2009) followed on PSP, and SoulCalibur V (2012) jumped 17 years ahead in the story with a mostly new cast. The Wii action spin-off Legends (2007) and the free-to-play PS3 Lost Swords (2014, closed 2015) were poorly received (https://www.gematsu.com/2015/09/soulcalibur-lost-swords-shut-down-november-30)."
+   },
+   {
+    "period": "2018-2026",
+    "title": "SoulCalibur VI and after",
+    "text": "SoulCalibur VI (2018, PS4, Xbox One and PC) retold the era of the first SoulCalibur with the Reversal Edge mechanic and two seasons of DLC characters, passing two million sales in July 2021 (https://gematsu.com/2021/07/soulcalibur-vi-sales-top-two-million); its last dated patch came in November 2020. No new SoulCalibur had been announced by December 2026; a March 2026 Bandai Namco job listing for an unannounced fighting game led to speculation only (https://mp1st.com/news/bandai-namco-appears-to-be-developing-a-new-fighting-game). SoulCalibur III's 2025 PS4 and PS5 re-release brought a PS2 entry back to sale (https://comicbook.com/gaming/news/ps2-game-returns-with-new-release-on-ps5-and-ps4-20-years-later/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 76885,
+   "why": "SoulCalibur VI is the only entry sold new on current platforms, has the deepest tutorial and training tools in the series, and retells the story of the first SoulCalibur, so it needs no knowledge of the older games."
+  },
+  "games": [
+   {
+    "game_id": 1563,
+    "best": {
+     "name": "Soul Blade (PS1)",
+     "platforms": [
+      "PS1"
+     ]
+    },
+    "why": "Namco's first weapon-based 3D fighter, built by the team that became Project Soul and released in arcades on the PlayStation-based System 11 board as Soul Edge (Japanese title: ソウルエッジ). The arcade game came in two revisions: Ver. I (February 1996), where Hwang was only an unlockable palette swap of Mitsurugi, and Ver. II (May 1996), which made Hwang a full character with his own moves, added Cervantes as a playable fighter, introduced Guard Impacts and air combos, expanded every move list and added stages (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge). The PlayStation port, renamed Soul Blade outside Japan to avoid a trademark dispute with EDGE Games, is based on Ver. II and adds a great deal: five unlockable characters on top of the ten starters (including the Soul Edge boss), three costumes per character, Edge Master mode, seven extra weapons per character with their own stats, CG endings with a good and a bad outcome for each of the ten base characters, an opening CG movie and three soundtrack choices (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge). It is the clear pick, and the only home version.",
+    "pros": [
+     "Edge Master mode is a full single-player campaign: a story told as a book, a map of fights with special rules, and a new weapon earned at the end of each chapter (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge)",
+     "Each weapon has its own power, defense and durability stats, which changes how characters play",
+     "Ver. II introduced the Guard Impact, the parry system the whole series is built on"
+    ],
+    "cons": [
+     "Weapons can break and the weapon-gauge system was dropped in later games, so it plays differently from SoulCalibur onward",
+     "Smaller roster and slower, stiffer movement than SoulCalibur's eight-way run"
+    ],
+    "versions": [
+     {
+      "name": "Soul Blade (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": true,
+      "pros": [
+       "Based on arcade Ver. II, with five extra unlockable characters, Edge Master mode, extra weapons, three costumes per fighter and CG endings (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge)",
+       "Choice of the arcade soundtrack, an arranged soundtrack or the home-only Khan Super Session (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge)"
+      ],
+      "cons": [
+       "The North American release censors a nude shot of Sophitia in the opening, and the European release swaps Li Long's nunchaku for a three-section staff (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge)",
+       "Never re-released digitally: it is a PS1 disc only"
+      ],
+      "verdict": "The version to play. The Japanese Soul Edge disc avoids the regional edits if that matters to you.",
+      "avoid": null
+     },
+     {
+      "name": "Soul Edge (Arcade, Ver. II)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [
+       "The finished arcade balance, with Cervantes, a real Hwang and Guard Impacts (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge)"
+      ],
+      "cons": [
+       "Arcade mode only: none of the PS1 extras, modes or bonus characters",
+       "No official home release of the arcade board"
+      ],
+      "verdict": "Only for historians with access to a cabinet; the PS1 version contains it and more.",
+      "avoid": null
+     },
+     {
+      "name": "Soul Edge (Arcade, Ver. I)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Hwang is an unlockable Mitsurugi clone, Cervantes is not playable, and there are no Guard Impacts or air combos (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge)"
+      ],
+      "verdict": "Superseded within three months by Ver. II.",
+      "avoid": "The unfinished first revision, missing the parry system the series is known for."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In Edge Master mode some fights have handicap rules, and each chapter ends with a new weapon; finishing a character's chapters is how the extra weapons are earned (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge)"
+    ],
+    "fun_facts": [
+     "The game was renamed Soul Blade in the West because of a trademark held by EDGE Games (Wikipedia, https://en.wikipedia.org/wiki/Soul_Edge)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1564,
+    "best": {
+     "name": "SoulCalibur (Dreamcast)",
+     "platforms": [
+      "Dreamcast"
+     ]
+    },
+    "why": "The game that defined the series: eight-way run, a cleaner Guard Impact system and a roster that introduced Kilik, Xianghua, Maxi, Nightmare and Astaroth. It started in arcades in 1998 on Namco's PlayStation-based System 12 board, but the 1999 Dreamcast version is the one people remember: higher-resolution textures and more polygons at 60 frames per second, cloth and hair physics, re-rendered stages with weather effects, a new intro, the Mission Battle mode (where Edge Master teaches throws and guard cancels and sets challenge fights) and a Museum where mission points buy art, costumes, stages and character profiles (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/). The 2008 Xbox Live Arcade version is an HD port of the Dreamcast game, but it drops Mission Battle, gives you every character and all the art from the start, has no online play beyond leaderboards and no widescreen (GameSpot, https://www.gamespot.com/reviews/soulcalibur-review/1900-6193492/; Shacknews, https://shacknews.com/article/53443/soul-calibur-xbla-stripped-of). The 2012 iOS version (later Android) is based on that XBLA port and also lacks Team Battle and multiplayer (TouchArcade, https://toucharcade.com/2012/01/19/soulcalibur-review/). The Dreamcast disc remains the complete version.",
+    "pros": [
+     "Mission Battle and the Museum give single players a long list of unlocks to work toward (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)",
+     "Eight-way run made movement and sidestepping central to play, a big step from Soul Edge",
+     "Team Battle supports up to eight characters per side (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)"
+    ],
+    "cons": [
+     "Many key characters, including Kilik, Xianghua, Nightmare and Astaroth, start locked in the Dreamcast version (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)",
+     "No modern re-release that keeps Mission Battle"
+    ],
+    "versions": [
+     {
+      "name": "SoulCalibur (Dreamcast)",
+      "platforms": [
+       "Dreamcast"
+      ],
+      "best": true,
+      "pros": [
+       "Better graphics than the arcade at 60 frames per second, with physics effects and weather on stages (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)",
+       "The only version with Mission Battle, plus Museum, Team Battle, Survival and Extra Survival (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)"
+      ],
+      "cons": [
+       "480p at most and 4:3 only",
+       "The US release removed the Internet mode, which only linked to a web gallery (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)"
+      ],
+      "verdict": "The definitive SoulCalibur; worth the hardware for anyone who wants the full single-player content.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur (Xbox 360, Xbox Live Arcade)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Visuals reworked to look clean on HD screens (GameSpot, https://www.gamespot.com/reviews/soulcalibur-review/1900-6193492/)",
+       "All 19 characters available from the start, which suits local versus play",
+       "Playable on Xbox One and Series X|S through backward compatibility (Pure Xbox, https://www.purexbox.com/news/2022/05/soulcalibur-1-and-2-seem-to-have-been-delisted-on-the-xbox-store)"
+      ],
+      "cons": [
+       "No Mission Battle, so the unlocks have no game around them (Shacknews, https://shacknews.com/article/53443/soul-calibur-xbla-stripped-of)",
+       "No online versus, only leaderboards, and no widescreen (GameSpot, https://www.gamespot.com/reviews/soulcalibur-review/1900-6193492/)",
+       "Delisted from the Xbox Store by May 2022; only previous buyers can download it (Pure Xbox, https://www.purexbox.com/news/2022/05/soulcalibur-1-and-2-seem-to-have-been-delisted-on-the-xbox-store; Sirus Gaming, https://sirusgaming.com/soulcalibur-classic-games-delisted-xbox-store)"
+      ],
+      "verdict": "Fine for couch versus on a modern Xbox if you already own it; the Dreamcast version is better in every other way.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Smooth frame rate and adjustable on-screen buttons (TouchArcade, https://toucharcade.com/2012/01/19/soulcalibur-review/)"
+      ],
+      "cons": [
+       "Based on the XBLA port, with no Mission Battle and no Team Battle, and no multiplayer at launch (TouchArcade, https://toucharcade.com/2012/01/19/soulcalibur-review/)",
+       "Touch controls are a poor fit for Guard Impact timing",
+       "No longer easy to find on current app stores"
+      ],
+      "verdict": "A curiosity; play it on a console instead.",
+      "avoid": "The weakest way to play: cut-down modes on touch controls."
+     },
+     {
+      "name": "SoulCalibur (Arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [
+       "The original System 12 release that started the series' eight-way run"
+      ],
+      "cons": [
+       "Lower-detail graphics and none of the Dreamcast's modes or unlocks (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)"
+      ],
+      "verdict": "Superseded by the Dreamcast version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the Dreamcast version, play Mission Battle early: its points are the currency for the Museum, where most costumes, stages and the character profiles are bought (GameSpot, https://gamespot.com/reviews/soul-calibur-review/1900-2540664/)"
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1565,
+    "best": {
+     "name": "SoulCalibur II HD Online (Xbox 360, PS3)",
+     "platforms": [
+      "Xbox 360",
+      "PS3",
+      "Xbox One",
+      "Xbox Series"
+     ]
+    },
+    "why": "SoulCalibur II (arcade 2002, consoles 2003) refined the first game's system and became famous for giving each console its own guest: Heihachi from Tekken on PS2, Spawn on Xbox and Link from Zelda on GameCube, while all three home versions added the new character Necrid (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/). The home versions also added Weapon Master, a map-based campaign of challenge fights with special rules, dungeons with bosses, and most of the game's unlocks (Destructoid, https://www.destructoid.com/reviews/review-soulcalibur-ii-hd-online/). On the 2003 discs, GameSpot found the Xbox version slightly sharper with 720p output, 5.1 sound and faster loading, the PS2 controller the best fit, and the GameCube d-pad a little small (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/). SoulCalibur II HD Online (November 2013, PS3 and Xbox 360) puts Heihachi and Spawn on both systems, keeps Weapon Master and adds HD visuals and online ranked and player matches, but leaves out Link (Push Square, https://pushsquare.com/reviews/psn/soulcalibur_ii_hd_online; Destructoid, https://www.destructoid.com/reviews/review-soulcalibur-ii-hd-online/). It is the best version if you can get it, but it was delisted between 2020 and 2022 on both stores and can only be redownloaded by previous buyers, on Xbox 360, Xbox One or Series (Delisted Games, https://delistedgames.com/?p=16642; Engadget, https://www.engadget.com/2016/03/28/xbox-one-halo-wars-soul-calibur-2-kof-98/).",
+    "pros": [
+     "Weapon Master mode is a long single-player campaign with fights under poison, quicksand or wind rules (Push Square, https://pushsquare.com/reviews/psn/soulcalibur_ii_hd_online)",
+     "Three different guest characters across the original console versions (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)",
+     "Single-round Weapon Master fights and team battles make good local multiplayer (Push Square, https://pushsquare.com/reviews/psn/soulcalibur_ii_hd_online)"
+    ],
+    "cons": [
+     "Much of the roster has to be unlocked in Weapon Master (Destructoid, https://www.destructoid.com/reviews/review-soulcalibur-ii-hd-online/)",
+     "No version has all three guests"
+    ],
+    "versions": [
+     {
+      "name": "SoulCalibur II HD Online (Xbox 360, PS3)",
+      "platforms": [
+       "Xbox 360",
+       "PS3",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "Heihachi and Spawn in one version, on both systems (Push Square, https://pushsquare.com/reviews/psn/soulcalibur_ii_hd_online)",
+       "HD visuals and online ranked and player matches (Destructoid, https://www.destructoid.com/reviews/review-soulcalibur-ii-hd-online/)",
+       "The Xbox 360 version runs on Xbox One and Series through backward compatibility (Engadget, https://www.engadget.com/2016/03/28/xbox-one-halo-wars-soul-calibur-2-kof-98/)"
+      ],
+      "cons": [
+       "No Link (Destructoid, https://www.destructoid.com/reviews/review-soulcalibur-ii-hd-online/)",
+       "Bare-bones online: no lobbies or spectating, back to the main menu after every fight, noticeable input lag and unreliable connections (Destructoid, https://www.destructoid.com/reviews/review-soulcalibur-ii-hd-online/; Push Square, https://pushsquare.com/reviews/psn/soulcalibur_ii_hd_online)",
+       "Some blurry textures and backgrounds show the PS2-era assets (Push Square, https://pushsquare.com/reviews/psn/soulcalibur_ii_hd_online)",
+       "Delisted on PS3 and Xbox 360 between 2020 and 2022: only previous buyers can download it (Delisted Games, https://delistedgames.com/?p=16642)"
+      ],
+      "verdict": "The best version for anyone who bought it before it was delisted, especially on a modern Xbox where it still runs; everyone else should pick an original disc by guest character.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur II (GameCube)",
+      "platforms": [
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "The only version with Link (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)",
+       "Widescreen progressive scan and Weapon Master mode (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)"
+      ],
+      "cons": [
+       "The GameCube controller's d-pad is small for this game (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)",
+       "No Heihachi or Spawn"
+      ],
+      "verdict": "The disc to get if you can't buy HD Online or you want Link.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur II (Xbox)",
+      "platforms": [
+       "Xbox"
+      ],
+      "best": false,
+      "pros": [
+       "Technically the best original release: slightly sharper image, 720p, Dolby Digital 5.1 and faster loading (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)"
+      ],
+      "cons": [
+       "Spawn is the only guest",
+       "The original Xbox controller is a weaker fit than the PS2 pad (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)"
+      ],
+      "verdict": "For players with an original Xbox and an HD TV who want Spawn.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur II (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The best controller of the three original versions (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)",
+       "Heihachi as guest"
+      ],
+      "cons": [
+       "Slightly softer image than the Xbox version and no 720p (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)"
+      ],
+      "verdict": "A good choice for PS2 owners; HD Online includes Heihachi with better visuals.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur II (Arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "No guest characters, no Necrid and no Weapon Master (GameSpot, https://gamespot.com/reviews/soul-calibur-ii-review/1900-6073261/)"
+      ],
+      "verdict": "Superseded by every home version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Weapon Master is where most costumes, weapons, stages and characters unlock, so play it before judging the roster (Destructoid, https://www.destructoid.com/reviews/review-soulcalibur-ii-hd-online/)"
+    ],
+    "fun_facts": [
+     "Speculation at the time linked HD Online's delisting to the licence for Spawn; Bandai Namco never commented (Sirus Gaming, https://sirusgaming.com/soulcalibur-classic-games-delisted-xbox-store)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1566,
+    "best": {
+     "name": "SoulCalibur III (PS5, PS4 re-release)",
+     "platforms": [
+      "PS5",
+      "PS4"
+     ]
+    },
+    "why": "SoulCalibur III (2005) skipped the arcade at first and launched as a PS2 exclusive built around single-player content: Tales of Souls, a story mode told as a book with button prompts in cutscenes that change outcomes; Character Creation, with 13 occupations and custom weapons and styles; and Chronicles of the Sword, a real-time strategy campaign across 20 chapters that switches to normal fights. It added Tira, Zasalamel and Setsuka, giving the series its largest roster to that point, but has no online play (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III). The PS2 release has a notorious save bug: deleting or moving memory card saves made before your SoulCalibur III save can corrupt it, sometimes beyond recovery (Speedrun.com, https://www.speedrun.com/soulcalibur_iii/guides/4a8zf). SoulCalibur III: Arcade Edition (2006) retuned the balance and fixed glitches, made Abyss a non-playable boss and reworked Hwang, Li Long and Amy, but it never had a home release (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III). In December 2025 Bandai Namco re-released the PS2 game on PS4 and PS5, sold separately and included in PS Plus Premium, with upscaling, rewind, quick saves and video filters (ComicBook, https://comicbook.com/gaming/news/ps2-game-returns-with-new-release-on-ps5-and-ps4-20-years-later/; MP1st, https://mp1st.com/news/soulcalibur-iii-coming-to-ps5-ps4-ps-plus-standalone-also-planned). That version keeps all the home modes, avoids juggling PS2 memory cards and is easy to buy, so it is the pick.",
+    "pros": [
+     "Character Creation and Chronicles of the Sword give it more single-player content than any earlier game (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)",
+     "Introduces Tira, Zasalamel and Setsuka",
+     "Tales of Souls branches based on cutscene inputs (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)"
+    ],
+    "cons": [
+     "No online play (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)",
+     "The home version's balance and glitches were only fixed in the arcade-only Arcade Edition",
+     "Cuts returning fighters such as Inferno, Necrid and Edge Master (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)"
+    ],
+    "versions": [
+     {
+      "name": "SoulCalibur III (PS5, PS4 re-release)",
+      "platforms": [
+       "PS5",
+       "PS4"
+      ],
+      "best": true,
+      "pros": [
+       "Upscaling, rewind, quick saves and video filters (ComicBook, https://comicbook.com/gaming/news/ps2-game-returns-with-new-release-on-ps5-and-ps4-20-years-later/)",
+       "Sold standalone and included with PS Plus Premium (ComicBook, https://comicbook.com/gaming/news/ps2-game-returns-with-new-release-on-ps5-and-ps4-20-years-later/)",
+       "No physical memory cards to manage, which sidesteps the PS2 save-corruption scenario"
+      ],
+      "cons": [
+       "Still the PS2 game's balance, not the Arcade Edition's",
+       "Likely no trophies (MP1st, https://mp1st.com/news/soulcalibur-iii-coming-to-ps5-ps4-ps-plus-standalone-also-planned)"
+      ],
+      "verdict": "The easiest and safest way to play SoulCalibur III today.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur III (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "All home modes: Tales of Souls, Chronicles of the Sword and Character Creation (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)"
+      ],
+      "cons": [
+       "Deleting memory card saves older than your SoulCalibur III save can corrupt it; keep it on its own card (Speedrun.com, https://www.speedrun.com/soulcalibur_iii/guides/4a8zf)",
+       "480i/480p only"
+      ],
+      "verdict": "Fine on original hardware if you give the game its own memory card; otherwise use the PS4/PS5 version.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur III: Arcade Edition (Arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [
+       "Rebalanced and glitch-fixed, with reworked Hwang, Li Long and Amy, and Inferno back as a sub-boss (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)"
+      ],
+      "cons": [
+       "Arcade only: none of the home modes, and no official home release (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)"
+      ],
+      "verdict": "The best-balanced version for competitive play, but only on an arcade cabinet.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "On PS2, give the game its own memory card or move your save to a second card before deleting anything older on the card (Speedrun.com, https://www.speedrun.com/soulcalibur_iii/guides/4a8zf)",
+     "Progress carries between Tales of Souls, Chronicles of the Sword and Character Creation, so unlocks from one mode feed the others (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)"
+    ],
+    "fun_facts": [
+     "Character Creation was flexible enough that players recreated guests such as KOS-MOS and Gilgamesh (Wikiwand/Wikipedia, https://wikiwand.com/en/articles/Soulcalibur_III)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1567,
+    "best": {
+     "name": "SoulCalibur IV (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "SoulCalibur IV (2008) was the series' first game on PS3 and Xbox 360, built around the Soul Gauge and armour that breaks off during a fight, with a Tower of Lost Souls challenge mode and a deep character creator. Its headline was Star Wars: Darth Vader was exclusive to the PS3 version and Yoda to the Xbox 360 version, while Starkiller (the Apprentice from The Force Unleashed) could be unlocked on both (GamesRadar, https://www.gamesradar.com/au/star-wars-characters-invade-soulcalibur-iv/; Wookieepedia, https://starwars.fandom.com/wiki/Soulcalibur_IV). On 23 October 2008 Namco sold the missing character on each console as DLC for about $5 (400 Microsoft Points for Vader on 360, $4.99 for Yoda on PS3), so a fully updated copy of either version has both (Shacknews, https://shacknews.com/article/55402/new-soul-calibur-4-dlc). The same DLC added Vader to Yoda's story and Yoda to Vader's, and lengthened the 360's Apprentice ending to match the longer PS3 ending, which features Vader (Wookieepedia, https://starwars.fandom.com/wiki/Soulcalibur_IV). The PS3 version wins narrowly because it has Vader and the full Apprentice ending on the disc, without relying on DLC that may no longer be sold. The game is no longer sold new on any current store, and PS3 discs do not play on PS5.",
+    "pros": [
+     "Armour breaks off piece by piece during a fight, and a Critical Finish can end a round outright when an opponent's Soul Gauge runs out.",
+     "The Tower of Lost Souls gives single players a long list of condition-based fights to climb, which SoulCalibur V dropped (GameSpot, https://gamespot.com/reviews/soulcalibur-v-review/1900-6349435/)."
+    ],
+    "cons": [
+     "Star Wars guests and the Apprentice in particular are strong enough that they feel out of place next to the regular weapon-based cast.",
+     "No modern release: the only way to play it is a PS3 or Xbox 360 copy."
+    ],
+    "versions": [
+     {
+      "name": "SoulCalibur IV (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Darth Vader is on the disc, and the Apprentice's ending is the longer version with Vader (Wookieepedia, https://starwars.fandom.com/wiki/Soulcalibur_IV)."
+      ],
+      "cons": [
+       "Yoda needs the 2008 DLC (Shacknews, https://shacknews.com/article/55402/new-soul-calibur-4-dlc)."
+      ],
+      "verdict": "The pick for most people: the full Star Wars content without DLC except Yoda.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur IV (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Yoda is on the disc; his small size makes many high attacks miss, which some players enjoy as a novelty."
+      ],
+      "cons": [
+       "Darth Vader and the extended Apprentice ending both need the October 2008 DLC (Wookieepedia, https://starwars.fandom.com/wiki/Soulcalibur_IV)."
+      ],
+      "verdict": "Equal to the PS3 version once the DLC is installed; choose it only if you play on Xbox 360.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Darth Vader and Yoda were each exclusive to one console for only about three months before Namco sold them on the other (Shacknews, https://shacknews.com/article/55402/new-soul-calibur-4-dlc)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1568,
+    "best": {
+     "name": "SoulCalibur: Broken Destiny (PS4, PS5)",
+     "platforms": [
+      "PS4",
+      "PS5"
+     ]
+    },
+    "why": "Broken Destiny (2009) is a PSP version of SoulCalibur IV's fighting system with Kratos from God of War in place of the Star Wars guests (Push Square, https://www.pushsquare.com/reviews/psp/soulcalibur_broken_destiny). Push Square found the visuals close to the PS3 game, every fighter available from the start and smooth local multiplayer, but thin single-player content: the Gauntlet story mode is mostly repetitive trial-and-error training, and the speech audio is compressed. In October 2023 Sony released it on PS4 and PS5 as a converted PSP game with up-rendering, rewind, quick save and video filters, included with PS Plus Premium or sold separately; that version is single-player only and four in-game Honors cannot be earned (PlayStation Store, https://store.playstation.com/en-pl/concept/10005102). Since the PSP version can no longer be bought new, the PS4/PS5 release is the easiest way to play it today, unless you want two-player PSP ad hoc fights.",
+    "pros": [
+     "Kratos plays with his Blades of Chaos and fits the cast better than most guest characters.",
+     "The whole roster is unlocked from the start (Push Square, https://www.pushsquare.com/reviews/psp/soulcalibur_broken_destiny)."
+    ],
+    "cons": [
+     "Gauntlet, the story mode, is a long chain of repetitive tutorial-style challenges (Push Square, https://www.pushsquare.com/reviews/psp/soulcalibur_broken_destiny).",
+     "There is little to do alone once Gauntlet and Trials are done."
+    ],
+    "versions": [
+     {
+      "name": "SoulCalibur: Broken Destiny (PS4, PS5)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": true,
+      "pros": [
+       "Still sold digitally and included with PS Plus Premium (PlayStation Store, https://store.playstation.com/en-pl/concept/10005102).",
+       "Up-rendering, rewind, quick save and video filters (PlayStation Store, https://store.playstation.com/en-pl/concept/10005102)."
+      ],
+      "cons": [
+       "Single-player only: the PSP's two-player ad hoc mode is gone, and four Honors (Small Victory, Glorious Triumph, Wanderer's Footsteps, Destiny Breaker) can't be earned (PlayStation Store, https://store.playstation.com/en-pl/concept/10005102)."
+      ],
+      "verdict": "Best for playing it today, alone, on a modern PlayStation.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur: Broken Destiny (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Local two-player fights over ad hoc wireless, which Push Square found smooth (Push Square, https://www.pushsquare.com/reviews/psp/soulcalibur_broken_destiny).",
+       "All Honors can be earned."
+      ],
+      "cons": [
+       "UMD or old digital copies only; on a small screen at the PSP's native resolution."
+      ],
+      "verdict": "Only for two people with two PSPs who want to fight each other.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1013,
+    "best": {
+     "name": "SoulCalibur V (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "SoulCalibur V (2012) jumps 17 years after IV and replaces nearly half the cast with new fighters, many of them children or successors who inherit old move lists, such as Patroklos and Pyrrha, the children of Sophitia (Push Square, https://www.pushsquare.com/reviews/ps3/soulcalibur_v). Ezio Auditore from Assassin's Creed is the guest on both consoles. The fighting is the deepest in the series up to that point: a two-bar meter feeds Critical Edge supers, cheaper Brave Edge enhanced moves and Guard Impacts, with a free but tightly timed Just Guard, and Talim, Yun-seong and Zasalamel were cut (GameSpot, https://gamespot.com/reviews/soulcalibur-v-review/1900-6349435/). The offline side is the weak point: the story mode is a couple of hours of still images with voiceover, Arcade has no character endings, and there is no equivalent of IV's Tower of Lost Souls (Push Square, https://www.pushsquare.com/reviews/ps3/soulcalibur_v; GameSpot, same review). Bandai Namco delisted the game and all its DLC from the PS3 and Xbox 360 stores on 19 June 2023; it was never made backward compatible on Xbox One or Xbox Series and is not in PS Plus Premium (Pure Xbox, https://purexbox.com/news/2023/06/the-xbox-store-is-delisting-a-classic-soul-calibur-game-next-week; VGC, https://www.videogameschronicle.com/news/soul-calibur-5-is-being-permanently-delisted-next-week/). No meaningful difference between the two console versions was found, so the PS3 listing here is a default: buy whichever disc suits your console.",
+    "pros": [
+     "The meter system (Critical Edge, Brave Edge, Guard Impact, Just Guard) gives the series its most technical fighting before VI (GameSpot, https://gamespot.com/reviews/soulcalibur-v-review/1900-6349435/).",
+     "The character creator gained patterns, tattoos and attachable items, and clothing no longer affects stats (GameSpot, https://gamespot.com/reviews/soulcalibur-v-review/1900-6349435/)."
+    ],
+    "cons": [
+     "The story mode is short, told with stills, and centred on an unlikeable Patroklos (Push Square, https://www.pushsquare.com/reviews/ps3/soulcalibur_v).",
+     "Popular fighters such as Talim, Yun-seong and Zasalamel are missing, and several newcomers are reskins of departed characters' styles.",
+     "Delisted since June 2023, with no Xbox backward compatibility: only physical copies remain."
+    ],
+    "versions": [
+     {
+      "name": "SoulCalibur V (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [
+       "Same roster, Ezio included, and same modes as the 360 version."
+      ],
+      "cons": [
+       "Delisted from the PlayStation Store with its DLC on 19 June 2023, and not playable on PS5 (VGC, https://www.videogameschronicle.com/news/soul-calibur-5-is-being-permanently-delisted-next-week/)."
+      ],
+      "verdict": "Pick it if you have a PS3; otherwise the two versions are interchangeable.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur V (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as the PS3 version."
+      ],
+      "cons": [
+       "Never added to Xbox One or Series backward compatibility, so it needs a 360 (Pure Xbox, https://purexbox.com/news/2023/06/the-xbox-store-is-delisting-a-classic-soul-calibur-game-next-week)."
+      ],
+      "verdict": "Equal choice for Xbox 360 owners.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 76885,
+    "best": {
+     "name": "SoulCalibur VI (Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "SoulCalibur VI (October 2018, PS4, Xbox One and PC on Steam) returns to the time of the first SoulCalibur and retells it, built in Unreal Engine 4 (Bandai Namco, https://en.bandainamcoent.eu/node/5092). It adds Reversal Edge, a meterless parry stance that leads into a slow-motion guessing clash, keeps Guard Impact, Soul Charge and Critical Edge, and has Geralt of Rivia as the guest (Fandom, https://www.fandom.com/articles/soulcalibur-vi-reversal-edge; Xbox Wire, https://news.xbox.com/en-us/2018/10/19/starter-tips-soulcalibur-6-xbox-one/). Single players get two story modes: Soul Chronicle for the main cast and Libra of Souls, a long RPG-style campaign for a created character with its own weapon and alignment system (Twinfinite, https://twinfinite.net/guides/soulcalibur-vi-beginner-tips-tricks/). Two season passes followed: the first brought Tira, 2B (from NieR: Automata), Amy and Cassandra, and Season Pass 2 brought Hilde, Haohmaru (Samurai Shodown), Setsuka and Hwang plus Character Creation Sets C to F and 53 music tracks from IV and V (Xbox Store, https://xbox.com/en-IE/games/store/soulcalibur-vi-season-pass-2/9P15FLWVV4T6). Hwang in December 2020 was the last character, and the last dated patch on Steam is version 2.30 from November 2020 (SteamData, https://steamdata.ai/en-US/game/544750/soulcalibur-vi). The game passed 2 million sales in July 2021 (Gematsu, https://gematsu.com/2021/07/soulcalibur-vi-sales-top-two-million). There is no native PS5 or Xbox Series version; the PS4 and Xbox One versions run on the newer consoles through backward compatibility. All three versions have the same content, so the Steam version gets the nod: it is still sold at full price with every DLC listed, holds a Very Positive rating from about 10,000 reviews, and keeps a small but steady online population (SteamData, https://steamdata.ai/en-US/game/544750/soulcalibur-vi).",
+    "pros": [
+     "Reversal Edge gives beginners a simple defensive tool while experienced players learn to sidestep and punish it (Fandom, https://www.fandom.com/articles/soulcalibur-vi-reversal-edge).",
+     "Libra of Souls is a long single-player campaign, fixing V's thin offline content.",
+     "The final roster, with both seasons, brings back most series regulars plus 2B, Haohmaru and Geralt."
+    ],
+    "cons": [
+     "Libra of Souls is mostly text boxes and repeated fights with modifiers, and grinds for gold.",
+     "Support ended in late 2020; nothing for PS5 or Xbox Series beyond backward compatibility.",
+     "A large share of the roster (eight fighters) is paid DLC."
+    ],
+    "versions": [
+     {
+      "name": "SoulCalibur VI (Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Still sold at $59.99 with both season passes and every creation set on the store; Very Positive user rating (SteamData, https://steamdata.ai/en-US/game/544750/soulcalibur-vi)."
+      ],
+      "cons": [
+       "Online population is small, averaging around 100 concurrent players (SteamData, https://steamdata.ai/en-US/game/544750/soulcalibur-vi)."
+      ],
+      "verdict": "Best for most players with a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur VI (PS4)",
+      "platforms": [
+       "PS4",
+       "PS5"
+      ],
+      "best": false,
+      "pros": [
+       "Plays on PS5 through backward compatibility; discs are cheap second-hand."
+      ],
+      "cons": [
+       "No PS5 upgrade; online play needs PS Plus."
+      ],
+      "verdict": "The choice for PlayStation players without a gaming PC.",
+      "avoid": null
+     },
+     {
+      "name": "SoulCalibur VI (Xbox One)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on Xbox Series through backward compatibility; Season Pass 2 is on the Xbox store (Xbox Store, https://xbox.com/en-IE/games/store/soulcalibur-vi-season-pass-2/9P15FLWVV4T6)."
+      ],
+      "cons": [
+       "No Series X|S upgrade; online play needs Game Pass Core or Ultimate."
+      ],
+      "verdict": "Equal content; pick it if you play on Xbox.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Start with Libra of Souls: it has the most thorough tutorial, and weapons whose alignment (blue for good, red for evil) matches your character's give a large critical-hit boost, so stay consistent with your choices (Twinfinite, https://twinfinite.net/guides/soulcalibur-vi-beginner-tips-tricks/).",
+     "Reversal Edge (R1/RB) absorbs normal attacks and throws, but only Break Attacks go through it, and a slow wind-up is easy to sidestep on reaction; use it sparingly against human players (Twinfinite, https://twinfinite.net/guides/soulcalibur-vi-beginner-tips-tricks/; Fandom, https://www.fandom.com/articles/soulcalibur-vi-reversal-edge).",
+     "Guard Impact is forward plus Guard timed as the attack starts; it repels the hit and leaves the opponent open (Xbox Wire, https://news.xbox.com/en-us/2018/10/19/starter-tips-soulcalibur-6-xbox-one/).",
+     "Soul Charge (back plus R2/RT with one gauge) stops the timer, makes attacks chip on block and opens extra combos; it is often a better use of meter than a Critical Edge (Twinfinite, https://twinfinite.net/guides/soulcalibur-vi-beginner-tips-tricks/).",
+     "Museum unlocks (art, creation parts) cost Soul Points: each Soul Chronicle character story gives about 300, and gold earned in Libra of Souls can be exchanged for more (Twinfinite, https://twinfinite.net/guides/soulcalibur-vi-beginner-tips-tricks/)."
+    ],
+    "fun_facts": [
+     "Season Pass 2 includes 25 music tracks from SoulCalibur IV and 28 from SoulCalibur V as a bonus, which keeps some of V's music available after that game's delisting (Xbox Store, https://xbox.com/en-IE/games/store/soulcalibur-vi-season-pass-2/9P15FLWVV4T6)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 5170,
+    "best": {
+     "name": "Soulcalibur Legends (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "A Wii-exclusive action adventure that swaps one-on-one fighting for motion-controlled hack-and-slash stages starring Siegfried. It was poorly received (score 53) and is a curiosity rather than a SoulCalibur fighting game.",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Soulcalibur Legends (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak, short action spin-off with waggle controls; it adds nothing a fighting-game fan needs.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Wii Remote and Nunchuk"
+   },
+   {
+    "game_id": 22030,
+    "best": {
+     "name": "Soulcalibur: Lost Swords (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "A free-to-play, single-player PS3 spin-off built on SoulCalibur V's engine, with quests, weapon drops and paid items. Bandai Namco shut it down on 30 November 2015, so it can no longer be played at all (Gematsu, https://www.gematsu.com/2015/09/soulcalibur-lost-swords-shut-down-november-30).",
+    "pros": [],
+    "cons": [],
+    "versions": [
+     {
+      "name": "Soulcalibur: Lost Swords (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version, and no longer playable.",
+      "avoid": null
+     }
+    ],
+    "skip": "The servers closed on 30 November 2015 and the game needed them to run, so it is unplayable (Gematsu, https://www.gematsu.com/2015/09/soulcalibur-lost-swords-shut-down-november-30).",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first, using each game's recommended version.",
+    "games": [
+     {
+      "game_id": 1563,
+      "note": "As Soul Blade on PS1."
+     },
+     {
+      "game_id": 1564,
+      "note": "The Dreamcast version."
+     },
+     {
+      "game_id": 1565,
+      "note": null
+     },
+     {
+      "game_id": 1566,
+      "note": null
+     },
+     {
+      "game_id": 1567,
+      "note": null
+     },
+     {
+      "game_id": 1568,
+      "note": null
+     },
+     {
+      "game_id": 1013,
+      "note": null
+     },
+     {
+      "game_id": 76885,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Curated: available and best first",
+    "preferred": true,
+    "preferred_why": "SoulCalibur games are standalone fighting games built on one design, each revising the last, so release order means playing near-duplicates with older controls, and several entries (the Xbox 360 SoulCalibur, II HD Online, V) can no longer be bought. Start with SoulCalibur VI, which is still sold, teaches the system well and retells the first game's story; then the Dreamcast SoulCalibur and SoulCalibur II, the two most praised entries, for their single-player campaigns and the series' classic balance; then III for its character creator and Chronicles of the Sword, which is easy to get again on PS4 and PS5. IV and V are for players who want everything.",
+    "why": "The entries most worth a reader's time today, in the order that makes sense to try them.",
+    "games": [
+     {
+      "game_id": 76885,
+      "note": null
+     },
+     {
+      "game_id": 1564,
+      "note": "The Dreamcast version."
+     },
+     {
+      "game_id": 1565,
+      "note": null
+     },
+     {
+      "game_id": 1566,
+      "note": "The PS4 and PS5 re-release."
+     },
+     {
+      "game_id": 1567,
+      "note": "Optional."
+     },
+     {
+      "game_id": 1013,
+      "note": "Optional."
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "The story is light, told through endings and story modes. VI retells the period of the first SoulCalibur, so it sits next to it; V is set 17 years after IV.",
+    "games": [
+     {
+      "game_id": 1563,
+      "note": null
+     },
+     {
+      "game_id": 1564,
+      "note": null
+     },
+     {
+      "game_id": 76885,
+      "note": "Retells the events of SoulCalibur with changes."
+     },
+     {
+      "game_id": 1565,
+      "note": null
+     },
+     {
+      "game_id": 1566,
+      "note": null
+     },
+     {
+      "game_id": 1567,
+      "note": null
+     },
+     {
+      "game_id": 1568,
+      "note": "Side story after IV."
+     },
+     {
+      "game_id": 1013,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "No modern re-release of Soul Edge or Soul Blade (Arcade Archives, PS Plus Classics) was found as of December 2026; not exhaustively confirmed.",
+   "Whether the mobile SoulCalibur (iOS 2012, Android 2013) is still sold; no source on its delisting was found.",
+   "Whether the original Xbox Live Arcade SoulCalibur is officially on the Xbox One backward compatibility list: Pure Xbox says both are, a commenter disputed it for SoulCalibur 1.",
+   "The claim that the PS2 save-corruption bug was fixed in a later NTSC printing could not be confirmed; sources only describe workarounds. Whether the PS4/PS5 re-release fixes the bug itself is not confirmed.",
+   "The Arcade Edition of SoulCalibur III: region of release (Japan and elsewhere) not confirmed.",
+   "Whether the SoulCalibur II HD Online servers still run was not confirmed.",
+   "Wikipedia pages for SoulCalibur and SoulCalibur II could not be fetched; those entries rely on GameSpot, Destructoid, Push Square and others.",
+   "Whether SoulCalibur IV is playable on Xbox One/Series via backward compatibility: not confirmed by any source found (believed not to be). Also whether its Vader/Yoda DLC is still sold and whether its online servers still run.",
+   "Exact final SoulCalibur VI roster count and whether there is crossplay (believed none) were not confirmed; Wikipedia pages were blocked from fetching.",
+   "Performance of SoulCalibur VI on PS5/Xbox Series (resolution, frame rate) under backward compatibility was not checked; that it runs at all relies on the general PS4-on-PS5 and Xbox One-on-Series compatibility.",
+   "Series lifetime sales total was not found in sources fetched.",
+   "Soulcalibur Legends entry relies on the data score and general knowledge; no review was fetched."
+  ]
+ }
+]
