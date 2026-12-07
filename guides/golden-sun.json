@@ -1,0 +1,141 @@
+[
+ {
+  "format": 2,
+  "id": 6595,
+  "franchise": "Golden Sun",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "Golden Sun is Camelot's role-playing series built around Psynergy, elemental magic that works both in turn-based battles and as a tool for solving puzzles in towns and dungeons, and Djinn, collectable spirits that change your characters' classes and power summons. Golden Sun (2001) and The Lost Age (2002) on Game Boy Advance are one story split in two: the second game switches to the first game's antagonists and lets you carry your party over with a password or link cable. Golden Sun: Dark Dawn (2010) on DS follows the heroes' children thirty years later and ends on a cliffhanger that has never been resolved. Both GBA games are on Nintendo Switch Online + Expansion Pack, which supports the data transfer between them (https://www.gematsu.com/2024/01/game-boy-advance-nintendo-switch-online-adds-golden-sun-and-golden-sun-the-lost-age-on-january-17).",
+  "evolution": [
+   {
+    "period": "2001-2003",
+    "title": "One story on two cartridges",
+    "text": "Camelot, known for Mario sports games and Shining Force, made Golden Sun as a showcase for the GBA, with pre-rendered-looking sprites and large summon animations. The story was too long for one cartridge, so The Lost Age continues it directly and reads your Golden Sun save through a password or link cable, unlocking optional content that depends on what you found in the first game (https://goldensunwiki.net/wiki/Password)."
+   },
+   {
+    "period": "2010",
+    "title": "Dark Dawn",
+    "text": "Dark Dawn moved to 3D on DS with touch-screen Psynergy targeting and a new generation of heroes. It scored 79 on Metacritic (https://legacy.prod.metacritic.com/game/ds/golden-sun-dark-dawn), lower than the GBA games, and no sequel has followed."
+   },
+   {
+    "period": "2014-2024",
+    "title": "Re-releases",
+    "text": "Both GBA games came to Wii U Virtual Console in 2014 and 2015, which closed to new purchases in 2023, and then to Nintendo Switch Online + Expansion Pack on 17 January 2024 (https://nintendolife.com/news/2024/01/nintendo-expands-switch-onlines-gba-library-with-two-rpg-classics)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1172,
+   "why": "Golden Sun is the first half of the story, and The Lost Age assumes you have played it; transferring your save also unlocks optional dungeons and summons in the second game."
+  },
+  "games": [
+   {
+    "game_id": 1172,
+    "best": {"name": "Golden Sun (Nintendo Switch Online)", "platforms": ["Switch"]},
+    "why": "Golden Sun follows Isaac and his friends from the village of Vale as they chase the thieves who stole the Elemental Stars from Sol Sanctum, an act that threatens to relight the power of Alchemy. The puzzles built on field Psynergy (Move, Catch, Frost, Growth) are the series' signature, and Djinn let you reshape classes and unleash summons. The Nintendo Switch Online + Expansion Pack version is the best way to play today: it is the only version on sale, it plays on Switch and Switch 2, and Nintendo confirmed that the transfer of data to The Lost Age works (https://www.gematsu.com/2024/01/game-boy-advance-nintendo-switch-online-adds-golden-sun-and-golden-sun-the-lost-age-on-january-17). The original cartridge with a link cable is the purist option.",
+    "pros": [
+     "Dungeons where Psynergy puzzles matter as much as fights.",
+     "The Djinn system lets you rebuild classes freely.",
+     "Some of the GBA's most impressive spell and summon animations."
+    ],
+    "cons": [
+     "Very long dialogue scenes, especially early on.",
+     "Ends abruptly, because the story continues in The Lost Age.",
+     "Battles are easy for most of the game."
+    ],
+    "versions": [
+     {"name": "Golden Sun (Nintendo Switch Online)", "platforms": ["Switch"], "best": true,
+      "pros": ["Supports transfer to The Lost Age; suspend points and online play (https://nintendolife.com/news/2024/01/nintendo-expands-switch-onlines-gba-library-with-two-rpg-classics)."],
+      "cons": ["Requires an Expansion Pack subscription; the link-cable transfer method is reported differently by different sources, so use the password."],
+      "verdict": "The version for nearly everyone.",
+      "avoid": null},
+     {"name": "Golden Sun (GBA)", "platforms": ["GBA"], "best": false,
+      "pros": ["The only version where the full link-cable transfer, which keeps equipment and Djinn order, certainly works."],
+      "cons": ["Needs two GBAs, both cartridges and a link cable for the cable transfer; no suspend points."],
+      "verdict": "For collectors and purists.",
+      "avoid": null},
+     {"name": "Golden Sun (Wii U Virtual Console)", "platforms": ["Wii U"], "best": false,
+      "pros": ["Restore points and TV play."],
+      "cons": ["No link-cable transfer (https://goldensunwiki.net/wiki/Password); delisted since the Wii U eShop closed."],
+      "verdict": "Only if already owned; passwords still work.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [
+     "Jenna leaves the party after the Sol Sanctum statue puzzle and takes her inventory with her, so don't load her up before then (https://goldensunwiki.net/wiki/List_of_permanently_missable_content).",
+     "Get the Orb of Force in Fuchin Falls Cave: The Lost Age's Mars Djinni Shine and the Masamune depend on it.",
+     "When you finish, hold R and Left on the title screen and press B or Start to reveal the Send option; even the 16-character Bronze password carries levels, Djinn and the events that unlock optional content in The Lost Age (https://goldensunwiki.net/wiki/Password)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1173,
+    "best": {"name": "Golden Sun: The Lost Age (Nintendo Switch Online)", "platforms": ["Switch"]},
+    "why": "The Lost Age picks up where Golden Sun stops but follows Felix, Jenna and new companions who were on the other side of the first game's conflict, sailing a ship across a much larger world. It is longer, harder and more open than the first game, with the series' best puzzles and its full set of 72 Djinn across both games. Transferring a Golden Sun save matters: without one, Isaac's party joins at level 28 with generic gear and only 18 of the first game's 28 Djinn, and the final optional dungeon, Anemos Inner Sanctum, needs all 72 (https://goldensunwiki.net/wiki/Password). The Nintendo Switch Online version accepts the password and is the version to play.",
+    "pros": [
+     "A large, open sea to explore with optional islands and dungeons.",
+     "The best puzzles in the series.",
+     "Reunites both parties for an endgame that rewards everything found in the first game."
+    ],
+    "cons": [
+     "Much of the optional content is locked without transfer data.",
+     "Some puzzles are obscure without a guide."
+    ],
+    "versions": [
+     {"name": "Golden Sun: The Lost Age (Nintendo Switch Online)", "platforms": ["Switch"], "best": true,
+      "pros": ["Accepts the transfer from Golden Sun on the same service; suspend points."],
+      "cons": ["Password entry is long for the Gold tier (260 characters)."],
+      "verdict": "The version for nearly everyone; use at least the Bronze password.",
+      "avoid": null},
+     {"name": "Golden Sun: The Lost Age (GBA)", "platforms": ["GBA"], "best": false,
+      "pros": ["Full link-cable transfer that keeps equipment, Djinn order and settings."],
+      "cons": ["Needs both cartridges, two GBAs and a cable; no suspend."],
+      "verdict": "For purists.",
+      "avoid": null},
+     {"name": "Golden Sun: The Lost Age (Wii U Virtual Console)", "platforms": ["Wii U"], "best": false,
+      "pros": ["TV play with restore points; released in Europe in November 2014 and North America in August 2015 (https://www.nintendolife.com/news/2015/08/nintendo_download_6th_august_north_america)."],
+      "cons": ["Password transfer only; no longer sold."],
+      "verdict": "Only if already owned.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [
+     "Pick up the Cookie on East Indra Shore before the ship sails, and spend Lucky Medals carefully: they are finite, and the Eclipse summon tablet can be missed (https://goldensunwiki.net/wiki/List_of_permanently_missable_content).",
+     "Photograph the password on screen instead of copying it by hand; the character set leaves out I, l and 1 to avoid confusion (https://goldensunwiki.net/wiki/Password)."
+    ],
+    "fun_facts": [],
+    "requires": "A Golden Sun save or password for the full game"
+   },
+   {
+    "game_id": 1174,
+    "best": {"name": "Golden Sun: Dark Dawn (DS)", "platforms": ["DS"]},
+    "why": "Dark Dawn is set thirty years after The Lost Age and follows Matthew, son of Isaac, as the return of Alchemy has caused new disasters. It moves to 3D with touch-screen Psynergy targeting, keeps the Djinn and class system and is easier than the GBA games. Its long tutorial opening and an ending that sets up a sequel that never came hold it back (Metacritic 79, https://legacy.prod.metacritic.com/game/ds/golden-sun-dark-dawn). It has had a single release on DS and also plays on 3DS.",
+    "pros": ["Faithful Djinn and puzzle systems in 3D.", "Touch-screen Psynergy targeting works well."],
+    "cons": ["A slow opening heavy with tutorials and glossary terms.", "Ends on an unresolved cliffhanger.", "Low difficulty throughout."],
+    "versions": [
+     {"name": "Golden Sun: Dark Dawn (DS)", "platforms": ["DS"], "best": true,
+      "pros": [], "cons": [],
+      "verdict": "The only version; plays on DS and 3DS.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {"kind": "release", "label": "Release order", "why": "Also the story order.", "preferred": true,
+    "preferred_why": "The two GBA games are one story, and The Lost Age reads your Golden Sun save to unlock its optional content, so they must be played in order. Dark Dawn comes thirty years later and assumes you know both.",
+    "games": [{"game_id": 1172, "note": null}, {"game_id": 1173, "note": "Transfer your Golden Sun save with a password"}, {"game_id": 1174, "note": null}]}
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the link-cable transfer works on Nintendo Switch Online is disputed: the Golden Sun Universe wiki says it works with two Switches and two subscriptions, while another guide says it does not; the password method works.",
+   "Differences between the Japanese and English scripts were not researched.",
+   "The exact Wii U Virtual Console release dates of the first Golden Sun were not confirmed.",
+   "No re-release of Dark Dawn was found, which does not prove there is none."
+  ]
+ }
+]
