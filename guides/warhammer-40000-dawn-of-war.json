@@ -1,0 +1,404 @@
+[
+ {
+  "format": 2,
+  "id": -12647,
+  "franchise": "Warhammer 40,000: Dawn of War",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "Dawn of War is Relic Entertainment's real-time strategy series set in Games Workshop's Warhammer 40,000 universe. The first game (2004) and its three expansions, Winter Assault, the standalone Dark Crusade and Soulstorm, are a base-building RTS built around capturing strategic points for resources, with squads that reinforce in the field and melee sync-kill animations; together they cover nine factions. Since August 2025 all four are collected in Relic's Dawn of War: Definitive Edition, a modernised 64-bit version (https://store.steampowered.com/app/3556750). Dawn of War II (2009) and its expansions Chaos Rising and Retribution drop base building for small squads and RPG-like hero progression, and Dawn of War III (2017) tried to mix the two styles with MOBA elements and sold poorly (https://www.gamingonlinux.com/2018/02/dawn-of-war-iii-likely-to-get-no-more-major-updates-as-it-hasnt-sold-well/comment_id=113986). Dawn of War IV, by KING Art Games and Deep Silver rather than Relic, returns to the first game's style (https://www.gematsu.com/2025/08/warhammer-40000-dawn-of-war-iv-announced-for-pc). All of the games are PC only.",
+  "evolution": [
+   {
+    "period": "2004-2008",
+    "title": "Relic's first game and its expansions",
+    "text": "Relic, bought by THQ in 2004 (https://en.wikipedia.org/wiki/Relic_Entertainment), released Dawn of War that year, followed by Winter Assault (2005), Dark Crusade (2006), whose campaign is a turn-based conquest map with persistent upgrades, and Soulstorm (2008), which stretched the same idea across a star system and was outsourced to Iron Lore."
+   },
+   {
+    "period": "2009-2017",
+    "title": "Dawn of War II and III",
+    "text": "Dawn of War II (2009) moved to squad tactics and hero loot, with Chaos Rising (2010) and Retribution (2011). THQ went bankrupt and Sega bought Relic at auction in January 2013 for US$26.6 million (https://www.computerworld.com/article/2715573/sega-acquires-game-developer-relic-from-thq-auction.html). Games for Windows Live was removed from Dawn of War II in update 2.6 in September 2014 (https://segabits.com/blog/tag/dawn-of-war). Dawn of War III (2017) missed its sales targets and major updates stopped in February 2018."
+   },
+   {
+    "period": "2024-2026",
+    "title": "Definitive Edition and a new studio",
+    "text": "Relic became independent from Sega in March 2024 (https://en.wikipedia.org/wiki/Relic_Entertainment) and released Dawn of War: Definitive Edition on 14 August 2025 on Steam and GOG (https://store.steampowered.com/app/3556750). The big overhaul mod Unification was updated for it in late 2025 (https://www.moddb.com/news/definitive-unification). Dawn of War IV was announced in August 2025, delayed in August 2026 from September to 3 December 2026 (https://www.techpowerup.com/351562/warhammer-40-000-dawn-of-war-iv-now-launches-on-december-3) and has just launched; it is too new to be covered here."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 257,
+   "why": "The Definitive Edition starts with the original 2004 campaign and contains Winter Assault, Dark Crusade and Soulstorm, so it is both the entry point and the best version of the classic games."
+  },
+  "games": [
+   {
+    "game_id": 257,
+    "best": {
+     "name": "Dawn of War: Definitive Edition (Steam, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Relic's 2004 real-time strategy game puts the Blood Ravens Space Marines, Orks, Eldar and Chaos on the battlefield with squad-based units, cover, morale and a requisition economy driven by capturing strategic points. Over four years it grew through three expansions: Winter Assault (2005, adds the Imperial Guard), the standalone Dark Crusade (2006, Tau and Necrons) and the standalone Soulstorm (2008, Dark Eldar and Sisters of Battle). On PC there are three ways to play it. The original retail discs (including the Game of the Year and Gold packs) are long out of print. The legacy Steam and GOG release, sold in recent years as Dawn of War: Anniversary Edition, keeps the original 32-bit executables, one per expansion. In August 2025 Relic released Dawn of War: Definitive Edition on Steam and GOG for $29.99, with Anniversary Edition owners getting a 30 percent upgrade discount (Gamespress, https://www.gamespress.com/Relic-Entertainment-Launch-Warhammer-40000-Dawn-of-War---Definitive-Ed). It bundles all four campaigns and nine factions in one 64-bit program, upscales unit textures at least four times, adds new lighting, shadows and reflections, 4K support, a widescreen HUD, a farther camera, better pathfinding, cross-platform multiplayer and an integrated mod manager (Steam, https://store.steampowered.com/app/3556750). PC Gamer calls it a sparing remaster: the gameplay is nearly the same, vehicles no longer get stuck on each other, the HUD is slimmer and moved to the right, but some opening cinematics were cut and the reviewer had a few crashes (PC Gamer, https://www.pcgamer.com/games/strategy/dawn-of-war-definitive-edition-may-be-a-sparing-remaster-but-its-still-the-best-way-to-revisit-one-of-the-greatest-rts-series-ever-created). GameWatcher adds that skirmish and ranked multiplayer use the Soulstorm ruleset for all nine factions, that frame rates drop in big battles, and that online play and mod support were shaky at launch (GameWatcher, https://www.gamewatcher.com/warhammer-40k-dawn-of-war-definitive-edition/review). The Definitive Edition is the version to buy; the legacy release only matters for players who depend on a mod that has not been updated yet.",
+    "pros": [
+     "Squads reinforce in the field, take cover, and can be broken by morale damage, so positioning matters more than in most RTS games of its time.",
+     "Capturing and fortifying strategic points drives the economy and pushes both sides into constant fights over the map.",
+     "Synchronised kill animations and Warhammer 40,000's unit designs give battles a strong sense of weight.",
+     "Each expansion adds a full faction and campaign, so the complete package covers nine armies."
+    ],
+    "cons": [
+     "The original 2004 campaign is a linear Space Marines story with only one playable side.",
+     "Infantry pathfinding and unit clumping in the original executables need patience in large battles.",
+     "Balance in skirmish and multiplayer now follows Soulstorm's late changes, which long-time players argue about."
+    ],
+    "versions": [
+     {
+      "name": "Dawn of War: Definitive Edition (Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All four campaigns (Dawn of War, Winter Assault, Dark Crusade, Soulstorm) in one launcher instead of separate executables (GameWatcher, https://www.gamewatcher.com/warhammer-40k-dawn-of-war-definitive-edition/review).",
+       "64-bit engine, 4K and widescreen HUD, textures upscaled at least four times, new lighting and a much farther camera zoom (Steam, https://store.steampowered.com/app/3556750).",
+       "Improved pathfinding, especially for vehicles (PC Gamer, https://www.pcgamer.com/games/strategy/dawn-of-war-definitive-edition-may-be-a-sparing-remaster-but-its-still-the-best-way-to-revisit-one-of-the-greatest-rts-series-ever-created).",
+       "Built-in mod manager; the 64-bit build removes the old 4GB memory cap, and Unification released a DE compatibility patch in late 2025 (ModDB, https://www.moddb.com/news/definitive-unification).",
+       "Current online infrastructure with cross-platform multiplayer, where the legacy release depends on old servers (Steam, https://store.steampowered.com/app/3556750)."
+      ],
+      "cons": [
+       "Some opening cinematics were cut, including the Necron and Sisters of Battle intros of Dark Crusade and Soulstorm (PC Gamer, https://www.pcgamer.com/games/strategy/dawn-of-war-definitive-edition-may-be-a-sparing-remaster-but-its-still-the-best-way-to-revisit-one-of-the-greatest-rts-series-ever-created).",
+       "Frame rate drops in large battles, a poor default audio mix and unstable online play at launch (GameWatcher, https://www.gamewatcher.com/warhammer-40k-dawn-of-war-definitive-edition/review).",
+       "Not every mod works: Unification's campaign add-on was not yet ported, and the Crucible team chose to stay on the legacy game (PC Gamer, https://www.pcgamer.com/games/strategy/the-teams-behind-two-of-dawn-of-wars-big-overhaul-mods-are-working-to-update-them-for-the-definitive-edition; ModDB, https://www.moddb.com/news/definitive-unification).",
+       "Windows only; the Steam page lists Windows 10 64-bit as the minimum (Steam, https://store.steampowered.com/app/3556750)."
+      ],
+      "verdict": "The version for almost everyone: same game, sharper and more stable, with every campaign in one place.",
+      "avoid": null
+     },
+     {
+      "name": "Dawn of War: Anniversary Edition (legacy Steam, GOG release)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the original cinematics that the Definitive Edition dropped (PC Gamer, https://www.pcgamer.com/games/strategy/dawn-of-war-definitive-edition-may-be-a-sparing-remaster-but-its-still-the-best-way-to-revisit-one-of-the-greatest-rts-series-ever-created).",
+       "Every legacy mod runs as intended; Unification still supports it through a separate launcher entry, and Crucible's team keeps developing for it (ModDB, https://www.moddb.com/news/definitive-unification).",
+       "Owning it gives a permanent 30 percent discount on the Definitive Edition (Gamespress, https://www.gamespress.com/Relic-Entertainment-Launch-Warhammer-40000-Dawn-of-War---Definitive-Ed)."
+      ],
+      "cons": [
+       "Each expansion is a separate 32-bit program, with the 4GB memory limit that big mods run into (ModDB, https://www.moddb.com/news/definitive-unification).",
+       "Older resolution and UI handling, and none of the Definitive Edition's pathfinding fixes."
+      ],
+      "verdict": "Only for players who need a mod that has not been brought to the Definitive Edition, or who want the original cinematics.",
+      "avoid": null
+     },
+     {
+      "name": "Dawn of War (2004 retail PC, Game of the Year and Gold editions)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "The physical boxes include the manuals and, for the combined packs, the base game plus Winter Assault on disc."
+      ],
+      "cons": [
+       "Out of print, needs CD keys and old patches, and Dark Crusade multiplayer only unlocks the original races when the older CD keys are entered (StrategyWiki, https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War:_Dark_Crusade/New_features)."
+      ],
+      "verdict": "A collector's item; the same content is in the Definitive Edition.",
+      "avoid": "The disc releases depend on CD keys and patches that the digital versions handle for you."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the Definitive Edition, mods are launched from the new mod manager; for Unification, launch the \"Unification\" entry after installing its DE patch into the Definitive Edition folder (ModDB, https://www.moddb.com/news/definitive-unification).",
+     "If the audio sounds wrong in the Definitive Edition, adjust the separate volume sliders manually: GameWatcher found the default mix poor (GameWatcher, https://www.gamewatcher.com/warhammer-40k-dawn-of-war-definitive-edition/review)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 467,
+    "best": {
+     "name": "Dark Crusade in Dawn of War: Definitive Edition (Steam, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Dark Crusade is the standalone 2006 expansion that adds the Tau and the Necrons and replaces linear missions with a turn-based, Risk-style conquest map of the planet Kronus. Every faction fights over provinces in skirmish battles; provinces give bonuses or Honour Guard units, requisition earned each turn pays for garrisons and Honour Guard, the commander gains wargear at milestones, and the bases you build in a province stay there between battles (StrategyWiki, https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War:_Dark_Crusade/New_features). It is the part of Dawn of War most players replay. The original standalone release only allowed the Tau and Necrons in multiplayer unless the older games' CD keys were entered (StrategyWiki, same page). The Definitive Edition includes the full campaign in its unified launcher with the visual and pathfinding upgrades described in the Dawn of War entry, but it skips the Necron opening cinematic (PC Gamer, https://www.pcgamer.com/games/strategy/dawn-of-war-definitive-edition-may-be-a-sparing-remaster-but-its-still-the-best-way-to-revisit-one-of-the-greatest-rts-series-ever-created). The Definitive Edition is the better way to play it.",
+    "pros": [
+     "The Kronus conquest map ties skirmish battles together with persistent bases, Honour Guard and commander wargear.",
+     "All seven factions are playable in the campaign, each with its own stronghold mission and ending.",
+     "Tau and Necrons play very differently from the original four armies."
+    ],
+    "cons": [
+     "Province battles are generated skirmish maps, so many of them feel alike over a long campaign.",
+     "Stronghold assaults against defenders with doubled bases can be a sharp difficulty spike."
+    ],
+    "versions": [
+     {
+      "name": "Dark Crusade in Dawn of War: Definitive Edition (Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "64-bit, modern resolutions, upscaled textures and better vehicle pathfinding, launched from the same menu as the other campaigns (PC Gamer, https://www.pcgamer.com/games/strategy/dawn-of-war-definitive-edition-may-be-a-sparing-remaster-but-its-still-the-best-way-to-revisit-one-of-the-greatest-rts-series-ever-created)."
+      ],
+      "cons": [
+       "Goes straight to the campaign menu without the Necron intro cinematic (PC Gamer, same review).",
+       "Some mods' campaign-map graphics broke on the Definitive Edition at launch (PC Gamer, https://www.pcgamer.com/games/strategy/the-teams-behind-two-of-dawn-of-wars-big-overhaul-mods-are-working-to-update-them-for-the-definitive-edition)."
+      ],
+      "verdict": "The best way to play the conquest campaign today.",
+      "avoid": null
+     },
+     {
+      "name": "Dark Crusade (2006 standalone, legacy Steam and retail)",
+      "platforms": [
+       "Steam",
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "Keeps the original Necron intro cinematic.",
+       "Runs every old Dark Crusade mod unchanged."
+      ],
+      "cons": [
+       "Separate 32-bit program with the older UI and pathfinding.",
+       "Retail copy limits multiplayer to the Tau and Necrons without the older games' CD keys (StrategyWiki, https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War:_Dark_Crusade/New_features)."
+      ],
+      "verdict": "Only for specific legacy mods or the cut cinematic.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Buy Honour Guard early and keep them alive: they carry over between battles, and if a fight is lost you can quit before they die to keep them (LP Archive, https://lparchive.org/WarHammer-40000-Dawn-of-War-Dark-Crusade/Update%2043).",
+     "Garrison the provinces that border enemies with requisition; garrison units are ready immediately when the AI attacks (StrategyWiki, https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War:_Dark_Crusade/New_features).",
+     "Destroying an enemy HQ wipes out its army, so a raid on the HQ can end a province battle quickly (LP Archive, https://lparchive.org/WarHammer-40000-Dawn-of-War-Dark-Crusade/Update%2043).",
+     "Prepare for the Necrons: their stronghold attacks are among the hardest threats in the campaign (LP Archive, same page)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 468,
+    "best": {
+     "name": "Soulstorm in Dawn of War: Definitive Edition (Steam, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Soulstorm (2008), the last expansion for the first Dawn of War and the only one not made by Relic itself (it was developed by Iron Lore Entertainment), adds the Dark Eldar and the Sisters of Battle, flyer units, and a conquest campaign spread over several planets of the Kaurava system in the style of Dark Crusade. It is usually seen as the weakest entry, but its rules matter: it is the final version of the game's balance, and the Definitive Edition uses the Soulstorm ruleset for every faction in skirmish and ranked multiplayer (GameWatcher, https://www.gamewatcher.com/warhammer-40k-dawn-of-war-definitive-edition/review). The Definitive Edition includes its campaign but drops the Sisters of Battle intro cinematic (PC Gamer, https://www.pcgamer.com/games/strategy/dawn-of-war-definitive-edition-may-be-a-sparing-remaster-but-its-still-the-best-way-to-revisit-one-of-the-greatest-rts-series-ever-created). The legacy Soulstorm executable is the base most big overhaul mods were built on, such as Unification and Ultimate Apocalypse. Play it in the Definitive Edition after Dark Crusade, or skip its campaign.",
+    "pros": [
+     "Dark Eldar and Sisters of Battle complete the roster at nine factions.",
+     "Its ruleset is the base for modern multiplayer and for the largest overhaul mods."
+    ],
+    "cons": [
+     "The multi-planet campaign repeats Dark Crusade's structure with less variety.",
+     "Its balance changes divide players, and it now defines balance for every faction in the Definitive Edition (GameWatcher, https://www.gamewatcher.com/warhammer-40k-dawn-of-war-definitive-edition/review)."
+    ],
+    "versions": [
+     {
+      "name": "Soulstorm in Dawn of War: Definitive Edition (Steam, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Same visual, camera and pathfinding upgrades as the rest of the Definitive Edition, and the 64-bit build lets large mods such as Unification run without the old 4GB limit (ModDB, https://www.moddb.com/news/definitive-unification)."
+      ],
+      "cons": [
+       "Skips the Sisters of Battle intro cinematic (PC Gamer, https://www.pcgamer.com/games/strategy/dawn-of-war-definitive-edition-may-be-a-sparing-remaster-but-its-still-the-best-way-to-revisit-one-of-the-greatest-rts-series-ever-created).",
+       "Ultimate Apocalypse had UI problems on the Definitive Edition at launch (PC Gamer, https://www.pcgamer.com/games/strategy/the-teams-behind-two-of-dawn-of-wars-big-overhaul-mods-are-working-to-update-them-for-the-definitive-edition)."
+      ],
+      "verdict": "The way to play Soulstorm and its mods unless a specific mod still needs the old executable.",
+      "avoid": null
+     },
+     {
+      "name": "Soulstorm (2008 standalone, legacy Steam and retail)",
+      "platforms": [
+       "Steam",
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "The executable every legacy overhaul mod targets; Unification still supports it as \"Unification_AE\" (ModDB, https://www.moddb.com/news/definitive-unification)."
+      ],
+      "cons": [
+       "32-bit with a 4GB memory cap and long load times in big mods; modders recommend a Large Address Aware patch to cope (ModDB, same page)."
+      ],
+      "verdict": "For legacy mods only.",
+      "avoid": null
+     }
+    ],
+    "skip": "Its campaign is optional: Dark Crusade does the same conquest structure better. The new factions are still worth trying in skirmish.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 466,
+    "best": {
+     "name": "Dawn of War II with Chaos Rising and Retribution (Steam, Windows)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Dawn of War II (2009) drops base building from its campaign in favour of a small group of Space Marine squads with heroes who level up and collect wargear, fighting across planets in the Aurelia subsector; multiplayer keeps a slimmed-down base and cover-heavy squad fights. Chaos Rising (2010) continues the Blood Ravens story with a corruption system, and the standalone Retribution (2011) lets you play its campaign as any of six factions (Steam, https://store.steampowered.com/app/56437). The original game and Chaos Rising launched with Games for Windows Live, while Relic chose Steamworks only for Retribution because players disliked logging in to two services (PC Gamer, https://www.pcgamer.com/why-relic-dropped-games-for-windows-live-in-dawn-of-war-2-retribution). In September 2014 update 2.6 removed Games for Windows Live from Dawn of War II and moved it to dedicated servers (SegaBits, https://segabits.com/blog/tag/dawn-of-war); the switch to Steamworks cost the game LAN play, direct connect and pausing in multiplayer (PCGamesN, https://www.pcgamesn.com/warhammer-40000-dawn-war-ii/dawn-war-2-sheds-gfwl-steamworks-loses-lan-and-multiplayer-pause). Feral Interactive ported all three games to Mac and Linux (Linux in September 2016), but those ports can only play online with each other, not with Windows (GamingOnLinux, https://gamingonlinux.com/2016/09/warhammer-40000-dawn-of-war-ii-chaos-rising-and-retribution-released-for-linux-port-report-and-thoughts). The Windows version on Steam, bought as the Master or Grand Master Collection (which bundle the base game and both expansions), is the one to play.",
+    "pros": [
+     "The squad-based campaign plays like a real-time tactics RPG, with heroes, loot and a choice of which squads to take on each mission.",
+     "Cover, suppression and destructible terrain make small fights tense and readable.",
+     "Retribution gives every faction a campaign, unlike the first two parts.",
+     "Co-op campaign play with a second player."
+    ],
+    "cons": [
+     "No base building in the campaign, which disappoints players expecting the first game's large battles.",
+     "The base campaign reuses many maps and ends missions with long boss fights.",
+     "Progress is split across three releases; the full story needs all of them."
+    ],
+    "versions": [
+     {
+      "name": "Dawn of War II with Chaos Rising and Retribution (Steam, Windows)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Steamworks only since the 2014 update, with dedicated servers (SegaBits, https://segabits.com/blog/tag/dawn-of-war).",
+       "Plays online with Windows players, who are the bulk of the remaining community; the Mac and Linux ports cannot."
+      ],
+      "cons": [
+       "No LAN, direct connect or multiplayer pause since the Steamworks switch (PCGamesN, https://www.pcgamesn.com/warhammer-40000-dawn-war-ii/dawn-war-2-sheds-gfwl-steamworks-loses-lan-and-multiplayer-pause)."
+      ],
+      "verdict": "The version to buy, ideally as a collection with both expansions.",
+      "avoid": null
+     },
+     {
+      "name": "Dawn of War II, Chaos Rising and Retribution (Feral, Mac and Linux)",
+      "platforms": [
+       "Mac",
+       "Linux"
+      ],
+      "best": false,
+      "pros": [
+       "Native ports that ran very well; GamingOnLinux found minimum frame rates on Linux held up better than the Windows version on the same hardware (GamingOnLinux, https://gamingonlinux.com/2016/09/warhammer-40000-dawn-of-war-ii-chaos-rising-and-retribution-released-for-linux-port-report-and-thoughts)."
+      ],
+      "cons": [
+       "Online play only with other Mac and Linux players, not Windows (GamingOnLinux, same page).",
+       "Feral's store page for Retribution now redirects to its general games list, so the port no longer has its own store page there."
+      ],
+      "verdict": "Only for playing natively on a Mac or Linux machine; on Linux, the Windows version through Steam's Proton keeps cross-play with the main player base.",
+      "avoid": null
+     },
+     {
+      "name": "Dawn of War II (2009 retail PC with Games for Windows Live)",
+      "platforms": [
+       "PC"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Built on Games for Windows Live, which Relic removed in 2014 (SegaBits, https://segabits.com/blog/tag/dawn-of-war)."
+      ],
+      "verdict": "Superseded by the Steam version.",
+      "avoid": "The original disc release relied on Games for Windows Live; only the patched Steam version is a safe choice today."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Retribution was the first Dawn of War II release without Games for Windows Live: Relic picked Steamworks so players could reinstall anywhere without the disc (PC Gamer, https://www.pcgamer.com/why-relic-dropped-games-for-windows-live-in-dawn-of-war-2-retribution)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 18980,
+    "best": {
+     "name": "Dawn of War III (Steam, Windows)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Dawn of War III (2017) brings back base building and large armies but builds them around powerful elite units and hero abilities borrowed from MOBA games, with three factions (Space Marines, Orks, Eldar) and a campaign that alternates between them. It was the lowest-rated game in the series and sold poorly: in February 2018 Relic said it had missed its launch targets and lacked the foundation to produce major new content, ending big updates (GamingOnLinux, https://www.gamingonlinux.com/2018/02/dawn-of-war-iii-likely-to-get-no-more-major-updates-as-it-hasnt-sold-well/comment_id=113986). Feral released Mac and Linux versions on 8 June 2017 with the full Windows content and Steam Workshop support, but multiplayer only between Mac and Linux players (Dawn of War, https://dawnofwar.com/article/dawn-of-war-3-coming-to-mac-and-linux). The Windows version is the best choice for online play; the game is an optional detour for series fans.",
+    "pros": [
+     "Large, loud battles with elite heroes such as Gabriel Angelos and Macha.",
+     "Base building returns after Dawn of War II's squad-only campaign."
+    ],
+    "cons": [
+     "Only three factions, far fewer than the earlier games at their end.",
+     "Elite-centric design and lane-like maps pushed away fans of both earlier games.",
+     "No major content after early 2018, so the roster and balance stayed as they were (GamingOnLinux, https://www.gamingonlinux.com/2018/02/dawn-of-war-iii-likely-to-get-no-more-major-updates-as-it-hasnt-sold-well/comment_id=113986)."
+    ],
+    "versions": [
+     {
+      "name": "Dawn of War III (Steam, Windows)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Can play online with Windows players, who make up most of the remaining community."
+      ],
+      "cons": [],
+      "verdict": "The version to pick.",
+      "avoid": null
+     },
+     {
+      "name": "Dawn of War III (Feral, Mac and Linux)",
+      "platforms": [
+       "Mac",
+       "Linux"
+      ],
+      "best": false,
+      "pros": [
+       "Same content as Windows, Steam Workshop on the Steam version, and a Steam purchase unlocks all platforms (Dawn of War, https://dawnofwar.com/article/dawn-of-war-3-coming-to-mac-and-linux)."
+      ],
+      "cons": [
+       "Multiplayer only with other Mac and Linux players; the Mac App Store version has no Workshop (Dawn of War, same page).",
+       "Needs about 50GB of storage (Dawn of War, same page)."
+      ],
+      "verdict": "Fine for the campaign on a Mac or Linux machine, poor for multiplayer.",
+      "avoid": null
+     }
+    ],
+    "skip": "Fine to skip unless you want to see every Dawn of War: the first two games and their expansions are better, and the design was abandoned after 2018.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Dawn of War's games barely share a story, but release order suits it: the 2004 campaign teaches the point-capture economy and squad reinforcement, Dark Crusade turns the same rules into a replayable conquest campaign with more factions, and Dawn of War II then strips away base building for squad tactics and hero loot, which is easier to appreciate once you know what it replaced. Soulstorm and Dawn of War III are left out as weaker entries.",
+    "why": "The games worth playing, oldest first.",
+    "games": [
+     {
+      "game_id": 257,
+      "note": "In the Definitive Edition, with Winter Assault."
+     },
+     {
+      "game_id": 467,
+      "note": "In the Definitive Edition."
+     },
+     {
+      "game_id": 466,
+      "note": "With Chaos Rising and Retribution."
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the legacy Anniversary Edition and the separate Dark Crusade and Soulstorm store pages are still sold on Steam and GOG after the Definitive Edition launch; no source checked said they were delisted, and the Steam Dark Crusade page could not be fetched.",
+   "KAIKO's involvement in the Definitive Edition: neither the press release nor the reviews checked name KAIKO, only Relic.",
+   "Whether the Definitive Edition fixed specific Soulstorm bugs; no source addressed this.",
+   "Whether Ultimate Apocalypse's Definitive Edition update has been released by December 2026.",
+   "Whether Dawn of War III is still sold on Steam today, and whether the Feral Mac and Linux ports of Dawn of War II and III are still sold (Feral's Retribution store page now redirects to its games list).",
+   "Mac release date of Feral's Dawn of War II ports; only the Linux release (September 2016) was confirmed.",
+   "Pages that could not be fetched: https://www.pcgamingwiki.com/wiki/Warhammer_40,000:_Dawn_of_War_II, https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_II, https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_III, https://store.steampowered.com/app/4580/, https://www.feralinteractive.com/en/news/warhammer-40000-dawn-of-war-ii-chaos-rising-and-retribution-for-mac-and-linux-system-requirements/ (permission requests not answered).",
+   "Soulstorm's developer (Iron Lore Entertainment) and Dawn of War III's three factions and campaign structure are stated from general knowledge, not from a fetched page.",
+   "Dawn of War IV's reception and state at launch on 3 December 2026 were not checked."
+  ]
+ }
+]
