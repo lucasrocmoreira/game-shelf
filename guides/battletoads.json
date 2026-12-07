@@ -1,0 +1,579 @@
+[
+ {
+  "format": 2,
+  "id": 793,
+  "franchise": "Battletoads",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "Battletoads is Rare's series of brawlers starring three anthropomorphic toads, Rash, Zitz and Pimple, created in 1991 as Rare's answer to the Teenage Mutant Ninja Turtles craze and published by Tradewest (https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)). The NES original mixes beat 'em up stages with vehicle, climbing and racing levels, and its Turbo Tunnel is one of the most notorious difficulty spikes in gaming. A separate Game Boy game, the SNES Battletoads in Battlemaniacs, the crossover Battletoads/Double Dragon (all 1993) and the more violent Battletoads Arcade (1994) followed, after which the series stopped until Dlala Studios' 2020 revival for Xbox and PC (https://gamespot.com/articles/battletoads-review-roundup-what-critics-are-saying/1100-6481233/). Microsoft has owned Rare since 2002, so the NES game and the arcade game are on Rare Replay for Xbox One, while the NES game, Battlemaniacs and Battletoads/Double Dragon are also on Nintendo Switch Online.",
+  "evolution": [
+   {
+    "period": "1991",
+    "title": "Rare's NES hit",
+    "text": "Battletoads (NES, June 1991) was designed by Rare's Stamper brothers with characters by Kevin Bayliss, won Nintendo Power's award for best overall NES game of 1991 and reportedly sold over a million copies (https://www.gamesasylum.com/2026/01/07/after-launching-on-nes-in-1991-rares-battletoads-spread-like-a-rash/). A different Game Boy game with the same name came out the same year. DIC made an animated pilot that aired in November 1992 and never became a series (https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+   },
+   {
+    "period": "1993-1996",
+    "title": "Sequels and ports",
+    "text": "1993 brought Battlemaniacs on SNES, Battletoads/Double Dragon on NES, SNES, Genesis and Game Boy, Battletoads in Ragnarok's World (a Game Boy port of the NES game) and Sega-published Genesis and Game Gear ports by Arc System Works. A Master System Battlemaniacs appeared only in Brazil in 1996 (https://www.gamesasylum.com/2026/01/07/after-launching-on-nes-in-1991-rares-battletoads-spread-like-a-rash/). Battletoads Arcade (1994) sold poorly and put the series on hold."
+   },
+   {
+    "period": "2015-2026",
+    "title": "Microsoft revival and re-releases",
+    "text": "Rare Replay (Xbox One, 2015) collected the NES game, with rewind and Turbo Tunnel practice snapshots, and gave Battletoads Arcade its first home release (https://www.siliconera.com/battletoads-lets-players-rewind-mistakes-has-infinite-turbo-tunnel-mode-in-rare-replay/). Dlala Studios' Battletoads (August 2020) rebooted the series in a cartoon style on Xbox One and PC, with mixed reviews (https://gamespot.com/articles/battletoads-review-roundup-what-critics-are-saying/1100-6481233/). Nintendo Switch Online added Battlemaniacs in February 2024 (https://kotaku.com/nintendo-switch-online-blast-corps-killer-instinct-1851274722), Battletoads/Double Dragon later that year and the NES game in November 2025."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 2970,
+   "why": "The NES game is the one the series is known for and the best of the 1990s games. Play it on Rare Replay, where rewind and practice snapshots make the Turbo Tunnel and the later stages manageable."
+  },
+  "games": [
+   {
+    "game_id": 2970,
+    "best": {
+     "name": "Battletoads (NES, Rare Replay)",
+     "platforms": [
+      "Xbox One"
+     ]
+    },
+    "why": "Rare's 1991 NES game, published by Tradewest, was Rare's answer to the Teenage Mutant Ninja Turtles craze: a beat 'em up that keeps turning into something else, from the Turbo Tunnel speeder bike run to climbing, surfing and racing stages (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)). It is famous as one of the hardest games on the NES. It was ported a lot. Arc System Works made the Genesis (1993) and Game Gear versions: the Genesis one is based on the slightly easier Japanese Famicom release and has better graphics, while the Game Gear one loses three levels and the two-player mode (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)). Rare's Game Boy port, Battletoads in Ragnarok's World (1993), cuts several levels and is one player only, and Mindscape's Amiga and CD32 version (1994) is generally called the worst (Wikipedia, same page; Games Asylum, https://www.gamesasylum.com/2026/01/07/after-launching-on-nes-in-1991-rares-battletoads-spread-like-a-rash/). Today the NES original is on two services: Rare Replay on Xbox One (2015) and Nintendo Switch Online's NES library since 26 November 2025 (Game Informer, https://www.gameinformer.com/2025/11/26/battletoads-ninja-gaiden-ii-and-more-come-to-nintendo-switch-online). Rare Replay wins because Rare itself fixed the original's two-player bug and added Turbo Tunnel practice snapshots on top of rewind and saving (Wikipedia, https://en.wikipedia.org/wiki/Rare_Replay; Siliconera, https://www.siliconera.com/battletoads-lets-players-rewind-mistakes-has-infinite-turbo-tunnel-mode-in-rare-replay/). The Switch Online release is the easy alternative on Nintendo hardware.",
+    "pros": [
+     "Each of its twelve levels plays differently: brawling, abseiling down a shaft, the Turbo Tunnel bike run, surfing, snake climbing and races against rats (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)).",
+     "Large, expressive cartoon sprites and animation that won Nintendo Power's best NES game award for 1991 (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+    ],
+    "cons": [
+     "Built on memorisation: the Turbo Tunnel and later stages kill instantly until you learn the pattern.",
+     "Two-player mode is harder than solo: your attacks hit your partner, and if one player runs out of lives both restart the stage (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+    ],
+    "versions": [
+     {
+      "name": "Battletoads (NES, Rare Replay)",
+      "platforms": [
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Rare fixed the original game-breaking two-player bug that made level 11 unplayable for player 2 (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game); Wikipedia, https://en.wikipedia.org/wiki/Rare_Replay).",
+       "Rewind of several seconds, save at any time, and a CRT filter or sharp upscaled display (Siliconera, https://www.siliconera.com/battletoads-lets-players-rewind-mistakes-has-infinite-turbo-tunnel-mode-in-rare-replay/; Wikipedia, https://en.wikipedia.org/wiki/Rare_Replay).",
+       "Snapshots include an endless Turbo Tunnel challenge, a good way to practise the game's most famous section (Siliconera, https://www.siliconera.com/battletoads-lets-players-rewind-mistakes-has-infinite-turbo-tunnel-mode-in-rare-replay/).",
+       "Comes with Battletoads Arcade in the same collection (Wikipedia, https://en.wikipedia.org/wiki/Rare_Replay)."
+      ],
+      "cons": [
+       "Only on Xbox; there is no PC release of Rare Replay (Wikipedia, https://en.wikipedia.org/wiki/Rare_Replay)."
+      ],
+      "verdict": "The pick for anyone with an Xbox: the original game with its two-player bug fixed and the best practice tools.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads (NES, Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The NES original in the Switch Online NES library since 26 November 2025 (Game Informer, https://www.gameinformer.com/2025/11/26/battletoads-ninja-gaiden-ii-and-more-come-to-nintendo-switch-online).",
+       "The NES app's rewind and suspend points soften the difficulty, and online play lets two players co-op remotely."
+      ],
+      "cons": [
+       "No Turbo Tunnel practice snapshots, and no confirmation found that the two-player bug Rare fixed for Rare Replay is patched here."
+      ],
+      "verdict": "The pick on Nintendo hardware; equal to Rare Replay for solo play.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads (NES, original cartridge)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The original; the Japanese Famicom release has small tweaks that make it marginally easier (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)).",
+       "Runs the Turbo Tunnel faster and smoother than the Genesis port (Time Extension, https://www.timeextension.com/news/2024/11/someone-compared-all-the-versions-of-battletoads-so-you-dont-have-to)."
+      ],
+      "cons": [
+       "No rewind or saves, and the two-player bug in level 11 is still there (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+      ],
+      "verdict": "For NES collectors who want the authentic challenge. The 2020 iam8bit Legacy Cartridge is the same game on a new cart.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads (Genesis)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Arc System Works' port has better graphics, parallax scrolling in some stages, and the easier difficulty of the Japanese version (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game); Time Extension, https://www.timeextension.com/news/2024/11/someone-compared-all-the-versions-of-battletoads-so-you-dont-have-to).",
+       "Often considered the best of the ports (Games Asylum, https://www.gamesasylum.com/2026/01/07/after-launching-on-nes-in-1991-rares-battletoads-spread-like-a-rash/)."
+      ],
+      "cons": [
+       "The Turbo Tunnel runs less smoothly than on NES (Time Extension, https://www.timeextension.com/news/2024/11/someone-compared-all-the-versions-of-battletoads-so-you-dont-have-to).",
+       "Never re-released."
+      ],
+      "verdict": "For Genesis owners and anyone who wants a slightly gentler version on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads (Game Gear)",
+      "platforms": [
+       "Game Gear"
+      ],
+      "best": false,
+      "pros": [
+       "A few exclusive touches, such as an overlay showing the enemy's view in the first boss fight (Time Extension, https://www.timeextension.com/news/2024/11/someone-compared-all-the-versions-of-battletoads-so-you-dont-have-to)."
+      ],
+      "cons": [
+       "Three levels removed (Intruder Excluder, Terra Tubes and Rat Race) and no two-player mode (Games Asylum, https://www.gamesasylum.com/2026/01/07/after-launching-on-nes-in-1991-rares-battletoads-spread-like-a-rash/; Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+      ],
+      "verdict": "A curiosity for Game Gear collectors.",
+      "avoid": "Missing three levels and co-op."
+     },
+     {
+      "name": "Battletoads in Ragnarok's World (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Rare's own handheld version of the NES game (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+      ],
+      "cons": [
+       "Several levels missing and single player only (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+      ],
+      "verdict": "Only for Game Boy collectors; not to be confused with the separate 1991 Game Boy Battletoads.",
+      "avoid": "A cut-down version of a game that is easy to play complete today."
+     },
+     {
+      "name": "Battletoads (Amiga, CD32)",
+      "platforms": [
+       "Amiga"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Mindscape's port is called the worst version, with weak controls and slowdown (Games Asylum, https://www.gamesasylum.com/2026/01/07/after-launching-on-nes-in-1991-rares-battletoads-spread-like-a-rash/)."
+      ],
+      "verdict": "Avoid.",
+      "avoid": "Weak controls and slowdown; it was finished in 1992 but held back until 1994 (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The Turbo Tunnel (level 3) is a pure memory test: walls and ramps always come in the same order, so learn it in sections. On Rare Replay, use rewind and the endless Turbo Tunnel snapshot to practise (Siliconera, https://www.siliconera.com/battletoads-lets-players-rewind-mistakes-has-infinite-turbo-tunnel-mode-in-rare-replay/).",
+     "In two-player mode your punches and kicks hurt your partner, and when one player loses all lives both go back to the start of the stage, so many players find solo play easier (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)).",
+     "Four levels hide warp points that skip you ahead two levels, which can save a lot of attempts (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)).",
+     "On an original NES cartridge, player 2 cannot get through level 11 (Clinger Winger); play alone or use Rare Replay, where Rare fixed the bug (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+    ],
+    "fun_facts": [
+     "The game began as a Disney-style concept called Amphibianz before Rare reworked it into a Turtles-style brawler (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)).",
+     "A 1991 guide called the Turbo Tunnel one of the toughest challenges of any NES game (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 136619,
+    "best": {
+     "name": "Battletoads (Game Boy)",
+     "platforms": [
+      "Game Boy"
+     ]
+    },
+    "why": "Despite the same name and cover art, the 1991 Game Boy Battletoads is a separate Rare game, not a port of the NES one (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(Game_Boy_video_game)). Its eight stages follow the NES formula: a surface brawl, a speeder bike course, vine swinging, a jet-ski run, outrunning a boulder, a rappelling chasm, a 99-second jet-pack flight and a final run to the boss Robo-Manus (Wikipedia, same page). It was never ported or re-released, and it is not part of Rare Replay, which has only the NES game and the arcade game (Wikipedia, https://en.wikipedia.org/wiki/Rare_Replay). The original cartridge is the only way to play it.",
+    "pros": [
+     "Its own levels rather than a cut-down NES port, with the same mix of fighting and vehicle stages (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(Game_Boy_video_game)).",
+     "Reviewed well at the time, around 78% on GameRankings (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(Game_Boy_video_game))."
+    ],
+    "cons": [
+     "Single player, and with a small screen that makes the fast vehicle stages hard to read.",
+     "No modern re-release, so it is cartridge only."
+    ],
+    "versions": [
+     {
+      "name": "Battletoads (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A competent handheld side game that is hard to find legally today; the NES game and Battlemaniacs cover the same ground better.",
+    "tips": [],
+    "fun_facts": [
+     "Its Japanese release, by Masaya, came more than two years after the American one, in January 1994 (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(Game_Boy_video_game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 18577,
+    "best": {
+     "name": "Battletoads in Battlemaniacs (SNES, Nintendo Switch Online)",
+     "platforms": [
+      "Switch",
+      "SNES"
+     ]
+    },
+    "why": "Rare's 1993 SNES sequel, published by Tradewest, is the NES game rebuilt for 16-bit hardware: each toad has his own combos and special moves, health bars are longer, bonus stages after stages 2 and 5 hand out extra lives, and stages 3 (Speeder Bikes) and 4 (Karnath's Revenge) are reworked versions of NES stages (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs). It was not included in Rare Replay (Wikipedia, same page). The SNES version joined Nintendo Switch Online on 21 February 2024 (Kotaku, https://kotaku.com/nintendo-switch-online-blast-corps-killer-instinct-1851274722), which makes it easy to play today. The only other version is a Master System port by Syrox: its European release was cancelled in 1994, and Tec Toy put out an unfinished build in Brazil in 1996 (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs).",
+    "pros": [
+     "Bright, detailed 16-bit graphics and a soundtrack that retrospective reviews still praise (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs).",
+     "Longer health bars and bonus stages for extra lives make it a little fairer than the NES game (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs)."
+    ],
+    "cons": [
+     "Two stages are reworked NES stages, and retrospective reviews criticise its lack of originality (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs).",
+     "The speeder bike and later stages still demand rote memorisation."
+    ],
+    "versions": [
+     {
+      "name": "Battletoads in Battlemaniacs (SNES, Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "On Switch Online since February 2024, with rewind and suspend points to soften the difficulty (Kotaku, https://kotaku.com/nintendo-switch-online-blast-corps-killer-instinct-1851274722).",
+       "The complete game, with all music and stages (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs)."
+      ],
+      "cons": [
+       "Needs a Switch Online membership."
+      ],
+      "verdict": "The version to play, on Switch or on an original SNES.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads in Battlemaniacs (Master System)",
+      "platforms": [
+       "Master System"
+      ],
+      "best": false,
+      "pros": [
+       "Sega Power gave it 72% for its varied action (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs)."
+      ],
+      "cons": [
+       "An unpolished build released only in Brazil: some stages have no music, the bonus-stage floor scrolls choppily and the speeder bike stage has invisible obstacles (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs)."
+      ],
+      "verdict": "A collector's curiosity only.",
+      "avoid": "Unfinished, with invisible obstacles in the speeder bike stage."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the bonus stages, grab the red and blue bowling pins for extra lives and avoid the black ones (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_in_Battlemaniacs)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 7776,
+    "best": {
+     "name": "Battletoads/Double Dragon (SNES, Nintendo Switch Online)",
+     "platforms": [
+      "Switch",
+      "SNES"
+     ]
+    },
+    "why": "A 1993 crossover made by Rare, not Technos: the Battletoads and the Lee brothers team up with music by David Wise (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon). The NES version was the lead one; the SNES and Genesis versions play the same with two-button controls, and the Game Boy version is one player only and loses the 3D effects (Wikipedia, same page). It was not in Rare Replay (Siliconera, https://www.siliconera.com/battletoads-lets-players-rewind-mistakes-has-infinite-turbo-tunnel-mode-in-rare-replay/), and the SNES version joined Nintendo Switch Online in September 2024 (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube). Retro-Bit also reissued the NES cartridge in 2022 (Nintendo Life, https://nintendolife.com/news/2022/04/classic-beat-em-up-battletoads-and-double-dragon-gets-an-nes-re-release). The SNES version on Switch Online is the practical pick, though critics at the time thought it added little to the NES game.",
+    "pros": [
+     "Rare's 3D scrolling effects were unusual for their time (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon).",
+     "Easier and more even than the 1991 game, so it is a gentler way into the series' style."
+    ],
+    "cons": [
+     "Reviewers at the time criticised cheap deaths and uneven difficulty (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon).",
+     "Much more a Battletoads game than a Double Dragon game; the Lee brothers feel like guests."
+    ],
+    "versions": [
+     {
+      "name": "Battletoads/Double Dragon (SNES, Nintendo Switch Online)",
+      "platforms": [
+       "Switch",
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "The only digital re-release, on Nintendo Switch Online since September 2024 (Game Informer, https://gameinformer.com/feature/2025/12/10/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).",
+       "GameFan rated the SNES version above the Genesis one (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "cons": [
+       "Plays the same as the NES game, and some reviewers called it too close to the 8-bit version (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "verdict": "The one to play: legal, current and complete.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads/Double Dragon (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "The lead version; Nintendo Power ranked it the second-best NES game of 1993 (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon).",
+       "Retro-Bit's 2022 collector's cartridge makes it easy to own new for NES hardware (Nintendo Life, https://nintendolife.com/news/2022/04/classic-beat-em-up-battletoads-and-double-dragon-gets-an-nes-re-release)."
+      ],
+      "cons": [
+       "No digital re-release."
+      ],
+      "verdict": "For NES hardware owners; equal to the SNES game in content.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads/Double Dragon (Genesis)",
+      "platforms": [
+       "Genesis"
+      ],
+      "best": false,
+      "pros": [
+       "Same game with two-button controls (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "cons": [
+       "Critics saw little graphical improvement over the NES (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon).",
+       "Not released in Europe (Games Asylum, https://www.gamesasylum.com/2026/01/07/after-launching-on-nes-in-1991-rares-battletoads-spread-like-a-rash/)."
+      ],
+      "verdict": "Only for Genesis collectors.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads/Double Dragon (Game Boy)",
+      "platforms": [
+       "Game Boy"
+      ],
+      "best": false,
+      "pros": [
+       "Follows the NES game closely on a handheld (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "cons": [
+       "One player only, cramped view and no 3D effects (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+      ],
+      "verdict": "Skip in favour of the SNES version.",
+      "avoid": "Loses co-op, which is the point of the game."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It was left out of Rare Replay in 2015 and had no re-release for over 30 years until Switch Online (Wikipedia, https://en.wikipedia.org/wiki/Battletoads/Double_Dragon)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 14591,
+    "best": {
+     "name": "Battletoads Arcade (Rare Replay)",
+     "platforms": [
+      "Xbox One"
+     ]
+    },
+    "why": "Rare's 1994 coin-op, published by Electronic Arts, is a three-player beat 'em up across six levels, the first Battletoads game where all three toads play together (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_Arcade). Most levels are 2.5D Double Dragon-style brawls, with a jetpack tunnel, a vehicle shooting finale and a Street Fighter II-style bonus stage, and it is far gorier than the console games (Wikipedia, same page). Planned SNES and Game Boy ports were cancelled after poor arcade sales, so its first home release came 21 years later in Rare Replay on Xbox One, which adds unlimited continues, rewind and saving at any time (Wikipedia, same page). Rare Replay is the only way to play it outside an arcade cabinet.",
+    "pros": [
+     "Three-player co-op with large, detailed sprites; Retro Gamer called it the best game in the series (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_Arcade).",
+     "Short and pure: it is the straightest beat 'em up in the series, with fewer memorisation stages than the NES game."
+    ],
+    "cons": [
+     "Built to eat coins, so it is short once continues are unlimited.",
+     "Decapitations and blood are a big tonal shift from the cartoon style of the other games (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_Arcade)."
+    ],
+    "versions": [
+     {
+      "name": "Battletoads Arcade (Rare Replay)",
+      "platforms": [
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "The only home release, with unlimited continues, rewind and save anywhere (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_Arcade)."
+      ],
+      "cons": [
+       "Only on Xbox."
+      ],
+      "verdict": "The way to play it.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads Arcade (Arcade)",
+      "platforms": [
+       "Arcade"
+      ],
+      "best": false,
+      "pros": [
+       "The original cabinet, with gore that operators could switch off (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_Arcade)."
+      ],
+      "cons": [
+       "Rare and obscure, since it sold poorly (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_Arcade)."
+      ],
+      "verdict": "Only if you find a cabinet.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It was Rare's first game made with the PowerAnimator 3D software that later produced the pre-rendered graphics of Donkey Kong Country and Killer Instinct (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_Arcade).",
+     "Its weak sales put the series on hold for 26 years, until the 2020 reboot (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_Arcade)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 103289,
+    "best": {
+     "name": "Battletoads (2020, Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Dlala Studios' 2020 revival, published by Xbox Game Studios with Rare, came out on 20 August 2020 for Xbox One and PC (GameSpot, https://gamespot.com/articles/battletoads-review-roundup-what-critics-are-saying/1100-6481233/; Steam, https://store.steampowered.com/app/1244950/Battletoads). It is a hand-drawn cartoon comedy, and like the NES game it keeps switching genres: brawling, Turbo Tunnel-style bike runs, shooter stages, platforming and co-op puzzles. It runs about three and a half hours (Windows Central, https://www.windowscentral.com/battletoads-xbox-review). Reviews split widely, from 5/5 at VGC to 5/10 at Game Informer, with praise for the humour, art and soundtrack and complaints about thin enemy variety and uneven minigames; adjustable difficulty includes an invincibility option (GameSpot, same page). Co-op for up to three players is local only on both Xbox and PC, which is why the Steam version gets the nod: Steam Remote Play Together lets friends join over the internet (Steam, https://store.steampowered.com/app/1244950/Battletoads; Xbox Store, https://www.xbox.com/en-US/games/store/battletoads/9N7GCF5SGCXC/0010). On Xbox it is included with Game Pass and runs on Xbox Series through backward compatibility (Xbox Store, same page).",
+    "pros": [
+     "Fully animated, hand-drawn cutscenes and a script that keeps poking fun at the series' own history (GameSpot, https://gamespot.com/articles/battletoads-review-roundup-what-critics-are-saying/1100-6481233/).",
+     "Three-player couch co-op, with the bike stages and co-op puzzles as the highlights (Windows Central, https://www.windowscentral.com/battletoads-xbox-review).",
+     "Difficulty settings, including invincibility, make it the only Battletoads game a beginner can finish without practice (GameSpot, https://gamespot.com/articles/battletoads-review-roundup-what-critics-are-saying/1100-6481233/)."
+    ],
+    "cons": [
+     "No online co-op, and solo play is much weaker; Windows Central called the minigames tedious without friends (Windows Central, https://www.windowscentral.com/battletoads-xbox-review).",
+     "Short, with brief brawling stages and dull shooter and platforming sections (Windows Central, https://www.windowscentral.com/battletoads-xbox-review).",
+     "Few enemy types, and the humour does not always land (GameSpot, https://gamespot.com/articles/battletoads-review-roundup-what-critics-are-saying/1100-6481233/)."
+    ],
+    "versions": [
+     {
+      "name": "Battletoads (2020, Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Remote Play Together works around the lack of online co-op (Steam, https://store.steampowered.com/app/1244950/Battletoads).",
+       "Often deeply discounted; it was $2.99 in a late-2026 sale (Steam, https://store.steampowered.com/app/1244950/Battletoads)."
+      ],
+      "cons": [
+       "Mixed user reviews, 64% positive (Steam, https://store.steampowered.com/app/1244950/Battletoads)."
+      ],
+      "verdict": "The pick for buyers who want to play with friends who are not in the same room.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads (2020, Xbox and Microsoft Store)",
+      "platforms": [
+       "Xbox One",
+       "Xbox Series",
+       "PC"
+      ],
+      "best": false,
+      "pros": [
+       "Included with Game Pass, on Xbox One, Xbox Series, PC and cloud streaming (Xbox Store, https://www.xbox.com/en-US/games/store/battletoads/9N7GCF5SGCXC/0010).",
+       "Xbox One X Enhanced with 4K output (Xbox Store, same page)."
+      ],
+      "cons": [
+       "Local co-op only, with no online option (Xbox Store, https://www.xbox.com/en-US/games/store/battletoads/9N7GCF5SGCXC/0010).",
+       "No Xbox Series optimisation badge; it runs as an Xbox One game (Xbox Store, same page)."
+      ],
+      "verdict": "The pick for Game Pass subscribers and couch co-op on a TV.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play it in co-op if at all possible: the puzzles and minigames were designed around several players (Windows Central, https://www.windowscentral.com/battletoads-xbox-review)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 196206,
+    "best": {
+     "name": "Battletoads (NES, Rare Replay)",
+     "platforms": [
+      "Xbox One"
+     ]
+    },
+    "why": "The Battletoads Legacy Cartridge Collection is not a new game: it is iam8bit's 2020 limited reissue of the 1991 NES Battletoads as a new, playable NES cartridge. Each of the 2,000 boxes held either a translucent Zitz Green cartridge or a rarer Pimple Brown one, with a replica box and a manual with a foreword by YouTuber Jirard Khalil, for $99.99 (Siliconera, https://www.siliconera.com/battletoads-nes-legacy-cartridge-collection-gives-people-new-playable-carts/). The game on it is the NES original, so see the Battletoads (1991) entry for the version comparison: for playing, Rare Replay or Switch Online are better choices.",
+    "pros": [
+     "A new-production cartridge of the NES game, for collectors with NES hardware (Siliconera, https://www.siliconera.com/battletoads-nes-legacy-cartridge-collection-gives-people-new-playable-carts/)."
+    ],
+    "cons": [
+     "Limited to 2,000 copies at $99.99 and long sold out, so it is now an expensive collector's item.",
+     "The same unfixed NES game, including the level 11 two-player bug that Rare Replay corrects (Wikipedia, https://en.wikipedia.org/wiki/Battletoads_(1991_video_game))."
+    ],
+    "versions": [
+     {
+      "name": "Battletoads (NES, Rare Replay)",
+      "platforms": [
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "The same game with rewind, saving, Turbo Tunnel snapshots and the two-player bug fixed (Siliconera, https://www.siliconera.com/battletoads-lets-players-rewind-mistakes-has-infinite-turbo-tunnel-mode-in-rare-replay/)."
+      ],
+      "cons": [
+       "Only on Xbox."
+      ],
+      "verdict": "The better way to play the game on this cartridge.",
+      "avoid": null
+     },
+     {
+      "name": "Battletoads Legacy Cartridge Collection (NES)",
+      "platforms": [
+       "NES"
+      ],
+      "best": false,
+      "pros": [
+       "New cartridge in green or brown translucent plastic, with replica packaging (Siliconera, https://www.siliconera.com/battletoads-nes-legacy-cartridge-collection-gives-people-new-playable-carts/)."
+      ],
+      "cons": [
+       "Expensive and limited for a game that is on two subscription services today."
+      ],
+      "verdict": "Only for collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A collector's reissue of the 1991 NES game, not a separate game.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "There are only five games worth playing, and each builds on the NES original: Battlemaniacs is a shorter, prettier SNES take on the same mix of stages, Battletoads/Double Dragon adds the Double Dragon brothers to an NES-style game, Battletoads Arcade drops the vehicle stages for a straight, gory brawler, and the 2020 reboot modernises everything with a new art style and humour. Release order lets you see what each changes, and the NES game is the reference the others are measured against.",
+    "why": "The games worth playing, oldest first, in their recommended versions.",
+    "games": [
+     {
+      "game_id": 2970,
+      "note": "On Rare Replay, or Nintendo Switch Online."
+     },
+     {
+      "game_id": 18577,
+      "note": null
+     },
+     {
+      "game_id": 7776,
+      "note": null
+     },
+     {
+      "game_id": 14591,
+      "note": null
+     },
+     {
+      "game_id": 103289,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the Switch Online NES release fixes the level 11 two-player bug, as Rare Replay does.",
+   "Whether Rare Replay is still on Game Pass in December 2026 (it joined in June 2019) and its Xbox Series backward compatibility was not checked against a source.",
+   "Whether the Rare Replay Battletoads offers an infinite lives or invincibility cheat; Wikipedia only says Rare added such settings for some older games.",
+   "The name and contents of the Evercade Rare collection that includes NES Battletoads.",
+   "Battlemaniacs Game Gear or Game Boy versions: none found; Wikipedia lists only the Master System port.",
+   "Whether the 2020 game is still on Game Pass today; the Xbox store page lists it but gives no date.",
+   "The Game Boy Battletoads Wikipedia redirect page (https://en.wikipedia.org/wiki/Battletoads_(Game_Boy)) and the 2020 game's Wikipedia page were blocked by a permission timeout; facts came from the alternate Wikipedia URL and other sources.",
+   "The Legacy Cartridge Collection (196206) is a 2020 limited NES cartridge reissue of the 1991 game, not a separate game; its entry points to the NES game's comparison."
+  ]
+ }
+]
