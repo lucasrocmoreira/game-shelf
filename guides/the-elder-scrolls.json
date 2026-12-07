@@ -1,0 +1,412 @@
+[
+ {
+  "format": 2,
+  "id": 456,
+  "franchise": "The Elder Scrolls",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "The Elder Scrolls is Bethesda's series of first-person open-world role-playing games set on the continent of Tamriel. Each numbered game covers one province with its own story and a new character you create: Arena (1994) spans the whole continent, Daggerfall (1996) the regions of High Rock and Hammerfell, Morrowind (2002) the island of Vvardenfell, Oblivion (2006) the imperial heartland of Cyrodiil, and Skyrim (2011) the Nordic north. The stories are separate, linked by shared history, gods and recurring factions such as the Blades and the Dark Brotherhood, so any game can be played first. Every game lets you raise skills by using them and go anywhere from the start. Oblivion was remade as Oblivion Remastered in 2025. Around the main series sit an MMO, The Elder Scrolls Online (2014), which is still running, two DOS-era spin-offs (Battlespire and the action-adventure Redguard), a phone game for the N-Gage (Shadowkey), and two free-to-play games, the card game Legends and the mobile dungeon crawler Blades, both now shut down.",
+  "evolution": [
+   {
+    "period": "1994-1998",
+    "title": "DOS and procedural worlds",
+    "text": "Arena and Daggerfall used procedural generation to build enormous worlds of towns and dungeons, with rough first-person combat and deep character systems. Daggerfall added the use-based skill system, factions and multiple endings that the series still uses. Battlespire (1997) and Redguard (1998) were smaller, more focused spin-offs. Bethesda later made Arena and Daggerfall free, and both are on Steam and GOG running in DOSBox (https://www.techspot.com/news/94362-bethesda-brings-classic-games-steam-free.html)."
+   },
+   {
+    "period": "2002-2007",
+    "title": "Handmade worlds and consoles",
+    "text": "Morrowind replaced generation with a handmade, alien island and was the series' first console release, on the original Xbox (https://www.gamespot.com/reviews/morrowind-game-of-the-year-edition-review/1900-6080953/). Oblivion followed on PC, Xbox 360 and PS3 with full voice acting, a radiant AI schedule system and level-scaled enemies, plus the Shivering Isles expansion and the Knights of the Nine pack (https://www.gamespot.com/articles/e3-07-oblivion-goty-edition-announced/1100-6173814/)."
+   },
+   {
+    "period": "2011-2021",
+    "title": "Skyrim and its many releases",
+    "text": "Skyrim simplified the systems (no classes, perks instead of attributes) and became the series' biggest hit. It was re-released as the Special Edition (2016), on Switch (2017), in VR, and as the Anniversary Edition (2021) with Creation Club content, alongside a free PS5 and Xbox Series update (https://elderscrolls.bethesda.net/en-NZ/news/skyrim-anniversary-edition-faq)."
+   },
+   {
+    "period": "2014-2026",
+    "title": "Online and mobile spin-offs",
+    "text": "The Elder Scrolls Online launched in 2014 and moved to a free seasonal content model with a battle pass in April 2026 (https://mein-mmo.de/en/the-elder-scrolls-online-battle-pass-tamrielfolianten-eso-plus-2026,1545241). Legends, a card game, stopped development in 2019 and shut down on 30 January 2025 (https://pcgamer.com/games/card-games/elder-scrolls-legends-card-game-shuts-down-january-30-send-off). Blades closed its servers on 30 June 2026 (https://www.nintendolife.com/news/2026/03/the-elder-scrolls-blades-is-shutting-down-this-june)."
+   },
+   {
+    "period": "2025-2026",
+    "title": "Oblivion Remastered and Switch 2",
+    "text": "Oblivion Remastered launched on 22 April 2025 for PC, PS5 and Xbox Series with new Unreal Engine 5 visuals and reworked levelling (https://www.pushsquare.com/guides/oblivion-remastered-everything-new-and-all-changes-compared-to-the-original-oblivion). Skyrim Anniversary Edition reached Switch 2 in December 2025 and Oblivion Remastered followed on 11 August 2026 (https://nintendolife.com/news/2026/08/video-digital-foundry-breaks-down-oblivions-frustrating-performance-on-switch-2). The Elder Scrolls VI, announced in 2018, had not been released by the time of writing."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 53,
+   "why": "In release order the series starts properly with Daggerfall, played through the free fan engine Daggerfall Unity, which keeps the whole 1996 game but adds mouse look, modern resolutions and bug fixes. Readers who will not play a 1990s game at all should start with Morrowind and follow the newcomer order."
+  },
+  "games": [
+   {
+    "game_id": 52,
+    "best": {"name": "Arena (PC, DOSBox release on Steam or GOG)", "platforms": ["Steam"]},
+    "why": "Arena began as a gladiator game and turned into a first-person RPG covering all of Tamriel: you escape the imperial prison and assemble the Staff of Chaos from pieces hidden in dungeons across the provinces. Between those handmade main dungeons, towns and side quests are generated, so most of the world is repetitive filler, and the combat and character systems are rough. The DOS version is distributed free on Steam and GOG, preconfigured to run in DOSBox (https://www.techspot.com/news/94362-bethesda-brings-classic-games-steam-free.html, https://www.gog.com/game/the_elder_scrolls_arena). That release is the one to use; there is no remaster.",
+    "pros": ["Introduces Tamriel, the Emperor Uriel Septim and the imperial battlemage Jagar Tharn, whose story later games refer to.", "The scale of a whole continent, with every province visitable."],
+    "cons": ["Generated towns and quests repeat constantly.", "Very hard opening dungeon and unforgiving early levels.", "Keyboard-driven 1994 controls with no mouse look."],
+    "versions": [
+     {"name": "Arena (PC, DOSBox release on Steam or GOG)", "platforms": ["Steam"], "best": true,
+      "pros": ["Free; DOSBox is configured for you, so no setup is needed."],
+      "cons": ["Still the original game, with its interface and difficulty."],
+      "verdict": "The only practical way to play it today.",
+      "avoid": null},
+     {"name": "Arena (DOS, 1994 disc release)", "platforms": ["DOS"], "best": false,
+      "pros": ["The same game; the CD version adds voiced intro material."],
+      "cons": ["Needs DOS hardware or a manual DOSBox setup to run."],
+      "verdict": "Only for collectors of the original boxes.",
+      "avoid": null}
+    ],
+    "skip": "Fine to skip: its world is mostly generated filler and Daggerfall does everything it does on a larger scale. Play it only for the series' history.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 53,
+    "best": {"name": "Daggerfall Unity (PC, with the free Steam or GOG data files)", "platforms": ["Steam"]},
+    "why": "Daggerfall sends you to the Iliac Bay region to lay a dead king's ghost to rest and recover a letter, and grows into a political plot over the Numidium, a giant golem, with several endings. It is the most systems-heavy game in the series: you design your own class with advantages and disadvantages, join guilds, knightly orders and temples, buy houses and ships, take out bank loans, and catch diseases. Its world is procedurally generated and huge, and its dungeons are infamous mazes. The 1996 DOS version is free from Bethesda on Steam and GOG in DOSBox (https://www.gamespot.com/articles/elder-scrolls-ii-daggerfall-now-free/1100-6213199/), but the version to play is Daggerfall Unity, a fan-made open-source port of the whole game to the Unity engine that reached version 1.0 at the end of 2023 (https://github.com/Interkarma/daggerfall-unity/releases/tag/v1.0.0). It uses the DOS game's data files, so you install the free Steam or GOG version first and point Daggerfall Unity at it, and it adds modern first-person controls, high resolutions, longer draw distance, modern lighting, mod support and many bug fixes (https://www.gamespot.com/articles/elder-scrolls-ii-daggerfall-ambitious-unity-remake-is-officially-complete/1100-6520107/). UESP notes its view distance is around 20 to 25 times the original's, and it adds twenty guild quests (https://en.uesp.net/wiki/Daggerfall:Daggerfall_Unity). GOG also offers a free Daggerfall Unity GOG Cut with a one-click installer and a preset of curated mods (https://www.pcgamer.com/au/daggerfall-unity-gog-cut-brings-back-the-elder-scrolls-classic-without-the-headaches-and-its-free/).",
+    "pros": ["The deepest character creation and faction system in the series.", "A main plot with several endings driven by which faction you help.", "A sense of scale no later game matches."],
+    "cons": ["Generated dungeons are confusing labyrinths, and the automap does not help much.", "Many generated quests are timed and repetitive.", "The class-creation system can produce characters that are easy to break or hard to play."],
+    "versions": [
+     {"name": "Daggerfall Unity (PC, with the free Steam or GOG data files)", "platforms": ["Steam"], "best": true,
+      "pros": ["Mouse look, modern resolutions and lighting, much longer view distance.", "Fixes the bugs that could break the main quest in the DOS version.", "Mod support, including graphical and quality-of-life mods."],
+      "cons": ["Needs a short setup: install the DOS version, then point Daggerfall Unity at its files."],
+      "verdict": "The version to play for almost everyone.",
+      "avoid": null},
+     {"name": "Daggerfall Unity GOG Cut (PC)", "platforms": ["Steam"], "best": false,
+      "pros": ["Free one-click install from GOG with a preset of settings and mods."],
+      "cons": ["Its mod selection is someone else's choice; GOG's listing warned it was a work in progress when released in 2022."],
+      "verdict": "The easiest install, if you are happy with its preset mods.",
+      "avoid": null},
+     {"name": "Daggerfall (DOS, via DOSBox on Steam or GOG)", "platforms": ["DOS", "Steam"], "best": false,
+      "pros": ["The game exactly as released, free."],
+      "cons": ["Keyboard-heavy 1996 controls, tiny view distance, and the original bugs."],
+      "verdict": "Only for purists; Daggerfall Unity plays the same content better.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [
+     "When making a class, the advantages and disadvantages change the levelling speed: strong advantages make each level slower to reach. A standard preset class is a safer first choice.",
+     "Daggerfall Unity has a travel map and a fast-travel option that are much easier to use than the DOS version's; use them instead of walking between regions, which can take real hours."
+    ],
+    "fun_facts": ["Bethesda made Daggerfall free in 2009 for the series' 15th anniversary, years before it reached Steam (https://www.gamespot.com/articles/elder-scrolls-ii-daggerfall-now-free/1100-6213199/)."],
+    "requires": "A free copy of the DOS version (from Steam or GOG) for its data files"
+   },
+   {
+    "game_id": 55,
+    "best": {"name": "Redguard (PC, GOG release)", "platforms": ["Steam"]},
+    "why": "Redguard is a third-person action-adventure rather than an RPG: you play Cyrus, a mercenary searching for his sister on the island of Stros M'Kai, in a game closer to Tomb Raider than to Daggerfall, with climbing, puzzles and clumsy sword fights. It fills in history that Daggerfall and later games refer to, and its handmade island and voiced cast are its strengths. It is sold on GOG (https://www.gog.com/en/game/the_elder_scrolls_adventures_redguard).",
+    "pros": ["A handmade, compact island with a defined hero and voiced dialogue.", "Lore about the Redguards and the Septim Empire's conquest of Hammerfell."],
+    "cons": ["Stiff combat and imprecise platforming.", "Short, linear and unlike the rest of the series."],
+    "versions": [
+     {"name": "Redguard (PC, GOG release)", "platforms": ["Steam"], "best": true,
+      "pros": [], "cons": [],
+      "verdict": "The available release.",
+      "avoid": null}
+    ],
+    "skip": "Optional: a lore curiosity for fans of the series' history, not a typical Elder Scrolls game.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 56,
+    "best": {"name": "Morrowind Game of the Year Edition (PC, on OpenMW)", "platforms": ["Steam"]},
+    "why": "Morrowind starts with you released from a prison ship on Vvardenfell, an island of giant mushrooms, silt striders and ash storms ruled by living gods, and turns into the story of a reincarnated hero. It is the series' most distinctive world: handmade, strange and without quest markers, so you follow written directions in your journal. It keeps Daggerfall's classes and attributes and its dice-roll combat, in which a swing that visibly connects can still miss if your weapon skill is low. The Game of the Year Edition adds the Tribunal and Bloodmoon expansions and is the edition sold today on Steam and GOG. The PC version is clearly better than the Xbox one: GameSpot found the Xbox Game of the Year Edition had an unsteady frame rate, very long load times and lacked the PC's sortable quest journal and user mods (https://www.gamespot.com/reviews/morrowind-game-of-the-year-edition-review/1900-6080953/). On PC, the free open-source engine OpenMW runs the game with better stability, modern rendering and longer draw distances; it needs the original game's files, and version 0.49 arrived in July 2025 (https://www.gamingonlinux.com/2025/07/openmw-0-49-arrives-to-enhanced-morrowind-and-theyre-looking-to-support-later-bethesda-games).",
+    "pros": ["The most imaginative setting in the series, with a written-direction structure that rewards attention.", "Factions and Great Houses with long, distinct quest lines.", "No level-scaling of most of the world, so dangerous areas stay dangerous."],
+    "cons": ["Dice-roll combat feels unresponsive at low skill.", "Slow walking speed and fatigue early on.", "Easy to break with alchemy and enchanting, if you want to."],
+    "versions": [
+     {"name": "Morrowind Game of the Year Edition (PC, on OpenMW)", "platforms": ["Steam"], "best": true,
+      "pros": ["Runs the GOTY content with OpenMW's fixes, modern renderer and longer view distance.", "Full PC mod scene and the in-game console."],
+      "cons": ["Needs the original game installed for its data files; a few older mods built on the original engine's script extender do not run in it."],
+      "verdict": "The best way to play it.",
+      "avoid": null},
+     {"name": "Morrowind Game of the Year Edition (PC, original engine)", "platforms": ["Steam"], "best": false,
+      "pros": ["The sortable quest journal the Xbox lacks; faster loading and smoother play than Xbox (https://www.gamespot.com/reviews/morrowind-game-of-the-year-edition-review/1900-6080953/)."],
+      "cons": ["The 2002 engine is crash-prone on modern Windows without fan patches."],
+      "verdict": "For players who want the unaltered engine, ideally with community patches.",
+      "avoid": null},
+     {"name": "Morrowind Game of the Year Edition (Xbox)", "platforms": ["Xbox"], "best": false,
+      "pros": ["Plays on Xbox 360, Xbox One and Xbox Series through backward compatibility, per UESP (https://en.m.uesp.net/wiki/Morrowind:Xbox).", "Includes both expansions."],
+      "cons": ["Long load times and an unsteady frame rate; no quicksave; some Raven Rock buildings are missing from Bloodmoon (https://en.m.uesp.net/wiki/Morrowind:Xbox).", "No mods and no organised quest journal."],
+      "verdict": "Only for players without a PC.",
+      "avoid": null},
+     {"name": "Morrowind (Xbox, 2002 original release)", "platforms": ["Xbox"], "best": false,
+      "pros": ["The base game."],
+      "cons": ["No expansions, and the same performance problems as the GOTY disc."],
+      "verdict": "Superseded by the Game of the Year Edition.",
+      "avoid": "Lacks Tribunal and Bloodmoon; get the Game of the Year Edition instead."}
+    ],
+    "skip": null,
+    "tips": [
+     "Your chance to hit depends on weapon skill, Agility, Luck and current Fatigue, so pick a weapon type that is a major skill, and do not fight with an empty Fatigue bar: full Fatigue gives a large bonus over empty (https://en.uesp.net/wiki/Morrowind:Combat).",
+     "Learn Mark and Recall as soon as you can: Mark a spot (a city or your home), then Recall teleports you back from anywhere, which also works when you are carrying too much. Almsivi Intervention and Divine Intervention teleport you to the nearest temple or Imperial cult shrine (https://en.uesp.net/wiki/Morrowind:Starting_Out).",
+     "Deliver the package to Caius Cosades in Balmora before reaching level 4 to receive 200 gold from him (https://en.uesp.net/wiki/Morrowind:Starting_Out).",
+     "Use silt striders and Mages Guild guides for travel: they cost little and save long walks; set the difficulty slider low at first and raise it as you level, as UESP suggests (https://en.uesp.net/wiki/Morrowind:Starting_Out)."
+    ],
+    "fun_facts": ["On Xbox, Dark Brotherhood assassins from Tribunal do not attack until level 6, while on PC they can arrive at any level (https://en.m.uesp.net/wiki/Morrowind:Xbox)."],
+    "requires": null
+   },
+   {
+    "game_id": 59,
+    "best": {"name": "Oblivion Remastered (PC)", "platforms": ["Steam"]},
+    "why": "Oblivion opens with the assassination of Emperor Uriel Septim in front of you, and its main quest has you close gates to the demonic realm of Oblivion opening across Cyrodiil. Its strengths are its guild quest lines (the Dark Brotherhood and Thieves Guild ones in particular), the Shivering Isles expansion, set in the realm of the mad god Sheogorath, and a pastoral, varied world. Its weaknesses are a levelling system that punishes players who do not plan, because enemies scale with your level and the original's attribute bonuses depend on which skills you raised, and the generated Oblivion gate dungeons that repeat. Oblivion Remastered (April 2025) rebuilds the visuals in Unreal Engine 5, adds sprinting, a better third-person camera, a redesigned interface and new voice work, and reworks levelling: all skills now count toward a level, and each level gives a fixed 12 points to spend on attributes, while Endurance boosts health retroactively (https://www.pushsquare.com/guides/oblivion-remastered-everything-new-and-all-changes-compared-to-the-original-oblivion, https://www.pcgamer.com/games/rpg/praise-the-nine-oblivion-remastered-doesnt-make-you-grind-your-minor-skills-to-level-efficiently-and-increasing-endurance-boosts-your-hit-points-retroactively/). The standard edition includes Shivering Isles, Knights of the Nine and the smaller plug-ins; the Deluxe Edition adds two new armour sets with quests, an artbook and the soundtrack (https://www.xbox.com/en-us/games/store/-/9NF62X1QH3CM). The remaster is the version to play, but it runs poorly everywhere: Digital Foundry found constant open-world hitching on PC, worse on weaker CPUs (https://wccftech.com/oblivion-remastered-is-an-impressive-remaster-with-dire-performance-problems-says-digital-foundry/), uneven frame pacing on Xbox Series X and a 30fps-only mode with lower texture quality on Series S (https://www.purexbox.com/news/2025/04/digital-foundry-impressed-with-oblivion-remastered-but-xbox-series-s-takes-a-hit), and performance that degrades the longer a session runs on console (https://www.purexbox.com/news/2025/05/oblivion-remastereds-performance-degrades-over-time-digital-foundry-discovers). PC wins because a strong CPU brute-forces much of the stutter and frame rates are not capped at 30 or 60. The original 2006 game is still worth considering on PC with mods for players who prefer its look, its levelling, or who have older hardware.",
+    "pros": ["The best guild quest lines in the series, especially the Dark Brotherhood.", "Shivering Isles is one of the series' strongest expansions.", "A quick route into the main quest, with a cinematic opening."],
+    "cons": ["Enemies and loot scale with your level, so the world rarely feels dangerous or rewarding in a fixed way.", "Oblivion gate dungeons repeat a handful of layouts.", "Stiff conversations and odd character faces in the original."],
+    "versions": [
+     {"name": "Oblivion Remastered (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Uncapped frame rates; a fast CPU reduces the traversal stutter Digital Foundry measured.", "New visuals, sprinting, reworked levelling and interface, and all expansions included."],
+      "cons": ["Open-world hitching even on high-end hardware; disabling hardware Lumen helps slightly at a visual cost (https://wccftech.com/oblivion-remastered-is-an-impressive-remaster-with-dire-performance-problems-says-digital-foundry/).", "Mod support is far more limited than for the original."],
+      "verdict": "The version to play, on a PC with a strong CPU.",
+      "avoid": null},
+     {"name": "Oblivion Remastered (PS5, Xbox Series X)", "platforms": ["PS5", "Xbox Series"], "best": false,
+      "pros": ["The same content and improvements; 30fps and 60fps-target modes on Series X."],
+      "cons": ["Uneven frame pacing, and the performance mode often drops into the 40s (https://www.purexbox.com/news/2025/04/digital-foundry-impressed-with-oblivion-remastered-but-xbox-series-s-takes-a-hit).", "Performance degrades over long sessions; restarting the game restores it (https://www.purexbox.com/news/2025/05/oblivion-remastereds-performance-degrades-over-time-digital-foundry-discovers)."],
+      "verdict": "The console pick; prefer it to the original on console.",
+      "avoid": null},
+     {"name": "Oblivion Remastered (Xbox Series S)", "platforms": ["Xbox Series"], "best": false,
+      "pros": ["The full remaster on the cheapest current console."],
+      "cons": ["30fps only with uneven pacing and visibly lower texture quality (https://www.purexbox.com/news/2025/04/digital-foundry-impressed-with-oblivion-remastered-but-xbox-series-s-takes-a-hit)."],
+      "verdict": "Playable, but the weakest of the main current-console versions.",
+      "avoid": null},
+     {"name": "Oblivion Remastered (Switch 2)", "platforms": ["Switch 2"], "best": false,
+      "pros": ["Portable; released 11 August 2026 with the full game on the cartridge (https://www.tweaktown.com/news/112446/bethesda-puts-the-full-oblivion-remastered-game-on-its-switch-2-cartridge/index.html).", "1080p docked and 900p handheld using DLSS, with visuals Digital Foundry rated above Series S; no performance decay over time.", "Mouse mode with a Joy-Con 2 and touch controls (https://www.rpgsite.net/news/20811-oblivion-remastered-switch-2-release-date-new-screenshots)."],
+      "cons": ["30fps target with poor frame pacing, swinging between 16ms and 50ms frames, plus reduced foliage and pop-in (https://nintendolife.com/news/2026/08/video-digital-foundry-breaks-down-oblivions-frustrating-performance-on-switch-2)."],
+      "verdict": "The portable choice, if you can tolerate hitching.",
+      "avoid": null},
+     {"name": "Oblivion Game of the Year Edition (PC, 2006 original)", "platforms": ["Steam"], "best": false,
+      "pros": ["Runs well on modest hardware; the largest mod library, including fixes and levelling overhauls.", "The original art and levelling, for players who prefer them."],
+      "cons": ["Dated faces and textures; the original levelling punishes unplanned characters."],
+      "verdict": "Pick it on a low-end PC or if you want a heavily modded game.",
+      "avoid": null},
+     {"name": "Oblivion (Xbox 360)", "platforms": ["Xbox 360"], "best": false,
+      "pros": ["Plays on Xbox One and Series through backward compatibility, added in November 2016 (https://www.gamespot.com/articles/more-xbox-one-backwards-compatible-games-arrive-in/1100-6445812/)."],
+      "cons": ["30fps with frame drops; expansions sold separately unless you buy the Game of the Year Edition."],
+      "verdict": "Superseded by the remaster on the same consoles.",
+      "avoid": null},
+     {"name": "Oblivion Game of the Year Edition (PS3)", "platforms": ["PS3"], "best": false,
+      "pros": ["The 2007 disc includes Shivering Isles and Knights of the Nine."],
+      "cons": ["None of the other official plug-ins (Wizard's Tower, Thieves Den and the rest) are on the disc (https://en.uesp.net/wiki/UESPWiki:News/Shivering_Isles_Released_for_PS3)."],
+      "verdict": "Only for PS3 owners without a current console.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [
+     "Before leaving the sewers at the end of the tutorial you are asked to confirm your race, class and birthsign, and can still change them; in the original game, choose major skills you will not use constantly, or you will level up before your character is strong enough.",
+     "In the remaster, minor skills give slightly less experience than major ones, and Luck costs 4 virtue points for 1 point, with only three attributes raised per level, so plan which three matter most to your character (https://app.uesp.net/wiki/Oblivion:Remastered_Leveling).",
+     "Magic skills in the remaster level by the cost of the spells you cast, not by how many you cast, so cast your expensive spells to train them (https://app.uesp.net/wiki/Oblivion:Remastered_Leveling).",
+     "The Dark Brotherhood questline begins only after you commit a murder and sleep; the Thieves Guild contacts you in the Imperial City Waterfront (https://kotaku.com/oblivion-remastered-starting-tips-guild-arena-potions-1851777734).",
+     "Ask people about rumours: many side quests are only started through conversation (https://elderscrolls.bethesda.net/en-NZ/news/the-elder-scrolls-iv-oblivion-remastered-beginners-guide)."
+    ],
+    "fun_facts": ["The PS3 Game of the Year Edition was the first way to play Shivering Isles on PS3, released in October 2007, with a separate disc a month later (https://en.uesp.net/wiki/UESPWiki:News/Shivering_Isles_Released_for_PS3)."],
+    "requires": null
+   },
+   {
+    "game_id": 267306,
+    "best": {"name": "Oblivion Remastered (PC)", "platforms": ["Steam"]},
+    "why": "Oblivion Remastered is the version of Oblivion this guide recommends; see the Oblivion entry for the full comparison. In short: it keeps the 2006 quests, world and voice cast, rebuilds the visuals in Unreal Engine 5, adds sprinting, a better third-person camera and a new interface, replaces the original levelling with a fixed 12 virtue points per level and retroactive Endurance health, and includes Shivering Isles, Knights of the Nine and the plug-ins in the standard edition (https://www.pushsquare.com/guides/oblivion-remastered-everything-new-and-all-changes-compared-to-the-original-oblivion). Performance is its problem on every platform, per Digital Foundry: open-world hitching on PC, uneven frame pacing and slowdown over long sessions on PS5 and Xbox Series, 30fps only on Series S, and poor frame pacing on Switch 2. A PC with a strong CPU is the best place to play it; the PS5 and Xbox Series X versions are the console pick, and Switch 2 is the portable option.",
+    "pros": ["Levelling no longer punishes characters who raise the wrong skills.", "Every expansion and plug-in included in the standard edition.", "New voice work for some characters, while most keep their original actors."],
+    "cons": ["Stutter and frame-pacing problems on every platform.", "Some of the original's odd charm in faces and dialogue is gone, while the stiff conversations remain."],
+    "versions": [
+     {"name": "Oblivion Remastered (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Uncapped frame rates; a strong CPU reduces the hitching."],
+      "cons": ["Hitches even on high-end hardware (https://wccftech.com/oblivion-remastered-is-an-impressive-remaster-with-dire-performance-problems-says-digital-foundry/)."],
+      "verdict": "The version to play.",
+      "avoid": null},
+     {"name": "Oblivion Remastered (PS5, Xbox Series X)", "platforms": ["PS5", "Xbox Series"], "best": false,
+      "pros": ["Quality and performance modes."],
+      "cons": ["Uneven frame pacing; performance degrades over long sessions (https://www.purexbox.com/news/2025/05/oblivion-remastereds-performance-degrades-over-time-digital-foundry-discovers)."],
+      "verdict": "The console pick.",
+      "avoid": null},
+     {"name": "Oblivion Remastered (Xbox Series S)", "platforms": ["Xbox Series"], "best": false,
+      "pros": ["Same content."],
+      "cons": ["30fps only, lower texture quality."],
+      "verdict": "The weakest current-console version.",
+      "avoid": null},
+     {"name": "Oblivion Remastered (Switch 2)", "platforms": ["Switch 2"], "best": false,
+      "pros": ["Portable, full game on the cartridge, visuals above Series S."],
+      "cons": ["30fps with poor frame pacing (https://nintendolife.com/news/2026/08/video-digital-foundry-breaks-down-oblivions-frustrating-performance-on-switch-2)."],
+      "verdict": "The portable choice.",
+      "avoid": null},
+     {"name": "Oblivion Game of the Year Edition (PC, 2006 original)", "platforms": ["Steam"], "best": false,
+      "pros": ["Runs on low-end PCs; huge mod library; original levelling for those who prefer it."],
+      "cons": ["Dated visuals and the punishing original levelling."],
+      "verdict": "The original remains the better pick on a weak PC or for heavy modding.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": ["The Deluxe Edition's extras (two armour sets with short quests, an artbook and the soundtrack) are cosmetic or minor; the standard edition already has all the expansions (https://www.xbox.com/en-us/games/store/-/9NF62X1QH3CM)."],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 472,
+    "best": {"name": "Skyrim Special Edition with Anniversary upgrade (PC)", "platforms": ["Steam"]},
+    "why": "Skyrim makes you the Dragonborn, able to absorb the souls of returning dragons and learn shouts in their language, amid a civil war between the Empire and Nord rebels. It dropped classes and attributes for a perk tree per skill, and its handmade world of tombs, cities and mountains is the most consistently built in the series. The three expansions (Dawnguard, Hearthfire and Dragonborn, the last returning to Morrowind's island of Solstheim) are in every version from the Special Edition onward. The 2016 Special Edition is the base of all current versions; the 2021 Anniversary Edition adds all Creation Club content released by then (quests, gear and modes such as survival and fishing) and costs $19.99 as an upgrade, while PS5 and Xbox Series owners got a free native update (https://elderscrolls.bethesda.net/en-NZ/news/skyrim-anniversary-edition-faq) that runs at native 4K and mostly 60fps on PS5 and dynamic 4K on Series X (https://psu.com/news/the-elder-scrolls-v-skyrim-anniversary-edition-on-ps5-runs-at-native-4k). PC wins for its mod library and high frame rates; the PS5 and Xbox Series version is the best console choice, with console mod support also available. The Switch 2 version had severe input lag at launch in December 2025 (Digital Foundry measured 293.8ms, against 118.3ms on PS5), which a late-December patch addressed (https://www.nintendolife.com/news/2025/12/video-digital-foundry-reviews-skyrim-on-switch-2-and-yeah-its-bad, https://www.nintendolife.com/news/2025/12/bethesda-releases-skyrim-switch-2-patch-addressing-input-latency-issues), and update 1.2 in February 2026 added a performance option (https://www.nintendolife.com/news/2026/02/bethesda-releases-skyrim-update-1-2-for-switch-2-includes-60hz-mode-and-much-more). Avoid the 2011 PS3 version, which could slow to a crawl as a game went on (https://kotaku.com/why-skyrim-didnt-play-nice-with-the-ps3-update-5885358).",
+    "pros": ["A dense handmade world where almost every landmark has a story.", "Shouts and dragon fights give the main quest a distinct hook.", "Easy to pick up: no attributes or classes to plan."],
+    "cons": ["Shallow factions: you can lead every guild in one game.", "Simplified role-playing systems compared with Morrowind.", "Melee combat lacks weight."],
+    "versions": [
+     {"name": "Skyrim Special Edition with Anniversary upgrade (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["The largest mod library in gaming; frame rates well above 60fps.", "Anniversary content optional on top of the Special Edition."],
+      "cons": ["Some Anniversary updates have broken mods that depend on the game's executable version."],
+      "verdict": "The version to play.",
+      "avoid": null},
+     {"name": "Skyrim Anniversary Edition (PS5, Xbox Series)", "platforms": ["PS5", "Xbox Series"], "best": false,
+      "pros": ["Native 4K and mostly 60fps on PS5, dynamic 4K on Series X; fast loading (https://psu.com/news/the-elder-scrolls-v-skyrim-anniversary-edition-on-ps5-runs-at-native-4k).", "Free for Special Edition owners on those consoles."],
+      "cons": ["Console mods are limited in size and scope compared with PC."],
+      "verdict": "The console pick.",
+      "avoid": null},
+     {"name": "Skyrim Special Edition (PS4, Xbox One)", "platforms": ["PS4", "Xbox One"], "best": false,
+      "pros": ["All three expansions; Anniversary upgrade available."],
+      "cons": ["30fps; slower loading than the native PS5 and Series version."],
+      "verdict": "Upgrade to the free current-generation version where possible.",
+      "avoid": null},
+     {"name": "Skyrim Anniversary Edition (Switch 2)", "platforms": ["Switch 2"], "best": false,
+      "pros": ["Much sharper than the Switch version; faster save loading (17 seconds against 61 on Switch 1, per RPG Site) (https://www.rpgsite.net/feature/19130-skyrim-anniversary-edition-for-switch-2-is-a-good-upgrade-over-the-switch-port-but-it-shouldve-been-better).", "Free for owners of the Switch Anniversary Edition; a performance option added in update 1.2."],
+      "cons": ["Launched with very high input lag, since patched; no mod support."],
+      "verdict": "The portable choice.",
+      "avoid": null},
+     {"name": "Skyrim Anniversary Edition (Switch)", "platforms": ["Switch"], "best": false,
+      "pros": ["Portable, with motion controls and amiibo support."],
+      "cons": ["Soft image, 30fps, long loading on original hardware; no mods."],
+      "verdict": "Superseded by the Switch 2 version.",
+      "avoid": null},
+     {"name": "Skyrim VR (PC, PS4)", "platforms": ["Steam", "PS4"], "best": false,
+      "pros": ["The whole base game and expansions in VR with motion controls; on PC, VR mods add physical interactions (https://roadtovr.com/skyrim-vr-immersion-mods-higgsvr/)."],
+      "cons": ["Based on the Special Edition without Anniversary content; the PS4 version needs the original PlayStation VR headset."],
+      "verdict": "A second playthrough for VR owners, best on PC with mods.",
+      "avoid": null},
+     {"name": "Skyrim (PS3, Xbox 360, PC, 2011 original)", "platforms": ["PS3", "Xbox 360", "Steam"], "best": false,
+      "pros": ["The Legendary Edition (2013) gathered the expansions."],
+      "cons": ["Older engine, more bugs, no Special Edition improvements."],
+      "verdict": "Replaced by the Special Edition everywhere.",
+      "avoid": "The PS3 version had severe slowdown in long games that patches reduced but never fully fixed (https://kotaku.com/why-skyrim-didnt-play-nice-with-the-ps3-update-5885358)."}
+    ],
+    "skip": null,
+    "tips": [
+     "On the road to Riverwood, activate one of the three Guardian Stones (Warrior, Mage or Thief) to make the matching skills level faster (https://app.uesp.net/wiki/Skyrim:First_Time_Players).",
+     "Perks cannot be refunded once spent, so use a few skills for a while before committing perk points (https://app.uesp.net/wiki/Skyrim:First_Time_Players).",
+     "Join the Companions in Whiterun early if you play a warrior: they train combat skills to expert level and Heavy Armor and Two-handed to master (https://app.uesp.net/wiki/Skyrim:First_Time_Players).",
+     "Carriages outside each major city take you to cities you have not visited yet, for a fee, which is the quickest way to open up fast travel (https://app.uesp.net/wiki/Skyrim:First_Time_Players)."
+    ],
+    "fun_facts": ["Todd Howard said Skyrim's PS3 slowdown was not caused by save file size, as players suspected, but by what a player had done and in what order, which strained the console's memory (https://kotaku.com/why-skyrim-didnt-play-nice-with-the-ps3-update-5885358)."],
+    "requires": null
+   },
+   {
+    "game_id": 1081,
+    "best": {"name": "The Elder Scrolls Online (PC)", "platforms": ["Steam"]},
+    "why": "The Elder Scrolls Online is an MMO set more than 900 years before Skyrim, covering most of Tamriel through a base game and years of expansions (chapters) that revisited Morrowind, Summerset, Skyrim and other regions. It can be played largely solo, and its quests are fully voiced and closer to a single-player Elder Scrolls game than most MMO quests. It requires no subscription: ESO Plus is optional and mainly adds storage and currency. In 2026 it moved to three-month seasons: from Season Zero on 2 April 2026 new content is free to all players who own the game, older DLC areas and the Greymoor chapter are being folded into the base game, and a battle pass called Tamriel Tomes has a free and two paid tiers (https://mein-mmo.de/en/the-elder-scrolls-online-battle-pass-tamrielfolianten-eso-plus-2026,1545241, https://www.windowscentral.com/gaming/zenimax-bethesda/the-elder-scrolls-online-seasons-january-2026). The PC version wins for its user interface add-ons and the largest player base; the native PS5 and Xbox Series versions (Console Enhanced, June 2021) were a free upgrade and added a 60fps performance mode, against 30fps on PS4 and Xbox One (https://bethesda.net/en-US/news/eso-console-enhanced-brings-next-generation-fidelity-and-performance-to).",
+    "pros": ["Visit most of Tamriel, including provinces no single-player game has covered.", "Voiced, story-led quests that work solo.", "No mandatory subscription, and new content free from 2026."],
+    "cons": ["MMO combat built on cooldowns and animation-cancelling, unlike the single-player games.", "Content scales to your level everywhere, so areas rarely feel dangerous.", "Heavy monetisation through the Crown Store, crown crates and the paid battle-pass tiers."],
+    "versions": [
+     {"name": "The Elder Scrolls Online (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Interface add-ons, mouse and keyboard, highest frame rates."],
+      "cons": ["Separate servers and characters from consoles."],
+      "verdict": "The version to play.",
+      "avoid": null},
+     {"name": "The Elder Scrolls Online (PS5, Xbox Series)", "platforms": ["PS5", "Xbox Series"], "best": false,
+      "pros": ["Native versions with a 60fps performance mode, free for existing console players (https://bethesda.net/en-US/news/eso-console-enhanced-brings-next-generation-fidelity-and-performance-to).", "Controller-friendly interface; included with Game Pass on Xbox."],
+      "cons": ["No add-ons."],
+      "verdict": "The console pick.",
+      "avoid": null},
+     {"name": "The Elder Scrolls Online (PS4, Xbox One)", "platforms": ["PS4", "Xbox One"], "best": false,
+      "pros": ["The same content."],
+      "cons": ["Capped at 30fps."],
+      "verdict": "Move to the PS5 or Series version if you can.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Online connection"
+   },
+   {
+    "game_id": 11120,
+    "best": {"name": "The Elder Scrolls: Legends (PC, Mobile)", "platforms": ["Steam", "Mobile"]},
+    "why": "Legends was a free-to-play collectible card game in the style of Hearthstone, with two lanes on the board and a single-player story campaign. Bethesda stopped developing it in 2019 and shut it down on 30 January 2025, so it can no longer be played (https://pcgamer.com/games/card-games/elder-scrolls-legends-card-game-shuts-down-january-30-send-off).",
+    "pros": ["Two-lane board added tactics to the standard card-game formula."],
+    "cons": ["No longer playable."],
+    "versions": [
+     {"name": "The Elder Scrolls: Legends (PC, Mobile)", "platforms": ["Steam", "Mobile"], "best": true,
+      "pros": [], "cons": [],
+      "verdict": "Shut down in January 2025.",
+      "avoid": null}
+    ],
+    "skip": "Shut down on 30 January 2025; it cannot be played.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Online connection (servers closed)"
+   },
+   {
+    "game_id": 103303,
+    "best": {"name": "The Elder Scrolls: Blades (Switch, Mobile)", "platforms": ["Switch", "Mobile"]},
+    "why": "Blades was a free-to-play dungeon crawler built for phones and later ported to Switch, in which you rebuild a town between short dungeon runs, with heavy timers and chests behind paywalls. Its servers closed on 30 June 2026 on all platforms and the game is no longer accessible (https://www.nintendolife.com/news/2026/03/the-elder-scrolls-blades-is-shutting-down-this-june).",
+    "pros": ["First-person Elder Scrolls combat designed for touch screens."],
+    "cons": ["Timers and premium currency dominated progression.", "No longer playable."],
+    "versions": [
+     {"name": "The Elder Scrolls: Blades (Switch, Mobile)", "platforms": ["Switch", "Mobile"], "best": true,
+      "pros": [], "cons": [],
+      "verdict": "Shut down in June 2026.",
+      "avoid": null}
+    ],
+    "skip": "Its servers closed on 30 June 2026; it cannot be played.",
+    "tips": [],
+    "fun_facts": ["In its final months every store item cost 1 gem or 1 sigil, so players could unlock everything before shutdown (https://www.nintendolife.com/news/2026/03/the-elder-scrolls-blades-is-shutting-down-this-june)."],
+    "requires": "Online connection (servers closed)"
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The main games in the order they came out, with the remaster in Oblivion's place and The Elder Scrolls Online after Skyrim.",
+    "preferred": true,
+    "preferred_why": "The stories are separate, so the order matters for the systems. Daggerfall (through Daggerfall Unity) shows the series at its most complex, with built classes, factions and a procedurally generated world. Morrowind keeps much of that depth in a handmade world but drops the procedural filler; Oblivion adds full voice acting, scheduled NPCs and stronger guild quest lines, and its remaster smooths the levelling; Skyrim then simplifies the systems into perks and shouts and builds the densest world. Played in this order each step feels like progress, while going back from Skyrim to Morrowind's dice-roll combat and written directions is much harder. Arena is left out because Daggerfall covers everything it does. The Elder Scrolls Online comes last because it assumes knowledge of the provinces the single-player games introduce.",
+    "games": [
+     {"game_id": 53, "note": "Through Daggerfall Unity; readers who will not play a 1990s game can start at Morrowind"},
+     {"game_id": 56, "note": "Game of the Year Edition, ideally on OpenMW"},
+     {"game_id": 267306, "note": "Oblivion Remastered, in place of the 2006 original"},
+     {"game_id": 472, "note": null},
+     {"game_id": 1081, "note": "Optional MMO"}
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Modern-games-only order",
+    "why": "For readers who will not play DOS-era games: the three handmade 3D games in order, then the MMO.",
+    "games": [
+     {"game_id": 56, "note": null},
+     {"game_id": 267306, "note": null},
+     {"game_id": 472, "note": null},
+     {"game_id": 1081, "note": null}
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "In-world chronology",
+    "why": "The games' events in Tamriel's timeline: Online in the Second Era, then Redguard, Arena, Daggerfall, Morrowind and Oblivion in the late Third Era, and Skyrim two centuries later in the Fourth Era. The stories stand alone, so this is only for lore readers.",
+    "games": [
+     {"game_id": 1081, "note": null},
+     {"game_id": 55, "note": null},
+     {"game_id": 52, "note": null},
+     {"game_id": 53, "note": null},
+     {"game_id": 56, "note": null},
+     {"game_id": 267306, "note": null},
+     {"game_id": 472, "note": null}
+    ]
+   }
+  ],
+  "tips": ["Every main game levels skills by use and lets you go anywhere from the start; following the main quest early is optional, and in Morrowind and Oblivion the guild quest lines are often the strongest material."],
+  "fun_facts": ["OpenMW, the open-source Morrowind engine, has begun prototype support for Oblivion, Skyrim and the Fallout games (https://www.gamingonlinux.com/2025/07/openmw-0-49-arrives-to-enhanced-morrowind-and-theyre-looking-to-support-later-bethesda-games)."],
+  "uncertain": [
+   "Whether the Switch 2 Skyrim update 1.2 performance option reaches 60fps in both docked and handheld modes was not confirmed; Nintendo Life describes it as 60Hz.",
+   "The exact Creation Club items in the Anniversary Edition (survival mode and fishing are widely reported) were not checked against Bethesda's list.",
+   "Skyrim VR on PlayStation VR2 was not confirmed; no native PS VR2 version was found.",
+   "Contents and DOSBox setup of the GOG Redguard release, and whether Battlespire is sold today, were not confirmed; Battlespire and Shadowkey have no entry.",
+   "Oblivion Remastered's PS5 modes and resolutions were not confirmed separately from Xbox Series X; whether later patches fixed the long-session slowdown was not confirmed.",
+   "The Arena CD version's extra content and the original 5th Anniversary Edition of Oblivion (2011) were not researched.",
+   "The Morrowind combat tip relies on UESP's hit-chance formula; the Daggerfall class and travel tips are general knowledge not checked against a guide.",
+   "That The Elder Scrolls VI was still unreleased at the time of writing is assumed from the franchise data, not confirmed by a search."
+  ]
+ }
+]
