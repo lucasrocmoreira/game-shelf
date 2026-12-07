@@ -1,0 +1,315 @@
+[
+ {
+  "format": 2,
+  "id": 1064,
+  "franchise": "X-COM",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "X-COM is a series of strategy games about a secret organisation defending Earth from alien invasion. Every main game has two layers: a strategic layer where you build bases, research alien technology, manage money and respond to UFO sightings, and turn-based tactical battles where a squad of soldiers, who can die permanently, fights aliens on a grid. The series has two lines. The original X-COM games came from Julian Gollop's Mythos Games and MicroProse in the 1990s: UFO Defense (1994, called UFO: Enemy Unknown in Europe), the underwater sequel Terror from the Deep (1995) and the city-based Apocalypse (1997), followed by weaker spin-offs (https://en.wikipedia.org/wiki/XCOM). In 2012 Firaxis rebooted the series as XCOM: Enemy Unknown, a more streamlined design with its own continuity, continued by XCOM 2 (2016) and the smaller spin-off Chimera Squad (2020). 2K's shooter The Bureau: XCOM Declassified (2013) is a prequel to the reboot. The two lines share ideas and alien names but no story. Fan projects keep the originals alive: OpenXcom reimplements the first two games and OpenApoc the third, both using the original game data.",
+  "evolution": [
+   {
+    "period": "1994-1997",
+    "title": "The Mythos and MicroProse trilogy",
+    "text": "UFO: Enemy Unknown, sold in North America as X-COM: UFO Defense, came out on DOS and Amiga in 1994 and on PS1 in 1995. Its DOS version sold more than 600,000 copies and Computer Gaming World named it Game of the Year (https://www.wikiwand.com/en/articles/Openxcom). MicroProse's UK studio made Terror from the Deep within a year by reusing the engine with new art and a much higher difficulty (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep). Mythos returned for Apocalypse, set in one city, Mega-Primus, with an optional real-time combat mode; Gollop later called the relationship with MicroProse a disaster, and many planned features were cut (https://en.wikipedia.org/wiki/X-COM:_Apocalypse)."
+   },
+   {
+    "period": "1998-2001",
+    "title": "Spin-offs and decline",
+    "text": "MicroProse followed with Interceptor (1998), a space combat simulator with base management, then Hasbro made X-COM: First Alien Invasion (the em@il game, 1999), a play-by-email tactical game, and Enforcer (2001), a third-person shooter that Wikipedia's series article calls a low point. Two further games, Genesis and Alliance, were cancelled (https://en.wikipedia.org/wiki/XCOM)."
+   },
+   {
+    "period": "2012-2017",
+    "title": "Firaxis reboots XCOM",
+    "text": "Firaxis' XCOM: Enemy Unknown (2012) kept the base building, research and permadeath of the original while streamlining the tactics to two actions per turn and a cover system. It scored around 89 to 90 on Metacritic and won several Game of the Year awards (https://en.wikipedia.org/wiki/XCOM). The Enemy Within expansion followed in 2013 (https://gameinformer.com/games/xcom_enemy_within/b/ps3/archive/2013/11/11/firaxis-polishes-a-prized-alien-alloy), and 2K's shooter The Bureau the same year. XCOM 2 (2016) imagined that the aliens had won, made XCOM a guerrilla resistance and opened itself to mods; its War of the Chosen expansion came in 2017 (https://en.wikipedia.org/wiki/XCOM_2). The fan team behind the Long War mod for Enemy Within, Pavonis Interactive, released Long War 2 for XCOM 2 in January 2017 (https://www.pcworld.com/article/411756/xcom-2s-eagerly-anticipated-long-war-2-total-conversion-mod-released-in-steam-workshop.html)."
+   },
+   {
+    "period": "2020-2026",
+    "title": "Ports, Chimera Squad and an uncertain future",
+    "text": "XCOM 2 came to Switch in 2020, iOS in 2020 and Android in 2021 (https://en.wikipedia.org/wiki/XCOM_2). Chimera Squad, a cheaper, smaller PC-only spin-off with fixed characters and interleaved turns, released in April 2020 (https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad). No new XCOM game has been announced since. In November 2026 Bloomberg reported that Firaxis is developing an unannounced XCOM game that missed a milestone in summer 2026 and may be reworked; 2K confirmed that Firaxis laid off about a third of its staff that month, but not the XCOM report (https://25yearslatersite.com/gaming/news/firaxis-layoffs-hit-a-third-of-staff-cloud-the-next-xcom/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 24,
+   "why": "UFO Defense is the design everything else refers back to, and through OpenXcom it plays smoothly on modern systems with the original's bugs fixed. Players who want a gentler entry can start with XCOM: Enemy Within instead (see the newcomer order), since the reboot has its own continuity."
+  },
+  "games": [
+   {
+    "game_id": 24,
+    "best": {"name": "X-COM: UFO Defense (PC, played through OpenXcom)", "platforms": ["Steam"]},
+    "why": "UFO Defense (UFO: Enemy Unknown in Europe) is the original: aliens are invading in 1999, and you run X-COM's bases, interceptors, research and finances on a rotating globe, then lead squads of fragile soldiers through turn-based battles on destructible isometric maps where every action costs time units. It is tense, open-ended and still unmatched in the freedom of its tactical battles. Versions: the DOS original, the Amiga versions (OCS/ECS with poorer graphics and no light shading in combat, better-looking AGA, and a CD32 version with new music), the 1995 PS1 port with CD-quality music and textured 3D UFOpaedia models, which needs five memory card blocks per battle save and is best with the PlayStation Mouse (https://www.wikiwand.com/en/articles/Openxcom), and the 1998 Windows Collector's Edition. The digital release on Steam and other stores runs the DOS version through DOSBox (https://www.pcgamingwiki.com/wiki/X-COM:_UFO_Defense). Every DOS version from 1.0 to 1.4 has a difficulty bug that drops the game to Beginner after the first mission whatever you chose; the Collector's Edition does not (https://www.ufopaedia.org/index.php/Known_Bugs). The best way to play today is OpenXcom, a free open-source reimplementation that needs the data files from an unmodified copy of the game (https://openxcom.org/?p=916) and can pull them from the Steam version (https://pcgamer.com/openxcom-renews-the-original-ufo-defense-as-a-valid-option-for-terror). It fixes almost every major bug of the original including the difficulty bug, removes the soldier and save limits, adds native widescreen, quicksaves, an Ironman mode and many quality-of-life options, and runs without DOSBox (https://www.pcgamingwiki.com/wiki/X-COM:_UFO_Defense, https://www.ufopaedia.org/index.php/Differences_to_X-COM_(OpenXcom)).",
+    "pros": ["Fully destructible maps, time units and line of sight make every battle play out differently.", "The research tree turns alien corpses and captured technology into your own weapons, and interrogating live aliens drives the plot.", "Soldiers can panic, be mind-controlled and die permanently, so losses feel real.", "Night missions, terror sites and alien base assaults escalate the tension over a campaign."],
+    "cons": ["The interface is opaque and the game explains almost nothing, from time units to how funding works.", "Hunting the last hidden alien on a big map can drag.", "The original's bugs and limits, such as the difficulty bug and small save count, need OpenXcom or patches."],
+    "versions": [
+     {"name": "X-COM: UFO Defense (PC, played through OpenXcom)", "platforms": ["Steam"], "best": true,
+      "pros": ["Fixes almost every major bug of the original, including the difficulty bug (https://www.pcgamingwiki.com/wiki/X-COM:_UFO_Defense).", "Unlimited saves, quicksave, autosave, Ironman mode, mouse-wheel support and custom keyboard shortcuts (https://www.ufopaedia.org/index.php/Differences_to_X-COM_(OpenXcom)).", "Pathfinding always finds a route if there is one, and the soldier limit for alien base assaults is removed (https://www.ufopaedia.org/index.php/Differences_to_X-COM_(OpenXcom)).", "Native widescreen and resolution options, no DOSBox needed, and builds for Windows, Linux, Mac and Android (https://www.wikiwand.com/en/articles/Openxcom).", "Optional features from XcomUtil and UFO Extender can be toggled, and the modding scene includes total conversions such as X-Piratez."],
+      "cons": ["Needs the data files from an unmodified copy of the original, bought separately (https://openxcom.org/?p=916).", "Fan project: setup takes a few minutes of copying files."],
+      "verdict": "The way to play: the original game with its bugs fixed and a modern interface.",
+      "avoid": null},
+     {"name": "X-COM: UFO Defense (DOS, Steam or GOG release in DOSBox)", "platforms": ["Steam", "DOS"], "best": false,
+      "pros": ["Pre-patched to version 1.4 and runs out of the box in DOSBox (https://www.pcgamingwiki.com/wiki/X-COM:_UFO_Defense).", "Provides the data files OpenXcom needs."],
+      "cons": ["Has the difficulty bug, which resets to Beginner after the first mission unless you patch it with XcomUtil (https://www.ufopaedia.org/index.php/Known_Bugs).", "Low resolution, few save slots and the original interface limits."],
+      "verdict": "Buy it for the data files, then play through OpenXcom.",
+      "avoid": null},
+     {"name": "X-COM: UFO Defense - Collector's Edition (Windows)", "platforms": ["Steam"], "best": false,
+      "pros": ["Native Windows port, fully patched, without the difficulty bug (https://www.ufopaedia.org/index.php/Known_Bugs, https://www.pcgamingwiki.com/wiki/X-COM:_UFO_Defense).", "Supports UFO Extender, which adds a resizable window, bug fixes and the PS1 soundtrack (https://www.pcgamingwiki.com/wiki/X-COM:_UFO_Defense)."],
+      "cons": ["Still the original interface and limits, and superseded by OpenXcom."],
+      "verdict": "For purists who want the original executable without DOSBox.",
+      "avoid": null},
+     {"name": "X-COM: Enemy Unknown (PS1)", "platforms": ["PS1"], "best": false,
+      "pros": ["About an hour of CD-quality music by Allister Brimble replacing the MIDI score, and textured 3D models in the UFOpaedia (https://www.wikiwand.com/en/articles/Openxcom)."],
+      "cons": ["Each battle save takes five memory card blocks, and the controller is clumsy; the PlayStation Mouse is recommended (https://www.wikiwand.com/en/articles/Openxcom).", "Otherwise a straight port, as Next Generation noted (https://www.wikiwand.com/en/articles/Openxcom)."],
+      "verdict": "A curiosity; its music can be used on PC through UFO Extender.",
+      "avoid": null},
+     {"name": "UFO: Enemy Unknown (Amiga, CD32)", "platforms": ["Amiga"], "best": false,
+      "pros": ["The AGA version looks closer to the PC original, and the CD32 version has new music by Matthew Simmonds (https://www.wikiwand.com/en/articles/Openxcom)."],
+      "cons": ["OCS/ECS versions have poorer graphics and no light shading in combat; floppy users without a hard drive swap disks often (https://www.wikiwand.com/en/articles/Openxcom).", "Saving on CD32 wipes other games' saves (https://www.wikiwand.com/en/articles/Openxcom)."],
+      "verdict": "Only for Amiga collectors.",
+      "avoid": "The CD32 version deletes other games' saves when you save, and the OCS/ECS versions lose lighting in combat."}
+    ],
+    "skip": null,
+    "tips": [
+     "If you play the DOS version rather than OpenXcom, the game is stuck on Beginner after the first mission; patch it with XcomUtil or play the Collector's Edition (https://www.ufopaedia.org/index.php/Known_Bugs).",
+     "Capture live aliens: research progress, including the path to the final mission, depends on interrogating them.",
+     "In OpenXcom, check the advanced options before starting; many quality-of-life features from XcomUtil and UFO Extender are off by default and can be switched on (https://www.ufopaedia.org/index.php/Differences_to_X-COM_(OpenXcom))."
+    ],
+    "fun_facts": [
+     "The Men in Black were planned as a faction but cut because of a perceived conflict with another MicroProse game about them (https://www.wikiwand.com/en/articles/Openxcom).",
+     "Because of the difficulty bug, most players beat the game on Beginner without knowing it, and MicroProse made Terror from the Deep much harder partly in response to complaints that the first game was too easy (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 25,
+    "best": {"name": "X-COM: Terror from the Deep (PC, played through OpenXcom)", "platforms": ["Steam"]},
+    "why": "Terror from the Deep moves the war under the sea: a dormant alien force wakes in the oceans and X-COM fights it with submarines, underwater battles, attacks on cruise ships and port towns, and multi-part missions on large maps. It reuses the first game's engine with new art and story, adds melee weapons, and is far harder; GameSpot called it the same game as UFO Defense, only much more difficult, and Julian Gollop later criticised its levels as too big and tedious (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep). The difficulty was raised partly because players found the first game too easy, which was really the first game's difficulty bug (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep). Terror from the Deep itself tracks the chosen difficulty correctly, according to UFOpaedia (https://www.ufopaedia.org/index.php/Known_Bugs). It came out on DOS in 1995, on PS1 in 1996 and as a Windows port in the 1998 Collector's Edition (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep). As with the first game, the best way to play is OpenXcom, which added Terror from the Deep support and fixes bugs and AI oversights, using the data files of an unmodified copy (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep, https://openxcom.org/?p=916). Play it after UFO Defense, not before.",
+    "pros": ["The underwater setting, new alien species and two-stage missions make it feel distinct despite the shared engine.", "Much harder than the first game, a real test for veterans.", "Melee weapons and new terror sites on ships and in ports add variety (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep)."],
+    "cons": ["Huge, mazelike maps make finding the last alien tedious, a point Gollop himself made (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep).", "Very close to UFO Defense in structure; it feels like a harder reskin.", "Fewer rounds per magazine and tougher enemies make the early game punishing."],
+    "versions": [
+     {"name": "X-COM: Terror from the Deep (PC, played through OpenXcom)", "platforms": ["Steam"], "best": true,
+      "pros": ["Fixes bugs and programming oversights and improves the alien AI (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep).", "Same modern interface, unlimited saves and widescreen support as OpenXcom for UFO Defense (https://www.ufopaedia.org/index.php/Differences_to_X-COM_(OpenXcom))."],
+      "cons": ["Needs the data files from an unmodified copy of Terror from the Deep (https://openxcom.org/?p=916).", "UFOpaedia notes it plays some incorrect sounds during underwater craft combat, with a community fix available (https://www.ufopaedia.org/index.php/Differences_to_X-COM_(OpenXcom))."],
+      "verdict": "The way to play, for the same reasons as UFO Defense.",
+      "avoid": null},
+     {"name": "X-COM: Terror from the Deep (DOS, Steam or GOG release in DOSBox)", "platforms": ["Steam", "DOS"], "best": false,
+      "pros": ["The original game, playable out of the box, and the source of the data files OpenXcom needs."],
+      "cons": ["Original interface, save limits and bugs."],
+      "verdict": "Buy it for the data, then play through OpenXcom.",
+      "avoid": null},
+     {"name": "X-COM: Terror from the Deep (PS1)", "platforms": ["PS1"], "best": false,
+      "pros": ["The full game on a console (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep)."],
+      "cons": ["A dense mouse-driven interface on a controller, with none of OpenXcom's fixes."],
+      "verdict": "Only for PS1 collectors.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": ["Expect two-part missions: the first stage on a ship or in a port is often followed by a second, so do not spend all your ammunition in the first (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep)."],
+    "fun_facts": ["UFO Defense and Terror from the Deep together sold more than a million copies by March 1997 (https://en.wikipedia.org/wiki/X-COM:_Terror_from_the_Deep)."],
+    "requires": null
+   },
+   {
+    "game_id": 26,
+    "best": {"name": "X-COM: Apocalypse (DOS, Steam or GOG release in DOSBox)", "platforms": ["Steam", "DOS"]},
+    "why": "Apocalypse, designed by Julian Gollop and made by Mythos Games, moves the war to Mega-Primus, a single city built over the ruins of Toronto, ruled by elected senators and dozens of corporations and factions whose relations you have to manage while aliens invade from another dimension (https://en.wikipedia.org/wiki/X-COM:_Apocalypse). It was the first X-COM with an optional real-time combat mode alongside turn-based play. Its development was troubled: Gollop called the relationship with MicroProse a disaster, and features such as espionage, property trading, multiple alien dimensions and multiplayer were cut (https://en.wikipedia.org/wiki/X-COM:_Apocalypse). It was a DOS game and was re-released on Steam in 2008 running in a configured DOSBox (https://en.wikipedia.org/wiki/X-COM:_Apocalypse). That release is the practical way to play, but PCGamingWiki lists a few issues to fix: the Steam version can ask for the CD and stall, cutscenes can be choppy, and some versions are missing map files for the alien dimension, all with known fixes (https://www.pcgamingwiki.com/wiki/X-COM:_Apocalypse). OpenApoc is an open-source rebuild of the engine that needs the original files (https://www.github.com/OpenApoc/OpenApoc/releases?page=7). It reached alpha with the full game playable from start to finish by 2018 (https://en.wikipedia.org/wiki/X-COM:_Apocalypse), but its releases are still marked pre-release, so for now it is an option to try rather than the recommendation.",
+    "pros": ["A living city with factions that react to your actions, including ones that secretly help the aliens.", "The real-time combat option speeds up battles, and turn-based mode is still there.", "Distinctive late-1990s art direction and alien design."],
+    "cons": ["Cut features leave parts of the faction and economy systems shallow (https://en.wikipedia.org/wiki/X-COM:_Apocalypse).", "Busy, cluttered interface that is harder to learn than the first two games.", "Aliens and in-game sprites look odd, a result of detailed models that did not reduce well (https://en.wikipedia.org/wiki/X-COM:_Apocalypse)."],
+    "versions": [
+     {"name": "X-COM: Apocalypse (DOS, Steam or GOG release in DOSBox)", "platforms": ["Steam", "DOS"], "best": true,
+      "pros": ["The complete original game, configured to run in DOSBox (https://en.wikipedia.org/wiki/X-COM:_Apocalypse).", "Provides the files OpenApoc needs."],
+      "cons": ["Steam's version ships an old DOSBox and can stall on a CD check; PCGamingWiki recommends copying the CD data and tuning the DOSBox settings (https://www.pcgamingwiki.com/wiki/X-COM:_Apocalypse).", "Choppy cutscenes and a possible hang after entering the alien dimension without the missing map files (https://www.pcgamingwiki.com/wiki/X-COM:_Apocalypse)."],
+      "verdict": "The version to play, with PCGamingWiki's fixes applied.",
+      "avoid": null},
+     {"name": "OpenApoc (PC, open-source engine)", "platforms": ["Steam"], "best": false,
+      "pros": ["Modern open-source engine for Windows that is meant as a base for mods (https://www.pcgamesn.com/X-Com/X-Com-Apocalypse-Source-Port-OpenApoc).", "Full campaign playable since its 2018 alpha (https://en.wikipedia.org/wiki/X-COM:_Apocalypse)."],
+      "cons": ["Still released as pre-releases, with hundreds of open issues and fixes for crashes in recent builds (https://www.github.com/OpenApoc/OpenApoc/releases?page=7).", "Needs the original game files."],
+      "verdict": "Worth a look for enthusiasts; not yet as dependable as OpenXcom.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": ["Watch the faction relations screen: attacking a corporation's property, even by accident during a battle, can turn it hostile and hurt your funding."],
+    "fun_facts": ["The game won PC PowerPlay's 1997 turn-based strategy award despite its cuts (https://en.wikipedia.org/wiki/X-COM:_Apocalypse)."],
+    "requires": null
+   },
+   {
+    "game_id": 27,
+    "best": {"name": "X-COM: Interceptor (PC)", "platforms": ["Steam"]},
+    "why": "Interceptor is a 1998 MicroProse spin-off that mixes 3D space combat, flown with wingmen, with X-COM's base management, research and finances, set in 2067 as a prequel to Apocalypse (https://en.wikipedia.org/wiki/XCOM, https://en.wikipedia.org/wiki/X-COM:_Interceptor). Reviews were mixed, averaging 70% on GameRankings, and it reportedly sold about 30,000 copies; it was re-released on Steam in 2008 and on GOG in 2016 (https://en.wikipedia.org/wiki/X-COM:_Interceptor).",
+    "pros": ["An unusual mix of space flight sim and X-COM strategy layer.", "Fills in the gap between Terror from the Deep and Apocalypse in the old timeline."],
+    "cons": ["No ground tactics, the heart of the series.", "Mixed reviews; Computer Gaming World gave it 2.5 out of 5 (https://en.wikipedia.org/wiki/X-COM:_Interceptor)."],
+    "versions": [
+     {"name": "X-COM: Interceptor (PC)", "platforms": ["Steam"], "best": true, "pros": [], "cons": [],
+      "verdict": "The only version, available on Steam and GOG (https://en.wikipedia.org/wiki/X-COM:_Interceptor).",
+      "avoid": null}
+    ],
+    "skip": "A space flight sim with an X-COM strategy layer, not an X-COM tactics game. Only for completists or flight-sim fans.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 9322,
+    "best": {"name": "X-COM: Enforcer (PC)", "platforms": ["Steam"]},
+    "why": "Enforcer is a 2001 third-person action shooter from Hasbro Interactive in which a robot fights waves of aliens; it reuses X-COM names but none of the strategy. It was poorly received and is considered a low point in the series (https://en.wikipedia.org/wiki/XCOM).",
+    "pros": ["Simple arcade shooting with X-COM aliens."],
+    "cons": ["None of the series' strategy or tactics.", "Poorly received at release (https://en.wikipedia.org/wiki/XCOM)."],
+    "versions": [
+     {"name": "X-COM: Enforcer (PC)", "platforms": ["Steam"], "best": true, "pros": [], "cons": [],
+      "verdict": "The only version.",
+      "avoid": null}
+    ],
+    "skip": "A weak arcade shooter with no connection to what makes X-COM good.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1318,
+    "best": {"name": "XCOM: Enemy Unknown with Enemy Within (PC)", "platforms": ["Steam"]},
+    "why": "Firaxis' 2012 reboot reimagines UFO Defense: aliens attack, you build XCOM's underground base, research alien technology, keep the funding nations from panicking and lead squads of up to six soldiers in turn-based battles. Each soldier gets two actions per turn and a class (assault, heavy, support, sniper) that levels up, and cover and flanking replace time units. It released on PC, PS3 and Xbox 360 and scored 89 to 90 on Metacritic, and was later ported to iOS, Android, Mac, Linux and PS Vita (https://en.wikipedia.org/wiki/XCOM). Enemy Within (2013) is an essential expansion: it adds MEC troopers in cybernetic suits, gene modifications bought with the new Meld resource found in timed canisters during missions, the human extremist faction EXALT, and new aliens such as the Seeker and the Mechtoid (https://gameinformer.com/games/xcom_enemy_within/b/ps3/archive/2013/11/11/firaxis-polishes-a-prized-alien-alloy); you have to start a new campaign to use it. All versions include the same core game; the PC version is the best because it also opens the game to mods, above all Long War, the huge fan overhaul that requires Enemy Within (https://www.pcworld.com/article/411756/xcom-2s-eagerly-anticipated-long-war-2-total-conversion-mod-released-in-steam-workshop.html). The PS3 and Xbox 360 versions received Enemy Within too, and Game Informer rated it 9.25 on PS3 (https://gameinformer.com/games/xcom_enemy_within/b/ps3/archive/2013/11/11/firaxis-polishes-a-prized-alien-alloy). The mobile version of Enemy Within on iOS and Android (2014) is a strong port with low-resolution textures and flat lighting (https://www.pocketgamer.com/xcom-enemy-within/review). XCOM: Enemy Unknown Plus on PS Vita (2016) is based on the iOS version with Enemy Within, but has reduced textures, simplified models, jittery performance and loads of over 40 seconds (https://rpgsite.net/review/4773-xcom-enemy-unknown-plus-review).",
+    "pros": ["Every shot is a visible percentage, and a squad can be wiped out by one bad turn, which makes each decision tense.", "Soldiers you name and customise gain ranks and abilities, so their permanent deaths hurt.", "The strategic layer forces hard choices about which countries to help and which to let panic.", "Enemy Within's MECs, gene mods and EXALT missions add depth to every part of the campaign (https://gameinformer.com/games/xcom_enemy_within/b/ps3/archive/2013/11/11/firaxis-polishes-a-prized-alien-alloy)."],
+    "cons": ["Line-of-sight glitches can give enemies cover they should not have (https://gameinformer.com/games/xcom_enemy_within/b/ps3/archive/2013/11/11/firaxis-polishes-a-prized-alien-alloy).", "Maps repeat over a long campaign.", "Simpler than the 1994 original: no destructible terrain to the same degree, no inventory weight and one base."],
+    "versions": [
+     {"name": "XCOM: Enemy Unknown with Enemy Within (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Mouse and keyboard, the sharpest visuals, and access to mods such as Long War, which requires Enemy Within (https://www.pcworld.com/article/411756/xcom-2s-eagerly-anticipated-long-war-2-total-conversion-mod-released-in-steam-workshop.html).", "Metacritic 89 for the base game (https://en.wikipedia.org/wiki/XCOM)."],
+      "cons": ["Enemy Within is an expansion that must be added to the base game."],
+      "verdict": "The best version: complete, sharp, and the gateway to Long War.",
+      "avoid": null},
+     {"name": "XCOM: Enemy Unknown with Enemy Within (PS3, Xbox 360)", "platforms": ["PS3", "Xbox 360"], "best": false,
+      "pros": ["The base game scored 90 on Metacritic on Xbox 360, the highest of any version (https://en.wikipedia.org/wiki/XCOM).", "Enemy Within came to both consoles and played well on a controller (https://gameinformer.com/games/xcom_enemy_within/b/ps3/archive/2013/11/11/firaxis-polishes-a-prized-alien-alloy)."],
+      "cons": ["No mods, and last-generation hardware only."],
+      "verdict": "Fine for players with only these consoles.",
+      "avoid": null},
+     {"name": "XCOM: Enemy Within (iOS, Android)", "platforms": ["Mobile"], "best": false,
+      "pros": ["Pocket Gamer called it the superior version of an already excellent game on mobile, with Enemy Within's content and asynchronous multiplayer (https://www.pocketgamer.com/xcom-enemy-within/review).", "Launched at $13 on iOS, Android and Amazon Fire (https://www.gamespot.com/articles/xcom-enemy-within-hits-mobile-today-called-a-true-/1100-6423561/)."],
+      "cons": ["Low-resolution textures and flat lighting, and fiddly touch controls for entering buildings and climbing (https://www.pocketgamer.com/xcom-enemy-within/review).", "No multiplayer on Amazon Fire (https://www.gamespot.com/articles/xcom-enemy-within-hits-mobile-today-called-a-true-/1100-6423561/)."],
+      "verdict": "A good way to play on a phone or tablet.",
+      "avoid": null},
+     {"name": "XCOM: Enemy Unknown Plus (PS Vita)", "platforms": ["PS Vita"], "best": false,
+      "pros": ["Includes Enemy Within, post-launch patches and some DLC in a handheld package (https://rpgsite.net/review/4773-xcom-enemy-unknown-plus-review)."],
+      "cons": ["Loading from base to mission took over 40 seconds in RPG Site's test, and performance gets jittery in busy moments (https://rpgsite.net/review/4773-xcom-enemy-unknown-plus-review).", "Reduced textures, simplified models and touch screens barely used (https://rpgsite.net/review/4773-xcom-enemy-unknown-plus-review)."],
+      "verdict": "Playable, but the mobile version is a better handheld option today.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [
+     "Start your first campaign with Enemy Within active: its content can only be added at the start of a new campaign (https://gameinformer.com/games/xcom_enemy_within/b/ps3/archive/2013/11/11/firaxis-polishes-a-prized-alien-alloy).",
+     "Meld canisters on the map have a timer and are destroyed when it runs out, so move quickly toward them when the mission allows (https://gameinformer.com/games/xcom_enemy_within/b/ps3/archive/2013/11/11/firaxis-polishes-a-prized-alien-alloy).",
+     "After finishing a campaign, try the Long War mod on PC for a much longer and harder game (https://www.pcworld.com/article/411756/xcom-2s-eagerly-anticipated-long-war-2-total-conversion-mod-released-in-steam-workshop.html)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 244,
+    "best": {"name": "The Bureau: XCOM Declassified (PC)", "platforms": ["Steam"]},
+    "why": "The Bureau is a third-person squad shooter set as a prequel to the reboot, in which agent William Carter leads two squadmates against an alien invasion while ordering them around in a slowed-down tactical mode. It went through a long development across Irrational Games, 2K Australia and 2K Marin, released on PC, Mac, PS3 and Xbox 360 in 2013 with Metacritic scores of 66 to 69, and alienated part of the fan base by being a shooter (https://en.wikipedia.org/wiki/XCOM). No technical comparison between the versions was found for this guide; the PC version is listed as best only because it runs at higher settings on modern hardware.",
+    "pros": ["The command mode, which pauses the action to give squad orders, is a real attempt at XCOM tactics in a shooter.", "A strong period setting with secret-agent styling."],
+    "cons": ["The shooting and cover are ordinary, and the strategy layer is thin.", "Reviews were middling on every platform (https://en.wikipedia.org/wiki/XCOM)."],
+    "versions": [
+     {"name": "The Bureau: XCOM Declassified (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Runs at higher resolution and frame rate on modern PCs than the last-generation consoles."],
+      "cons": ["Metacritic 66, the lowest of the three versions (https://en.wikipedia.org/wiki/XCOM)."],
+      "verdict": "The practical choice today.",
+      "avoid": null},
+     {"name": "The Bureau: XCOM Declassified (PS3, Xbox 360)", "platforms": ["PS3", "Xbox 360"], "best": false,
+      "pros": ["Scored slightly higher with critics: 69 on PS3 and 68 on Xbox 360 (https://en.wikipedia.org/wiki/XCOM)."],
+      "cons": ["Tied to last-generation hardware."],
+      "verdict": "Equivalent content; pick it only if that is your platform.",
+      "avoid": null}
+    ],
+    "skip": "A middling shooter that adds little to the series' story or design; Enemy Unknown and XCOM 2 are the real reboot games.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 10919,
+    "best": {"name": "XCOM 2 with War of the Chosen (PC)", "platforms": ["Steam"]},
+    "why": "XCOM 2 assumes XCOM lost the war of Enemy Unknown: twenty years later the aliens rule Earth through the ADVENT administration, and XCOM is a resistance movement operating from a converted alien ship. It adds concealment at the start of missions, procedurally generated maps, timed objectives and an Avatar Project countdown, and was built to be modded (https://en.wikipedia.org/wiki/XCOM_2). War of the Chosen (2017) is the essential expansion: it adds three Chosen, alien champions who hunt your squad, three resistance factions with their own hero classes, soldier bonds, fatigue and many engine fixes and improvements (https://en.wikipedia.org/wiki/XCOM_2, https://toucharcade.com/2020/11/09/xcom-2-collection-ios-review-ipad-pro-iphone-comparison-ps4-dlc-download-controls/). Versions: the PC original (February 2016) launched with numerous technical problems that Firaxis later patched (https://en.wikipedia.org/wiki/XCOM_2), and is the best version today because of mods such as Long War 2 and the highest image quality. The PS4 and Xbox One ports by Blind Squirrel arrived in September 2016 (https://en.wikipedia.org/wiki/XCOM_2) with the PC's problems carried over: units freezing, commands taking almost ten seconds and frame drops in cutscenes (https://gamespot.com/reviews/xcom-2-review/1900-6416347/), plus loading times over a minute on PS4 (https://www.rpgsite.net/feature/5002-xcom-2-console-impressions-how-well-does-it-run-on-ps4-and-xbox-one). The XCOM 2 Collection bundles the game, War of the Chosen and the DLC. On Switch (May 2020) it keeps all the content but drops to the lowest settings, with low-resolution textures, missing volumetric lighting and a frame rate that does not hold 30fps; Nintendo Life still scored it 8/10 and found loading faster than on a base PS4 (https://www.nintendolife.com/reviews/nintendo-switch/xcom_2_collection). Feral's iOS version (November 2020) and Android version (July 2021) also include War of the Chosen and the DLC (https://en.wikipedia.org/wiki/XCOM_2); TouchArcade found it smooth at a 30fps target on most devices, with weaker visuals than consoles and no controller support (https://toucharcade.com/2020/11/09/xcom-2-collection-ios-review-ipad-pro-iphone-comparison-ps4-dlc-download-controls/).",
+    "pros": ["Concealment lets you set up ambushes before the first shot, a strong change from Enemy Unknown.", "War of the Chosen's Chosen, factions and soldier bonds make each campaign feel personal (https://en.wikipedia.org/wiki/XCOM_2).", "Procedural maps keep a long campaign fresher than Enemy Unknown's fixed maps.", "The best mod support in the series, including Long War 2 (https://www.pcworld.com/article/411756/xcom-2s-eagerly-anticipated-long-war-2-total-conversion-mod-released-in-steam-workshop.html)."],
+    "cons": ["Turn timers on many missions frustrate players who like to play carefully.", "Technical rough edges on every platform: pauses between actions and frame drops in cutscenes (https://gamespot.com/reviews/xcom-2-review/1900-6416347/).", "Online multiplayer and challenge mode on PC were shut down in March 2022 (https://en.wikipedia.org/wiki/XCOM_2)."],
+    "versions": [
+     {"name": "XCOM 2 with War of the Chosen (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Highest image quality and frame rate on capable hardware.", "Full mod support, including Long War 2 and countless smaller mods (https://www.pcworld.com/article/411756/xcom-2s-eagerly-anticipated-long-war-2-total-conversion-mod-released-in-steam-workshop.html).", "War of the Chosen's engine improvements on top of the launch patches (https://toucharcade.com/2020/11/09/xcom-2-collection-ios-review-ipad-pro-iphone-comparison-ps4-dlc-download-controls/)."],
+      "cons": ["Launched with significant technical problems; the base game without the expansion is less polished (https://en.wikipedia.org/wiki/XCOM_2)."],
+      "verdict": "The best version: the most stable, best looking and endlessly extendable with mods.",
+      "avoid": null},
+     {"name": "XCOM 2 Collection (PS4, Xbox One)", "platforms": ["PS4", "Xbox One", "PS5", "Xbox Series"], "best": false,
+      "pros": ["Includes War of the Chosen and the DLC (https://en.wikipedia.org/wiki/XCOM_2).", "TouchArcade's reviewer found the Collection better on Xbox One than the original release on PS4 (https://toucharcade.com/2020/11/09/xcom-2-collection-ios-review-ipad-pro-iphone-comparison-ps4-dlc-download-controls/)."],
+      "cons": ["No mods.", "Long loading inherited from the console ports (https://www.rpgsite.net/feature/5002-xcom-2-console-impressions-how-well-does-it-run-on-ps4-and-xbox-one)."],
+      "verdict": "The console pick; buy the Collection, not the base game alone.",
+      "avoid": null},
+     {"name": "XCOM 2 (PS4, Xbox One, 2016 release without the expansion)", "platforms": ["PS4", "Xbox One"], "best": false,
+      "pros": ["The same core campaign."],
+      "cons": ["Units freezing, commands taking almost ten seconds and cutscene frame drops (https://gamespot.com/reviews/xcom-2-review/1900-6416347/).", "Loading over a minute on PS4 (https://www.rpgsite.net/feature/5002-xcom-2-console-impressions-how-well-does-it-run-on-ps4-and-xbox-one).", "Lacks War of the Chosen."],
+      "verdict": "Avoid the standalone base game; the Collection includes everything.",
+      "avoid": "Missing War of the Chosen and its engine fixes, with long loads and slow, sticky turns."},
+     {"name": "XCOM 2 Collection (Switch)", "platforms": ["Switch"], "best": false,
+      "pros": ["The full game with War of the Chosen, playable handheld, where it looks better than docked (https://www.nintendolife.com/reviews/nintendo-switch/xcom_2_collection).", "Loading into missions is quicker than on a base PS4 (https://www.nintendolife.com/reviews/nintendo-switch/xcom_2_collection)."],
+      "cons": ["Lowest settings, low-resolution textures and volumetric lighting all but gone (https://www.nintendolife.com/reviews/nintendo-switch/xcom_2_collection).", "Does not hold 30fps, with more stutter docked (https://www.nintendolife.com/reviews/nintendo-switch/xcom_2_collection)."],
+      "verdict": "Good for portable play if you accept the visual cuts.",
+      "avoid": null},
+     {"name": "XCOM 2 Collection (iOS, Android)", "platforms": ["Mobile"], "best": false,
+      "pros": ["War of the Chosen and four DLC packs with no in-app purchases (https://toucharcade.com/2020/11/09/xcom-2-collection-ios-review-ipad-pro-iphone-comparison-ps4-dlc-download-controls/).", "Targets 30fps on most devices, with higher caps on the strongest ones; touch controls work better than a console pad, according to TouchArcade (https://toucharcade.com/2020/11/09/xcom-2-collection-ios-review-ipad-pro-iphone-comparison-ps4-dlc-download-controls/)."],
+      "cons": ["Visuals clearly below the consoles, especially cutscenes and effects; no controller support (https://toucharcade.com/2020/11/09/xcom-2-collection-ios-review-ipad-pro-iphone-comparison-ps4-dlc-download-controls/).", "Needs more than 8GB once installed (https://toucharcade.com/2020/11/09/xcom-2-collection-ios-review-ipad-pro-iphone-comparison-ps4-dlc-download-controls/)."],
+      "verdict": "A strong portable alternative to Switch on a recent phone or tablet.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [
+     "Turn on War of the Chosen from the start of your first campaign; it changes the whole campaign rather than adding a side story.",
+     "Use the concealment phase to place every soldier in overwatch or flanking positions before you break cover.",
+     "Long War 2 is a total conversion: it multiplies the number of missions, adds infiltration before missions, havens to manage and nine classes, and needs only the base game (https://www.pcworld.com/article/411756/xcom-2s-eagerly-anticipated-long-war-2-total-conversion-mod-released-in-steam-workshop.html). Play it after finishing the normal game."
+    ],
+    "fun_facts": ["Firaxis worked with Long War Studios, later Pavonis Interactive, on three mods available at XCOM 2's launch (https://en.wikipedia.org/wiki/XCOM_2)."],
+    "requires": null
+   },
+   {
+    "game_id": 132139,
+    "best": {"name": "XCOM: Chimera Squad (PC)", "platforms": ["Steam"]},
+    "why": "Chimera Squad is set in 2040, five years after XCOM 2, in City 31, where humans and aliens live together after the war. You lead a squad of eleven fixed, named characters, human and alien, each with their own abilities, rather than random recruits. Missions start with a breach phase where you choose entry points with different bonuses, and turns are interleaved between your units and the enemies according to initiative (https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad). It is shorter, cheaper (launched at $20) and easier than the main games, with a lighter tone; it scored 77 on Metacritic, with criticism of its lower difficulty, weaker story and launch crashes (https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad). It is a Windows game only, and Firaxis said it had no plans for console versions (https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad).",
+    "pros": ["Breach mode makes the first turn of every encounter a puzzle about entry points and targets.", "Interleaved turns let you see exactly when each enemy will act and plan around it.", "Distinct characters, such as the alien agents, combine abilities in ways random soldiers cannot."],
+    "cons": ["Noticeably easier than earlier XCOM games (https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad).", "Fixed characters mean no permanent soldier deaths in the usual XCOM sense.", "The light, comic-book tone and story are weaker than the main games (https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad)."],
+    "versions": [
+     {"name": "XCOM: Chimera Squad (PC)", "platforms": ["Steam"], "best": true, "pros": [], "cons": [],
+      "verdict": "The only version.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": ["When breaching, look at each entry point's bonus and penalty before choosing; a riskier door can give the whole squad a better first turn (https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad)."],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {"kind": "release", "label": "Release order", "why": "The six main games worth playing, oldest first, each in its recommended version.", "preferred": true,
+    "preferred_why": "XCOM's history is a story of one design being refined. UFO Defense, played through OpenXcom, shows the complete original idea: time units, destructible maps and a huge strategic layer. Terror from the Deep is the same game made much harder, so it is best as the veteran's follow-up. Apocalypse experiments with a single city and real-time combat. Firaxis' Enemy Unknown with Enemy Within then strips the design down to cover, two actions and classes, which feels like a relief after the originals. XCOM 2 with War of the Chosen builds on that with concealment, the Chosen and mods, and Chimera Squad closes the reboot story with a smaller tactical experiment. Going in this order means each step makes the game more readable rather than more opaque, and the reboot's references to the original land properly.",
+    "games": [{"game_id": 24, "note": "Play through OpenXcom"}, {"game_id": 25, "note": "Through OpenXcom; much harder"}, {"game_id": 26, "note": "Optional for fans of the originals"}, {"game_id": 1318, "note": "With Enemy Within"}, {"game_id": 10919, "note": "With War of the Chosen"}, {"game_id": 132139, "note": null}]},
+   {"kind": "newcomer", "label": "Modern start", "why": "For players who find 1990s interfaces a barrier: the reboot trilogy has its own story and is much easier to learn. Go back to UFO Defense through OpenXcom afterwards.",
+    "games": [{"game_id": 1318, "note": "With Enemy Within"}, {"game_id": 10919, "note": "With War of the Chosen"}, {"game_id": 132139, "note": null}, {"game_id": 24, "note": "Through OpenXcom"}]},
+   {"kind": "story", "label": "Story order: original timeline", "why": "The 1990s games form one timeline. Interceptor, set in 2067, is a prequel to Apocalypse (https://en.wikipedia.org/wiki/XCOM).",
+    "games": [{"game_id": 24, "note": null}, {"game_id": 25, "note": null}, {"game_id": 27, "note": "Optional flight-sim spin-off"}, {"game_id": 26, "note": null}]},
+   {"kind": "story", "label": "Story order: reboot timeline", "why": "The Bureau is a prequel to the Firaxis games, and Chimera Squad is set five years after XCOM 2 (https://en.wikipedia.org/wiki/XCOM:_Chimera_Squad).",
+    "games": [{"game_id": 244, "note": "Optional prequel shooter"}, {"game_id": 1318, "note": null}, {"game_id": 10919, "note": "Assumes XCOM lost the first war"}, {"game_id": 132139, "note": null}]}
+  ],
+  "tips": [
+   "In every main game, losing soldiers is normal; save often in separate slots on your first campaign rather than starting on Ironman."
+  ],
+  "fun_facts": [
+   "The 2008 X-COM: Complete Pack put the five MicroProse and Hasbro PC games on Steam with Windows XP and Vista support (https://www.wikiwand.com/en/articles/Openxcom)."
+  ],
+  "uncertain": [
+   "X-COM: em@il Games (X-COM: First Alien Invasion, 1999) is left out as a trivial play-by-email game; nothing beyond Wikipedia's one-line description was checked.",
+   "Whether GOG's release of UFO Defense and Terror from the Deep bundles the DOS and Collector's Edition versions together was not confirmed; PCGamingWiki mentions a store release that merges both but the store was not identified.",
+   "TFTD's difficulty: UFOpaedia says it tracks the chosen difficulty correctly, and notes only an unverified TVTropes rumour that it resets to Superhuman. No source was found confirming a difficulty bug in Terror from the Deep itself.",
+   "Wikipedia's UFO Defense article was read through a Wikiwand mirror because en.wikipedia.org redirects could not be loaded.",
+   "The current OpenApoc version and whether it now completes campaigns reliably was not confirmed; only an older releases page (latest shown 6 March 2024, pre-release) was read.",
+   "Whether X-COM: Enforcer and Interceptor are still sold on Steam and GOG in late 2026 was not checked against the stores.",
+   "No technical comparison of The Bureau's PC and console versions was found; its best version is chosen on general grounds.",
+   "Whether XCOM: Enemy Unknown is backward compatible on Xbox One, and the exact contents of the PC 'Complete Pack' and the console Commander Edition, were not confirmed.",
+   "No 'XCOM 2 Legacy Collection' could be confirmed. The iOS release was November 2020, not 2022, per Wikipedia and TouchArcade; the Android version followed in July 2021. Whether the XCOM 2 Collection's console version gained PS5 or Xbox Series enhancements was not checked.",
+   "Digital Foundry coverage of XCOM 2 on consoles and Switch was not found; console performance comes from GameSpot, RPG Site and Nintendo Life.",
+   "The November 2026 Bloomberg report of an unannounced XCOM game was read only through a secondary site; 2K has not announced it. A GameSpot headline mentions an XCOM miniatures tabletop game for Firaxis' 30th anniversary, but the article could not be loaded.",
+   "IGN guides were not consulted for tips; tips come from reviews, UFOpaedia and PCGamingWiki."
+  ]
+ }
+]
