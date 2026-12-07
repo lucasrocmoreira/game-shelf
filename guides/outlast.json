@@ -1,0 +1,133 @@
+[
+ {
+  "format": 2,
+  "id": -1228,
+  "franchise": "Outlast",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "Outlast is Red Barrels' first-person horror series in which you cannot fight: you run, hide in lockers and under beds, and see in the dark only through a camcorder's night vision, which drains batteries you must scavenge. Outlast (2013) sends journalist Miles Upshur into Mount Massive Asylum, and its Whistleblower DLC tells the story of the engineer who tipped him off. Outlast 2 (2017) moves to a cult-ridden Arizona village with a different cameraman and a disputed, more religious story. The Outlast Trials (early access 2023, full release March 2024) is a co-op prequel set in 1959 in which up to four test subjects run through the Murkoff Corporation's brainwashing experiments; it is also playable solo and is still receiving seasons in 2026 (https://mp1st.com/?p=310706). The three games share the Murkoff Corporation and its experiments, but each story stands alone.",
+  "evolution": [
+   {
+    "period": "2013-2014",
+    "title": "Mount Massive Asylum",
+    "text": "Red Barrels, founded by former Ubisoft developers, released Outlast on PC in 2013 and on PS4 and Xbox One the following year, with the Whistleblower prequel-and-epilogue DLC. Its camcorder mechanic and helplessness made it a staple of horror streaming."
+   },
+   {
+    "period": "2017-2018",
+    "title": "Outlast 2 and the Switch ports",
+    "text": "Outlast 2 was briefly refused classification in Australia in March 2017, then rated R18+ about a week later with the same game code; Red Barrels said there would be only one version worldwide (https://www.pcgamer.com/au/outlast-2-australian-classification-confusion-explained-by-studio). Both games came to Switch in 2018, Outlast as the Bundle of Terror with Whistleblower (https://nintendolife.com/reviews/switch-eshop/outlast_bundle_of_terror)."
+   },
+   {
+    "period": "2023-2026",
+    "title": "The Outlast Trials",
+    "text": "The Trials began as a planned set of five trials and became a live-service co-op game after its 2022 closed beta (https://outlast.fandom.com/wiki/The_Outlast_Trials). Early access on PC began in May 2023, the full release added PlayStation and Xbox with crossplay in March 2024, and seasons have added a PvP Invasion mode (October 2025) and, in July 2026, Project Boneyard with a prison farm map and Invasion 2.0."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1910,
+   "why": "Outlast is the tightest game in the series and introduces Murkoff, whose experiments both later games build on; Whistleblower, played after it, completes its story."
+  },
+  "games": [
+   {
+    "game_id": 1910,
+    "best": {"name": "Outlast + Whistleblower (PC)", "platforms": ["Steam"]},
+    "why": "Outlast follows journalist Miles Upshur through Mount Massive Asylum after a tip about Murkoff's experiments, through cell blocks, sewers and a lab where the patients have taken over. It is a few hours long, relentless and genuinely frightening the first time, though its chase sequences become predictable. Whistleblower is essential: a prequel that overlaps and then continues past the main game's ending. The PC version runs at high frame rates and is the best choice; the PS4 version also plays on PS5. The Switch Bundle of Terror includes Whistleblower and runs at about 1008p docked and 720p handheld at 30fps, a good port that Nintendo Life rated 8/10 (https://nintendolife.com/reviews/switch-eshop/outlast_bundle_of_terror).",
+    "pros": ["Night-vision camcorder and battery scarcity create constant tension.", "Short and focused; Whistleblower adds a strong second half.", "The asylum's sound design makes hiding frightening."],
+    "cons": ["Chases follow a repetitive pattern of run, hide and wait.", "Heavy reliance on gore and jump scares."],
+    "versions": [
+     {"name": "Outlast + Whistleblower (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Highest frame rates and resolution."],
+      "cons": ["Whistleblower is a separate purchase unless bought in a bundle."],
+      "verdict": "The version to play.",
+      "avoid": null},
+     {"name": "Outlast (PS4, Xbox One)", "platforms": ["PS4", "Xbox One"], "best": false,
+      "pros": ["Plays on PS5 and Xbox Series through backward compatibility."],
+      "cons": ["No native current-generation version was found."],
+      "verdict": "Fine on console.",
+      "avoid": null},
+     {"name": "Outlast: Bundle of Terror (Switch)", "platforms": ["Switch"], "best": false,
+      "pros": ["Whistleblower included; portable; also released physically by Limited Run Games (https://nintendoeverything.com/tag/outlast-2/)."],
+      "cons": ["30fps; lower resolution in handheld mode."],
+      "verdict": "A strong portable option.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": ["Use night vision only when you need it: batteries are limited, and the dark rooms you can't avoid will drain them."],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 14390,
+    "best": {"name": "Outlast 2 (PC)", "platforms": ["Steam"]},
+    "why": "Outlast 2 follows cameraman Blake Langermann searching for his wife after a helicopter crash in rural Arizona, among a doomsday cult and its rivals, with flashbacks to a Catholic school that haunt him. It is longer and more ambitious than the first game, with open areas and a sound recorder on the camcorder, but its trial-and-error chases and opaque story divided players. One version exists worldwide despite the brief Australian ban. PC is the best version; Digital Foundry found the Switch port impressive but at 30fps with reduced detail, against 60fps on PS4 (https://www.nintendolife.com/news/2018/04/video_digital_foundry_lavishes_praise_on_outlast_2_switch_port). The Switch version includes the easier Story Mode and earlier patches, but Cubed3 criticised its colour banding in dark scenes (https://www.cubed3.com/games/reviews/nintendo-switch/outlast-2).",
+    "pros": ["Striking outdoor environments and lighting.", "The camcorder microphone adds a way to track enemies.", "Story Mode makes the chases easier for players here for the atmosphere."],
+    "cons": ["Chases often require dying to find the one route.", "The story is fragmented and its ending is ambiguous."],
+    "versions": [
+     {"name": "Outlast 2 (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Highest frame rate and image quality."],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null},
+     {"name": "Outlast 2 (PS4, Xbox One)", "platforms": ["PS4", "Xbox One"], "best": false,
+      "pros": ["60fps per Digital Foundry's comparison; plays on PS5 and Series."],
+      "cons": ["Lower settings than PC."],
+      "verdict": "Good on console.",
+      "avoid": null},
+     {"name": "Outlast 2 (Switch)", "platforms": ["Switch"], "best": false,
+      "pros": ["Portable; 1792x1008 docked and 720p handheld."],
+      "cons": ["30fps; heavy banding in dark scenes; rumble that cannot be turned off."],
+      "verdict": "The portable choice, at a cost in frame rate.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": ["Choose Story Mode on a first run if trial-and-error chases put you off; it reduces enemy perception and removes some encounters (https://www.cubed3.com/games/reviews/nintendo-switch/outlast-2)."],
+    "fun_facts": ["Outlast 2 was refused classification in Australia because the board was mistakenly sent an alpha-build video; the game itself was never changed (https://www.pcgamer.com/au/outlast-2-australian-classification-confusion-explained-by-studio)."],
+    "requires": null
+   },
+   {
+    "game_id": 127165,
+    "best": {"name": "The Outlast Trials (PC)", "platforms": ["Steam"]},
+    "why": "The Outlast Trials is a co-op prequel set in 1959: you are a test subject of the Murkoff Corporation, sent through trials in a police station, an orphanage, a fairground and more, solving objectives while sadistic Prime Assets hunt you. Up to four players can cooperate across platforms, and it is playable solo, though stealth matters far more alone (https://www.pcgamesn.com/the-outlast-trials/update-steam). Its PC version has the largest player base and was where early access began, and it is the best choice; the PS5 and Xbox Series versions share crossplay with it. Seasons through 2026 have added trials, maps and the Invasion PvP mode, in which one player poses as a target to sabotage others (https://worthplaying.com/article/2025/10/15/news/147942-the-outlast-trials-invasion-update-will-add-pvp-mode-just-in-time-for-halloween).",
+    "pros": ["Co-op horror with distinct, inventive trial maps.", "Steady seasonal content since launch.", "Crossplay across PC and consoles."],
+    "cons": ["Repetition sets in after the main trials.", "Requires an online connection; no offline mode was found."],
+    "versions": [
+     {"name": "The Outlast Trials (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Very Positive on Steam with tens of thousands of reviews; Steam Deck compatible."],
+      "cons": [],
+      "verdict": "The version to play.",
+      "avoid": null},
+     {"name": "The Outlast Trials (PS5, Xbox Series)", "platforms": ["PS5", "Xbox Series"], "best": false,
+      "pros": ["Crossplay with PC; launched with the full release in March 2024 (https://outlast.fandom.com/wiki/The_Outlast_Trials)."],
+      "cons": ["No local co-op."],
+      "verdict": "The console pick.",
+      "avoid": null},
+     {"name": "The Outlast Trials (PS4, Xbox One)", "platforms": ["PS4", "Xbox One"], "best": false,
+      "pros": ["Same content and crossplay."],
+      "cons": ["Last-generation performance."],
+      "verdict": "Upgrade to the current-generation version where possible.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": ["Its 2020 teaser carried the tagline 'Freedom ends in 2021', two years before early access began (https://outlast.fandom.com/wiki/The_Outlast_Trials)."],
+    "requires": "Online connection"
+   }
+  ],
+  "orders": [
+   {"kind": "release", "label": "Release order", "why": "Each game stands alone, and release order follows the series' growth from a corridor chase to an open village to co-op.", "preferred": true,
+    "preferred_why": "Outlast introduces the camcorder, hiding and Murkoff; Outlast 2 expands the same mechanics into larger areas and adds the microphone, which is more satisfying once the basics are familiar. The Outlast Trials adds co-op, gadgets and Murkoff's history, and its references to Mount Massive land better after the first game.",
+    "games": [{"game_id": 1910, "note": "Play the Whistleblower DLC right after"}, {"game_id": 14390, "note": null}, {"game_id": 127165, "note": null}]},
+   {"kind": "story", "label": "Story order", "why": "The Trials is set in 1959, decades before the asylum.",
+    "games": [{"game_id": 127165, "note": null}, {"game_id": 1910, "note": null}, {"game_id": 14390, "note": null}]}
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Exact PS4 and Xbox One release dates of Outlast and the contents of the Outlast Trinity collection were not confirmed.",
+   "No native PS5 or Xbox Series versions of the first two games were found.",
+   "Whether Outlast 2's Story Mode is in every version (it is confirmed on Switch) was not confirmed.",
+   "That The Outlast Trials has no offline mode rests on a low-trust source; whether the Invasion mode is optional was not confirmed.",
+   "Game-specific tips were not checked against IGN guides."
+  ]
+ }
+]
