@@ -1,0 +1,235 @@
+[
+ {
+  "format": 2,
+  "id": 1820,
+  "franchise": "Animal Crossing",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "Animal Crossing is Nintendo's real-time life simulation series: you move into a village of talking animals, pay off a house loan to Tom Nook, fish, catch bugs, dig up fossils for the museum and decorate, all on the console's clock so that seasons, holidays and shop hours follow the real calendar. Each main game is a fuller version of the same idea rather than a story sequel: the GameCube original (2001 in Japan as Doubutsu no Mori on N64), Wild World on DS (2005), City Folk on Wii (2008), New Leaf on 3DS (2012) where you become mayor, and New Horizons on Switch (2020) where you build up a deserted island with crafting and terraforming. New Horizons received a free 3.0 update and a Nintendo Switch 2 Edition in January 2026 (https://www.nintendolife.com/guides/animal-crossing-new-horizons-free-3-0-update-2026-and-nintendo-switch-2-edition-everything-included). The spin-offs are Happy Home Designer, a decorating game, and amiibo Festival, a board game.",
+  "evolution": [
+   {
+    "period": "2001-2002",
+    "title": "Doubutsu no Mori",
+    "text": "The series began in Japan on Nintendo 64, was redone for GameCube as Doubutsu no Mori+, and reached the West as Animal Crossing. A third GameCube version, Doubutsu no Mori e+, added e-Reader card content but stayed in Japan. None of the first-generation games has been re-released; for the 25th anniversary in April 2026 Nintendo instead added 158 tracks from the GameCube game and e+ to the Nintendo Music app (https://opencritic.com/news/29431/gamecube-animal-crossing-returns-in-new-anniversary-release-from-nintendo)."
+   },
+   {
+    "period": "2005-2008",
+    "title": "Online villages",
+    "text": "Wild World took the village onto the DS touch screen and added online visits over Nintendo Wi-Fi Connection; City Folk brought that to Wii with a city area and Wii Speak voice chat. Both lost online play when Nintendo Wi-Fi Connection was shut down in May 2014 (https://nintendo.com/au/support/articles/nintendo-wi-fi-termination)."
+   },
+   {
+    "period": "2012-2016",
+    "title": "New Leaf and Welcome amiibo",
+    "text": "New Leaf made the player the mayor, with public works, ordinances, a Main Street of shops and a tropical island. The free Welcome amiibo update in November 2016 added amiibo card villagers, a campground, more furniture and minigames (https://nookipedia.com/wiki/WA). Happy Home Designer (2015) and amiibo Festival (2015) were side projects in the same period."
+   },
+   {
+    "period": "2020-2026",
+    "title": "New Horizons",
+    "text": "New Horizons moved the series to a deserted island with crafting, terraforming and outdoor furniture, and became one of the Switch's best sellers. The paid Happy Home Paradise expansion followed in 2021. In January 2026, a free 3.0 update added a Resort Hotel, much larger storage and Slumber Islands, and the Switch 2 Edition added 4K output, mouse controls and 12-player online sessions (https://www.videogameschronicle.com/news/animal-crossing-new-horizons-version-3-0-0-update-has-added-more-improvements-beyond-what-was-announced/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 2687,
+   "why": "New Leaf is the most complete of the classic-style games and is still playable on any 3DS; playing it before New Horizons means its stricter rules feel like part of the charm rather than a step backwards. Anyone without a 3DS can start with New Horizons and lose nothing story-wise, because there is no story to lose."
+  },
+  "games": [
+   {
+    "game_id": 44042,
+    "best": {"name": "Animal Crossing (GameCube)", "platforms": ["GameCube"]},
+    "why": "The first Animal Crossing in English is the GameCube game: a small village, a train ride in, a job at Nook's shop and a year of seasonal events to follow. It is more barebones and stricter than the later games (no tool wheel, villagers that can be rude, a limited museum), but its sense of quiet isolation is unique, and collectable NES games that play inside your house were a famous extra. It has never been re-released: it is not in the Nintendo Classics GameCube library on Switch 2, which as of late 2026 includes Super Mario Strikers, Luigi's Mansion, Wario World and Super Mario Sunshine (https://www.nintendolife.com/news/2026/08/nintendo-expands-switch-2s-gamecube-library-with-another-game-this-week). The Western GameCube version is the only one in English and the one to choose.",
+    "pros": [
+     "The villagers' sharper, sometimes rude personalities, toned down in later games.",
+     "Holiday events and NES games that make each real day feel different.",
+     "A memory card's worth of village fits a full year of play."
+    ],
+    "cons": [
+     "Very few comfort features: limited pocket space, no tool switching, slow menus.",
+     "Only available on original GameCube discs today."
+    ],
+    "versions": [
+     {"name": "Animal Crossing (GameCube)", "platforms": ["GameCube"], "best": true,
+      "pros": ["The only English version, based on Doubutsu no Mori+ with Western holidays."],
+      "cons": ["No digital re-release; also playable on early Wii consoles with GameCube support."],
+      "verdict": "The version for anyone who reads English.",
+      "avoid": null},
+     {"name": "Doubutsu no Mori e+ (GameCube, Japan)", "platforms": ["GameCube"], "best": false,
+      "pros": ["The final first-generation version, with e-Reader card content and later additions."],
+      "cons": ["Japanese only; e-Reader features need extra hardware."],
+      "verdict": "For collectors who read Japanese.",
+      "avoid": null},
+     {"name": "Doubutsu no Mori (N64, Japan)", "platforms": ["N64"], "best": false,
+      "pros": ["The original 2001 release."],
+      "cons": ["Japanese only and missing the GameCube versions' additions."],
+      "verdict": "A historical curiosity.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": ["Nintendo's 25th-anniversary release in April 2026 was 5 hours and 18 minutes of music from the GameCube game and e+ on Nintendo Music, not a playable re-release (https://opencritic.com/news/29431/gamecube-animal-crossing-returns-in-new-anniversary-release-from-nintendo)."],
+    "requires": null
+   },
+   {
+    "game_id": 2645,
+    "best": {"name": "Animal Crossing: Wild World (DS)", "platforms": ["DS"]},
+    "why": "Wild World carried the village to the DS, where the touch screen handles inventory and design, and the stars appear in the sky on the top screen. It is a slimmer village than the GameCube game, without the seasonal variety of later games, but it was the first portable version and very approachable. Its online town visits no longer work. A Wii U Virtual Console release came in 2015 in Europe and 2016 in North America; Nintendo Life found it plays well on the GamePad's touch screen but scored it 6/10 because the online options are still in the menus and do nothing (https://www.nintendolife.com/reviews/wiiu-eshop/animal_crossing_wild_world_ds). The Wii U eShop has been closed to new purchases since March 2023, so the DS cartridge, also playable on any 3DS, is the version to get.",
+    "pros": [
+     "Touch-screen menus and design tools suit the series well.",
+     "The first portable village: a few minutes a day fits the format."
+    ],
+    "cons": [
+     "No seasonal holidays as rich as the GameCube game's.",
+     "Online visits are gone since 2014."
+    ],
+    "versions": [
+     {"name": "Animal Crossing: Wild World (DS)", "platforms": ["DS"], "best": true,
+      "pros": ["Two screens as designed; plays on DS and 3DS."],
+      "cons": ["Online play no longer works."],
+      "verdict": "The version to play.",
+      "avoid": null},
+     {"name": "Animal Crossing: Wild World (Wii U Virtual Console)", "platforms": ["Wii U"], "best": false,
+      "pros": ["Played on the GamePad with the second screen on the TV."],
+      "cons": ["No longer sold since the Wii U eShop closed in March 2023 (https://www.nintendolife.com/guides/when-does-3ds-and-wii-u-online-shut-down-nintendo-online-closure-guide).", "Online menus remain but do not work."],
+      "verdict": "Only for those who already bought it.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2688,
+    "best": {"name": "Animal Crossing: City Folk (Wii)", "platforms": ["Wii"]},
+    "why": "City Folk (Let's Go to the City in Europe) put Wild World's village on a TV with a bus to a city area holding an auction house, a salon, a theatre and Redd's shop. It supported Wii Speak voice chat for online visits, which ended with Nintendo Wi-Fi Connection in 2014. Beyond the city, much of the village content repeats Wild World, and New Leaf absorbed the city's shops into its Main Street. It had a single release on Wii (https://nintendo.com/en-gb/Games/Wii/Animal-Crossing-Let-s-Go-to-the-City-280484.html).",
+    "pros": [
+     "The city adds Gracie's fashion checks, the salon and Redd's art.",
+     "Can import a Wild World character."
+    ],
+    "cons": [
+     "Most of the village is the same as Wild World's.",
+     "Its online features, the reason for Wii Speak, are gone."
+    ],
+    "versions": [
+     {"name": "Animal Crossing: City Folk (Wii)", "platforms": ["Wii"], "best": true,
+      "pros": [], "cons": [],
+      "verdict": "The only version; also playable on Wii U in Wii mode.",
+      "avoid": null}
+    ],
+    "skip": "City Folk repeats most of Wild World, and New Leaf includes its city shops on Main Street; it is safe to skip unless you want the TV version of the classic formula.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2687,
+    "best": {"name": "Animal Crossing: New Leaf - Welcome amiibo (3DS)", "platforms": ["3DS"]},
+    "why": "New Leaf makes you the mayor: you choose public works projects, set ordinances that change shop hours or villager behaviour, grow Main Street's shops and visit a tropical island for minigames. It is the high point of the classic formula. The free Welcome amiibo update (version 1.4, November 2016) adds amiibo and amiibo card villagers, a campground, 50 returning villagers, crossover villagers, a Secret Storeroom, two minigames and 772 items (https://nookipedia.com/wiki/WA); it was also sold on its own cartridge. The 3DS eShop closed in March 2023, but owners can still download updates, so the 1.4 update remains available. Online play ended in April 2024, taking the Dream Suite and online visits with it, while local wireless, StreetPass and QR designs still work (https://animalcrossingworld.com/2023/10/animal-crossing-new-leaf-online-multiplayer-shuts-down-next-year-guide-faq/).",
+    "pros": [
+     "Mayor powers and public works give the town a long-term direction.",
+     "Main Street, the island and the Museum's exhibition rooms make it the fullest classic-style game.",
+     "Welcome amiibo nearly doubles the item and villager pool."
+    ],
+    "cons": [
+     "No crafting or terraforming; town layout is fixed.",
+     "The Dream Suite and online visits no longer work."
+    ],
+    "versions": [
+     {"name": "Animal Crossing: New Leaf - Welcome amiibo (3DS)", "platforms": ["3DS"], "best": true,
+      "pros": ["All Welcome amiibo content: campground, amiibo villagers, storeroom, minigames and 772 new items.", "Available as the free 1.4 update or as a standalone cartridge, released in North America in December 2016 under Nintendo Selects."],
+      "cons": ["Some villagers need amiibo cards; Sanrio cards did not reach North America until March 2021 (https://nookipedia.com/wiki/WA)."],
+      "verdict": "Play New Leaf with the update installed, or buy the Welcome amiibo cartridge.",
+      "avoid": null},
+     {"name": "Animal Crossing: New Leaf (3DS, original release)", "platforms": ["3DS"], "best": false,
+      "pros": ["The same core game."],
+      "cons": ["Missing all Welcome amiibo content unless updated."],
+      "verdict": "Install the free 1.4 update rather than playing the unpatched cartridge.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": ["Completionists rushed to finish online-dependent badges and town visits before Nintendo switched off 3DS online play in April 2024 (https://gamesradar.com/animal-crossing-new-leaf-completionists-race-against-time-to-help-each-other-finish-their-towns-before-nintendo-turns-off-3ds-and-wii-u-servers-in-3-days)."],
+    "requires": null
+   },
+   {
+    "game_id": 10143,
+    "best": {"name": "Animal Crossing: Happy Home Designer (3DS)", "platforms": ["3DS"]},
+    "why": "Happy Home Designer drops the village life for interior design: you work for Nook's Homes, decorating houses and public buildings to villagers' requests, with no loan, no fishing and no seasons. It suits players who only enjoyed decorating, and its design tools fed into New Leaf's Welcome amiibo update and New Horizons. Its online home sharing ended with 3DS online services (https://animalcrossingworld.com/2023/10/animal-crossing-new-leaf-online-multiplayer-shuts-down-next-year-guide-faq/).",
+    "pros": ["Decorating with fewer restrictions than any main game before New Horizons."],
+    "cons": ["No goals beyond the next client; no village life.", "Online sharing is gone."],
+    "versions": [
+     {"name": "Animal Crossing: Happy Home Designer (3DS)", "platforms": ["3DS"], "best": true,
+      "pros": [], "cons": [],
+      "verdict": "The only version.",
+      "avoid": null}
+    ],
+    "skip": "Only for players who want decorating on its own; New Horizons' Happy Home Paradise expansion does the same job better.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 11190,
+    "best": {"name": "Animal Crossing: amiibo Festival (Wii U)", "platforms": ["Wii U"]},
+    "why": "amiibo Festival is a board game in which each player needs an amiibo figure to take part, with minigames that use amiibo cards. It was made to sell figures and cards and is widely regarded as the low point of the series.",
+    "pros": ["Pleasant presentation of the villagers."],
+    "cons": ["Slow, luck-driven board play.", "Needs amiibo figures to play at all."],
+    "versions": [
+     {"name": "Animal Crossing: amiibo Festival (Wii U)", "platforms": ["Wii U"], "best": true,
+      "pros": [], "cons": [],
+      "verdict": "The only version.",
+      "avoid": null}
+    ],
+    "skip": "A weak board game built around amiibo; nothing in it matters to the rest of the series.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "amiibo figures (and amiibo cards for some modes)"
+   },
+   {
+    "game_id": 109462,
+    "best": {"name": "Animal Crossing: New Horizons - Nintendo Switch 2 Edition", "platforms": ["Switch 2"]},
+    "why": "New Horizons starts you on a deserted island with a tent and a Nook Inc. getaway package. Crafting, terraforming, outdoor furniture and a fully customisable island make it the most creative game in the series, and the 2.0 and 3.0 updates have filled out what it lacked at launch. The free 3.0 update on both Switch consoles adds a Resort Hotel, storage up to 9,000 items, Slumber Islands, Resetti's Reset Service, LEGO and retro Nintendo items, and quality-of-life changes such as crafting ten at once and crafting from storage (https://www.videogameschronicle.com/news/animal-crossing-new-horizons-version-3-0-0-update-has-added-more-improvements-beyond-what-was-announced/). The Switch 2 Edition, a $4.99 upgrade, adds up to 4K output on a TV (still 30fps), Mouse Mode for placing furniture and drawing designs, 12-player online sessions, a microphone megaphone and GameChat. Nintendo Life found the gains modest (sharper docked, slightly shorter loads, little difference handheld) and scored it 6/10 (https://www.nintendolife.com/reviews/nintendo-switch-2/animal-crossing-new-horizons-nintendo-switch-2-edition), but as an upgrade it is still the best version. The Happy Home Paradise expansion is sold separately and is worth adding.",
+    "pros": [
+     "Terraforming and outdoor decorating let you design the whole island.",
+     "Years of free updates, with the 3.0 update fixing long-standing storage and crafting complaints.",
+     "Happy Home Paradise adds a large, separate decorating mode."
+    ],
+    "cons": [
+     "Villager dialogue is blander than in the older games.",
+     "Crafting tools that break and one-at-a-time menus slow the early game."
+    ],
+    "versions": [
+     {"name": "Animal Crossing: New Horizons - Nintendo Switch 2 Edition", "platforms": ["Switch 2"], "best": true,
+      "pros": ["Up to 4K docked, Mouse Mode, 12-player online and GameChat, on top of all 3.0 content (https://www.nintendolife.com/guides/animal-crossing-new-horizons-free-3-0-update-2026-and-nintendo-switch-2-edition-everything-included)."],
+      "cons": ["Still 30fps; little difference in handheld mode; the megaphone is unreliable.", "Happy Home Paradise is not included."],
+      "verdict": "Best for Switch 2 owners; the $4.99 upgrade is cheap for the sharper image and mouse decorating.",
+      "avoid": null},
+     {"name": "Animal Crossing: New Horizons (Switch)", "platforms": ["Switch"], "best": false,
+      "pros": ["Gets the full free 3.0 content, including the Resort Hotel and Slumber Islands."],
+      "cons": ["Lower resolution, no Mouse Mode, online limited to 8 players."],
+      "verdict": "Everything that matters for players on the original Switch.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {"kind": "release", "label": "Release order", "why": "The games worth playing as they came out; City Folk and the spin-offs are left out.",
+    "games": [{"game_id": 44042, "note": "GameCube only"}, {"game_id": 2645, "note": null}, {"game_id": 2687, "note": "With the Welcome amiibo update"}, {"game_id": 109462, "note": null}]},
+   {"kind": "newcomer", "label": "The two to play", "why": "New Leaf, then New Horizons: the best classic game and the best modern one.", "preferred": true,
+    "preferred_why": "Each Animal Crossing is a fuller remake of the same village-life design, not a sequel, and each one asks for months of daily play, so going through all five means repeating the same year four times. The GameCube game is only on its original disc, and Wild World's digital version can no longer be bought. New Leaf is the peak of the classic style, with mayor powers and Main Street; playing it first means New Horizons' crafting, terraforming and comfort features land as upgrades rather than making New Leaf feel restrictive afterwards. Players drawn to the series' origins can add the GameCube game and Wild World first.",
+    "games": [{"game_id": 2687, "note": "With the Welcome amiibo update"}, {"game_id": 109462, "note": "Add Happy Home Paradise"}]}
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Details of the GameCube versions (which NES games are included, the e-Reader card content of e+, regional release dates) were not checked against sources.",
+   "Which City Folk features beyond online visits ended with Nintendo Wi-Fi Connection was not confirmed.",
+   "Reviews of amiibo Festival were not checked; its verdict rests on its aggregate score and general reception.",
+   "Whether online Island Tours in New Leaf were lost with the 2024 shutdown was not confirmed explicitly; local tours still work.",
+   "Game-specific tips were not checked against IGN guides."
+  ]
+ }
+]
