@@ -1,0 +1,426 @@
+[
+ {
+  "format": 2,
+  "id": 1525,
+  "franchise": "Banjo & Kazooie",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "Banjo-Kazooie is Rare's series about a honey bear and the red-crested breegull who rides in his backpack, opposed by the rhyming witch Gruntilda. Banjo-Kazooie (1998) and Banjo-Tooie (2000) on Nintendo 64 are collect-a-thon 3D platformers: large themed worlds full of jigsaw pieces (Jiggies), musical notes and moves taught by Bottles the mole. Grunty's Revenge (2003) is a smaller isometric Game Boy Advance game set between the two, Banjo-Pilot (2005) is a GBA plane racer, and Nuts & Bolts (2008) on Xbox 360 replaced platforming with building vehicles. After Microsoft bought Rare in 2002, the N64 games were rebuilt for Xbox Live Arcade, collected in Rare Replay (2015), and later also released on Nintendo Switch Online as N64 emulations (https://www.nintendolife.com/news/2022/01/video-heres-a-graphics-comparison-of-banjo-kazooie-running-on-switch-xbox-and-nintendo-64).",
+  "evolution": [
+   {
+    "period": "1998-2000",
+    "title": "The N64 collect-a-thons",
+    "text": "Banjo-Kazooie grew out of Rare's cancelled Project Dream and set the template of a hub castle opening onto themed worlds. Banjo-Tooie connected its worlds to each other and added split-up play as Banjo or Kazooie alone. Stop 'n' Swop, a feature teased in the first game for unlocking items in the sequel, was cut for N64 hardware reasons (https://en.wikipedia.org/wiki/Banjo-Tooie)."
+   },
+   {
+    "period": "2003-2005",
+    "title": "Handheld side stories",
+    "text": "With Rare now owned by Microsoft but still free to make Game Boy Advance games, Grunty's Revenge filled the gap between the two N64 games and Banjo-Pilot reskinned what had been Diddy Kong Pilot (https://www.wikiwand.com/en/articles/Banjo-Pilot)."
+   },
+   {
+    "period": "2008-2015",
+    "title": "Nuts & Bolts and the Xbox versions",
+    "text": "Nuts & Bolts swapped platforming for vehicle building on Xbox 360. 4J Studios rebuilt both N64 games for Xbox Live Arcade in 2008 and 2009, finally making Stop 'n' Swop work (https://www.tcrf.net/Banjo-Kazooie/Xbox_360_Differences), and Rare Replay on Xbox One gathered all three Xbox games in 2015; they received 4K Xbox One X patches in 2019 (https://www.gamereactor.eu/eight-rare-classics-upgraded-to-4k-with-xbox-one-x/)."
+   },
+   {
+    "period": "2022-2026",
+    "title": "Back on Nintendo",
+    "text": "Banjo-Kazooie joined Nintendo Switch Online + Expansion Pack in January 2022 (https://www.rare.co.uk/news/banjo-kazooie-on-nintendo-switch) and Banjo-Tooie followed in October 2024 (https://www.nintendolife.com/news/2024/10/nintendo-expands-switch-onlines-n64-library-with-banjo-tooie)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 2148,
+   "why": "Banjo-Kazooie introduces the characters, Gruntilda and the move set, and it is the tightest game in the series; Banjo-Tooie's story and Stop 'n' Swop extras follow directly from it."
+  },
+  "games": [
+   {
+    "game_id": 2148,
+    "best": {
+     "name": "Banjo-Kazooie (Xbox, Rare Replay or standalone)",
+     "platforms": [
+      "Xbox Series",
+      "Xbox One"
+     ]
+    },
+    "why": "Banjo-Kazooie sends the pair up Gruntilda's Lair to rescue Banjo's sister Tooty, through nine worlds from Mumbo's Mountain to Click Clock Wood, whose four seasons are among the best levels of the era. The Xbox version, built by 4J Studios from the US v1.1 build, is the one to play: it runs at a stable 30fps at high resolution with widescreen, far longer draw distance, right-stick camera control, and notes that stay collected even if you leave a level or die, removing the original's most frustrating rule (https://www.tcrf.net/Banjo-Kazooie/Xbox_360_Differences). It is sold on its own and in Rare Replay, included with Game Pass, and runs in 4K on Xbox One X and Series X. The Nintendo Switch Online version is an emulation of the N64 game with the original slowdown, 4:3 picture and note rules, but the Nintendo and Rareware logos intact (https://goombastomp.com/what-is-the-definitive-version-of-banjo-kazooie/).",
+    "pros": [
+     "Nine compact, distinct worlds; Click Clock Wood changes with the seasons.",
+     "Grant Kirkhope's music shifts instruments as you move through each world.",
+     "A move set that is fully learned by the end and then tested in the final quiz and boss."
+    ],
+    "cons": [
+     "The camera can still fight you in tight spots, even with right-stick control.",
+     "Rusty Bucket Bay's engine room and timed swimming sections are punishing."
+    ],
+    "versions": [
+     {
+      "name": "Banjo-Kazooie (Xbox, Rare Replay or standalone)",
+      "platforms": [
+       "Xbox Series",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Stable 30fps, widescreen, 4K on One X and Series X, permanent notes and Jinjos, working Stop 'n' Swop with Banjo-Tooie."
+      ],
+      "cons": [
+       "Nintendo references were replaced (Mumbo's xylophone and a poster), a new font and redrawn portraits; some cutscene audio drifts out of sync; 4:3 only on Xbox 360 hardware."
+      ],
+      "verdict": "The definitive version for most players.",
+      "avoid": null
+     },
+     {
+      "name": "Banjo-Kazooie (Nintendo Switch Online)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Faithful to the N64 game, with original logos and four save-state slots."
+      ],
+      "cons": [
+       "Keeps the N64 slowdown in places such as Gobi's Valley; 4:3 only; notes reset when you leave a level; needs an online check to launch."
+      ],
+      "verdict": "For Switch owners and players who want the N64 original exactly.",
+      "avoid": null
+     },
+     {
+      "name": "Banjo-Kazooie (Xbox 360, Xbox Live Arcade)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Same remaster as Rare Replay, with a 4:3 option on 360 hardware."
+      ],
+      "cons": [
+       "Lower resolution than the One X and Series enhancement; the 360 store has closed (https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/)."
+      ],
+      "verdict": "Only if already owned on 360; it also runs on newer Xbox consoles.",
+      "avoid": null
+     },
+     {
+      "name": "Banjo-Kazooie (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "The original, with cutscenes timed to its frame rate."
+      ],
+      "cons": [
+       "Frame drops, lower resolution, and notes reset whenever you die or leave."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In the N64 and Switch Online versions, notes in a world only count as your best total when collected in one visit without dying, so clear each world's notes in one run; the Xbox version saves them as you go."
+    ],
+    "fun_facts": [
+     "In the Xbox version, the ending's preview of the next game's cutscene refers to Nuts & Bolts instead of Banjo-Tooie (https://www.tcrf.net/Banjo-Kazooie/Xbox_360_Differences)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3418,
+    "best": {
+     "name": "Banjo-Tooie (Xbox, Rare Replay or standalone)",
+     "platforms": [
+      "Xbox Series",
+      "Xbox One"
+     ]
+    },
+    "why": "Banjo-Tooie begins with Gruntilda's sisters freeing her and Bottles' death, and sends the pair across the Isle o' Hags. Its worlds are much bigger and connected by shortcuts, with split-up sections as Banjo or Kazooie and Mumbo as a playable character. That scale makes it richer but also more confusing than the first game. The Xbox version by 4J Studios (2009) gives it HD visuals and a much smoother frame rate than the N64, which sometimes struggled to reach 20fps, and restores Stop 'n' Swop with the first game and Nuts & Bolts (https://en.wikipedia.org/wiki/Banjo-Tooie). It is in Rare Replay and Game Pass with a 4K patch. The Switch Online version added in October 2024 offers widescreen and a better frame rate than the N64, but its emulation runs the title-screen demos at roughly double speed (https://www.gamesradar.com/games/platformer/after-28-years-n64-emulation-is-still-a-nightmare-even-for-nintendo-banjo-tooie-on-switch-runs-its-opening-demo-at-goofy-double-speed).",
+    "pros": [
+     "Large interconnected worlds with many paths between them.",
+     "Split-up moves and playable Mumbo add variety.",
+     "First-person shooting sections and a large boss roster."
+    ],
+    "cons": [
+     "Worlds are big enough that backtracking becomes tedious.",
+     "Some Jiggies need items or moves from other worlds and are hard to work out."
+    ],
+    "versions": [
+     {
+      "name": "Banjo-Tooie (Xbox, Rare Replay or standalone)",
+      "platforms": [
+       "Xbox Series",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "Smooth frame rate, HD and 4K on One X and Series X, working Stop 'n' Swop."
+      ],
+      "cons": [
+       "Some cutscenes and attract demos run slightly too fast."
+      ],
+      "verdict": "The definitive version.",
+      "avoid": null
+     },
+     {
+      "name": "Banjo-Tooie (Nintendo Switch Online)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Widescreen option and a higher frame rate than the N64 (https://www.nintendolife.com/news/2024/10/nintendo-expands-switch-onlines-n64-library-with-banjo-tooie)."
+      ],
+      "cons": [
+       "Timing glitches such as double-speed demos; no Stop 'n' Swop link."
+      ],
+      "verdict": "Good for Switch owners.",
+      "avoid": null
+     },
+     {
+      "name": "Banjo-Tooie (Xbox 360, Xbox Live Arcade)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The same remaster."
+      ],
+      "cons": [
+       "No 4K patch on 360 hardware; 360 store closed."
+      ],
+      "verdict": "Only if already owned.",
+      "avoid": null
+     },
+     {
+      "name": "Banjo-Tooie (N64)",
+      "platforms": [
+       "N64"
+      ],
+      "best": false,
+      "pros": [
+       "Original presentation."
+      ],
+      "cons": [
+       "Frame rate often near 20fps or below."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "A cut mode called Bottles' Revenge, in which a second player controlled enemies, inspired Perfect Dark's Counter-Operative mode (https://en.wikipedia.org/wiki/Banjo-Tooie)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 6318,
+    "best": {
+     "name": "Banjo-Kazooie: Grunty's Revenge (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Grunty's Revenge sends Banjo back in time after Gruntilda's spirit, in a robot body, kidnaps Kazooie before the pair first met. It is a short isometric platformer that copies the N64 structure (Jiggies, notes, Mumbo transformations) on a small scale and plays well for a GBA game, but without the depth of the console games. It was released on GBA and is not on Nintendo Switch Online. A mobile phone version by In-Fusio also exists (https://www.pocketgamer.com/banjo-kazooie-gruntys-revenge-mobile/), but the GBA cartridge is the complete game.",
+    "pros": [
+     "A faithful compact version of the N64 formula.",
+     "Fills in how Banjo and Kazooie met."
+    ],
+    "cons": [
+     "Isometric view makes jumps hard to judge.",
+     "Short, with simple worlds.",
+     "Optional: a slight side story next to the N64 games."
+    ],
+    "versions": [
+     {
+      "name": "Banjo-Kazooie: Grunty's Revenge (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [
+       "The full game with GBA controls."
+      ],
+      "cons": [
+       "Only on original cartridges today."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Banjo-Kazooie: Grunty's Revenge (mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Portable on old feature phones."
+      ],
+      "cons": [
+       "Built for phone keypads; no longer sold."
+      ],
+      "verdict": "A curiosity.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 6316,
+    "best": {
+     "name": "Banjo-Pilot (GBA)",
+     "platforms": [
+      "GBA"
+     ]
+    },
+    "why": "Banjo-Pilot is a kart-style racer in planes with nine characters, sixteen tracks and four-player link play. It began as Diddy Kong Pilot with Nintendo characters and was reworked with the Banjo cast after Microsoft bought Rare; critics found it a competent Mario Kart clone (https://www.wikiwand.com/en/articles/Banjo-Pilot).",
+    "pros": [
+     "Sixteen tracks with Grand Prix and Jiggy Challenge modes and four-player link play."
+    ],
+    "cons": [
+     "Little beyond the standard kart-racer template."
+    ],
+    "versions": [
+     {
+      "name": "Banjo-Pilot (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A minor racing spin-off; play Diddy Kong Racing instead.",
+    "tips": [],
+    "fun_facts": [
+     "A February 2003 prototype from its Diddy Kong Pilot days leaked in 2011 (https://tcrf.net/Prerelease:Banjo-Pilot)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3008,
+    "best": {
+     "name": "Banjo-Kazooie: Nuts & Bolts (Xbox One, Xbox Series)",
+     "platforms": [
+      "Xbox Series",
+      "Xbox One"
+     ]
+    },
+    "why": "Nuts & Bolts sees the Lord of Games strip Banjo and Kazooie of their moves and make them compete in challenges using vehicles they build from parts. The building is flexible and some challenges are clever, but fans of the N64 games were disappointed that it is barely a platformer. It runs on Xbox One and Series through backward compatibility, with a 4K Xbox One X enhancement, and it is in Rare Replay and Game Pass (https://xbox.com/en-GB/games/store/banjo-kazooie-n-n-b/BWTR8ZCRND20).",
+    "pros": [
+     "A deep vehicle editor with physics that reward experiments.",
+     "Showdown Town is a bright, detailed hub."
+    ],
+    "cons": [
+     "Almost no platforming.",
+     "Many challenges are fetch or race tasks with strict timers.",
+     "Players who came for platforming can pass on it."
+    ],
+    "versions": [
+     {
+      "name": "Banjo-Kazooie: Nuts & Bolts (Xbox One, Xbox Series)",
+      "platforms": [
+       "Xbox Series",
+       "Xbox One"
+      ],
+      "best": true,
+      "pros": [
+       "4K on One X and Series X; still sold and in Game Pass."
+      ],
+      "cons": [
+       "Same game as on 360."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Banjo-Kazooie: Nuts & Bolts (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The original release on disc."
+      ],
+      "cons": [
+       "720p; the 360 store has closed, so its DLC can no longer be bought there."
+      ],
+      "verdict": "Play the disc on a newer Xbox instead.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Owning the Xbox version of Banjo-Tooie unlocks extras in Nuts & Bolts' L.O.G.'s Lost Challenges add-on (https://en.wikipedia.org/wiki/Banjo-Tooie)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first.",
+    "preferred": true,
+    "preferred_why": "Banjo-Kazooie teaches the move set in compact worlds; Banjo-Tooie assumes you know them and connects much larger worlds, and its story starts from the first game's ending. Nuts & Bolts comes last because it deliberately takes the moves away. Grunty's Revenge is optional between the N64 games.",
+    "games": [
+     {
+      "game_id": 2148,
+      "note": null
+     },
+     {
+      "game_id": 6318,
+      "note": "Optional side story set between the N64 games"
+     },
+     {
+      "game_id": 3418,
+      "note": null
+     },
+     {
+      "game_id": 3008,
+      "note": "A vehicle-building game, not a platformer"
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Grunty's Revenge is set between the two N64 games.",
+    "games": [
+     {
+      "game_id": 2148,
+      "note": null
+     },
+     {
+      "game_id": 6318,
+      "note": null
+     },
+     {
+      "game_id": 3418,
+      "note": null
+     },
+     {
+      "game_id": 3008,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Which of Nuts & Bolts' online features (multiplayer, sharing vehicles) still work in 2026 was not confirmed.",
+   "Whether Switch Online's Banjo-Kazooie and Banjo-Tooie support any Stop 'n' Swop link was not found; this guide assumes they do not.",
+   "The exact release year and content of the mobile Grunty's Revenge were not confirmed.",
+   "Whether an Evercade cartridge with Banjo-Kazooie and Banjo-Tooie shipped in October 2026, as Wikipedia lists, was not confirmed.",
+   "Game-specific tips were not checked against IGN guides."
+  ]
+ }
+]
