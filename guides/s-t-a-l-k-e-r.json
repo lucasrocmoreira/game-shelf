@@ -1,0 +1,207 @@
+[
+ {
+  "format": 2,
+  "id": 6885,
+  "franchise": "S.T.A.L.K.E.R.",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "S.T.A.L.K.E.R. is GSC Game World's open-world survival shooter series set in the Chornobyl Exclusion Zone, a contaminated wasteland of anomalies, mutants, radiation and rival factions of scavengers called stalkers. Shadow of Chornobyl (2007) sends an amnesiac stalker north toward the power plant; Clear Sky (2008) is a prequel built around faction wars; Call of Prypiat (2009) is a sequel set after the first game's ending and is the most polished of the three. All three were PC-only for 15 years, reached PS4, Xbox One and Switch as the Legends of the Zone Trilogy in 2024, and were rebuilt as Enhanced Editions for PC, PS5 and Xbox Series in May 2025 (https://www.gamespress.com/STALKER-Legends-of-the-Zone-Trilogy-Enhanced-Edition-Out-Now). S.T.A.L.K.E.R. 2: Heart of Chornobyl (2024) is the long-delayed Unreal Engine 5 sequel, rough at launch and much improved by patches and its first expansion, Cost of Hope (2026). The current official spellings are Chornobyl and Prypiat; the original box titles used the Russian forms Chernobyl and Pripyat.",
+  "evolution": [
+   {
+    "period": "2007-2009",
+    "title": "The PC trilogy",
+    "text": "Shadow of Chornobyl arrived after years of delays with a smaller Zone than promised but an atmosphere nothing else matched: dynamic weather, the A-Life simulation of stalkers and mutants roaming on their own, and anomalies you find by throwing bolts. Clear Sky added faction wars and weapon upgrades but shipped with serious bugs that took patches 1.5.03 to 1.5.10 to settle (https://tcrf.net/S.T.A.L.K.E.R.:_Clear_Sky/Version_Differences). Call of Prypiat traded the linear spine for three large hubs and side quests, and is widely seen as the most stable entry. Modders kept all three alive for over a decade."
+   },
+   {
+    "period": "2024-2025",
+    "title": "Consoles, then Enhanced Editions",
+    "text": "The trilogy reached PlayStation and Xbox in March 2024 and Switch that November as the Legends of the Zone Trilogy, the series' first console release, with gyro aiming (https://www.nintendolife.com/reviews/switch-eshop/stalker-shadow-of-chornobyl). The Enhanced Editions followed in May 2025 on PC, PS5 and Xbox Series with new lighting, textures, quality and performance modes and cross-platform mods through mod.io; PC owners of the originals and console owners of Legends of the Zone got them free. Their launch was rough: Steam reviews dropped to Mostly Negative over blur, the removed Russian voice track and a removed Soviet sign (https://www.pcgamer.com/games/fps/stalker-remaster-reviews-crater-to-mostly-negative-as-players-lament-deleted-soviet-monuments-yanked-russian-language-and-blurry-graphics-that-i-didnt-notice-in-23-hours-playing)."
+   },
+   {
+    "period": "2024-2026",
+    "title": "S.T.A.L.K.E.R. 2",
+    "text": "Heart of Chornobyl launched on PC and Xbox Series in November 2024 with heavy CPU bottlenecks and a thin A-Life. Patch 1.2 in February 2025 brought about 1,700 fixes (https://www.pcgamer.com/games/fps/massive-stalker-2-patch-adds-a-life-updates-and-1-700-other-fixes-to-gscs-survival-shooter-so-many-youll-need-to-go-a-little-quest-to-read-them-all), the PS5 version and patch 1.7 arrived in November 2025, and the Cost of Hope expansion and Update 2.0 followed on 20 August 2026 (https://www.gamespress.com/STALKER-2-Cost-of-Hope-Launches-August-20)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 320,
+   "why": "Shadow of Chornobyl introduces the Zone, Strelok and the mystery of the power plant that the other games depend on. Clear Sky is a prequel but spoils parts of Shadow's story and is the weakest place to learn the series' harsh systems."
+  },
+  "games": [
+   {
+    "game_id": 320,
+    "best": {"name": "S.T.A.L.K.E.R.: Shadow of Chornobyl Enhanced Edition (PC)", "platforms": ["Steam"]},
+    "why": "Shadow of Chornobyl follows the Marked One, a stalker with no memory and one task on his PDA: kill Strelok. The route north through Cordon, Garbage, Agroprom and the labs under the Zone to Pripyat and the plant is part shooter, part survival game, and it has several endings depending on what you learn. On PC the Enhanced Edition package also includes the original 2007 game (https://www.gamingonlinux.com/2025/05/s-t-a-l-k-e-r-legends-of-the-zone-trilogy-enhanced-edition-is-out-now), so one purchase covers both the modernised version with Steam Workshop and controller support and the original that decades of mods are built for. That flexibility makes PC the pick.",
+    "pros": [
+     "The Zone's mood, from emissions to radio chatter at campfires, is still unique.",
+     "A-Life makes stalkers and mutants fight over territory without the player.",
+     "Multiple endings reward exploring the labs and following side threads."
+    ],
+    "cons": [
+     "Gunfire is very inaccurate with early weapons, which feels broken until upgrades.",
+     "The final stretch turns into a linear corridor shooter.",
+     "Several of the true ending's requirements are easy to miss."
+    ],
+    "versions": [
+     {"name": "S.T.A.L.K.E.R.: Shadow of Chornobyl Enhanced Edition (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Includes the original 2007 game as well as the Enhanced Edition.", "Godrays, screen-space reflections, global illumination, new water shaders and skyboxes, full gamepad support, Steam Workshop and Steam Deck optimisation (https://www.gamespress.com/STALKER-Legends-of-the-Zone-Trilogy-Enhanced-Edition-Out-Now)."],
+      "cons": ["The Russian voice track was removed from the Enhanced Edition (Russian text remains).", "Launch builds were blurry with FSR or anti-aliasing; later patches 1.1 to 1.3 fixed stability and graphics issues (https://www.dsogaming.com/patches/s-t-a-l-k-e-r-legends-of-the-zone-trilogy-enhanced-edition-patch-1-3-released-fully-detailed/)."],
+      "verdict": "The version for everyone with a PC: play the patched Enhanced Edition, or the original if you want classic mods.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Shadow of Chornobyl Enhanced Edition (PS5, Xbox Series)", "platforms": ["PS5", "Xbox Series"], "best": false,
+      "pros": ["Quality and performance modes, keyboard and mouse support and mod.io mods on console.", "Free upgrade for Legends of the Zone owners on the same console family."],
+      "cons": ["No access to the original game or to the full PC mod scene."],
+      "verdict": "The best way to play on a console.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy (Switch, PS4, Xbox One)", "platforms": ["Switch", "PS4", "Xbox One"], "best": false,
+      "pros": ["Competent ports with gyro aiming; Switch adds touch controls and plays portably (https://techradar.com/gaming/consoles-pc/stalker-legends-of-the-zone-trilogy-is-coming-to-nintendo-switch-in-november)."],
+      "cons": ["The only visual option is a gamma slider and text is tiny on a large TV (https://www.nintendolife.com/reviews/switch-eshop/stalker-shadow-of-chornobyl).", "No Enhanced Edition lighting or performance modes."],
+      "verdict": "Fine for handheld play on Switch or Switch 2; on PS5 or Series, take the free Enhanced Edition instead.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Shadow of Chernobyl (PC, 2007 original)", "platforms": ["Steam"], "best": false,
+      "pros": ["The base for most classic mods and fix packs.", "Keeps the original Russian voice option."],
+      "cons": ["Dated visuals and the original bugs unless patched or modded."],
+      "verdict": "For modders and purists; it comes with the Enhanced Edition on PC.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": ["The Enhanced Edition removed the 'ChAES in the name of VI Lenin' sign outside the power plant, one of the changes that drove its negative launch reviews (https://www.pcgamer.com/games/fps/stalker-remaster-reviews-crater-to-mostly-negative-as-players-lament-deleted-soviet-monuments-yanked-russian-language-and-blurry-graphics-that-i-didnt-notice-in-23-hours-playing)."],
+    "requires": null
+   },
+   {
+    "game_id": 4840,
+    "best": {"name": "S.T.A.L.K.E.R.: Clear Sky Enhanced Edition (PC)", "platforms": ["Steam"]},
+    "why": "Clear Sky is a prequel: Scar, a mercenary who survives emissions, joins the Clear Sky faction and chases Strelok toward the plant. It adds faction wars over territory, weapon and armour upgrades from technicians, and a bigger, more hostile Zone, but it is the most bug-prone game in the series and its finale is a scripted shooting gallery. The PC package includes both the Enhanced Edition and the original game. The patched Enhanced Edition (its Steam reviews recovered from Mixed to Mostly Positive for recent reviews, https://store.steampowered.com/app/2427420) suits most players; purists should play the original on patch 1.5.10 with Decane's SRP fix mod, which repairs crashes, save corruption in Limansk, broken quests and the faction wars (https://www.moddb.com/news/srp-features).",
+    "pros": [
+     "Faction wars make the Zone feel contested rather than static.",
+     "Introduces the technician upgrade system that later games build on.",
+     "Fills in how Strelok reached the plant before the first game."
+    ],
+    "cons": [
+     "Grenade spam and enemies that spot you through foliage make fights unfair.",
+     "The unmodded original suffers crashes and broken quest logic.",
+     "The Limansk and plant finale is linear and frustrating."
+    ],
+    "versions": [
+     {"name": "S.T.A.L.K.E.R.: Clear Sky Enhanced Edition (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Includes the original game too.", "Modern lighting, gamepad support, Workshop mods and post-launch stability patches."],
+      "cons": ["No Russian voice track; launch builds were blurry and unstable."],
+      "verdict": "Best for most players; switch to the original with SRP for the classic experience.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Clear Sky Enhanced Edition (PS5, Xbox Series)", "platforms": ["PS5", "Xbox Series"], "best": false,
+      "pros": ["Performance mode and mod.io mods on console."],
+      "cons": ["No original version and no SRP."],
+      "verdict": "The console pick.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy (Switch, PS4, Xbox One)", "platforms": ["Switch", "PS4", "Xbox One"], "best": false,
+      "pros": ["Portable on Switch, with gyro aiming."],
+      "cons": ["Minimal visual options and small text."],
+      "verdict": "For handheld play only.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Clear Sky (PC, 2008 original)", "platforms": ["Steam"], "best": false,
+      "pros": ["The base for SRP and other fix mods; patch 1.5.10 completes the official fixes (https://tcrf.net/S.T.A.L.K.E.R.:_Clear_Sky/Version_Differences)."],
+      "cons": ["Unmodded, it is the buggiest release in the series."],
+      "verdict": "Play it only with SRP installed.",
+      "avoid": "Do not play the original unpatched and unmodded: save corruption and broken quests can end a run."}
+    ],
+    "skip": null,
+    "tips": ["Keep several save slots and rotate them; even patched, Clear Sky can corrupt or trap a save in a bad spot."],
+    "fun_facts": ["Patch 1.5.09 added HDAO ambient occlusion, but a file-path mistake meant it only worked from 1.5.10 (https://tcrf.net/S.T.A.L.K.E.R.:_Clear_Sky/Version_Differences)."],
+    "requires": null
+   },
+   {
+    "game_id": 7605,
+    "best": {"name": "S.T.A.L.K.E.R.: Call of Prypiat Enhanced Edition (PC)", "platforms": ["Steam"]},
+    "why": "Call of Prypiat follows Major Degtyarev, a government agent sent after the military's helicopters crashed in the Zone once the way to the centre opened. It replaces the linear structure with three large hubs (Zaton, Jupiter and Prypiat), sleeping, emissions you must shelter from and the series' best side quests. It is also the most stable of the originals. The PC Enhanced Edition, which includes the original, is the best version; Nintendo Life rated the console port well, with the same limited options as the rest of the trilogy (https://www.nintendolife.com/reviews/switch-eshop/stalker-call-of-prypiat).",
+    "pros": [
+     "Three dense hubs with side quests that change how factions and characters end up.",
+     "The least buggy of the original trilogy.",
+     "Emissions and sleeping make survival matter."
+    ],
+    "cons": [
+     "Smaller overall area than the other games.",
+     "Very little story tension until Prypiat."
+    ],
+    "versions": [
+     {"name": "S.T.A.L.K.E.R.: Call of Prypiat Enhanced Edition (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Includes the original; modern lighting, gamepad support and Workshop."],
+      "cons": ["No Russian voice track."],
+      "verdict": "The version to play.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Call of Prypiat Enhanced Edition (PS5, Xbox Series)", "platforms": ["PS5", "Xbox Series"], "best": false,
+      "pros": ["Quality and performance modes and mod.io mods."],
+      "cons": ["No original version."],
+      "verdict": "The console pick.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy (Switch, PS4, Xbox One)", "platforms": ["Switch", "PS4", "Xbox One"], "best": false,
+      "pros": ["Portable on Switch with gyro aiming."],
+      "cons": ["Only a gamma slider for visuals; small text."],
+      "verdict": "For handheld play.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R.: Call of Pripyat (PC, 2009 original)", "platforms": ["Steam"], "best": false,
+      "pros": ["Base game for the largest mods, which often use Call of Prypiat's engine."],
+      "cons": ["Dated visuals."],
+      "verdict": "For modders; included with the Enhanced Edition on PC.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 101440,
+    "best": {"name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl (PC)", "platforms": ["Steam"]},
+    "why": "Heart of Chornobyl follows Skif, an outsider drawn into the Zone after an artifact destroys his flat, through a huge seamless map and a story that ties back to Strelok and the factions of the trilogy. It was developed through the war in Ukraine and launched on 20 November 2024 with severe CPU bottlenecks and a weak A-Life. Patches have changed it substantially: 1.2 fixed NPC looting, accuracy and mutant behaviour, and patch 1.7, released with the PS5 version in November 2025, moved to Unreal Engine 5.4. Digital Foundry then found Series X's performance mode holding 60fps about 99% of the time, base PS5 similar at a lower resolution, and PS5 Pro the steadiest console (https://multiplayer.it/notizie/stalker-2-migliora-molto-con-la-patch-17-secondo-digital-foundry-che-fa-un-confronto-tra-ps5-e-xbox.html). A capable PC remains the best version, with the widest mod support and the highest settings. The Cost of Hope expansion (August 2026, $29.99) adds a parallel story with new regions including Iron Forest and the plant (https://news.xbox.com/en-us/2026/03/26/stalker-2-dlc-xbox-partner-preview/).",
+    "pros": [
+     "The largest, most detailed Zone in the series.",
+     "Returning places from the trilogy, rebuilt in Unreal Engine 5.",
+     "Several faction paths and endings."
+    ],
+    "cons": [
+     "Very demanding on CPUs, even after patches.",
+     "Launch-era reviews describe a much rougher game than the current one.",
+     "Long stretches of travel between story beats."
+    ],
+    "versions": [
+     {"name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl (PC)", "platforms": ["Steam"], "best": true,
+      "pros": ["Highest settings and frame rates on strong hardware; full mod scene."],
+      "cons": ["Needs a strong CPU; traversal stutter on weaker machines."],
+      "verdict": "Best on a capable PC.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl (PS5)", "platforms": ["PS5"], "best": false,
+      "pros": ["Launched on patch 1.7; PS5 Pro performance mode is the steadiest console version."],
+      "cons": ["Base PS5 runs at a lower resolution than Series X (for example 1152p against 1440p) and is slightly less stable."],
+      "verdict": "PS5 Pro is the best console version; base PS5 is close to Series X.",
+      "avoid": null},
+     {"name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl (Xbox Series)", "platforms": ["Xbox Series"], "best": false,
+      "pros": ["Performance mode near-locked at 60fps since patch 1.7; Xbox Play Anywhere."],
+      "cons": ["At launch it ran in the 40s and froze entering towns (https://tech4gamers.com/stalker-2-almost-never-hits-60fps-xbox-series-x).", "Series S is 30fps."],
+      "verdict": "A good console pick on Series X today.",
+      "avoid": null}
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {"kind": "release", "label": "Release order", "why": "The games as they came out; each adds systems to the last.", "preferred": true,
+    "preferred_why": "Shadow of Chornobyl sets up Strelok, the plant and the Zone's rules, so Clear Sky's prequel story lands as a reveal rather than a spoiler. Clear Sky adds factions and upgrades, Call of Prypiat opens the structure into hubs with emissions and sleeping, and S.T.A.L.K.E.R. 2 brings all of it into one seamless map that pays off references to the first three.",
+    "games": [{"game_id": 320, "note": null}, {"game_id": 4840, "note": "Prequel; install SRP if you play the original version"}, {"game_id": 7605, "note": null}, {"game_id": 101440, "note": null}]},
+   {"kind": "story", "label": "Story order", "why": "Clear Sky is set before Shadow of Chornobyl; Call of Prypiat follows it; S.T.A.L.K.E.R. 2 comes years later.",
+    "games": [{"game_id": 4840, "note": null}, {"game_id": 320, "note": null}, {"game_id": 7605, "note": null}, {"game_id": 101440, "note": null}]}
+  ],
+  "tips": ["Throw bolts ahead of you to reveal invisible anomalies; it is the series' oldest and most useful habit."],
+  "fun_facts": [],
+  "uncertain": [
+   "The exact March 2024 date of the PS4 and Xbox One Legends of the Zone release was not confirmed; Nintendo Life only says March.",
+   "How the original games are launched on Steam after the Enhanced Edition update (a separate app or a launcher option) was not confirmed.",
+   "Whether the Enhanced Editions reached Switch or Switch 2 was not found; this guide assumes they did not.",
+   "Reviews of the Cost of Hope expansion and details of Update 2.0 were not checked.",
+   "Game-specific tips were not checked against IGN guides."
+  ]
+ }
+]
