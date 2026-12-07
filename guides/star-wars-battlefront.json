@@ -1,0 +1,606 @@
+[
+ {
+  "format": 2,
+  "id": -28,
+  "franchise": "Star Wars Battlefront",
+  "written_by": "Claude",
+  "written_on": "2026-12-07",
+  "summary": "Star Wars Battlefront is a series of large-scale war shooters set in Star Wars battles: you pick a class, fight for command posts on maps such as Hoth, Endor and Geonosis alongside dozens of soldiers (bots or players) and, from the second game on, step in as heroes like Darth Vader or Yoda. Pandemic Studios made Star Wars: Battlefront (2004) and Battlefront II (2005) for LucasArts; Rebellion made the PSP spin-offs Renegade Squadron (2007) and Elite Squadron (2009, with a different DS version by n-Space). After a cancelled third game, EA and DICE rebooted the series with Star Wars Battlefront (2015), a multiplayer-only shooter, and Star Wars Battlefront II (2017), which added a campaign and became infamous for its loot boxes before updates turned it around. Aspyr's Star Wars: Battlefront Classic Collection (2024) brought both Pandemic games to modern consoles with a troubled launch (https://www.pcgamer.com/games/fps/after-a-historically-bad-launch-star-wars-battlefront-classic-collections-first-patch-has-fans-cautiously-optimistic-faith-is-being-restored).",
+  "evolution": [
+   {
+    "period": "2004-2005",
+    "title": "Pandemic's Battlefronts",
+    "text": "The first Battlefront took the Battlefield formula into the prequel and original trilogies, playable offline against bots or online. Battlefront II added space battles, playable heroes and a campaign narrated by a veteran of the 501st Legion. Both lost official PC online play when GameSpy closed; Battlefront II's online was restored through GOG Galaxy with Steam crossplay in October 2017 (https://wccftech.com/original-star-wars-battlefront-ii-multiplayer/)."
+   },
+   {
+    "period": "2007-2009",
+    "title": "Handheld spin-offs",
+    "text": "Rebellion's PSP games added a points-based class editor and short campaigns: Renegade Squadron follows a rebel squad from Yavin 4 to Endor (https://www.pocketgamer.com/star-wars-battlefront-renegade-squadron/review/), and Elite Squadron follows a clone named X2 (https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron)."
+   },
+   {
+    "period": "2015-2020",
+    "title": "The DICE reboot",
+    "text": "DICE's Battlefront (2015) looked superb but launched with no campaign and thin content. Battlefront II (2017) added a story and space combat, then was hit by a backlash over progression tied to loot boxes; microtransactions were removed just before launch and progression rebuilt in March 2018 (https://www.gamespot.com/articles/star-wars-battlefront-2-update-for-progression-wil/1100-6457462). Free updates ran until spring 2020, adding Clone Wars content, Capital Supremacy and Instant Action against bots (https://kotaku.com/battlefront-2s-complete-history-from-launch-to-its-fin-1843248296)."
+   },
+   {
+    "period": "2024-2026",
+    "title": "Classic Collection and a revival",
+    "text": "The Classic Collection launched in March 2024 with crashes and overloaded servers; two updates fixed many bugs but added no new content (https://support.aspyr.com/hc/en-us/articles/26166410837133-STAR-WARS-Battlefront-Classic-Collection-Update-II-Patch-Notes). In 2025 Battlefront II (2017) saw a Steam surge past 28,000 concurrent players (https://www.tweaktown.com/news/105954/battlefront-ii-player-count-surges-by-1100-on-steam-will-ea-take-notice/index.html)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 141,
+   "why": "The 2004 game is short and plays well against bots, so it is a quick introduction before Battlefront II (2005), which does everything it does and more."
+  },
+  "games": [
+   {
+    "game_id": 141,
+    "best": {
+     "name": "Star Wars: Battlefront Classic Collection (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The first Battlefront offers campaigns across the Clone Wars and the Galactic Civil War, Galactic Conquest, and Instant Action on maps from Naboo to Hoth, without heroes or space battles. On PC the original release is still playable offline and over LAN, but it has no official online servers since GameSpy closed (https://vip-develop.destructoid.com/?p=237716). The Classic Collection includes it with working online play, all DLC and Hero Assault opened to every map (https://www.nintendolife.com/reviews/switch-eshop/star-wars-battlefront-classic-collection), and on PC it is the most practical version, though the collection still has rough edges after its patches. On Xbox One and Series, the original Xbox version runs through backward compatibility with up to 4x or 16x the original pixel count and the original 4-player split-screen (https://news.xbox.com/en-us/2018/04/10/backward-compatibility-april-update/).",
+    "pros": [
+     "Quick, readable battles with clear class roles.",
+     "Galactic Conquest adds a light strategy layer."
+    ],
+    "cons": [
+     "No heroes or space battles; Battlefront II supersedes most of it.",
+     "Simple bot AI."
+    ],
+    "versions": [
+     {
+      "name": "Star Wars: Battlefront Classic Collection (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Official online play, all DLC, Hero Assault on every map; bundled with Battlefront II."
+      ],
+      "cons": [
+       "Launched with crashes, rubber-banding and aim problems; split-screen limited to 2 players; large install (https://kotaku.com/star-wars-battlefront-classic-collection-review-bugs-1851335501)."
+      ],
+      "verdict": "The easiest way to get both Pandemic games with online play.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront Classic Collection (PS4, PS5, Xbox One, Xbox Series)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "The only current console release on PlayStation."
+      ],
+      "cons": [
+       "Same launch bugs; cannot install only one of the two games."
+      ],
+      "verdict": "For console players without an original copy.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront Classic Collection (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Nintendo Life scored it 4/10, with hit-and-miss online and a 33GB+ download."
+      ],
+      "verdict": "Only for players who must play on Switch.",
+      "avoid": "The weakest version of the collection."
+     },
+     {
+      "name": "Star Wars: Battlefront (Xbox, via backward compatibility)",
+      "platforms": [
+       "Xbox",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "4-player split-screen and higher resolution on Xbox One and Series."
+      ],
+      "cons": [
+       "Needs an original disc or digital copy; online is not available."
+      ],
+      "verdict": "The best couch co-op option.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront (PC original, Steam or GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Cheap and moddable; offline and LAN work."
+      ],
+      "cons": [
+       "No official online play."
+      ],
+      "verdict": "For offline play and mods.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Split-screen."
+      ],
+      "cons": [
+       "Lower resolution; online gone."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 142,
+    "best": {
+     "name": "Star Wars: Battlefront II (PC original, Steam or GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Battlefront II (2005) is the high point of the Pandemic era: a campaign following the 501st Legion from the Clone Wars to the Empire, space battles where you can fly into an enemy capital ship and destroy its systems from inside, playable heroes, and Galactic Conquest with fleets and bonuses. The original PC version is still sold on Steam (https://store.steampowered.com/app/6060/STAR_WARS_Battlefront_II/) and GOG, had its online play restored through GOG Galaxy in 2017 with Steam and GOG crossplay, and remains the base for nearly two decades of mods, which makes it the best version for most PC players. The Classic Collection adds Hero Assault on every map and all DLC, and is the only modern console release, but its online play and stability were poor at launch and Kotaku found a bug that roughly halved Battlefront II's performance online (https://kotaku.com/star-wars-battlefront-classic-collection-review-bugs-1851335501).",
+    "pros": [
+     "Space battles with boarding of capital ships.",
+     "Playable heroes on most maps.",
+     "A campaign told by a weary clone trooper."
+    ],
+    "cons": [
+     "Bot AI is simple and hero balance is loose.",
+     "The campaign is short."
+    ],
+    "versions": [
+     {
+      "name": "Star Wars: Battlefront II (PC original, Steam or GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Online restored with Steam and GOG crossplay; huge mod library; cheap."
+      ],
+      "cons": [
+       "Older interface and no Hero Assault on every map."
+      ],
+      "verdict": "The best version on PC.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront Classic Collection (PC, PS4, PS5, Xbox One, Xbox Series)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "All DLC, Hero Assault on every map, official servers, bundled with the first game."
+      ],
+      "cons": [
+       "Launch bugs including halved online performance, aim acceleration and a 2-player split-screen limit; patches since have fixed many issues (https://gamespot.com/articles/star-wars-battlefront-collection-first-update-fixes-a-long-list-of-issues/1100-6521962/)."
+      ],
+      "verdict": "The console pick, and the PC pick for players who want both games in one place.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront Classic Collection (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Rated 4/10 by Nintendo Life; unreliable online."
+      ],
+      "verdict": "Only if Switch is your only option.",
+      "avoid": "The weakest modern version."
+     },
+     {
+      "name": "Star Wars: Battlefront II (Xbox, via backward compatibility)",
+      "platforms": [
+       "Xbox",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "4-player split-screen; enhanced resolution on newer Xbox consoles."
+      ],
+      "cons": [
+       "Needs an original copy; no online."
+      ],
+      "verdict": "The best couch co-op version.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront II (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Lower resolution on a small screen; online gone."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront II (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Split-screen."
+      ],
+      "cons": [
+       "Online gone; lower resolution."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "In space battles, landing in the enemy capital ship's hangar and destroying its internal systems is often the fastest way to win."
+    ],
+    "fun_facts": [
+     "The Classic Collection's first patch fixed a 19-year-old bug that stopped Droidekas rolling across a bridge on Bespin (https://gamespot.com/articles/star-wars-battlefront-collection-first-update-fixes-a-long-list-of-issues/1100-6521962/)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 23063,
+    "best": {
+     "name": "Star Wars Battlefront: Renegade Squadron (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Renegade Squadron is Rebellion's PSP spin-off, with a 100-point loadout system for building your own soldier, a dozen short missions following a rebel squad from Yavin 4 to Endor, and 16-player infrastructure play (https://www.pocketgamer.com/star-wars-battlefront-renegade-squadron/review/). Its online is presumed gone and it was never re-released.",
+    "pros": [
+     "The loadout editor gives more freedom than fixed classes."
+    ],
+    "cons": [
+     "Short missions and simple maps."
+    ],
+    "versions": [
+     {
+      "name": "Star Wars Battlefront: Renegade Squadron (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 476,
+    "best": {
+     "name": "Star Wars Battlefront: Elite Squadron (PSP)",
+     "platforms": [
+      "PSP"
+     ]
+    },
+    "why": "Elite Squadron follows X2, a clone grown from a Jedi Master's DNA, across a non-canon story spanning the prequels and original trilogy, with ground-to-space battles. The PSP version by Rebellion has 12 missions, 16-player multiplayer and deeper customisation than Renegade Squadron; the DS version by n-Space is a different game with 11 missions, an isometric view, fixed classes and 4-player Wi-Fi play (https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron).",
+    "pros": [
+     "Seamless transitions from ground to space on PSP."
+    ],
+    "cons": [
+     "A forgettable story; weaker reviews than Renegade Squadron."
+    ],
+    "versions": [
+     {
+      "name": "Star Wars Battlefront: Elite Squadron (PSP)",
+      "platforms": [
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "Third-person Battlefront play, more missions, 16 players and deeper customisation."
+      ],
+      "cons": [
+       "PSP only."
+      ],
+      "verdict": "The version to play.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars Battlefront: Elite Squadron (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "A different isometric take that suits the DS."
+      ],
+      "cons": [
+       "One fewer mission, no customisation, 4 players at most."
+      ],
+      "verdict": "Only for DS owners curious about a different spin.",
+      "avoid": null
+     }
+    ],
+    "skip": "A minor handheld entry; the Pandemic games and Battlefront II (2017) are much better uses of time.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2113,
+    "best": {
+     "name": "Star Wars Battlefront (Xbox Series, backward compatibility)",
+     "platforms": [
+      "Xbox Series"
+     ]
+    },
+    "why": "DICE's Battlefront (2015) is a multiplayer shooter with superb sound and visuals on original trilogy planets, but it has no campaign, only short missions that can be played alone, in co-op or split-screen (https://gameranx.com/updates/id/27727/article/star-wars-battlefront-won-t-feature-a-campaign/). Its 2017 sequel does nearly everything better. On Xbox Series consoles, FPS Boost raises it from 60 to up to 120fps, and it is included with EA Play and Game Pass Ultimate (https://www.neowin.net/amp/fps-boost-arrives-in-13-ea-games-up-to-120fps-supported-on-xbox-series-xs/), which makes that the best version for trying it today.",
+    "pros": [
+     "Some of the best Star Wars sound design and visuals in any game.",
+     "Split-screen missions."
+    ],
+    "cons": [
+     "No campaign; thin content without the season pass.",
+     "Online population is small years later."
+    ],
+    "versions": [
+     {
+      "name": "Star Wars Battlefront (Xbox Series, backward compatibility)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": true,
+      "pros": [
+       "FPS Boost to up to 120fps (enable it in Compatibility options); in EA Play."
+      ],
+      "cons": [
+       "Players report connection problems on Xbox."
+      ],
+      "verdict": "The best way to try it today.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars Battlefront (PC, PS4, Xbox One)",
+      "platforms": [
+       "Steam",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "PC offers the highest settings."
+      ],
+      "cons": [
+       "60fps on last-generation consoles."
+      ],
+      "verdict": "Fine if you already own it.",
+      "avoid": null
+     }
+    ],
+    "skip": "Battlefront II (2017) supersedes it with a campaign, more eras and more modes; play this only for its original trilogy maps.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": "Online play for most modes"
+   },
+   {
+    "game_id": 26401,
+    "best": {
+     "name": "Star Wars Battlefront II (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Battlefront II (2017) adds a short campaign following Iden Versio, an Imperial special forces commander, from the Battle of Endor onward, plus all three film eras, space combat and heroes. Its launch was dominated by loot boxes that sold gameplay power; EA removed microtransactions hours before launch, and from March 2018 Star Cards are earned through play and money buys cosmetics only (https://www.gamespot.com/articles/star-wars-battlefront-2-update-for-progression-wil/1100-6457462). Free updates through April 2020 added Clone Wars content, Capital Supremacy and Instant Action against bots. On PC its player base revived in 2025, reaching over 28,000 concurrent players, though cheaters are a reported problem (https://www.pcgamer.com/games/fps/battlefront-2s-huge-steam-resurgence-isnt-a-mystery-when-you-realize-its-just-really-good). The Celebration Edition (December 2019) only adds cosmetics (https://answers.ea.com/t5/General-Discussion/Community-Transmission-Celebration-Edition-amp-The-Rise-of/m-p/9036434/highlight/true).",
+    "pros": [
+     "All eras, heroes and space battles in one game, with finished progression.",
+     "Instant Action works offline against bots.",
+     "Galactic Assault battles look and sound spectacular."
+    ],
+    "cons": [
+     "The campaign is short and abandons its Imperial angle early.",
+     "No new content since 2020."
+    ],
+    "versions": [
+     {
+      "name": "Star Wars Battlefront II (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The largest online population today; highest settings."
+      ],
+      "cons": [
+       "Cheaters reported during the 2025 revival."
+      ],
+      "verdict": "The best version for online play.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars Battlefront II (Xbox Series, backward compatibility)",
+      "platforms": [
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "FPS Boost to up to 120fps; included with EA Play."
+      ],
+      "cons": [
+       "Smaller online population than PC."
+      ],
+      "verdict": "The console pick.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars Battlefront II (PS4, PS5, Xbox One)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same content."
+      ],
+      "cons": [
+       "No confirmed PS5-specific enhancement."
+      ],
+      "verdict": "Fine for PlayStation players.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Start with Instant Action or Arcade against bots to learn heroes and classes before Galactic Assault online."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 287851,
+    "best": {
+     "name": "Star Wars: Battlefront Classic Collection (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The Classic Collection bundles Star Wars: Battlefront (2004) and Battlefront II (2005) with all their DLC and Hero Assault on every map, with official online servers. Its launch was one of the worst-received of 2024, with crashes and overloaded servers; Aspyr's updates fixed many bugs but added no new content. See the entries for the two games for how it compares with the originals.",
+    "pros": [
+     "Both Pandemic games in one package with official servers."
+    ],
+    "cons": [
+     "Launch bugs, aim and dead-zone problems, and only 2-player split-screen."
+    ],
+    "versions": [
+     {
+      "name": "Star Wars: Battlefront Classic Collection (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Keyboard and mouse controls; the same content and servers as the console versions."
+      ],
+      "cons": [
+       "The original Battlefront II on Steam and GOG is cheaper and better modded."
+      ],
+      "verdict": "Best version of the collection.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront Classic Collection (PS4, PS5, Xbox One, Xbox Series)",
+      "platforms": [
+       "PS4",
+       "PS5",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "The only modern console release."
+      ],
+      "cons": [
+       "Over 50GB on Xbox and both games install together."
+      ],
+      "verdict": "The console pick.",
+      "avoid": null
+     },
+     {
+      "name": "Star Wars: Battlefront Classic Collection (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Rated 4/10 by Nintendo Life."
+      ],
+      "verdict": "Last choice.",
+      "avoid": "The weakest version."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "A modder's work was included in the collection at launch even though Aspyr had said it would not be, one of several launch controversies (https://www.pcgamer.com/games/fps/after-a-historically-bad-launch-star-wars-battlefront-classic-collections-first-patch-has-fans-cautiously-optimistic-faith-is-being-restored)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, oldest first.",
+    "preferred": true,
+    "preferred_why": "The 2004 game sets up the command-post battles; Battlefront II (2005) adds heroes, space battles and a campaign, and makes the first feel like a demo if played first. The DICE games then rebuild the idea with modern visuals: the 2015 game is optional, and Battlefront II (2017) is the most complete version of the formula.",
+    "games": [
+     {
+      "game_id": 141,
+      "note": "Via the Classic Collection"
+     },
+     {
+      "game_id": 142,
+      "note": null
+     },
+     {
+      "game_id": 23063,
+      "note": "Optional PSP spin-off"
+     },
+     {
+      "game_id": 26401,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the original 2004 Battlefront is still sold on Steam and GOG, and whether Battlefront II's GOG Galaxy online still works in 2026, was not confirmed; Battlefront II's Steam page is still live.",
+   "Classic Collection updates after Update II, current server health and resolution and frame rate per platform were not found.",
+   "Whether online play or system link works for the original Xbox games under backward compatibility was not confirmed.",
+   "The 2015 game's official server status in 2026 and its DLC were not checked.",
+   "Online status of the PSP spin-offs was not confirmed.",
+   "Game-specific tips were not checked against IGN guides."
+  ]
+ }
+]
