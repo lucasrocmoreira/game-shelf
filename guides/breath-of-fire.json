@@ -1,0 +1,385 @@
+[
+ {
+  "format": 2,
+  "id": -2475102,
+  "franchise": "Breath of Fire",
+  "written_by": "Claude",
+  "written_on": "2026-12-08",
+  "summary": "Breath of Fire is Capcom's classic turn-based RPG series. Each game stars a different Ryu, a blue-haired boy who can turn into a dragon, and a winged princess named Nina, with recurring animal-folk party members and fishing as a fixture. The five console games are standalone stories: two on SNES, two on PlayStation, and Breath of Fire: Dragon Quarter on PS2, which replaced the traditional structure with a tense, restart-driven dungeon crawl (https://bof.fandom.com/wiki/Breath_of_Fire_(Series)). A sixth game, the Japan-focused mobile Breath of Fire 6, shut down in September 2017 (https://gamebiz.jp/news/189893). There is no official collection; only Breath of Fire IV has a modern PC release.",
+  "evolution": [
+   {
+    "period": "1993-1995",
+    "title": "The SNES games",
+    "text": "Breath of Fire (Japan 1993, North America 1994) was published in the West by Squaresoft and translated by Ted Woolsey (https://bof.fandom.com/wiki/Breath_of_Fire_(Series), https://bof.fandom.com/wiki/Breath_of_Fire). Breath of Fire II followed in 1994, with Tokuro Fujiwara producing both and Tatsuya Yoshikawa designing the characters (https://bof.fandom.com/wiki/Breath_of_Fire_(Series)). Both were later ported to the GBA in 2001 and 2002 (https://bof.fandom.com/wiki/Breath_of_Fire, https://www.rpgfan.com/review/breath-of-fire-ii-gba/)."
+   },
+   {
+    "period": "1997-2003",
+    "title": "The PlayStation games",
+    "text": "Breath of Fire III (1997) moved to 3D environments with sprite characters and introduced the master system and dragon genes, and Breath of Fire IV (2000) refined it with combos and a second playable antagonist; IV was ported to PC in Japan and Europe in 2003 (https://strategywiki.org/wiki/Breath_of_Fire_III, https://www.aol.com/capcoms-beloved-rpg-breath-fire-090000536.html)."
+   },
+   {
+    "period": "2002",
+    "title": "Dragon Quarter",
+    "text": "Directed by Makoto Ikehara, Dragon Quarter is fully 3D and cel-shaded. Ryu's single dragon form drives a D-Counter that ends the game when it fills, and the game expects players to restart and carry progress forward (https://bof.fandom.com/wiki/Breath_of_Fire_(Series))."
+   },
+   {
+    "period": "2016-today",
+    "title": "Mobile, re-releases and PC",
+    "text": "Breath of Fire 6 ran on Android, PC and iOS from 2016 to September 2017 (https://gamebiz.jp/news/189893). The SNES games joined Nintendo Switch Online in 2019 (https://bof.fandom.com/wiki/Breath_of_Fire, https://gematsu.com/2019/12/snes-and-nes-nintendo-switch-online-to-add-star-fox-2-super-punch-out-kirby-super-star-breath-of-fire-ii-crystalis-and-journey-to-silius-on-december-12), the PSP Breath of Fire III reached North American PSN in 2016 (https://news.capcomusa.com/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn), and Breath of Fire IV returned on GOG in April 2025 and on Steam in April 2026 (https://gameranx.com/updates/id/536337/article/breath-of-fire-iv-on-pc-is-finally-debuting-in-the-us-thanks-to-gog-dreamlist/, https://noisypixel.net/resident-evil-trilogy-breath-of-fire-4-steam-launch/). In October 2026 Korean ratings for 29 Capcom classics including Breath of Fire and II hinted at a new collection, unannounced at the time of writing (https://powerupgaming.co.uk/2026/10/29/29-capcom-classics-rated-in-korea-hinting-at-a-new-collection/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 11617,
+   "why": "The games are standalone, so any can be first, but the first game is the simplest and each later one builds on its ideas (dragon transformations, town building, masters). Players short on time can start with Breath of Fire III or IV."
+  },
+  "games": [
+   {
+    "game_id": 11617,
+    "best": {
+     "name": "Breath of Fire (Nintendo Switch Online's SNES library (Nintendo Classics))",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "The first game is a straightforward 16-bit RPG: Ryu of the Dragon clan sets out to stop the Dark Dragon empire, gathering eight companions who each have a field skill (Bo hunts, Karn picks locks and fuses with others). It is short and old-fashioned, with a high encounter rate. The SNES original is available through Nintendo Switch Online, where rewind and suspend points soften the grind (https://bof.fandom.com/wiki/Breath_of_Fire). The North American SNES version is largely identical to the Japanese one apart from the Squaresoft logo and an enemy that poisons more often (https://bof.fandom.com/wiki/Breath_of_Fire_version_differences). The 2001 GBA port adds redrawn portraits and cutscene art, a dash button, a text battle menu, difficulty adjustments and link-cable item trading, but its sound is thinner and its graphics otherwise unchanged (https://bof.fandom.com/wiki/Breath_of_Fire, https://www.rpgfan.com/review/breath-of-fire-gba/, https://www.gamespot.com/gba/rpg/breathoffire/review.html). The GBA version was also sold on Wii U Virtual Console, and the SNES version on New 3DS, until those stores closed in March 2023 (https://bof.fandom.com/wiki/Breath_of_Fire).",
+    "pros": [
+     "Each party member's field ability makes exploring the world a small puzzle.",
+     "Fast, simple battles and a story that never overstays."
+    ],
+    "cons": [
+     "High random encounter rate and a lot of grinding by modern standards.",
+     "Thin story and characters next to the later games."
+    ],
+    "versions": [
+     {
+      "name": "Breath of Fire (Nintendo Switch Online's SNES library (Nintendo Classics))",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Rewind and suspend points cut the grind and the risk of lost progress.",
+       "Full SNES soundtrack quality."
+      ],
+      "cons": [
+       "No dash: walking is slow."
+      ],
+      "verdict": "The easiest way to play today.",
+      "avoid": null
+     },
+     {
+      "name": "Breath of Fire (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Dash button, redrawn portraits and illustrated cutscenes, link trading (https://bof.fandom.com/wiki/Breath_of_Fire, https://www.gamespot.com/gba/rpg/breathoffire/review.html)."
+      ],
+      "cons": [
+       "Weaker, tinny sound and small sprites on the GBA screen (https://www.rpgfan.com/review/breath-of-fire-gba/, https://www.gamespot.com/gba/rpg/breathoffire/review.html); only available second-hand now."
+      ],
+      "verdict": "A good handheld alternative on original hardware.",
+      "avoid": null
+     },
+     {
+      "name": "Breath of Fire (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "The original hardware experience."
+      ],
+      "cons": [
+       "Expensive cartridge; no dash or save states."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "A thief in the town of Bleak performs a magic trick, and answering correctly summons a Chun-Li cameo; the zombie town of Romero is a nod to George A. Romero (https://bof.fandom.com/wiki/Breath_of_Fire)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 6337,
+    "best": {
+     "name": "Breath of Fire II (Nintendo Switch Online's SNES library (Nintendo Classics))",
+     "platforms": [
+      "Switch",
+      "Switch 2"
+     ]
+    },
+    "why": "Breath of Fire II has a darker story about a corrupt church, a fan-favourite cast (Bow, Katt, Rand, Jean) and a township you populate with recruits. It is let down by a notoriously poor English translation, 'legendary for its sheer awfulness' according to The Cutting Room Floor, with garbled lines and odd name changes, and by heavy grinding (https://tcrf.net/Breath_of_Fire_II). The GBA port did not fix the translation: RPGFan calls it 'an exact duplicate, warts and all' with slightly better colours and portraits but tinny sound, while GameSpot lists a new auto-save and link-cable item trading (https://www.rpgfan.com/review/breath-of-fire-ii-gba/, https://www.gamespot.com/reviews/breath-of-fire-ii-review/1900-2862069/). Nintendo Switch Online added the SNES version in December 2019 (https://gematsu.com/2019/12/snes-and-nes-nintendo-switch-online-to-add-star-fox-2-super-punch-out-kirby-super-star-breath-of-fire-ii-crystalis-and-journey-to-silius-on-december-12); rewind helps with the grind. The Wii and Wii U Virtual Console releases softened one curse word and removed a line mentioning Othello (https://tcrf.net/Breath_of_Fire_II).",
+    "pros": [
+     "The church conspiracy plot is far more ambitious than the first game's.",
+     "Building your own township with recruited residents is a memorable side system.",
+     "Shamans that fuse with party members to change their forms and stats add depth."
+    ],
+    "cons": [
+     "The English script is confusing in places and full of errors.",
+     "Slow grind and a high encounter rate, especially early on."
+    ],
+    "versions": [
+     {
+      "name": "Breath of Fire II (Nintendo Switch Online's SNES library (Nintendo Classics))",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Added in December 2019 (https://gematsu.com/2019/12/snes-and-nes-nintendo-switch-online-to-add-star-fox-2-super-punch-out-kirby-super-star-breath-of-fire-ii-crystalis-and-journey-to-silius-on-december-12); rewind and suspend points help with the grind."
+      ],
+      "cons": [
+       "Same poor translation as the SNES original (https://tcrf.net/Breath_of_Fire_II)."
+      ],
+      "verdict": "The easiest way to play today.",
+      "avoid": null
+     },
+     {
+      "name": "Breath of Fire II (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Auto-save and link-cable item trading; better portraits and a few more colours (https://www.gamespot.com/reviews/breath-of-fire-ii-review/1900-2862069/, https://www.rpgfan.com/review/breath-of-fire-ii-gba/)."
+      ],
+      "cons": [
+       "Tinny sound and the same translation (https://www.rpgfan.com/review/breath-of-fire-ii-gba/)."
+      ],
+      "verdict": "Fine for GBA players; the translation is no better.",
+      "avoid": null
+     },
+     {
+      "name": "Breath of Fire II (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Original hardware."
+      ],
+      "cons": [
+       "Expensive and no quality-of-life features."
+      ],
+      "verdict": "For collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Because of a coding quirk, Bleu's stat growth is read from enemy formation data, so she outgrows every other party member; Seny's Luck boost is missing from the code entirely (https://tcrf.net/Breath_of_Fire_II)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 18055,
+    "best": {
+     "name": "Breath of Fire III (PSP)",
+     "platforms": [
+      "PSP",
+      "PS Vita"
+     ]
+    },
+    "why": "Breath of Fire III follows Ryu from an orphaned whelp to adulthood across two eras, with a slow, character-driven story. It introduced the master system, where apprenticing to a master changes stat growth at each level and teaches skills, and dragon genes that combine into many dragon forms (https://almarsguides.com/retro/walkthroughs/PS1/Games/BreathofFireIII/Masters/). The PS1 original came out in Japan in 1997 and in English in 1998 (https://strategywiki.org/wiki/Breath_of_Fire_III). The PSP version (Japan 2005, Europe 2006) adds widescreen support, a redesigned logo, a standalone version of the fishing mini-game and 'a few other updates' according to Capcom, and reached North American PSN in 2016 for PSP, Vita and PS TV (https://news.capcomusa.com/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn). Siliconera called it a direct port with no added content, which conflicts with Capcom's list (https://www.siliconera.com/playstation-portable-version-breath-fire-3-coming-west/). The PSP version is the pick for its digital availability and widescreen; the PS1 original is just as complete for players with the disc.",
+    "pros": [
+     "The master system and dragon gene combinations reward experimenting.",
+     "A coming-of-age story in two halves with real changes between them.",
+     "Detailed sprite characters in 3D environments that still look good."
+    ],
+    "cons": [
+     "Slow first hours and some obtuse progression points near the end.",
+     "The desert crossing late in the game is a notorious slog."
+    ],
+    "versions": [
+     {
+      "name": "Breath of Fire III (PSP)",
+      "platforms": [
+       "PSP",
+       "PS Vita"
+      ],
+      "best": true,
+      "pros": [
+       "Widescreen support and a standalone fishing mode; sold digitally in North America since 2016 (https://news.capcomusa.com/2016/02/09/breath-of-fire-iii-psp-out-now-on-na-psn)."
+      ],
+      "cons": [
+       "Physical release only in Japan and Europe."
+      ],
+      "verdict": "Play this, ideally on a Vita.",
+      "avoid": null
+     },
+     {
+      "name": "Breath of Fire III (PS1)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original, fully playable on PS1 and backward-compatible PS2 and PS3 consoles."
+      ],
+      "cons": [
+       "4:3 only, no standalone fishing."
+      ],
+      "verdict": "Equally good if you have the disc.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Spend your money before visiting the master Mygas: apprenticing to him takes all your Zenny (https://almarsguides.com/retro/walkthroughs/PS1/Games/BreathofFireIII/Masters/).",
+     "Keep the Melted Blade and the fairy jewel from the crow tree: selling either locks you out of a master (https://gameplay.tips/guides/11482-breath-of-fire-iii.html).",
+     "Changing equipment through the item command during battle costs no turn, and stealing from bosses gets rare items (https://gameplay.tips/guides/11482-breath-of-fire-iii.html)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 1280,
+    "best": {
+     "name": "Breath of Fire IV (PC, GOG or Steam)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Breath of Fire IV is the series' peak for many players: Ryu and Nina's search for Nina's sister alternates with chapters following Fou-Lu, a god-emperor who is Ryu's other half, and it is one of the darkest stories Capcom has told. Battles show six characters, three active at a time and swappable, and spells chain into combos such as Ryu's Burn followed by Nina's Typhoon producing Gigaflare (https://www.playstationlifestyle.net/2019/02/01/the-playstation-classics-breath-of-fire-4-psone-classic/). The PS1 original (2000 in Japan and North America, 2001 in Europe) was sold as a PSone Classic on PS3, PSP and Vita in North America and Japan but not Europe (https://www.cinemablend.com/games/Breath-Fire-4-PSN-Release-Date-Announced-33938.html, https://www.playstationlifestyle.net/2019/02/01/the-playstation-classics-breath-of-fire-4-psone-classic/). The 2003 PC port, previously Europe and Japan only, returned through GOG's preservation program in April 2025 with Windows 10 and 11 support, an improved DirectX renderer with windowed mode, vsync and integer scaling, an audio engine that restores missing environmental sounds, better controller support and fixes for crashes and broken minigames (https://gameranx.com/updates/id/536337/article/breath-of-fire-iv-on-pc-is-finally-debuting-in-the-us-thanks-to-gog-dreamlist/, https://www.aol.com/capcoms-beloved-rpg-breath-fire-090000536.html); a Steam release followed on 1 April 2026 (https://noisypixel.net/resident-evil-trilogy-breath-of-fire-4-steam-launch/).",
+    "pros": [
+     "Fou-Lu's chapters give the story a powerful second perspective.",
+     "The combo system and front/back row swaps make battles quicker and more tactical than III's.",
+     "Expressive sprite animation."
+    ],
+    "cons": [
+     "The first hours are slow and some puzzles and minigames are fiddly.",
+     "Still has random encounters and some backtracking."
+    ],
+    "versions": [
+     {
+      "name": "Breath of Fire IV (PC, GOG or Steam)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Modern renderer, restored sounds, controller support and crash fixes (https://gameranx.com/updates/id/536337/article/breath-of-fire-iv-on-pc-is-finally-debuting-in-the-us-thanks-to-gog-dreamlist/)."
+      ],
+      "cons": [
+       "Based on the 2003 PC port, whose differences from the PS1 version were not confirmed."
+      ],
+      "verdict": "The best way to play today.",
+      "avoid": null
+     },
+     {
+      "name": "Breath of Fire IV (PS1, PSone Classic)",
+      "platforms": [
+       "PS1",
+       "PS3",
+       "PSP",
+       "PS Vita"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, sold digitally on PS3, PSP and Vita in North America (https://www.playstationlifestyle.net/2019/02/01/the-playstation-classics-breath-of-fire-4-psone-classic/)."
+      ],
+      "cons": [
+       "Not available on PSN in Europe (https://www.playstationlifestyle.net/2019/02/01/the-playstation-classics-breath-of-fire-4-psone-classic/); 4:3 and PS1 resolution."
+      ],
+      "verdict": "Fine on a Vita.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "As in III, spend your money first before apprenticing to Stoll: he takes it all (https://almarsguides.com/retro/walkthroughs/PS1/Games/BreathofFireIV/Masters).",
+     "Gyosil needs 3,000 fishing points and unlocks Lyta, and the master Bunyan needs every other master, so plan ahead (https://almarsguides.com/retro/walkthroughs/PS1/Games/BreathofFireIV/Masters)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 18056,
+    "best": {
+     "name": "Breath of Fire: Dragon Quarter (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Dragon Quarter reinvents the series as a grim dungeon climb: Ryu, a low-ranked ranger in an underground city, tries to bring a dying girl to the surface. Battles mix turn-based moves with positioning, and Ryu's dragon form is overwhelming but raises the D-Counter, which ends the game at 100% (https://bof.fandom.com/wiki/Breath_of_Fire_(Series)). The game is designed to be restarted with some progress carried over, so it is divisive but much loved by those it suits. It was released once, on PS2; the only re-release is a PS2 Classic on PS3 sold in Japan from February 2016 (https://www.gematsu.com/tag/breath-of-fire-v-dragon-quarter, https://classic.rpgfan.com/news/2016/4442.html). No PS4 or PS5 version was found.",
+    "pros": [
+     "A tense, unusual structure where every dragon transformation is a cost.",
+     "Strong art direction and a short, focused story."
+    ],
+    "cons": [
+     "Restart-driven design and limited saves will frustrate many RPG players.",
+     "Little in common with the rest of the series."
+    ],
+    "versions": [
+     {
+      "name": "Breath of Fire: Dragon Quarter (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version outside Japan.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "The stories are standalone, so release order costs nothing and lets each game's additions land: II adds fusion shamans and a township, III the master system and dragon genes, IV combos and a second protagonist, and Dragon Quarter overturns the formula entirely. Players who struggle with 16-bit grinding can start at III and come back to the SNES games later.",
+    "why": "Oldest first.",
+    "games": [
+     {
+      "game_id": 11617,
+      "note": null
+     },
+     {
+      "game_id": 6337,
+      "note": null
+     },
+     {
+      "game_id": 18055,
+      "note": "PSP version"
+     },
+     {
+      "game_id": 1280,
+      "note": "PC version"
+     },
+     {
+      "game_id": 18056,
+      "note": "Expect to restart: that is the design."
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [
+   "Keiji Inafune was the first game's original character designer before Tatsuya Yoshikawa took over, and he is credited as 'Inafking' (https://bof.fandom.com/wiki/Breath_of_Fire_(Series))."
+  ],
+  "uncertain": [
+   "Whether the GBA ports of the SNES games crop the screen or change the translation of the first game was not confirmed.",
+   "Load times and screen crop of the PSP Breath of Fire III, and whether the PS1 version is sold as a PSone Classic, were not confirmed; Capcom and Siliconera disagree on what the PSP version adds.",
+   "Differences between the 2003 PC Breath of Fire IV and the PS1 original (FMV, translation, cuts) were not confirmed.",
+   "Regional differences in Dragon Quarter were not researched.",
+   "Whether the 29 Capcom classics rated in Korea in October 2026 lead to a collection was unannounced at the time of writing."
+  ]
+ }
+]
