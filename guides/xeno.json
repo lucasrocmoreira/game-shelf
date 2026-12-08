@@ -1,0 +1,939 @@
+[
+ {
+  "format": 2,
+  "id": 4564,
+  "franchise": "Xeno",
+  "written_by": "Claude",
+  "written_on": "2026-12-08",
+  "summary": "Xeno is the loose name for the science-fiction RPGs directed by Tetsuya Takahashi, in three separate series with no story connection between them. Xenogears (1998, PS1) was made at Square and began as a concept for Final Fantasy VII (https://en.wikipedia.org/wiki/Xenogears). After Takahashi founded Monolith Soft, Namco published the Xenosaga trilogy on PS2 (2002 to 2006), a spiritual successor with its own universe (https://en.wikipedia.org/wiki/Xenosaga_1, https://en.wikipedia.org/wiki/Xenosaga_Episode_III). Monolith Soft then joined Nintendo and made Xenoblade Chronicles (Wii, 2010), which became the main line: Xenoblade Chronicles X (2015) is a standalone open-world game, Xenoblade Chronicles 2 (2017) has its own world and a prequel expansion, Torna ~ The Golden Country (2018), and Xenoblade Chronicles 3 (2022) brings together the worlds of the first and second games. All four Xenoblade games are on Switch, and in 2026 each received a Nintendo Switch 2 Edition that targets 60fps and adds new content (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced, https://www.rpgsite.net/feature/19678-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-impressions-upgrade-comparisons-more). Xenogears is sold today only as a PS1 Classic on PS3 and PS Vita, and the Xenosaga games were never re-released, so those two series are the hard part of the Xeno name.",
+  "evolution": [
+   {
+    "period": "1998",
+    "title": "Xenogears at Square",
+    "text": "Xenogears came out on PS1 in Japan in February 1998 and North America in October 1998, with no European release (https://en.wikipedia.org/wiki/Xenogears). It sold 1.19 million copies worldwide (https://en.wikipedia.org/wiki/Xenogears). Its second disc, mostly narration over still scenes, was a compromise Takahashi made to finish the game on schedule (https://en.wikipedia.org/wiki/Xenogears). It returned as a PS1 Classic on PSN in Japan in 2008 and North America in 2011 (https://en.wikipedia.org/wiki/Xenogears)."
+   },
+   {
+    "period": "2002-2006",
+    "title": "Monolith Soft and Xenosaga",
+    "text": "Takahashi's new studio Monolith Soft made Xenosaga for Namco as a six-part series. Episode I (2002) was a hit, passing a million copies worldwide (https://en.wikipedia.org/wiki/Xenosaga_1), and got a Japan-only Reloaded edition with English voices (https://classic.rpgfan.com/news/2003/1740.html). Episode II (2004) changed director and battle system, and the plan was cut to a trilogy (https://en.wikipedia.org/wiki/Xenosaga_2); it was the only episode released in Europe. Xenosaga I & II on DS (2006) retold the first two episodes in Japan only (https://en.wikipedia.org/wiki/Xenosaga_2), and Episode III (2006) ended the series (https://en.wikipedia.org/wiki/Xenosaga_Episode_III)."
+   },
+   {
+    "period": "2010-2015",
+    "title": "Xenoblade on Wii, 3DS and Wii U",
+    "text": "Xenoblade Chronicles came out on Wii in Japan in 2010 and Europe in 2011, but only reached North America in April 2012 as a Nintendo store and GameStop exclusive (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)). A New 3DS port followed in 2015 (https://www.nintendolife.com/reviews/new-3ds/xenoblade_chronicles_3d). Xenoblade Chronicles X came out on Wii U the same year, with a new world and transforming mechs, and some content cut from the Western release (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X)."
+   },
+   {
+    "period": "2017-2023",
+    "title": "The Switch era",
+    "text": "Xenoblade Chronicles 2 (2017) and its prequel expansion Torna ~ The Golden Country (2018) moved to Switch, Torna also sold standalone (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2:_Torna_~_The_Golden_Country). The Definitive Edition of the first game in 2020 remade its visuals and added the Future Connected epilogue (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)). Xenoblade Chronicles 3 (2022) tied the first two games together, and its Future Redeemed expansion (2023) closed the arc (https://www.rpgsite.net/review/15280-xenoblade-chronicles-3-future-redeemed-review)."
+   },
+   {
+    "period": "2025-2026",
+    "title": "Definitive X and the Switch 2 Editions",
+    "text": "Xenoblade Chronicles X: Definitive Edition came to Switch in March 2025 with a new story continuation (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X). In 2026 every Xenoblade game got a Nintendo Switch 2 Edition targeting 60fps: X in February, the first game in June with the new Ether Jet, Xenoblade 2 in July with a new Blade and mode, and Xenoblade 3 on 3 December with the Heroes' Vault mode (https://www.rpgsite.net/feature/19678-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-impressions-upgrade-comparisons-more, https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced, https://www.gematsu.com/2026/09/xenoblade-chronicles-3-nintendo-switch-2-edition-reveals-heroes-vault-mode-new-hero-shimmer)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1346,
+   "why": "Xenogears is the first Xeno game and still one of the most admired: its first disc is a complete, well-paced story about a young man caught between nations and a church in the sky. It is sold cheaply as a PS1 Classic on PS3 and PS Vita (https://www.rpgsite.net/news/10902-all-the-exclusive-rpgs-available-on-playstation-network-for-ps1-ps2-ps3-psp-and-vita). Anyone without those consoles can start with Xenoblade Chronicles instead, because the three series are unconnected; the newcomer order below does exactly that."
+  },
+  "games": [
+   {
+    "game_id": 1346,
+    "best": {
+     "name": "Xenogears (PS1 Classic on PS3 / PS Vita)",
+     "platforms": [
+      "PS3",
+      "PS Vita",
+      "PSP"
+     ]
+    },
+    "why": "Xenogears follows Fei Fong Wong, a painter with no memory of his past, whose village is destroyed in a fight between giant robots called Gears. From there the story grows into a tale of two nations at war, a religious order that rules from the sky and a plot about the origin of humanity, told over two discs. Battles are turn-based, but on foot you string together light, medium and heavy attacks with the face buttons to learn and trigger combos called Deathblows, while Gear fights trade that for fuel management. Tetsuya Takahashi and Kaori Tanaka first pitched the story as a concept for Final Fantasy VII; Square judged it too dark for Final Fantasy but let Takahashi build it as its own game (https://en.wikipedia.org/wiki/Xenogears). It came out on PS1 in Japan in February 1998 and North America in October 1998, and was never released in Europe (https://en.wikipedia.org/wiki/Xenogears). The only other version is the PS1 Classic on PlayStation Network: Japan in June 2008, North America in February 2011 at $9.99 (https://en.wikipedia.org/wiki/Xenogears, https://www.playstationlifestyle.net/?p=135866). It plays on PS3, PSP and PS Vita; the PSP store has closed, but in 2021 Sony kept the PS3 and Vita stores open, so it can still be bought on those consoles, though no longer through a web browser (https://www.rpgsite.net/news/10902-all-the-exclusive-rpgs-available-on-playstation-network-for-ps1-ps2-ps3-psp-and-vita). The PS1 Classic is the same game as the disc with no added features, at a fraction of the price of an original copy, so it is the version to get. The famous weakness of the second disc, where much of the story is narrated over still scenes, is in every version: Takahashi said his inexperienced team could not build the whole game in the two years planned, so the narration was a compromise to ship on time (https://en.wikipedia.org/wiki/Xenogears).",
+    "pros": [
+     "A story of rare ambition for 1998, mixing mecha war, religion, psychology and reincarnation across thousands of years.",
+     "Deathblows turn ordinary attacks into a light combo system you learn by using button strings over many fights.",
+     "Yasunori Mitsuda's soundtrack is one of the most praised of the PS1 era.",
+     "Disc 1 has some of the best-paced storytelling of any JRPG of its time."
+    ],
+    "cons": [
+     "Much of disc 2 is told as narration over stills, so the second half plays more like reading than playing (https://en.wikipedia.org/wiki/Xenogears).",
+     "Jumping puzzles in 3D with a rotating camera are awkward, especially the Babel Tower climb.",
+     "Gear battles are slow and shallow next to the on-foot combat.",
+     "Low-resolution sprites on 3D maps look rough on a modern television."
+    ],
+    "versions": [
+     {
+      "name": "Xenogears (PS1 Classic on PS3 / PS Vita)",
+      "platforms": [
+       "PS3",
+       "PS Vita",
+       "PSP"
+      ],
+      "best": true,
+      "pros": [
+       "Cheap and legal: $9.99 at its North American launch (https://www.playstationlifestyle.net/?p=135866).",
+       "Still buyable on PS3 and PS Vita after Sony reversed its 2021 plan to close those stores (https://www.rpgsite.net/news/10902-all-the-exclusive-rpgs-available-on-playstation-network-for-ps1-ps2-ps3-psp-and-vita).",
+       "Plays on a portable (Vita or PSP), which suits a 60-hour RPG.",
+       "No disc swapping."
+      ],
+      "cons": [
+       "Can only be bought from the console itself; the PlayStation web store no longer sells these games (https://www.rpgsite.net/news/10902-all-the-exclusive-rpgs-available-on-playstation-network-for-ps1-ps2-ps3-psp-and-vita).",
+       "The PSP store closed in July 2021, so a PSP can only download it if it was bought before (https://www.rpgsite.net/news/10902-all-the-exclusive-rpgs-available-on-playstation-network-for-ps1-ps2-ps3-psp-and-vita).",
+       "No new features: no speed-up, no rewind, no widescreen."
+      ],
+      "verdict": "The way to play Xenogears today, on a Vita for handheld play or a PS3 on a television.",
+      "avoid": null
+     },
+     {
+      "name": "Xenogears (PS1, disc)",
+      "platforms": [
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, playable on any PS1 or PS2 of the matching region (Japan February 1998, North America October 1998) (https://en.wikipedia.org/wiki/Xenogears).",
+       "No account or store needed."
+      ],
+      "cons": [
+       "Never released in Europe, so PAL consoles cannot run it without modification (https://en.wikipedia.org/wiki/Xenogears).",
+       "Two discs, and copies of a 1998 Square RPG are expensive and fragile on the used market."
+      ],
+      "verdict": "For collectors and anyone with a North American PS1 or PS2; otherwise the PS1 Classic plays the same for far less.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Learn Deathblows outside boss and Gear fights by working through button combinations that do not end in the X button, which would trigger a Deathblow early; you can master them before they are listed as available (https://gameplay.tips/guides/10802-xenogears.html).",
+     "Buy the Ether Doubler from the item shop in Nisan as soon as you can afford it; it is only sold there, early, and doubles a character's Ether power (https://gameplay.tips/guides/10802-xenogears.html).",
+     "Buy three Tank Guards when they first appear in a shop: they disappear from every shop later (https://gameplay.tips/guides/10802-xenogears.html).",
+     "Kill bosses that self-destruct before they blow up: they drop better items, and one of them leaves the Trader Card, which raises rare drop rates (https://gameplay.tips/guides/10802-xenogears.html)."
+    ],
+    "fun_facts": [
+     "Translator Richard Honeywood said the religious references were the hardest part of the localisation, and the game's premise of killing God had to be adjusted for the North American release (https://en.wikipedia.org/wiki/Xenogears).",
+     "Xenogears shipped 1.19 million copies by March 2003: 910,000 in Japan and 280,000 abroad (https://en.wikipedia.org/wiki/Xenogears)."
+    ],
+    "requires": "A PS3 or PS Vita to buy the PS1 Classic, or a North American or Japanese PS1 or PS2 for the disc."
+   },
+   {
+    "game_id": 1227,
+    "best": {
+     "name": "Xenosaga Episode I (PS2, North America)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Xenosaga Episode I: Der Wille zur Macht is Takahashi's first game at Monolith Soft, the studio he founded after leaving Square, and a spiritual successor to Xenogears rather than a sequel. It follows Shion Uzuki, an engineer at Vector Industries, and KOS-MOS, the combat android she helped build, as their ship is attacked by the Gnosis and they fall in with the cyborg Ziggy and MOMO, a girl-like Realian who carries data everyone wants. Combat is turn-based with Action Points, Boost and mecha called A.G.W.S., and the game is known for very long cutscenes, which some reviewers loved and others found excessive (https://en.wikipedia.org/wiki/Xenosaga_1). It came out on PS2 in Japan in February 2002 and North America in February 2003 (https://xenoserieswiki.org/wiki/Xenosaga_Episode_I). Europe never got it: Episode II is the only Xenosaga game released there (https://en.wikipedia.org/wiki/Xenosaga_2). There are three versions. The North American release keeps the blood, religious references and adult language, but tones down the erotic elements of one scene between Albedo and MOMO (https://en.wikipedia.org/wiki/Xenosaga_1). Xenosaga Episode I Reloaded, released only in Japan in November 2003, adds English voice acting with Japanese subtitles, restores and adds some scenes including that Albedo and MOMO scene, gives KOS-MOS and MOMO new costumes, adds a theater mode for cutscenes after one clear, and came with a DVD trailer for Episode II (https://classic.rpgfan.com/news/2003/1740.html, https://xenoserieswiki.org/wiki/Xenosaga_Episode_I). Its menus and text are in Japanese, so it only helps readers who can read Japanese. The third version is Xenosaga I & II on DS (March 2006, Japan only), a retelling of the first two episodes with smaller dungeons, a grid-based battle system and visual-novel cutscenes, which restores story material cut from the PS2 games; RPGFan called it a decent but stripped-down retelling and said the PS2 games remain the definitive way to play (https://en.wikipedia.org/wiki/Xenosaga_2, https://www.rpgfan.com/review/xenosaga-i-ii/). The North American PS2 disc is the only full version in English, so it is the pick; it needs a North American PS2 or a PS3 that plays PS2 discs.",
+    "pros": [
+     "KOS-MOS, Shion and MOMO anchor a science-fiction story full of ideas about humanity, memory and artificial life.",
+     "The Boost system and Action Points let you chain characters' turns and plan combos.",
+     "Lavish cutscenes, many of them fully voiced, were among the most ambitious on PS2.",
+     "Yasunori Mitsuda returns as composer, with a far larger orchestral score than Xenogears had."
+    ],
+    "cons": [
+     "Cutscenes run long and often, which some reviewers found excessive (https://en.wikipedia.org/wiki/Xenosaga_1).",
+     "Battles are slow, with long animations and frequent menus.",
+     "The game ends at a natural pause in a six-part plan that was later cut to three, so much of its setup is resolved only in Episodes II and III."
+    ],
+    "versions": [
+     {
+      "name": "Xenosaga Episode I (PS2, North America)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The only complete version with English text and voices.",
+       "Keeps the blood, religious themes and adult language of the Japanese original (https://en.wikipedia.org/wiki/Xenosaga_1)."
+      ],
+      "cons": [
+       "Tones down the erotic elements of one scene between Albedo and MOMO (https://en.wikipedia.org/wiki/Xenosaga_1).",
+       "Lacks the alternate costumes, theater mode and added scenes of the Japanese Reloaded edition (https://classic.rpgfan.com/news/2003/1740.html).",
+       "Never sold in Europe, so it needs an NTSC-U PS2 or a backward-compatible PS3 (https://en.wikipedia.org/wiki/Xenosaga_2)."
+      ],
+      "verdict": "The version to play for anyone who does not read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Xenosaga Episode I Reloaded (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "English voice acting over Japanese subtitles (https://classic.rpgfan.com/news/2003/1740.html).",
+       "Changed and added scenes, including the uncut Albedo and MOMO scene (https://classic.rpgfan.com/news/2003/1740.html).",
+       "New costumes for KOS-MOS and MOMO, a theater mode for cutscenes after the first clear, and an Episode II trailer DVD (https://classic.rpgfan.com/news/2003/1740.html, https://xenoserieswiki.org/wiki/Xenosaga_Episode_I)."
+      ],
+      "cons": [
+       "All text and menus are Japanese.",
+       "Needs a Japanese PS2 or a modified console."
+      ],
+      "verdict": "For collectors and readers of Japanese who want the most complete PS2 version.",
+      "avoid": null
+     },
+     {
+      "name": "Xenosaga Episode I (PS2, Japan, 2002)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The original release, with Japanese voices (https://xenoserieswiki.org/wiki/Xenosaga_Episode_I)."
+      ],
+      "cons": [
+       "Japanese only.",
+       "Superseded in Japan by Reloaded, which adds scenes and extras (https://classic.rpgfan.com/news/2003/1740.html)."
+      ],
+      "verdict": "Only for Japanese speakers who want the original voice cast; Reloaded is the better Japanese version otherwise.",
+      "avoid": null
+     },
+     {
+      "name": "Xenosaga I & II (DS, Japan)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Retells Episodes I and II in one game and restores story material cut from the PS2 releases (https://en.wikipedia.org/wiki/Xenosaga_2).",
+       "Free saving outside battle and smaller dungeons make it much shorter (https://www.rpgfan.com/review/xenosaga-i-ii/)."
+      ],
+      "cons": [
+       "Japan only, with no English release (https://en.wikipedia.org/wiki/Xenosaga_2).",
+       "Dungeons are much smaller and some are cut; cutscenes become visual-novel scenes (https://www.rpgfan.com/review/xenosaga-i-ii/).",
+       "RPGFan said the PS2 games remain the definitive experience (https://www.rpgfan.com/review/xenosaga-i-ii/)."
+      ],
+      "verdict": "A curiosity for Japanese-reading fans who have finished the PS2 games and want the restored scenes.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Watch the cutscenes in one sitting when you can: several run longer than a TV episode, and the game gives few natural break points inside them."
+    ],
+    "fun_facts": [
+     "Episode I topped the Japanese charts and passed a million copies worldwide by July 2003 (https://en.wikipedia.org/wiki/Xenosaga_1)."
+    ],
+    "requires": "An NTSC-U PS2 (or a PS3 model that plays PS2 discs). Never released in Europe."
+   },
+   {
+    "game_id": 25021,
+    "best": {
+     "name": "Xenosaga Freaks (PS2, Japan)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Xenosaga Freaks is a Japan-only supplementary disc released in April 2004, between Episodes I and II. It contains a comic visual novel with the cast, a puzzle minigame called XenoPittan, a dictionary of the series' terminology and a playable demo of Episode II (https://en.wikipedia.org/wiki/Xenosaga_1). It was never translated, has no story that matters to the main games, and its glossary is replaced by the in-game databases of the later episodes (https://en.wikipedia.org/wiki/Xenosaga_Episode_III). It had one release.",
+    "pros": [
+     "A light-hearted look at the cast between two very serious games."
+    ],
+    "cons": [
+     "Japanese only, and mostly text.",
+     "A demo and a glossary at heart, not a full game."
+    ],
+    "versions": [
+     {
+      "name": "Xenosaga Freaks (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; for Japanese-reading collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": "A Japan-only extras disc with no story content the main games need.",
+    "requires": "A Japanese PS2 and the ability to read Japanese."
+   },
+   {
+    "game_id": 1228,
+    "best": {
+     "name": "Xenosaga Episode II (PS2, North America)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Xenosaga Episode II: Jenseits von Gut und Bose picks up straight after Episode I and moves the focus to Jr. and his twisted brother Albedo, and to the planet Second Miltia. It was made under a new team: Takahashi stepped down as director, Koh Arai took over, the planned six-part series became a trilogy, the battle system was reworked after complaints that Episode I's was too complicated, and the characters were redrawn in a more realistic style (https://en.wikipedia.org/wiki/Xenosaga_2). Combat now centres on hitting enemy weak zones and building combos through stocked turns, and character growth was simplified, with no money to spend; critics praised the characters and visuals but criticised the long, complicated story, the slower battles and the replaced English voices, and Metacritic sits at 73 (https://en.wikipedia.org/wiki/Xenosaga_2). It came out in Japan in June 2004, North America in February 2005 and Europe in November 2005 (https://xenoserieswiki.org/wiki/Xenosaga_Episode_II). The English versions add three optional superbosses, Mikumari, Baal Zebul and Phobos Rigas, and rename some details: the Pope becomes the Patriarch, and the gun Albedo uses in one scene becomes an energy ball (https://xenoserieswiki.org/wiki/Xenosaga_Episode_II). The European release was the series' only one in that region; a Special Edition came with a movie DVD covering the events leading up to Episode II, because Europe never got Episode I (https://en.wikipedia.org/wiki/Xenosaga_2). The Japan-only DS game Xenosaga I & II also retells this episode with restored story (https://en.wikipedia.org/wiki/Xenosaga_2, https://www.rpgfan.com/review/xenosaga-i-ii/). The North American disc is the pick because it pairs with the only English releases of Episodes I and III on the same region of console; European players without access to Episode I should choose the PAL Special Edition for its recap DVD.",
+    "pros": [
+     "Jr., Albedo and Gaignun's story is the emotional core of the trilogy.",
+     "Sharper, more realistic character models than Episode I.",
+     "Three extra superbosses in the English versions (https://xenoserieswiki.org/wiki/Xenosaga_Episode_II)."
+    ],
+    "cons": [
+     "Battles are slow: you often spend turns stocking up before you can do real damage, and character growth was simplified (https://en.wikipedia.org/wiki/Xenosaga_2).",
+     "No money and few shops, which critics singled out (https://en.wikipedia.org/wiki/Xenosaga_2).",
+     "A new English voice cast replaced several Episode I actors, which IGN disliked (https://en.wikipedia.org/wiki/Xenosaga_2).",
+     "Story cut down when the series shrank to three episodes, so it moves fast through ideas Episode I set up slowly (https://en.wikipedia.org/wiki/Xenosaga_2)."
+    ],
+    "versions": [
+     {
+      "name": "Xenosaga Episode II (PS2, North America)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "English text and voices, plus the three superbosses added for the English release (https://xenoserieswiki.org/wiki/Xenosaga_Episode_II).",
+       "Plays on the same NTSC-U console as the only English releases of Episodes I and III."
+      ],
+      "cons": [
+       "No recap of Episode I in the box, unlike the European Special Edition."
+      ],
+      "verdict": "The version to play when following the trilogy in order on one console.",
+      "avoid": null
+     },
+     {
+      "name": "Xenosaga Episode II (PS2, Europe)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "The only Xenosaga game released in Europe, so it runs on PAL consoles (https://en.wikipedia.org/wiki/Xenosaga_2).",
+       "The Special Edition includes a movie DVD that covers the events leading up to Episode II, the only official way to catch up on Episode I in Europe (https://en.wikipedia.org/wiki/Xenosaga_2).",
+       "Same English content as the North American release, including the extra superbosses (https://xenoserieswiki.org/wiki/Xenosaga_Episode_II)."
+      ],
+      "cons": [
+       "Released in November 2005, nine months after North America (https://xenoserieswiki.org/wiki/Xenosaga_Episode_II).",
+       "Episodes I and III never came out in Europe, so the trilogy cannot be finished on a PAL console (https://en.wikipedia.org/wiki/Xenosaga_2, https://en.wikipedia.org/wiki/Xenosaga_Episode_III)."
+      ],
+      "verdict": "For PAL players without access to Episode I: the recap DVD in the Special Edition makes the story followable.",
+      "avoid": null
+     },
+     {
+      "name": "Xenosaga Episode II (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Japanese voice cast (https://xenoserieswiki.org/wiki/Xenosaga_Episode_II).",
+       "Released eight months before the English versions."
+      ],
+      "cons": [
+       "Lacks the three superbosses added for the English release (https://xenoserieswiki.org/wiki/Xenosaga_Episode_II).",
+       "Japanese only."
+      ],
+      "verdict": "Only for players who want the Japanese voices and can read Japanese.",
+      "avoid": null
+     },
+     {
+      "name": "Xenosaga I & II (DS, Japan)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Retells Episode II with restored story material, including an opening that never appeared on PS2 (https://en.wikipedia.org/wiki/Xenosaga_2, https://www.rpgfan.com/review/xenosaga-i-ii/)."
+      ],
+      "cons": [
+       "Japan only, with much smaller dungeons (https://www.rpgfan.com/review/xenosaga-i-ii/).",
+       "Not a replacement for the full PS2 game."
+      ],
+      "verdict": "For Japanese-reading fans curious about the restored material.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The battle system rewards stocking turns and then chaining several characters' attacks into a weak zone; fighting turn by turn without stocking makes every fight much longer (https://en.wikipedia.org/wiki/Xenosaga_2)."
+    ],
+    "requires": "An NTSC-U or PAL PS2 depending on the version (or a PS3 model that plays PS2 discs)."
+   },
+   {
+    "game_id": 1229,
+    "best": {
+     "name": "Xenosaga Episode III (PS2, North America)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Xenosaga Episode III: Also sprach Zarathustra concludes Shion's story and the trilogy, a year after Episode II, with Shion having left Vector after learning what the company is hiding. Its battles are the best of the three: turn-based with three party members, a Break gauge on both sides that stuns a character for two turns when it fills, and Boost to act twice or use a special attack (https://en.wikipedia.org/wiki/Xenosaga_Episode_III). An in-game database fills in as you play, with entries on the terminology, characters and the events of the earlier episodes; critics found the story a satisfying conclusion but long-winded, and said following it required too much reference to that database (https://en.wikipedia.org/wiki/Xenosaga_Episode_III). Metacritic is 81 (https://en.wikipedia.org/wiki/Xenosaga_Episode_III). It came out in Japan in July 2006 and North America in August 2006, and unlike Episode II never reached Europe (https://en.wikipedia.org/wiki/Xenosaga_Episode_III). It has never been re-released (https://en.wikipedia.org/wiki/Xenosaga_Episode_III). The North American disc is the only English version and the pick.",
+    "pros": [
+     "The Break system makes battles faster and more tactical than in Episodes I and II (https://en.wikipedia.org/wiki/Xenosaga_Episode_III).",
+     "Ties up the trilogy's threads and gives Shion and KOS-MOS a full ending.",
+     "The in-game database summarises the first two episodes for anyone who needs a refresher (https://en.wikipedia.org/wiki/Xenosaga_Episode_III)."
+    ],
+    "cons": [
+     "Long-winded storytelling that often sends you to the database to follow it (https://en.wikipedia.org/wiki/Xenosaga_Episode_III).",
+     "Makes little sense without Episodes I and II, and Europe never got either Episode I or III."
+    ],
+    "versions": [
+     {
+      "name": "Xenosaga Episode III (PS2, North America)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "The only English version.",
+       "Released less than two months after Japan (https://en.wikipedia.org/wiki/Xenosaga_Episode_III)."
+      ],
+      "cons": [
+       "No European release, so it needs an NTSC-U console (https://en.wikipedia.org/wiki/Xenosaga_Episode_III)."
+      ],
+      "verdict": "The version to play to finish the trilogy.",
+      "avoid": null
+     },
+     {
+      "name": "Xenosaga Episode III (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Japanese voice cast."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "Only for players who read Japanese and want the original voices.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Read the database entries on Episodes I and II before starting if it has been a while since the earlier games; the story assumes you remember them (https://en.wikipedia.org/wiki/Xenosaga_Episode_III)."
+    ],
+    "requires": "An NTSC-U PS2 (or a PS3 model that plays PS2 discs). Never released in Europe."
+   },
+   {
+    "game_id": 2364,
+    "best": {
+     "name": "Xenoblade Chronicles: Definitive Edition, Nintendo Switch 2 Edition (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Xenoblade Chronicles takes place on the bodies of two giant, long-dead titans, the Bionis and the Mechonis, and follows Shulk, a young researcher who can wield the Monado, a sword that shows him visions of the future, after the machine Mechon attack his colony. Its combat runs in real time: characters auto-attack and you pick Arts from a palette, timing them around positions, enemy aggro and the visions that warn of a deadly attack. The world is huge, with hundreds of side quests and an affinity system that links party members and towns. It has five versions. The Wii original came out in Japan in June 2010, Europe in August 2011 and North America in April 2012, sold there only through Nintendo's online store and GameStop; it was also re-released on the Wii U eShop in 2015 and 2016 (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)). Xenoblade Chronicles 3D (April 2015) was the first game exclusive to the New 3DS: Nintendo Life found only minor visual losses and a frame rate comparable to the Wii, added stereoscopic 3D, a model viewer and music player, but noted the Japanese voice track was missing and called the Wii version still the best option at the time (https://www.nintendolife.com/reviews/new-3ds/xenoblade_chronicles_3d). The Definitive Edition on Switch (May 2020) remakes the character models and visuals in the style of Xenoblade 2, remasters the music, updates the interface and quality-of-life features, and adds Future Connected, an epilogue set a year later on the Bionis's Shoulder (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)). Its weak point was resolution: Digital Foundry measured 540p to 720p docked and 378p to 540p handheld (https://nintendolife.com/news/2020/05/video_digital_foundry_delivers_its_verdict_on_xenoblade_chronicles_definitive_edition). The Nintendo Switch 2 Edition (June 2026, a $9.99 upgrade for Switch owners) targets 60fps in 4K docked and 1080p handheld, adds the Ether Jet vehicle with races and rewards, and fully voices the Heart-to-Heart scenes (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced, https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)). RPG Site found the frame rate jumping between 60 and 30 in busy areas and handheld image quality softer than hoped, but would still pick it docked over the Switch version (https://www.rpgsite.net/feature/20624-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-upgrade-review-impressions-visuals-frame-rate-performance). The Switch 2 Edition is the best version; on an original Switch the Definitive Edition is the clear pick, and the Wii and 3DS versions only make sense for nostalgia or the old-style art.",
+    "pros": [
+     "A world built on two giant bodies, with views that show where you will eventually go, and exploration rewarded with experience.",
+     "Visions of the future turn battles into a race to change an outcome you have already seen.",
+     "Hundreds of side quests that rebuild Colony 6 and link the people of each town through the affinity chart.",
+     "The soundtrack, especially the field themes, became a series trademark."
+    ],
+    "cons": [
+     "Many side quests are simple fetch and kill tasks, and some expire at story points with little warning (https://www.rpgsite.net/feature/9775-xenoblade-chronicles-missables-list-dont-miss-a-thing-with-our-checklist).",
+     "The final third relies heavily on long mechanical corridors.",
+     "Arts cap at level 4 until you buy or find manuals, which the game explains poorly (https://gamespot.com/articles/xenoblade-chronicles-7-essential-tips-and-things-t/1100-6477849/)."
+    ],
+    "versions": [
+     {
+      "name": "Xenoblade Chronicles: Definitive Edition, Nintendo Switch 2 Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Targets 60fps with 4K output docked and 1080p handheld (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced).",
+       "Adds the Ether Jet, races with rewards, Ether Jet equipment and fully voiced Heart-to-Heart scenes (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced, https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)).",
+       "Includes Future Connected and everything else in the Definitive Edition; a $9.99 upgrade for owners of the Switch version (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced).",
+       "Loads faster than the Switch version, for example 6 to 7 seconds instead of 10 to load a save (https://www.rpgsite.net/feature/20624-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-upgrade-review-impressions-visuals-frame-rate-performance)."
+      ],
+      "cons": [
+       "The frame rate jumps between 60 and 30 because of v-sync, with drops in places such as the Eryth Sea and in combat (https://www.rpgsite.net/feature/20624-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-upgrade-review-impressions-visuals-frame-rate-performance).",
+       "Handheld image is softer than in Xenoblade X's Switch 2 Edition, and upscaling struggles when moving fast on the Ether Jet (https://www.rpgsite.net/feature/20624-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-upgrade-review-impressions-visuals-frame-rate-performance)."
+      ],
+      "verdict": "The version to play on a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Xenoblade Chronicles: Definitive Edition (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "New character models, remastered music, updated interface and quality-of-life features over the Wii game (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)).",
+       "Adds Future Connected, a new epilogue with Melia (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)).",
+       "Runs more stably on a Switch 2 through backward compatibility, with slightly faster loading (https://www.rpgsite.net/feature/17824-xenoblade-chronicles-switch-2-upgraded-performance-load-times-backward-compatibility-torna-3-x-definitive-edition-input-lag)."
+      ],
+      "cons": [
+       "Low resolution: 540p to 720p docked and 378p to 540p handheld, which Digital Foundry called poor but tolerable (https://nintendolife.com/news/2020/05/video_digital_foundry_delivers_its_verdict_on_xenoblade_chronicles_definitive_edition).",
+       "Lacks the Switch 2 Edition's 60fps mode, Ether Jet and voiced Heart-to-Hearts."
+      ],
+      "verdict": "The pick on an original Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Xenoblade Chronicles (Wii)",
+      "platforms": [
+       "Wii",
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The original art direction and character models, which some prefer to the remake's.",
+       "Also sold on the Wii U eShop in Europe in 2015 and North America in 2016 (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game))."
+      ],
+      "cons": [
+       "North American discs were sold only through Nintendo's store and GameStop and are uncommon (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)).",
+       "480p output looks blurry on modern televisions.",
+       "No Future Connected and none of the Definitive Edition's interface or quality-of-life changes."
+      ],
+      "verdict": "For players who want the 2010 game as it was; the Wii U eShop release was the convenient way to get it.",
+      "avoid": null
+     },
+     {
+      "name": "Xenoblade Chronicles 3D (3DS)",
+      "platforms": [
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "The full game on a handheld, with only minor visual losses and a frame rate comparable to the Wii in Nintendo Life's review (https://www.nintendolife.com/reviews/new-3ds/xenoblade_chronicles_3d).",
+       "Adds stereoscopic 3D, a collection of character models and music, and Shulk amiibo support (https://www.nintendolife.com/reviews/new-3ds/xenoblade_chronicles_3d)."
+      ],
+      "cons": [
+       "Runs only on New 3DS and New 2DS consoles (https://www.nintendolife.com/reviews/new-3ds/xenoblade_chronicles_3d).",
+       "Japanese voice track missing at launch (https://www.nintendolife.com/reviews/new-3ds/xenoblade_chronicles_3d).",
+       "Tiny, low-resolution screen for a game built on huge vistas; superseded by the Definitive Edition."
+      ],
+      "verdict": "Only for New 3DS owners with no Switch; the Definitive Edition replaces it in every way.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The game has four points of no return that close off areas and their quests: the move from the Refugee Camp to Colony 6, the Jade Face fight at the end of Mechonis Field, the boss at the Meyneth shrine in Agniratha, and the Mechonis Core fight; finish timed (stopwatch) quests before each one (https://www.rpgsite.net/feature/9775-xenoblade-chronicles-missables-list-dont-miss-a-thing-with-our-checklist).",
+     "Choose Spirits Raised over Imaginations Tempered when the choice comes up: it gives more Colony 6 affinity (https://www.rpgsite.net/feature/9775-xenoblade-chronicles-missables-list-dont-miss-a-thing-with-our-checklist).",
+     "Buy Art Manuals from vendors: Arts stop at level 4 without the Intermediate manual and level 7 without the Advanced one (https://gamespot.com/articles/xenoblade-chronicles-7-essential-tips-and-things-t/1100-6477849/).",
+     "Use Affinity Coins to link skills between party members, and register blue collectibles in the Collectopaedia for rewards (https://gamespot.com/articles/xenoblade-chronicles-7-essential-tips-and-things-t/1100-6477849/)."
+    ],
+    "fun_facts": [
+     "The Definitive Edition sold 1.52 million copies by December 2020, many times the Wii version's Japanese total of almost 200,000 by the end of 2013 (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 2366,
+    "best": {
+     "name": "Xenoblade Chronicles X: Definitive Edition, Nintendo Switch 2 Edition (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Xenoblade Chronicles X is a standalone story: Earth is destroyed in an alien war, and the survivors of the colony ship White Whale crash on the planet Mira and build New Los Angeles. You play a silent custom avatar who joins BLADE, the city's defence force, explores five vast continents, plants data probes for money and resources, and eventually pilots transforming mechs called Skells that can fly. The main story is told in chapters gated behind affinity missions and exploration, and the game ended on a cliffhanger. It came out on Wii U in Japan in April 2015 and the West in December 2015, where Nintendo removed Lin's bikini outfit and the breast-size slider for female avatars and gave Lin an older-sounding voice (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X). The Wii U offered optional data packs to speed up loading while flying (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X). The Definitive Edition (Switch, 20 March 2025) raises the resolution from 720p to a dynamic resolution that reaches 1080p, redraws faces and models, adds a continuation of the story with a new area and two new party members, lets you change party members anywhere, levels inactive characters, raises the level cap and adds a Quick Art system to skip cooldowns (https://nintendolife.com/news/2025/03/digital-foundry-analyses-the-tech-in-xenoblade-chronicles-x-for-switch, https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X, https://rpgsite.net/review/17032-xenoblade-chronicles-x-definitive-edition-review). It also removes BLADE levels and the field skills that opened some treasure chests (https://rpgsite.net/review/17032-xenoblade-chronicles-x-definitive-edition-review). Digital Foundry called the port a huge success, though pop-in and poor texture filtering remain (https://nintendolife.com/news/2025/03/digital-foundry-analyses-the-tech-in-xenoblade-chronicles-x-for-switch). The Nintendo Switch 2 Edition (19 February 2026, a $4.99 upgrade) targets 60fps instead of 30 and loads faster, with a sharper image in handheld than docked (https://www.rpgsite.net/feature/19678-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-impressions-upgrade-comparisons-more). It is the best version; the Switch Definitive Edition is next, and the Wii U original only matters for the uncut Japanese content.",
+    "pros": [
+     "Mira is one of the biggest and most varied open worlds of its generation, and every continent is reachable on foot from the start.",
+     "Skells, especially once they can fly, change how you see the whole planet.",
+     "The probe network gives exploration a purpose: each probe earns money and resources.",
+     "The Definitive Edition finally continues the cliffhanger ending."
+    ],
+    "cons": [
+     "The silent custom avatar makes the main story feel distant next to the other Xenoblade games.",
+     "Story chapters are gated behind affinity missions and exploration targets.",
+     "Systems are explained badly, with dense menus for Skells, probes and gear.",
+     "Heavy pop-in in New Los Angeles even on Switch (https://nintendolife.com/news/2025/03/digital-foundry-analyses-the-tech-in-xenoblade-chronicles-x-for-switch)."
+    ],
+    "versions": [
+     {
+      "name": "Xenoblade Chronicles X: Definitive Edition, Nintendo Switch 2 Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Targets 60fps, a major improvement in responsiveness over the 30fps Switch version (https://www.rpgsite.net/feature/19678-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-impressions-upgrade-comparisons-more).",
+       "Faster loading: 4 to 5 seconds to the title screen instead of 9 to 10 (https://www.rpgsite.net/feature/19678-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-impressions-upgrade-comparisons-more).",
+       "A $4.99 upgrade for Switch owners; physical version from 16 April 2026 (https://www.rpgsite.net/feature/19678-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-impressions-upgrade-comparisons-more)."
+      ],
+      "cons": [
+       "Docked resolution gain is smaller than the \"up to 4K\" marketing suggested, with poor anti-aliasing and texture filtering (https://www.rpgsite.net/feature/19678-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-impressions-upgrade-comparisons-more).",
+       "Handheld image is unstable in motion because of upscaling (https://www.rpgsite.net/feature/19678-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-impressions-upgrade-comparisons-more)."
+      ],
+      "verdict": "The version to play on a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Xenoblade Chronicles X: Definitive Edition (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Dynamic resolution up to 1080p instead of the Wii U's 720p, with more detail in New Los Angeles and redrawn faces (https://nintendolife.com/news/2025/03/digital-foundry-analyses-the-tech-in-xenoblade-chronicles-x-for-switch).",
+       "New story continuation with a new area and two new companions, Neilnail and Liesel (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X, https://rpgsite.net/review/17032-xenoblade-chronicles-x-definitive-edition-review).",
+       "Change party members anywhere, inactive characters level up, and new tutorials (https://rpgsite.net/review/17032-xenoblade-chronicles-x-definitive-edition-review).",
+       "Runs better on a Switch 2 through backward compatibility (https://www.rpgsite.net/feature/17824-xenoblade-chronicles-switch-2-upgraded-performance-load-times-backward-compatibility-torna-3-x-definitive-edition-input-lag)."
+      ],
+      "cons": [
+       "Still 30fps with dips (https://nintendolife.com/news/2025/03/digital-foundry-analyses-the-tech-in-xenoblade-chronicles-x-for-switch).",
+       "Removes BLADE levels and the field skills that opened some chests (https://rpgsite.net/review/17032-xenoblade-chronicles-x-definitive-edition-review).",
+       "The Quick Art system can upset the combat balance (https://rpgsite.net/review/17032-xenoblade-chronicles-x-definitive-edition-review)."
+      ],
+      "verdict": "The pick on an original Switch.",
+      "avoid": null
+     },
+     {
+      "name": "Xenoblade Chronicles X (Wii U)",
+      "platforms": [
+       "Wii U"
+      ],
+      "best": false,
+      "pros": [
+       "The Japanese release keeps Lin's bikini outfit and the avatar body slider cut from the Western version (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X).",
+       "BLADE levels and field skills, cut from the Definitive Edition, are still there."
+      ],
+      "cons": [
+       "Maximum 720p (https://nintendolife.com/news/2025/03/digital-foundry-analyses-the-tech-in-xenoblade-chronicles-x-for-switch).",
+       "No new story chapter, so it still ends on the cliffhanger.",
+       "Western versions cut Lin's bikini and the body slider (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X).",
+       "Loading while flying depends on optional data packs installed to storage (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X)."
+      ],
+      "verdict": "Only for those who want the original release; the Definitive Edition replaces it.",
+      "avoid": "The Definitive Edition adds the story conclusion and runs better; there is no reason to start on Wii U today."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Do not rush to the Skell licence: take on affinity missions as they appear, since they add party members and carry much of the world-building (https://www.nintendolife.com/guides/xenoblade-chronicles-x-definitive-edition-walkthrough-and-beginners-tips).",
+     "Plant data probes early: they produce a steady income of money and Miranium, which pays for Skells and their repairs (https://www.nintendolife.com/guides/xenoblade-chronicles-x-definitive-edition-walkthrough-and-beginners-tips).",
+     "Time of day can be changed from the menu in the Definitive Edition, and some monsters and quests only appear at certain hours (https://www.nintendolife.com/guides/xenoblade-chronicles-x-definitive-edition-walkthrough-and-beginners-tips, https://rpgsite.net/review/17032-xenoblade-chronicles-x-definitive-edition-review)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 26766,
+    "best": {
+     "name": "Xenoblade Chronicles 2, Nintendo Switch 2 Edition (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Xenoblade Chronicles 2 is set in Alrest, a sea of clouds where people live on the backs of living titans that are slowly dying. Rex, a young salvager, becomes the Driver of Pyra, a legendary Blade, and sets out to find Elysium at the top of the World Tree. Its battles build on the first game's: Drivers attack while Blades provide weapons and elemental specials that chain into Blade Combos and finally Chain Attacks, and you collect extra Blades at random from Core Crystals. It came out on Switch in December 2017 and was notorious for blurry handheld play, about 360p (https://nintendoeverything.com/xenoblade-chronicles-2-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution-switch-1-comparison/). On a Switch 2, the Switch version runs near 30fps more often, at the top of its dynamic resolution range, with faster loading (https://www.rpgsite.net/feature/17824-xenoblade-chronicles-switch-2-upgraded-performance-load-times-backward-compatibility-torna-3-x-definitive-edition-input-lag). The Nintendo Switch 2 Edition (digital 30 July 2026, physical 1 October 2026) targets 60fps docked and handheld; Digital Foundry measured about 720p internal docked with temporal upscaling and about 468p handheld instead of 368p, with handheld image quality better than the original's docked mode (https://www.nintendolife.com/news/2026/08/video-digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-2-on-switch-2). It also adds a new rare Blade with its own quest, a new action battle mode in which you control Blades on mercenary missions, and new outfits for Pyra and Mythra (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced). RPG Site found the 60fps not locked, with short drops to 30, and noted shimmering, but would not go back to the Switch version (https://www.rpgsite.net/feature/20994-xenoblade-chronicles-2-nintendo-switch-2-edition-impressions-upgrade-comparisons-boost-mode-and-more). The Switch 2 Edition is the pick; on an original Switch the base game is the only option.",
+    "pros": [
+     "The battle system, once Blade Combos and Chain Attacks click, is the deepest in the series up to that point.",
+     "Titans with their own cultures, from the Mor Ardain empire to the Leftherian Archipelago.",
+     "A warm, hopeful story with a strong cast, especially Rex, Pyra, Mythra and Morag.",
+     "Yasunori Mitsuda and ACE's soundtrack."
+    ],
+    "cons": [
+     "Tutorials are poor, and the battle system is confusing for the first dozen hours.",
+     "Rare Blades come from random Core Crystals, and you can only move them between Drivers with limited Overdrive Protocols (https://www.nintendoworldreport.com/feature/46551/xenoblade-chronicles-2-tips-and-tricks).",
+     "Some areas are locked behind field skills that only specific Blades have, so you backtrack once you get them.",
+     "The tone swings between serious drama and broad anime comedy and fan service."
+    ],
+    "versions": [
+     {
+      "name": "Xenoblade Chronicles 2, Nintendo Switch 2 Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Targets 60fps docked and handheld (https://www.nintendolife.com/news/2026/08/video-digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-2-on-switch-2).",
+       "About 720p internal docked and 468p handheld with upscaling, sharper than the Switch original in both modes (https://www.nintendolife.com/news/2026/08/video-digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-2-on-switch-2, https://nintendoeverything.com/xenoblade-chronicles-2-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution-switch-1-comparison/).",
+       "A new rare Blade and quest, a new action mode on mercenary missions, and new Pyra and Mythra outfits (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced).",
+       "Faster loading than the Switch version on Switch 1 (https://www.rpgsite.net/feature/20994-xenoblade-chronicles-2-nintendo-switch-2-edition-impressions-upgrade-comparisons-boost-mode-and-more)."
+      ],
+      "cons": [
+       "The frame rate is not locked and drops to 30 for a second or two when it cannot keep up (https://www.rpgsite.net/feature/20994-xenoblade-chronicles-2-nintendo-switch-2-edition-impressions-upgrade-comparisons-boost-mode-and-more).",
+       "Shimmering and pop-in remain (https://www.rpgsite.net/feature/20994-xenoblade-chronicles-2-nintendo-switch-2-edition-impressions-upgrade-comparisons-boost-mode-and-more)."
+      ],
+      "verdict": "The version to play on a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Xenoblade Chronicles 2 (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The only option on an original Switch, and cheaper second-hand.",
+       "On a Switch 2 through backward compatibility it hits 30fps more often and loads faster (https://www.rpgsite.net/feature/17824-xenoblade-chronicles-switch-2-upgraded-performance-load-times-backward-compatibility-torna-3-x-definitive-edition-input-lag)."
+      ],
+      "cons": [
+       "About 360p handheld with heavy sharpening, and 30fps with dips docked (https://nintendoeverything.com/xenoblade-chronicles-2-nintendo-switch-2-tech-analysis-including-frame-rate-and-resolution-switch-1-comparison/).",
+       "Lacks the Switch 2 Edition's new Blade, action mode and 60fps."
+      ],
+      "verdict": "The pick on an original Switch; play docked if possible.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "After unlocking a skill, check the Blade's Affinity Chart in the menu: the on-screen notice alone does not apply it (https://www.nintendoworldreport.com/feature/46551/xenoblade-chronicles-2-tips-and-tricks).",
+     "Mercenary missions open in Chapter 4 and let idle Blades level their affinity charts; Blades whose field skills match a mission finish it faster (https://www.nintendoworldreport.com/feature/46551/xenoblade-chronicles-2-tips-and-tricks).",
+     "Buy every item a shop sells to earn its Deed, which gives lasting bonuses such as faster walking or extra experience (https://www.nintendoworldreport.com/feature/46551/xenoblade-chronicles-2-tips-and-tricks).",
+     "Play the Tiger! Tiger! minigame to upgrade Poppi, Tora's Blade, into a strong tank (https://www.nintendoworldreport.com/feature/46551/xenoblade-chronicles-2-tips-and-tricks)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 103340,
+    "best": {
+     "name": "Torna ~ The Golden Country, Expansion Pass with Xenoblade Chronicles 2 (Switch 2)",
+     "platforms": [
+      "Switch 2",
+      "Switch"
+     ]
+    },
+    "why": "Torna ~ The Golden Country is a prequel to Xenoblade Chronicles 2, set about 500 years earlier, during the Aegis War that the main game keeps referring to. It follows Lora and her Blade Jin, with Addam, Mythra and Malos, on the titan of Torna. Its battles are a reworked version of the main game's: Drivers and Blades swap between vanguard and rear guard, switching heals some HP, and any elements can complete a Blade Combo (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review). It takes about 17 hours with most side quests (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review). It came out on 14 September 2018 as part of Xenoblade Chronicles 2's Expansion Pass, and on 21 September 2018 as a standalone physical game whose box included a code for the base game's other Expansion Pass items (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2:_Torna_~_The_Golden_Country). The story content is the same either way. On Switch 2, Expansion Pass owners get the enhancements through the paid Switch 2 Edition upgrade of the base game, while the standalone release received them in a free update on 30 July 2026 (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2:_Torna_~_The_Golden_Country). The Expansion Pass with the Switch 2 Edition of Xenoblade 2 is the pick, because it also includes the base game's extra quests, rare Blades and Challenge Mode and keeps everything in one place; the standalone version is the cheaper way to play only Torna.",
+    "pros": [
+     "Shows the war behind Xenoblade 2's story and gives Jin, Mythra and Malos real depth (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review).",
+     "Faster, more active battles with the vanguard and rear guard swap (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review).",
+     "A complete game in about 17 hours (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review)."
+    ],
+    "cons": [
+     "The story stops more than once until your Community reaches a threshold, which forces side quests (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review).",
+     "Same handheld resolution dips and slowdowns as Xenoblade 2 on an original Switch (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review).",
+     "Hits hardest after Xenoblade 2, since it is written around what that game reveals."
+    ],
+    "versions": [
+     {
+      "name": "Torna ~ The Golden Country, Expansion Pass with Xenoblade Chronicles 2 (Switch 2)",
+      "platforms": [
+       "Switch 2",
+       "Switch"
+      ],
+      "best": true,
+      "pros": [
+       "Also unlocks the base game's Helpful Items, New Quest, New Rare Blade and Challenge Mode packs (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2:_Torna_~_The_Golden_Country).",
+       "On Switch 2 it gets the enhancements through Xenoblade 2's Switch 2 Edition upgrade (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2:_Torna_~_The_Golden_Country)."
+      ],
+      "cons": [
+       "Needs Xenoblade Chronicles 2.",
+       "The Switch 2 enhancements require buying the base game's paid upgrade (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2:_Torna_~_The_Golden_Country)."
+      ],
+      "verdict": "For anyone playing Xenoblade 2: Torna and every other extra in one purchase.",
+      "avoid": null
+     },
+     {
+      "name": "Torna ~ The Golden Country, standalone (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "Sold on its own, physically from 21 September 2018, and the box included a code for the base game's Expansion Pass items (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2:_Torna_~_The_Golden_Country).",
+       "Got the Switch 2 enhancements as a free update on 30 July 2026 (https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2:_Torna_~_The_Golden_Country)."
+      ],
+      "cons": [
+       "Separate from the Xenoblade 2 save and menus, so the extra Xenoblade 2 content still means owning the base game."
+      ],
+      "verdict": "For players who only want Torna, or a cheaper physical copy.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Do side quests as you go: several story points wait until the Community chart reaches a set level, and catching up later means a block of errands (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review).",
+     "Swap between vanguard and rear guard often: switching out heals some HP (https://rpgsite.net/review/7745-xenoblade-chronicles-2-torna-the-golden-country-review)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 191411,
+    "best": {
+     "name": "Xenoblade Chronicles 3, Nintendo Switch 2 Edition (Switch 2)",
+     "platforms": [
+      "Switch 2"
+     ]
+    },
+    "why": "Xenoblade Chronicles 3 is set in Aionios, a world where the nations of Keves and Agnus send soldiers who live only ten years into an endless war, powered by the life force of the fallen. Noah and Mio, soldiers from opposite sides, become the Ouroboros and set out to break the cycle. Six party members fight at once, plus a guest Hero, and each can change class to learn the others' skills (https://gamespot.com/articles/xenoblade-chronicles-3-tips-and-tricks/1100-6506178/). It ties together the worlds of the first two games, so its ending lands best after both. It came out on Switch on 29 July 2022 (https://www.rpgsite.net/review/15280-xenoblade-chronicles-3-future-redeemed-review). Its story expansion Future Redeemed, a prequel of about 20 hours with returning characters from Xenoblade 1 and 2, is sold only through the Expansion Pass (https://www.rpgsite.net/review/15280-xenoblade-chronicles-3-future-redeemed-review). On a Switch 2, the Switch version holds 30fps with almost no slowdown and loads faster, helped by a small Switch 2 patch (https://www.rpgsite.net/feature/17824-xenoblade-chronicles-switch-2-upgraded-performance-load-times-backward-compatibility-torna-3-x-definitive-edition-input-lag). The Nintendo Switch 2 Edition (3 December 2026) targets 60fps with 4K output docked, adds the Heroes' Vault wave-defence mode, a new Hero named Shimmer with her own quest and newly voiced scenes, and halves loading, from 20 to 21 seconds to 8 to 9 to load a save (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced, https://www.gematsu.com/2026/09/xenoblade-chronicles-3-nintendo-switch-2-edition-reveals-heroes-vault-mode-new-hero-shimmer, https://www.nintendo.com/en-gb/DLC/Xenoblade-Chronicles-3-Nintendo-Switch-2-Edition-Upgrade-Pack-3249750.html, https://www.rpgsite.net/feature/21826-xenoblade-chronicles-3-nintendo-switch-2-edition-review-vs-switch-1-impressions-comparison-upgrade). RPG Site found it the steadiest of the series' Switch 2 Editions, with fewer drops than Xenoblade 2, but noted shimmering from upscaling, no VRR and no 30fps quality mode (https://www.rpgsite.net/feature/21826-xenoblade-chronicles-3-nintendo-switch-2-edition-review-vs-switch-1-impressions-comparison-upgrade). It is the best version; on an original Switch the base game remains excellent.",
+    "pros": [
+     "The class system lets every character learn every role, so you build the party around your own plans.",
+     "A grim premise, soldiers with ten-year lives, carried through with a strong cast.",
+     "Connects the worlds of Xenoblade 1 and 2 and gives the series a finale.",
+     "Future Redeemed is one of the best expansions in the series, with a 9 from RPG Site (https://www.rpgsite.net/review/15280-xenoblade-chronicles-3-future-redeemed-review)."
+    ],
+    "cons": [
+     "Six-person battles on screen at once are hard to read for the first hours.",
+     "The middle of the story slows down with repetitive colony liberation.",
+     "Future Redeemed requires the Expansion Pass and spoils the whole trilogy (https://www.rpgsite.net/review/15280-xenoblade-chronicles-3-future-redeemed-review)."
+    ],
+    "versions": [
+     {
+      "name": "Xenoblade Chronicles 3, Nintendo Switch 2 Edition (Switch 2)",
+      "platforms": [
+       "Switch 2"
+      ],
+      "best": true,
+      "pros": [
+       "Targets 60fps with fewer drops than Xenoblade 2's Switch 2 Edition (https://www.rpgsite.net/feature/21826-xenoblade-chronicles-3-nintendo-switch-2-edition-review-vs-switch-1-impressions-comparison-upgrade).",
+       "Adds the Heroes' Vault mode and the new Hero Shimmer with her own quest (https://www.gematsu.com/2026/09/xenoblade-chronicles-3-nintendo-switch-2-edition-reveals-heroes-vault-mode-new-hero-shimmer, https://www.nintendo.com/en-gb/DLC/Xenoblade-Chronicles-3-Nintendo-Switch-2-Edition-Upgrade-Pack-3249750.html).",
+       "Loads a save in 8 to 9 seconds instead of 20 to 21, and DLC saves in 11 to 12 instead of 29 to 30 (https://www.rpgsite.net/feature/21826-xenoblade-chronicles-3-nintendo-switch-2-edition-review-vs-switch-1-impressions-comparison-upgrade).",
+       "Newly voiced event scenes (https://www.gematsu.com/2026/06/xenoblade-chronicles-series-nintendo-switch-2-editions-announced)."
+      ],
+      "cons": [
+       "Upscaling causes shimmering and artifacts, with no VRR and no 30fps quality mode (https://www.rpgsite.net/feature/21826-xenoblade-chronicles-3-nintendo-switch-2-edition-review-vs-switch-1-impressions-comparison-upgrade).",
+       "Heroes' Vault runs noticeably worse than the main game (https://www.rpgsite.net/feature/21826-xenoblade-chronicles-3-nintendo-switch-2-edition-review-vs-switch-1-impressions-comparison-upgrade).",
+       "A 27.5 GB upgrade download (https://www.nintendo.com/en-gb/DLC/Xenoblade-Chronicles-3-Nintendo-Switch-2-Edition-Upgrade-Pack-3249750.html)."
+      ],
+      "verdict": "The version to play on a Switch 2.",
+      "avoid": null
+     },
+     {
+      "name": "Xenoblade Chronicles 3 (Switch)",
+      "platforms": [
+       "Switch",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "The full game and Expansion Pass on any Switch.",
+       "On a Switch 2 it holds 30fps with almost no slowdown and loads faster, thanks to backward compatibility and a Switch 2 patch (https://www.rpgsite.net/feature/17824-xenoblade-chronicles-switch-2-upgraded-performance-load-times-backward-compatibility-torna-3-x-definitive-edition-input-lag)."
+      ],
+      "cons": [
+       "Frame rate dips and low handheld resolution on an original Switch.",
+       "Lacks Heroes' Vault, Shimmer and 60fps."
+      ],
+      "verdict": "The pick on an original Switch.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Hero quests (yellow markers) unlock new Heroes and their classes; do them when they appear, because each class you master gives skills the rest of the party can use (https://gamespot.com/articles/xenoblade-chronicles-3-tips-and-tricks/1100-6506178/).",
+     "Keep two Attackers, two Defenders and two Healers in the party; unbalanced parties make ordinary fights much harder (https://gamespot.com/articles/xenoblade-chronicles-3-tips-and-tricks/1100-6506178/).",
+     "Eat at each colony's canteen once to unlock its recipes, and keep a meal bonus active (https://gamespot.com/articles/xenoblade-chronicles-3-tips-and-tricks/1100-6506178/).",
+     "Play Future Redeemed only after finishing the main game: it builds on all three games' endings (https://www.rpgsite.net/review/15280-xenoblade-chronicles-3-future-redeemed-review)."
+    ],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "why": "The games in the order they came out, with the Japan-only Xenosaga Freaks left out.",
+    "preferred_why": "The three series do not share a story, so release order is really three blocks, each of which plays best in order. Xenogears first shows the themes Takahashi keeps returning to: giant machines, religion, artificial people and the origin of humanity. The Xenosaga trilogy retells those ideas in space, and its battle system improves sharply from Episode I's slow menus to Episode III's Break system. Xenoblade Chronicles then replaces menus with real-time Arts and an open world, X expands that world to a whole planet with flying mechs, Xenoblade 2 deepens combat with Blades and combos, Torna explains the war behind 2, and Xenoblade 3 brings back the worlds of 1 and 2 and is written for players who know both. Playing the older games first means the series' growing comfort, from free saving to party switching, feels like progress rather than a step back. X is standalone and can be moved anywhere in the Xenoblade block. The PS-era games are harder to get, so the newcomer order skips straight to Xenoblade.",
+    "games": [
+     {
+      "game_id": 1346,
+      "note": "PS1 Classic on PS3 or PS Vita"
+     },
+     {
+      "game_id": 1227,
+      "note": "North American PS2 disc"
+     },
+     {
+      "game_id": 1228,
+      "note": null
+     },
+     {
+      "game_id": 1229,
+      "note": null
+     },
+     {
+      "game_id": 2364,
+      "note": "Definitive Edition, ideally the Switch 2 Edition"
+     },
+     {
+      "game_id": 2366,
+      "note": "Definitive Edition; standalone story"
+     },
+     {
+      "game_id": 26766,
+      "note": null
+     },
+     {
+      "game_id": 103340,
+      "note": "After Xenoblade 2, though it is set 500 years earlier"
+     },
+     {
+      "game_id": 191411,
+      "note": "Future Redeemed after the main game"
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order by series",
+    "why": "Each series in its own internal order. Xenogears and Xenosaga are separate stories; in Xenoblade, Torna is set about 500 years before Xenoblade 2, and Xenoblade 3 follows both 1 and 2. X has no link to the others. Torna is listed before 2 by chronology, but it reveals less when played first and is best after 2.",
+    "games": [
+     {
+      "game_id": 1346,
+      "note": "Standalone"
+     },
+     {
+      "game_id": 1227,
+      "note": null
+     },
+     {
+      "game_id": 1228,
+      "note": null
+     },
+     {
+      "game_id": 1229,
+      "note": null
+     },
+     {
+      "game_id": 2364,
+      "note": "Future Connected after the main story"
+     },
+     {
+      "game_id": 103340,
+      "note": "Prequel to Xenoblade 2; better after it"
+     },
+     {
+      "game_id": 26766,
+      "note": null
+     },
+     {
+      "game_id": 191411,
+      "note": "Future Redeemed is a prequel, but play it last"
+     },
+     {
+      "game_id": 2366,
+      "note": "Standalone; any time"
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Xenoblade only",
+    "why": "For anyone without a PS2 or PS3: all five Xenoblade games are on Switch and Switch 2, in an order where each builds on the last. Xenogears and Xenosaga can come later as separate stories.",
+    "games": [
+     {
+      "game_id": 2364,
+      "note": "Definitive Edition"
+     },
+     {
+      "game_id": 26766,
+      "note": null
+     },
+     {
+      "game_id": 103340,
+      "note": null
+     },
+     {
+      "game_id": 191411,
+      "note": null
+     },
+     {
+      "game_id": 2366,
+      "note": "Standalone; between 1 and 2 also works"
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Every Xenoblade game runs better on a Switch 2 even without its Switch 2 Edition, with steadier frame rates and faster loading through backward compatibility (https://www.rpgsite.net/feature/17824-xenoblade-chronicles-switch-2-upgraded-performance-load-times-backward-compatibility-torna-3-x-definitive-edition-input-lag)."
+  ],
+  "fun_facts": [
+   "Xenogears began as a story pitch for Final Fantasy VII, which Square turned down as too dark and complicated for a fantasy (https://en.wikipedia.org/wiki/Xenogears)."
+  ],
+  "uncertain": [
+   "Whether Xenogears is sold on the European PlayStation Store as a PS1 Classic was not confirmed; the sources only cover the Japanese and North American releases. Whether it is on PS Plus Premium for PS4 and PS5 in any region was not found.",
+   "The Japanese release date of Xenosaga Episode I Reloaded is given as 6 November 2003 by RPGFan's 2003 news item and 20 November 2003 by Wikipedia (https://classic.rpgfan.com/news/2003/1740.html, https://en.wikipedia.org/wiki/Xenosaga_1); the guide says November 2003.",
+   "Whether the PAL release of Xenosaga Episode II has a 60Hz mode was not checked.",
+   "Whether the DS game Xenosaga I & II has a fan translation was not checked; no official English release exists.",
+   "The upgrade prices of the Xenoblade 2 and Xenoblade 3 Switch 2 Editions were not found; the Xenoblade 3 store page shows no price.",
+   "Whether the Xenoblade 3 Switch 2 Edition upgrade also enhances Future Redeemed is not stated on Nintendo's page; RPG Site's faster DLC save loads suggest it does.",
+   "The shutdown of Xenoblade Chronicles X's online features on Wii U was not confirmed from a source, so it is not mentioned in the guide.",
+   "The tips for the Xenosaga games are general advice based on the reviewed systems; no IGN or GameFAQs guide was consulted for Xenosaga missables because of the search limit.",
+   "Xenogears tips come from a single community guide (https://gameplay.tips/guides/10802-xenogears.html); its claim that the Ether Doubler is sold only early in Nisan was not cross-checked."
+  ]
+ }
+]
