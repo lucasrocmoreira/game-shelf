@@ -1,0 +1,376 @@
+[
+ {
+  "format": 2,
+  "id": 1724,
+  "franchise": "Portal",
+  "written_by": "Claude",
+  "written_on": "2026-12-08",
+  "summary": "Portal is Valve's first-person puzzle series set in Aperture Science, an abandoned testing facility run by the homicidal AI GLaDOS. The player, Chell, carries a gun that opens two linked portals on flat white surfaces, and every chamber is a physics puzzle built around momentum and the portals' geometry. Portal (2007) is a short game that shipped inside The Orange Box; Portal 2 (2011) is a full-length sequel with a separate two-player co-op campaign (https://en.wikipedia.org/wiki/Portal_2). Two spin-offs fill out the series: Bridge Constructor Portal (2017), a bridge-building puzzle game made by ClockStone with Valve's help (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal), and Aperture Desk Job (2022), a free half-hour Steam Deck showcase made by Valve (https://en.wikipedia.org/wiki/Aperture_Desk_Job).",
+  "evolution": [
+   {
+    "period": "2007-2008",
+    "title": "The Orange Box",
+    "text": "Portal released in October 2007 in The Orange Box alongside Half-Life 2's episodes and Team Fortress 2, on PC and Xbox 360, then on PS3 in December 2007 through a port by EA UK that ran noticeably worse (https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console)). In October 2008 Portal: Still Alive brought it to Xbox Live Arcade with 14 extra chambers based on the earlier Flash fan game (https://www.engadget.com/2008/10/22/portal-still-alive-teleports-to-the-xbla/, https://developer.valvesoftware.com/wiki/Portal:_Still_Alive)."
+   },
+   {
+    "period": "2011-2012",
+    "title": "Portal 2",
+    "text": "Portal 2 arrived in April 2011 on PC, Mac, PS3 and Xbox 360, with Stephen Merchant as Wheatley and J.K. Simmons as Cave Johnson. It added a co-op campaign, the free Peer Review DLC in October 2011, and in May 2012 the Perpetual Testing Initiative level editor with Steam Workshop on PC and Mac (https://en.wikipedia.org/wiki/Portal_2). It sold 3 million copies by June 2011 (https://en.wikipedia.org/wiki/Portal_2)."
+   },
+   {
+    "period": "2017-today",
+    "title": "Spin-offs and re-releases",
+    "text": "Bridge Constructor Portal (2017) and Aperture Desk Job (2022) were small side projects (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal, https://en.wikipedia.org/wiki/Aperture_Desk_Job). In June 2022 Valve and NVIDIA's Lightspeed Studios shadow-dropped Portal: Companion Collection on Switch with both games at 60fps (https://www.nintendolife.com/news/2022/07/video-digital-foundrys-technical-analysis-of-portal-companion-collection, https://developer.valvesoftware.com/wiki/Portal_Companion_Collection), and in December 2022 NVIDIA released Portal with RTX, a free fully path-traced version of the first game on PC (https://www.nvidia.com/en-gb/geforce/news/portal-rtx-available-december-8/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 71,
+   "why": "Portal is about three hours long and teaches the portal rules Portal 2 assumes. Its story and GLaDOS's jokes also set up the sequel."
+  },
+  "games": [
+   {
+    "game_id": 71,
+    "best": {
+     "name": "Portal (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Portal is a tightly paced three-hour game: a run of test chambers that introduce portals, momentum and the weighted cube, then a breakout into the facility's back rooms and a final confrontation with GLaDOS. The PC version is the most complete. Only PC has the extended ending (Chell dragged back by a Party Escort Bot), the Transmission Received achievement and the Portal 2 alternate reality game; Valve's own Xbox 360 port runs at 720p and a locked 30fps and never received later engine updates (https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console)). PC also has Portal with RTX, a free add-on that re-renders the whole game with full ray tracing and new high-resolution textures and models, but it needs an RTX 3060 at minimum and an RTX 3080 recommended (https://store.steampowered.com/app/2012840/Portal_with_RTX/, https://www.nvidia.com/en-gb/geforce/news/portal-rtx-available-december-8/). On Switch the Companion Collection runs at 1080p and 60fps docked (720p60 handheld) with gyro aiming, and adds the 14 Still Alive chambers, which the PC version has never had; Digital Foundry found it near-identical to the Xbox 360 version apart from resolution and frame rate, with dips when looking through portals (https://www.nintendolife.com/news/2022/07/video-digital-foundrys-technical-analysis-of-portal-companion-collection, https://developer.valvesoftware.com/wiki/Portal_Companion_Collection). Avoid the PS3 Orange Box: frame-pacing problems, audio at the wrong sample rate, a blurry image and no trophies (https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console)).",
+    "pros": [
+     "Every chamber teaches one idea and then twists it, with no wasted rooms.",
+     "GLaDOS's dry, escalating commentary is some of the best writing in games.",
+     "Short enough to finish in an evening."
+    ],
+    "cons": [
+     "Over in about three hours, with an early game that is mostly tutorial.",
+     "The final escape and boss are simpler than the chambers before them."
+    ],
+    "versions": [
+     {
+      "name": "Portal (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Extended ending and the Portal 2 ARG update, missing on consoles (https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console)).",
+       "Portal with RTX is a free add-on for owners with a ray-tracing GPU (https://store.steampowered.com/app/2012840/Portal_with_RTX/)."
+      ],
+      "cons": [
+       "No Still Alive bonus chambers (https://developer.valvesoftware.com/wiki/Portal:_Still_Alive)."
+      ],
+      "verdict": "The definitive version; add Portal with RTX if your PC can run it.",
+      "avoid": null
+     },
+     {
+      "name": "Portal: Companion Collection (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "1080p60 docked and 720p60 handheld, gyro aiming, button remapping, and the 14 Still Alive chambers (https://developer.valvesoftware.com/wiki/Portal_Companion_Collection, https://www.nintendolife.com/news/2022/07/video-digital-foundrys-technical-analysis-of-portal-companion-collection, https://www.nintendolife.com/reviews/switch-eshop/portal-companion-collection)."
+      ],
+      "cons": [
+       "Frame dips when firing or looking through portals; lacks the PC's extended ending (https://www.nintendolife.com/news/2022/07/video-digital-foundrys-technical-analysis-of-portal-companion-collection, https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console))."
+      ],
+      "verdict": "Excellent portable version, and the only current way to play the Still Alive chambers outside Xbox.",
+      "avoid": null
+     },
+     {
+      "name": "Portal: Still Alive (Xbox 360 Live Arcade)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "14 bonus chambers and challenge mode, leaderboards; runs at 4K on Xbox One X and Series X via backward compatibility and is still sold on current Xbox stores (https://developer.valvesoftware.com/wiki/Portal:_Still_Alive)."
+      ],
+      "cons": [
+       "Can no longer be bought on an Xbox 360 itself after the 360 store closed (https://developer.valvesoftware.com/wiki/Portal:_Still_Alive)."
+      ],
+      "verdict": "Good for Xbox players.",
+      "avoid": null
+     },
+     {
+      "name": "The Orange Box (Xbox 360)",
+      "platforms": [
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Valve's own port, solid at 720p and 30fps, Xbox One X enhanced on newer consoles (https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console), https://www.gematsu.com/2018/10/left-4-dead-1-and-2-the-orange-box-and-portal-add-xbox-one-x-enhancements)."
+      ],
+      "cons": [
+       "30fps cap and no extended ending (https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console))."
+      ],
+      "verdict": "Fine, but Still Alive is the better Xbox version.",
+      "avoid": null
+     },
+     {
+      "name": "The Orange Box (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The only way to play the first game on a PlayStation."
+      ],
+      "cons": [
+       "EA UK port with uneven frame pacing, mispitched or crackling audio, a blurry image and no trophies (https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console))."
+      ],
+      "verdict": "Only if nothing else is available.",
+      "avoid": "A weak port: frame-pacing problems, broken audio and a soft image (https://developer.valvesoftware.com/wiki/The_Orange_Box_(Console))."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Firing a new portal of one colour removes the old one of that colour, so keep track of which you are placing (https://www.thegamer.com/portal-companion-collection-beginner-tips-tricks-advice-help/).",
+     "If a wall looks dark, shoot it anyway: lighting can hide white portal-ready surfaces (https://www.thegamer.com/portal-companion-collection-beginner-tips-tricks-advice-help/)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 72,
+    "best": {
+     "name": "Portal 2 (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Portal 2 is a nine-hour single-player campaign plus a separate co-op campaign of about seven hours across five chapters, with its own robots (Atlas and P-Body), its own puzzles and story that enriches the main game (https://kotaku.com/spoiler-free-tips-for-enjoying-portal-2-5794193). It adds gels that change surfaces, light bridges, tractor beams and faith plates, and a story that goes deep into Aperture's history with Wheatley and Cave Johnson (https://en.wikipedia.org/wiki/Portal_2). The PC version (also on Mac and Linux) is the only one with the Perpetual Testing Initiative level editor and Steam Workshop, which hold thousands of community chambers (https://en.wikipedia.org/wiki/Portal_2). The PS3 version was the first console game with Steamworks: it came with a free PC copy and allowed co-op with PC players, but Wikipedia reports that PlayStation cross-play ended in 2016 (https://www.gamespot.com/articles/steam-for-ps3-portal-2-detailed/1100-6308527/, https://en.wikipedia.org/wiki/Portal_2). The Xbox 360 version supports split-screen co-op and runs on Xbox One and Series consoles (https://en.wikipedia.org/wiki/Portal_2). The Switch Companion Collection runs at 1080p and 60fps docked, has split-screen co-op locally and online, but drops the Workshop and puzzle maker and has frequent short loading screens between chambers (https://developer.valvesoftware.com/wiki/Portal_Companion_Collection, https://www.nintendolife.com/reviews/switch-eshop/portal-companion-collection).",
+    "pros": [
+     "Co-op campaign designed around two portal guns, with puzzles that need real coordination.",
+     "Wheatley, Cave Johnson and GLaDOS make it one of the funniest games Valve has made.",
+     "Gels, bridges and funnels give far more puzzle variety than the first game."
+    ],
+    "cons": [
+     "The campaign is more guided and less difficult than the best community chambers.",
+     "Frequent short loads between chambers on every platform."
+    ],
+    "versions": [
+     {
+      "name": "Portal 2 (PC)",
+      "platforms": [
+       "Steam",
+       "Mac",
+       "Linux"
+      ],
+      "best": true,
+      "pros": [
+       "Perpetual Testing Initiative editor and Steam Workshop, available only on PC and Mac (https://en.wikipedia.org/wiki/Portal_2).",
+       "Highest resolution and frame rate."
+      ],
+      "cons": [],
+      "verdict": "The version to play, especially for the community chambers.",
+      "avoid": null
+     },
+     {
+      "name": "Portal: Companion Collection (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Locked 1080p60 docked, 720p60 handheld; split-screen co-op locally and online, gyro aiming (https://developer.valvesoftware.com/wiki/Portal_Companion_Collection, https://www.nintendolife.com/reviews/switch-eshop/portal-companion-collection)."
+      ],
+      "cons": [
+       "No Workshop, puzzle maker or Robot Enrichment (https://developer.valvesoftware.com/wiki/Portal_Companion_Collection)."
+      ],
+      "verdict": "The best console version, and the easiest way to play co-op on one screen.",
+      "avoid": null
+     },
+     {
+      "name": "Portal 2 (Xbox 360)",
+      "platforms": [
+       "Xbox 360",
+       "Xbox One",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Split-screen or online co-op; backward compatible on Xbox One since June 2016 (https://en.wikipedia.org/wiki/Portal_2)."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than the Switch version, which Digital Foundry measured against the 720p, 30fps last-generation consoles (https://www.nintendolife.com/news/2022/07/video-digital-foundrys-technical-analysis-of-portal-companion-collection); no level editor."
+      ],
+      "verdict": "Fine for Xbox owners who want sofa co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Portal 2 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "Came with a free Steam PC copy and Steam Cloud saves (https://www.gamespot.com/articles/steam-for-ps3-portal-2-detailed/1100-6308527/)."
+      ],
+      "cons": [
+       "Cross-play with PC ended in 2016 (https://en.wikipedia.org/wiki/Portal_2); no editor."
+      ],
+      "verdict": "Only for PS3 collectors.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Play the co-op campaign after the solo story: it has the hardest puzzles and its own plot (https://kotaku.com/spoiler-free-tips-for-enjoying-portal-2-5794193, https://www.thegamer.com/portal-companion-collection-beginner-tips-tricks-advice-help/).",
+     "When stuck, the answer is usually a portal placement you have not tried rather than a hidden object (https://kotaku.com/spoiler-free-tips-for-enjoying-portal-2-5794193)."
+    ],
+    "fun_facts": [
+     "Valve ran the Potato Sack alternate reality game from 1 April 2011 across indie games on Steam as a lead-in to Portal 2's launch (https://en.wikipedia.org/wiki/Portal_2)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 76770,
+    "best": {
+     "name": "Bridge Constructor Portal (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Bridge Constructor Portal combines ClockStone's bridge-building physics puzzles with Aperture test chambers: you build ramps and supports so a convoy of vehicles survives portals, gels, cubes and turrets, while Ellen McLain voices GLaDOS. Valve helped with gameplay, art and lore but did not develop it (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal). Versions play the same; Metacritic scores were PC 77, iOS 86, PS4 78, Xbox One 78 and Switch 71 (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal). A mouse or touchscreen makes building far easier than a controller, so PC or a tablet is the pick. The Portal Proficiency DLC (2019) adds 30 harder chambers (https://www.worthplaying.com/article/2019/11/5/news/116819-bridge-constructor-portal-all-portal-proficiency-dlc-next-week-screens-trailer/).",
+    "pros": [
+     "Uses portals and gels in a genuinely different kind of puzzle.",
+     "GLaDOS's lines are new and in character."
+    ],
+    "cons": [
+     "Physics can fail a convoy for small reasons, which makes trial and error tedious.",
+     "Not a Portal story game: no new plot beyond GLaDOS's commentary."
+    ],
+    "versions": [
+     {
+      "name": "Bridge Constructor Portal (PC)",
+      "platforms": [
+       "Steam",
+       "Mac",
+       "Linux"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse building is precise.",
+       "Xbox Play Anywhere shares saves between Windows 10 and Xbox One (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal)."
+      ],
+      "cons": [],
+      "verdict": "Play it here or on a tablet.",
+      "avoid": null
+     },
+     {
+      "name": "Bridge Constructor Portal (iOS, Android)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": false,
+      "pros": [
+       "Touch controls suit the game; iOS has the highest Metacritic score of all versions (86) (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal)."
+      ],
+      "cons": [
+       "Small phone screens make large chambers fiddly."
+      ],
+      "verdict": "Equal pick on a tablet.",
+      "avoid": null
+     },
+     {
+      "name": "Bridge Constructor Portal (Switch, PS4, Xbox One)",
+      "platforms": [
+       "Switch",
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Released February 2018 on all three consoles (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal)."
+      ],
+      "cons": [
+       "Controller building is slower; the Switch version has the lowest score (71) (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal)."
+      ],
+      "verdict": "Only if you have no PC or tablet.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It sold more than 500,000 copies by August 2018 and was nominated for a Webby award (https://en.wikipedia.org/wiki/Bridge_Constructor_Portal)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 191897,
+    "best": {
+     "name": "Aperture Desk Job (PC, Steam Deck)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Aperture Desk Job is a free, roughly 30-minute comedy short made by Valve on Source 2 to show off the Steam Deck's controls: gyro, touchscreen and microphone. You play a toilet inspector at Aperture, guided by Grady (Nate Bargatze), with J.K. Simmons back as Cave Johnson. It released on 1 March 2022 for Windows and Linux, and the Windows version needs a controller (https://en.wikipedia.org/wiki/Aperture_Desk_Job). There is one release, and it plays best on a Steam Deck.",
+    "pros": [
+     "New Cave Johnson material and a very funny finale.",
+     "Free."
+    ],
+    "cons": [
+     "A tech demo with almost no puzzles; over in half an hour."
+    ],
+    "versions": [
+     {
+      "name": "Aperture Desk Job (PC, Steam Deck)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Play it on a Steam Deck if you can.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "Gabe Newell had said Valve would not make a game for the Steam Deck; Valve presented Desk Job as a demo in the spirit of The Lab for SteamVR (https://en.wikipedia.org/wiki/Aperture_Desk_Job)."
+    ],
+    "requires": "A controller on Windows; designed for Steam Deck controls."
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Portal teaches the portal rules in three hours and sets up GLaDOS; Portal 2 then expands every mechanic and the story, and its co-op campaign is the hardest content in the series. Aperture Desk Job is a short epilogue-style comedy best enjoyed knowing Cave Johnson from Portal 2.",
+    "why": "Oldest first, skipping nothing essential.",
+    "games": [
+     {
+      "game_id": 71,
+      "note": null
+     },
+     {
+      "game_id": 72,
+      "note": "Play the co-op campaign after the solo story."
+     },
+     {
+      "game_id": 76770,
+      "note": "Optional: a different kind of puzzle game."
+     },
+     {
+      "game_id": 191897,
+      "note": "Optional and free."
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Whether the Switch Companion Collection includes the Peer Review co-op DLC was not confirmed by an official source.",
+   "Portal 1's standalone, Mac and Linux release dates were not confirmed.",
+   "Whether the Portal Proficiency DLC for Bridge Constructor Portal is on every platform was not confirmed."
+  ]
+ }
+]
