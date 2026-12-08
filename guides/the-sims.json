@@ -1,0 +1,777 @@
+[
+ {
+  "format": 2,
+  "id": 979,
+  "franchise": "The Sims",
+  "written_by": "Claude",
+  "written_on": "2026-12-08",
+  "summary": "The Sims is Maxis and EA's life simulation series, created by Will Wright after SimCity: you build homes and guide simulated people through needs, jobs, relationships and disasters, with no fixed goal (https://www.history.com/this-day-in-history/february-4/the-sims-game-released). Four numbered games on PC define it, each rebuilt from scratch and each expanded by many paid packs; the series has sold close to 200 million copies (https://en.wikipedia.org/wiki/The_Sims). Around them sit console versions that are often different games, and spin-offs such as The Urbz, the Nintendo-focused MySims games, Castaway and The Sims Medieval.",
+  "evolution": [
+   {
+    "period": "2000-2003",
+    "title": "The Sims",
+    "text": "The Sims launched on 4 February 2000 and was the best-selling computer game of 2000 and 2001, followed by seven expansions (https://www.history.com/this-day-in-history/february-4/the-sims-game-released, https://en.wikipedia.org/wiki/The_Sims). A separate console version on PS2, Xbox and GameCube added a story mode in 2003 (https://www.thesimswiki.com/wiki/The_Sims_(Xbox))."
+   },
+   {
+    "period": "2004-2008",
+    "title": "The Sims 2 and the console spin-offs",
+    "text": "The Sims 2 (September 2004) added aging, genetics and 3D neighbourhoods (https://en.wikipedia.org/wiki/The_Sims). The Urbz (2004), Castaway (2007) and MySims (2007) took the brand to consoles and handhelds as distinct games (https://www.thesimswiki.com/wiki/The_Urbz:_Sims_in_the_City, https://en.wikipedia.org/wiki/The_Sims_2:_Castaway, https://www.nintendolife.com/games/switch-eshop/mysims_cozy_bundle)."
+   },
+   {
+    "period": "2009-2013",
+    "title": "The Sims 3",
+    "text": "The Sims 3 (June 2009) opened the world into a seamless town and was the biggest PC launch of its time (https://en.wikipedia.org/wiki/The_Sims). The Sims Medieval (2011) and FreePlay (2011) branched off (https://en.wikipedia.org/wiki/The_Sims)."
+   },
+   {
+    "period": "2014-today",
+    "title": "The Sims 4 and the Legacy Collections",
+    "text": "The Sims 4 (September 2014) became free to play in October 2022 (https://www.ea.com/games/the-sims/the-sims-4/news/play-the-sims-4-for-free-beginning-october-18). For the 25th anniversary in January 2025 EA re-released The Sims and The Sims 2 as Legacy Collections (https://www.pcgamer.com/games/the-sims/the-sims-1-and-the-sims-2-re-releases-finally-arrive-today-after-weeks-of-hints-and-leaks), and the MySims Cozy Bundle came to Switch and PC (https://www.nintendolife.com/games/switch-eshop/mysims_cozy_bundle, https://www.ea.com/games/the-sims/mysims-cozy-bundle/news/03-18-2025-update). In 2026 EA said Project Rene is a mobile-first social game, not a Sims 5, while a 'next evolution' of The Sims 4 is in development (https://www.screenhub.com.au/news/games/project-rene-mobile-game-2690544/, https://www.pcgamesn.com/the-sims-4/2026-roadmap-next-evolution)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 223,
+   "why": "The Legacy Collection makes the original cheap and easy to play, and it shows the core loop at its simplest. Newcomers who want the richest single game can start with The Sims 2 or the free Sims 4 instead."
+  },
+  "games": [
+   {
+    "game_id": 223,
+    "best": {
+     "name": "The Sims Legacy Collection (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The original Sims is a life simulator of one household at a time: build a house, guide Sims through jobs, friendships and needs, and watch things go wrong. It has no aging and a small neighbourhood, and its seven expansions (Livin' Large, House Party, Hot Date, Vacation, Unleashed, Superstar, Makin' Magic) add most of the variety. The Legacy Collection (January 2025, US$19.99 on Steam, Epic and the EA app) bundles the base game with all seven expansions and runs on Windows 10 and 11 with an updated renderer, widescreen support and better resolution scaling; PC Gamer stresses it is not a remake or remaster (https://www.pcgamer.com/games/the-sims/the-sims-1-and-the-sims-2-re-releases-finally-arrive-today-after-weeks-of-hints-and-leaks, https://help.ea.com/en/articles/the-sims/the-sims-legacy-collection/the-sims-legacy-minimum-requirements/). It launched to 'Mixed' Steam reviews with crashes, UI scaling problems and a tiny low-resolution neighbourhood view, then received patches for several launch crashes and map bugs (https://www.pcgamer.com/games/the-sims/the-sims-1-and-2-legacy-collections-launch-to-mixed-reviews-on-steam-as-ea-investigates-various-issues, https://www.pcgamesn.com/the-sims/legacy-collections-patches). It is Windows only, has no Steam Cloud saves and does not support mods, though old saves can be copied in (https://help.ea.com/en/articles/the-sims/the-sims-legacy-collection/the-sims-legacy-minimum-requirements/, https://www.pcgamer.com/games/the-sims/the-sims-1-and-2-legacy-collections-launch-to-mixed-reviews-on-steam-as-ea-investigates-various-issues). The 2003 console version on PS2, Xbox and GameCube is a different game in practice: single-floor houses, an object limit, a 'Get a Life' story mode that unlocks items and a two-player mode, and a free-to-roam 3D camera (https://www.thesimswiki.com/wiki/The_Sims_(Xbox)).",
+    "pros": [
+     "The purest version of the formula: one family, one house, every need visible.",
+     "All seven expansions in one inexpensive package.",
+     "Dry, satirical humour that later games softened."
+    ],
+    "cons": [
+     "No aging, few life stages and a small neighbourhood.",
+     "Needs constant attention: Sims are less autonomous than in later games."
+    ],
+    "versions": [
+     {
+      "name": "The Sims Legacy Collection (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All seven expansions, widescreen and better scaling on modern Windows (https://www.pcgamer.com/games/the-sims/the-sims-1-and-the-sims-2-re-releases-finally-arrive-today-after-weeks-of-hints-and-leaks, https://help.ea.com/en/articles/the-sims/the-sims-legacy-collection/the-sims-legacy-minimum-requirements/)."
+      ],
+      "cons": [
+       "Launch bugs, no Mac version, no Steam Cloud and no official mod support (https://www.pcgamer.com/games/the-sims/the-sims-1-and-2-legacy-collections-launch-to-mixed-reviews-on-steam-as-ea-investigates-various-issues, https://help.ea.com/en/articles/the-sims/the-sims-legacy-collection/the-sims-legacy-minimum-requirements/)."
+      ],
+      "verdict": "The only practical way to play on a modern PC.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims (2000 PC original and Complete Collection)",
+      "platforms": [
+       "Steam",
+       "Mac"
+      ],
+      "best": false,
+      "pros": [
+       "Original discs support the old mod and custom content scene."
+      ],
+      "cons": [
+       "Built for Windows of its era; not sold any more."
+      ],
+      "verdict": "Only for players who already have the discs.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims (PS2, Xbox, GameCube)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Get a Life story mode, two-player play and a full 3D camera (https://www.thesimswiki.com/wiki/The_Sims_(Xbox))."
+      ],
+      "cons": [
+       "Single-floor houses, an object limit and no PC expansions (https://www.thesimswiki.com/wiki/The_Sims_(Xbox))."
+      ],
+      "verdict": "A curiosity for its story mode; not the full game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Press Alt+Enter to switch the Legacy Collection to windowed mode at native resolution; press it again to scale up (https://help.ea.com/en/articles/the-sims/the-sims-legacy-collection/the-sims-legacy-minimum-requirements/).",
+     "Legacy Collection saves live in Saved Games/Electronic Arts/The Sims 25, and old saves can be copied there (https://help.ea.com/en/articles/the-sims/the-sims-legacy-collection/the-sims-legacy-minimum-requirements/)."
+    ],
+    "fun_facts": [
+     "Will Wright began working on The Sims after losing his house in the 1991 Oakland firestorm, and Christopher Alexander's book A Pattern Language shaped it (https://www.history.com/this-day-in-history/february-4/the-sims-game-released).",
+     "It passed Myst as the best-selling PC game by March 2002 (https://en.wikipedia.org/wiki/The_Sims)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 224,
+    "best": {
+     "name": "The Sims 2 Legacy Collection (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The Sims 2 added aging from baby to elder, genetics, wants and fears, memories and whole neighbourhoods of linked families with stories (the Goths of Pleasantview, the aliens of Strangetown), and it is set about 25 years after the original (https://en.wikipedia.org/wiki/The_Sims). Many fans still consider it the deepest game in the series. The Legacy Collection (January 2025, US$29.99) includes the base game and 17 packs from University to Mansion & Garden Stuff, runs on Windows 10 and 11, and lets old saves be copied in after renaming, but keeps the original game's bugs and does not support mods officially (https://www.pcgamer.com/games/the-sims/the-sims-1-and-the-sims-2-re-releases-finally-arrive-today-after-weeks-of-hints-and-leaks, https://help.ea.com/en/articles/the-sims/the-sims-2-legacy-collection/minimum-requirements/). Patches fixed launch failures, crashes after creating a family or alt-tabbing, and the game starting at 800x600 (https://www.pcgamesn.com/the-sims/legacy-collections-patches). The 2014 Ultimate Collection, given away free on Origin when EA ended support, is no longer distributed; EA stopped handing out codes in 2018 (https://www.pcworld.com/article/2457728/free-game-alert-eas-giving-away-the-sims-2-after-ending-support-for-the-game.html, https://simscommunity.info/2018/10/12/ea-is-ending-free-code-support-for-the-sims-2-ultimate-collection/). The 2005 console version on PS2, Xbox and GameCube adds direct analog control and a story mode but has adults only, no children, fewer interactions and clumsier building (https://gamespot.com/reviews/the-sims-2-review/1900-6136708/).",
+    "pros": [
+     "Aging, genetics and memories make a family's story run across generations.",
+     "Wants and fears give each Sim a personality that drives play.",
+     "The prebuilt neighbourhoods are full of hidden storylines."
+    ],
+    "cons": [
+     "Loading screens between every lot and neighbourhood.",
+     "The engine is fragile with many packs; corruption is a long-standing risk."
+    ],
+    "versions": [
+     {
+      "name": "The Sims 2 Legacy Collection (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Base game and 17 packs, current Windows support and post-launch fixes (https://www.pcgamer.com/games/the-sims/the-sims-1-and-the-sims-2-re-releases-finally-arrive-today-after-weeks-of-hints-and-leaks, https://www.pcgamesn.com/the-sims/legacy-collections-patches)."
+      ],
+      "cons": [
+       "Original bugs remain and mods are unsupported (https://www.pcgamer.com/games/the-sims/the-sims-1-and-the-sims-2-re-releases-finally-arrive-today-after-weeks-of-hints-and-leaks, https://help.ea.com/en/articles/the-sims/the-sims-2-legacy-collection/minimum-requirements/)."
+      ],
+      "verdict": "The version to buy today.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims 2 Ultimate Collection (PC, 2014)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "Base game plus expansions, free in 2014 (https://www.pcworld.com/article/2457728/free-game-alert-eas-giving-away-the-sims-2-after-ending-support-for-the-game.html)."
+      ],
+      "cons": [
+       "No longer distributed since 2018; built for older Windows (https://simscommunity.info/2018/10/12/ea-is-ending-free-code-support-for-the-sims-2-ultimate-collection/)."
+      ],
+      "verdict": "Only for players who redeemed it in 2014.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims 2 (PS2, Xbox, GameCube)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": false,
+      "pros": [
+       "Direct analog control and a goal-driven story mode (https://gamespot.com/reviews/the-sims-2-review/1900-6136708/)."
+      ],
+      "cons": [
+       "No children, fewer interactions and no expansion features (https://gamespot.com/reviews/the-sims-2-review/1900-6136708/)."
+      ],
+      "verdict": "Skip: it lacks the life stages that define the game.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 260,
+    "best": {
+     "name": "The Sims 3 (PC, Steam or EA app)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The Sims 3 opens the neighbourhood into a seamless town where Sims move freely without loading screens, with traits replacing personality points, long-term wishes, and Create a Style, which lets you recolour any object. It sold 1.4 million copies in its first week (https://en.wikipedia.org/wiki/The_Sims). It is sold with its expansions on Steam and the EA app (https://store.steampowered.com/app/47890/The_Sims_3/, https://www.pcgamer.com/the-sims-3-and-all-expansions-are-now-available-on-steam). The PC version's weakness is performance: it is a 32-bit game limited to about 3.7GB of memory, large saves can fail with Error 12, there is no frame-rate limiter, and worlds such as Isla Paradiso and Bridgeport run poorly (https://forums.ea.com/discussions/the-sims-3-technical-issues-en/read-first-running-sims-3-in-windows/8323446). Mac players get a 64-bit Metal version for macOS 10.13 and later (https://help.ea.com/en/articles/the-sims/the-sims-3/mac-64-bit-version). The PS3 and Xbox 360 versions are base-game only but add karma powers, a challenge system and an online Exchange (https://www.gamesradar.com/uk/the-sims-3-whats-new-for-consoles/); separate Wii, DS and 3DS versions also exist (https://en.wikipedia.org/wiki/The_Sims).",
+    "pros": [
+     "An open town where Sims live their lives off-screen.",
+     "Create a Style makes building and decorating unusually flexible.",
+     "Traits and lifetime wishes give Sims strong personalities."
+    ],
+    "cons": [
+     "Slow and unstable on large saves, even on modern PCs.",
+     "Expansions are many and expensive, and the game strains under them."
+    ],
+    "versions": [
+     {
+      "name": "The Sims 3 (PC, Steam or EA app)",
+      "platforms": [
+       "Steam",
+       "Mac"
+      ],
+      "best": true,
+      "pros": [
+       "All expansions available, and a 64-bit Mac version (https://store.steampowered.com/app/47890/The_Sims_3/, https://help.ea.com/en/articles/the-sims/the-sims-3/mac-64-bit-version)."
+      ],
+      "cons": [
+       "32-bit memory limit and no frame cap on Windows; heavy worlds lag (https://forums.ea.com/discussions/the-sims-3-technical-issues-en/read-first-running-sims-3-in-windows/8323446)."
+      ],
+      "verdict": "Play here, and cap the frame rate.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims 3 (PS3, Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Karma powers, challenges and the Exchange (https://www.gamesradar.com/uk/the-sims-3-whats-new-for-consoles/)."
+      ],
+      "cons": [
+       "Base game only (https://www.gamesradar.com/uk/the-sims-3-whats-new-for-consoles/)."
+      ],
+      "verdict": "Only for console players without a PC.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims 3 (Wii, DS, 3DS)",
+      "platforms": [
+       "Wii",
+       "DS",
+       "3DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable or motion-controlled versions (https://en.wikipedia.org/wiki/The_Sims)."
+      ],
+      "cons": [
+       "Cut-down games; their exact differences were not researched."
+      ],
+      "verdict": "Skip.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Cap the frame rate through your GPU control panel or RivaTuner, since the game has no limiter, and keep saves out of OneDrive to avoid corruption (https://forums.ea.com/discussions/the-sims-3-technical-issues-en/read-first-running-sims-3-in-windows/8323446).",
+     "Editing MemoryUsageLimit does not help: the game is already Large Address Aware since patch 1.17 (https://forums.ea.com/discussions/the-sims-3-en/psa-here-is-how-everyone-can-get-the-sims-3-to-run-buttery-smooth-with-all-expan/315914)."
+    ],
+    "fun_facts": [
+     "The Sims 3 is set before the original game, with Bella Goth as a child (https://en.wikipedia.org/wiki/The_Sims)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 3212,
+    "best": {
+     "name": "The Sims 4 (PC)",
+     "platforms": [
+      "Steam",
+      "Mac"
+     ]
+    },
+    "why": "The Sims 4 returned to separate lots with loading screens but added emotions, multitasking and a far easier building tool, and has been supported for more than a decade with dozens of packs. Its base game has been free since 18 October 2022 on PC, Mac, PS4, PS5, Xbox One and Series consoles (https://www.ea.com/games/the-sims/the-sims-4/news/play-the-sims-4-for-free-beginning-october-18). The PS4 and Xbox One version (2017, playable on PS5 and Series consoles through backward compatibility) gets the same packs and supports mouse and keyboard, and the Gallery was added in 2020, but there are no mods or custom content (https://sims.fandom.com/wiki/The_Sims_4_(console)). EA repositioned Project Rene in January 2026 as a mobile-first social game rather than a successor, and said it is still supporting Sims 4 while working on a next evolution for PC and console (https://www.screenhub.com.au/news/games/project-rene-mobile-game-2690544/, https://www.pcgamesn.com/the-sims-4/2026-roadmap-next-evolution).",
+    "pros": [
+     "The best building tools in the series.",
+     "Emotions make Sims react visibly to everything.",
+     "Free base game, and a huge mod and custom content scene on PC."
+    ],
+    "cons": [
+     "A thin base game: much of the content is spread across paid packs.",
+     "No open neighbourhood, and less depth in family life than The Sims 2."
+    ],
+    "versions": [
+     {
+      "name": "The Sims 4 (PC)",
+      "platforms": [
+       "Steam",
+       "Mac"
+      ],
+      "best": true,
+      "pros": [
+       "Free base game, mods and custom content (https://www.ea.com/games/the-sims/the-sims-4/news/play-the-sims-4-for-free-beginning-october-18)."
+      ],
+      "cons": [
+       "Large pack library is expensive to complete."
+      ],
+      "verdict": "Play here.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims 4 (PS4, Xbox One, on PS5 and Series)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "Same packs as PC, mouse and keyboard support, the Gallery (https://sims.fandom.com/wiki/The_Sims_4_(console))."
+      ],
+      "cons": [
+       "No mods, custom content or Memories; no native PS5 or Series version (https://sims.fandom.com/wiki/The_Sims_4_(console))."
+      ],
+      "verdict": "Good if you only play on console.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Customise the random starter Sim, including aspiration and voice, rather than accepting the default (https://www.gamesradar.com/sims-4-essential-starter-guide).",
+     "Build walls, door and roof before the interior, and get a job early through the phone or computer: daily tasks drive promotions (https://www.gamesradar.com/sims-4-essential-starter-guide)."
+    ],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 2158,
+    "best": {
+     "name": "The Urbz: Sims in the City (PS2, Xbox, GameCube)",
+     "platforms": [
+      "PS2",
+      "Xbox",
+      "GameCube"
+     ]
+    },
+    "why": "The Urbz moves the formula to a city: nine districts of Urbzville unlocked by earning reputation, with a rival, Darius, whose penthouse is the reward. It was the first Sims game with weather and the first set in a city, and the Black Eyed Peas appear singing in Simlish (https://www.thesimswiki.com/wiki/The_Urbz:_Sims_in_the_City). The GBA and DS versions are separate mission-based adventure games with five main missions; only the DS adds the Splicer Isle mission (https://www.thesimswiki.com/wiki/The_Urbz:_Sims_in_the_City).",
+    "pros": [
+     "A goal-driven, stylish city take that plays unlike the PC games.",
+     "Time passes on all lots at once."
+    ],
+    "cons": [
+     "Narrower than a real Sims game.",
+     "Sold too poorly for a sequel."
+    ],
+    "versions": [
+     {
+      "name": "The Urbz: Sims in the City (PS2, Xbox, GameCube)",
+      "platforms": [
+       "PS2",
+       "Xbox",
+       "GameCube"
+      ],
+      "best": true,
+      "pros": [
+       "The full open-city game (https://www.thesimswiki.com/wiki/The_Urbz:_Sims_in_the_City)."
+      ],
+      "cons": [
+       "Differences between the three consoles were not researched."
+      ],
+      "verdict": "The main version.",
+      "avoid": null
+     },
+     {
+      "name": "The Urbz: Sims in the City (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Adds the Splicer Isle mission over the GBA game (https://www.thesimswiki.com/wiki/The_Urbz:_Sims_in_the_City)."
+      ],
+      "cons": [
+       "A different, smaller adventure game."
+      ],
+      "verdict": "For handheld players.",
+      "avoid": null
+     },
+     {
+      "name": "The Urbz: Sims in the City (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "A compact mission-based adventure."
+      ],
+      "cons": [
+       "Lacks the DS mission (https://www.thesimswiki.com/wiki/The_Urbz:_Sims_in_the_City)."
+      ],
+      "verdict": "Choose the DS version instead.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "It sold 2.4 million copies against the 5 million EA wanted for a sequel, and planned Dreamcast and PSP ports were cancelled (https://www.thesimswiki.com/wiki/The_Urbz:_Sims_in_the_City)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 2689,
+    "best": {
+     "name": "MySims (Cozy Bundle, Switch or PC)",
+     "platforms": [
+      "Switch",
+      "Steam"
+     ]
+    },
+    "why": "MySims is a cute, chunky town-builder: you craft furniture from collected essences to attract residents and revive a run-down town. The original came out on Wii and DS in 2007. The Cozy Bundle remaster on Switch (November 2024, with MySims Kingdom) and PC (March 2025, Steam, Epic and EA app) is the current version; Nintendo Life gave it 7/10, and updates added teleporting, autosave, faster loading and a camera auto-rotation toggle on both platforms, with new PC mouse controls and controller support (https://www.nintendolife.com/games/switch-eshop/mysims_cozy_bundle, https://www.ea.com/games/the-sims/mysims-cozy-bundle/news/03-18-2025-update).",
+    "pros": [
+     "Relaxed, charming crafting loop.",
+     "Distinctive art style."
+    ],
+    "cons": [
+     "Repetitive once the town is built."
+    ],
+    "versions": [
+     {
+      "name": "MySims (Cozy Bundle, Switch or PC)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "MySims Cozy Bundle remaster on Switch (November 2024) and PC (March 2025), with autosave, faster loading and a camera auto-rotation toggle added to both (https://www.nintendolife.com/games/switch-eshop/mysims_cozy_bundle, https://www.ea.com/games/the-sims/mysims-cozy-bundle/news/03-18-2025-update)."
+      ],
+      "cons": [
+       "Sold only as a bundle with Kingdom."
+      ],
+      "verdict": "Play this.",
+      "avoid": null
+     },
+     {
+      "name": "MySims (Wii, DS)",
+      "platforms": [
+       "Wii",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The originals."
+      ],
+      "cons": [
+       "No autosave or remaster updates."
+      ],
+      "verdict": "Superseded by the Cozy Bundle.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5036,
+    "best": {
+     "name": "MySims Kingdom (Cozy Bundle, Switch or PC)",
+     "platforms": [
+      "Switch",
+      "Steam"
+     ]
+    },
+    "why": "Kingdom improved on the first MySims and outscored it: a wand-wielding adventure across islands, building with scrolls to solve each island's problems. The Cozy Bundle remaster on Switch and PC is the current version, with the same added autosave, faster loading and camera options as MySims (https://www.nintendolife.com/games/switch-eshop/mysims_cozy_bundle, https://www.ea.com/games/the-sims/mysims-cozy-bundle/news/03-18-2025-update).",
+    "pros": [
+     "More structure and variety than the first MySims."
+    ],
+    "cons": [
+     "Simple puzzles for adult players."
+    ],
+    "versions": [
+     {
+      "name": "MySims Kingdom (Cozy Bundle, Switch or PC)",
+      "platforms": [
+       "Switch",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "MySims Cozy Bundle remaster on Switch (November 2024) and PC (March 2025), with autosave, faster loading and a camera auto-rotation toggle added to both (https://www.nintendolife.com/games/switch-eshop/mysims_cozy_bundle, https://www.ea.com/games/the-sims/mysims-cozy-bundle/news/03-18-2025-update)."
+      ],
+      "cons": [],
+      "verdict": "Play this.",
+      "avoid": null
+     },
+     {
+      "name": "MySims Kingdom (Wii, DS)",
+      "platforms": [
+       "Wii",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "The originals."
+      ],
+      "cons": [
+       "No remaster updates."
+      ],
+      "verdict": "Superseded.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 5156,
+    "best": {
+     "name": "The Sims 2: Castaway (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "Castaway strands a group of Sims on an island to forage, build shelter and find the rest of the crew. It released in October 2007 on Wii, PS2, PSP and DS; Metacritic scores are Wii 73, PS2 71, DS 66 and PSP 64 (https://en.wikipedia.org/wiki/The_Sims_2:_Castaway). The home console and PSP versions start on the island, while the DS version starts in a crate and plays differently (https://www.thesimswiki.com/wiki/Comparison_between_Castaway_series). The PC and Mac Castaway Stories is a separate game (https://www.thesimswiki.com/wiki/Comparison_between_Castaway_series).",
+    "pros": [
+     "A clear survival goal gives the Sims formula a direction."
+    ],
+    "cons": [
+     "Sims never age and there are no NPCs to meet ({CWC})."
+    ],
+    "versions": [
+     {
+      "name": "The Sims 2: Castaway (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Highest-rated version (73) (https://en.wikipedia.org/wiki/The_Sims_2:_Castaway)."
+      ],
+      "cons": [],
+      "verdict": "The pick.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims 2: Castaway (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Nearly as well reviewed (71) (https://en.wikipedia.org/wiki/The_Sims_2:_Castaway)."
+      ],
+      "cons": [],
+      "verdict": "Equal alternative.",
+      "avoid": null
+     },
+     {
+      "name": "The Sims 2: Castaway (PSP, DS)",
+      "platforms": [
+       "PSP",
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "Lowest scores (PSP 64, DS 66); the DS version is a different design (https://en.wikipedia.org/wiki/The_Sims_2:_Castaway, https://www.thesimswiki.com/wiki/Comparison_between_Castaway_series)."
+      ],
+      "verdict": "Only for handheld players.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [
+     "In Japan the DS version was called The Sims 2: Survival (https://en.wikipedia.org/wiki/The_Sims_2:_Castaway)."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 5035,
+    "best": {
+     "name": "MySims Agents (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "MySims Agents turns the series into a detective adventure against the villain Morcubus, with puzzle minigames instead of money, and is the best-reviewed MySims game (Metacritic 78, IGN 7.8). The DS version is a different game made by Tose, with another story about a thief called V; it scored 60 on Metacritic and 4.9 from IGN (https://en.wikipedia.org/wiki/MySims_Agents). Agents was not included in the Cozy Bundle.",
+    "pros": [
+     "A real story and case structure."
+    ],
+    "cons": [
+     "Not remastered; Wii only for the good version."
+    ],
+    "versions": [
+     {
+      "name": "MySims Agents (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Better story and puzzles; Metacritic 78 (https://en.wikipedia.org/wiki/MySims_Agents)."
+      ],
+      "cons": [],
+      "verdict": "The one to play.",
+      "avoid": null
+     },
+     {
+      "name": "MySims Agents (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Different story."
+      ],
+      "cons": [
+       "Weak reviews (Metacritic 60) (https://en.wikipedia.org/wiki/MySims_Agents)."
+      ],
+      "verdict": "Skip.",
+      "avoid": "A separate, much weaker game."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 10632,
+    "best": {
+     "name": "The Sims Medieval (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The Sims Medieval uses The Sims 3's engine for a quest-driven RPG: you rule a kingdom and send hero Sims (knights, wizards, bards) on quests, with one expansion, Pirates and Nobles (https://en.wikipedia.org/wiki/The_Sims). The expansion is hard to buy on its own in the EA app; EA support has pointed buyers to the Deluxe Edition instead (https://forums.ea.com/discussions/the-sims-franchise-discussion-en/is-there-a-way-to-get-the-sims-medieval-pirates-and-nobles-expansion-ea-app/11072015).",
+    "pros": [
+     "Quests give Sims play a structure no other entry has."
+    ],
+    "cons": [
+     "Quests repeat; the kingdom is small."
+    ],
+    "versions": [
+     {
+      "name": "The Sims Medieval (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "Buy the Deluxe Edition to get Pirates and Nobles.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   },
+   {
+    "game_id": 13151,
+    "best": {
+     "name": "The Sims FreePlay (Mobile)",
+     "platforms": [
+      "Mobile"
+     ]
+    },
+    "why": "FreePlay is EA's free-to-play mobile Sims, launched on iOS in December 2011 and Android in February 2012 (https://en.wikipedia.org/wiki/The_Sims), and still updated: it had eight updates in 2025 (https://simscommunity.info/2025/12/24/sims-freeplay-2025-updates/). Its sister game The Sims Mobile shut down in January 2026 (https://www.ea.com/games/the-sims/news/final-update).",
+    "pros": [
+     "Still supported after more than a decade."
+    ],
+    "cons": [
+     "Free-to-play pacing around timers and purchases."
+    ],
+    "versions": [
+     {
+      "name": "The Sims FreePlay (Mobile)",
+      "platforms": [
+       "Mobile"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only version.",
+      "avoid": null
+     }
+    ],
+    "skip": "A free-to-play mobile take on the formula; the PC games are much deeper.",
+    "tips": [],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "preferred_why": "Each numbered game rebuilds the same idea, so release order shows the series growing: the original's single household, The Sims 2's aging and genetics, The Sims 3's open town and Create a Style, and The Sims 4's emotions and easy building. Played backwards, the older games' limits are much harder to accept. The spin-offs are optional detours.",
+    "why": "Main games and the best spin-offs, oldest first.",
+    "games": [
+     {
+      "game_id": 223,
+      "note": "Legacy Collection"
+     },
+     {
+      "game_id": 224,
+      "note": "Legacy Collection"
+     },
+     {
+      "game_id": 2158,
+      "note": "Optional"
+     },
+     {
+      "game_id": 2689,
+      "note": "Optional, Cozy Bundle"
+     },
+     {
+      "game_id": 5156,
+      "note": "Optional"
+     },
+     {
+      "game_id": 5036,
+      "note": "Optional, Cozy Bundle"
+     },
+     {
+      "game_id": 260,
+      "note": null
+     },
+     {
+      "game_id": 5035,
+      "note": "Optional"
+     },
+     {
+      "game_id": 10632,
+      "note": "Optional"
+     },
+     {
+      "game_id": 3212,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Quick start",
+    "why": "For players who want the two most complete games first.",
+    "games": [
+     {
+      "game_id": 224,
+      "note": null
+     },
+     {
+      "game_id": 3212,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Every numbered game is far bigger with its expansions; the base game alone is a sample of what it can be."
+  ],
+  "fun_facts": [
+   "A demo at E3 1999 in which two female Sims kissed drew attention to the game before launch (https://www.history.com/this-day-in-history/february-4/the-sims-game-released)."
+  ],
+  "uncertain": [
+   "Specific differences between the Wii and original DS versions of MySims and MySims Kingdom and the Cozy Bundle remaster, beyond the listed updates, were not confirmed.",
+   "Differences between the PS2, Xbox and GameCube versions of the console games were not researched.",
+   "The Wii, DS and 3DS versions of The Sims 3 were not researched in detail.",
+   "Whether The Sims Medieval is sold on Steam today, and whether a Mac version is sold, was not confirmed.",
+   "MySims Party, Racing, Camera and The Sims Carnival: Bumper Blast were not researched and have no entries.",
+   "FreePlay updates in 2026 were not confirmed."
+  ]
+ }
+]
