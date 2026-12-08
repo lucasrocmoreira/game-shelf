@@ -52,7 +52,7 @@
       "avoid": null}
     ],
     "skip": null,
-    "tips": ["Use night vision only when you need it: batteries are limited, and the dark rooms you can't avoid will drain them."],
+    "tips": ["Night vision drains the camcorder battery the whole time it is on, so switch it off in lit areas and change batteries only when the current one is empty; you can hold 10 spares on Normal and fewer on harder settings (https://www.gamesradar.com/outlast-survival-guide).", "Before pulling a lever or switch, find the nearest hiding spot, since the noise brings inmates; in a chase, pursuers can vault obstacles but cannot crawl through gaps or climb ledges (https://www.gamesradar.com/outlast-survival-guide)."],
     "fun_facts": [],
     "requires": null
    },
@@ -80,7 +80,7 @@
       "avoid": null}
     ],
     "skip": null,
-    "tips": ["Choose Story Mode on a first run if trial-and-error chases put you off; it reduces enemy perception and removes some encounters (https://www.cubed3.com/games/reviews/nintendo-switch/outlast-2)."],
+    "tips": ["Choose Story Mode on a first run if trial-and-error chases put you off; it reduces enemy perception and removes some encounters (https://www.cubed3.com/games/reviews/nintendo-switch/outlast-2).", "Crawl to check low spots such as under fridges and gaps behind furniture: that is where many spare batteries and bandages are hidden (https://www.pcgamer.com/outlast-2-guide/).", "Do not look back while fleeing; it rarely helps and often makes you run into something ahead (https://www.pcgamer.com/outlast-2-guide/)."],
     "fun_facts": ["Outlast 2 was refused classification in Australia because the board was mistakenly sent an alpha-build video; the game itself was never changed (https://www.pcgamer.com/au/outlast-2-australian-classification-confusion-explained-by-studio)."],
     "requires": null
    },
@@ -108,7 +108,7 @@
       "avoid": null}
     ],
     "skip": null,
-    "tips": [],
+    "tips": ["Turn on the noise and darkness indicators in the General settings; they show when you are making sound and whether you are lit or hidden (https://store.epicgames.com/news/the-outlast-trials-12-tips-to-help-you-survive).", "Playing solo, you get three attempts per trial plus any respawn pills found in emergency cabinets, and the Blind rig is the suggested first pick for solo players (https://store.epicgames.com/news/the-outlast-trials-12-tips-to-help-you-survive)."],
     "fun_facts": ["Its 2020 teaser carried the tagline 'Freedom ends in 2021', two years before early access began (https://outlast.fandom.com/wiki/The_Outlast_Trials)."],
     "requires": "Online connection"
    }
@@ -126,8 +126,7 @@
    "Exact PS4 and Xbox One release dates of Outlast and the contents of the Outlast Trinity collection were not confirmed.",
    "No native PS5 or Xbox Series versions of the first two games were found.",
    "Whether Outlast 2's Story Mode is in every version (it is confirmed on Switch) was not confirmed.",
-   "That The Outlast Trials has no offline mode rests on a low-trust source; whether the Invasion mode is optional was not confirmed.",
-   "Game-specific tips were not checked against IGN guides."
+   "That The Outlast Trials has no offline mode rests on a low-trust source; whether the Invasion mode is optional was not confirmed."
   ]
  }
 ]

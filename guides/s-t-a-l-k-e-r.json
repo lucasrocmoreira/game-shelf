@@ -65,7 +65,7 @@
       "avoid": null}
     ],
     "skip": null,
-    "tips": [],
+    "tips": ["Stash locations only come from searching bodies in this game (the sequels also sell them), so loot fallen stalkers and check the PDA map for new stash icons (https://www.windowscentral.com/gaming/stalker-guide-7-beginner-tips-for-xbox-players-from-someone-whos-been-a-fan-on-pc-for-years).", "The Rostok arena pays out about 44,000 rubles over its fights, an early source of money for better gear (https://www.windowscentral.com/gaming/stalker-guide-7-beginner-tips-for-xbox-players-from-someone-whos-been-a-fan-on-pc-for-years)."],
     "fun_facts": ["The Enhanced Edition removed the 'ChAES in the name of VI Lenin' sign outside the power plant, one of the changes that drove its negative launch reviews (https://www.pcgamer.com/games/fps/stalker-remaster-reviews-crater-to-mostly-negative-as-players-lament-deleted-soviet-monuments-yanked-russian-language-and-blurry-graphics-that-i-didnt-notice-in-23-hours-playing)."],
     "requires": null
    },
@@ -106,7 +106,7 @@
       "avoid": "Do not play the original unpatched and unmodded: save corruption and broken quests can end a run."}
     ],
     "skip": null,
-    "tips": ["Keep several save slots and rotate them; even patched, Clear Sky can corrupt or trap a save in a bad spot."],
+    "tips": ["Bleeding is harsher here than in the other two games, so carry more bandages than you think you need; enemies also throw grenades often (https://www.windowscentral.com/gaming/stalker-guide-7-beginner-tips-for-xbox-players-from-someone-whos-been-a-fan-on-pc-for-years)."],
     "fun_facts": ["Patch 1.5.09 added HDAO ambient occlusion, but a file-path mistake meant it only worked from 1.5.10 (https://tcrf.net/S.T.A.L.K.E.R.:_Clear_Sky/Version_Differences)."],
     "requires": null
    },
@@ -146,7 +146,7 @@
       "avoid": null}
     ],
     "skip": null,
-    "tips": [],
+    "tips": ["After an emission there is a chance of new artifacts in Zaton's anomaly fields, so revisiting them is a steady way to earn money (https://www.windowscentral.com/gaming/stalker-guide-7-beginner-tips-for-xbox-players-from-someone-whos-been-a-fan-on-pc-for-years)."],
     "fun_facts": [],
     "requires": null
    },
@@ -182,7 +182,7 @@
       "avoid": null}
     ],
     "skip": null,
-    "tips": [],
+    "tips": ["Save before major conversations and choices: there are four endings, and an older save lets you go back for another (https://www.videogamer.com/guides/stalker-2-tips-and-tricks).", "Weapons, suits and gas masks wear down and jam; repair them at a technician in a major camp such as Zalissya or Slag Heap (https://www.videogamer.com/guides/stalker-2-tips-and-tricks).", "Bandages stop bleeding but heal little, and medkits heal a lot but do not stop bleeding, so you often need both (https://www.videogamer.com/guides/stalker-2-tips-and-tricks).", "An early pistol suppressor sits in a stash in Zalissya's marked building during the Dangerous Visitors side quest (https://www.videogamer.com/guides/stalker-2-tips-and-tricks)."],
     "fun_facts": [],
     "requires": null
    }
@@ -194,14 +194,13 @@
    {"kind": "story", "label": "Story order", "why": "Clear Sky is set before Shadow of Chornobyl; Call of Prypiat follows it; S.T.A.L.K.E.R. 2 comes years later.",
     "games": [{"game_id": 4840, "note": null}, {"game_id": 320, "note": null}, {"game_id": 7605, "note": null}, {"game_id": 101440, "note": null}]}
   ],
-  "tips": ["Throw bolts ahead of you to reveal invisible anomalies; it is the series' oldest and most useful habit."],
+  "tips": ["Throw bolts ahead of you to reveal invisible anomalies; they are unlimited, and in Heart of Chornobyl they can also briefly disable an anomaly (https://www.windowscentral.com/gaming/stalker-guide-7-beginner-tips-for-xbox-players-from-someone-whos-been-a-fan-on-pc-for-years; https://www.videogamer.com/guides/stalker-2-tips-and-tricks)."],
   "fun_facts": [],
   "uncertain": [
    "The exact March 2024 date of the PS4 and Xbox One Legends of the Zone release was not confirmed; Nintendo Life only says March.",
    "How the original games are launched on Steam after the Enhanced Edition update (a separate app or a launcher option) was not confirmed.",
    "Whether the Enhanced Editions reached Switch or Switch 2 was not found; this guide assumes they did not.",
-   "Reviews of the Cost of Hope expansion and details of Update 2.0 were not checked.",
-   "Game-specific tips were not checked against IGN guides."
+   "Reviews of the Cost of Hope expansion and details of Update 2.0 were not checked."
   ]
  }
 ]
