@@ -1,0 +1,648 @@
+[
+ {
+  "format": 2,
+  "id": 1974,
+  "franchise": "SimCity",
+  "written_by": "Claude",
+  "written_on": "2026-12-08",
+  "summary": "SimCity is Will Wright's city-building simulation, published by Maxis from 1989 and by Electronic Arts after it bought Maxis. You zone land, lay roads, power and water, set taxes and watch a city grow or decay according to rules you have to learn by experiment. There is no story and no ending. The core series runs from SimCity (1989) through SimCity 2000 (1993), SimCity 3000 (1999) and SimCity 4 (2003) to the 2013 reboot, with each numbered game a full redesign on PC. Around them sit console ports and remakes (the SNES SimCity with Nintendo's additions, SimCity DS, SimCity Creator on Wii), spin-offs that let you drive or fly through your cities (SimCopter, Streets of SimCity), and the free-to-play mobile SimCity BuildIt (https://wikiwand.com/en/SimCity_(1989_video_game), https://www.wikiwand.com/en/SimCity). The genre the series invented has largely moved to Cities: Skylines, which was greenlit after the 2013 reboot's poor reception.",
+  "evolution": [
+   {
+    "period": "1985-1991",
+    "title": "A software toy",
+    "text": "Will Wright began SimCity in 1985 after enjoying the map editor of his own earlier game more than the game itself. Other publishers turned it down; Maxis published it in February 1989 with Broderbund distributing, and it sold slowly until press coverage turned it into a best-seller. It was ported to around 25 platforms, and Nintendo developed its own SNES version in 1991 that sold nearly 2 million copies, far more than the roughly 300,000 on PC (https://wikiwand.com/en/SimCity_(1989_video_game))."
+   },
+   {
+    "period": "1993-1999",
+    "title": "Isometric cities and the peak years",
+    "text": "SimCity 2000 (1993) moved to an isometric view with terrain height, underground water pipes and subways, and sold about 4.2 million copies. It was followed by a Special Edition with the Urban Renewal Kit, a four-player Network Edition and many console ports of varying quality, plus spin-offs that put you inside SimCity 2000 cities: SimCopter (1996) and Streets of SimCity (1997). SimCity 3000 (1999) and its Unlimited edition (2000) added neighbours, advisers and landmarks and sold around 5 million (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_2000, https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_3000)."
+   },
+   {
+    "period": "2003-2008",
+    "title": "SimCity 4 and the side roads",
+    "text": "SimCity 4 (2003) linked cities into regions and was expanded by Rush Hour the same year; the pair, sold as the Deluxe Edition, is still the series' most played game thanks to two decades of mods such as the Network Addon Mod (https://www.gog.com/en/game/simcity_4_deluxe_edition, https://www.pcgamer.com/mod-of-the-week-network-addon-mod-for-simcity-4). Maxis then moved to Spore, and outside studios made SimCity Societies (Tilted Mill, 2007), which dropped zoning and utilities for 'societal values', plus SimCity DS and SimCity Creator for Nintendo systems (https://wikiwand.com/en/articles/Simcity_Societies)."
+   },
+   {
+    "period": "2013-today",
+    "title": "The reboot and after",
+    "text": "The 2013 SimCity launched with an always-online requirement, server outages and small city plots. An offline mode arrived in March 2014, but the damage was done: Maxis Emeryville closed in 2015 and no PC SimCity has followed (https://www.wikiwand.com/en/SimCity, https://www.pcgamesn.com/simcity/all-aboard-local-motive-simcity-offline-mode-coming-today-update-10). EA has since kept the classics on sale: SimCity 2000 Special Edition, SimCity 3000 Unlimited and SimCity 4 Deluxe on GOG, 3000 Unlimited on Steam since March 2024, and the 2013 game in PC Game Pass (https://www.gog.com/en/game/simcity_2000_special_edition, https://store.steampowered.com/app/2741560/)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 1272,
+   "why": "The SNES SimCity teaches the basics (zones, power, roads, taxes) in a game you can understand in an afternoon, and each later game adds a layer on top. If you only want one city builder from the series, go straight to SimCity 4 Deluxe."
+  },
+  "games": [
+   {
+    "game_id": 1272,
+    "best": {
+     "name": "SimCity (SNES)",
+     "platforms": [
+      "SNES"
+     ]
+    },
+    "why": "The original SimCity is a top-down grid of residential, commercial and industrial zones, roads, rail, power plants, police and fire stations. Your job is to keep the three zone types in balance, keep traffic and crime down and keep the budget positive. It has several scenarios (fix a real city after a disaster) and an open mode. Of its roughly 25 versions, the one Nintendo developed for the SNES in 1991 is the most pleasant today. It keeps the full simulation and adds a lot: Dr. Wright, an adviser who tells you what is going wrong; reward buildings unlocked as the city grows (a mayor's house, casinos, amusement parks, an expo centre, and a Mario statue at 500,000 people); seasons; Bowser as the monster disaster; a bank loan; two extra scenarios (Las Vegas and Freeland); and Soyo Oka's soundtrack (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_(1989_video_game)). The PC versions are the 'pure' original with mouse control and were later upgraded in a 1995 Deluxe CD-ROM with new graphics, sound and a terrain editor. Micropolis, the GPL release of the original code from 2008, is a free way to play the PC design in a browser or on Linux, without the SimCity name.",
+    "pros": [
+     "Simple enough to learn in minutes, with a simulation that still punishes careless zoning.",
+     "The SNES reward buildings give the city goals beyond population.",
+     "Scenarios such as fixing San Francisco after the 1906 earthquake give short, focused challenges."
+    ],
+    "cons": [
+     "No terrain height, water system or underground layer: everything the sequels add is missing.",
+     "Advisers and data views are thin, so you often guess why a zone is failing.",
+     "Traffic and pollution are crude next to SimCity 4."
+    ],
+    "versions": [
+     {
+      "name": "SimCity (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": true,
+      "pros": [
+       "Dr. Wright explains problems as they happen.",
+       "Reward buildings, the Mario statue, seasons and Bowser make the city feel alive.",
+       "Two exclusive scenarios (Las Vegas alien attack, Freeland with no water) and a $10,000 bank loan.",
+       "Soyo Oka's soundtrack is the best of any version."
+      ],
+      "cons": [
+       "Controller-driven cursor is slower than a mouse (the SNES Mouse is not supported, as far as could be confirmed).",
+       "Schools and hospitals are placed by the game, not by you.",
+       "Its Wii Virtual Console release ended in 2013; whether it is on Nintendo Switch Online was not confirmed."
+      ],
+      "verdict": "The version to play: the same simulation with Nintendo's guidance and goals on top.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity (PC: DOS, Windows, Mac, Amiga)",
+      "platforms": [
+       "DOS",
+       "Mac",
+       "Amiga"
+      ],
+      "best": false,
+      "pros": [
+       "Mouse control and the original Maxis rule set.",
+       "The 1995 Deluxe CD-ROM adds new graphics, sound and a terrain editor; the Amiga CDTV version adds 3 scenarios (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_(1989_video_game))."
+      ],
+      "cons": [
+       "None of the SNES reward buildings, adviser or seasons.",
+       "Not sold today; needs DOSBox or an emulator."
+      ],
+      "verdict": "For purists who want the original design with a mouse.",
+      "avoid": null
+     },
+     {
+      "name": "Micropolis (open source, browser and Linux)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Free and legal: the original code released under GPL 3 in 2008, with browser versions such as micropolisJS (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_(1989_video_game))."
+      ],
+      "cons": [
+       "No SimCity name or Nintendo additions; presentation varies by fork."
+      ],
+      "verdict": "The easiest way to try the 1989 design today at no cost.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity (Commodore 64)",
+      "platforms": [
+       "Commodore 64"
+      ],
+      "best": false,
+      "pros": [
+       "Runs on the 8-bit machine."
+      ],
+      "cons": [
+       "No police or fire stations, stadiums or rail, and earthquakes are the only disaster."
+      ],
+      "verdict": "A curiosity only.",
+      "avoid": "Too much of the game is missing."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Keep power plants and industry away from homes: pollution drags residential land value down, and a rail line or road link between them is enough to keep the city working."
+    ],
+    "fun_facts": [
+     "A cancelled NES version shown at CES 1991 was found as a prototype in 2017 and released by the Video Game History Foundation on Christmas Day 2018 (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_(1989_video_game))."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 330,
+    "best": {
+     "name": "SimCity 2000 Special Edition (PC, GOG)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "SimCity 2000 turned the flat grid into an isometric landscape with hills, water, an underground layer for pipes and subways, light and dense zoning, schools, hospitals, prisons, newspapers and arcologies. It is the version of SimCity most people of a certain age remember, and it still plays well. The PC Special Edition (1995) is the complete version: it bundles the Urban Renewal Kit building editor, the Great Disasters scenario pack and remade music and video, and GOG sells it ready to run in DOSBox on Windows and macOS (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_2000, https://www.gog.com/en/game/simcity_2000_special_edition). The original 1993 Mac release was praised as the better of the first two computer versions, the Network Edition (1996) adds four-player cities where land must be bought, and the console ports all cut something: the SNES version has no riots or volcanoes and only one save slot, the PlayStation version's city does not evolve over time, the Saturn version scrolls slowly without mouse support, and the GBA version drops arcologies and the water system.",
+    "pros": [
+     "Terrain, water and the underground layer make planning genuinely spatial.",
+     "Newspapers report on the city and add humour.",
+     "Arcologies give a late-game goal for huge cities.",
+     "Huge scenario and building-editor support in the Special Edition."
+    ],
+    "cons": [
+     "Interface is mouse-only and fiddly by modern standards.",
+     "Traffic simulation is simple, so transport barely matters.",
+     "Late-game cities run themselves, and money becomes meaningless."
+    ],
+    "versions": [
+     {
+      "name": "SimCity 2000 Special Edition (PC, GOG)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the Urban Renewal Kit, the Great Disasters scenarios, bonus cities and remade music.",
+       "Sold on GOG with DOSBox preconfigured for Windows 10/11 and macOS, at a low price (https://www.gog.com/en/game/simcity_2000_special_edition)."
+      ],
+      "cons": [
+       "DOS resolution and interface; no widescreen."
+      ],
+      "verdict": "The complete game, ready to run on a modern computer.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity 2000 Network Edition (Windows)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Up to four players build in one region; land must be bought."
+      ],
+      "cons": [
+       "Cascading menus instead of the toolbar; not sold today."
+      ],
+      "verdict": "Only for a nostalgic multiplayer session.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity 2000 (Saturn, PS1)",
+      "platforms": [
+       "Saturn",
+       "PS1"
+      ],
+      "best": false,
+      "pros": [
+       "Saturn adds enhanced graphics; PS1 adds a volcano scenario for Portland and a car tour mode (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_2000)."
+      ],
+      "cons": [
+       "Slow scrolling and no mouse on Saturn; on PS1 the city's look does not evolve over time."
+      ],
+      "verdict": "Playable on a couch, but the PC version is better in every way that matters.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity 2000 (SNES)",
+      "platforms": [
+       "SNES"
+      ],
+      "best": false,
+      "pros": [
+       "Anime-style art and five scenarios."
+      ],
+      "cons": [
+       "No riots or volcanoes, a six-map limit, no difficulty setting and one save slot."
+      ],
+      "verdict": "Skip it for the PC version or the SNES SimCity.",
+      "avoid": "Cut down and limited to one save."
+     },
+     {
+      "name": "SimCity 2000 (GBA)",
+      "platforms": [
+       "GBA"
+      ],
+      "best": false,
+      "pros": [
+       "Portable."
+      ],
+      "cons": [
+       "No arcologies at launch and no water system."
+      ],
+      "verdict": "Missing too much of what defines SimCity 2000.",
+      "avoid": "The water system, a core part of the game, is gone."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Lay water pipes in the underground view as soon as the city grows past a few blocks: dense zones will not develop without water.",
+     "Read the newspaper: its headlines flag what residents want before the numbers show it."
+    ],
+    "fun_facts": [
+     "EA gave the Special Edition away free on Origin for a limited time in December 2014 (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_2000).",
+     "Japan got two Nintendo 64 versions: a SimCity 2000 port with monster attacks and minigames, and SimCity 64 on the 64DD, the first 3D SimCity, with a night view and pedestrians you could walk among."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1496,
+    "best": {
+     "name": "SimCopter (Windows)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "SimCopter (1996) puts you in a helicopter over 3D cities, flying missions such as fighting fires, catching criminals and rescuing people. It had a single Windows release and is not sold today. It is remembered mainly for a hidden Easter egg: programmer Jacques Servin added men in swim trunks who kissed on certain dates; he was fired and later copies removed it (https://lgbtqgamearchive.com/2015/08/31/gay-sims-easter-egg-and-controversy-in-simcopter). Its 3D cities look very rough today.",
+    "pros": [
+     "A rare chance to see a SimCity-era city from street level."
+    ],
+    "cons": [
+     "Primitive 1996 3D and repetitive missions.",
+     "Not sold anywhere today."
+    ],
+    "versions": [
+     {
+      "name": "SimCopter (Windows)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "A historical curiosity: hard to get running and not much fun beyond the novelty.",
+    "requires": null
+   },
+   {
+    "game_id": 1497,
+    "best": {
+     "name": "Streets of SimCity (Windows)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "Streets of SimCity (1997) lets you drive and fight in cars through any SimCity 2000 city, with network deathmatch for up to eight players. It was the last Maxis game made without EA oversight (https://www.wikiwand.com/en/Streets_of_SimCity). It had one release, is not sold today and was poorly received.",
+    "pros": [
+     "Driving through your own SimCity 2000 cities is a neat idea."
+    ],
+    "cons": [
+     "Weak driving and combat; out of print."
+    ],
+    "versions": [
+     {
+      "name": "Streets of SimCity (Windows)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "Only of interest as a footnote to SimCity 2000.",
+    "requires": null
+   },
+   {
+    "game_id": 237,
+    "best": {
+     "name": "SimCity 3000 Unlimited (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "SimCity 3000 adds neighbouring cities you trade with (selling garbage or buying power), a waste-management system, advisers and petitioners who comment on everything, landmarks and much more detailed buildings. It is the most charming SimCity to look at and to listen to. The Unlimited edition (2000) is the one to play: it adds East Asian and European building sets, a snapshot feature, an improved Building Architect Tool, four new disasters (locusts and space junk among them), more landmarks, 13 scenarios, a new intro and five new music tracks (https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_3000). It is what GOG sells (since 2016) and what Steam sells (since March 2024, also in EA Play), so there is no reason to look for the base game (https://store.steampowered.com/app/2741560/).",
+    "pros": [
+     "Neighbour deals give a new way to balance the budget.",
+     "Garbage disposal becomes a real planning problem.",
+     "Jazzy soundtrack and detailed, varied buildings.",
+     "Advisers' and petitioners' comments make the city feel populated."
+    ],
+    "cons": [
+     "Advisers can become repetitive and nagging (GameSpot's main complaint, per https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/SimCity_3000).",
+     "Single-city focus: no regions yet.",
+     "Old Windows game: no official widescreen support listed on Steam."
+    ],
+    "versions": [
+     {
+      "name": "SimCity 3000 Unlimited (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Adds Asian and European building sets, 13 scenarios, a Scenario Creator, 4 disasters and 95+ landmarks.",
+       "Cheap and easy to buy on Steam or GOG."
+      ],
+      "cons": [
+       "The Steam page lists Windows XP to 10 and gives no widescreen information."
+      ],
+      "verdict": "The version to buy: everything in the base game and more.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity 3000 (1999, Windows, Mac, Linux)",
+      "platforms": [
+       "Other",
+       "Mac",
+       "Linux"
+      ],
+      "best": false,
+      "pros": [
+       "The Linux port by Loki Games was a rare native Linux release."
+      ],
+      "cons": [
+       "Lacks all Unlimited additions; not sold today."
+      ],
+      "verdict": "Superseded by Unlimited.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Sign neighbour deals to take other cities' garbage only if you have spare landfill: a full landfill with nowhere to send waste makes trash pile up in the streets."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1275,
+    "best": {
+     "name": "SimCity 4 Deluxe Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "SimCity 4 is the deepest game in the series. Cities sit in a region and share commuters, demand and utilities with their neighbours, terraforming happens in a 'God mode' before you found a city, and a detailed simulation of wealth levels, education, health and commuting decides what gets built. The Rush Hour expansion, included in the Deluxe Edition that is the only version sold today, adds more transport options and the U-Drive-It missions. On top of that sit twenty years of mods: the Network Addon Mod (NAM), now maintained by the NAMTeam on GitHub, adds multi-lane highways, high-speed rail, trams, turning lanes and fixes traffic pathfinding (https://www.pcgamer.com/mod-of-the-week-network-addon-mod-for-simcity-4, https://www.github.com/NAMTeam/Network-Addon-Mod). The Deluxe Edition on GOG or Steam is the pick; GOG's shortcut already includes the -CPUCount:1 parameter that stops the crashes the game suffers on multi-core processors (https://www.gog.com/forum/simcity_series/simcity_4_tips_for_running_on_modern_windows/post1).",
+    "pros": [
+     "Regions make several cities interact, so a city can specialise.",
+     "Detailed transport and commute simulation, especially with Rush Hour and NAM.",
+     "Huge mod library still being updated.",
+     "Terraforming tools let you shape the region before you build."
+    ],
+    "cons": [
+     "Steep learning curve with little guidance.",
+     "Old engine: needs launch parameters for stability and widescreen on modern Windows.",
+     "Large cities run slowly and the simulation clock can stutter."
+    ],
+    "versions": [
+     {
+      "name": "SimCity 4 Deluxe Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes Rush Hour.",
+       "GOG preconfigures the multi-core crash fix; widescreen works with -CustomResolution:enabled and an -r parameter such as -r1920x1080x32 (https://www.gog.com/en/game/simcity_4_deluxe_edition)."
+      ],
+      "cons": [
+       "Windows only on GOG."
+      ],
+      "verdict": "The only version anyone should buy today.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity 4 (2003, base game)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Lacks Rush Hour's transport additions, which much of the mod scene also assumes."
+      ],
+      "verdict": "Superseded by the Deluxe Edition.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "If the game crashes on start or during play, add -CPUCount:1 to the launch options (GOG adds it for you); -intro:off skips the intro and -d:Software can help if it crashes before the menu (https://www.gog.com/forum/simcity_series/simcity_4_tips_for_running_on_modern_windows/post1).",
+     "Install the Network Addon Mod before building big cities: it fixes the traffic pathfinding as well as adding road types."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 1494,
+    "best": {
+     "name": "SimCity DS (DS)",
+     "platforms": [
+      "DS"
+     ]
+    },
+    "why": "SimCity DS (2007 in the West) is a portable SimCity with stylus controls, world landmarks, proclamations you sign with the stylus and a fire mechanic where you blow into the microphone (https://3dsvc.nintendolife.com/games/ds/simcity_ds). It is a reasonable handheld city builder, but cramped next to the PC games, and it is only on DS.",
+    "pros": [
+     "Stylus building suits the genre better than a controller.",
+     "Landmarks from real cities give goals."
+    ],
+    "cons": [
+     "Small screens and small maps compared with the PC games."
+    ],
+    "versions": [
+     {
+      "name": "SimCity DS (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "Fine on the go, but SimCity 2000 or 4 on PC is the better use of the time.",
+    "requires": null
+   },
+   {
+    "game_id": 1491,
+    "best": {
+     "name": "SimCity Societies (PC)",
+     "platforms": [
+      "Other"
+     ]
+    },
+    "why": "SimCity Societies (2007), made by Tilted Mill while Maxis worked on Spore, removes zoning, pipes and power grids. Instead you place buildings that produce six 'societal values' (productivity, prosperity, creativity, spirituality, authority, knowledge) that shape what kind of city you get. Critics found it oversimplified and slow (Metacritic 63), and the Destinations expansion did not help (https://wikiwand.com/en/articles/Simcity_Societies).",
+    "pros": [
+     "Themed societies (authoritarian, spiritual, creative) can look striking."
+    ],
+    "cons": [
+     "Little of the planning that defines SimCity.",
+     "Poor performance at release."
+    ],
+    "versions": [
+     {
+      "name": "SimCity Societies (PC)",
+      "platforms": [
+       "Other"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only meaningful release; the Destinations expansion adds tourism.",
+      "avoid": null
+     }
+    ],
+    "skip": "Not really a SimCity game; the numbered games are much better city builders.",
+    "requires": null
+   },
+   {
+    "game_id": 1493,
+    "best": {
+     "name": "SimCity Creator (Wii)",
+     "platforms": [
+      "Wii"
+     ]
+    },
+    "why": "SimCity Creator (2008) is a Wii city builder with pointer controls, a Freestyle mode, a Mission mode that moves the city through historical eras, and dinosaur and meteor disasters. Nintendo Life scored it 5/10: the camera shifts while you build with the pointer, online contests have no leaderboards, and the simulation is shallow; the reviewer suggested the SNES SimCity instead (https://www.nintendolife.com/games/wii/simcity_creator/review). A separate DS game shares the name.",
+    "pros": [
+     "Era-based visual themes are a nice touch."
+    ],
+    "cons": [
+     "Pointer camera fights you while you build.",
+     "Shallow simulation."
+    ],
+    "versions": [
+     {
+      "name": "SimCity Creator (Wii)",
+      "platforms": [
+       "Wii"
+      ],
+      "best": true,
+      "pros": [
+       "Home console version with the era-based Mission mode."
+      ],
+      "cons": [
+       "Camera and pointer problems."
+      ],
+      "verdict": "The version the reviews cover; neither is worth seeking out.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity Creator (DS)",
+      "platforms": [
+       "DS"
+      ],
+      "best": false,
+      "pros": [
+       "Stylus control."
+      ],
+      "cons": [
+       "How it differs from the Wii game was not confirmed."
+      ],
+      "verdict": "SimCity DS is the better-known DS city builder.",
+      "avoid": null
+     }
+    ],
+    "skip": "A weak, shallow city builder.",
+    "requires": null
+   },
+   {
+    "game_id": 1274,
+    "best": {
+     "name": "SimCity Complete Edition (PC, with offline mode)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "The 2013 SimCity rebuilt the series in the GlassBox engine, which simulates every individual citizen, car and unit of power. Cities specialise (mining, gambling, tourism, electronics) and share resources in a region with other players. At launch it required a constant connection, its servers failed, saves were lost, and city plots were tiny. Update 10 in March 2014 added offline single-player regions, local saves and a fixed-price global market, which GameSpot said meant the online requirement 'ceased to be a deal breaker'; small plots, 30-second-plus loads between cities and a region design built around multiplayer remain (https://www.pcgamesn.com/simcity/all-aboard-local-motive-simcity-offline-mode-coming-today-update-10, https://www.gamespot.com/reviews/simcity-updated-review/1900-6415726/). The Complete Edition adds the Cities of Tomorrow expansion and city sets, and is in PC Game Pass (https://xbox.com/en-us/games/store/simcity/9NHMC3SJBGZK).",
+    "pros": [
+     "Agent simulation you can follow down to a single car or citizen.",
+     "Excellent data layers and a clear, friendly interface.",
+     "Specialisations and Great Works give regions a purpose."
+    ],
+    "cons": [
+     "Tiny city plots: you run out of room quickly.",
+     "Traffic AI takes the shortest route and jams easily.",
+     "Offline mode loses leaderboards and region sharing, and online regions cannot be moved offline."
+    ],
+    "versions": [
+     {
+      "name": "SimCity Complete Edition (PC, with offline mode)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes Cities of Tomorrow and six city sets; DLC works offline.",
+       "In PC Game Pass."
+      ],
+      "cons": [
+       "Still has small plots and long loads between cities."
+      ],
+      "verdict": "If you want to try the reboot, play this, offline.",
+      "avoid": null
+     },
+     {
+      "name": "SimCity (2013, online launch version)",
+      "platforms": [
+       "Other"
+      ],
+      "best": false,
+      "pros": [
+       "Region multiplayer and leaderboards."
+      ],
+      "cons": [
+       "Always-online at launch, with outages and lost saves."
+      ],
+      "verdict": "The launch state no longer applies; online play is optional now.",
+      "avoid": null
+     }
+    ],
+    "skip": "Interesting simulation, but cramped; SimCity 4 Deluxe (or Cities: Skylines outside the series) is the better city builder.",
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "why": "The numbered PC games, oldest first, with the SNES version standing in for the original.",
+    "preferred_why": "Each SimCity is a complete redesign that keeps what came before and adds a layer: the SNES SimCity teaches zoning, power and taxes; 2000 adds terrain, water and an underground; 3000 adds neighbours, waste and advisers; 4 adds regions, commuting and the deepest transport simulation. Played in this order each layer arrives as a new problem to solve, while starting with SimCity 4 makes the earlier games feel bare. The spin-offs and the 2013 reboot are left out as weaker games.",
+    "games": [
+     {
+      "game_id": 1272,
+      "note": "Play the SNES version."
+     },
+     {
+      "game_id": 330,
+      "note": "Special Edition on PC."
+     },
+     {
+      "game_id": 237,
+      "note": "Unlimited edition."
+     },
+     {
+      "game_id": 1275,
+      "note": "Deluxe Edition, then add the Network Addon Mod."
+     }
+    ]
+   },
+   {
+    "kind": "newcomer",
+    "label": "Just one game",
+    "why": "If you only have time for one SimCity, play the deepest one and skip the history.",
+    "games": [
+     {
+      "game_id": 1275,
+      "note": "Deluxe Edition."
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [
+   "SimCity sold nearly seven times as many copies on the SNES as on PC (https://wikiwand.com/en/SimCity_(1989_video_game))."
+  ],
+  "uncertain": [
+   "Whether the SNES SimCity is in the Nintendo Switch Online SNES library, and whether the SNES version supported the SNES Mouse, were not confirmed.",
+   "SimCity 4 and Rush Hour release dates and Rush Hour's exact contents were not confirmed from a primary source; Wikipedia pages could not be read in this run.",
+   "The 2006 SimCity release that the data lists as a remake of the original was not identified, so it has no entry.",
+   "How the DS SimCity Creator differs from the Wii game, and who developed SimCity DS, were not checked.",
+   "SimCity BuildIt (mobile, free to play since 2014) is not in the data and is not covered."
+  ]
+ }
+]
