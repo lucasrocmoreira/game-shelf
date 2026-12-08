@@ -1,0 +1,476 @@
+[
+ {
+  "format": 2,
+  "id": -2466543,
+  "franchise": "Drakengard / NieR",
+  "written_by": "Claude",
+  "written_on": "2026-12-08",
+  "summary": "Drakengard and NieR are one series of dark action RPGs created by director Yoko Taro and published by Square Enix. Drakengard (2003) is a bleak dragon-riding war story whose strangest ending, Ending E, sends its characters into modern Tokyo; NieR (2010) is set in the ruined future that ending creates, and NieR:Automata (2017) takes place thousands of years after NieR. Drakengard 2 (2005) follows another ending of the first game in a timeline later separated from the rest, and Drakengard 3 (2013) is a prequel to the first game (https://en.wikipedia.org/wiki/Drakengard_2, https://en.wikipedia.org/wiki/Drakengard). The games are known for multiple endings that reframe the story, genre shifts in the middle of play, and Keiichi Okabe's music, more than for polish. The NieR games are on modern platforms; the Drakengard games remain on PS2 and PS3.",
+  "evolution": [
+   {
+    "period": "2003-2005",
+    "title": "Drakengard",
+    "text": "Cavia's Drakengard (Drag-On Dragoon in Japan) mixed hack-and-slash ground battles with aerial dragon combat. Its story and music were praised and its gameplay called repetitive (Metacritic 63); the Western release censored some of its taboo themes (https://en.wikipedia.org/wiki/Drakengard_(video_game)). Drakengard 2, directed by Akira Yasui with little input from Yoko, was received worse still (Metacritic 58) (https://en.wikipedia.org/wiki/Drakengard_2)."
+   },
+   {
+    "period": "2010-2014",
+    "title": "NieR and Drakengard 3",
+    "text": "NieR (2010) came in two versions in Japan: Replicant on PS3 with a young brother as the hero, and Gestalt on Xbox 360 with an older father. The West got only the father version, on both consoles. It sold modestly and was Cavia's last game (https://en.wikipedia.org/wiki/NieR_Replicant_ver.1.22474487139...). Access Games then made Drakengard 3 (2013, PS3), with Yoko back as director (https://en.wikipedia.org/wiki/Drakengard)."
+   },
+   {
+    "period": "2017-2022",
+    "title": "Automata and Replicant",
+    "text": "NieR:Automata (2017), made by PlatinumGames, combined Yoko's writing with first-class combat and sold over 6 million copies by 2021. It reached PC, Xbox One (as the Become As Gods Edition) and, in 2022, Switch (The End of YoRHa Edition). NieR Replicant ver.1.22474487139... (2021), an upgraded remake of the brother version of NieR by Toylogic, followed on PS4, Xbox One and PC (https://en.wikipedia.org/wiki/Drakengard, https://en.wikipedia.org/wiki/NieR_Replicant_ver.1.22474487139...)."
+   },
+   {
+    "period": "2021-today",
+    "title": "After Automata",
+    "text": "The mobile game NieR Reincarnation ran from 2021 until its service ended in April 2024. No new mainline game or Drakengard re-release was listed in the sources checked (https://en.wikipedia.org/wiki/Drakengard)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 7120,
+   "why": "Start with NieR Replicant ver.1.22474487139..., then play NieR:Automata. Both are on modern systems, Automata builds on Replicant's world and ending, and neither requires the Drakengard games."
+  },
+  "games": [
+   {
+    "game_id": 11635,
+    "best": {
+     "name": "Drakengard (PS2, Western release)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Drakengard follows Caim, a prince who survives a war by forming a pact with a dragon, and a cast of companions who are, almost without exception, deeply disturbed. Ground missions are repetitive hack-and-slash against huge numbers of soldiers; air missions put you on the dragon's back. The real draw is its nihilistic story and its five endings, each unlocked by replaying and collecting weapons, the last of which leads to NieR. It was released only on PS2. The Western version censored some mature themes, including incest and sexual taboos, while the European release also got major debugging and a changed in-game camera angle (https://en.wikipedia.org/wiki/Drakengard_(video_game)). The North American or European disc is the practical choice for English speakers; the Japanese Drag-On Dragoon is the uncensored original.",
+    "pros": [
+     "One of the bleakest, most unusual stories of its era.",
+     "Multiple endings, the last of which sets up NieR.",
+     "Its dissonant score is unlike most game music of its time."
+    ],
+    "cons": [
+     "Ground combat is repetitive and long.",
+     "Unlocking all endings means collecting every weapon, a severe grind.",
+     "Only on PS2 and its re-releases on disc."
+    ],
+    "versions": [
+     {
+      "name": "Drakengard (PS2, Western release)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [
+       "English translation; the European release adds debugging fixes and a changed camera."
+      ],
+      "cons": [
+       "Some taboo themes censored."
+      ],
+      "verdict": "The version to play for English speakers.",
+      "avoid": null
+     },
+     {
+      "name": "Drag-On Dragoon (PS2, Japan)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": false,
+      "pros": [
+       "Uncensored story."
+      ],
+      "cons": [
+       "Japanese only."
+      ],
+      "verdict": "For readers of Japanese who want the original intent.",
+      "avoid": null
+     }
+    ],
+    "skip": "Optional: worth it for series devotees who can tolerate its combat, but NieR does not require it.",
+    "tips": [
+     "Look up the requirements for the later endings before you start, since they depend on collecting every weapon: weapon drops are easier to plan for than to hunt afterwards."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 11663,
+    "best": {
+     "name": "Drakengard 2 (PS2)",
+     "platforms": [
+      "PS2"
+     ]
+    },
+    "why": "Drakengard 2 is set about 18 years after one of the first game's endings and follows Nowe, a young knight raised by a dragon. It was directed by Akira Yasui, with Yoko Taro brought in only late to edit cutscenes, and it plays as a more conventional, lighter action game. It was later separated into its own timeline, so the rest of the series does not follow from it, and critics found its gameplay weak (Metacritic 58) (https://en.wikipedia.org/wiki/Drakengard_2). It had a single PS2 release, localised by Ubisoft in the West.",
+    "pros": [
+     "More forgiving than the first game."
+    ],
+    "cons": [
+     "Loses most of the first game's dark edge.",
+     "Repetitive missions and a weak story."
+    ],
+    "versions": [
+     {
+      "name": "Drakengard 2 (PS2)",
+      "platforms": [
+       "PS2"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest game in the series and outside its main timeline.",
+    "requires": null
+   },
+   {
+    "game_id": 7120,
+    "best": {
+     "name": "NieR Replicant ver.1.22474487139... (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "NieR is an action RPG about a young man trying to cure his sister of the Black Scrawl, a disease in a quiet, ruined world, travelling with a talking book, a foul-mouthed swordswoman and a shy boy whose gaze turns things to stone. It shifts genre constantly, from top-down shooting to side-scrolling to a text adventure, and its second half reveals why the 'Shades' you have been killing matter. The 2021 ver.1.22474487139... is the version to play. It is based on the Japanese Replicant (brother protagonist) rather than the Western Gestalt (father), is fully voiced in Japanese with most of the English cast returning, reworks combat to feel closer to Automata with lock-on, a sprint and an auto-battle option on Easy, runs at 60fps, rearranges the soundtrack (the original can be switched on after Ending A), and adds a new Ending E, the 'Little Mermaid' chapter cut from the original, weapon stories and links to Automata (https://en.wikipedia.org/wiki/NieR_Replicant_ver.1.22474487139..., https://gamerant.com/nier-replicant-gestalt-changes/). The PS4, Xbox One and PC versions have the same content. The 2010 originals are only worth it for the father protagonist of Gestalt.",
+    "pros": [
+     "Deeply affecting story that is changed by each new ending.",
+     "Constant genre shifts that keep the game surprising.",
+     "Keiichi Okabe's soundtrack, which won Best Score at The Game Awards 2021 in its rearranged form."
+    ],
+    "cons": [
+     "Fetch quests and backtracking through the same areas.",
+     "Seeing all endings requires replaying the second half several times and collecting every weapon.",
+     "Simple environments, even in the remake."
+    ],
+    "versions": [
+     {
+      "name": "NieR Replicant ver.1.22474487139... (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Reworked combat at 60fps, full voice acting, rearranged music with the original available.",
+       "New Ending E, the restored Little Mermaid chapter and new links to Automata.",
+       "The father version's 15 Nightmares content returns as extra content."
+      ],
+      "cons": [
+       "Same fetch quests as the original; the father protagonist is not playable in the main story."
+      ],
+      "verdict": "The definitive version for everyone.",
+      "avoid": null
+     },
+     {
+      "name": "NieR (Gestalt, PS3 and Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The father protagonist, the only version the West had in 2010."
+      ],
+      "cons": [
+       "Clunkier combat, only partial voice acting, no Ending E, no Little Mermaid chapter."
+      ],
+      "verdict": "Only for players curious about the father version.",
+      "avoid": null
+     },
+     {
+      "name": "NieR Replicant (PS3, Japan)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": false,
+      "pros": [
+       "The original brother version."
+      ],
+      "cons": [
+       "Japanese only and superseded by the 2021 version."
+      ],
+      "verdict": "A collector's item.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Ending E requires starting a new game after Ending D, and the new run must use a name from a previous save (https://gamerant.com/nier-replicant-gestalt-changes/).",
+     "Endings B onward replay the second half of the game with new scenes: they are not optional extras but the rest of the story."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 8576,
+    "best": {
+     "name": "Drakengard 3 (PS3)",
+     "platforms": [
+      "PS3"
+     ]
+    },
+    "why": "Drakengard 3 is a prequel to the first game. Zero, one of six singing sisters called Intoners, sets out to kill the other five with her dragon Mikhail, in a story whose crude humour sits next to the series' usual horror. Its combat is better than the first two games', but Push Square found frame rates plummeting in flying levels and called it poorly optimised (https://www.pushsquare.com/reviews/ps3/drakengard_3). It is on PS3 only.",
+    "pros": [
+     "Zero is a memorable, abrasive heroine.",
+     "Better ground combat than earlier Drakengard games.",
+     "A typically strange final ending tied to the wider series."
+    ],
+    "cons": [
+     "Severe frame rate drops, especially in flying sections.",
+     "Repetitive, bland level design.",
+     "Only on PS3."
+    ],
+    "versions": [
+     {
+      "name": "Drakengard 3 (PS3)",
+      "platforms": [
+       "PS3"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "requires": null
+   },
+   {
+    "game_id": 11208,
+    "best": {
+     "name": "NieR:Automata Game of the YoRHa Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "NieR:Automata follows the androids 2B and 9S, fighting machines on an Earth abandoned by humanity, in a story that is told across three playthroughs, called routes, and 26 endings, of which A to E make the full story. PlatinumGames gave it fast, stylish combat with a support pod for shooting, and it keeps NieR's genre shifts, from bullet-hell hacking to side-scrolling sections. It is the series' best and most accessible game. On PC, the Steam release is the Game of the YoRHa Edition with the 3C3C1D119440927 DLC. Its port was notoriously poor for four years (locked frame rate, resolution problems, stutter) until a July 2021 patch added HDR, high-resolution UI textures, borderless windowed mode, FidelityFX CAS and 60fps cutscenes (https://www.gamespot.com/articles/nier-automata-steam-patch-finally-fixes-its-biggest-issues-this-week/1100-6493866/). The Windows Store / Game Pass version (Become As Gods Edition) was already a better port, but stays capped at 60fps (https://pcgamer.com/nier-automata-on-game-passwindows-store-is-a-different-port-to-the-steam-version-doesnt-need-the-fan-fix). The PS4 version (Game of the YoRHa Edition) is the console reference and plays on PS5. The Switch version, The End of YoRHa Edition (October 2022), is native, includes the DLC and exclusive costumes, and runs at 30fps at 1080p docked and 720p handheld (https://nintendowire.com/news/2022/06/29/nierautomata-the-end-of-yorha-edition-will-run-at-30fps-1080p-docked-on-switch/). The patched Steam version is the pick for its image quality, with the PS4 version a close second.",
+    "pros": [
+     "Excellent, fluid combat that suits both casual and expert players.",
+     "A story about meaning and memory that only resolves across multiple routes.",
+     "Superb music and a ruined world that is beautiful in its emptiness."
+    ],
+    "cons": [
+     "Route B replays much of route A from 9S's perspective.",
+     "Flat, low-detail environments and empty open areas.",
+     "The opening runs for about 40 minutes with no save point."
+    ],
+    "versions": [
+     {
+      "name": "NieR:Automata Game of the YoRHa Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "After the 2021 patch: HDR, 4K UI textures, borderless window, FidelityFX CAS, 60fps cutscenes.",
+       "Includes the DLC."
+      ],
+      "cons": [
+       "Took four years to be fixed; the unpatched port needed the FAR mod."
+      ],
+      "verdict": "The best version on any reasonable PC.",
+      "avoid": null
+     },
+     {
+      "name": "NieR:Automata Game of the YoRHa Edition (PS4)",
+      "platforms": [
+       "PS4"
+      ],
+      "best": false,
+      "pros": [
+       "The original console version with the DLC; plays on PS5."
+      ],
+      "cons": [
+       "Lower image quality than PC."
+      ],
+      "verdict": "The console choice for PlayStation players.",
+      "avoid": null
+     },
+     {
+      "name": "NieR:Automata Become As Gods Edition (Xbox One, Windows Store / Game Pass)",
+      "platforms": [
+       "Xbox One",
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The PC Store version was a better port than Steam's before 2021: borderless by default and stable.",
+       "Includes the DLC; in Game Pass."
+      ],
+      "cons": [
+       "Capped at 60fps on PC; lacks some Steam extras."
+      ],
+      "verdict": "Good for Xbox and Game Pass players.",
+      "avoid": null
+     },
+     {
+      "name": "NieR:Automata The End of YoRHa Edition (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Native port, portable, includes the DLC and exclusive costumes."
+      ],
+      "cons": [
+       "30fps instead of 60fps, which matters in a fast action game; 720p in handheld."
+      ],
+      "verdict": "The portable option; accept half the frame rate.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "The opening lasts about 40 minutes without a save point, so dying near its end means replaying all of it; take it carefully (https://gamesradar.com/nier-automata-tips).",
+     "After a death, return to your old body to recover the plug-in chips you lost, and fuse duplicate chips into stronger ones.",
+     "Ending A is not the end: keep going through routes B and C to the real conclusion."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 131999,
+    "best": {
+     "name": "NieR Replicant ver.1.22474487139... (PS4, Xbox One, PC)",
+     "platforms": [
+      "PS4",
+      "Xbox One",
+      "Steam"
+     ]
+    },
+    "why": "The 2021 remake of NieR, based on the Japanese Replicant version with the brother protagonist. It reworks combat to Automata's standard at 60fps, voices everything, rearranges the music and adds Ending E, the restored Little Mermaid chapter and new links to Automata (https://en.wikipedia.org/wiki/NieR_Replicant_ver.1.22474487139...). It is the version of NieR to play; see the NieR entry for the full comparison with the 2010 originals.",
+    "pros": [
+     "Modernised combat and full voice acting.",
+     "New content that expands the ending and links to Automata."
+    ],
+    "cons": [
+     "Keeps the original's repetitive side quests."
+    ],
+    "versions": [
+     {
+      "name": "NieR Replicant ver.1.22474487139... (PS4, Xbox One, PC)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "All the remake's improvements; same content on every platform."
+      ],
+      "cons": [
+       "No Switch version."
+      ],
+      "verdict": "The version of NieR to play.",
+      "avoid": null
+     },
+     {
+      "name": "NieR (Gestalt, PS3 and Xbox 360)",
+      "platforms": [
+       "PS3",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "The father protagonist."
+      ],
+      "cons": [
+       "Older combat, less voice acting, missing the new content."
+      ],
+      "verdict": "Only out of curiosity.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "newcomer",
+    "label": "The NieR games, then the Drakengard games",
+    "preferred": true,
+    "why": "NieR Replicant, then Automata; then, for those who want the roots, the Drakengard games on PS2 and PS3.",
+    "preferred_why": "Release order would start with three games stuck on PS2 and PS3, two of them weak and all of them rough, before reaching the games the series is known for; many players would never get to NieR. The NieR games do not require them: Replicant explains its own world, and Automata builds directly on Replicant. Played this way, Replicant's dated structure comes first and Automata's PlatinumGames combat arrives as the step forward. Drakengard and Drakengard 3 are worth it afterwards for anyone who wants the full mythology; Drakengard 2 is outside the main timeline and left out.",
+    "games": [
+     {
+      "game_id": 7120,
+      "note": "Play ver.1.22474487139... (2021)."
+     },
+     {
+      "game_id": 11208,
+      "note": null
+     },
+     {
+      "game_id": 11635,
+      "note": "Optional, PS2."
+     },
+     {
+      "game_id": 8576,
+      "note": "Optional, PS3; a prequel to Drakengard."
+     }
+    ]
+   },
+   {
+    "kind": "release",
+    "label": "Release order",
+    "why": "The games worth playing, in order of release.",
+    "games": [
+     {
+      "game_id": 11635,
+      "note": null
+     },
+     {
+      "game_id": 7120,
+      "note": "Play ver.1.22474487139... (2021)."
+     },
+     {
+      "game_id": 8576,
+      "note": null
+     },
+     {
+      "game_id": 11208,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "Chronological order of the main timeline. Drakengard 2 follows a separate branch and is left out.",
+    "games": [
+     {
+      "game_id": 8576,
+      "note": "Prequel to Drakengard."
+     },
+     {
+      "game_id": 11635,
+      "note": "Ending E leads to NieR."
+     },
+     {
+      "game_id": 7120,
+      "note": null
+     },
+     {
+      "game_id": 11208,
+      "note": "Thousands of years after NieR."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "In every game of the series, the first ending is only the beginning: later endings are reached by replaying and change what the story means."
+  ],
+  "fun_facts": [
+   "NieR Replicant's odd version number, 1.22474487139..., is the square root of 1.5."
+  ],
+  "uncertain": [
+   "Whether Drakengard 3 had cut DLC, and how well it runs through emulation, were not confirmed.",
+   "Whether the PC version of NieR Replicant ver.1.22474487139... had port issues, and whether it runs better on PS5 or Xbox Series, were not checked.",
+   "Whether the Xbox 360 NieR is playable on Xbox One and Series through backward compatibility was not checked.",
+   "No new game in the series after NieR Reincarnation was found, but news through late 2026 was not searched thoroughly."
+  ]
+ }
+]
