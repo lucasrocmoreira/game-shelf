@@ -1,0 +1,220 @@
+[
+ {
+  "format": 2,
+  "id": -2216052,
+  "franchise": "A Plague Tale",
+  "written_by": "Claude",
+  "written_on": "2026-12-08",
+  "summary": "A Plague Tale is a series of story-driven stealth adventures by the French studio Asobo, published by Focus Entertainment. Set in 14th-century France during the Black Death and the Inquisition, Innocence (2019) and its direct sequel Requiem (2022) follow Amicia de Rune, a teenage noblewoman, and her little brother Hugo, whose blood carries a curse that controls swarms of rats (https://en.wikipedia.org/wiki/A_Plague_Tale). The games are linear and cinematic: sneaking past soldiers, solving light puzzles with fire and darkness to hold back the rats, and fighting with a sling and alchemy. A prequel spin-off, Resonance: A Plague Tale Legacy, followed in August 2026 (https://en.wikipedia.org/wiki/Resonance:_A_Plague_Tale_Legacy).",
+  "evolution": [
+   {
+    "period": "2019-2021",
+    "title": "Innocence",
+    "text": "Innocence released in May 2019 on PS4, Xbox One and PC and sold over a million copies by July 2020, a surprise for a mid-budget game. In July 2021 it arrived on PS5 and Xbox Series X|S at 4K and 60fps, and on Switch as a cloud-streamed version (https://en.wikipedia.org/wiki/A_Plague_Tale:_Innocence, https://focus-entmt.com/en/news/a-plague-tale-innocence-comes-in-4k-uhd-to-xbox-series-x-playstation-5-and-as-a-cloud-version-to-nintendo-switch-on-july-6)."
+   },
+   {
+    "period": "2022-2023",
+    "title": "Requiem",
+    "text": "Requiem launched in October 2022 on PS5, Xbox Series X|S, PC and as a Switch cloud version, with no last-generation release. It was nominated for five Game Awards including Game of the Year, and a May 2023 patch added a 60fps performance mode on PS5 and Xbox Series X (https://en.wikipedia.org/wiki/A_Plague_Tale:_Requiem, https://www.focus-entmt.com/en/news/a-plague-tale-requiems-performance-mode-is-live-with-enhanced-graphics-for-pc-and-a-60-fps-mode-for-ps5-and-xbox-series-x)."
+   },
+   {
+    "period": "2025-today",
+    "title": "Resonance",
+    "text": "Resonance: A Plague Tale Legacy (August 2026, PS5, PC and Xbox Series, on Game Pass at launch) is a prequel set in 1334, 15 years before Innocence. It follows Sophia, the smuggler from Requiem, on Crete, with more action (parries and finishers) and a dual-timeline mechanic (https://en.wikipedia.org/wiki/Resonance:_A_Plague_Tale_Legacy)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 27316,
+   "why": "Requiem continues directly from Innocence's ending, and Amicia and Hugo's relationship is the heart of both. Start with Innocence."
+  },
+  "games": [
+   {
+    "game_id": 27316,
+    "best": {
+     "name": "A Plague Tale: Innocence (PS5, Xbox Series, PC)",
+     "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Steam"
+     ]
+    },
+    "why": "Innocence is a linear stealth adventure of about a dozen hours. Amicia and Hugo flee the Inquisition through burning villages, battlefields and plague-ridden towns, using light to keep rat swarms at bay and a sling with alchemical ammunition to distract or kill. It is modest in scope but memorable for its setting, its sibling story and its grim set pieces. The 2021 PS5 and Xbox Series X versions run at 4K and 60fps with 3D audio, and were free upgrades for last-generation owners as far as could be confirmed (https://focus-entmt.com/en/news/a-plague-tale-innocence-comes-in-4k-uhd-to-xbox-series-x-playstation-5-and-as-a-cloud-version-to-nintendo-switch-on-july-6); PC has the same game with adjustable settings. The 2019 PS4 and Xbox One versions run at 30fps by the usual standard for those systems (not confirmed in detail here). The Switch version is cloud streaming only, so it needs a constant connection and suffers its latency.",
+    "pros": [
+     "The rat swarms are a striking, original threat that shapes every puzzle.",
+     "A believable bond between Amicia and Hugo carries the story.",
+     "Dark, carefully built medieval setting."
+    ],
+    "cons": [
+     "Stealth is simple and enemy AI is predictable.",
+     "Some forced combat sections are frustrating.",
+     "Linear chapters with little reason to replay."
+    ],
+    "versions": [
+     {
+      "name": "A Plague Tale: Innocence (PS5, Xbox Series, PC)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "4K and 60fps on PS5 and Series X, with 3D audio; PC scales further."
+      ],
+      "cons": [
+       "Series S resolution was not stated by Focus."
+      ],
+      "verdict": "Play one of these.",
+      "avoid": null
+     },
+     {
+      "name": "A Plague Tale: Innocence (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "The original release."
+      ],
+      "cons": [
+       "Lower resolution and frame rate than the current versions."
+      ],
+      "verdict": "Upgrade to the PS5 or Series version where possible.",
+      "avoid": null
+     },
+     {
+      "name": "A Plague Tale: Innocence Cloud Version (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "The only way to play on Switch."
+      ],
+      "cons": [
+       "Streamed: needs a stable connection and adds input latency and compression artefacts."
+      ],
+      "verdict": "Only if Switch is the sole option.",
+      "avoid": "Streaming quality depends on the connection, and the game is not stored on the console."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "requires": null
+   },
+   {
+    "game_id": 152242,
+    "best": {
+     "name": "A Plague Tale: Requiem (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Requiem picks up months after Innocence as Amicia and Hugo travel south to Provence, chasing a dream of an island that might cure Hugo. It is bigger in every way: wider levels with more than one route, more tools for Amicia (a crossbow, tar, upgrades), larger and more spectacular rat swarms, and a darker story with a powerful ending. It is a current-generation-only game. At launch the consoles ran it without a 60fps option; a May 2023 patch added a performance mode at 60fps and lower resolution on PS5 and Xbox Series X, but not on Series S, which only got bug fixes, while PC got extra graphics options (https://www.focus-entmt.com/en/news/a-plague-tale-requiems-performance-mode-is-live-with-enhanced-graphics-for-pc-and-a-60-fps-mode-for-ps5-and-xbox-series-x). A strong PC gives the best image and frame rate in what is a demanding game; PS5 and Series X in performance mode are the console pick. The Switch version is cloud streaming only.",
+    "pros": [
+     "Rat swarms far larger than in Innocence, which flood whole streets, are spectacular.",
+     "Wider levels with stealth, distraction or combat routes.",
+     "One of the strongest endings of its generation, and Amicia's arc is darker and more complex."
+    ],
+    "cons": [
+     "Combat is still clumsy when stealth fails.",
+     "Pacing sags in the middle chapters.",
+     "Demanding on hardware, and 30fps on Series S."
+    ],
+    "versions": [
+     {
+      "name": "A Plague Tale: Requiem (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "The best image quality and frame rates on strong hardware, with the 2023 extra graphics options."
+      ],
+      "cons": [
+       "Very demanding."
+      ],
+      "verdict": "The best version on a capable PC.",
+      "avoid": null
+     },
+     {
+      "name": "A Plague Tale: Requiem (PS5, Xbox Series X)",
+      "platforms": [
+       "PS5",
+       "Xbox Series"
+      ],
+      "best": false,
+      "pros": [
+       "60fps performance mode since May 2023, or a higher-resolution mode."
+      ],
+      "cons": [
+       "Performance mode lowers resolution; no 60fps on Series S."
+      ],
+      "verdict": "The console pick; use performance mode.",
+      "avoid": null
+     },
+     {
+      "name": "A Plague Tale: Requiem Cloud Version (Switch)",
+      "platforms": [
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Playable on Switch."
+      ],
+      "cons": [
+       "Streamed only, with latency and compression."
+      ],
+      "verdict": "A last resort.",
+      "avoid": "Streaming only, in a game where image quality matters."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order",
+    "preferred": true,
+    "why": "Innocence, then Requiem.",
+    "preferred_why": "Requiem is a direct sequel that opens a few months after Innocence ends, and its emotional weight depends on what Amicia and Hugo went through in the first game. It also adds wider levels, more tools and larger swarms, so playing in order makes each improvement land. The 2026 prequel Resonance is not in the data, but is best played after both for its links to Requiem.",
+    "games": [
+     {
+      "game_id": 27316,
+      "note": null
+     },
+     {
+      "game_id": 152242,
+      "note": null
+     }
+    ]
+   },
+   {
+    "kind": "story",
+    "label": "Story order",
+    "why": "The same order: Requiem follows Innocence directly.",
+    "games": [
+     {
+      "game_id": 27316,
+      "note": null
+     },
+     {
+      "game_id": 152242,
+      "note": "Picks up some months after Innocence."
+     }
+    ]
+   }
+  ],
+  "tips": [],
+  "fun_facts": [],
+  "uncertain": [
+   "Exact launch frame rates of Innocence on PS4 and Xbox One, and of Requiem on consoles before the 2023 patch, were not confirmed from a fetched source.",
+   "Whether the PS5 and Xbox Series upgrade of Innocence was free in every case rests on headlines that were not opened.",
+   "No tips were checked against IGN guides."
+  ]
+ }
+]
