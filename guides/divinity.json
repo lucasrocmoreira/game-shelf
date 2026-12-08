@@ -1,0 +1,450 @@
+[
+ {
+  "format": 2,
+  "id": -1024,
+  "franchise": "Divinity",
+  "written_by": "Claude",
+  "written_on": "2026-12-08",
+  "summary": "Divinity is Larian Studios' fantasy RPG series, set in the world of Rivellon and its successor worlds. It began with the action RPG Divine Divinity in 2002, went through an awkward middle period (Beyond Divinity, Divinity II, the strategy hybrid Dragon Commander), and found its form with the turn-based Divinity: Original Sin (2014) and Original Sin 2 (2017), whose systemic, element-driven combat and freedom of approach led directly to Larian's Baldur's Gate 3 (https://wikiwand.com/en/articles/Divinity_(series)). The games share a world, recurring figures and the Divine/Source lore, but each story stands on its own; the two Original Sin games are prequels set long before Divine Divinity. A new game, simply called Divinity, was announced at The Game Awards 2025 (https://www.gamesradar.com/games/rpg/divinity-original-sin-2-is-now-on-current-gen-consoles-and-larian-teases-you-might-even-pick-up-on-certain-things-in-the-newly-announced-divinity-if-you-jump-in).",
+  "evolution": [
+   {
+    "period": "2002-2004",
+    "title": "Diablo with a world to explore",
+    "text": "Divine Divinity (2002) combined real-time, Diablo-style combat with a large hand-built world, quests and interactive objects. Beyond Divinity (2004) followed with two characters bound together by a 'soul forge', and is widely seen as a slog (https://www.pcgamer.com/games/rpg/divinity-games-order)."
+   },
+   {
+    "period": "2009-2013",
+    "title": "Dragons in 3D",
+    "text": "Divinity II: Ego Draconis (2009) moved to third-person 3D and let you turn into a dragon. It was reissued with the Flames of Vengeance expansion and an improved engine as The Dragon Knight Saga (2010), and later as the Developer's Cut (2012) (https://www.mobygames.com/game/51378/divinity-ii-the-dragon-knight-saga/, https://www.gog.com/game/divinity_2_developers_cut). Divinity: Dragon Commander (2013) mixed real-time strategy, flying dragon combat and political decision-making."
+   },
+   {
+    "period": "2014-2018",
+    "title": "Original Sin",
+    "text": "Funded partly on Kickstarter, Divinity: Original Sin (2014) switched to turn-based, systemic combat built on elements and surfaces, with two-player co-op. Its Enhanced Edition (2015) fully voiced the game and added a new ending and console ports. Original Sin 2 (2017) refined everything, added origin characters and four-player co-op, and was revised again in the 2018 Definitive Edition (https://www.pcgamer.com/uk/new-divinity-original-sin-video-explains-enhanced-edition-changes/, https://www.pcgamesn.com/divinity-original-sin-2/divinity-original-sin-2-definitive-edition-changes)."
+   },
+   {
+    "period": "2019-today",
+    "title": "Baldur's Gate 3 and a return",
+    "text": "A tactics spin-off, Divinity: Fallen Heroes, was announced in 2019 and cancelled in 2023 while Larian made Baldur's Gate 3 (https://wikiwand.com/en/articles/Divinity_(series)). In December 2025 Original Sin 2 arrived on PS5, Xbox Series X|S and Switch 2 at 60fps as a free upgrade, and Larian announced a new Divinity with a new story that keeps some continuity and characters from earlier games (https://www.gamesradar.com/games/rpg/divinity-original-sin-2-is-now-on-current-gen-consoles-and-larian-teases-you-might-even-pick-up-on-certain-things-in-the-newly-announced-divinity-if-you-jump-in)."
+   }
+  ],
+  "where_to_start": {
+   "game_id": 5082,
+   "why": "Original Sin introduces the turn-based, element-driven combat in a slightly simpler form, and Original Sin 2 builds on it. The three older games are for series fans; play them later if at all."
+  },
+  "games": [
+   {
+    "game_id": 671,
+    "best": {
+     "name": "Divine Divinity (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Divine Divinity is a real-time action RPG in the Diablo mould, but with a hand-made open world, lots of side quests, NPCs with routines and objects you can pick up, stack and use. Its humour and freedom foreshadow the Original Sin games. It had a single PC release and is sold on Steam and GOG (https://www.pcgamer.com/games/rpg/divinity-games-order). PC Gamer calls it 'crusty' today: the interface, low resolution and combat balance show their age.",
+    "pros": [
+     "A large, interactive world for its time, with many ways to solve quests.",
+     "Skill system lets you mix warrior, survivor and mage skills freely.",
+     "Larian's humour is already in place."
+    ],
+    "cons": [
+     "Clunky interface and click-heavy combat.",
+     "Low fixed resolutions and dated visuals.",
+     "Pacing drags in the middle."
+    ],
+    "versions": [
+     {
+      "name": "Divine Divinity (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release; buy it on GOG or Steam.",
+      "avoid": null
+     }
+    ],
+    "skip": "Historically interesting, but the Original Sin games do everything better; play it only if you want the series' roots.",
+    "requires": null
+   },
+   {
+    "game_id": 9781,
+    "best": {
+     "name": "Beyond Divinity (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Beyond Divinity has you control two characters, a paladin and a death knight bound together, through 2D isometric environments with real-time and pausable combat. PC Gamer calls it 'a bit of a slog' and recommends it only for completionists (https://www.pcgamer.com/games/rpg/divinity-games-order). It had a single PC release.",
+    "pros": [
+     "The bound pair of heroes is an unusual party setup."
+    ],
+    "cons": [
+     "Long, linear and repetitive.",
+     "Weaker world and writing than Divine Divinity."
+    ],
+    "versions": [
+     {
+      "name": "Beyond Divinity (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": "The weakest game in the series; nothing in it is needed for the others.",
+    "requires": null
+   },
+   {
+    "game_id": 6358,
+    "best": {
+     "name": "Divinity II: Developer's Cut (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Divinity II is a third-person action RPG in which you become a Dragon Knight and, later, can transform into a dragon and fight in the air. It has a good sense of humour, a mind-reading mechanic that lets you pull secrets from NPCs at the cost of experience, and a rushed, abrupt original ending. The 2009 Ego Draconis release was reissued in 2010 as The Dragon Knight Saga, which remasters the base game with an improved engine and adds the Flames of Vengeance expansion that continues the story past that ending, plus all item DLC (https://www.mobygames.com/game/51378/divinity-ii-the-dragon-knight-saga/). The Developer's Cut (2012) is the version sold today on GOG and Steam; it adds a Developer's Mode with console commands, design documents, concept art, soundtracks and novellas (https://www.gog.com/game/divinity_2_developers_cut). That is the version to play. On Xbox 360, The Dragon Knight Saga is the only edition with the expansion.",
+    "pros": [
+     "Turning into a dragon and fighting over the map is still a rare thrill in an RPG.",
+     "Mind reading turns many conversations into small choices.",
+     "Witty writing and a memorable tower base with recruitable staff."
+    ],
+    "cons": [
+     "Combat is floaty and difficulty spikes early.",
+     "The base game's ending is abrupt without Flames of Vengeance.",
+     "Rough performance and animation for its time."
+    ],
+    "versions": [
+     {
+      "name": "Divinity II: Developer's Cut (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Includes the remastered base game, Flames of Vengeance and the DLC from The Dragon Knight Saga.",
+       "Developer's Mode and extras."
+      ],
+      "cons": [
+       "Same dated engine as The Dragon Knight Saga."
+      ],
+      "verdict": "The complete game and the one still sold.",
+      "avoid": null
+     },
+     {
+      "name": "Divinity II: The Dragon Knight Saga (PC, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [
+       "Improved engine and the Flames of Vengeance expansion; the only Xbox 360 edition with it."
+      ],
+      "cons": [
+       "Replaced on PC by the Developer's Cut, which adds extras."
+      ],
+      "verdict": "The pick on Xbox 360; on PC the Developer's Cut contains it.",
+      "avoid": null
+     },
+     {
+      "name": "Divinity II: Ego Draconis (PC, Xbox 360)",
+      "platforms": [
+       "Steam",
+       "Xbox 360"
+      ],
+      "best": false,
+      "pros": [],
+      "cons": [
+       "Older engine, no expansion, and an abrupt ending."
+      ],
+      "verdict": "Superseded by the later editions.",
+      "avoid": "Missing the expansion that resolves the story."
+     }
+    ],
+    "skip": null,
+    "tips": [],
+    "requires": null
+   },
+   {
+    "game_id": 2905,
+    "best": {
+     "name": "Divinity: Dragon Commander (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Dragon Commander mixes a turn-based strategy map, real-time battles in which you can take to the air as a dragon, and a political layer: on your airship you settle disputes between ministers of different races, and your decisions change their support and your army. PC Gamer calls it a cult classic (https://www.pcgamer.com/games/rpg/divinity-games-order). It is a PC game sold on Steam and GOG.",
+    "pros": [
+     "The airship politics and marriage choices are funny and genuinely affect the campaign.",
+     "Flying into your own RTS battles as a dragon is a unique idea."
+    ],
+    "cons": [
+     "The RTS layer is thin and battles are hectic.",
+     "Each part is weaker than a dedicated game of its genre."
+    ],
+    "versions": [
+     {
+      "name": "Divinity: Dragon Commander (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [],
+      "cons": [],
+      "verdict": "The only release.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "requires": null
+   },
+   {
+    "game_id": 5082,
+    "best": {
+     "name": "Divinity: Original Sin Enhanced Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Original Sin is a turn-based RPG built on interacting systems: rain makes puddles that you can electrify, poison clouds explode with fire, oil slows and burns, and nearly every object can be moved, stolen or used. Two Source Hunters investigate a murder and end up in a story about the Void; they can disagree in conversation, and a second player can control one of them in co-op. The Enhanced Edition (2015) replaced the original and is the version to play: every line is voiced, the ending is entirely new, combat was rebalanced, more NPCs and monsters were added, dialogue was rewritten, controller support and split-screen co-op came in, and Explorer and Honour modes were added at either end of the difficulty range (https://www.pcgamer.com/uk/new-divinity-original-sin-video-explains-enhanced-edition-changes/). It was free for owners of the original, but saves do not carry over. GOG still includes the 2014 'Classic' version with every purchase of the Enhanced Edition (https://gog.com/game/divinity_original_sin_enhanced_edition). The PS4 and Xbox One versions have the same content with controller and split-screen co-op, and are a good choice for couch co-op.",
+    "pros": [
+     "Elemental surfaces make every fight a puzzle with many answers.",
+     "Freedom to steal, sneak, talk or fight through most problems.",
+     "Two-player co-op with real disagreements between the leads."
+    ],
+    "cons": [
+     "The first town, Cyseal, is slow and confusing.",
+     "Crafting is complicated and poorly explained.",
+     "Writing is lighter and less memorable than in Original Sin 2."
+    ],
+    "versions": [
+     {
+      "name": "Divinity: Original Sin Enhanced Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Full voice acting, new ending, rebalanced combat, new quests and dual wielding, wands and grenades.",
+       "Mouse control suits the turn-based fights; on GOG the Classic version is included too."
+      ],
+      "cons": [
+       "Classic saves cannot be imported."
+      ],
+      "verdict": "The definitive version for solo play or online co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Divinity: Original Sin Enhanced Edition (PS4, Xbox One)",
+      "platforms": [
+       "PS4",
+       "Xbox One"
+      ],
+      "best": false,
+      "pros": [
+       "Same content, with split-screen co-op on one TV."
+      ],
+      "cons": [
+       "Controller interface is slower than a mouse for inventory management."
+      ],
+      "verdict": "Choose it for couch co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Divinity: Original Sin (2014 'Classic', PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The original as it was crowdfunded."
+      ],
+      "cons": [
+       "Partly voiced, original ending, no controller or split-screen support."
+      ],
+      "verdict": "Only for curiosity; the Enhanced Edition replaces it.",
+      "avoid": null
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Save often and in separate slots: many fights can go wrong quickly, and some quests can be failed by an early choice."
+    ],
+    "requires": null
+   },
+   {
+    "game_id": 11800,
+    "best": {
+     "name": "Divinity: Original Sin 2 Definitive Edition (PC)",
+     "platforms": [
+      "Steam"
+     ]
+    },
+    "why": "Original Sin 2 is the high point of the series and one of the best turn-based RPGs. Sourcerers are imprisoned on Fort Joy; you play one of several origin characters (an undead noble, a lizard prince, a dwarf queen, an amnesiac elf and others) or a custom hero, recruit others as companions, and escape into a world on the brink of a god war. Physical and magic armour, height, surfaces and the ability to talk to animals or eat corpses for memories open endless solutions, and up to four players can each bring their own character and secret goals. The Definitive Edition (2018) was a free update that reworked the final act with new fights, clarified the journal, added a shared party inventory, a Story Mode difficulty, a new tutorial and a new physics engine, and re-recorded about 150,000 words (https://www.pcgamesn.com/divinity-original-sin-2/divinity-original-sin-2-definitive-edition-changes). PC is the best version for mouse control and mods. On consoles, the December 2025 PS5, Xbox Series and Switch 2 versions are free upgrades and run at 60fps, while the PS4, Xbox One and Switch 1 versions are capped at 30fps (https://www.gamesradar.com/games/rpg/divinity-original-sin-2-is-now-on-current-gen-consoles-and-larian-teases-you-might-even-pick-up-on-certain-things-in-the-newly-announced-divinity-if-you-jump-in). Nintendo Life measured the Switch 2 Edition at 1080p and a stable 60fps docked and 30fps in handheld, with much faster loading but no mouse or touch controls (https://www.nintendolife.com/reviews/nintendo-switch-2/divinity-original-sin-2-nintendo-switch-2-edition). The 2019 Switch 1 port runs at up to 720p docked and 648p handheld at a mostly held 30fps, with hitches on autosave and heavier dips late in the game (https://nintendoeverything.com/?p=632548).",
+    "pros": [
+     "Origin characters with their own stories, tags and secret goals.",
+     "Combat with armour layers, height and elemental surfaces gives every encounter many solutions.",
+     "Four-player co-op where players can work against each other.",
+     "Act 1 on Fort Joy is one of the best-designed opening acts in any RPG."
+    ],
+    "cons": [
+     "Inventory management is heavy, even with the shared inventory.",
+     "Later acts are long and some fights are tuned around exploiting the armour system.",
+     "Difficulty spikes early if you go the wrong way out of Fort Joy."
+    ],
+    "versions": [
+     {
+      "name": "Divinity: Original Sin 2 Definitive Edition (PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": true,
+      "pros": [
+       "Mouse control, highest frame rates and the Game Master mode and mod support.",
+       "All Definitive Edition changes."
+      ],
+      "cons": [
+       "None of substance compared with the console versions, apart from couch split-screen."
+      ],
+      "verdict": "The best way to play, solo or in online co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Divinity: Original Sin 2 Definitive Edition (PS5, Xbox Series, Switch 2)",
+      "platforms": [
+       "PS5",
+       "Xbox Series",
+       "Switch 2"
+      ],
+      "best": false,
+      "pros": [
+       "60fps (on Switch 2 when docked, at 1080p) and much faster loading; free upgrade from last-generation versions except a 100 yen fee in Japan.",
+       "Split-screen co-op and a portable option on Switch 2."
+      ],
+      "cons": [
+       "Switch 2 has no mouse or touch controls and drops to 30fps in handheld."
+      ],
+      "verdict": "The console pick, especially for couch co-op.",
+      "avoid": null
+     },
+     {
+      "name": "Divinity: Original Sin 2 Definitive Edition (PS4, Xbox One, Switch)",
+      "platforms": [
+       "PS4",
+       "Xbox One",
+       "Switch"
+      ],
+      "best": false,
+      "pros": [
+       "Same content; Switch 1 is fully portable."
+      ],
+      "cons": [
+       "30fps; Switch 1 runs at up to 720p docked and 648p handheld with autosave hitches."
+      ],
+      "verdict": "Play on the newer consoles instead if you can; the upgrade is free.",
+      "avoid": null
+     },
+     {
+      "name": "Divinity: Original Sin 2 (2017 original, PC)",
+      "platforms": [
+       "Steam"
+      ],
+      "best": false,
+      "pros": [
+       "The launch version."
+      ],
+      "cons": [
+       "Older, rougher final act, no Story Mode and no shared inventory."
+      ],
+      "verdict": "Replaced by the free Definitive Edition.",
+      "avoid": "The Definitive Edition is free and fixes the final act."
+     }
+    ],
+    "skip": null,
+    "tips": [
+     "Pick up the bedroll on the beach near Fort Joy, on a ruined wall next to a shovel: using it out of combat heals the whole party at once (https://www.pcgamer.com/divinity-original-sin-2-guide-beginners).",
+     "Quicksave often: autosaves only happen when combat starts, and a bad conversation choice can turn a whole area hostile.",
+     "Bring a healer early (the Cleric preset works), since potions are expensive in Act 1; an undead character such as Fane can pick locks with their fingers."
+    ],
+    "fun_facts": [],
+    "requires": null
+   }
+  ],
+  "orders": [
+   {
+    "kind": "release",
+    "label": "Release order (the games worth playing)",
+    "preferred": true,
+    "why": "The Original Sin games first in their release order, with Divinity II and Dragon Commander as optional extras for series fans.",
+    "preferred_why": "The two Original Sin games are the heart of the series, and playing them in release order works: Original Sin introduces elemental surfaces and co-op in a smaller form, and Original Sin 2 adds armour layers, origin characters and four-player co-op, so each step feels like progress. The older games are a different genre (action RPG) and much rougher, and they are not needed to follow either Original Sin; Beyond Divinity is left out entirely. Divinity II and Dragon Commander are listed after them for anyone who wants more of the world, rather than first, because their clunkiness would put many players off before they reach the series' best games.",
+    "games": [
+     {
+      "game_id": 5082,
+      "note": "Enhanced Edition."
+     },
+     {
+      "game_id": 11800,
+      "note": "Definitive Edition."
+     },
+     {
+      "game_id": 6358,
+      "note": "Optional: Developer's Cut, which includes Flames of Vengeance."
+     },
+     {
+      "game_id": 2905,
+      "note": "Optional."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "label": "Full release order",
+    "why": "Every game in order of release, for anyone who wants the whole history.",
+    "games": [
+     {
+      "game_id": 671,
+      "note": null
+     },
+     {
+      "game_id": 9781,
+      "note": "The weakest entry."
+     },
+     {
+      "game_id": 6358,
+      "note": "Developer's Cut."
+     },
+     {
+      "game_id": 2905,
+      "note": null
+     },
+     {
+      "game_id": 5082,
+      "note": "Enhanced Edition."
+     },
+     {
+      "game_id": 11800,
+      "note": "Definitive Edition."
+     }
+    ]
+   }
+  ],
+  "tips": [
+   "Every game is set in the same world, but each story stands alone; no earlier game is needed to follow the Original Sin games."
+  ],
+  "fun_facts": [
+   "Larian has said the new Divinity, announced at The Game Awards 2025, has more lines of dialogue than Baldur's Gate 3 (https://www.pcgamer.com/games/rpg/divinity-games-order)."
+  ],
+  "uncertain": [
+   "The exact console release dates for the Original Sin Enhanced Edition and the Original Sin 2 Definitive Edition, and whether the Switch 1 version has cross-save, were not confirmed.",
+   "Whether GOG or Steam still include the 2017 'classic' Original Sin 2 alongside the Definitive Edition was not checked.",
+   "Original Sin 2's iPad version was not researched.",
+   "The new Divinity's platforms and release date had not been announced in the sources checked."
+  ]
+ }
+]
