@@ -3555,14 +3555,15 @@
       "DS"
      ]
     },
-    "why": "The 2006 DS game that moved Monsters to 3D with cel-shaded monsters you can see roaming the islands before you fight them, and an island-hopping tournament story. It had only one release. Joker 2 keeps the same structure, adds giant monsters, more species and easier party management (https://en.wikipedia.org/wiki/Dragon_Quest_Monsters:_Joker_2, https://www.nintendolife.com/games/ds/dragon_quest_monsters_joker_2/review), so it covers everything this one does.",
+    "why": "The DS game that moved Monsters to 3D: developed by TOSE and published by Square Enix, it came out in Japan in December 2006, North America in November 2007 and Europe in March 2008 (https://dragon-quest.org/wiki/DQM:_Joker). Random encounters are gone: monsters roam the islands in view, so you choose what to fight, and breeding is replaced by synthesis, which combines two monsters of opposite charge into a new one that inherits skill sets from its parents (https://dragon-quest.org/wiki/DQM:_Joker, https://nintendoworldreport.com/review/15036). There are 210 monsters to collect (https://dragon-quest.org/wiki/DQM:_Joker). It had only one release, on DS, with no port or remake. Reviews were middling: Nintendo World Report gave it 6/10 for its thin story and heavy grinding, RPGFan 75 (https://nintendoworldreport.com/review/15036, https://www.rpgfan.com/review/dragon-quest-monsters-joker/). Joker 2 keeps the same structure, adds giant monsters, more species and easier party management (https://en.wikipedia.org/wiki/Dragon_Quest_Monsters:_Joker_2, https://www.nintendolife.com/games/ds/dragon_quest_monsters_joker_2/review), so it covers everything this one does.",
     "pros": [
-     "Monsters wander the overworld, so you choose what to fight and what to scout instead of meeting them at random.",
-     "Synthesis keeps the series' breeding depth while letting monsters carry skills forward."
+     "Monsters wander the overworld, so you choose what to fight and what to scout instead of meeting them at random (https://dragon-quest.org/wiki/DQM:_Joker).",
+     "Synthesis lets a new monster pick up to three skill sets from its parents' pool, so lineages can be planned toward a specific build (https://nintendoworldreport.com/review/15036)."
     ],
     "cons": [
-     "A short, thin story built around a tournament.",
-     "Its online battles needed Nintendo Wi-Fi Connection, which closed in 2014."
+     "A short, thin story built around a tournament, and the main path still takes about 35 hours because synthesis resets monsters to level 1 and forces regrinding (https://nintendoworldreport.com/review/15036).",
+     "Its online battles needed Nintendo Wi-Fi Connection, which closed in 2014; even at launch opponents were computer-controlled copies of other players' teams (https://dragon-quest.org/wiki/DQM:_Joker, https://nintendoworldreport.com/review/15036).",
+     "Movement is limited to eight directions on the D-pad and walking is slow (https://www.rpgfan.com/review/dragon-quest-monsters-joker/, https://dragon-quest.org/wiki/DQM:_Joker)."
     ],
     "versions": [
      {
@@ -3578,8 +3579,14 @@
      }
     ],
     "skip": "Joker 2 is the same game refined, with more monsters, large and gargantuan species and better party switching (https://en.wikipedia.org/wiki/Dragon_Quest_Monsters:_Joker_2, https://www.nintendolife.com/games/ds/dragon_quest_monsters_joker_2/review). Play that one instead unless you want the full series.",
-    "tips": [],
-    "fun_facts": [],
+    "tips": [
+     "Scouting works by filling a bar with your party's attacks, and the game shows the exact success chance before you commit; it costs a turn and the number of attempts per battle is limited, so soften the target first (https://nintendoworldreport.com/review/15036, https://dragon-quest.org/wiki/DQM:_Joker).",
+     "Monsters must reach level 10 before they can be synthesised (https://www.rpgfan.com/review/dragon-quest-monsters-joker/).",
+     "Two of the strongest monsters need completion goals: one is given for collecting every skill set in the library, another for registering all 210 monsters (https://dragon-quest.org/wiki/DQM:_Joker)."
+    ],
+    "fun_facts": [
+     "One monster, Trode, could only be obtained at Japanese DS Station kiosks, so it is unobtainable today without a cheat device (https://dragon-quest.org/wiki/DQM:_Joker)."
+    ],
     "requires": null
    },
    {
@@ -4341,8 +4348,7 @@
    "How the Japan-only GBA Torneko: The Last Hope port differs from the PS1 game.",
    "Whether Japan's Switch Dragon Quest Heroes I・II collection has English text, and how the Heroes II PC port and Vita version perform.",
    "Builders 2 on Switch: Digital Foundry reported a 30fps target with dips, another review near 60fps docked; no performance figures were found for the Steam version.",
-   "No Switch 2 version or patch was found for Builders 2, Treasures or The Dark Prince.",
-   "Release details for Dragon Quest Monsters: Joker (2006, single DS release) rest on series knowledge; its Wikipedia page could not be fetched."
+   "No Switch 2 version or patch was found for Builders 2, Treasures or The Dark Prince."
   ]
  }
 ]
