@@ -1308,7 +1308,12 @@
     "fun_facts": [
      "The English PS1 release still contains a sealed cave behind a hatch at the castle entrance; it counts toward the map but can only be reached with glitches or cheats (https://www.tcrf.net/Castlevania:_Symphony_of_the_Night_(PlayStation))."
     ],
-    "requires": null
+    "requires": null,
+    "tips": [
+     "Do not just beat Richter: that gives the bad ending. Wear the Holy Glasses for the fight and destroy the orb floating above him instead, which opens the inverted castle (https://www.cbr.com/castlevania-symphony-night-endings/).",
+     "The Holy Glasses come from Maria: equip the Gold Ring (from the Succubus in the catacombs) and the Silver Ring (in the Royal Chapel), then go to the centre of the clock tower (https://www.cbr.com/castlevania-symphony-night-endings/).",
+     "For the best ending, explore both castles thoroughly before the last boss: the map totals 200.6%, and you need at least 196% of it (https://www.cbr.com/castlevania-symphony-night-endings/)."
+    ]
    },
    {
     "game_id": 21888,
@@ -1688,7 +1693,12 @@
      }
     ],
     "skip": null,
-    "requires": null
+    "requires": null,
+    "tips": [
+     "Before the fight with Graham, equip the Flame Demon, Giant Bat and Succubus souls; that is what lets the game continue past him to the real final area (https://shrines.rpgclassics.com/gba/cvaos/walkthrough.shtml). Beat him without them and you get the bad ending (https://vgmuseum.com/mrp/NewCV/end-aos.htm).",
+     "Succubus souls drop on the Top Floor and Flame Demon souls in the Underground Cemetery, so farm them there if they have not dropped yet (https://shrines.rpgclassics.com/gba/cvaos/walkthrough.shtml).",
+     "The Galamoth soul is optional but is the way past the Chronomage, so get it if you want to explore the whole castle (https://shrines.rpgclassics.com/gba/cvaos/walkthrough.shtml)."
+    ]
    },
    {
     "game_id": 1135,
@@ -2519,7 +2529,7 @@
    "Lords of Shadow Ultimate Edition's contents (DLC included) and PC performance were not confirmed; only its Steam title was.",
    "Whether Harmony of Despair's online play still works, and whether it is still sold.",
    "Belmont's Curse: no Digital Foundry or console comparison was found; the PS5, Xbox Series and PC versions are treated as equivalent.",
-   "No IGN guide pages were checked; tips come from Wikipedia, Nintendo Life, TCRF and PC Gamer. Well-known tips for Symphony of the Night and Aria of Sorrow were left out because no source was read.",
+   "IGN guide pages did not come up in searches; tips come from Wikipedia, Nintendo Life, TCRF, PC Gamer, CBR, RPGClassics and VGMuseum instead.",
    "The Lecarde Chronicles (a free fan game) has no entry."
   ]
  }
