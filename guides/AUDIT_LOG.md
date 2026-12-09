@@ -1,5 +1,12 @@
 # Guide audit log
 
+## 2026-12-09 (ChatGPT)
+
+### Golden Sun
+- Added a Linux emulation option for both GBA originals, explaining how to carry progress forward with the game's password system (https://mgba.io/, https://forums.mgba.io/showthread.php?tid=6, https://goldensunwiki.net/wiki/Data_transfer).
+- Clarified how to carry the Orb of Force into The Lost Age and what it unlocks (https://goldensunwiki.net/wiki/Orb_of_Force).
+- Removed the apparent save-transfer requirement from The Lost Age because it governs optional content (https://goldensunwiki.net/wiki/Data_transfer).
+
 ## 2026-12-05
 
 ### Ys

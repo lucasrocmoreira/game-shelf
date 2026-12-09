@@ -3,7 +3,7 @@
   "format": 2,
   "id": 6595,
   "franchise": "Golden Sun",
-  "written_by": "Claude",
+  "written_by": "Claude + ChatGPT",
   "written_on": "2026-12-07",
   "summary": "Golden Sun is Camelot's role-playing series built around Psynergy, elemental magic that works both in turn-based battles and as a tool for solving puzzles in towns and dungeons, and Djinn, collectable spirits that change your characters' classes and power summons. Golden Sun (2001) and The Lost Age (2002) on Game Boy Advance are one story split in two: the second game switches to the first game's antagonists and lets you carry your party over with a password or link cable. Golden Sun: Dark Dawn (2010) on DS follows the heroes' children thirty years later and ends on a cliffhanger that has never been resolved. Both GBA games are on Nintendo Switch Online + Expansion Pack, which supports the data transfer between them (https://www.gematsu.com/2024/01/game-boy-advance-nintendo-switch-online-adds-golden-sun-and-golden-sun-the-lost-age-on-january-17).",
   "evolution": [
@@ -51,7 +51,7 @@
      {"name": "Golden Sun (GBA)", "platforms": ["GBA"], "best": false,
       "pros": ["The only version where the full link-cable transfer, which keeps equipment and Djinn order, certainly works."],
       "cons": ["Needs two GBAs, both cartridges and a link cable for the cable transfer; no suspend points."],
-      "verdict": "For collectors and purists.",
+      "verdict": "Play the original in mGBA on a Linux PC for emulator save states without a subscription. Use in-game saves to produce a transfer password for the sequel. mGBA also documents same-computer link emulation, though passwords are the simpler route (https://mgba.io/, https://forums.mgba.io/showthread.php?tid=6, https://goldensunwiki.net/wiki/Data_transfer).",
       "avoid": null},
      {"name": "Golden Sun (Wii U Virtual Console)", "platforms": ["Wii U"], "best": false,
       "pros": ["Restore points and TV play."],
@@ -62,7 +62,7 @@
     "skip": null,
     "tips": [
      "Jenna leaves the party after the Sol Sanctum statue puzzle and takes her inventory with her, so don't load her up before then (https://goldensunwiki.net/wiki/List_of_permanently_missable_content).",
-     "Get the Orb of Force in Fuchin Falls Cave: The Lost Age's Mars Djinni Shine and the Masamune depend on it.",
+     "Get the Orb of Force in Fuchin Falls Cave before sending your clear data. Even a Bronze password carries it forward, letting you find Shine in Contigo and collect the Masamune in Yallam (https://goldensunwiki.net/wiki/Orb_of_Force).",
      "When you finish, hold R and Left on the title screen and press B or Start to reveal the Send option; even the 16-character Bronze password carries levels, Djinn and the events that unlock optional content in The Lost Age (https://goldensunwiki.net/wiki/Password)."
     ],
     "fun_facts": [],
@@ -90,7 +90,7 @@
      {"name": "Golden Sun: The Lost Age (GBA)", "platforms": ["GBA"], "best": false,
       "pros": ["Full link-cable transfer that keeps equipment, Djinn order and settings."],
       "cons": ["Needs both cartridges, two GBAs and a cable; no suspend."],
-      "verdict": "For purists.",
+      "verdict": "For cartridge play or for continuing a Linux PC playthrough in mGBA. Enter the first game's password before Isaac's party rejoins so the sequel can import your Djinn and completed events (https://mgba.io/, https://goldensunwiki.net/wiki/Data_transfer).",
       "avoid": null},
      {"name": "Golden Sun: The Lost Age (Wii U Virtual Console)", "platforms": ["Wii U"], "best": false,
       "pros": ["TV play with restore points; released in Europe in November 2014 and North America in August 2015 (https://www.nintendolife.com/news/2015/08/nintendo_download_6th_august_north_america)."],
@@ -104,7 +104,7 @@
      "Photograph the password on screen instead of copying it by hand; the character set leaves out I, l and 1 to avoid confusion (https://goldensunwiki.net/wiki/Password)."
     ],
     "fun_facts": [],
-    "requires": "A Golden Sun save or password for the full game"
+    "requires": null
    },
    {
     "game_id": 1174,
