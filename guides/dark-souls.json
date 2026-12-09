@@ -340,7 +340,12 @@
      }
     ],
     "skip": null,
-    "requires": null
+    "requires": null,
+    "tips": [
+     "Each death while hollow shrinks your health bar, down to half; a Human Effigy restores it, but they are scarce, and the Ring of Binding limits the loss to a quarter (Push Square, https://www.pushsquare.com/news/2015/03/guide_finding_your_feet_in_the_brutal_world_of_dark_souls_ii).",
+     "Enemies stop respawning after you kill them enough times, so you cannot farm one area forever; a Bonfire Ascetic brings an area back at a higher difficulty, along with its items (Push Square, https://www.pushsquare.com/news/2015/03/guide_finding_your_feet_in_the_brutal_world_of_dark_souls_ii).",
+     "You level up by talking to the Emerald Herald in Majula, not at any bonfire, so plan to return to the hub to spend souls (Push Square, https://www.pushsquare.com/news/2015/03/guide_finding_your_feet_in_the_brutal_world_of_dark_souls_ii)."
+    ]
    },
    {
     "game_id": 7334,
@@ -378,6 +383,11 @@
     ],
     "skip": null,
     "requires": "PlayStation 4 or PlayStation 5; there is no official PC or other version.",
+    "tips": [
+     "Blood Echoes cannot be spent until you beat the Cleric Beast, and dying drops them; if they are not on your bloodstain, kill the nearby enemy with glowing eyes to get them back (GameSpot, https://www.gamespot.com/gallery/bloodborne-guide-13-tips-you-should-know-before-st/2900-1872/).",
+     "Hit back right after taking damage: attacks in that short window win back the health you just lost (GameSpot, https://www.gamespot.com/gallery/bloodborne-guide-13-tips-you-should-know-before-st/2900-1872/).",
+     "Shooting an enemy just as it attacks staggers it, and a follow-up visceral attack kills most normal enemies outright (GameSpot, https://www.gamespot.com/gallery/bloodborne-guide-13-tips-you-should-know-before-st/2900-1872/)."
+    ],
     "fun_facts": [
      "Sony closed Bluepoint Games, the studio fans most expected to remaster Bloodborne, in February 2026, and sent cease-and-desist letters to fan projects around the same time (ComicBook, https://comicbook.com/gaming/feature/bloodborne-fans-are-in-for-more-disappointment-in-2026)."
     ]
@@ -453,7 +463,12 @@
      }
     ],
     "skip": null,
-    "requires": null
+    "requires": null,
+    "tips": [
+     "From the Tower on the Wall bonfire, a nearby room holds the Eagle Kite Shield in a chest and an Estus Shard on the far wall; give the shard to the blacksmith for an extra Estus Flask (PC Gamer, https://www.pcgamer.com/dark-souls-3-guide-10-tips-for-newcomers).",
+     "Buy the Old Tower Key from the vendor at Firelink Shrine early; it opens the tower outside the shrine (PC Gamer, https://www.pcgamer.com/dark-souls-3-guide-10-tips-for-newcomers).",
+     "Keep talking to NPCs until their lines repeat: some leave or disappear if ignored, taking their items and story with them (PC Gamer, https://www.pcgamer.com/dark-souls-3-guide-10-tips-for-newcomers)."
+    ]
    },
    {
     "game_id": 76882,
@@ -525,7 +540,12 @@
      }
     ],
     "skip": null,
-    "requires": null
+    "requires": null,
+    "tips": [
+     "Dying for good halves your sen and skill experience, and each such death spreads Dragonrot, which sickens NPCs and can lock you out of their quests (Push Square, https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_tips_and_tricks_for_beginners).",
+     "Hold on to Coin Purses until you need the money: using one adds its sen to your total, where a death can halve it (Push Square, https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_tips_and_tricks_for_beginners).",
+     "Losing to Genichiro at the end of the opening is expected, so do not spend hours trying to win (Push Square, https://www.pushsquare.com/news/2019/03/guide_sekiro_shadows_die_twice_-_tips_and_tricks_for_beginners)."
+    ]
    },
    {
     "game_id": 119133,
@@ -791,7 +811,7 @@
    "Whether Dark Souls: Prepare to Die Edition is still sold on Steam was not checked.",
    "Elden Ring's PC stutter and console frame rates are from launch (2022) and PS5 Pro (2024) testing; later patches may have improved them. PS4 and Xbox One performance figures were not researched.",
    "Elden Ring Nightreign's platform list follows Bandai Namco's DLC announcement (PS4, PS5, Xbox Series, PC); whether an Xbox One or Switch 2 version exists was not confirmed, and its per-platform performance was not researched.",
-   "IGN guide pages did not come up in searches; tips come from Game Informer, Push Square and Fextralife instead. No sourced tips were gathered for Bloodborne, Dark Souls II, Dark Souls III or Sekiro.",
+   "IGN guide pages did not come up in searches; tips come from Game Informer, Push Square, GameSpot, PC Gamer and Fextralife instead. The Dark Souls II tips come from a Push Square guide written for the original release and reposted for Scholar of the First Sin.",
    "No official Bloodborne PS5 patch, remaster or PC port was announced as of the latest reports found (GamesRadar+, July 2026; a November 2026 search turned up nothing newer); an announcement in the last few days before this guide's update cannot be fully ruled out."
   ]
  }
