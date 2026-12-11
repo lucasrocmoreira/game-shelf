@@ -13,7 +13,7 @@ import traceback
 
 import yaml
 
-from . import edits, franchises, hltb, nso, psplus, scores, sources, titles, wikidata, rating
+from . import edits, franchises, hltb, nso, psplus, scores, sources, titles, wikidata, rating, similarity
 from .igdb import IGDB, genres_of, metadata_of
 from .util import CACHE_DIR, CONFIG_DIR, SITE_DIR, days_since, load_json, log, now_iso, save_json
 
@@ -760,7 +760,7 @@ def _root_of(key, igdb_games):
     return (igdb_games.get(gid) or {}).get("_root") or gid
 
 
-def write_catalog(cat_entries, catalog, match_info, igdb_games, library, cache, hl_cache, status):
+def write_catalog(cat_entries, catalog, match_info, igdb_games, library, cache, hl_cache, status, emb=None):
     """site/psplus.json: the PS Plus catalogs with the same scores and details as your library."""
     seen = load_json(CACHE_DIR / "psplus_seen.json", {})
     first_import = not seen
@@ -795,6 +795,8 @@ def write_catalog(cat_entries, catalog, match_info, igdb_games, library, cache, 
         if not out["cover"] and d.get("image"):
             out["cover"] = d["image"]
         out["ps_plus"] = False
+        if emb and k in emb:
+            out["emb"] = emb[k]
         if d.get("origin") and d["origin"] not in out["platforms"]:
             out["platforms"].append(d["origin"])  # e.g. PS4, PS5, PS2
         games.append(out)
@@ -988,12 +990,27 @@ def main():
 
     games = [to_site_row(r, cache.get(r["key"], {}), hl_cache.get(r["key"])) for r in merged.values()]
     games.sort(key=lambda g: g["title"].lower())
+    # Similarity vectors (language-model reading of each game's labels), shared by library and catalog.
+    emb = {}
+    try:
+        texts = {g["key"]: similarity.text_of(g) for g in games}
+        for k, r in catalog.items():
+            if r["catalog_only"] and k not in texts:
+                texts[k] = similarity.text_of(to_site_row(r, cache.get(k, {}), hl_cache.get(k)))
+        emb = similarity.vectors(texts, CACHE_DIR / "embeddings.npz")
+        status["similarity"] = f"{len(emb)} games"
+    except Exception:
+        log("similarity vectors failed:\n" + traceback.format_exc())
+        status["similarity"] = "failed"
+    for g in games:
+        if g["key"] in emb:
+            g["emb"] = emb[g["key"]]
     save_json(
         SITE_DIR / "data.json",
         {"generated": now_iso(), "status": status, "rating_model": rating.MODEL, "count": len(games), "games": games},
         pretty=False,
     )
-    write_catalog(cat_entries, catalog, match_info, igdb_games, merged, cache, hl_cache, status)
+    write_catalog(cat_entries, catalog, match_info, igdb_games, merged, cache, hl_cache, status, emb)
 
     if igdb_games and not offline:
         try:
