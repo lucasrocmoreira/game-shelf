@@ -3,20 +3,27 @@ import json, re, time, requests, numpy as np
 UA = {"User-Agent": "game-shelf/1.0 (personal library site; similarity experiment)"}
 T = json.load(open("exp/wiki_targets.json"))
 s = requests.Session(); s.headers.update(UA)
+def get(url, **kw):
+    for a in range(8):
+        r = s.get(url, timeout=90, **kw)
+        if r.status_code in (429, 503):
+            time.sleep(int(r.headers.get("Retry-After", "0") or 0) or 10 * (a + 1)); continue
+        r.raise_for_status(); return r
+    r.raise_for_status()
 # 1) Wikidata: IGDB slug -> English Wikipedia article
 art = {}
 slugs = [t["slug"] for t in T if t["slug"]]
-for i in range(0, len(slugs), 80):
-    vals = " ".join('"%s"' % x for x in slugs[i:i+80])
+for i in range(0, len(slugs), 40):
+    vals = " ".join('"%s"' % x for x in slugs[i:i+40])
     q = f'SELECT ?igdb ?article WHERE {{ VALUES ?igdb {{ {vals} }} ?item wdt:P5794 ?igdb . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }}'
-    r = s.get("https://query.wikidata.org/sparql", params={"query": q, "format": "json"}, timeout=90); r.raise_for_status()
+    r = get("https://query.wikidata.org/sparql", params={"query": q, "format": "json"})
     for b in r.json()["results"]["bindings"]:
         art[b["igdb"]["value"]] = requests.utils.unquote(b["article"]["value"].rsplit("/", 1)[1]).replace("_", " ")
-    time.sleep(1)
+    time.sleep(6)
 # 2) fallback: search
 for t in T:
     if t["slug"] in art: continue
-    r = s.get("https://en.wikipedia.org/w/api.php", params={"action": "query", "list": "search", "srsearch": f'{t["title"]} video game', "srlimit": 1, "format": "json"}, timeout=30)
+    r = get("https://en.wikipedia.org/w/api.php", params={"action": "query", "list": "search", "srsearch": f'{t["title"]} video game', "srlimit": 1, "format": "json"})
     hits = r.json().get("query", {}).get("search", [])
     if hits: art[t["slug"]] = hits[0]["title"]; t["via"] = "search"
     time.sleep(0.2)
@@ -26,7 +33,7 @@ out = {}
 for t in T:
     a = art.get(t["slug"])
     if not a: continue
-    r = s.get("https://en.wikipedia.org/w/api.php", params={"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": a, "format": "json"}, timeout=30)
+    r = get("https://en.wikipedia.org/w/api.php", params={"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": a, "format": "json"})
     pages = r.json()["query"]["pages"]; txt = next(iter(pages.values())).get("extract", "") or ""
     heads = list(HEAD.finditer(txt)); sec = ""
     for k, h in enumerate(heads):
