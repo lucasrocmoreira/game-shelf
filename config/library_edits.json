@@ -3676,48 +3676,26 @@
   },
   "wii": {
    "slots": [
-    {
-     "key": "igdb:2272",
-     "best": "igdb:2272",
-     "why": [
-      "Top-rated game you haven't played here (score 84)",
-      "Modern pick (2007)",
-      "A breather: about 11h for the story, a change from Pokémon SoulSilver Version",
-      "A change from The Legend of Zelda"
-     ],
-     "earlier": null
-    },
+    null,
+    null,
     {
      "key": "igdb:1271",
      "best": "igdb:1271",
      "why": [
       "Top-rated game you haven't played here (score 92)",
-      "2006: the other eras had nothing close in score",
+      "Wildcard: any era or length (2006)",
       "About 40.5h to beat",
-      "A change from The Legend of Zelda"
-     ],
-     "earlier": null
-    },
-    {
-     "key": "igdb:2264",
-     "best": "igdb:2264",
-     "why": [
-      "Top-rated game you haven't played here (score 84)",
-      "Wildcard: any era or length (2007)",
-      "About 18h to beat",
       "A change from The Legend of Zelda"
      ],
      "earlier": null
     }
    ],
    "skip": [
-    "igdb:2272",
-    "igdb:1271",
-    "igdb:2264"
+    "igdb:1271"
    ],
    "avoid": [],
    "algo": 5,
-   "date": "2026-12-11T06:12:15.775Z"
+   "date": "2026-12-11T06:12:19.161Z"
   },
   "retro": {
    "slots": [
