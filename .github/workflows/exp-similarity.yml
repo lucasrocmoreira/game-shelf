@@ -2,6 +2,8 @@ name: Experiment - similarity embeddings
 on:
   push:
     branches: [exp/similarity-test]
+permissions:
+  contents: write
 jobs:
   embed:
     runs-on: ubuntu-latest
@@ -11,5 +13,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q sentence-transformers
       - run: python exp/embed.py
-      - uses: actions/upload-artifact@v4
-        with: {name: emb, path: exp/emb.npz}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -f exp/emb.npz && git commit -m "Embeddings [skip ci]" && git push
