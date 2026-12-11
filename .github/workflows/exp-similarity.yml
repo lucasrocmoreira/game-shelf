@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q sentence-transformers requests
+      - run: pip install -q sentence-transformers requests mwparserfromhell
       - run: python -u exp/wiki.py
         timeout-minutes: 50
       - run: |

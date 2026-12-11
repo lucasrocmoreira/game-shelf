@@ -27,23 +27,31 @@ for t in T:
     hits = r.json().get("query", {}).get("search", [])
     if hits: art[t["slug"]] = hits[0]["title"]; t["via"] = "search"
     time.sleep(0.2)
-# 3) plain text, Gameplay section
+# 3) wikitext in batches of 50 pages (far fewer requests), Gameplay section -> plain text
+import mwparserfromhell
 HEAD = re.compile(r"^(==+)\s*(.+?)\s*==+\s*$", re.M)
+want = {t["title"]: art[t["slug"]] for t in T if t["slug"] in art}
+titles = sorted(set(want.values())); wt = {}
+for i in range(0, len(titles), 50):
+    r = get("https://en.wikipedia.org/w/api.php", params={"action": "query", "prop": "revisions", "rvprop": "content", "rvslots": "main",
+            "redirects": 1, "titles": "|".join(titles[i:i+50]), "format": "json", "formatversion": 2})
+    q = r.json()["query"]; red = {x["from"]: x["to"] for x in q.get("redirects", []) + q.get("normalized", [])}
+    got = {p["title"]: p["revisions"][0]["slots"]["main"]["content"] for p in q["pages"] if p.get("revisions")}
+    for t in titles[i:i+50]:
+        tt = red.get(red.get(t, t), red.get(t, t))
+        if tt in got: wt[t] = got[tt]
+    print("wikitext", len(wt), flush=True); time.sleep(3)
+def plain(x): return re.sub(r"\n{2,}", "\n", mwparserfromhell.parse(x).strip_code()).strip()
 out = {}
-for t in T:
-    a = art.get(t["slug"])
-    if not a: continue
-    r = get("https://en.wikipedia.org/w/api.php", params={"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": a, "format": "json"})
-    pages = r.json()["query"]["pages"]; txt = next(iter(pages.values())).get("extract", "") or ""
+for title, a in want.items():
+    txt = wt.get(a, "")
     heads = list(HEAD.finditer(txt)); sec = ""
     for k, h in enumerate(heads):
         if len(h.group(1)) == 2 and re.search(r"gameplay|game mechanics|mechanics", h.group(2), re.I):
             end = next((x.start() for x in heads[k+1:] if len(x.group(1)) == 2), len(txt))
-            sec = HEAD.sub("", txt[h.end():end]).strip(); break
-    lead = txt[:heads[0].start()].strip() if heads else txt.strip()
-    if len(out) % 50 == 0: print("articles", len(out), flush=True)
-    out[t["title"]] = {"article": a, "via": t.get("via", "wikidata"), "gameplay": sec, "lead": lead}
-    time.sleep(0.2)
+            sec = plain(HEAD.sub("", txt[h.end():end])); break
+    lead = plain(txt[:heads[0].start()] if heads else txt)
+    out[title] = {"article": a, "via": "search" if any(t.get("via") for t in T if t["title"] == title) else "wikidata", "gameplay": sec, "lead": lead}
 json.dump(out, open("exp/wiki.json", "w"), ensure_ascii=False)
 print(len(T), "games;", len(out), "articles;", sum(1 for v in out.values() if v["gameplay"]), "with a Gameplay section")
 # 4) embed (first ~2000 characters of the Gameplay section; fall back to the lead paragraph)
