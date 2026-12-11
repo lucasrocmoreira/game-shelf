@@ -934,50 +934,63 @@ const hoursOf = g => { const h = beat(g); return h!=null && h <= 300 ? h : null;
    game than 95% of all pairs of games in your library (TOO_CLOSE_PCT). */
 const TOO_CLOSE_PCT = 5, MIN_PICK_SCORE = 75;
 let GSPACE = null;
-/* Game-similarity space. Two parts, blended 55/45:
+/* Game-similarity space, three parts (vectors built by the pipeline):
    - label distance: IDF-weighted cosine over IGDB genres, themes and perspectives;
-   - meaning distance: cosine between 32-number vectors from a small language model that read each game's
-     labels and keywords as text (built by the pipeline, "emb" on each game).
-   In a test against hand-labelled subgenres (3 sets of 100 games), the blend found same-subgenre games
-   clearly better than labels alone (+0.045 MAP on both replication sets). The meaning distance is rescaled
-   to the label distance's spread, so the result stays on the label scale (about 0 to 1). */
-const SIM_W = 0.55;
+   - meaning distance ("emb"): a small language model's reading of each game's labels and keywords;
+   - synopsis distance ("embs"): a larger language model's reading of the synopsis.
+   Labels and meaning blend 55/45; that blends 75/25 with the synopsis. Tested against hand-labelled
+   subgenres (3 sets of 100 games) and against sub-genres within broad families (326 games): labels+meaning
+   beat labels alone by about +0.04 MAP on every replication set; the synopsis added a smaller +0.01 to
+   +0.02. Every part is rescaled to the label distance's spread, so the result stays on that scale. */
+const SIM_W = 0.55, SYN_W = 0.25;
 function gspace(){
   const games = allGames().filter(g=>g.matched);
   if(GSPACE && GSPACE.n === games.length) return GSPACE;
   const labs = g=>[...new Set(["genres","themes","perspectives"].flatMap(f=>(g[f]||[]).map(x=>f[0]+":"+x)))];
   const df = new Map();
   for(const g of games) for(const l of labs(g)) df.set(l, (df.get(l)||0)+1);
-  const N = games.length, vec = new Map(), emb = new Map();
+  const N = games.length, vec = new Map(), emb = new Map(), embs = new Map();
   for(const g of games){
     const v = new Map(); let nn = 0;
     for(const l of labs(g)){ const w = Math.log(N/df.get(l)); v.set(l, w); nn += w*w; }
     if(nn > 0){ nn = Math.sqrt(nn); for(const [l,w] of v) v.set(l, w/nn); vec.set(g.key, v); }
     if(g.emb && g.emb.length) emb.set(g.key, g.emb);
+    if(g.embs && g.embs.length) embs.set(g.key, g.embs);
   }
   const dt = (a,b)=>{ const x = vec.get(a.key), y = vec.get(b.key); if(!x || !y) return null;
     let dot = 0; for(const [l,w] of x){ const u = y.get(l); if(u) dot += w*u; } return 1 - dot; };
-  const de = (a,b)=>{ const x = emb.get(a.key), y = emb.get(b.key); if(!x || !y) return null;
+  const cosd = M=>(a,b)=>{ const x = M.get(a.key), y = M.get(b.key); if(!x || !y) return null;
     let dot = 0; for(let i=0;i<x.length;i++) dot += x[i]*y[i]; return 1 - dot; };
+  const de = cosd(emb), ds_ = cosd(embs);
   // Spread of each distance over 20,000 random pairs (seeded, so it's stable).
-  const keys = [...new Set([...vec.keys(), ...emb.keys()])].map(k=>({key:k})), pairs = [];
+  const keys = [...new Set([...vec.keys(), ...emb.keys(), ...embs.keys()])].map(k=>({key:k})), pairs = [];
   let seed = 12345; const rnd = ()=>(seed = (seed*1103515245 + 12345) % 2147483648) / 2147483648;
   for(let i=0; i<20000 && keys.length>1; i++){ const a = keys[Math.floor(rnd()*keys.length)], b = keys[Math.floor(rnd()*keys.length)]; if(a!==b) pairs.push([a,b]); }
   const stats = f=>{ const v = pairs.map(([a,b])=>f(a,b)).filter(d=>d!=null); if(v.length < 50) return null;
     const m = v.reduce((t,x)=>t+x,0)/v.length, sd = Math.sqrt(v.reduce((t,x)=>t+(x-m)*(x-m),0)/v.length) || 1; return {m, sd}; };
-  const T = stats(dt), M = stats(de);
-  const dist = (a,b)=>{
+  const T = stats(dt), M = stats(de), Y = stats(ds_);
+  const live = (a,b)=>{                            // labels + meaning
     const t = dt(a,b), e = (M && T) ? de(a,b) : null;
     if(e == null) return t;
     const e2 = T.m + T.sd*(e - M.m)/M.sd;          // meaning distance on the label scale
     return t == null ? e2 : SIM_W*t + (1-SIM_W)*e2;
   };
+  const Lv = (T && Y) ? stats(live) : null;
+  const dist = (a,b)=>{
+    const l = live(a,b), y = Lv ? ds_(a,b) : null;
+    if(y == null) return l;
+    const y2 = Lv.m + Lv.sd*(y - Y.m)/Y.sd;        // synopsis distance on the same scale
+    return l == null ? y2 : (1-SYN_W)*l + SYN_W*y2;
+  };
   const ds = pairs.map(([a,b])=>dist(a,b)).filter(d=>d!=null).sort((a,b)=>a-b);
   // For the plot: one vector per game whose squared distances match the blend (labels and meaning scaled).
-  const mapvec = new Map(), ws = Math.sqrt(SIM_W), we = (M && T) ? Math.sqrt((1-SIM_W)*T.sd/M.sd) : 0;
-  for(const k of new Set([...vec.keys(), ...emb.keys()])){
+  const keep = Lv ? 1-SYN_W : 1;
+  const mapvec = new Map(), ws = Math.sqrt(keep*SIM_W), we = (M && T) ? Math.sqrt(keep*(1-SIM_W)*T.sd/M.sd) : 0,
+        wy = Lv ? Math.sqrt(SYN_W*Lv.sd/Y.sd) : 0;
+  for(const k of new Set([...vec.keys(), ...emb.keys(), ...embs.keys()])){
     const v = new Map(); for(const [l,w] of (vec.get(k)||[])) v.set(l, ws*w);
     if(we) (emb.get(k)||[]).forEach((x,i)=>v.set("~"+i, we*x));
+    if(wy) (embs.get(k)||[]).forEach((x,i)=>v.set("§"+i, wy*x));
     mapvec.set(k, v);
   }
   GSPACE = {n: N, dist, vec, mapvec, close: ds.length ? ds[Math.floor(ds.length*TOO_CLOSE_PCT/100)] : 0};
@@ -1055,7 +1068,7 @@ function suggestPlot(picks, current, gold, recent=[]){
     if(p===gold) svg += `<circle cx="${X(a).toFixed(1)}" cy="${Y(b).toFixed(1)}" r="10" fill="none" stroke="#D9A21B" stroke-width="2.5"/>`;
     svg += `<circle cx="${X(a).toFixed(1)}" cy="${Y(b).toFixed(1)}" r="5.5" fill="#1D9E75"/>` + lab(X(a), Y(b), p.game.title, false); }
   return `<div class="splot"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Where the suggestions sit among your games by genre">${svg}</svg>
-    <p class="na"><span class="key" style="background:#D85A30;border-radius:2px"></span>Playing now${fin.length?` <span class="key" style="background:#7F77DD;border-radius:1px;transform:rotate(45deg);width:9px;height:9px"></span>Just finished`:""} <span class="key" style="background:#1D9E75"></span>Suggestion <span class="key ring"></span>My pick · Gray dots are your library, placed by genre, theme, camera and keywords; nearer is more alike. A flat map of many dimensions, so distances are rough.</p></div>`;
+    <p class="na"><span class="key" style="background:#D85A30;border-radius:2px"></span>Playing now${fin.length?` <span class="key" style="background:#7F77DD;border-radius:1px;transform:rotate(45deg);width:9px;height:9px"></span>Just finished`:""} <span class="key" style="background:#1D9E75"></span>Suggestion <span class="key ring"></span>My pick · Gray dots are your library, placed by genre, theme, camera, keywords and synopsis; nearer is more alike. A flat map of many dimensions, so distances are rough.</p></div>`;
 }
 const tooClose = (g, refs)=>{ const S = gspace(); return refs.find(r=>r!==g && (d=>d!=null && d < S.close)(S.dist(g, r))) || null; };
 /* Style family: one per game, from IGDB genres, perspectives and keywords (first rule that matches).

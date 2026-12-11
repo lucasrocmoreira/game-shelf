@@ -795,8 +795,8 @@ def write_catalog(cat_entries, catalog, match_info, igdb_games, library, cache, 
         if not out["cover"] and d.get("image"):
             out["cover"] = d["image"]
         out["ps_plus"] = False
-        if emb and k in emb:
-            out["emb"] = emb[k]
+        for f, v in ((emb or {}).get(k) or {}).items():
+            if v: out[f] = v
         if d.get("origin") and d["origin"] not in out["platforms"]:
             out["platforms"].append(d["origin"])  # e.g. PS4, PS5, PS2
         games.append(out)
@@ -998,13 +998,21 @@ def main():
             if r["catalog_only"] and k not in texts:
                 texts[k] = similarity.text_of(to_site_row(r, cache.get(k, {}), hl_cache.get(k)))
         emb = similarity.vectors(texts, CACHE_DIR / "embeddings.npz")
-        status["similarity"] = f"{len(emb)} games"
+        syn = {g["key"]: g.get("summary") or "" for g in games}
+        for k, r in catalog.items():
+            if r["catalog_only"] and k not in syn:
+                syn[k] = to_site_row(r, cache.get(k, {}), hl_cache.get(k)).get("summary") or ""
+        embs = similarity.vectors(syn, CACHE_DIR / "embeddings_synopsis.npz", similarity.SYN_MODEL)
+        for k, v in embs.items():
+            emb.setdefault(k, None)
+        emb = {k: {"emb": v, "embs": embs.get(k)} for k, v in emb.items()}
+        status["similarity"] = f"{sum(1 for x in emb.values() if x['emb'])} games (labels), {len(embs)} (synopsis)"
     except Exception:
         log("similarity vectors failed:\n" + traceback.format_exc())
         status["similarity"] = "failed"
     for g in games:
-        if g["key"] in emb:
-            g["emb"] = emb[g["key"]]
+        for f, v in (emb.get(g["key"]) or {}).items():
+            if v: g[f] = v
     save_json(
         SITE_DIR / "data.json",
         {"generated": now_iso(), "status": status, "rating_model": rating.MODEL, "count": len(games), "games": games},
