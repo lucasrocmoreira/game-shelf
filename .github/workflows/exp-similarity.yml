@@ -1,0 +1,15 @@
+name: Experiment - similarity embeddings
+on:
+  push:
+    branches: [exp/similarity-test]
+jobs:
+  embed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q sentence-transformers
+      - run: python exp/embed.py
+      - uses: actions/upload-artifact@v4
+        with: {name: emb, path: exp/emb.npz}
