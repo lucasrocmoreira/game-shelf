@@ -7,7 +7,7 @@ def get(url, **kw):
     for a in range(8):
         r = s.get(url, timeout=90, **kw)
         if r.status_code in (429, 503):
-            time.sleep(int(r.headers.get("Retry-After", "0") or 0) or 10 * (a + 1)); continue
+            print("rate limited", url[:40], r.headers.get("Retry-After"), flush=True); time.sleep(min(60, int(r.headers.get("Retry-After", "0") or 0) or 10 * (a + 1))); continue
         r.raise_for_status(); return r
     r.raise_for_status()
 # 1) Wikidata: IGDB slug -> English Wikipedia article
@@ -19,7 +19,7 @@ for i in range(0, len(slugs), 40):
     r = get("https://query.wikidata.org/sparql", params={"query": q, "format": "json"})
     for b in r.json()["results"]["bindings"]:
         art[b["igdb"]["value"]] = requests.utils.unquote(b["article"]["value"].rsplit("/", 1)[1]).replace("_", " ")
-    time.sleep(6)
+    time.sleep(6); print("wikidata batch", i, len(art), flush=True)
 # 2) fallback: search
 for t in T:
     if t["slug"] in art: continue
@@ -41,6 +41,7 @@ for t in T:
             end = next((x.start() for x in heads[k+1:] if len(x.group(1)) == 2), len(txt))
             sec = HEAD.sub("", txt[h.end():end]).strip(); break
     lead = txt[:heads[0].start()].strip() if heads else txt.strip()
+    if len(out) % 50 == 0: print("articles", len(out), flush=True)
     out[t["title"]] = {"article": a, "via": t.get("via", "wikidata"), "gameplay": sec, "lead": lead}
     time.sleep(0.2)
 json.dump(out, open("exp/wiki.json", "w"), ensure_ascii=False)
@@ -51,5 +52,6 @@ keys = list(out); emb = {}
 for v, f in (("G", lambda o: o["gameplay"]), ("GL", lambda o: o["gameplay"] or o["lead"])):
     texts = [f(out[k])[:2000] for k in keys]
     for m in ["BAAI/bge-base-en-v1.5", "BAAI/bge-large-en-v1.5"]:
+        print("embedding", m, v, flush=True)
         emb[m.split("/")[1] + "|" + v] = SentenceTransformer(m).encode(texts, normalize_embeddings=True, batch_size=32, show_progress_bar=False)
 np.savez_compressed("exp/wiki_emb.npz", keys=np.array(keys), **emb)
