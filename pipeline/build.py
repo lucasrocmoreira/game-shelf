@@ -13,7 +13,7 @@ import traceback
 
 import yaml
 
-from . import edits, franchises, hltb, nso, psplus, scores, sources, titles, wikidata, rating, similarity
+from . import edits, franchises, hltb, nso, psplus, scores, sources, titles, wikidata, wikipedia, rating, similarity
 from .igdb import IGDB, genres_of, metadata_of
 from .util import CACHE_DIR, CONFIG_DIR, SITE_DIR, days_since, load_json, log, now_iso, save_json
 
@@ -990,23 +990,31 @@ def main():
 
     games = [to_site_row(r, cache.get(r["key"], {}), hl_cache.get(r["key"])) for r in merged.values()]
     games.sort(key=lambda g: g["title"].lower())
-    # Similarity vectors (language-model reading of each game's labels), shared by library and catalog.
+    # Similarity vectors, shared by library and catalog: a language model's reading of each game's labels
+    # ("emb"), of its synopsis ("embs"), and of its Wikipedia "Gameplay" section ("embw").
     emb = {}
     try:
-        texts = {g["key"]: similarity.text_of(g) for g in games}
+        rows = {g["key"]: g for g in games}
         for k, r in catalog.items():
-            if r["catalog_only"] and k not in texts:
-                texts[k] = similarity.text_of(to_site_row(r, cache.get(k, {}), hl_cache.get(k)))
-        emb = similarity.vectors(texts, CACHE_DIR / "embeddings.npz")
-        syn = {g["key"]: g.get("summary") or "" for g in games}
-        for k, r in catalog.items():
-            if r["catalog_only"] and k not in syn:
-                syn[k] = to_site_row(r, cache.get(k, {}), hl_cache.get(k)).get("summary") or ""
-        embs = similarity.vectors(syn, CACHE_DIR / "embeddings_synopsis.npz", similarity.SYN_MODEL)
-        for k, v in embs.items():
-            emb.setdefault(k, None)
-        emb = {k: {"emb": v, "embs": embs.get(k)} for k, v in emb.items()}
-        status["similarity"] = f"{sum(1 for x in emb.values() if x['emb'])} games (labels), {len(embs)} (synopsis)"
+            if r["catalog_only"] and k not in rows:
+                rows[k] = to_site_row(r, cache.get(k, {}), hl_cache.get(k))
+        parts = {
+            "emb": similarity.vectors({k: similarity.text_of(g) for k, g in rows.items()}, CACHE_DIR / "embeddings.npz"),
+            "embs": similarity.vectors({k: g.get("summary") or "" for k, g in rows.items()},
+                                       CACHE_DIR / "embeddings_synopsis.npz", similarity.SYN_MODEL),
+        }
+        wiki = load_json(CACHE_DIR / "wikipedia.json", {})
+        try:
+            wikipedia.refresh([{"key": k, "slug": g.get("slug"), "title": g["title"]} for k, g in rows.items() if g.get("matched", True)], wiki)
+        except Exception:
+            log("wikipedia refresh failed:\n" + traceback.format_exc())
+        save_json(CACHE_DIR / "wikipedia.json", wiki)
+        parts["embw"] = similarity.vectors({k: (wiki.get(k) or {}).get("gameplay") or "" for k in rows},
+                                           CACHE_DIR / "embeddings_wikipedia.npz", similarity.SYN_MODEL)
+        for f, vecs in parts.items():
+            for k, v in vecs.items():
+                emb.setdefault(k, {})[f] = v
+        status["similarity"] = ", ".join(f"{f} {len(v)}" for f, v in parts.items())
     except Exception:
         log("similarity vectors failed:\n" + traceback.format_exc())
         status["similarity"] = "failed"
