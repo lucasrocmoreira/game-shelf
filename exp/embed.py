@@ -8,7 +8,7 @@ def tags(g):
     return " ".join(p)
 texts = {"S": [g["summary"] for g in G], "T": [tags(g) for g in G], "ST": [g["summary"] + " " + tags(g) for g in G]}
 out = {}
-for m in ["sentence-transformers/all-MiniLM-L6-v2", "sentence-transformers/all-mpnet-base-v2", "BAAI/bge-base-en-v1.5", "BAAI/bge-large-en-v1.5"]:
+for m in ["sentence-transformers/all-MiniLM-L6-v2", "BAAI/bge-base-en-v1.5", "BAAI/bge-large-en-v1.5"]:
     model = SentenceTransformer(m)
     for v, t in texts.items():
         out[m.split("/")[1] + "|" + v] = model.encode(t, normalize_embeddings=True, batch_size=32, show_progress_bar=False)
