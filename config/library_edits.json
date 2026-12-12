@@ -3461,13 +3461,14 @@
      "earlier": null
     },
     {
-     "key": "igdb:26602",
-     "best": "igdb:26602",
+     "key": "igdb:132181",
+     "best": "igdb:132181",
      "why": [
-      "Top-rated game you haven't played here (score 92)",
-      "Contemporary pick (2024)",
-      "About 88.5h to beat",
-      "A change from Yakuza 0: Director's Cut and The Legend of Zelda"
+      "Top-rated game you haven't played here (score 94)",
+      "Contemporary pick (2023)",
+      "About 22h to beat",
+      "A change from Yakuza 0: Director's Cut and The Legend of Zelda",
+      "Resident Evil: 3 of 11 main games played"
      ],
      "earlier": null
     },
@@ -3488,17 +3489,11 @@
    "skip": [
     "igdb:26226",
     "igdb:132181",
-    "igdb:260735",
-    "igdb:26602"
+    "igdb:260735"
    ],
-   "avoid": [
-    [
-     "Resident Evil",
-     "2026-12-12"
-    ]
-   ],
+   "avoid": [],
    "algo": 5,
-   "date": "2026-12-12T18:34:38.707Z"
+   "date": "2026-12-12T18:34:47.839Z"
   },
   "vita": {
    "slots": [
