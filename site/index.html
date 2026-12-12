@@ -2168,7 +2168,7 @@ function setup(){
     if(e.target.closest(".title-btn")){ state.open.has(g.key)?state.open.delete(g.key):state.open.add(g.key); render(); }
   };
 
-  const bad = Object.entries(DATA.status||{}).filter(([,v])=>v!=="ok"&&v!=="not configured");
+  const bad = Object.entries(DATA.status||{}).filter(([k,v])=>v!=="ok"&&v!=="not configured"&&!(k==="similarity"&&v!=="failed"));  // similarity once reported counts; only a failure matters
   const names = {psplus:"PS Plus catalog",steam:"Steam",playstation:"PlayStation",nintendo_eshop:"Nintendo eShop receipts",manual:"Manual list",igdb:"IGDB",opencritic:"OpenCritic",switch_online:"Switch Online classics",hltb:"HowLongToBeat"};
   // Plain-language fix for each source that can break, with direct links. The technical error is kept, small, at the end.
   const REPO = "https://github.com/lucasrocmoreira/game-shelf", SECRET = REPO+"/settings/secrets/actions/",

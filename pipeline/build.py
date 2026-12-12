@@ -1014,7 +1014,8 @@ def main():
         for f, vecs in parts.items():
             for k, v in vecs.items():
                 emb.setdefault(k, {})[f] = v
-        status["similarity"] = ", ".join(f"{f} {len(v)}" for f, v in parts.items())
+        log("similarity vectors: " + ", ".join(f"{f} {len(v)}" for f, v in parts.items()))
+        status["similarity"] = "ok"
     except Exception:
         log("similarity vectors failed:\n" + traceback.format_exc())
         status["similarity"] = "failed"
