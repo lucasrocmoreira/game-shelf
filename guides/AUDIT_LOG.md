@@ -63,3 +63,29 @@
 - Evolution: added Ubisoft's statement on the Sands of Time remake cancellation (https://www.ubisoft.com/en-au/game/prince-of-persia/news-updates/2qSTvlPR0AfWq0dSVTgKm0/official-statement).
 - Prince of Persia 2008 and Classic: Xbox 360 Store closure noted (https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/).
 - Uncertain list updated.
+
+## 2026-12-12
+
+### Dragon Age
+- Inquisition Xbox One version: FPS Boost was confirmed. It has run the game at 60fps on Xbox Series X and S since 3 May 2021, and the old "reported in development" wording was wrong. The verdict and the "why" now name it the best console version on Xbox Series (https://www.gameinformer.com/2021/05/03/xbox-series-xs-fps-boost-arrives-for-over-70-backwards-compatible-titles-today, https://www.purexbox.com/guides/all-fps-boost-games-for-xbox-series-x-and-xbox-series-s).
+- Origins and Dragon Age II Xbox 360 versions: added FPS Boost at 60fps on Xbox Series since November 2021 (https://www.purexbox.com/guides/all-fps-boost-games-for-xbox-series-x-and-xbox-series-s).
+- Veilguard PS5: added the PS5 Pro enhancements, which are PSSR, higher resolution in both modes and ray-traced ambient occlusion at 60fps (https://techradar.com/gaming/the-ps5-pro-version-of-dragon-age-the-veilguard-will-feature-ray-traced-ambient-occlusion-and-other-notable-enhancements).
+- Uncertain: removed the resolved FPS Boost item and narrowed the PS5 Pro item.
+
+### Breath of Fire
+- Breath of Fire IV: the Steam release date was corrected to 2 April 2026. Added the version difference: the Steam build forces bilinear filtering, has no point-sampled option and uses Enigma DRM, so GOG is now the recommended store. The verdict and the release order note were updated to match (https://www.rpgsite.net/news/20025-breath-fire-iv-now-available-on-steam).
+
+### Borderlands
+- Story order: removed the standalone Assault on Dragon Keep, which its own entry marks as skip. A note on Borderlands 2 now points to the DLC.
+- Borderlands 2 VR: the PSVR version got all DLC except Commander Lilith for free in the BAMF DLC Pack (6 September 2019), plus Aim Controller support. The cons and pros were corrected and the uncertain item resolved (https://cogconnected.com/2019/08/major-free-update-borderlands-2-vr-dlc/, https://www.pushsquare.com/news/2019/03/borderlands_2_vr_reloads_with_all_dlc_for_free_this_summer).
+- Borderlands GOTY (2019): it was a free upgrade for Steam owners of the original. This was added and the uncertain item resolved (https://www.pcgamer.com/borderlands-game-of-the-year-edition-is-coming-to-pc).
+- Borderlands 4: the claim that the Switch 2 version is "still listed" was replaced: Take-Two removed it from its upcoming releases list (https://wccftech.com/borderlands-4-nintendo-switch-2-canceled-no-longer-perfect-fit/amp/). Added Story Pack 1: Mad Ellie and the Vault of the Damned (26 March 2026) (https://www.gematsu.com/2026/03/borderlands-4-dlc-story-pack-1-mad-ellie-and-the-vault-of-the-damned-launches-march-26).
+
+### Warhammer 40,000: Dawn of War
+- Dawn of War IV: it launched on PC on 3 December 2026, so the summary and evolution now give its factions, the original 16 September date and the reception: PC Gamer 93, Game Informer 8.5 (https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/, https://gameinformer.com/review/warhammer-40000-dawn-of-war-iv/strategically-sound, https://www.windowscentral.com/gaming/warhammer-40-000-dawn-of-war-iv-delayed-by-two-months). It has no game_id in the data, so it has no entry.
+
+### The Sims
+- Castaway: an unfilled "{CWC}" placeholder in the cons was replaced with its source link (https://www.thesimswiki.com/wiki/Comparison_between_Castaway_series).
+- Sims 2 Legacy Collection: the content was corrected from "17 packs" to all eight expansions and eight stuff packs. IKEA Home Stuff, BodyShop and the Package Installer are missing. The new con cites the source (https://forums.ea.com/discussions/the-sims-2-en/faq---the-sims-2-legacy-collection/11861264).
+- Sims 2: added the Mac App Store Super Collection as a version, since the Legacy Collection is Windows only (same source).
+- Sims 4: added EA's January 2026 statement and the 1 December 2026 update (https://www.ea.com/games/the-sims/news/future-of-the-sims, https://www.ea.com/games/the-sims/the-sims-4/news/update-12-1-2026).
