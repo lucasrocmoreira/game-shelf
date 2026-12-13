@@ -1499,6 +1499,8 @@ function openSuggest(mode){
     SUGGEST.avoid = saved ? (saved.avoid||[]).slice() : [];
     SUGGEST.slots = Array.from({length:nSlots()}, (_,i)=>i).map(i=>{ const x = saved && (saved.slots||[])[i]; const g = x && byKey.get(x.key);
       if(!valid(g)) return null;
+      const bv = bestVersion(versionsOf(g));  // a saved pick whose better version is on another console steps aside
+      if(bv && bv.key!==g.key && !g._prefer && !DATA.games.some(y=>y.key===bv.key)) return null;
       const inTab = DATA.games.some(y=>y.key===g.key);
       if(!inTab) return null;  // an older save that suggested an earlier game from another console: pick again
       const e = x.earlier && byKey.get(x.earlier.key);
