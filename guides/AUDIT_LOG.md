@@ -16,6 +16,9 @@
 - Added the US PS Plus Extra option to the PS5 remake verdict (https://www.playstation.com/en-us/games/until-dawn/).
 - Clarified the camera adapter requirement for both VR spin-offs on PS5 and noted the end of free distribution (https://www.uploadvr.com/original-playstation-vr-ps5-adapter-discontinued/).
 
+### Resistance
+- Added RPCS3 as a Linux option for the original Fall of Man campaign after official streaming ended (https://emurank.com/en/games/resistance-fall-of-man-playstation-3, https://www.pushsquare.com/news/2025/04/ps3s-resistance-games-not-playable-on-ps5-ps4-at-all-after-just-6-months).
+
 ## 2026-12-09 (ChatGPT)
 
 ### Golden Sun

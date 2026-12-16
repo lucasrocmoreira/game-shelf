@@ -3,7 +3,7 @@
   "format": 2,
   "id": -2525362,
   "franchise": "Resistance",
-  "written_by": "Claude",
+  "written_by": "Claude + ChatGPT",
   "written_on": "2026-12-07",
   "summary": "Resistance is a PlayStation first-person shooter series set in an alternate history where an alien-like species, the Chimera, overruns Russia and Europe in the first half of the 20th century and then invades the United States. Insomniac Games made the three numbered games on PS3: Resistance: Fall of Man (2006), a PS3 launch title set in 1951 Britain; Resistance 2 (2008), which moves the war to America; and Resistance 3 (2011), the darkest and best-liked of the three. Two handheld spin-offs fill gaps in the story: Bend Studio's Resistance: Retribution (PSP, 2009) follows British marine James Grayson in mainland Europe, and Nihilistic's Resistance: Burning Skies (PS Vita, 2012) follows a New York firefighter in 1951 (https://en.wikipedia.org/wiki/Resistance:_Retribution, https://www.pushsquare.com/reviews/psvita/resistance_burning_skies). The series has never been remastered or ported: the PS3 games run only on a PS3, the online modes of the trilogy closed in April 2014 (https://gamespot.com/articles/sony-shuts-down-resistance-series-online-features-for-good-april-8/1100-6418790/), and the only modern way to play part of it is the emulated Retribution in PS Plus Premium.",
   "evolution": [
@@ -38,7 +38,7 @@
      {"name": "Resistance: Fall of Man (PS3)", "platforms": ["PS3"], "best": true,
       "pros": ["The only version still playable: on disc, or as a digital purchase on the European PlayStation Store with updates and map packs included (https://en.wikipedia.org/wiki/Resistance:_Fall_of_Man).", "Supports offline split-screen co-op, which streaming did not make practical.", "A later update added DualShock 3 rumble (https://en.wikipedia.org/wiki/Resistance:_Fall_of_Man)."],
       "cons": ["Needs a PS3; it does not run on PS4 or PS5.", "Online multiplayer closed in 2014."],
-      "verdict": "The version to play. A used disc is the simplest option.",
+      "verdict": "A used PS3 disc is the simplest option on original hardware. On Linux, RPCS3 can run the original locally, including tested US and European disc releases. Expect more setup than on PS3, and judge performance on the intended machine (https://rpcs3.net/quickstart, https://emurank.com/en/games/resistance-fall-of-man-playstation-3).",
       "avoid": null},
      {"name": "Resistance: Fall of Man (PS Plus Premium streaming)", "platforms": ["PS4", "PS5"], "best": false,
       "pros": ["Let PS4 and PS5 owners play without a PS3 between November 2024 and May 2025 (https://pushsquare.com/news/2025/04/ps3s-resistance-games-not-playable-on-ps5-ps4-at-all-after-just-6-months)."],
