@@ -5,6 +5,10 @@
 ### Death Stranding
 - Separated the November 2024 Xbox Play Anywhere launch from the January 2026 Game Pass debut (https://www.kojimaproductions.jp/en/dsdc_xbox-game-pass_announce).
 
+### Outlast
+- Confirmed that Trials requires a connection for solo play using the publisher's EULA (https://store.steampowered.com/eula/1304930_eula_0).
+- Identified the three releases in the Trinity retail bundle (https://www.capsulecomputers.com.au/2017/03/warner-bros-interactive-entertainment-and-red-barrels-enter-worldwide-retail-distribution-agreement-for-outlast-trinity/).
+
 ## 2026-12-09 (ChatGPT)
 
 ### Golden Sun

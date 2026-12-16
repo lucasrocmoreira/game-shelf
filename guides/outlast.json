@@ -3,7 +3,7 @@
   "format": 2,
   "id": -1228,
   "franchise": "Outlast",
-  "written_by": "Claude",
+  "written_by": "Claude + ChatGPT",
   "written_on": "2026-12-07",
   "summary": "Outlast is Red Barrels' first-person horror series in which you cannot fight: you run, hide in lockers and under beds, and see in the dark only through a camcorder's night vision, which drains batteries you must scavenge. Outlast (2013) sends journalist Miles Upshur into Mount Massive Asylum, and its Whistleblower DLC tells the story of the engineer who tipped him off. Outlast 2 (2017) moves to a cult-ridden Arizona village with a different cameraman and a disputed, more religious story. The Outlast Trials (early access 2023, full release March 2024) is a co-op prequel set in 1959 in which up to four test subjects run through the Murkoff Corporation's brainwashing experiments; it is also playable solo and is still receiving seasons in 2026 (https://mp1st.com/?p=310706). The three games share the Murkoff Corporation and its experiments, but each story stands alone.",
   "evolution": [
@@ -89,7 +89,7 @@
     "best": {"name": "The Outlast Trials (PC)", "platforms": ["Steam"]},
     "why": "The Outlast Trials is a co-op prequel set in 1959: you are a test subject of the Murkoff Corporation, sent through trials in a police station, an orphanage, a fairground and more, solving objectives while sadistic Prime Assets hunt you. Up to four players can cooperate across platforms, and it is playable solo, though stealth matters far more alone (https://www.pcgamesn.com/the-outlast-trials/update-steam). Its PC version has the largest player base and was where early access began, and it is the best choice; the PS5 and Xbox Series versions share crossplay with it. Seasons through 2026 have added trials, maps and the Invasion PvP mode, in which one player poses as a target to sabotage others (https://worthplaying.com/article/2025/10/15/news/147942-the-outlast-trials-invasion-update-will-add-pvp-mode-just-in-time-for-halloween).",
     "pros": ["Co-op horror with distinct, inventive trial maps.", "Steady seasonal content since launch.", "Crossplay across PC and consoles."],
-    "cons": ["Repetition sets in after the main trials.", "Requires an online connection; no offline mode was found."],
+    "cons": ["Repetition sets in after the main trials.", "An internet connection is required even for solo trials (https://store.steampowered.com/eula/1304930_eula_0)."],
     "versions": [
      {"name": "The Outlast Trials (PC)", "platforms": ["Steam"], "best": true,
       "pros": ["Very Positive on Steam with tens of thousands of reviews; Steam Deck compatible."],
@@ -116,17 +116,17 @@
   "orders": [
    {"kind": "release", "label": "Release order", "why": "Each game stands alone, and release order follows the series' growth from a corridor chase to an open village to co-op.", "preferred": true,
     "preferred_why": "Outlast introduces the camcorder, hiding and Murkoff; Outlast 2 expands the same mechanics into larger areas and adds the microphone, which is more satisfying once the basics are familiar. The Outlast Trials adds co-op, gadgets and Murkoff's history, and its references to Mount Massive land better after the first game.",
-    "games": [{"game_id": 1910, "note": "Play the Whistleblower DLC right after"}, {"game_id": 14390, "note": null}, {"game_id": 127165, "note": null}]},
+    "games": [{"game_id": 1910, "note": "Follow the original with Whistleblower. The PS4 and Xbox One retail Trinity bundle includes both and Outlast 2 (https://www.capsulecomputers.com.au/2017/03/warner-bros-interactive-entertainment-and-red-barrels-enter-worldwide-retail-distribution-agreement-for-outlast-trinity/)."}, {"game_id": 14390, "note": null}, {"game_id": 127165, "note": null}]},
    {"kind": "story", "label": "Story order", "why": "The Trials is set in 1959, decades before the asylum.",
     "games": [{"game_id": 127165, "note": null}, {"game_id": 1910, "note": null}, {"game_id": 14390, "note": null}]}
   ],
   "tips": [],
   "fun_facts": [],
   "uncertain": [
-   "Exact PS4 and Xbox One release dates of Outlast and the contents of the Outlast Trinity collection were not confirmed.",
+   "Exact PS4 and Xbox One release dates of the original Outlast were not confirmed.",
    "No native PS5 or Xbox Series versions of the first two games were found.",
    "Whether Outlast 2's Story Mode is in every version (it is confirmed on Switch) was not confirmed.",
-   "That The Outlast Trials has no offline mode rests on a low-trust source; whether the Invasion mode is optional was not confirmed."
+   "Whether the Invasion mode is optional was not confirmed."
   ]
  }
 ]
