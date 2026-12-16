@@ -3,7 +3,7 @@
   "format": 2,
   "id": 8315,
   "franchise": "Until Dawn",
-  "written_by": "Claude",
+  "written_by": "Claude + ChatGPT",
   "written_on": "2026-12-07",
   "summary": "Until Dawn is a PlayStation horror series that began with Supermassive Games' 2015 interactive drama for PS4. Eight friends return to a mountain lodge a year after two of them, the Washington twins Hannah and Beth, disappeared there, and over one night your choices and quick-time events decide which of them survive. A 'butterfly effect' system tracks earlier decisions, and Totems found around the mountain show glimpses of possible futures (https://store.playstation.com/en-gb/concept/205132). Supermassive followed it with two PlayStation VR spin-offs: Until Dawn: Rush of Blood (2016), a non-canonical rollercoaster shooter that revisits the game's locations, and The Inpatient (2018), a prequel set in 1952 at the Blackwood Sanatorium on the same mountain (https://en.wikipedia.org/wiki/Until_Dawn). In 2024 Ballistic Moon released a remake for PS5 and PC in Unreal Engine 5 with a new camera, a new score, an extended prologue and changed endings. The main game is the heart of the series; the two VR games are optional extras that need the original PS VR headset.",
   "evolution": [
@@ -48,7 +48,7 @@
      {"name": "Until Dawn (2024 remake, PS5)", "platforms": ["PS5"], "best": false,
       "pros": ["Unreal Engine 5 rebuild with much better lighting and character models and more natural colours (https://pushsquare.com/reviews/ps5/until-dawn).", "Longer prologue that explains the prank on Hannah, which Push Square preferred to the original's opening (https://pushsquare.com/reviews/ps5/until-dawn).", "Six new Hunger Totems, relocated Totems, small new areas and an optional Stay Calm alternative to the motion-controlled Don't Move sections (https://blog.playstation.com/?p=394794).", "Performance and Fidelity modes added in patch 1.06 in November 2024, including PS5 Pro (https://pushsquare.com/news/2024/11/until-dawn-remake-gets-needed-graphical-options-in-ps5-ps5-pro-update).", "Good use of DualSense haptics and adaptive triggers (https://pushsquare.com/reviews/ps5/until-dawn)."],
       "cons": ["Launched at an inconsistent 30fps that often dipped below it (https://pushsquare.com/reviews/ps5/until-dawn).", "Mark Korven's new score and other music changes are less well liked than the original's, and the motion capture still looks dated (https://pushsquare.com/reviews/ps5/until-dawn).", "Full price at launch with no discount for owners of the original (https://pushsquare.com/reviews/ps5/until-dawn)."],
-      "verdict": "For players who have finished the original and want to see the new prologue and ending, ideally at a discount.",
+      "verdict": "Choose the PS5 remake for the expanded prologue, new ending and optional Stay Calm controls. The US PlayStation Store lists it in the PS Plus Extra catalog (https://www.playstation.com/en-us/games/until-dawn/).",
       "avoid": null},
      {"name": "Until Dawn (2024 remake, PC)", "platforms": ["Steam"], "best": false,
       "pros": ["The only way to play Until Dawn on PC, with DLSS 3 and FSR 3 upscaling and frame generation (https://www.dsogaming.com/pc-performance-analyses/until-dawn-remake-pc-performance-analysis).", "Same content as the PS5 remake (https://blog.playstation.com/?p=394794)."],
@@ -112,7 +112,7 @@
     "skip": null,
     "tips": [],
     "fun_facts": [],
-    "requires": "PlayStation VR (first model) and PlayStation Camera; two PlayStation Move controllers recommended (https://store.playstation.com/en-gb/concept/220134). Not compatible with PS VR2."
+    "requires": "Requires the original PlayStation VR headset and PS4 PlayStation Camera. PS5 also needs the camera's USB adapter, which Sony stopped distributing for free in November 2024. Two Move controllers are recommended (https://store.playstation.com/en-gb/concept/220134, https://www.uploadvr.com/original-playstation-vr-ps5-adapter-discontinued/)."
    },
    {
     "game_id": 37089,
@@ -129,7 +129,7 @@
     "skip": "Optional: a short, uneven prequel that only adds backstory to Until Dawn, and it needs the discontinued first PS VR headset. Worth it only for fans who still have the hardware.",
     "tips": ["Play it after Until Dawn, not before: it assumes you know what happened on the mountain, and its links to the main game land only with that context."],
     "fun_facts": [],
-    "requires": "PlayStation VR (first model) and PlayStation Camera; PlayStation Move controllers recommended. Not compatible with PS VR2."
+    "requires": "Requires the original PlayStation VR headset and PS4 PlayStation Camera, plus the camera USB adapter on PS5. Sony ended free adapter distribution in November 2024. Move controllers are recommended (https://www.pushsquare.com/reviews/ps4/the_inpatient, https://www.uploadvr.com/original-playstation-vr-ps5-adapter-discontinued/)."
    }
   ],
   "orders": [

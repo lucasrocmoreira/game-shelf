@@ -12,6 +12,10 @@
 ### Dishonored
 - Corrected Death of the Outsider's console recommendation because Xbox Series X and S support 60Hz FPS Boost (https://www.gamespot.com/articles/xbox-fps-boost-all-games-supported-series-x-s/1100-6495975/).
 
+### Until Dawn
+- Added the US PS Plus Extra option to the PS5 remake verdict (https://www.playstation.com/en-us/games/until-dawn/).
+- Clarified the camera adapter requirement for both VR spin-offs on PS5 and noted the end of free distribution (https://www.uploadvr.com/original-playstation-vr-ps5-adapter-discontinued/).
+
 ## 2026-12-09 (ChatGPT)
 
 ### Golden Sun
