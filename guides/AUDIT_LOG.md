@@ -1,5 +1,10 @@
 # Guide audit log
 
+## 2026-12-16 (ChatGPT)
+
+### Death Stranding
+- Separated the November 2024 Xbox Play Anywhere launch from the January 2026 Game Pass debut (https://www.kojimaproductions.jp/en/dsdc_xbox-game-pass_announce).
+
 ## 2026-12-09 (ChatGPT)
 
 ### Golden Sun
