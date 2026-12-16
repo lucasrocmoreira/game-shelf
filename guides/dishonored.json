@@ -3,7 +3,7 @@
   "format": 2,
   "id": -2593417,
   "franchise": "Dishonored",
-  "written_by": "Claude",
+  "written_by": "Claude + ChatGPT",
   "written_on": "2026-12-07",
   "summary": "Dishonored is Arkane Studios' series of first-person stealth and action games set in the Empire of the Isles, a whale-oil-powered, plague-ridden world inspired by Victorian Britain. Each mission is a large district with many routes to one target, and supernatural powers granted by the Outsider (short-range teleport, possession, stopping time) let you approach it as a ghost who never kills or as a killer. A hidden Chaos rating tracks how violent you are and changes the world, the people around you and the ending. Dishonored (2012) follows bodyguard Corvo Attano, framed for the Empress's murder in the city of Dunwall; its DLC episodes The Knife of Dunwall and The Brigmore Witches follow the assassin Daud. Dishonored 2 (2016) is set fifteen years later in the southern city of Karnaca and lets you play as Corvo or his daughter Emily. Dishonored: Death of the Outsider (2017) is a shorter standalone sequel in which Billie Lurk, with Daud, sets out to kill the Outsider himself. The three games tell one continuous story and are best played in order.",
   "evolution": [
@@ -106,7 +106,7 @@
    {
     "game_id": 37030,
     "best": {"name": "Dishonored: Death of the Outsider (PC)", "platforms": ["Steam"]},
-    "why": "Death of the Outsider follows Billie Lurk, Daud's former apprentice, back to Karnaca to free her old mentor and then to kill the Outsider, the god-like figure behind every power in the series. It is about ten hours long, uses Dishonored 2's engine and city, and relaxes the Chaos system so killing is not punished; powers draw on Void energy that recharges over time instead of mana potions, and optional black-market contracts add side objectives (https://www.pcgamer.com/dishonored-death-of-the-outsider-review). Billie's three powers are Displace, a marked teleport; Foresight, which freezes time to scout; and Semblance, which steals an unconscious person's face. It runs on the same technology as Dishonored 2, so the same platform order applies: PC first for frame rate, then PS4 on a Pro or PS5. Push Square found PS4 performance unproblematic apart from slow texture loading (https://pushsquare.com/reviews/ps4/dishonored_death_of_the_outsider).",
+    "why": "Death of the Outsider follows Billie Lurk, Daud's former apprentice, back to Karnaca to free her old mentor and then to kill the Outsider, the god-like figure behind every power in the series. It is about ten hours long, uses Dishonored 2's engine and city, and relaxes the Chaos system so killing is not punished; powers draw on Void energy that recharges over time instead of mana potions, and optional black-market contracts add side objectives (https://www.pcgamer.com/dishonored-death-of-the-outsider-review). Billie's three powers are Displace, a marked teleport; Foresight, which freezes time to scout; and Semblance, which steals an unconscious person's face. A capable PC remains the first choice for frame rate. Xbox Series X and S are the console picks thanks to 60Hz FPS Boost for the Xbox One release (https://www.gamespot.com/articles/xbox-fps-boost-all-games-supported-series-x-s/1100-6495975/). Push Square found PS4 performance unproblematic apart from slow texture loading (https://pushsquare.com/reviews/ps4/dishonored_death_of_the_outsider).",
     "pros": ["Closes the Outsider's story that began in 2012.", "Recharging Void energy and no Chaos penalty make it the freest game in the series to play aggressively.", "The bank heist mission is a high point."],
     "cons": ["Reuses Dishonored 2's Karnaca heavily.", "Only three core powers; less variety than the main games.", "Without Chaos, your play style no longer changes the ending."],
     "versions": [
@@ -118,12 +118,12 @@
      {"name": "Dishonored: Death of the Outsider (PS4)", "platforms": ["PS4", "PS5"], "best": false,
       "pros": ["Smooth performance in Push Square's review (https://pushsquare.com/reviews/ps4/dishonored_death_of_the_outsider); plays on PS5."],
       "cons": ["30fps; some textures load in late."],
-      "verdict": "The best console choice.",
+      "verdict": "Choose this on PlayStation for the full campaign at 30fps (https://pushsquare.com/reviews/ps4/dishonored_death_of_the_outsider).",
       "avoid": null},
      {"name": "Dishonored: Death of the Outsider (Xbox One)", "platforms": ["Xbox One", "Xbox Series"], "best": false,
       "pros": ["In Game Pass (https://xbox.com/en-us/games/store/dishonored-the-complete-collection/BWJ17XT3RMDR)."],
-      "cons": ["No resolution measurements found for this version, and no FPS Boost support found."],
-      "verdict": "Convenient through Game Pass.",
+      "cons": ["The original Xbox One runs at 30fps (https://www.techradar.com/news/list-of-xbox-fps-boost-games-on-xbox-series-x-and-xbox-series-s)."],
+      "verdict": "The console pick on Xbox Series X or S. Enable FPS Boost in compatibility options if needed (https://www.gamespot.com/articles/xbox-fps-boost-all-games-supported-series-x-s/1100-6495975/).",
       "avoid": null}
     ],
     "skip": null,
@@ -142,7 +142,7 @@
   "uncertain": [
    "PCGamingWiki could not be consulted; PC version details come from store pages and news coverage of the patches.",
    "Whether the Steam store page for the first game is now titled Definitive Edition (as the Epic, GOG and Microsoft stores are) was not confirmed, and the Steam pages did not load past the age gate.",
-   "Dishonored 2 and Death of the Outsider were not found in any FPS Boost list, and how the PS4 versions run on PS5 (frame rate, resolution) was not measured by any source found.",
+   "PS5 backward-compatibility measurements for Dishonored 2 and Death of the Outsider were not confirmed.",
    "No Digital Foundry figures for Death of the Outsider on PS4 Pro or Xbox One X were found; its console resolutions are assumed similar to Dishonored 2.",
    "PS Plus catalog availability of the three games in late 2026 was not confirmed; Game Pass availability comes from the Xbox store pages.",
    "IGN's own Dishonored guide pages were not found by search; tips are drawn from PC Gamer, Game Informer, GameSpot, Inverse and Bethesda instead.",

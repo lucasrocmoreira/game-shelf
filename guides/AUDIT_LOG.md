@@ -9,6 +9,9 @@
 - Confirmed that Trials requires a connection for solo play using the publisher's EULA (https://store.steampowered.com/eula/1304930_eula_0).
 - Identified the three releases in the Trinity retail bundle (https://www.capsulecomputers.com.au/2017/03/warner-bros-interactive-entertainment-and-red-barrels-enter-worldwide-retail-distribution-agreement-for-outlast-trinity/).
 
+### Dishonored
+- Corrected Death of the Outsider's console recommendation because Xbox Series X and S support 60Hz FPS Boost (https://www.gamespot.com/articles/xbox-fps-boost-all-games-supported-series-x-s/1100-6495975/).
+
 ## 2026-12-09 (ChatGPT)
 
 ### Golden Sun
