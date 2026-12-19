@@ -108,3 +108,56 @@
 - Sims 2 Legacy Collection: the content was corrected from "17 packs" to all eight expansions and eight stuff packs. IKEA Home Stuff, BodyShop and the Package Installer are missing. The new con cites the source (https://forums.ea.com/discussions/the-sims-2-en/faq---the-sims-2-legacy-collection/11861264).
 - Sims 2: added the Mac App Store Super Collection as a version, since the Legacy Collection is Windows only (same source).
 - Sims 4: added EA's January 2026 statement and the 1 December 2026 update (https://www.ea.com/games/the-sims/news/future-of-the-sims, https://www.ea.com/games/the-sims/the-sims-4/news/update-12-1-2026).
+
+## 2026-12-19
+
+### Bioshock
+- All three games: version names and platforms updated to the Legacy Editions released as a free update on 10 December 2026 (PS5 4K60, Switch 2 60fps, new collectibles, all DLC) (https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new, https://www.pushsquare.com/news/2026/12/bioshock-trilogy-upgraded-with-4k-60fps-boosts-in-new-legacy-versions).
+- Switch versions: Switch 2 added; the 30fps con now applies only to the original Switch, with Digital Foundry's docked resolution figures (https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/BioShock-Legacy-Collection-3265542.html, https://www.nintendolife.com/news/2020/06/video_digital_foundry_delivers_its_verdict_on_the_switch_version_of_bioshock_the_collection).
+- BioShock PC: the Legacy update fixed 4K rendering and added ultrawide cutscenes (https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/).
+- Summary and evolution: added the Legacy Collection era and the BioShock 4 status (failed internal review, Cloud Chamber layoffs, Rod Fergusson, no date) (https://www.pcgamer.com/gaming-industry/bioshock-4-studio-lays-off-staff-as-former-diablo-boss-rod-fergusson-returns-to-get-things-back-on-track).
+- Release order notes and series tip renamed to match; uncertain list updated.
+
+### Devil May Cry
+- DMC3 Switch: Bloody Palace co-op is local only, not online (https://www.gamespot.com/articles/devil-may-cry-3-for-nintendo-switch-will-have-an-e/1100-6473708/).
+- DMC5 Devil Hunter Edition (Switch 2): drops Turbo as well as Legendary Dark Knight; release dates added; Game-Key Card sourced; unconfirmed handheld image quality con moved to uncertain (https://siliconera.com/review-devil-may-cry-5-devil-hunter-edition-impresses-on-switch-2, https://www.capcom.co.jp/ir/english/news/html/260610b.html).
+- DMC5 last-gen: Vergil date (15 December 2020) and the explicit lack of ray tracing, Turbo and LDK (https://gamespot.com/articles/devil-may-cry-5-vergil-dlc-out-now-on-ps4-xbox-one-and-pc/1100-6485535/).
+- DMC5 Special Edition Xbox Series ray tracing claim re-sourced (https://www.gematsu.com/2020/10/devil-may-cry-5-special-edition-will-not-support-ray-tracing-on-xbox-series-s).
+- DMC4 Special Edition: includes Turbo mode (https://pushsquare.com/reviews/ps4/devil_may_cry_4_special_edition).
+- DMC3 and DMC4 2008 PC versions: removed from sale on Steam in February 2024 (https://gamespot.com/articles/classic-devil-may-cry-games-have-been-retired-on-steam/1100-6520774/).
+- Story order: notes Capcom's 2019 timeline placing DMC2 between DMC1 and DMC4 (https://www.everyeye.it/notizie/devil-may-cry-cronologia-della-serie-stata-modificata-363605.html).
+- Evolution: new era for Peak of Combat and the Netflix anime, DMC5 sales passing 10 million (https://www.animenewsnetwork.com/news/2025-12-12/animated-devil-may-cry-show-2nd-season-debuts-on-may-12-2026/.232017, https://www.capcom.co.jp/ir/english/news/html/e250613.html).
+- Uncertain list updated.
+
+### Mario
+- Six entries (Mario's Tennis, Mario Tennis N64 and GBC, Mario Golf N64 and GBC, Super Mario Strikers) had a Nintendo Classics app as the best version's name; renamed to the game.
+- Mario Tennis (N64): named the transfer-only characters and courts missing on Switch Online (https://www.mariowiki.com/Mario_Tennis_(N64)).
+- Mario's Tennis: Switch Online date of 10 March 2026 (https://www.gematsu.com/2026/03/game-boy-advance-and-virtual-boy-nintendo-classics-add-mario-vs-donkey-kong-marios-tennis-and-mario-clash-on-march-10).
+- Switch 2 added to the best platforms of Tennis Aces, Golf: Super Rush, Strikers: Battle League and both Mario + Rabbids games, matching their own text.
+- Super Mario Bros. Wonder: free 1.1.0 update of 18 March 2026 (amiibo support, no new content); uncertain item resolved (https://www.nintendolife.com/news/2026/03/super-mario-bros-wonder-has-been-updated-to-version-1-1-0-here-are-the-full-patch-notes).
+- Super Mario Party Jamboree: GameShare update version 2.4.0 with a better source (https://www.nintendolife.com/news/2026/11/super-mario-party-jamboree-updated-for-switch-2-and-switch-version-2-4-0).
+- Release order: "why" now states it covers the platformer line only; Bowser's Fury noted under 3D World.
+- Mechanics order: removed Mario Bros., which its entry marks skip.
+- Not covered this time: per-game pros, cons, tips and fun facts; most source links only spot-checked.
+
+### Mana
+- Release order: Trials of Mana now lists the 2020 remake (119391), which its entry recommends, instead of the original.
+- Legend of Mana Remastered: Xbox Series and Windows, not Xbox One (https://news.xbox.com/en-us/2024/09/26/square-enix-classic-rpgs-final-fantasy-mana-dragon-quest-3/); Ring Ring Land was new to the West, not unreleased (https://www.gematsu.com/2021/02/legend-of-mana-remaster-coming-to-ps4-switch-and-pc-on-june-24).
+- Collection of Mana: Final Fantasy Adventure display filters, save states and music player added (https://nintendolife.com/reviews/nintendo-switch/collection_of_mana).
+- Secret of Mana SNES: Wii Virtual Console release and 2019 shop closure (https://www.nintendolife.com/games/snes/secret_of_mana).
+- Visions of Mana: Ouka Studios lost most staff after launch (https://pushsquare.com/news/2024/08/visions-of-mana-dev-basically-shut-down-just-as-the-rpg-releases); no Switch or Switch 2 version as of December 2026.
+- Uncertain list updated (Adventures of Mana still on iOS).
+
+### Metroid
+- Release order: opened with Metroid II although its entry recommends Samus Returns, and had no first Metroid. It now starts with Zero Mission in place of the NES game, then Samus Returns in place of Metroid II; preferred_why and where_to_start (now Zero Mission) rewritten.
+- Best first order: removed the NES Metroid (fixes the build warning about Zero Mission and its original) and four games marked skip.
+- Story order and summary: Prime 4 placed after Super Metroid and before Fusion, per the developers (https://www.nintendolife.com/news/2025/12/nintendo-comments-on-metroid-prime-4s-placement-in-the-metroid-timeline/); Hunters, Other M and Federation Force marked optional, with Federation Force's Sylux ending sourced (https://nintendolife.com/guides/metroid-prime-4-beyond-who-is-sylux).
+- Samus Returns: the Metroid amiibo, not the Samus amiibo, unlocks Fusion mode (https://www.nintendolife.com/news/2017/07/heres_what_those_lovely_new_amiibo_do_in_metroid_samus_returns).
+- Prime 4: development timeline fun fact corrected (https://gematsu.com/2019/01/metroid-prime-4-development-restarted-at-retro-studios); Metacritic 80 added (https://www.gamesradar.com/games/metroid/after-an-agonizing-7-year-wait-metroid-prime-4-metacritic-score-is-just-barely-above-black-sheep-like-other-m-and-prime-pinball).
+- Prime Remastered: no native GameCube controller support (https://www.nintendolife.com/guides/how-to-make-metroid-prime-remastered-work-with-a-gamecube-controller); neither it nor Dread has a Switch 2 update (https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/).
+- Prime Trilogy: Fusion Suit unlocks with credits; Echoes keeps local four-player (https://en.wikipedia.org/wiki/Metroid_Prime:_Trilogy).
+- Echoes: Nintendo said its appearance in Switch Online GameCube promo art was a mistake (https://gamingbolt.com/metroid-prime-2-echoes-pikmin-2-were-incorrectly-included-in-promotional-images-says-nintendo).
+- Other M: added the Wii U eShop version (2016, delisted 2023) (https://gameinformer.com/b/news/archive/2016/12/08/fire-emblem-shadow-dragon-and-metroid-other-m-out-now-digitally-on-wii-u.aspx).
+- Dread: unlock conditions for Dread Mode and Survival Rush corrected (https://en-americas-support.nintendo.com/app/answers/detail/a_id/56695).
+- Super Metroid: added the SP version on Switch Online; Switch Online links updated to the November 2026 list (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).
+- Smaller fixes: "four classic 2D games" to five, Prime and Fusion same-day launch sourced, AM2R described as unofficial; uncertain list updated.
