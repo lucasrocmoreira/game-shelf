@@ -2,6 +2,9 @@
 
 ## 2026-12-23 (ChatGPT)
 
+### S.T.A.L.K.E.R.
+- Confirmed the March 6 Xbox launch and that the classic PC releases remain separate library entries (https://news.xbox.com/en-us/2024/03/06/xbox-partner-preview-stalker-trilogy/, https://support.stalker-game.com/en-US/kb/article/116/faq-stalker-legends-of-the-zone-enhanced-edition).
+
 ### Middle-earth
 - Confirmed the GOTY edition includes both separate story campaigns and supplemental content (https://store.steampowered.com/app/318550/Middleearth_Shadow_of_Mordor__GOTY_Edition_Upgrade/).
 
