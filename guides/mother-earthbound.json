@@ -3,7 +3,7 @@
   "format": 2,
   "id": -2430225,
   "franchise": "Mother / EarthBound",
-  "written_by": "Claude",
+  "written_by": "Claude + ChatGPT",
   "written_on": "2026-12-07",
   "summary": "Mother is a series of three role-playing games written by Shigesato Itoi for Nintendo, set in a skewed version of late-20th-century America and built on Dragon Quest-style turn-based battles. Mother (1989, Famicom) follows Ninten, a boy with psychic powers, against the alien Giygas; it reached English players only in 2015 as EarthBound Beginnings. Mother 2 (1994, Super Famicom), released in North America as EarthBound in 1995, is a looser retelling of the same idea with Ness and three friends, and is the best-known entry. Mother 3 (2006, Game Boy Advance) moves to the Nowhere Islands and the family of Lucas and Claus, and has never had an official English release: as of its 20th anniversary in April 2026 it was still untranslated officially (https://www.gamesradar.com/games/rpg/earthbound-creator-says-mother-3-is-still-a-cutting-edge-rpg-even-as-fans-continue-their-20-year-wait-for-an-official-translation/), and English players rely on a 2008 fan translation (https://en.wikipedia.org/wiki/Mother_3_fan_translation). The three stories are separate, linked by recurring ideas (PSI powers, Mr. Saturn, Pokey/Porky, Giygas) rather than a continuous plot.",
   "evolution": [
@@ -151,12 +151,12 @@
      {"name": "Mother 3 (GBA, with the fan translation)", "platforms": ["GBA"], "best": true,
       "pros": ["The only complete English version; maintained with updated patches in 2009, 2014 and 2021 (https://en.wikipedia.org/wiki/Mother_3_fan_translation).", "Adds its own English localisation choices, such as renaming Yokuba to Fassad (https://en.wikipedia.org/wiki/Mother_3_fan_translation)."],
       "cons": ["Unofficial: it has to be applied to a Japanese ROM and played on an emulator or a flash cartridge.", "Not available through any Nintendo service."],
-      "verdict": "The way to play for anyone who doesn't read Japanese.",
+      "verdict": "Pick the fan translation for English text. The patch applies to the Japanese GBA release, which can run in an emulator such as mGBA on Linux. For battle combos, judge the timing with the intended display and audio setup (https://mother3.fobby.net/blog/faqs/, https://mgba.io/).",
       "avoid": null},
      {"name": "Mother 3 (Switch Online, Japan)", "platforms": ["Switch"], "best": false,
       "pros": ["The only version Nintendo sells today, added to the Japanese Switch Online GBA library on February 21, 2024 (https://www.videogameschronicle.com/news/mother-3-has-been-add-to-switch-onlines-gba-catalogue-in-japan/).", "Rewind and suspend points."],
       "cons": ["Japanese text only and offered only in Japan (https://www.gamespot.com/articles/mother-3-is-finally-coming-to-nintendo-switch-in-japan/1100-6521247/).", "Requires the Expansion Pack tier, like the rest of the GBA library."],
-      "verdict": "The best choice for Japanese readers.",
+      "verdict": "Pick this for official Japanese play on Switch. The Japanese GBA app can be downloaded with a Japanese Nintendo Account and launched on the same console using an account with Expansion Pack access (https://www.nintendolife.com/guides/how-to-change-your-nintendo-account-region-and-play-mother-3-on-switch).",
       "avoid": null},
      {"name": "Mother 3 (GBA)", "platforms": ["GBA"], "best": false,
       "pros": ["The original 2006 Japanese cartridge, playable on any GBA, DS or DS Lite."],
@@ -214,7 +214,6 @@
    "Whether Mother 1+2 changed Mother's encounter rate or experience curve: one fan wiki says encounters are more frequent, and no second source confirmed it, so the guide makes no claim about difficulty.",
    "The Cutting Room Floor's notes on re-release flash reduction (blur on Wii U, recolouring on Switch Online, toned-down scenes on SNES Classic) are on its Mother 2 page; that they apply identically to the English EarthBound releases was not confirmed separately.",
    "Exact New 3DS Virtual Console release date for EarthBound was not confirmed.",
-   "Whether a non-Japanese Nintendo account can access the Japanese Switch Online Mother 3 release was not confirmed.",
    "No official English Mother 3 announcement was found up to the time of writing; the latest confirming sources are from April 2026.",
    "Tips come from GameRant, StrategyWiki and gameplay.tips; no IGN guide page for these games was found."
   ]

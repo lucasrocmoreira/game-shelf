@@ -2,6 +2,9 @@
 
 ## 2026-12-23 (ChatGPT)
 
+### Mother / EarthBound
+- Clarified Japanese Switch app access and the GBA fan translation route on Linux (https://www.nintendolife.com/guides/how-to-change-your-nintendo-account-region-and-play-mother-3-on-switch, https://mother3.fobby.net/blog/faqs/, https://mgba.io/).
+
 ### A Plague Tale
 - Corrected the console verdict to limit the 60 fps recommendation to PS5 and Series X (https://www.focus-entmt.com/en/news/le-mode-performance-pour-a-plague-tale-requiem-est-maintenant-disponible-avec-des-graphismes-ameliores-sur-pc-et-un-mode-60-fps-sur-ps5-et-xbox-series-x).
 
