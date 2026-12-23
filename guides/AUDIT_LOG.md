@@ -2,6 +2,9 @@
 
 ## 2026-12-23 (ChatGPT)
 
+### A Plague Tale
+- Corrected the console verdict to limit the 60 fps recommendation to PS5 and Series X (https://www.focus-entmt.com/en/news/le-mode-performance-pour-a-plague-tale-requiem-est-maintenant-disponible-avec-des-graphismes-ameliores-sur-pc-et-un-mode-60-fps-sur-ps5-et-xbox-series-x).
+
 ### Left 4 Dead
 - Added the Linux path for the original PC release via Proton with compatibility caveats (https://www.protondb.com/app/500).
 
