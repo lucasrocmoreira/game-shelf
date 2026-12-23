@@ -1,5 +1,10 @@
 # Guide audit log
 
+## 2026-12-23 (ChatGPT)
+
+### Middle-earth
+- Confirmed the GOTY edition includes both separate story campaigns and supplemental content (https://store.steampowered.com/app/318550/Middleearth_Shadow_of_Mordor__GOTY_Edition_Upgrade/).
+
 ## 2026-12-16 (ChatGPT)
 
 ### Death Stranding
