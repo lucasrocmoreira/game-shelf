@@ -2,6 +2,9 @@
 
 ## 2026-12-23 (ChatGPT)
 
+### Left 4 Dead
+- Added the Linux path for the original PC release via Proton with compatibility caveats (https://www.protondb.com/app/500).
+
 ### S.T.A.L.K.E.R.
 - Confirmed the March 6 Xbox launch and that the classic PC releases remain separate library entries (https://news.xbox.com/en-us/2024/03/06/xbox-partner-preview-stalker-trilogy/, https://support.stalker-game.com/en-US/kb/article/116/faq-stalker-legends-of-the-zone-enhanced-edition).
 
