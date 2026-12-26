@@ -178,3 +178,60 @@
 - Dread: unlock conditions for Dread Mode and Survival Rush corrected (https://en-americas-support.nintendo.com/app/answers/detail/a_id/56695).
 - Super Metroid: added the SP version on Switch Online; Switch Online links updated to the November 2026 list (https://gameinformer.com/feature/2026/11/25/nintendo-switch-online-every-nes-snes-game-boy-n64-sega-genesis-gba-and-gamecube).
 - Smaller fixes: "four classic 2D games" to five, Prime and Fusion same-day launch sourced, AM2R described as unofficial; uncertain list updated.
+
+## 2026-12-26
+
+### Resident Evil
+- Evolution and the RE1, RE2 and RE3 PC versions: Steam copies of the original trilogy carry Enigma DRM, GOG copies don't (https://www.gamesradar.com/games/resident-evil/resident-evils-ps1-trilogy-finally-comes-to-steam-alongside-cult-classic-jrpg-breath-of-fire-4-but-capcoms-retroactive-drm-isnt-going-down-well-with-everyone/).
+- Code: Veronica: no longer called the last fixed-camera game with a new story, since Resident Evil Zero came later (https://gamesradar.com/resident-evil-20-years-later-many-faces-biohazard).
+- Resident Evil Veronica remake: reveal date corrected to Summer Game Fest, 5 June 2026, and platforms listed (https://www.gematsu.com/2026/06/resident-evil-veronica-announced-for-ps5-xbox-series-switch-2-and-pc).
+- Revelations Unveiled Edition: Wii U eShop closure date sourced (https://gematsu.com/2022/07/wii-u-and-3ds-nintendo-eshop-sales-to-end-on-march-27-2023).
+- RE7: added the missing iPhone, iPad and Mac version (https://www.macrumors.com/2024/07/02/resident-evil-7-iphone-15-pro-ipad-mac/).
+- Village: added the missing iPhone, iPad and Mac version (https://www.macrumors.com/2023/10/30/resident-evil-village-available-iphone-15-pro-ipad/).
+- Requiem: free photo mode (https://www.gematsu.com/2026/03/resident-evil-requiem-photo-mode-update-now-available) and Leon Must Die Forever updates (https://www.gematsu.com/2026/05/resident-evil-requiem-leon-must-die-forever-update-now-available), plus the Echoes of Spencer DLC and Anniversary Edition due 19 March 2027 (https://www.gematsu.com/2026/12/resident-evil-requiem-dlc-echoes-of-spencer-announced).
+- Release order and where_to_start: the 2002 remake in the first game's place, matching its entry; RE4 remake added, as the guide recommends both RE4 games.
+- Story order: RE3 Nemesis instead of the RE3 remake (its entry prefers the original); Outbreak, File #2 and RE6 removed (marked skip); Revelations 2 moved before RE6's slot, set in 2011 (https://game.capcom.com/residentevil/en/re-history.html).
+- Best first order: removed RE6 (marked skip); RE3 Nemesis instead of the remake.
+- Uncertain list updated.
+
+### Halo
+- Story order: Halo: Campaign Evolved removed so Halo CE is listed once (fixes the build warning); Fireteam Raven, Spartan Assault and Spartan Strike removed (marked skip).
+- Newcomer order "why" now mentions Halo Wars 2; release order preferred_why rewritten to say what each game adds.
+- Summary and evolution: September 2026 handover of the next Halo to Activision (https://gameinformer.com/2026/09/22/xbox-lays-off-268-more-people-hands-halo-series-to-activision) and Methodical Games named in December 2026 (https://gameinformer.com/2026/12/03/activision-announces-the-studio-making-the-next-halo-game).
+- Campaign Evolved: free Firefight update of 15 December 2026 with four-player co-op; "drops multiplayer" corrected to "no competitive multiplayer" (https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15); OpenCritic score added (https://opencritic.com/game/20799/hal).
+- Campaign Evolved PS5: split-screen claim re-sourced to Halo Studios' correction on PS Plus (https://www.pushsquare.com/news/2026/06/halo-ps5-backtracks-ps-plus-co-op-demands-says-they-were-a-mistake).
+- Halo CE PC: GameSpy shutdown fix credited to patch 1.0.10 plus GameRanger (https://www.pcgamer.com/halo-combat-evolved-patch-will-save-multiplayer-after-gamespy-shutdown).
+- Spartan Assault: added the missing Steam version (https://store.steampowered.com/app/277430).
+- Uncertain list updated.
+
+### Metal Gear
+- Evolution: HD Collection on Vita had MGS2 and MGS3 but not Peace Walker (https://en.wikipedia.org/wiki/Metal_Gear_Solid_HD_Collection).
+- Snake's Revenge: Switch 2 added to its platforms, like the other Vol. 1 games.
+- Master Collection Vol. 1: February 2026 final update (resolution options, button swap, MGS3 texture pack, Switch 2 at 1080p/60), and its filter limitations (https://www.metalgearinformer.com/final-update-for-master-collection-volume-1-adds-high-resolutions-and-textures/, https://www.nintendolife.com/news/2026/02/metal-gear-solid-master-collection-vol-1-update-now-available-adds-switch-2-support); removed the claim that Switch 2 gets the texture pack.
+- MGS1: playable first-person mode is Integral-only (https://www.siliconera.com/how-to-play-metal-gear-solid-in-first-person-in-the-master-collection/).
+- Delta: PS5 Pro Performance and Quality modes from the 30 October 2025 patch (https://www.pushsquare.com/news/2025/10/ps5-pro-adds-frame-rate-option-for-metal-gear-solid-delta); Snake vs. Monkey vs. Bomberman split re-sourced (https://www.pushsquare.com/news/2025/02/mgs-delta-snake-eaters-ape-escape-mode-is-a-ps5-pc-exclusive-but-xbox-also-has-a-mode-of-its-own).
+- Ground Zeroes: the console-exclusive missions became free on all platforms in May 2014 (https://gameinformer.com/b/news/archive/2014/04/25/ground-zeroes-exclusive-missions-will-be-available-to-all-for-free); PC version placeholder text replaced with PC Gamer's review (https://pcgamer.com/metal-gear-solid-v-ground-zeroes-review).
+- Phantom Pain: Definitive Experience bundle added (https://www.pcgamer.com/metal-gear-solid-5-to-get-definitive-experience-edition).
+- Rising: Xbox One backward compatibility since August 2017 (https://gameinformer.com/b/news/archive/2017/08/15/metal-gear-rising-available-on-xbox-one-backwards-compatibility-today.aspx).
+- Story order: Portable Ops removed (marked skip).
+- Series tip and uncertain list updated.
+
+### Red Dead
+- Summary: Capcom funded Revolver at Angel Studios rather than starting it in-house (https://en.wikipedia.org/wiki/Red_Dead_Revolver).
+- Revolver: removed "the only version still sold"; added the Xbox backward-compatible version (https://purexbox.com/news/2021/11/xbox-adds-76-games-to-backwards-compatibility-including-timesplitters-max-payne-and-star-wars).
+- Red Dead Redemption: 2 December 2025 date for PS5, Xbox Series, Switch 2 and Netflix mobile (https://www.gematsu.com/2025/11/red-dead-redemption-coming-to-ps5-xbox-series-switch-2-ios-and-android-on-december-2); Digital Foundry's version findings (https://www.nintendolife.com/news/2025/12/digital-foundry-delivers-its-tech-verdict-on-red-dead-redemption-for-switch-2); Xbox upgrade is digital-only (https://support.rockstargames.com/articles/4N3KZjflZeI02AKQjVKdGQ/how-to-upgrade-red-dead-redemption-for-xbox-360-to-the-xbox-series-x-version); added the missing Netflix mobile version (https://techcrunch.com/2025/12/02/netflix-launches-a-mobile-friendly-version-of-red-dead-redemption); PS3 version no longer streamable on modern PlayStation (https://www.gamesradar.com/red-dead-redemption-quietly-disappears-from-modern-playstation-consoles-reigniting-preservation-debates).
+- Red Dead Online: Strange Tales of the West (July 2025) means "no major updates since 2022" was out of date (https://www.gamesradar.com/games/red-dead/rockstar-remembers-red-dead-online-exists-and-puts-out-a-new-update-trailer-for-the-first-time-in-4-years-leaving-fans-hopeful-its-not-dead-after-all-are-we-back).
+- RDR2: PC launch issues sourced (https://www.gamespot.com/articles/red-dead-2-pc-crashes-on-startup-according-to-some/1100-6471172/); PC story content on consoles via Title Update 1.15 (https://support.rockstargames.com/articles/28AmlyPGLVKsJ8OpdN8myn/red-dead-redemption-2-title-update-1-15-notes-ps4-xbox-one-pc-stadia); no native current-gen version as of December 2026, weak blog source dropped.
+- Uncertain list updated. Play orders: no issues found.
+
+### SimCity
+- SimCity SNES: no SNES Mouse support confirmed (https://en.wikipedia.org/wiki/Super_NES_Mouse); not on Switch Online, soundtrack on Nintendo Music since August 2026 (https://godisageek.com/2026/08/simcity-snes-soundtrack-nintendo-music/).
+- SimCity C64: list of cut features corrected (https://www.c64-wiki.com/wiki/Sim_City).
+- SimCity 2000: GBA cuts only the launch arcologies; PS1 re-release on PS3/PSP stores; SNES port by HAL with its own reward buildings (https://en.wikipedia.org/wiki/SimCity_2000).
+- SimCity 3000 Unlimited: also on Epic, EA Play and PC Game Pass (https://store.epicgames.com/p/simcity-3000-unlimited-647ab3).
+- SimCity 4 Deluxe: Mac versions on Steam and the Mac App Store (https://apps.apple.com/app/id804079949); Rush Hour contents and date made specific (https://store.steampowered.com/app/24780/SimCity_4_Deluxe_Edition/).
+- SimCity DS: developer and score added, weak mirror link replaced (https://www.nintendolife.com/games/ds/simcity_ds).
+- SimCity Creator: Wii online features closed 30 June 2014 (https://www.ea.com/legal/service-updates/r-z); DS version identified as AKI's SimCity DS 2 and described (https://en.wikipedia.org/wiki/SimCity_Creator_(Nintendo_DS)).
+- SimCity (2013): five content sets, not six (https://xbox.com/en-us/games/store/simcity/9NHMC3SJBGZK); sold only on the EA app, not GOG (https://www.ea.com/games/simcity/simcity).
+- All Wikipedia mirror links (ipfs) replaced with en.wikipedia.org.
+- Uncertain list updated. Play orders: no issues found.
