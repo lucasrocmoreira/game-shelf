@@ -228,6 +228,9 @@ details.opts label{display:inline-flex;gap:6px;align-items:center;margin:6px 12p
 
 /* List */
 ol.list{list-style:none;margin:0;padding:0}
+ol.simlist{margin:.6em 0;padding-left:1.8em;max-height:60vh;overflow:auto}
+ol.simlist li{margin:.35em 0;line-height:1.35}
+ol.simlist .na{display:block;font-size:.85em}
 .game{display:grid;grid-template-columns:34px 48px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .game.is-hidden{opacity:.55}
 .rank{font:700 18px/1 var(--display);color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
@@ -756,6 +759,7 @@ function detail(g){
       <button type="button" data-act="noint" class="${g._noint?"on":""}" title="Keeps it on your shelf but never suggests it">${g._noint?"Not interested ✓":"Not interested"}</button>
       <button type="button" data-act="hide">${g._hidden?"Unhide":"Hide"}</button>
       <button type="button" data-act="fix">Wrong match?</button>
+      ${g.matched ? `<button type="button" data-act="similar" title="The 25 games in your library closest to this one">Similar games</button>` : ""}
       ${others.length ? `<button type="button" data-act="prefer" class="${g._prefer?"on":""}" title="Suggest this version instead of the others you have">${g._prefer?"Preferred version ✓":"Prefer this version"}</button>` : ""}
       ${frPlaces(g).map(({f,e},_,all)=>`<button type="button" data-act="fr:${f.id}:${e.id}">${all.length>1?`In ${esc(f.name)}`:"See in Franchises"}</button>`).join("")}
     </div>
@@ -854,6 +858,7 @@ async function goFranchise(fid, eid){
 }
 function runAct(a, g, el){
   if(a==="hours"){ setHours(g, el); return; }
+  if(a==="similar"){ openSimilar(g); return; }
   if(a.startsWith("open:")){ const x = allGames().find(y=>y.key===a.slice(5)); if(x) openGame(x); return; }
   if(a.startsWith("fr:")){ const [,fid,eid] = a.split(":"); goFranchise(+fid, +eid); return; }
   if(a==="played") togglePlayed(g); if(a==="played-old") togglePlayed(g, true); if(a==="prefer") preferVersion(g); if(a==="playing") togglePlaying(g); if(a==="hide") toggleHidden(g); if(a==="noint") toggleNoint(g); if(a==="fix") openFix(g);
@@ -875,6 +880,31 @@ function renderNow(){
       <span class="now-p">${esc(line)}</span>
       ${pct!=null?`<span class="bar" aria-hidden="true"><i style="width:${pct}%"></i></span>`:""}
     </button>`; }).join("")}</div>`;
+}
+/* The 25 games in your library nearest to g in the similarity space (one copy per game: versions count once). */
+function similarTo(g, n=25){
+  const S = gspace(), lib = libKeys(), F = famIndex(), mine = F.root(g.key), best = new Map();
+  for(const x of allGames()){
+    if(!lib.has(x.key) || x._hidden || !x.matched || F.root(x.key)===mine) continue;
+    const d = S.dist(g, x); if(d==null) continue;
+    const r = F.root(x.key), b = best.get(r); if(!b || d < b.d) best.set(r, {g:x, d});
+  }
+  const pct = d=>{ let lo = 0, hi = S.ds.length; while(lo<hi){ const m = (lo+hi)>>1; if(S.ds[m] < d) lo = m+1; else hi = m; } return lo/Math.max(1, S.ds.length)*100; };
+  return [...best.values()].sort((a,b)=>a.d-b.d).slice(0, n).map(o=>({...o, pct: pct(o.d)}));
+}
+function openSimilar(g){
+  const list = similarTo(g);
+  const st = x=>x._playing ? "Playing now" : x._played ? "Played" : x._noint ? "Not interested" : "";
+  const closeness = p=>p < 0.1 ? "closer than 99.9% of pairs" : `closer than ${(100-p).toFixed(p<1?1:0)}% of pairs`;
+  sheet(`<h2>Similar to ${esc(g.title)}</h2>
+    <p class="na">The 25 games in your library nearest to it, by genre, theme, camera, keywords, synopsis and gameplay description.</p>
+    ${list.length ? `<ol class="simlist">${list.map(({g:x,pct})=>`<li><button type="button" class="linkbtn" data-act="open:${esc(x.key)}">${esc(x.title)}</button>
+      <span class="na">${esc(shownPlats(x).join(", "))}${x.year?` · ${x.year}`:""}${avg(x)!=null?` · <b class="${tone(avg(x))}">${avg(x)}</b>`:""}${st(x)?` · ${st(x)}`:""} · ${closeness(pct)}</span></li>`).join("")}</ol>`
+      : `<p class="empty">No similarity data for this game yet.</p>`}
+    <div class="btns"><button type="button" class="iconbtn" data-act="back">Back to ${esc(g.title)}</button><button value="cancel" class="iconbtn">Close</button></div>`);
+  $("sheet").onclick = e=>{ const b = e.target.closest("[data-act]"); if(!b) return; const a = b.dataset.act;
+    if(a==="back"){ openGame(g); return; }
+    if(a.startsWith("open:")){ const x = allGames().find(y=>y.key===a.slice(5)); if(x) openGame(x); } };
 }
 function openGame(g){
   sheet(`<h2>${esc(g.title)}</h2><div class="game sheet-game" data-key="${esc(g.key)}">${detail(g)}</div>
@@ -1003,7 +1033,7 @@ function gspace(){
     if(ww) (embw.get(k)||[]).forEach((x,i)=>v.set("¶"+i, ww*x));
     mapvec.set(k, v);
   }
-  GSPACE = {n: N, dist, vec, mapvec, close: ds.length ? ds[Math.floor(ds.length*TOO_CLOSE_PCT/100)] : 0};
+  GSPACE = {n: N, dist, vec, mapvec, ds, close: ds.length ? ds[Math.floor(ds.length*TOO_CLOSE_PCT/100)] : 0};
   return GSPACE;
 }
 /* A flat map of the same space for the Play next plot: the two main axes (PCA) of the blended
