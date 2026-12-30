@@ -3,7 +3,7 @@
   "format": 2,
   "id": 1820,
   "franchise": "Animal Crossing",
-  "written_by": "Claude",
+  "written_by": "Claude + ChatGPT",
   "written_on": "2026-12-07",
   "summary": "Animal Crossing is Nintendo's real-time life simulation series: you move into a village of talking animals, pay off a house loan to Tom Nook, fish, catch bugs, dig up fossils for the museum and decorate, all on the console's clock so that seasons, holidays and shop hours follow the real calendar. Each main game is a fuller version of the same idea rather than a story sequel: the GameCube original (2001 in Japan as Doubutsu no Mori on N64), Wild World on DS (2005), City Folk on Wii (2008), New Leaf on 3DS (2012) where you become mayor, and New Horizons on Switch (2020) where you build up a deserted island with crafting and terraforming. New Horizons received a free 3.0 update and a Nintendo Switch 2 Edition in January 2026 (https://www.nintendolife.com/guides/animal-crossing-new-horizons-free-3-0-update-2026-and-nintendo-switch-2-edition-everything-included). The spin-offs are Happy Home Designer, a decorating game, and amiibo Festival, a board game.",
   "evolution": [
@@ -50,7 +50,7 @@
      {"name": "Animal Crossing (GameCube)", "platforms": ["GameCube"], "best": true,
       "pros": ["The only English version, based on Doubutsu no Mori+ with Western holidays."],
       "cons": ["No digital re-release; also playable on early Wii consoles with GameCube support."],
-      "verdict": "The version for anyone who reads English.",
+      "verdict": "Choose this for the original English village. Animal Island is accessible via the GBA link; Dolphin on Linux can emulate that link with its integrated GBA core, saving the need for a second handheld and cable at the cost of extra setup (https://nookipedia.com/wiki/Nintendo_Gamecube, https://emulation.gametechwiki.com/index.php/NGC).",
       "avoid": null},
      {"name": "Doubutsu no Mori e+ (GameCube, Japan)", "platforms": ["GameCube"], "best": false,
       "pros": ["The final first-generation version, with e-Reader card content and later additions."],

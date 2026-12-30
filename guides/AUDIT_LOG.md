@@ -2,6 +2,9 @@
 
 ## 2026-12-30 (ChatGPT)
 
+### Animal Crossing
+- Explained what the GBA link adds and how Dolphin can provide it in emulation (https://nookipedia.com/wiki/Nintendo_Gamecube, https://emulation.gametechwiki.com/index.php/NGC).
+
 ### Ōkami
 - Added the PCSX2 option for the original PS2 presentation (https://wiki.pcsx2.net/Okami).
 
