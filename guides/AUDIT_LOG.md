@@ -2,6 +2,9 @@
 
 ## 2026-12-30 (ChatGPT)
 
+### The Last of Us
+- Added the July 2025 Chronological mode to both remastered editions and explained why the default cut is the first-play recommendation (https://www.nixxes.com/introducing-the-last-of-us-part-ii-remastered-chronological-experience/).
+
 ### X-COM
 - Documented the Feral native Linux port and 2K's replacement of the original mobile listing with Enemy Within (https://www.feralinteractive.com/en/readmes/xcomenemyunknown/latest/linux/, https://support.2k.com/hc/en-us/articles/204234463--XCOM-Enemy-Unknown-How-Do-I-Re-Download-for-iOS-Android).
 
