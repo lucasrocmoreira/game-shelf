@@ -3,7 +3,7 @@
   "format": 2,
   "id": 2000,
   "franchise": "Horizon",
-  "written_by": "Claude",
+  "written_by": "Claude + ChatGPT",
   "written_on": "2026-12-07",
   "summary": "Horizon is Guerrilla Games' series of open-world action RPGs set on a far-future Earth where human tribes live among animal-shaped machines and the ruins of a lost civilisation. You play Aloy, an outcast hunter who uses a bow, traps and a scanning device called the Focus to pick machines apart piece by piece, and whose search for her own origins uncovers how the old world ended. Horizon Zero Dawn (2017) and Horizon Forbidden West (2022) are the two main games and tell one continuous story, so they should be played in order. Around them sit two spin-offs: Horizon Call of the Mountain (2023), a first-person climbing and archery game for the PlayStation VR2 headset starring a new character, Ryas; and LEGO Horizon Adventures (2024), a short, comic LEGO retelling of Zero Dawn's story for families and co-op play. Zero Dawn was remade in 2024 as Horizon Zero Dawn Remastered, which is now the version to play.",
   "evolution": [
@@ -93,14 +93,14 @@
       "cons": ["The Frozen Wilds is not included and must be bought separately."],
       "verdict": "Only as a cheap way into the upgrade; the Complete Edition or the remaster include the expansion.",
       "avoid": null},
-     {"name": "Horizon Zero Dawn: Complete Edition (PC, 2020)", "platforms": ["Steam"], "best": false,
+     {"name": "Horizon Zero Dawn: Complete Edition (PC, 2020)", "platforms": ["Steam", "PC"], "best": false,
       "pros": ["Includes The Frozen Wilds; after the patches up to version 1.10 most launch problems were fixed (https://kotaku.com/horizon-zero-dawns-last-big-pc-patch-has-finally-mostl-1846088824)."],
       "cons": [
        "Launched with poor performance and textures that failed to load (https://kotaku.com/horizon-zero-dawns-last-big-pc-patch-has-finally-mostl-1846088824).",
-       "Removed from Steam and Epic in October 2024; PC Gamer reported it still on sale at GOG at the time (https://www.pcgamer.com/games/action/horizon-zero-dawn-remastered-will-require-a-psn-account-and-you-cant-buy-the-originals-on-pc-anymore)."
+       "Delisted as a standalone purchase on Steam and Epic in October 2024. GOG still sells the original DRM-free, with no activation or connection required to play (https://www.pcgamer.com/games/action/horizon-zero-dawn-remastered-will-require-a-psn-account-and-you-cant-buy-the-originals-on-pc-anymore, https://www.gog.com/en/game/horizon_zero_dawn_complete_edition)."
       ],
-      "verdict": "Owners should take the $9.99 upgrade to the remaster; there is no reason to seek out this version now.",
-      "avoid": "Superseded by the PC remaster and no longer sold on Steam or Epic."}
+      "verdict": "Choose the GOG edition for offline play with a DRM-free installer, the original presentation and The Frozen Wilds. Pick the remaster for its reworked visuals (https://www.gog.com/en/game/horizon_zero_dawn_complete_edition, https://www.playstation.com/en-us/games/horizon-zero-dawn/).",
+      "avoid": null}
     ],
     "skip": null,
     "tips": [
@@ -250,7 +250,6 @@
    "No Switch 2 version or Switch 2 update for LEGO Horizon Adventures was found, and no measured comparison of its PS5 and PC versions was found.",
    "Later Forbidden West PS5 patches (such as a 40fps balanced mode or fixes to Performance mode image quality) were not confirmed by a source and are not described.",
    "Whether the Forbidden West PC version requires a PSN account was not confirmed; the Zero Dawn Remastered PC version does.",
-   "Whether the original Zero Dawn Complete Edition is still sold on GOG in late 2026 was not confirmed; PC Gamer reported it there in October 2024.",
    "The exact release dates of The Frozen Wilds (2017) and Burning Shores (2023) were not checked against a source.",
    "IGN's own Horizon guide pages were not consulted; tips come from PC Gamer and Game Informer.",
    "Where Call of the Mountain sits in the timeline relative to the two main games was not confirmed, so no separate story order is given."

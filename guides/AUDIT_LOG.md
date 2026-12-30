@@ -2,6 +2,9 @@
 
 ## 2026-12-30 (ChatGPT)
 
+### Horizon
+- Verified the original PC release is sold DRM-free on GOG and revised its verdict (https://www.gog.com/en/game/horizon_zero_dawn_complete_edition).
+
 ### Animal Crossing
 - Explained what the GBA link adds and how Dolphin can provide it in emulation (https://nookipedia.com/wiki/Nintendo_Gamecube, https://emulation.gametechwiki.com/index.php/NGC).
 
