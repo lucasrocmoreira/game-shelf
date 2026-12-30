@@ -2,6 +2,9 @@
 
 ## 2026-12-30 (ChatGPT)
 
+### X-COM
+- Documented the Feral native Linux port and 2K's replacement of the original mobile listing with Enemy Within (https://www.feralinteractive.com/en/readmes/xcomenemyunknown/latest/linux/, https://support.2k.com/hc/en-us/articles/204234463--XCOM-Enemy-Unknown-How-Do-I-Re-Download-for-iOS-Android).
+
 ### Horizon
 - Verified the original PC release is sold DRM-free on GOG and revised its verdict (https://www.gog.com/en/game/horizon_zero_dawn_complete_edition).
 
