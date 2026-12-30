@@ -1,5 +1,10 @@
 # Guide audit log
 
+## 2026-12-30 (ChatGPT)
+
+### Ōkami
+- Added the PCSX2 option for the original PS2 presentation (https://wiki.pcsx2.net/Okami).
+
 ## 2026-12-23 (ChatGPT)
 
 ### Mother / EarthBound
